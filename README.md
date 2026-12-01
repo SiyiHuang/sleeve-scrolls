@@ -4,7 +4,7 @@
 
 | 读法 | 入口 |
 | --- | --- |
-| **分页读** | 92 × 200 mm 竖版 PDF，有可点目录、逐节书签和页码。[从总目选篇](总目.md) · [下载全部 PDF](https://github.com/SiyiHuang/sleeve-scrolls/releases/download/2026-11-30-dual/sleeve-scrolls-paged-pdf.zip) |
+| **分页读** | 92 × 200 mm 竖版 PDF，有可点目录、逐节书签和页码。[按主题选篇](目录/README.md) · [下载全部 PDF](https://github.com/SiyiHuang/sleeve-scrolls/releases/download/2026-11-30-dual/sleeve-scrolls-paged-pdf.zip) |
 | **连续下滑** | 浏览器内连续阅读，每册有可跳转目录。[打开在线连读总目](https://siyihuang.github.io/sleeve-scrolls/) · [下载全部 HTML](https://github.com/SiyiHuang/sleeve-scrolls/releases/download/2026-11-30-dual/sleeve-scrolls-continuous-html.zip) |
 
 在 iPhone 上连续阅读时，建议用 Safari 打开在线连读总目。下载合集后，可在「文件」App 解压。分页版可直接打开单册 PDF。连续版可用支持本地 HTML 的浏览器打开 `index.html`，或直接打开 `连读/` 下的单册 HTML。「文件」App 的预览能否在文件间跳转取决于所用阅读器。网页里的原典链接需要联网。
@@ -14,6 +14,7 @@
 | 路径 | 用途 |
 | --- | --- |
 | `总目.md` | 按阅读指南次序列出两种读本和对应源稿，保留异题、组篇和整书条目说明。 |
+| `目录/` | 分主题列出两种读本和源稿，便于在 GitHub 浏览和逐册下载。 |
 | `卷册/` | 分页 PDF。表内篇目的文件编号对应指南行号。 |
 | `index.html`、`连读/` | 连读总目和逐册 HTML，可整篇下滑，支持篇内跳转。 |
 | `源稿/` | 每册一份 Markdown，包含重排所需的原文、注释、译文及文献。 |
@@ -43,7 +44,7 @@ python 排版/重排.py "源稿/01-唐宋诸家/0220-苏辙·冯道.md" \
 
 ```bash
 python 排版/编目.py --index 总目.md --pdf-root 卷册 \
-  --out-md 总目.md --out-html index.html
+  --out-md 总目.md --out-html index.html --topic-index 目录
 ```
 
 ## 文献与再使用

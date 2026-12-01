@@ -266,12 +266,28 @@ def render_html(count: int, topics: list[tuple[str, list[str]]], books: list[str
 """
 
 
+def write_topic_index(markdown: str, directory: Path) -> None:
+    sections = re.split(r"(?m)^## ", markdown)[1:]
+    directory.mkdir(parents=True, exist_ok=True)
+    index = ["# 古论入袖｜按主题选篇", "", f"[在线连读总目]({WEB_BASE}) · [完整篇目表](../总目.md)", ""]
+    for number, section in enumerate(sections, 1):
+        heading, _, body = section.partition("\n")
+        filename = f"{number:02}.md"
+        index.append(f"- [{heading}]({filename})")
+        body = re.sub(r"\]\((卷册|源稿)/", r"](../\1/", body)
+        (directory / filename).write_text(
+            f"# {heading}\n\n[返回主题目录](README.md)\n{body.rstrip()}\n", encoding="utf-8"
+        )
+    (directory / "README.md").write_text("\n".join(index) + "\n", encoding="utf-8")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--index", type=Path, required=True, help="现有篇目总目 Markdown")
     parser.add_argument("--pdf-root", type=Path, help="实际卷册目录。未指定时沿用总目页数。")
     parser.add_argument("--out-md", type=Path, required=True, help="输出双版篇目总目 Markdown")
     parser.add_argument("--out-html", type=Path, required=True, help="输出连续阅读 index.html")
+    parser.add_argument("--topic-index", type=Path, help="生成与源稿、卷册同级的分主题目录")
     parser.add_argument("--web-base", default=WEB_BASE, help="在线连续阅读入口的基地址")
     args = parser.parse_args()
     markdown, html = render(
@@ -283,6 +299,8 @@ def main() -> None:
     args.out_html.parent.mkdir(parents=True, exist_ok=True)
     args.out_md.write_text(markdown, encoding="utf-8")
     args.out_html.write_text(html, encoding="utf-8")
+    if args.topic_index is not None:
+        write_topic_index(markdown, args.topic_index)
 
 
 if __name__ == "__main__":
