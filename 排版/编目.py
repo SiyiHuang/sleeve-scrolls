@@ -49,6 +49,7 @@ h1, h2 { font-family: var(--title); }
 h1 { color: var(--accent); font-size: clamp(2.6rem, 10vw, 4.5rem); line-height: 1.2; }
 header p { margin-top: .7rem; color: var(--muted); }
 a { color: var(--accent); text-underline-offset: .18em; }
+.download { display: inline-block; padding-block: .55rem; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .search { display: grid; gap: .3rem; margin-block: 1.5rem; }
 .search label { font-weight: 650; }
@@ -241,6 +242,7 @@ def render_html(count: int, topics: list[tuple[str, list[str]]], books: list[str
 <header>
   <h1>古论入袖</h1>
   <p>{count} 册古文连续阅读版。每册可跳到原文、注释、今译所在的各节。</p>
+  <a class="download" href="offline.html">下载 iPhone 离线版 EPUB</a>
 </header>
 <main class="catalog">
   <form class="search" role="search" hidden>

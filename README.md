@@ -5,9 +5,10 @@
 | 读法 | 入口 |
 | --- | --- |
 | **分页读** | 92 × 200 mm 竖版 PDF，有可点目录、逐节书签和页码。[按主题选篇](目录/README.md) · [下载全部 PDF](https://github.com/SiyiHuang/sleeve-scrolls/releases/download/2026-11-30-dual/sleeve-scrolls-paged-pdf.zip) |
+| **iPhone 离线连读** | 787 篇编为 5 册 EPUB，导入「图书」App 后可纵向滚动，也可用目录跳转。[下载 EPUB](https://siyihuang.github.io/sleeve-scrolls/offline.html) |
 | **连续下滑** | 浏览器内连续阅读，每册有可跳转目录。[打开在线连读总目](https://siyihuang.github.io/sleeve-scrolls/) · [下载全部 HTML](https://github.com/SiyiHuang/sleeve-scrolls/releases/download/2026-11-30-dual/sleeve-scrolls-continuous-html.zip) |
 
-在 iPhone 上连续阅读时，建议用 Safari 打开在线连读总目。下载合集后，可在「文件」App 解压。分页版可直接打开单册 PDF。连续版可用支持本地 HTML 的浏览器打开 `index.html`，或直接打开 `连读/` 下的单册 HTML。「文件」App 的预览能否在文件间跳转取决于所用阅读器。网页里的原典链接需要联网。
+在 iPhone 上，用 Safari 打开在线总目即可开始阅读。要离线阅读，先用 Safari 下载 EPUB，再到「文件」App 的「下载项」打开文件，导入「图书」。打开书后，轻点正文，在阅读菜单的「主题与设置」里选择「滚动」。阅读菜单里的「目录」可跳到篇目和对应的段落。原典链接需要联网。[Apple 的 EPUB 导入说明](https://support.apple.com/en-is/guide/pages-iphone/tance1161f26/ios) · [Apple 的阅读设置说明](https://support.apple.com/guide/iphone/read-books-iphc1af7c57/ios)
 
 ## 项目文件
 
@@ -16,6 +17,7 @@
 | `总目.md` | 按阅读指南次序列出两种读本和对应源稿，保留异题、组篇和整书条目说明。 |
 | `目录/` | 分主题列出两种读本和源稿，便于在 GitHub 浏览和逐册下载。 |
 | `卷册/` | 分页 PDF。表内篇目的文件编号对应指南行号。 |
+| `书架/` | 5 册可离线阅读的 EPUB。 |
 | `index.html`、`连读/` | 连读总目和逐册 HTML，可整篇下滑，支持篇内跳转。 |
 | `源稿/` | 每册一份 Markdown，包含重排所需的原文、注释、译文及文献。 |
 | `版本说明.md` | 说明题名差异、残文和长篇的收录依据。 |
@@ -45,6 +47,13 @@ python 排版/重排.py "源稿/01-唐宋诸家/0220-苏辙·冯道.md" \
 ```bash
 python 排版/编目.py --index 总目.md --pdf-root 卷册 \
   --out-md 总目.md --out-html index.html --topic-index 目录
+```
+
+用同一批 Markdown 重建 EPUB。需要 Python 3.10 或更新版本、Jinja2、fontTools 和列出的扩展字形字体。
+
+```bash
+python 排版/离线.py --index 总目.md --out 书架 --fonts ../work/fonts \
+  --font-license 字体许可.txt
 ```
 
 ## 文献与再使用
