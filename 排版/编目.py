@@ -108,6 +108,11 @@ document.querySelector('.topic-links').addEventListener('click', event => {
 """
 
 
+def markdown_path(url: str) -> str:
+    # GitHub 按页面大小决定是否渲染 Markdown。保留中文路径可缩小总目。
+    return ''.join(char if not char.isascii() else quote(char, safe='/') for char in unquote(url))
+
+
 @dataclass(frozen=True)
 class Entry:
     guide: str
@@ -127,15 +132,16 @@ class Entry:
         return quote(self.reading_path.as_posix())
 
     def markdown(self, pages: int, web_base: str) -> str:
-        scroll_link = f"[连续阅读]({web_base}{self.reading_href})"
-        source_link = f"[Markdown]({self.source})"
+        scroll_link = f"[连续阅读]({web_base}{markdown_path(self.reading_href)})"
+        source_link = f"[Markdown]({markdown_path(self.source)})"
+        pdf_href = markdown_path(self.pdf)
         if self.table:
             return (
-                f"| {self.guide} | {self.title} | [打开]({self.pdf}) | "
+                f"| {self.guide} | {self.title} | [打开]({pdf_href}) | "
                 f"{scroll_link} | {source_link} | {pages} |"
             )
         return (
-            f"- 第 {self.guide} 行 · {self.title} · [PDF]({self.pdf}) · "
+            f"- 第 {self.guide} 行 · {self.title} · [PDF]({pdf_href}) · "
             f"{scroll_link} · {source_link} · {pages} 页"
         )
 
