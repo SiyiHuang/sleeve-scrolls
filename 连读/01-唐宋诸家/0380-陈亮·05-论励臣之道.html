@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>论励臣之道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论励臣之道</h1>
+  <p class="book-meta">南宋　陈亮<span class="book-subtitle">《中兴五论》组篇之 5／6</span></p>
+  <p class="book-intro">本篇属于指南所列《中兴五论》。从「论励臣之道」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>论励臣之道</span></a></li><li><a href="#section-002"><span>论励臣之道｜君主先自责以激励群臣</span></a></li><li><a href="#section-003"><span>论励臣之道｜上下都须尽职</span></a></li><li><a href="#section-004"><span>论励臣之道｜同心则事可济</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">论励臣之道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻上下同心，君臣戮力者，事无不济；上下相蒙，君臣异志者，功无不隳。春秋之时，晋伐楚，三合不止。大夫请击之。庄王曰：先君之时，晋不伐楚。及孤之身，而晋伐楚，是寡人之过也。如何其辱诸大夫也！大夫曰：先君之时，晋不伐楚。及臣之身，而晋伐楚，是臣之罪也。请击之。庄王俯泣而起拜，晋师闻而夜还。越王求成于吴而归，抱柱而哭，承之以肃。群臣闻之曰：君王何愁心之甚也！夫复雠谋敌，非君王之独忧，乃臣下之急务也。其后越父兄请报耻，越王曰：昔者我辱也，非二三子之罪也。寡人何敢劳国人以塞吾雠！父兄曰：四封之内，尽吾君子。子报父雠，谁敢不力？越王卒用以灭吴。区区楚、越，有臣如此，而谓堂堂大国，反无君忧臣辱、君辱臣死之义乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">戮力：</span>合力。戮在这里取并力之义。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">隳：</span>败坏、毁坏。隳读 huī。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">求成：</span>求和。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">四封：</span>四面疆界。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣听说，上下同心、君臣合力，事情没有不办成的。上下互相蒙蔽、君臣志趣各异，功业没有不败坏的。春秋时晋国进攻楚国，交兵三次仍不撤走。楚大夫请求回击。庄王说，先君在位时晋国没有进攻楚国，到我手里晋国进攻楚国，这就是我的过失，怎么好劳烦诸位大夫呢？大夫说，先君在位时晋国没有进攻楚国，到了臣等任职时晋国进攻楚国，这是臣等的罪，请出兵还击。楚庄王俯首落泪，起身拜谢。晋军听说这件事，当夜就回去。越王向吴国求和归来，抱柱而哭，继而肃然自持。群臣听到这件事，说君王为何这么忧愁？报复仇怨、筹谋敌国，并非君王一人的忧患，这是臣下最紧迫的事务。后来越国父兄请求报耻，越王说，当初受辱是我自己招来的，并非诸位的罪，我怎敢劳役国人来报自己的仇？父兄们说，疆土以内都是您的子民。子为父报仇，谁敢不出力？越王终于凭这样一片人心灭了吴国。楚、越两国尚且有这样的臣子，难道堂堂大国，反倒没有国君忧患则臣下以为耻、国君受辱则臣下以死报国的道义吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">论励臣之道｜君主先自责以激励群臣</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今陛下慨念国家之耻，励复雠之志，夙夜为谋，相时伺隙，而群臣邈焉不知所急，毛举细事以乱大谋，甚者侥幸苟且，习以成风。陛下数降诏以切责之，厉天威以临之，而养安如故，无趋事赴功之念，复雠报耻之心。岂群臣乐于负陛下哉？特玩故习常，势流于此而不自知也。臣愿陛下慨然兴怀，不御正殿，减膳彻乐，夕惕若厉，立群臣而语之曰：朕承太上皇帝付托之重，念国家之深耻，志在复雠，八年于兹，若涉渊冰，未知攸济。而群臣玩故养安，无肯戮力，是朕不明不德，不足以承大宝，图大业，其何颜以临于王公民士之上！况敢即安以自取辱！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">毛举：</span>细细举出，在此指专举细小事项。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">减膳彻乐：</span>减少饮食规格，撤去礼乐。旧时君主用来表示戒惧、自省。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">大宝：</span>帝位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今陛下慨然念及国家的耻辱，振起报仇的志向，早晚谋划，察看时机、寻找机会。可是群臣漠然不知应急于什么，专举琐事来扰乱大计。更有些人苟且求幸，渐成风气。陛下多次下诏严厉责备，动用君主的威严告诫他们，他们还是像从前那样贪享安逸，没有办事立功的念头，也没有复仇雪耻的心。难道群臣都甘心辜负陛下？只是玩忽因循，习以为常，顺着那势头走到这里，自己尚未察觉。臣愿陛下慨然兴起此念，不上正殿，减少菜肴，停止礼乐，夜晚严惕如临危境，让群臣站在面前，对他们说：「我继承太上皇帝的郑重托付，想起国家的深重耻辱，立志报仇已有八年，如同踏在深水薄冰之上，不知如何渡过。可是群臣因循贪安，无人肯同心办事，这是我不明不德，不足以继承帝位、谋求大业。还有什么面目居于王公士民之上，哪里还敢苟安，自取其辱？」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">论励臣之道｜上下都须尽职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>群臣震惧，顿首请罪。然后徐谕之曰：朕固未敢即安，群臣犹以朕可与有为，其各共厥职，勉趋厥事，上率其下，下勉其上，自度其力之不逮者，无尸厥官，朕将明赏罚以励其后。繇今以往，群臣咸为朕思所以畏天爱民，求贤发政，富国强兵，复雠谋敌之道。无以小事塞责，无以小谋乱大，相与熟讲惟新之政，使内外有序，则朕即安之日。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">共厥职：</span>恭尽其职。厥为其。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">尸厥官：</span>空占其官位而不办事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>群臣震动惧怕，叩头请罪。然后再慢慢告诉他们：「我本不敢苟安。如果群臣还认为可以与我共图作为，就应各尽职责，努力办事。居上的率领部下，居下的劝勉上司。自料能力不够的，不要白占那个职位。我将申明奖罚，劝勉在后的人。从今以后，群臣都替我思考怎样敬天爱民、访求贤才、施行政事，使国富兵强、洗耻制敌。别用小事敷衍职责，别用小谋扰乱大计。大家一起审慎商议革新事务，使朝内外都各有秩序，那才是我可以安定的日子。」</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">论励臣之道｜同心则事可济</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下惕然侧席，图济大业，而群臣不能惕然承意，竭力以报其上，是人而禽兽者也。诛之杀之，何所不可？诚使上下同心，君臣戮力，则何事之不济乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">惕然侧席：</span>警惕不安地侧身坐，形容君主殷切求助于贤能。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">诛之杀之：</span>是这篇奏论中的严厉措辞，和前文「明赏罚」的主张相应。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陛下警惕忧勤、侧身求士，图谋办成大业，群臣却不能警惕奉行旨意，竭力报答君上，这就是有人形而无人的义行。可以责罚，甚至处死他们，又有什么不可？果能做到上下同心、君臣合力，又有什么事办不成！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《论励臣之道》。</p><p>组篇导读　陈亮在序中提出，治国有大体，谋敌有大略。五篇分别讨论中兴全局、以诚任人、君主掌要、激励群臣、厘清君臣责任。组末附陈亮自跋。</p><p>组篇校读　据《四库全书》本《龙川集》卷二，参校《龙川文集》影印第21至30页（所链 PDF 第79–88页）与史朝富编刻《龙川先生文集》。影本卷二先以「中兴论」总标这一组文章，下列《中兴五论序》和五篇正文，末附陈亮自跋。组篇照此篇界。四库所改「敌主」「边地」「外裔」等称谓，保留底本；影本分别用「虏酋」「狄」「夷狄」。据影本校「可跷足」「纵虏人」「及光、黄」「荆襄之帅」「四川之帅」「臣謏人也」「己丑岁」「自视其几矣」等。最后一篇附记两处引《孟子》的句子见影本，史朝富本录文第二引有漏。段标题为编者所加。正文关于军队进退属于陈亮就宋、金战局提出的历史设想。</p><p>注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SK2596/chapter/1k0aua3jiehvt">四库本《龙川集》卷二《中兴五论序》</a>：底本，后续篇章可逐篇导航</li><li><a href="https://www.shidianguji.com/book/SK2596/chapter/1k0aua3jieuix">四库本《龙川集》卷二《中兴论》</a>：首篇底本</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/3/3c/SSID-13149741_%E9%BE%8D%E5%B7%9D%E6%96%87%E9%9B%86_1.pdf#page=79">《龙川文集》卷二影印</a>：第79–88页存五篇、序、跋</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902346848044/chapter/1lozqgb9mep0o">明刊《龙川先生文集》卷二</a>：篇界与传本参校</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%AE%8B%E5%8F%B2/%E5%8D%B7436#%E9%99%B3%E4%BA%AE">《宋史》卷四百三十六《陈亮传》</a>：记《中兴五论》呈进及不得答复</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

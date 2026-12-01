@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>冯道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">冯道</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第四十三篇</span></p>
+  <p class="book-intro">五代臣子改事新君，是否等同于背叛？苏辙用管仲、晏婴作比较，再列冯道在三次政治关口的作为，追问乱世仕者应承担什么责任。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>管仲的功业</span></a></li><li><a href="#section-002"><span>晏婴为社稷事君</span></a></li><li><a href="#section-003"><span>劝明宗恭俭，劝契丹止杀</span></a></li><li><a href="#section-004"><span>周代汉与乱世仕者</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">管仲的功业</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>冯道以宰相事四姓九君，议者讥其反君事仇，无士君子之操。大义既亏，虽有善，不录也。吾览其行事而窃悲之，求之古人，犹有可得言者。</p><p>齐桓公杀公子纠，召忽死之，管仲不死，又从而相之。子贡以为不仁，问之孔子。孔子曰：「管仲相桓公，霸诸侯，一匡天下，民到于今受其赐。微管仲，吾其被发左衽矣！岂若匹夫匹妇之为谅也，自经于沟渎而莫之知也。」管仲之相桓公，孔子既许之矣。道之所以不得附于管子者，无其功耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">四姓九君：</span>苏辙对冯道在五代先后仕宦的合计。其他史料统计时是否另计短期归附的契丹，口径有别。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">公子纠、召忽：</span>公子纠与小白争齐君之位，后者成为齐桓公。召忽、管仲原先都辅佐公子纠。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">被发左衽：</span>披散头发，衣襟向左掩合。孔子以当时中原对周边族群服制的想象说明礼俗可能改变。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">为谅：</span>守小信。谅，此处指拘守一己的信用。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">自经于沟渎：</span>在沟渠边自缢。经，自缢；沟渎，沟渠。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>冯道以宰相身份先后侍奉四姓九位君主。评论的人讥讽他背叛旧君、侍奉仇敌，丧失士君子的操守。根本名分既有亏欠，即使他做过好事，也不值得记取。我读到他的事迹，私下为他伤感，拿古人来比较，觉得这件事还有可说的地方。</p><p>齐桓公杀了公子纠，召忽为公子纠而死，管仲没有殉死，随后还做了齐桓公的相。子贡认为这样做不仁，于是问孔子。孔子说：「管仲辅佐齐桓公，使他成为诸侯的霸主，使天下归于秩序，百姓直到今天还享受他的恩惠。要是没有管仲，我们恐怕已经披散头发、衣襟向左掩了！难道要像普通男女拘守一点小信，在沟渠边上自缢，谁也不知道吗？」孔子既然认可管仲辅佐桓公，冯道之所以不能与管仲并论，只是因为没有管仲那样的功业。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">晏婴为社稷事君</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>晏婴与崔杼俱事齐庄公。杼弑公而立景公。晏子立于崔氏之门外，其人曰：「死乎？」曰：「独吾君也乎，吾死也？」曰：「行乎？」曰：「吾罪也乎，吾亡也？」曰：「归乎？」曰：「君死安归？君民者，岂以陵民？社稷是主。臣君者，岂为其口实，社稷是养。故君为社稷死，则死之，为社稷亡，则亡之。若为己死，而为己亡，非其私昵，谁敢任之？且人有君而弑之，吾焉得死之，而焉得亡之？将庸何归？」</p><p>门启而入，枕尸股而哭，兴，三踊而出，卒事景公。虽无管子之功，而从容风议，有补于齐，君子以名臣许之。使道自附于晏子，庶几无甚愧也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">其人：</span>晏婴身边的人。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">亡：</span>出逃。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">社稷是主：</span>以社稷为主。社稷本为土地神与谷神的祭坛，借指国家。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">口实：</span>维持生计的食禄。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">私昵：</span>随侍私人生活、与君主亲近的人。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">三踊：</span>依丧礼三次顿足跳跃，以表示哀痛。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">风议：</span>从容议论，寄托规劝。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>晏婴和崔杼都侍奉齐庄公。崔杼杀了庄公，立景公为君。晏婴站在崔家门外，随从问：「要殉死吗？」晏婴说：「他难道只是我一个人的君主，要我一人为他而死吗？」随从问：「离开齐国吗？」晏婴说：「是我有罪，要由我出逃吗？」随从问：「回去吗？」晏婴说：「君主死了，回到哪里去？做百姓的君主，难道是为了欺凌百姓吗？应当以国家为主。做君主的臣子，难道是为了自己那一份俸禄吗？应当扶持国家。所以君主为了国家而死，臣子也为他而死；君主为了国家而出亡，臣子也随他出亡。如果君主为了自己的私事而死或出逃，除了他身边亲近的人，谁敢承担这个责任？再说，是别人杀了自己的君主，我为什么要死，为什么要出逃？又该回到哪里去呢？」</p><p>门开了，他走进去，让庄公的遗体枕在自己腿上哭，站起来，按礼三次顿足跳跃，然后出去。最后他继续侍奉景公。他虽然没有管仲的功业，从容陈说的道理对齐国有益，君子仍然承认他是一位名臣。要是冯道拿自己的作为与晏婴相比，大概也没有多少可惭愧的地方。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">劝明宗恭俭，劝契丹止杀</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖道事唐明宗，始为宰相，其后历事八君，方其废兴之际，或在内，或在外，虽为宰相，而权不在己，祸变之发，皆非其过也。明宗虽出于夷狄，而性本宽厚。道每以恭俭劝之，在位十年，民以少安。</p><p>契丹灭晋，耶律德光见道，问曰：「天下百姓如何救得？」道顾夷狄不晓以庄语，乃曰：「今时虽使佛出，亦救不得，惟皇帝救得。」德光喜，乃罢杀戮，中国之人赖焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">唐明宗：</span>五代后唐李嗣源，出自沙陀部。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">在内、在外：</span>在朝廷供职，或外任地方。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">少安：</span>稍得安定。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">契丹灭晋：</span>947 年耶律德光入开封，后晋灭亡。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">庄语：</span>庄重直陈的言辞。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">中国：</span>此处指中原。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>冯道在侍奉后唐明宗时开始担任宰相，后来又侍奉了八位君主。各个政权更替时，他有时在朝中，有时在地方，即使做宰相，权力也并不掌握在他手里。这些祸乱的发生，都不是他的过错。明宗虽然来自边地，性情本来宽和厚道。冯道常以恭谨俭约劝勉他。他在位十年，百姓因而稍稍安定。</p><p>契丹灭了后晋，耶律德光召见冯道，问：「天下百姓怎样才救得了？」冯道想到对方未必听得进郑重的进谏，就说：「眼下即使请佛出来也救不了，只有皇帝救得了。」耶律德光听了高兴，便停止杀戮，中原百姓因此得了救助。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">周代汉与乱世仕者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>周太祖以兵犯京师。隐帝已没，太祖谓汉大臣必相推戴。及见道，道待之如平日。太祖常拜道，是日亦拜，道受之不辞。太祖意沮，知汉未可代，乃立湘阴公为汉嗣，而使道逆之于徐。道曰：「是事信否？吾平生不妄语。公毋使我为妄语人？」太祖为誓甚苦。道行未返，而周代汉。篡夺之际，虽贲、育无所致其勇，而道以拜跪谈笑却之，非盛德何以致此？而议者黜之曾不少借，甚矣。</p><p>士生于五代，立于暴君骄将之间，日与虎兕为伍，弃之而去，食薇蕨，友麋鹿，易耳，而与自经于沟渎何异。不幸而仕于朝，如冯道犹无以自免，议者诚少恕哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">周太祖、隐帝：</span>后周开国皇帝郭威，后汉末帝刘承祐。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">逆之于徐：</span>到徐州迎接。湘阴公刘赟当时任武宁节度使，治徐州。逆，迎接。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">贲、育：</span>孟贲、夏育，战国时以勇力著称的人物。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">却之：</span>使其退却。这里指使郭威一时收敛代汉的意图。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">不少借：</span>不给一点宽容。「借」指宽假、体谅。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">食薇蕨：</span>采野菜充饥，借指退隐，与伯夷、叔齐采薇的故事相通。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>郭威带兵进逼京城。后汉隐帝已死，郭威以为后汉的大臣必定拥戴自己。等到见到冯道，冯道仍和往日一样待他。郭威平日常向冯道行礼，当天也照常行礼，冯道受了礼，没有推辞。郭威心气受挫，知道眼下还不能取代后汉，便定下湘阴公为后汉的继承人，派冯道去徐州迎接。冯道说：「这事当真吗？我平生不说假话。您别让我成了说假话的人！」郭威很恳切地发了誓。冯道出发还未回来，后周已经取代了后汉。发生篡夺的时候，即使孟贲、夏育那样的人也无处发挥他们的勇力，冯道只凭跪拜和谈笑就使郭威暂时退让。没有深厚的德望，怎么做得到？而评论的人贬斥冯道，连一点宽容也不给，实在太过了。</p><p>士人生在五代，置身于残暴的君主和骄横的武将之间，天天跟虎与犀牛一般凶猛的人打交道。抛开这一切离去，采薇蕨吃，与麋鹿做伴，并不难。可这和默默在沟渠边自缢又有什么不同？一旦不幸在朝为官，像冯道这样的都不能使自己免受非议，责难他的人确实太少体谅了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库标点本《历代论》卷五《冯道》，参校四库全书本《栾城后集》卷十一。四库本「明宗虽出于荒徼」、「道顾荒裔不可晓以庄语」，底本分别作「明宗虽出于夷狄」、「道顾夷狄不晓以庄语」。本册保留底本措辞，两本所指对象相同。底本「反君」的「反」读作背反。</p><p>孔子答子贡一段见《论语·宪问》，经文有「九合诸侯」四字，苏辙删略。晏子不死君一段取自《左传·襄公二十五年》。左传说「枕尸股而哭」，本册依古注理解为使庄公遗体枕在晏婴腿上而哭。</p><p>「在位十年」为苏辙原文；《资治通鉴》记明宗于后唐同光四年（926）即位、长兴四年（933）去世，首尾相计八年。耶律德光罢杀与郭威无意立即代汉等处保留苏辙的叙事与解释。欧阳修《新五代史·冯道传》另记冯道在后晋出帝嗣位时率百官入朝劝进，并在传末以无廉耻责之，适宜对读。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B705#%E9%A6%AE%E9%81%93">《历代论》卷5·馮道</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B711">《栾城后集》卷11</a>：四库全书本，参校篇目及正文</li><li><a href="https://ctext.org/analects/xian-wen/zhs">《论语·宪问》</a>：孔子答子贡问管仲</li><li><a href="https://ctext.org/chun-qiu-zuo-zhuan/xiang-gong-er-shi-wu-nian/zhs">《春秋左传·襄公二十五年》</a>：晏婴在崔氏门外问答</li><li><a href="https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B754">《新五代史》卷五十四</a>：欧阳修《杂传·冯道》</li><li><a href="https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7275">《资治通鉴》卷二百七十五</a>：后唐长兴四年明宗卒</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

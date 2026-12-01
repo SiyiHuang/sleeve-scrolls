@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>三国论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">三国论</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《栾城应诏集》进论</span></p>
+  <p class="book-intro">曹操、孙权、刘备相持，苏辙先说明才智和勇武相当时为何受阻，再以刘邦的用人与忍耐检验刘备的选择。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>智勇相遇</span></a></li><li><a href="#section-002"><span>刘备不像刘邦的地方</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">智勇相遇</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下皆怯而独勇，则勇者胜；皆暗而独智，则智者胜。勇而遇勇，则勇者不足恃也；智而遇智，则智者不足用也。夫唯智勇之不足以定天下，是以天下之难，蜂起而难平。</p><p>盖尝闻之，古者英雄之君，其遇智勇也，以不智不勇，而后真智大勇乃可得而见也。悲夫！世之英雄，其处于世，亦有幸不幸邪。汉高祖、唐太宗，是以智勇独过天下而得之者也；曹公、孙、刘是以智勇相遇而失之者也。以智攻智，以勇击勇，此譬如两虎相捽，齿牙气力，无以相胜，其势足以相扰，而不足以相毙。当此之时，惜乎无有以汉高帝之事制之者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">相捽：</span>相互撕斗。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人人胆怯，独有一人勇敢，勇者取胜；人人愚暗，独有一人有智，有智者取胜。勇遇到勇，便不能只靠勇；智遇到智，便不能只用智。智勇不足以决定天下归属，所以乱事蜂起便难平定。</p><p>我听说，古代英雄之君遇上智者勇者时，用看似无智无勇的办法，真正的智慧和勇气才显出来。世上英雄的遭遇也有幸运不幸之别！汉高祖、唐太宗以超过天下人的智勇取得天下，曹操、孙权、刘备则因智勇相当，彼此牵制而不能统一。用智攻智，用勇攻勇，像两虎撕斗，牙齿和力气都胜不过对方，足以扰乱对手，不足以杀死对手。可惜他们当时没有一个能借鉴汉高祖的做法来破局。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">刘备不像刘邦的地方</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者项籍乘百战百胜之威，而执诸侯之柄，咄嗟叱吒，奋其暴怒，西向以逆高祖，其势飘忽震荡如风雨之至。天下之人，以为遂无汉矣。然高帝以其不智不勇之身，横塞其冲，徘徊而不进，其顽钝椎鲁，足以为笑于天下，而卒能摧折项氏而待其死，此其故何也？夫人之勇力，用而不已，则必有所耗竭；而其智虑久而无成，则亦必有所倦怠而不举。彼欲就其所长以制我于一时，而我闭而拒之，使之失其所求，逡巡求去而不能去，而项籍固已惫矣。</p><p>今夫曹公、孙权、刘备，此三人者，皆知以其才相取，而未知以不才取人也。世之言者曰：孙不如曹，而刘不如孙。刘备唯智短而勇不足，故有所不若于二人者，而不知因其所不足以求胜，则亦已惑矣。盖刘备之才，近似于高祖，而不知所以用之之术。昔高祖之所以自用其才者，其道有三焉耳：先据势胜之地，以示天下之形；广收信、越出奇之将，以自辅其所不逮；有果锐刚猛之气而不用，以深折项籍猖狂之势。此三事者，三国之君，其才皆无有能行之者。独一刘备近之而未至，其中犹有翘然自喜之心，欲为椎鲁而不能钝，欲为果锐而不能达，二者交战于中，而未有所定。是故所为而不成，所欲而不遂。弃天下而入巴蜀，则非地也；用诸葛孔明治国之才，而当纷纭征伐之冲，则非将也；不忍忿忿之心，犯其所短，而自将以攻人，则是其气不足尚也。嗟夫！方其奔走于二袁之间，困于吕布而狼狈于荆州，百败而其志不折，不可谓无高祖之风矣，而终不知所以自用之方。夫古之英雄，唯汉高帝为不可及也夫。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">02　</span><span class="note-term">横塞其冲：</span>横在要道上挡住对方。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">椎鲁：</span>迟钝朴实。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">不逮：</span>达不到，能力不及。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>项羽挟百战百胜的威势，握有诸侯大权，咆哮发怒，向西迎击刘邦，风雨般突然猛烈。天下人以为汉从此没有了。刘邦以看似无智无勇的姿态，横堵要道，迟回不进，笨拙迟钝得足供天下笑话，却终能挫败项羽，等来他的死。为什么？人的勇力不停使用，必会耗尽；谋虑长期不成，也会倦惰。对方想凭长处立刻控制我，我闭关抵御，使他不能如愿，欲退又不能，项羽已经疲惫了。</p><p>曹操、孙权、刘备都只知道用才能压倒对手，不知道用别人看作无能的做法取胜。世人说孙不及曹、刘不及孙。刘备智谋与勇力有限，因此比不上两人；不懂得凭自身所短反过来寻求取胜，便是他的糊涂。他的才能近于刘邦，却不懂得运用。刘邦运用自己才干有三法：先占优势地区，向天下展示形势；广纳韩信、彭越这等出奇兵的将领，弥补自己所不及；有果敢刚猛之气而不用，深深挫折项羽的狂势。三国之主都不能做到。只有刘备接近而未达到，心里还有自负自喜，想示迟钝又做不到，想快决也不能通达，两种想法相争，拿不定主意，行动不成，愿望不遂。舍天下进入巴蜀，占的并非适宜之地；让有治国才能的诸葛亮应对纷繁战事，用的并非适宜的将才；忍不下怨怒，冒着自己短处亲自领兵攻人，他的气量也不足称道。早先他奔走于二袁之间，困于吕布，狼狈到荆州，百败而志向不挫，不能说没有刘邦的风范。他到底不懂怎样用自己的才能。古代英雄里，唯有汉高帝难以企及。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>与四库本《栾城应诏集》卷二对照，《颍滨文钞》开头多“皆暗而独智，则智者胜”，四库录文起首用“天下皆怯而我独勇”，从底本。正文“信、越”指韩信、彭越。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E6%87%89%E8%A9%94%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B702">《栾城应诏集》卷2</a>：四库全书本</li><li><a href="https://zh.wikisource.org/wiki/%E6%BD%81%E6%BF%B1%E6%96%87%E9%88%94/06#%E3%80%90%E4%B8%89%E5%9C%8B%E8%AB%96%E3%80%91">【三國論】</a>：明茅坤所选《颍滨文钞》标点录文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

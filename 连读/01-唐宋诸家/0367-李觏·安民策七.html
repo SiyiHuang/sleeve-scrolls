@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>安民策第七 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">安民策第七</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">《直讲李先生文集》卷十八 · 十首之七</span></p>
+  <p class="book-intro">李觏比较求严、求宽、求创新与一味守法的弊端，主张考察案情与行为，依宽严相济的原则任用和考核地方官。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第七首 · 用吏须兼顾宽严</span></a></li><li><a href="#section-002"><span>第七首 · 续1</span></a></li><li><a href="#section-003"><span>第七首 · 续2</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第七首 · 用吏须兼顾宽严</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君者，亲也；民者，子也；吏者，其乳保也。亲不能自育其子，育之者乳保也；君不能自治其民，治之者官吏也。赤子之在襁褓，知有乳不知有母也；细民之在田野，知有吏，不知有君也。乳之不才，则饥之渴之，惊之痫之，亲虽慈，不能幸其子以生也。吏之不才，则穷之役之，杀之害之，君虽仁，不能幸其民以安也。然乳保之任，不离帷房之间，亲之卧起可以接也。官吏之职，必远畿疆之外，君之视听无由及也。是故置吏不可不慎也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">乳保：</span>乳母与保姆，负责养育婴幼儿的人。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">痫之：</span>使婴儿因惊吓而得病。痫在这里作使动用。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">畿疆：</span>都城周围辖区的界限，指京畿。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君主就像父母，百姓就像孩子，官吏就像乳母和保姆。父母不能亲自哺育孩子，由乳母、保姆养育；君主不能亲自治理百姓，由官吏治理。襁褓中的婴儿只知道乳母，并不知道母亲；田野间的普通百姓只知道官吏，并不知道君主。乳母不称职，让孩子挨饿受渴，吓得孩子生病；父母虽慈爱，孩子也未必能侥幸活下去。官吏不称职，把百姓逼穷、劳役百姓、杀害百姓；君主虽仁厚，百姓也未必能侥幸安生。乳保的工作还离不开内室，父母日夜都能接触察看；官吏却要到京畿之外很远的地方任职，君主看不到、听不见。因此安排官吏，不能不慎重。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第七首 · 续1</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃思今之所谓良吏者，多不得其衷焉，不师古道，不观人情，各是其所是，非其所非而已。其务近名者，则曰政必以猛；其务阴德者，则曰政必以宽。其务自异者，则曰前之政猛矣，我必以宽；前之政宽矣，我必以猛。其务自守者，则曰何必以猛，何必以宽，断诸法而已矣。是皆一方之论也。政必以猛乎，其如善人何？多其逮捕，峻其推鞠，苛察则谓之智，深文则谓之公。火之炎矣，无间玉石；霜之陨矣，孰分兰蕙？仁者之爱，果如是哉？政必以宽乎？其如恶人何？弛其囚系，轻其挞戮，以容奸为大度，以缓令为识体。鸱枭鸣树而弗忍言弋射，虎豹食人而弗忍虑机陷，义者之断果如是哉？政必改前乎，则前人之猛治者皆恶人也，我改以宽，孰谓可哉？前人之宽治者，皆善人也，我改以猛，孰谓可哉？政必以法乎，则法轻而情重者，何以威之哉？法重而情轻者，何以恩之哉？是故近名者，刻薄之人也；阴德者，柔邪之人也；自异者，诡激之人也；自守者，畏懦之人也，皆不足以知治体矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">近名：</span>求取或趋近声名。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">阴德：</span>不为人知的善行及其所积下的福分，此处指以宽纵求积德。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">推鞠：</span>追究、审讯案件。鞠通“鞫”。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">深文：</span>深挖法律文句，加重罪名。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">机陷：</span>捕捉野兽的机关和陷阱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我私下想，当今所谓好官，多半没抓住恰当的原则。他们不效法古道，不考察人情，各把自己以为对的说成对，把自己以为错的说成错。想求名的人说施政一定要严；想积阴德的人说一定要宽；想标新立异的人说前任严我就宽、前任宽我就严；想自保的人说何必严、何必宽，按法条裁断就好了。这都是一偏之见。施政一定要严，良善的人怎么办？动辄逮捕，审讯苛酷，把刻细查察叫作明智，把深挖法文定罪叫作公正。猛火燃烧，不分美玉顽石；寒霜降落，怎分兰草蕙草？仁者的爱护真会这样吗？施政一定要宽，为恶的人怎么办？放松拘禁，减轻杖责刑罚，把容纵奸恶说成大度，把迟缓施行命令说成懂得大体。鸱枭在树上叫，不忍谈射鸟；虎豹吃了人，不忍设机栝陷阱。讲义的人真会这样决断吗？处处要改前任做法，假若前任严治的都是恶人，我却放宽，谁能说合适？假若前任宽待的都是善人，我却严办，谁能说合适？处处要靠法条，法条定得轻而实际案情重，怎么使人敬畏？法条定得重而实际案情轻，怎么酌给恩宽？所以好博名声的，是刻薄的人；图积阴德的，是柔弱失正的人；好与众不同的，是故作奇激的人；图自保的，是畏懦的人。他们都不懂得治理的大体。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第七首 · 续2</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>仲尼曰：“宽以济猛，猛以济宽，政是以和。”盖言宽猛不可偏任也。失之于宽，则济以猛；失之于猛，则济以宽。宽猛并行，然后为治也。何谓宽猛并行哉？于善则宽，而于恶则猛也。皋陶曰：“宥过无大，刑故无小。”过虽大而宥，其宽也；故虽小而刑，其猛也。明主诚宜处宽猛之用，以命群吏，谨察其所为而废兴之，则治道一致，而百姓阜康矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">宽以济猛：</span>引《左传·昭公二十年》所载孔子评子产，济指补救、调剂。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">宥过无大：</span>见《尚书·大禹谟》。“过”指过失，“故”指故意，二者是宽和严的分别依据。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">阜康：</span>物产丰足，生活安康。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说，宽厚用来补救严猛，严猛用来补救宽厚，政事因而调和。这是说宽和猛都不能偏用。错误出在太宽，就用严猛补救；错误出在太严，就用宽厚补救。宽严都用起来，才能治好。什么叫宽严并用？对善者宽，对恶者严。皋陶说，过失之罪再大也可宽宥，故意之罪再小也要惩治。过失虽大仍宽宥，是宽；故意虽小仍惩办，是严。明君应当判明哪里宜宽、哪里宜严，命令众官照办，谨慎考察他们的实绩，据以罢免或擢用。这样治理便有共同原则，百姓也能富足安康。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册完整收录卷十八《安民策》第七首。底本采用《四部丛刊》影江南图书馆藏明刊本《直讲李先生文集》，取识典古籍录文，参照卷十八另一录本及《四库全书》本《旴江集》。统一常用简体与部分异体，标点、分段、今译与注释由本稿编订。</p><p>“推鞠”的“鞠”通“鞫”，沿用底本写法。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK196/chapter/SBCK196_135">《安民策》第七首底本</a>：识典古籍所录四部丛刊本单篇。</li><li><a href="https://zh.wikisource.org/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十八">《直讲李先生文集》卷十八</a>：四部丛刊影江南图书馆藏明刊本录文，检核全卷与十首次序。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第3册书影</a>：中国国家图书馆藏明刊本书影，卷十八至十九在此册。</li><li><a href="https://www.shidianguji.com/zh/book/SK2344/chapter/1kfojx1j2h7vf">《旴江集》卷十八</a>：《四库全书》本对校。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="贾谊"/>
+<title>论积贮疏 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论积贮疏</h1>
+  <p class="book-meta">西汉　贾谊</p>
+  <p class="book-intro">贾谊向汉文帝陈说粮食积储的紧迫性。他把生活所需、生产时节和国家用度放在同一条因果链上，再推演旱灾与边境危机同时发生时会怎样。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>积储已近临界</span></a></li><li><a href="#section-002"><span>兵灾与旱灾叠加</span></a></li><li><a href="#section-003"><span>把劳力和资源引回耕作</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">积储已近临界</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>筦子曰“仓廪实而知礼节”。民不足而可治者，自古及今，未之尝闻。古之人曰：“一夫不耕，或受之饥；一女不织，或受之寒。”生之有时，而用之亡度，则物力必屈。古之治天下，至孅至悉也，故其畜积足恃。今背本而趋末，食者甚众，是天下之大残也；淫侈之俗，日日以长，是天下之大贼也。残贼公行，莫之或止；大命将泛，莫之振救。生之者甚少而靡之者甚多，天下财产何得不蹷！汉之为汉几四十年矣，公私之积犹可哀痛。失时不雨，民且狼顾；岁恶不入，请卖爵、子。既闻耳矣，安有为天下阽危者若是而上不惊者！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">筦子：</span>即管子。引语见传本《管子·牧民》，文字有别。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">亡度：</span>没有限度。「亡」通「无」。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">至孅至悉：</span>极细密、极周到。「孅」通「纤」。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">背本而趋末：</span>放弃农业而从事贾谊视为末业的行业。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">大命将泛：</span>关乎民生与国家存续的根本局面将覆败。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">靡：</span>耗费。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">蹷：</span>同「蹶」，困顿败竭。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">狼顾：</span>像狼回头警戒，比喻惶恐而不能自安。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">卖爵、子：</span>卖掉爵位，或卖儿女求生。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">阽危：</span>濒临危险。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>管子说：「粮仓充实，百姓才懂得礼节。」百姓连生活所需都不够而国家仍能治理好的，从古到今没有听说过。古人说：「有一个男子不种田，就可能有人因此挨饿。有一个女子不织布，就可能有人因此受冻。」生产有一定时节，如果使用没有限度，物资必定耗尽。古人治理天下，计划得极细致、极周全，所以积蓄可以倚靠。如今舍弃农业、转投末业，只吃粮的人很多，这是天下的一大损害。奢侈的风气一天天增长，这是天下的一大祸害。这两种祸害公开横行，没有人制止。关系天下存亡的局面就要覆败，没人起来挽救。生产的人很少，耗费的人很多，天下的财物怎么会不枯竭！汉朝建立以来快四十年了，公家和私家的积蓄仍少得令人痛心。到了应当下雨的时候不下雨，百姓就已惶恐不安。年景不好，庄稼歉收，就请求准许卖爵位、卖儿女。这些事都已传进耳中，哪有治理天下、危势已到如此地步，君主还不惊醒的呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">兵灾与旱灾叠加</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>世之有饥穰，天之行也，禹、汤被之矣。即不幸有方二三千里之旱，国胡以相恤？卒然边境有急，数十百万之众，国胡以馈之？兵旱相乘，天下大屈，有勇力者聚徒而衡击，罢夫羸老易子而咬其骨。政治未毕通也，远方之能疑者并举而争起矣，乃骇而图之，岂将有及乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">饥穰：</span>歉收和丰收。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">被：</span>遭逢。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">方二三千里：</span>纵横二三千里，形容灾区广大。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">数十百万：</span>数十万乃至上百万。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">相乘：</span>交相侵迫。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">衡击：</span>横行攻击，「衡」通「横」。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">罢夫羸老：</span>疲弱的人和衰弱的老人。「罢」读 pí。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">易子：</span>互换子女食用，描写极端饥荒。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">远方之能疑者：</span>远地势力中能与朝廷相抗衡者。「疑」有比拟、抗衡之义。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>世间有歉年也有丰年，这是自然运行的常情，禹和商汤也遭过灾年。倘若不幸出现纵横二三千里的旱灾，国家拿什么救济灾民？突然边境有了急事，要供给数十万乃至上百万兵众，国家用什么送给他们粮饷？兵事与旱灾交相侵迫，天下陷入极度匮乏。强壮有勇力的人纠集同伙，四处袭击，疲弱的人和老人则互换孩子为食，连骨头都啃了。在朝廷政令还未通达各地时，边远地区有力量与朝廷相抗的势力会一同举兵争起。到那时才惊惧起来筹划，哪里还来得及呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">把劳力和资源引回耕作</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫积贮者，天下之大命也。苟粟多而财有馀，何为而不成？以攻则取，以守则固，以战则胜。怀敌附远，何招而不至？今殴民而归之农，皆著于本，使天下各食其力，末技游食之民转而缘南亩，则畜积足而人乐其所矣。可以为富安天下，而直为此廪廪也，窃为陛下惜之！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">怀敌附远：</span>使敌人归心，使远地之人归附。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">殴：</span>通「驱」，驱使。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">著：</span>读 zhuó，依附，安定在。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">末技游食：</span>从事贾谊视为末业的技艺，或没有固定生产活动而以游食为生。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">缘南亩：</span>走向田间，从事农耕。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">直：</span>仅仅、竟然。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">廪廪：</span>同「凛凛」，形容危惧不安。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>积储关系天下存亡。只要粮食充足、财物有余，办什么事不能成功？用来进攻就能夺取目标，用来防守就能守得稳固，用来作战就能取胜。使敌人归顺，让远方的人来依附，哪里会有发出招请而不来的？如今督促百姓回到农业上，安定在这个根本行业，让天下人都用自己的劳动养活自己，让经营末业和游食的人转向耕种，那么积蓄就会充足，人们也会安于自己的生活了。本来可以使天下富足安定，如今竟落到这样危惧的地步，我私心替陛下惋惜。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文以维基文库《论积贮疏》独立篇为工作底本，同库《汉书》卷二十四《食货志上》在「贾谊说上曰」下录载此疏。对照可见独立篇「蹷」「咬其骨」「馈」在该卷录文作「蹶」「沦其骨」「餽」。前后两句都在叙写兵旱并临时的绝境，今译按工作底本保留啃骨一义。保留「筦」「亡」「孅」「殴」等字以便对照，释义随文。</p><p>《管子·牧民》传本有「仓廪实则知礼节，衣食足则知荣辱」，本文引作「仓廪实而知礼节」。贾谊的「本」「末」是疏中对行业作用的政治判断。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E8%AB%96%E7%A9%8D%E8%B2%AF%E7%96%8F">《论积贮疏》独立篇录文</a>：工作底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7024%E4%B8%8A#上_食">《汉书》卷二十四《食货志上》</a>：文帝时贾谊劝储、晁错贵粟的原载材料</li><li><a href="https://zh.wikisource.org/wiki/管子注/牧民">《管子·牧民》</a>：核对篇首引语</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

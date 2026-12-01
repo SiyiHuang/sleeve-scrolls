@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="叶适"/>
+<title>财总论一 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">财总论一</h1>
+  <p class="book-meta">南宋　叶适<span class="book-subtitle">《财总论》组篇之 1／2</span></p>
+  <p class="book-intro">本篇属于指南所列《财总论》。从「从考古明白财用的本末」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>其一｜从考古明白财用的本末</span></a></li><li><a href="#section-002"><span>其一｜春秋与秦汉的取财</span></a></li><li><a href="#section-003"><span>其一｜魏晋以降与隋唐对照</span></a></li><li><a href="#section-004"><span>其一｜只顾督征的代价</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">其一｜从考古明白财用的本末</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>财用，今日大事也，必尽究其本末，而后可以措于政事。欲尽究今日之本末，必先考古者财用之本末。盖考古虽若无益，而不能知古，则不能知今故也。夫财之多少有无，非古人为国之所患，而今世乃以为其患最大而不可整救，此其说安从出哉？盖自舜、禹始有贡赋之法，以会计天下之诸侯，比于尧、喾以前为密矣，今禹贡之所载是也。然总秸米粟，不及于五百里之外，九州之贡入，较于今世，乃充庭之仪品，盖千百之一二耳。周公之为周治其财用，视舜、禹为已详。然王畿千里之外，法或不及，千里之内，犹不尽取。盖三代之所取者，正天下之疆理，而借民力以治公田，为其无以阜通流转，则作币铸金以权之。当是之时，不闻其以财少为患，而以财多为功也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">贡赋：</span>贡为按各地物产献纳，赋为依规定承担的财物、劳役等。叶适援引《尚书·禹贡》的制度叙述。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">总秸：</span>禾秸等连茎禾物。四库电子录文在「总秸」之后加顿号，可与《尚书·禹贡》「百里赋纳总，二百里纳铚，三百里纳秸」参读。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">疆理：</span>划定土地界线，经理田亩。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>财政是当今大事，必须完全弄清它的缘由与始末，才能推行相应的政事。要通晓当今财政的始末，得先考察古代财政的始末。考古似乎无益，可是不懂古事，也就无法懂得当今。国家财物是多是少、是有是无，本来不是古人治国首先担忧的事，今人却把这看成最大的忧患，还说无从整治挽救，这种说法从哪儿来的呢？自舜、禹开始有贡赋办法，用来汇计天下诸侯的贡纳，比尧、喾以前周密，《禹贡》记载的就是这些事。然而禾秸、米、粟一类贡纳，五百里之外便不要求进贡。与今天相比，九州贡入的财物不过是摆在朝廷的礼仪陈设，可能只有今天的千百分之一二。周公为周朝管理财政，比舜、禹时更详细，但王畿千里之外，制度有时照管不到，千里之内也并不全取。夏、商、周征收财赋，主要是划正天下田地的界线，借用民力耕种公田。遇到物资不能充分通行流转，就造币铸钱来调剂。那时没有听说把财少当作忧患，或者把财多当作功劳的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">其一｜春秋与秦汉的取财</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，此其事远矣。盐策末利，起自春秋。鲁之中世，田始有税，然诸侯各以其国自足，而无煎熬逼迫之忧。盖汉兴文、景之盛，而天下之财不以入关中，人主不租税天下，而诸侯若吴人者，亦不租税其国。光武、明、章，未闻其以财少自困，而中年常更盗贼夷狄之难，内外征讨，亦不大屈。惟秦始皇豪暴，有“头会箕敛”之讥。汉武帝奢侈，有均搉征筭之政，而西园聚钱，大鬻天下之官爵以致之。盖两汉虽不足以言三代，而其以财为病，非若今世也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">盐策、末利：</span>盐策是经营盐业的办法，末利指取自商贾等的利。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">头会箕敛：</span>按人头会计，用簸箕般搜括，形容繁急聚敛。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">均搉征筭：</span>涉及调均物资、官营专卖和征税诸事。搉通榷。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">西园聚钱：</span>此事见于东汉汉灵帝在西园卖官的记载。此句转举另一汉代事例，今译按史实安排语气。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>不过这些事久远了。以盐政经营增取利息，起于春秋。鲁国到了中期，田地开始纳税，但各诸侯依本国所入即可自足，还没有备受煎熬和逼迫的忧虑。到了西汉文帝、景帝的盛世，天下之财没有全运进关中，天子不向天下普遍征敛，像吴王那样的诸侯，也不向自己国内的百姓征敛。东汉光武帝、明帝、章帝，也没有听说因缺钱受困。中间常经历盗贼及边患，内外出征讨伐，财政也没有大受窘困。唯独秦始皇豪奢暴虐，受到按人头聚敛、搜尽财物的讥刺。汉武帝奢侈，用官府经营和征税等办法谋利。至于在西园聚钱，是把天下的官爵大加贩卖而得的。总的说，两汉虽不能比夏、商、周，但也没有像今天这样为财政所困。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">其一｜魏晋以降与隋唐对照</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，此其事远矣。分为三国，裂为南北，无岁不战，无时少安。且其运祚迫蹙，祸变繁兴，至于调度供亿，犹曰有序，而亦岂若今日之贫窘漏底哉？此皆具载册书，可即而见者。虽然，此其事远矣。隋最富而亡，唐最贫而兴。唐之取民，以租、以庸、以调，过此无取也。而唐之武功最多，辟地最广，用兵最久，师行最胜。此其事差近而可言矣。致唐之治，有唐之胜，其不待财多而能之也决矣。然则其所以有若唐者，非以财少为患也。故财之多少有无，非古人为国之所患，所患者，谋虑取舍，定计数，必治功之间耳。非如今世以一财之不足而百虑尽废，奉头竭蹙以较锱铢，譬若惰夫浅人，劫劫徒知事其口腹而已者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">调度供亿：</span>筹划分配财用，供给各种需求。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">租、庸、调：</span>唐代法定赋役体系。租多纳谷，庸以布帛代役，调多随土产纳布帛。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">锱铢：</span>古代两个很小的重量单位，这里形容微小的财利。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>虽然如此，这些事也久远了。天下分为三国，又分裂为南北政权，年年打仗，少有片刻安宁。当时各政权国运艰促，祸变接连发生，但说到财力调度、物资供应，仍算有条理，哪像今天这么贫窘，仿佛钱库漏了底呢？书中都有记载，可就近查阅。可是这些事仍然久远。隋朝最富却亡了，唐朝最贫却兴起来。唐朝向百姓征收租、庸、调，超过这三项便不再征收。唐朝建立的武功最多，开拓的土地最广，用兵时间很长，军队所到屡能取胜。这些事相对近一些，可考可论。成就唐朝的治绩和胜利，可以断定无须依靠聚敛大量财物。朝廷财政少，也没有妨碍唐朝取得这番成就。因此财物多寡有无，并非古人治国所忧。他们所忧的是谋划时怎样取舍，定下怎样的筹画，以及怎样确保取得治国成效。如今只要财政一项不足，一切考虑都搁置不顾，焦头缩颈，计较丁点小利，如同怠惰而见识浅薄的人，惶惶然只知道安排自己的一口吃喝。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">其一｜只顾督征的代价</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>而财少为患之最大，而不可整救，其说犹出于唐之中世，盛于本朝之承平，而极甚乃至于今日。其为国之名物采章，精神威望，一切消耗。内之所以取悦其民，外之所以示武于敌者，一切无有。习为宽缓迂远之常说以文其无用，而尽力于苟且督迫，鞭挞疲民、舞役小吏而谓之有能。陛下回顾而加圣虑，必有大不可安者。故臣以为不究今日财之本末，循而至于本朝，以去其错缪而不合于常经者，则无以知财之多少有无不足为国家之患。此而不知，则天下之大计皆不可得而预论，而况望其有所设行以必成效哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">名物采章：</span>礼制中的名目、仪物、文采和典章。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">常经：</span>经常应当遵循的治理原则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>把财少看作最大的忧患、并说无法整治挽救的论调，起于唐朝中期，盛行于本朝太平时，到今天已达极点。立国所需的礼制典章和精神威望一概消耗尽了。对内用来取信于民的，对外用来向敌国显示武备的，全都没有。对于治理，人们习用舒缓迂远的一套老话粉饰无所作为，却把全力用在苟且催逼、鞭打疲惫百姓、驱使小吏上，还自认为有能力。陛下回头察看，细加考虑，必能觉察其中十分令人不安的事。所以臣认为，应该深究当今财政的始末，循着线索上溯到本朝历来的做法，除去其中错误又不合常制的部分。做到这一点，才能明白财物多寡有无还不足以构成国家的忧患。这层道理若不明白，整个天下的治理大计都无从预先谈论，还怎么能期望有什么设施可以保证成效呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《财总论一》。</p><p>组篇导读　叶适把宋代财政问题放在历代制度的变迁中考察。第一篇讨论为何不能单凭财赋多寡判断国力，第二篇追溯北宋、南宋增敛的过程，并列出四类应当改革的征收制度。</p><p>组篇校读　以四部丛刊《水心先生文集》卷四为底本，以四库本《水心集》同篇互校，收《财总论》二篇全。各段题为编者据文义所拟。</p><p>据四库改首篇「天下之人计」为「天下之大计」，二篇「自檀」为「自擅」，「知足以广乐」为「和足以广乐」，「乎方腊」为「平方腊」，「卿户」为「乡户」，「赵鼎、张俊」为「赵鼎、张浚」，「取民之明正」为「取民之名正」。底本作「不可训诲」，四库作「不可任使」，此依底本。首篇「西园聚钱」为东汉卖官事，今译按另一例读。二篇所列和买、折帛的次序与结尾提出的改革次序不全相同，保留原样。其税额和朝代对比出自叶适奏议，反映他的论证。</p><p>注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK228/chapter/SBCK228_64">四部丛刊《水心先生文集》卷四《财总论一》</a>：第一篇底本</li><li><a href="https://www.shidianguji.com/book/SBCK228/chapter/SBCK228_65">四部丛刊《水心先生文集》卷四《财总论二》</a>：第二篇底本</li><li><a href="https://www.shidianguji.com/book/SK2566/chapter/1k0a8b1it31o3">四库本《水心集》卷四《财总论一》</a>：首篇对校</li><li><a href="https://www.shidianguji.com/book/SK2566/chapter/1m1hms4voksab">四库本《水心集》卷四《财总论二》</a>：次篇对校</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

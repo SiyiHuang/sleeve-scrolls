@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="班固"/>
+<title>汉书·王莽传中 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAfIAA8AAAAADUQAAAd2AAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYlZGyAcgTgGYA4IAEQBNgIkAwwEBgWIRgcgFyQYDBs8DFGUcFIPxRcJtmnZjnwR2nFXHSijLpc2FJzePpAkQYRHvARP/X6/s3vfV00fEUlikkQ9FIbpFgolkAjdEtOZTub+n5v+xMeq/IhaRWS8wEGIHDw4KsPiqw5bX+e1qLKln3UYw/Fs6qcGFLL566diZlOzzNSP9LKf/6+D/vf7tXrfPDQxG7chFtlQSZXQSJ/71s5eTCS6da8Mpe10XLtp3JA7DX/2OktSrq1jEoLPC6m49uf80gdCAC/bRHY8PX0HFxBfe9SH0NzS6QCa24TJEE+k0B6RE+8TzqCJEwDFIRsvQX50ZfwFiTLFE4vdR2GmK5GdwE7avrMmdWfyf03YPF0dsXaTj9JcONX0djNAuE7kKCKSjlK5ek6Ysb63bwiJbzSx/VFaBHVBY7JYS9CUE7TkBW0FgVdEM7HCa9NQsvSxkpaZqPKyXKytKQJL7IUbI+Ch2HAoVmwAz0eBS8QdXrt733D+KT/3S1wjti5ffnyWjyJmvgIsvf3x0W6uC+boKS2z0gk5E38O0uxtfpLD+URN3SATkl1eEWBpzRasY3dMc/z1zUh8a2wC8zQOilT99r3P2C4H86XA1RldKY7oytjq/PdKRAQyejRciqC8y6XLw8sPn4o0WgglYTDxMi07g64E57qH01KTS/Ewl5Ll4lwCKZ8whT6uItQJ9eX1ICW9QDpRuQ65XI8l/etbF/Su2L3k6CIJAxmXMZKas3f2vpn7Gbwq8yQeDx9SqA2PiCwPbkhQ/PATpJnf/iOh0QUJQrf/Tg8cTcDfBv0pHA/nCGbRqBxIgTJmUKntWZ1FPcv9eFDcpYR7dVm4TH/d2nPdvkoJgnRYaYOwmexNOua7OvPUTr5+f/LNnJMM7v9O7J+8okDvLMF9skoKTp41eXmKGjewpH9j68Je1c1HNlxac4OBzKsYTC3YP+/A3AMhC/kGVC5CNtWRAQva58lLypxt12etwqSGlyNMWRMWx8GZJVScXw5LqbTW7Pbi7hX+nTDR3rAVlkkO0h92dF1zq3i4WGN2xwmyIOjzGlDZBCM3qQ5cQL4CNSrtWlSFXGggoIKdqGLE0gHKaSgIIdhJowZ0UqBxlZTe8uK/QmERbCVYihn/km9J4G3qbWksjQVQSv1TkzlasI/ePASFa6AYu41vKW4qbixFAzOWmd0yr2R6JzMcaOlSciz9esjWguOn+JKdAZdS9jNw2I5MwktKqNONEUjjaK0lfZvq5ncyMBw0lkIRmKtNh3jZjLvCDHC8JfOGMBo0V4HJlt+7I87yVgXoVIgG9YzMHguJP5jjMzqztKy1S2tBx4qyOa0Ll65dAQEwZmBh74Zxy1HJixcs6eGiS055lKAjNpoxVDxa0BU9K0YPdYz9S6p3OGOMaExyzBgNPRMbZ6/AyJK6cdM27j1z++3TGy6QRQ+3Y1dpr54/Z9luNY7uHDe+W6t7EocpBDdxWj2TSiZzWEEfU4EKjoITilDOvbjhmPvrZa7CH9TkYBMtC7dhuQ5e8lICCrt/h27iC3FYCP7XWNZc0tbQNp5DA1xBHBxf0pwVu3LB1jmwUTJp4aR1U5dhew7P0V3jJvRYsxxZNGvNTOCXZgTnJLU0lRXV1zVNmN06t2x6J2fA5k+Z0zK7cpoty+EmAhVvDNm3vYO/wwqaa2XObJ86f5X2qvlzlu1S4/TYwsm5ixxxTuX0NubcjqnzOAWJBPCTYQXLhXQnNw6AJQIALT/0caHVRV3URV3UxdlFp6OYoc4jZGb4+AxZmd3ZQYIA5RLB0l8x+0fCEKZYL5QjgBtOh/PwjsWjpnttI8TtZtK25qMZOEAfNAVgmAKSRbISCGjAxSjCy5no/8fb0H7z2z5TYycA516C2DVH/slVcnEiYI4BQAEDJLEh1GanFogZiELT/Hqp32f1+5xZd+TygRcZZmTorCrukYvfx9kjPP4wM78AfnZMc+S+i/ZJFtJiuuZywLD/51aOhYQRYH30CGJDTJEhkDhNKFekj1O2QY4PmAFKnFDIRZwS5nqmMWc6RZyLdU9xbnL5jwvpo7BHCdNoVvAHyZImQ54EI1scBOkQqbooJEwPH0dpqqT0fVUSAloEgTECEKH+54Yo6s4D5wQ9YTg+mAHZQTBnKJlpiBRRVygdCiwsFpJJpfvX6FFxgo27pDNICiuhDPUdIQYoCklUPKA+KBCK0yhmzc5FG80ubrvQo8SUrRYVx7lUktxHZXcnhqGAoIJxT0qEmKxEpVdwvfXvv+sAckzLGOU/+8CH4mNvCcqYqaXDeCIKG6d3dJl4SKezkGlHLx3nkF14SdZUZhXHtex/YcexSxfk2HHmTMdR2a5NBxz3W5B1xxZtsM2Kq09bJgu3omzfLsgtVFDKNhJdK3ugrYMYLKplU4zKhpSeJNd44ym6dbciEnXPiJEJARUJFzwOhR2RFYS8R7SmRlnGfuGYjKeLR4FBwPWZvA9Zyp0DMeNtGepRzCDpZrA01tIk9+1cyfNPjKM3SqHhkgyIoeA1hQzx9q87YGOUok2WvhIVWf7+F1+hUh8mZE4CpAwo7fri) format("woff2");unicode-range:U+3A5C,U+4337,U+4723;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">汉书·王莽传中</h1>
+  <p class="book-meta">东汉　班固</p>
+  <p class="book-intro">《汉书》卷九十九中《王莽传》第六十九中全卷。起于新朝建立，止于天凤三年西域断绝往来。传中保存了王莽的册命、诏书和臣下奏议，可以与王田、货币、井田禁令、边地用兵实况对读。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>去汉国号，册封孺子婴</span></a></li><li><a href="#section-002"><span>按金匮封拜与幽禁定安公</span></a></li><li><a href="#section-003"><span>按天象定职，改立官制</span></a></li><li><a href="#section-004"><span>五等封爵与先代之后</span></a></li><li><a href="#section-005"><span>王氏谱系与祀典</span></a></li><li><a href="#section-006"><span>五德更替说与铸造新钱</span></a></li><li><a href="#section-007"><span>王田、私属与五铢钱</span></a></li><li><a href="#section-008"><span>符命四十二篇与禅代叙事</span></a></li><li><a href="#section-009"><span>更易外邦印号与冬雷</span></a></li><li><a href="#section-010"><span>司命与四关将军</span></a></li><li><a href="#section-011"><span>始建国二年，推行六筦</span></a></li><li><a href="#section-012"><span>刘氏再受追削</span></a></li><li><a href="#section-013"><span>征发北边与货币禁令</span></a></li><li><a href="#section-014"><span>符命反噬，甄丰父子被诛</span></a></li><li><a href="#section-015"><span>王莽的外貌与屏障</span></a></li><li><a href="#section-016"><span>沿用汉律、北边征发与封立单于</span></a></li><li><a href="#section-017"><span>王舜去世、设置太子师友与黄河决口</span></a></li><li><a href="#section-018"><span>大赦、诛登与京城搜检</span></a></li><li><a href="#section-019"><span>明堂封爵与放宽王田禁令</span></a></li><li><a href="#section-020"><span>句町、高句骊与州郡争端</span></a></li><li><a href="#section-021"><span>筹备巡狩、太后去世与迁都之议</span></a></li><li><a href="#section-022"><span>乌孙使臣排序、西域叛离与改元</span></a></li><li><a href="#section-023"><span>天凤改元，推迟巡狩和迁都</span></a></li><li><a href="#section-024"><span>抑夺公卿权力，朝廷记录灾异</span></a></li><li><a href="#section-025"><span>分郡易名，地名更改难以记认</span></a></li><li><a href="#section-026"><span>改干支起序及冠婚择日</span></a></li><li><a href="#section-027"><span>匈奴通和破裂，边民逃亡</span></a></li><li><a href="#section-028"><span>益州举兵，京师出现黄龙传言</span></a></li><li><a href="#section-029"><span>遣王咸归还单于之子遗体</span></a></li><li><a href="#section-030"><span>制度越改越繁，民务积压</span></a></li><li><a href="#section-031"><span>水灾、地震和王邑请退休</span></a></li><li><a href="#section-032"><span>以灾害等级计禄，俸给终未发放</span></a></li><li><a href="#section-033"><span>泾水改道，朝廷把异象解成吉兆</span></a></li><li><a href="#section-034"><span>句町用兵损耗益州，冯英请罢兵</span></a></li><li><a href="#section-035"><span>剖验俘虏，出兵西域受挫</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">去汉国号，册封孺子婴</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>始建国元年正月朔，莽帅公侯卿士奉皇太后玺韨，上太皇太后，顺符命，去汉号焉。</p><p>初，莽妻宜春侯王氏女，立为皇后。本生四男：宇、获、安、临。二子前诛死，安颇荒忽，乃以临为皇太子，安为新嘉辟。封宇子六人：千为功隆公，寿为功明公，吉为功成公，宗为功崇公，世为功昭公，利为功著公。大赦天下。</p><p>莽乃策命孺子曰：“咨尔婴，昔皇天右乃太祖，历世十二，享国二百一十载，历数在于予躬。诗不云乎？‘侯服于周，天命靡常。’封尔为定安公，永为新室宾。於戏！敬天之休，往践乃位，毋废予命。”又曰：“其以平原、安德、漯阴、鬲、重丘，凡户万，地方百里，为定安公国。立汉祖宗之庙于其国，与周后并，行其正朔、服色。世世以事其祖宗，永以命德茂功，享历代之祀焉。以孝平皇后为定安太后。”读策毕，莽亲执孺子手，流涕歔欷，曰：“昔周公摄位，终得复子明辟，今予独迫皇天威命，不得如意！”哀叹良久。中傅将孺子下殿，北面而称臣。百僚陪位，莫不感动。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">始建国元年：</span>王莽建立新朝之初所用年号，元年为公元9年。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">玺韨：</span>玺是帝后用印，韨是系印的丝带。“韨”读 fú。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">新嘉辟：</span>王莽自创名号。“辟”在这里指君长。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">侯服于周，天命靡常：</span>引《诗经·大雅·文王》，诗中意谓殷商后裔也服从周，天命不永远属于同一家。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">正朔、服色：</span>岁首制度及与王朝礼制相配的服用颜色。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">明辟：</span>明君，册命以周公归政成王作比。册命中的“迫皇天威命”是史书所录王莽自述。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>始建国元年正月初一，王莽率公、侯、卿士把原先皇太后的玺印和系印的丝带奉还太皇太后，奉行符命，废去汉的国号。</p><p>起初，王莽的妻子是宜春侯王氏的女儿，这时被立为皇后。王后生有四个儿子，王宇、王获、王安、王临。前两个儿子此前已因治罪而死，王安精神颇为恍惚，便立王临为皇太子，王安为新嘉辟。王宇的六个儿子也都受封，王千为功隆公，王寿为功明公，王吉为功成公，王宗为功崇公，王世为功昭公，王利为功著公。接着大赦天下。</p><p>王莽于是册封孺子婴，说：“唉，刘婴！从前上天保佑你的始祖，汉朝历经十二世，共掌天下二百一十年。现在天命的运数落在我身上。《诗》不是说过吗？‘殷的后代臣服周朝，天命并不是固定不变的。’现在封你为定安公，永远做新朝的宾客。啊！要敬受上天赐下的美命，前去就任你的爵位，不要违背我的命令。”又说：“将平原、安德、漯阴、鬲、重丘五县，总计一万户、方圆百里的土地，划为定安公的封国。在其国内设汉家历代先帝的宗庙，照周朝后裔的封国一样，用汉朝自有的历法和礼服色制，世代奉事先祖，使有德有功的汉家先帝永远享受历代祭祀。孝平皇后改称定安太后。”诵读册命完毕，王莽亲自拉着孺子婴的手，流泪抽泣，说：“从前周公摄政，最后能够把政权还给明君。如今我独独被上天威严的命令所迫，不能如周公那样如愿！”他哀叹了很久。中傅带孺子走下殿堂，面朝北称臣。在场列位的官员，没有不为之动容的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">按金匮封拜与幽禁定安公</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又按金匮，辅臣皆封拜。以太傅、左辅、骠骑将军安阳侯王舜为太师，封安新公；大司徒就德侯平晏为太傅，就新公；少阿、羲和、京兆尹红休侯刘歆为国师，嘉新公；广汉梓潼哀章为国将，美新公：是为四辅，位上公。太保、后承承阳侯甄邯为大司马，承新公；丕进侯王寻为大司徒，章新公；步兵将军成都侯王邑为大司空，隆新公：是为三公。大阿、右拂、大司空、卫将军广阳侯甄丰为更始将军，广新公；京兆王兴为卫将军，奉新公；轻车将军成武侯孙建为立国将军，成新公；京兆王盛为前将军，崇新公：是为四将。凡十一公。王兴者，故城门令史。王盛者，卖饼。莽按符命求得此姓名十馀人，两人容貌应卜相，径从布衣登用，以视神焉。馀皆拜为郎。是日，封拜卿大夫、侍中、尚书官凡数百人。诸刘为郡守，皆徙为谏大夫。</p><p>改明光宫为定安馆，定安太后居之。以故大鸿胪府为定安公第，皆置门卫使者监领。敕阿乳母不得与语，常在四壁中，至于长大，不能名六畜。后莽以女孙宇子妻之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">金匮：</span>金属匣。上卷记哀章伪作封官的符命，托称传自高帝之灵，纳入金匮送到高庙。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">四辅：</span>太师、太傅、国师、国将的合称。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">布衣：</span>指没有官爵的平民。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">六畜：</span>一般指马、牛、羊、猪、犬、鸡。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽又依照金匮里列出的名字，一一给辅佐自己的大臣封爵授官。太傅、左辅、骠骑将军、安阳侯王舜做太师，封安新公；大司徒、就德侯平晏做太傅，封就新公；少阿、羲和、京兆尹、红休侯刘歆做国师，封嘉新公；广汉郡梓潼县人哀章做国将，封美新公。这四人是四辅，地位为上公。太保、后承、承阳侯甄邯做大司马，封承新公；丕进侯王寻做大司徒，封章新公；步兵将军、成都侯王邑做大司空，封隆新公。这三人是三公。大阿、右拂、大司空、卫将军、广阳侯甄丰做更始将军，封广新公；京兆人王兴做卫将军，封奉新公；轻车将军、成武侯孙建做立国将军，封成新公；京兆人王盛做前将军，封崇新公。这四人是四将，合计十一公。王兴原来是城门令史，王盛靠卖饼为生。王莽照符命去找这两个名字，共找到十多人，其中这两人的外貌符合卜相的说法，便把他们从平民中直接擢用，以显示符命灵验。其余的人都任命为郎。那一天封拜卿大夫、侍中、尚书等官，加起来有几百人。刘姓宗室中任郡守的，全都调任谏大夫。</p><p>他把明光宫改名定安馆，让定安太后居住，又把原来大鸿胪的官署用作定安公的住宅，两处都派置门卫和使者监视管束。他命保姆、乳母不许与孺子说话。孺子长年关在四堵墙里，到长大竟连六畜的名称也说不全。后来王莽把孙女，也就是王宇的女儿，嫁给他作妻子。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">按天象定职，改立官制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>莽策群司曰：“岁星司肃，东岳太师典致时雨，青炜登平，考景以晷。荧惑司悊，南岳太傅典致时奥，赤炜颂平，考声以律。太白司艾，西岳国师典致时阳，白炜象平，考量以铨。辰星司谋，北岳国将典致时寒，玄炜和平，考星以漏。月刑元股左，司马典致武应，考方法矩，主司天文，钦若昊天，敬授民时，力来农事，以丰年谷。日德元肱右，司徒典致文瑞，考圜合规，主司人道，五教是辅，帅民承上，宣美风俗，五品乃训。斗平元心中，司空典致物图，考度以绳，主司地里，平治水土，掌名山川，众殖鸟兽，蕃茂草木。”各策命以其职，如典诰之文。</p><p>置大司马司允，大司徒司直，大司空司若，位皆孤卿。更名大司农曰羲和，后更为纳言，大理曰作士，太常曰秩宗，大鸿胪曰典乐，少府曰共工，水衡都尉曰予虞，与三公司卿凡九卿，分属三公。每一卿置大夫三人，一大夫置元士三人，凡二十七大夫，八十一元士，分主中都官诸职。更名光禄勋曰司中，太仆曰太御，卫尉曰太卫，执金吾曰奋武，中尉曰军正，又置大赘官，主乘舆服御物，后又典兵秩，位皆上卿，号曰六监。改郡太守曰大尹，都尉曰太尉，县令长曰宰，御史曰执法，公车司马曰王路四门，长乐宫曰常乐室，未央宫曰寿成室，前殿曰王路堂，长安曰常安。更名秩百石曰庶士，三百石曰下士，四百石曰中士，五百石曰命士，六百石曰元士，千石曰下大夫，比二千石曰中大夫，二千石曰上大夫，中二千石曰卿。车服黻冕，各有差品。又置司恭、司徒、司明、司聪、司中大夫及诵诗工、彻膳宰，以司过。策曰：“予闻上圣欲昭厥德，罔不慎修厥身，用绥于远，是用建尔司于五事。毋隐尤，毋将虚，好恶不愆，立于厥中。於戏，勗哉！”令王路设进善之旌，非谤之木，欲谏之鼓。谏大夫四人常坐王路门受言事者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">岁星：</span>木星。下面的荧惑、太白、辰星分别指火星、金星、水星。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">景：</span>“影”的古字，在“考景”指用晷表观测的日影。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">悊：</span>读 zhé，同“哲”，指明智。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">时奥：</span>“奥”通“燠”，炎热。时雨、时奥、时阳、时寒用天候对应各辅臣之职。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">比二千石：</span>汉代官俸等级之一，在千石与二千石之间。“中二千石”高于二千石。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">非谤之木：</span>供人提出批评的木牌。“非”指非议，“谤”在这里指公开批评。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽向各主管官员发布策命：“岁星主持恭肃，配东方山岳的太师负责使雨泽应时而至。青色的光气升起而均平，用日晷测定日影。荧惑主持明智，配南方山岳的太傅负责使暑热应时而至。赤色的光气调和而均平，用音律考校声音。太白主持治理，配西方山岳的国师负责使晴日应时而至。白色的光气呈象而均平，用权衡考校容量。辰星主持谋虑，配北方山岳的国将负责使寒冷应时而至。黑色的光气和谐而均平，用漏刻测定星辰行度。月对应刑罚，最高的辅臣位在左，司马负责使武事出现相应的吉兆，用矩尺检验方正，主管天文，恭敬地顺应上天，把历候慎重地颁给百姓，勉励他们料理农事，以使年谷丰收。太阳对应德教，最高的辅臣位在右，司徒负责使文教呈现祥瑞，用规检验圆形，主管人伦，用五教辅助教化，带领百姓循从在上的人，宣扬美好风俗，使各类伦理都走上正轨。北斗对应平治，最高的中心辅臣居中，司空负责使物象显出图瑞，用墨绳考校尺度，主管地理，平治水土，辨明山川的名称，使鸟兽大量繁殖、草木茂盛。”王莽分别颁下符合各人职责的册命，采用的是《尚书》典、诰的文体。</p><p>他在大司马府设司允，大司徒府设司直，大司空府设司若，其地位都是孤卿。将大司农改名羲和，后来又改为纳言；大理叫作士，太常叫秩宗，大鸿胪叫典乐，少府叫共工，水衡都尉叫予虞。这六卿同三公府的司卿共为九卿，分别归属三公。每一卿设三名大夫，每一大夫下设三名元士，共二十七大夫、八十一元士，分别掌管京师各官署的职事。光禄勋改名司中，太仆为太御，卫尉为太卫，执金吾为奋武，中尉为军正，又新设大赘官，掌皇帝乘舆衣服等御用物品，后来兼管军职俸秩。这六个官地位都是上卿，称为六监。郡太守改称大尹，都尉改称太尉，县令、县长改称宰，御史改称执法，公车司马改称王路四门，长乐宫改称常乐室，未央宫改称寿成室，未央前殿改称王路堂，长安改称常安。俸秩百石的改称庶士，三百石为下士，四百石为中士，五百石为命士，六百石为元士，千石为下大夫，比二千石为中大夫，二千石为上大夫，中二千石为卿。车马服饰和祭服冠冕，各按等级区别。又设司恭、司徒、司明、司聪、司中大夫，以及诵诗工、彻膳宰，让他们纠察君主的过失。王莽在策书里说：“我听说上古的圣王要彰显自己的德行，无不谨慎修养自身，因而使远方安定。所以我把你们设置在五种职事上。不要隐瞒过失，也不要拿假话来迎合。对善恶的好恶不要有偏差，要合乎中正。啊，努力吧！”他命人在王路设置荐善的旗帜、容许批评指责的木牌、供人进谏敲击的鼓。四名谏大夫常坐在王路门，接待前来陈说政事的人。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">五等封爵与先代之后</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>封王氏齐缞之属为侯，大功为伯，小功为子，缌麻为男，其女皆为任。男以“睦”、女以“隆”为号焉，皆授印韨。令诸侯立太夫人、夫人、世子，亦受印韨。</p><p>又曰：“天无二日，土无二王，百王不易之道也。汉氏诸侯或称王，至于四夷亦如之，违于古典，缪于一统。其定诸侯王之号皆称公，及四夷僭号称王者皆更为侯。”</p><p>又曰：“帝王之道，相因而通；盛德之祚，百世享祀。予惟黄帝、帝少昊、帝颛顼、帝喾、帝尧、帝舜、帝夏禹、皋陶、伊尹咸有圣德，假于皇天，功烈巍巍，光施于远。予甚嘉之，营求其后，将祚厥祀。”惟王氏，虞帝之后也，出自帝喾；刘氏，尧之后也，出自颛顼。于是封姚恂为初睦侯，奉黄帝后；梁护为修远伯，奉少昊后；皇孙功隆公千，奉帝喾后；刘歆为祁烈伯，奉颛顼后；国师刘歆子叠为伊休侯，奉尧后；妫昌为始睦侯，奉虞帝后；山遵为褒谋子，奉皋陶后；伊玄为褒衡子，奉伊尹后。汉后定安公刘婴，位为宾。周后卫公姬党，更封为章平公，亦为宾。殷后宋公孔弘，运转次移，更封为章昭侯，位为恪。夏后辽西姒丰，封为章功侯，亦为恪。四代古宗，宗祀于明堂，以配皇始祖考虞帝。周公后褒鲁子姬就，宣尼公后褒成子孔钧，已前定焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">齐缞：</span>即“齐衰”，读 zī cuī。与大功、小功、缌麻皆为按亲疏所服丧服。此处以服制亲疏确定封爵。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">任：</span>新朝赐给王氏女子的封号。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">假于皇天：</span>“假”读 gé，通“格”，到达。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">宾：</span>前代后裔在新朝的礼遇名分。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">恪：</span>敬礼此等先代后裔。本文夏、商之后称“恪”，周、汉之后称“宾”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王氏宗亲按服丧等级受封。服齐缞的为侯，服大功的为伯，服小功的为子，服缌麻的为男，宗亲中的女子都封为任。男子的封号用“睦”，女子的封号用“隆”，都授给印和系印的丝带。又命诸侯确立自己的太夫人、夫人和世子，他们也领受印韨。</p><p>王莽又说：“天上不能有两个太阳，大地不能有两个王。这是历代帝王不变的道理。汉家诸侯有称王的，四方的外族也有称王的，违反了古代典制，也与天下一统相悖。所有诸侯王的称号都改作公，四方外族僭越称王的都改作侯。”</p><p>他又说：“帝王的治理原则沿承而相通。德行盛大的人得到福祚，可以百代享受祭祀。我想到黄帝、帝少昊、帝颛顼、帝喾、帝尧、帝舜、夏禹、皋陶、伊尹，都有圣德，上达于天。他们功业崇高，光辉远播。我十分赞赏他们，要寻访他们的后人，使他们永远得到祭祀。”他认定王氏是帝舜的后代，起源于帝喾；刘氏是帝尧的后代，起源于颛顼。于是封姚恂为初睦侯，奉祀黄帝；梁护为修远伯，奉祀少昊；皇孙功隆公王千奉祀帝喾；刘歆以祁烈伯的身份奉祀颛顼；国师刘歆的儿子刘叠为伊休侯，奉祀帝尧；妫昌为始睦侯，奉祀帝舜；山遵为褒谋子，奉祀皋陶；伊玄为褒衡子，奉祀伊尹。汉朝后裔定安公刘婴列为宾客；周朝后裔卫公姬党改封章平公，也列为宾客；殷商后裔宋公孔弘因历运的次序改变，改封章昭侯，列为本朝礼敬的对象；夏朝后裔、辽西人姒丰封章功侯，也同样享受这种礼敬。四代的祖先都在明堂受祭，用以配祭王莽所尊的始祖虞帝。至于周公的后人褒鲁子姬就，宣尼公孔子的后人褒成子孔钧，早先就已经封定。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">王氏谱系与祀典</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>莽又曰：“予前在摄时，建郊宫，定祧庙，立社稷，神祇报况，或光自上复于下，流为乌，或黄气熏烝，昭燿章明，以著黄、虞之烈焉。自黄帝至于济南伯王，而祖世氏姓有五矣。黄帝二十五子，分赐厥姓十有二氏。虞帝之先，受姓曰姚，其在陶唐曰妫，在周曰陈，在齐曰田，在济南曰王。予伏念皇初祖考黄帝，皇始祖考虞帝，以宗祀于明堂，宜序于祖宗之亲庙。其立祖庙五，亲庙四，后夫人皆配食。郊祀黄帝以配天，黄后以配地。以新都侯东第为大禖，岁时以祀。家之所尚，种祀天下。姚、妫、陈、田、王氏凡五姓者，皆黄、虞苗裔，予之同族也。书不云乎？‘惇序九族。’其令天下上此五姓名籍于秩宗，皆以为宗室。世世复，无有所与。其元城王氏，勿令相嫁娶，以别族理亲焉。”封陈崇为统睦侯，奉胡王后；田丰为世睦侯，奉敬王后。</p><p>天下牧守皆以前有翟义、赵明等领州郡，怀忠孝，封牧为男，守为附城。又封旧恩戴崇、金涉、箕闳、杨并等子皆为男。</p><p>遣骑都尉嚣等分治黄帝园位于上都桥畤，虞帝于零陵九疑，胡王于淮阳陈，敬王于齐临淄，愍王于城阳莒，伯王于济南东平陵，孺王于魏郡元城，使者四时致祠。其庙当作者，以天下初定，且祫祭于明堂太庙。</p><p>以汉高庙为文祖庙。莽曰：“予之皇始祖考虞帝受嬗于唐，汉氏初祖唐帝，世有传国之象，予复亲受金策于汉高皇帝之灵。惟思褒厚前代，何有忘时？汉氏祖宗有七，以礼立庙于定安国。其园寝庙在京师者，勿罢，祠荐如故。予以秋九月亲入汉氏高、元、成、平之庙。诸刘更属籍京兆大尹，勿解其复，各终厥身，州牧数存问，勿令有侵冤。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">祧庙：</span>奉祀远祖的庙。“祧”读 tiāo。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">皇初祖考：</span>王莽给黄帝的祖先称号，以下“皇始祖考”指虞舜。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">新都侯东第：</span>指新都侯的东宅。底本作“新都侯东弟”，据四库本校为“东第”。大禖在这里指祭祠。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">附城：</span>新朝所设的封邑名目，低于诸侯的五等。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">桥畤：</span>汉代祭祀坛名。“畤”读 zhì。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">祫祭：</span>把多位祖先合祭于太庙。“祫”读 xiá。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">受嬗：</span>接受帝位的转让。“嬗”读 shàn，通“禅”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽又说：“我此前摄政时，修建郊祀的宫殿，确定远祖庙的祭位，设立社稷坛。天地神灵赐下征验，有时亮光由上折返而下，流动变成一只乌鸦，有时黄气蒸腾，光耀明显，显示出黄帝、虞舜的功业。从黄帝到济南的伯王，先祖的氏姓累世有五。黄帝有二十五个儿子，分赐十二个氏姓。虞舜的祖先所得的姓叫姚，到了陶唐时叫妫，到周代叫陈，到齐国叫田，到济南叫王。我恭敬地考虑到，最远的祖先黄帝、开基的祖先虞帝，在明堂有宗祀，也宜在宗庙的先祖与近亲中排定次序。设五座祖庙、四座亲庙，皇后与夫人都陪同受祭。郊祭时以黄帝配天，以黄帝的后妃配地。把新都侯旧宅的东第改作大禖祠，每年按时祭祀。天下各家世代祭祀本家所尊奉的祖先。姚、妫、陈、田、王这五个姓，都是黄帝和虞舜的后代，是我的同族。《尚书》不是说过吗？‘敦睦九族，排明次序。’命天下将五姓的名籍上交秩宗，将他们都列为宗室，世代免役，不用承担差派。元城县王氏不得彼此嫁娶，以分清宗族、理明亲属。”王莽又封陈崇为统睦侯，奉祀胡王；田丰为世睦侯，奉祀敬王。</p><p>天下州牧、郡守，因为此前有翟义、赵明等领有州郡，王莽要表彰忠孝，便封州牧为男爵，郡守为附城。又因往日的情分，给戴崇、金涉、箕闳、杨并等人的儿子都封了男爵。</p><p>他派骑都尉谢嚣等分头营治祖先园寝：黄帝的园寝在上都桥畤，虞帝在零陵九疑，胡王在淮阳陈县，敬王在齐地临淄，愍王在城阳莒县，伯王在济南东平陵，孺王在魏郡元城。派使者在一年四季前往祭祀。那些应该修建的庙，因为天下刚安定，暂且在明堂太庙合祭诸先祖。</p><p>他把汉高帝庙改为文祖庙。王莽说：“我的开基祖先虞帝接受了唐尧的禅让，汉家的始祖是唐尧，代代有传授国位的征象。我又亲自从汉高皇帝神灵处领受金册，一心想着怎样优厚前代，什么时候忘过呢？汉家的祖宗共有七位，照礼制在定安国给他们建立宗庙。他们在京师的园寝和庙都别撤去，祭祀荐献照旧。我将在秋季九月亲往汉家的高帝、元帝、成帝、平帝庙祭祀。各刘姓宗室的名籍，改归京兆大尹掌管。不取消他们的免役待遇，让各人享有终身。各地州牧要时常探问存恤，不要让他们受到侵害或冤屈。”</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">五德更替说与铸造新钱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又曰：“予前在大麓，至于摄假，深惟汉氏三七之厄，赤德气尽，思索广求，所以辅刘延期之术，靡所不用。以故作金刀之利，几以济之。然自孔子作春秋以为后王法，至于哀之十四而一代毕，协之于今，亦哀之十四也。赤世计尽，终不可强济。皇天明威，黄德当兴，隆显大命，属予以天下。今百姓咸言皇天革汉而立新，废刘而兴王。夫‘刘’之为字‘卯、金、刀’也，正月刚卯，金刀之利，皆不得行。博谋卿士，佥曰天人同应，昭然著明。其去刚卯莫以为佩，除刀钱勿以为利，承顺天心，快百姓意。”乃更作小钱，径六分，重一铢，文曰“小钱直一”，与前“大钱五十”者为二品，并行。欲防民盗铸，乃禁不得挟铜炭。</p><p>是岁四月，徐乡侯刘快结党数千人起兵于其国。快兄殷，故汉胶东王，时改为扶崇公。快举兵攻即墨，殷闭城门，自系狱。吏民距快，快败走，至长广死。莽曰：“昔予之祖济南愍王困于燕寇，自齐临淄出保于莒。宗人田单广设奇谋，获杀燕将，复定齐国。今即墨士大夫复同心殄灭反虏，予甚嘉其忠者，怜其无辜。其赦殷等，非快之妻子它亲属当坐者皆勿治。吊问死伤，赐亡者葬钱，人五万。殷知大命，深疾恶快，以故辄伏厥辜。其满殷国户万，地方百里。”又封符命臣十馀人。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">大麓：</span>古义有山麓、大录政事等解。此指总揽政务，取《尚书·舜典》“纳于大麓”之意。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">三七之厄：</span>用三和七的数目推算王朝的运数和劫厄。王莽借此宣称汉运已尽。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">赤德：</span>火德，颜色配赤；王莽自称继汉而起的新朝配土德，颜色配黄。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">哀之十四：</span>首指鲁哀公十四年。后一次依张晏注，合汉哀帝在位六年、平帝五年与王莽居摄三年为十四年。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">刚卯：</span>汉人在正月卯日佩用的辟邪小牌。“刘”的拆字据繁体“劉”。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">愍王：</span>指末代齐王田地，一般谥称齐湣王。王莽以王氏出于齐田自叙祖系。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">伏厥辜：</span>甘愿承受罪责。上文刘殷“自系狱”即其具体行为。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>他又说：“我以前总揽政务，继而摄政、代理天子之职，深思汉家已经到了三个七数的大厄，火德的气数已经完了。我曾多方寻求可以辅佐刘家、延长汉朝国运的办法，无所不用。因此造有利于流通的金刀钱，盼望借此扶助汉家。但孔子作《春秋》，是给后世的君主立法，写到鲁哀公十四年，这一时代就结束了。对照今天，把汉哀帝的六年、平帝的五年、我的居摄三年相加，也正好是第十四年。汉家火德的运数已经走完，终究不能勉强挽救。上天显示了威严，黄色的土德应当兴起，天命隆盛显明，便把天下交托给我。如今百姓都说，上天革除汉家，建立新朝，废刘氏而兴王氏。‘刘’字拆来是‘卯、金、刀’，那么正月佩戴的刚卯和用来交易的刀钱，都不能再通行。我同许多卿士商议，他们都说天意和人心互相感应，事情十分显明。就废去刚卯，不再佩戴，废去刀钱，不再以此流通获利，让我们顺从天意，使百姓的心意畅快吧。”于是另铸小钱，直径六分、重一铢，铭文是“小钱直一”，跟以前铸的“大钱五十”成了两种，并行使用。王莽想防止百姓私铸，于是禁止私人持有铜和木炭。</p><p>这一年四月，徐乡侯刘快在自己的封国内集结几千人起兵。他的哥哥刘殷原是汉朝的胶东王，当时已经改封扶崇公。刘快举兵进攻即墨，刘殷关上城门，到监狱把自己拘禁起来。吏民出力抗拒刘快，刘快兵败逃走，到长广时死了。王莽说：“从前我的先人济南愍王受燕军围困，从齐都临淄出走，在莒地坚守。宗族田单广出奇谋，终于杀掉燕军主将，重新平定齐国。如今即墨士大夫又齐心歼灭反叛的人，我很嘉许忠心的人，也怜悯那些无辜的人。就赦免刘殷等人吧。本来应受牵连、却不属于刘快妻儿及其他亲属的，都不再追究。慰问死伤者家属，给每名死者五万钱丧葬费。刘殷明白天命所归，痛恨厌恶刘快，所以立即自囚服罪。把刘殷封国的户数给足一万，土地给足方圆一百里。”王莽又给符命牵涉的十来名臣子封了爵。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">王田、私属与五铢钱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>莽曰：“古者，设庐井八家，一夫一妇田百亩，什一而税，则国给民富而颂声作。此唐虞之道，三代所遵行也。秦为无道，厚赋税以自供奉，罢民力以极欲，坏圣制，废井田，是以兼并起，贪鄙生，强者规田以千数，弱者曾无立锥之居。又置奴婢之市，与牛马同兰，制于民臣，颛断其命。奸虐之人因缘为利，至略卖人妻子，逆天心，悖人伦，缪于‘天地之性人为贵’之义。书曰‘予则奴戮女’，唯不用命者，然后被此辜矣。汉氏减轻田租，三十而税一，常有更赋，罢癃咸出，而豪民侵陵，分田劫假。厥名三十税一，实什税五也。父子夫妇终年耕芸，所得不足以自存。故富者犬马馀菽粟，骄而为邪；贫者不厌糟糠，穷而为奸。俱陷于辜，刑用不错。予前在大麓，始令天下公田口井，时则有嘉禾之祥，遭反虏逆贼且止。今更名天下田曰‘王田’，奴婢曰‘私属’，皆不得卖买。其男口不盈八，而田过一井者，分馀田予九族邻里乡党。故无田，今当受田者，如制度。敢有非井田圣制，无法惑众者，投诸四裔，以御魑魅，如皇始祖考虞帝故事。”</p><p>是时百姓便安汉五铢钱，以莽钱大小两行难知，又数变改不信，皆私以五铢钱市买。讹言大钱当罢，莫肯挟。莽患之，复下书：“诸挟五铢钱，言大钱当罢者，比非井田制，投四裔。”于是农商失业，食货俱废，民人至涕泣于市道。及坐卖买田宅奴婢，铸钱，自诸侯卿大夫至于庶民，抵罪者不可胜数。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">庐井：</span>田间住舍及按井字形分划的田地，这里指王莽所据的古代授田模型。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">兰：</span>圈栏，原文以奴婢与牛马共栏说明遭遇。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">更赋：</span>代服更役的赋钱；也可依语境泛指轮流服役和相关负担。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">罢癃：</span>疲弱、衰老或有残疾者。“罢”读 pí。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">王田：</span>王莽改全国田地之名，禁买卖并按所宣布的规则调整占有。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">投诸四裔，以御魑魅：</span>把人流放边远地区。《左传·文公十八年》有舜流放四凶“以御螭魅”的叙述。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽说：“古时候，把住宅和井田安排给八家，一对夫妇有百亩田，收十分之一的税。这样，国用充足，百姓富足，自然出现歌颂的声音。这是唐尧、虞舜之道，夏、商、周三代都加以遵行。秦推行无道之政，加重赋税供自己支配，竭尽百姓的劳力来满足私欲，破坏圣人的制度，废除井田，因此出现兼并，贪鄙滋生。强横的人圈占的土地以千计，势弱的人竟连能立一把锥子的地方都没有。又设奴婢交易市场，让人跟牛马关在同一围栏里，交归私人控制，让他们任意断定人的生死。奸诈残虐之徒趁机取利，甚至把别人家的妻儿掳来卖掉，违逆天心，败坏人伦，违背天地所生以人为最贵的道义。《尚书》说：‘我就把你们贬为奴或加以杀戮。’只有不听军令的人才受这等处罚。汉朝减轻田租，三十收一，却常有劳役或代役的更赋，老弱残疾的人也都要出。地方豪强压迫人，分割土地，强迫百姓租种。名义上三十收一，实际十分之五都被拿走。父子夫妇一年到头种地、除草，所得仍不足以维持生计。所以富人可以让喂给犬马的豆和粮食还有富余，骄纵起来就做邪恶的事；贫人吃糟糠都不能饱，穷困起来就铤而走险。两边都陷入罪行，刑罚总没有停止使用。我先前总揽政务，刚命天下按人口以井田分派公田，当时就出现嘉禾的祥瑞，遇到叛乱才暂时搁下。如今把天下田地改称‘王田’，奴婢改称‘私属’，都不准买卖。凡一家男丁不满八人却占有超过一井土地的，把多余的地分给本族亲属及邻里乡亲。原先没有田、现在应当受田的，按制度分给田地。如有人胆敢诋毁圣人的井田制度，破坏法度，迷惑众人，就把他们放逐到四方极远之地，让他们在那里抵御山野鬼怪，照我的开基始祖虞帝的旧例办理。”</p><p>当时百姓使用汉朝五铢钱早已顺手，觉得王莽新造大小两种钱并行，难于辨认使用，又屡次改制，不能信任，都私底下用五铢钱来做买卖。传言说大钱就要废止，没人肯拿。王莽为此担忧，又下文说：“携带五铢钱、传说大钱要废止的人，按诋毁井田制度的罪例办理，流放到四方极远的地方。”于是农商失业，粮食和货物都不能照常流通，百姓甚至在市街上流泪。因买卖田宅、奴婢或私铸钱币而获罪的，上至诸侯、卿大夫，下至老百姓，多到数不清。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">符命四十二篇与禅代叙事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秋，遣五威将王奇等十二人班符命四十二篇于天下。德祥五事，符命二十五，福应十二，凡四十二篇。其德祥言文、宣之世黄龙见于成纪、新都，高祖考王伯墓门梓柱生枝叶之属。符命言井石、金匮之属。福应言雌鸡化为雄之属。其文尔雅依托，皆为作说，大归言莽当代汉有天下云。总而说之曰：“帝王受命，必有德祥之符瑞，协成五命，申以福应，然后能立巍巍之功，传于子孙，永享无穷之祚。故新室之兴也，德祥发于汉三七九世之后。肇命于新都，受瑞于黄支，开王于武功，定命于子同，成命于巴宕，申福于十二应，天所以保祐新室者深矣，固矣！武功丹石出于汉氏平帝末年，火德销尽，土德当代，皇天眷然，去汉与新，以丹石始命于皇帝。皇帝谦让，以摄居之，未当天意，故其秋七月，天重以三能文马。皇帝复谦让，未即位，故三以铁契，四以石龟，五以虞符，六以文圭，七以玄印，八以茂陵石书，九以玄龙石，十以神井，十一以大神石，十二以铜符帛图。申命之瑞，寖以显著，至于十二，以昭告新皇帝。皇帝深惟上天之威不可不畏，故去摄号，犹尚称假，改元为初始，欲以承塞天命，克厌上帝之心。然非皇天所以郑重降符命之意。故是日天复决其以勉书。又侍郎王盱见人衣白布单衣，赤缋方领，冠小冠，立于王路殿前，谓盱曰：‘今日天同色，以天下人民属皇帝。’盱怪之，行十馀步，人忽不见。至丙寅暮，汉氏高庙有金匮图策：‘高帝承天命，以国传新皇帝。’明旦，宗伯忠孝侯刘宏以闻，乃召公卿议，未决，而大神石人谈曰：‘趣新皇帝之高庙受命，毋留！’于是新皇帝立登车，之汉氏高庙受命。受命之日，丁卯也。丁，火，汉氏之德也。卯，刘姓所以为字也。明汉刘火德尽，而传于新室也。皇帝谦谦，既备固让，十二符应迫著，命不可辞，惧然祗畏，苇然闵汉氏之终不可济，斖斖在左右之不得从意，为之三夜不御寝，三日不御食，延问公侯卿大夫，佥曰：‘宜奉如上天威命。’于是乃改元定号，海内更始。新室既定，神祇懽喜，申以福应，吉瑞累仍。《诗》曰：‘宜民宜人，受禄于天；保右命之，自天申之。’此之谓也。”五威将奉符命，赍印绶，王侯以下及吏官名更者，外及匈奴、西域，徼外蛮夷，皆即授新室印绶，因收故汉印绶。赐吏爵人二级，民爵人一级，女子百户羊酒，蛮夷币帛各有差。大赦天下。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">德祥：</span>以应验表示某种德行的祥瑞。这里与符命、福应合称四十二篇。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">子同：</span>新朝改梓潼县为子同，见于此处旧注。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">武功丹石：</span>王莽摄政前在武功县报告发现的写有红字的白石，见上卷孟通掘井事。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">三能文马：</span>三能为星名，又写“三台”，此处见于当时的祥瑞称谓。“能”读 tái。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">斖斖：</span>勤勉不舍、心有所系的样子。“斖”读 wěi。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">宜民宜人：</span>末尾诗句引《诗经·大雅·假乐》，本篇照符命文所引。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秋天，王莽派五威将王奇等十二人把四十二篇符命颁布天下，其中德祥五篇、符命二十五篇、福应十二篇，共四十二篇。德祥讲的是汉文帝、宣帝时黄龙在成纪、新都出现，以及远祖王伯墓门前的梓木柱长出枝叶一类的事。符命讲的是井里出现的石头、金匮一类的事。福应讲的是雌鸡化为雄鸡一类的事。这些文字文饰雅正，却假托征兆，替各种征兆编造解说，大意都说王莽应该代替汉来掌管天下。综合起来，这些文字的解说如下：“帝王受天命，一定先有表彰德行的征兆，配合五种受命之兆，再重重加上福应，才能建立伟大事业，传给后世子孙，永远享有无边的福祚。新朝的兴起，德祥发生在汉朝三个七数九世之后。在新都最初接到天命，在黄支收到祥瑞，在武功开始王业，在子同确定天命，在巴地宕渠完成天命，又以十二种福应反复降福。上天保佑新朝的心意多么深切、多么牢固啊！武功的红字石头出现于汉平帝的末年。当时火德耗尽、土德应该接续，上天眷顾新朝，弃汉予新，先以这块红字石头向皇帝下命。皇帝谦让，以摄政就位，不合天心，因此到秋七月，上天再次降下三能和有文采的马。皇帝再度谦让，没有正式登位，所以上天第三次降铁契，第四次降石龟，第五次降虞符，第六次降文圭，第七次降玄印，第八次降茂陵石书，第九次降玄龙石，第十次降神井，第十一次降神异的大石，第十二次降铜符帛图。反复申明天命的祥瑞越来越明显，一直到十二次，以便明白谕告新皇帝。皇帝深知上天的威严不可不敬畏，所以去掉摄政的名号，却仍以代理身份为称，改年号为初始，想借此承当天命，满足上帝的心意。然而这并不符合上天郑重、屡次降下符命的心意。因此那天，上天再发写有勉劝之辞的文书，把事情说定。侍郎王盱又看见有人穿白布单衣、配红色绣绘的方领，戴一顶小冠，站在王路殿前，对他说：‘今日天空与所见的白色同一颜色，上天把天下百姓交给皇帝。’王盱觉得奇异，朝前走了十多步，那人忽然不见了。到丙寅那天黄昏，汉家高帝庙里出现装在金匮中的图策，写着：‘高帝承受上天的命令，把国家传给新皇帝。’第二天清晨，宗伯忠孝侯刘宏向上报告，于是召公卿商议。还没议定，大神石故事里那名叫谈的人便说：‘请催促新皇帝到高庙接受天命，不要停留！’新皇帝就立刻登车，前往汉家高帝庙接受天命。受命那天是丁卯。丁属火，是汉朝的德运；卯用来构成刘这个字。由此明示汉家刘氏的火德已经穷尽，要把天下传给新朝了。皇帝十分谦抑，一再推辞，十二次符瑞的征验却迫切显明，天命不能推辞。他恭敬而惶恐，悲悯汉室终究救不了，对于身边臣下的愿望终于不能满足，也十分挂念，为此三夜没睡、三日没吃饭。他请公、侯、卿大夫来询问，众人一齐说：‘应当奉行上天威严的命令。’随即改定年号和朝廷名号，海内重新开始。新朝既定，天地神灵欢喜，接连赐下福应，吉祥征兆一个接一个地出现。《诗》说：‘使百姓与官员各得其宜，便从上天领受福禄；上天保佑而命令他，又不断从天上给他重申命令。’说的就是这种事。”五威将持符命，带印绶，凡王侯以下及改变了官名的官吏，外至匈奴、西域和边界之外的蛮夷，都就地授给新朝印绶，同时收回旧汉印绶。官吏每人赏升爵两级，百姓每人一级；女子按百户赏羊和酒，边外各族赏丝帛，各有等差。又大赦天下。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">更易外邦印号与冬雷</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>五威将乘乾文车，驾坤六马，背负鷩鸟之毛，服饰甚伟。每一将各置左右前后中帅，凡五帅。衣冠车服驾马，各如其方面色数。将持节，称太一之使；帅持幢，称五帝之使。莽策命曰：“普天之下，迄于四表，靡所不至。”其东出者，至玄菟、乐浪、高句骊、夫馀；南出者，隃徼外，历益州，贬句町王为侯；西出者，至西域，尽改其王为侯；北出者，至匈奴庭，授单于印，改汉印文，去“玺”曰“章”。单于欲求故印，陈饶椎破之，语在匈奴传。单于大怒，而句町、西域后卒以此皆畔。饶还，拜为大将军，封威德子。</p><p>冬，雷，桐华。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">48　</span><span class="note-term">鷩鸟：</span>一种羽色鲜艳的雉鸟。“鷩”读 bì。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">太一：</span>古代祭祀、星占系统中的神称；取象于至上天神。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">句町：</span>汉代西南边地政权。“句町”读 gōu tǐng。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">去“玺”曰“章”：</span>将单于印文里的“玺”改作“章”。后文因此事激起匈奴反应。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>五威将乘绘有乾卦文饰的车，驾象征坤卦的六匹马，背上佩鷩鸟羽毛，服饰极其华丽。每一名将都设置左、右、前、后、中五名帅。他们的衣冠、车辆、服饰和驾车马匹，分别按各自方位相配的颜色和数目来设置。将手持符节，自称是太一的使者；帅手持旗幢，自称是五帝的使者。王莽颁下策命说：“大地之上，直到四方边际，没有哪里可以不到。”于是向东出使的，到了玄菟、乐浪、高句丽、夫余；往南出使的，越出边塞，经过益州，把句町王降为侯；往西出使的，到达西域，把那里的王尽数改为侯；北去的到达匈奴单于庭，授给单于印信，将汉印上的“玺”字改为“章”。单于想索回旧印，陈饶便用槌把旧印打破，详情见《匈奴传》。单于大怒，而句町、西域后来终于都因此反叛。陈饶回到长安，被任命为大将军，封为威德子。</p><p>冬天打雷，桐树开花。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">司命与四关将军</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>置五威司命，中城四关将军。司命司上公以下，中城主十二城门。策命统睦侯陈崇曰：“咨尔崇。夫不用命者，乱之原也；大奸猾者，贼之本也；铸伪金钱者，妨宝货之道也；骄奢逾制者，凶害之端也；漏泄省中及尚书事者，‘机事不密则害成’也；拜爵王庭，谢恩私门者，禄去公室，政从亡矣：凡此六条，国之纲纪。是用建尔作司命，‘柔亦不茹，刚亦不吐，不侮鳏寡，不畏强圉’，帝命帅繇，统睦于朝。”命说符侯崔发曰：“‘重门击柝，以待暴客。’女作五威中城将军，中德既成，天下说符。”命明威侯王级曰：“绕霤之固，南当荆楚。女作五威前关将军，振武奋卫，明威于前。”命尉睦侯王嘉曰：“羊头之厄，北当赵燕。女作五威后关将军，壸口捶扼，尉睦于后。”命堂威侯王奇曰：“肴黾之险，东当郑卫。女作五威左关将军，函谷批难，掌威于左。”命怀羌子王福曰：“汧陇之阻，西当戎狄。女作五威右关将军，成固据守，怀羌于右。”</p><p>又遣谏大夫五十人分铸钱于郡国。</p><p>是岁长安狂女子碧呼道中曰：“高皇帝大怒，趣归我国。不者，九月必杀汝！”莽收捕杀之。治者掌寇大夫陈成自免去官。真定刘都等谋举兵，发觉，皆诛。真定、常山大雨雹。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">52　</span><span class="note-term">四关将军：</span>前、后、左、右四关，依本文分别约当南、北、东、西。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">机事不密则害成：</span>语见《周易·系辞上》，原作“几事不密则害成”。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">柔亦不茹，刚亦不吐：</span>化用《诗经·大雅·烝民》，称不欺凌弱者，也不畏惧强者。“茹”指吃。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">重门击柝：</span>《周易·系辞下》“重门击柝，以待暴客”。“柝”读 tuò，是夜间巡守时击打示警的木梆。维基文库此处作“击纤”，据四库本与《周易》改。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">高皇帝：</span>这里指汉高祖刘邦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽设置五威司命、中城及四关将军。司命监察上公以下的官员，中城将军管京城十二座城门。他向统睦侯陈崇颁策说：“唉，陈崇！不服从号令，是祸乱的根源；大奸大猾，是残贼的根本；铸造假金假钱，有害于货币的流通；骄纵奢侈，超越典制，是凶害的开端；泄露宫中以及尚书的机密，就是‘机要事情不严加保密，便会妨害它成功’；在朝廷授爵，却到私人门下谢恩，便是俸禄爵位不由君主支配，国政也随之丧失。这六条都是国家的纲纪。因此设置你担任司命。正如诗中说：‘软弱的你也不吞吃，强硬的你也不吐出，不欺侮鳏寡，不畏惧强横。’皇帝的命令你要遵循，使朝廷上下统合和睦。”他命令说符侯崔发道：“层层设门，击梆警戒，以防强盗来犯。你担任五威中城将军，中城的德业有成，天下都会认可你的符节。”又命令明威侯王级：“绕霤关地势坚固，南面正对荆楚。你担任五威前关将军，在前方振奋武备、明示威严。”命尉睦侯王嘉：“羊头山险隘在北面，正对赵、燕。你担任五威后关将军，卡住壸口，在后方安抚各处，使它们和睦。”命堂威侯王奇：“崤山、渑池险要，东面正对郑、卫。你担任五威左关将军，在函谷关扼住险要，在左方树立威严。”命怀羌子王福：“汧、陇阻险，西面正对戎、狄。你担任五威右关将军，据守成固，在右方招抚羌人。”</p><p>他又派五十名谏大夫分头前往郡国铸钱。</p><p>这一年，长安有个被称为疯癫的女子名叫碧，在路上喊：“高皇帝非常生气，赶快把我的国家还回来，不然九月就要杀你！”王莽抓住她，将她处死。负责审办此案的是掌寇大夫陈成，他自行离职。真定刘都等密谋起兵，事情被发觉，都被处死。真定、常山两地降下大冰雹。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">始建国二年，推行六筦</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>二年二月，赦天下。</p><p>五威将帅七十二人还奏事，汉诸侯王为公者，悉上玺绶为民，无违命者。封将为子，帅为男。</p><p>初设六筦之令。命县官酤酒，卖盐铁器，铸钱，诸采取名山大泽众物者税之。又令市官收贱卖贵，赊贷予民，收息百月三。牺和置酒士，郡一人，乘传督酒利。禁民不得挟弩铠，徙西海。</p><p>匈奴单于求故玺，莽不与，遂寇边郡，杀略吏民。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">57　</span><span class="note-term">六筦：</span>六项由官府管制的事务。此段列及酒、盐、铁、铸钱、山泽物产和市官经营。“筦”读 guǎn。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">牺和：</span>新朝的财政官署，承汉大司农的职能；本文也作“羲和”。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">西海：</span>王莽设置的西海郡，在今青海湖一带。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>始建国二年二月，王莽大赦天下。</p><p>七十二名五威将帅回来禀报完成的任务。汉代诸侯王先前已改封为公的，都交回玺印和绶带，降为平民，没有违抗命令的。王莽封将为子爵，封帅为男爵。</p><p>王莽首次立下六筦的法令，命官府卖酒、卖盐、卖铁器、铸造钱币。凡在名山大泽采捕各种物产的，都向他们征税。又命市官趁价贱时买进、价高时卖出，也赊给百姓物资或贷给他们钱，按月收百分之三的利息。牺和设置酒士，每郡一名，乘坐驿车督办官营酒业的收益。禁止百姓私持弩和铠甲，犯者迁往西海。</p><p>匈奴单于求取原来的玺，王莽不肯交还，单于遂派兵侵入边郡，杀害、掳掠官吏和百姓。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">刘氏再受追削</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>十一月，立国将军建奏：“西域将钦上言，九月辛巳，戊己校尉史陈良、终带共贼杀校尉刁护，劫略吏士，自称废汉大将军，亡入匈奴。又今月癸酉，不知何一男子遮臣建车前，自称‘汉氏刘子舆，成帝下妻子也。刘氏当复，趣空宫。’收系男子，即常安姓武字仲。皆逆天违命，大逆无道。请论仲及陈良等亲属当坐者。”奏可。“汉氏高皇帝比著戒云，罢吏卒，为宾食，诚欲承天心，全子孙也。其宗庙不当在常安城中，及诸刘为诸侯者当与汉俱废。陛下至仁，久未定。前故安众侯刘崇、徐乡侯刘快、陵乡侯刘曾、扶恩侯刘贵等更聚众谋反。今狂狡之虏或妄自称亡汉将军，或称成帝子子舆，至犯夷灭，连未止者，此圣恩不蚤绝其萌牙故也。臣愚以为汉高皇帝为新室宾，享食明堂。成帝，异姓之兄弟，平帝，婿也，皆不宜复入其庙。元帝与皇太后为体，圣恩所隆，礼亦宜之。臣请汉氏诸庙在京师者皆罢。诸刘为诸侯者，以户多少就五等之差；其为吏者皆罢，待除于家。上当天心，称高皇帝神灵，塞狂狡之萌。”莽曰：“可。嘉新公国师以符命为予四辅，明德侯刘龚、率礼侯刘嘉等凡三十二人皆知天命，或献天符，或贡昌言，或捕告反虏，厥功茂焉。诸刘与三十二人同宗共祖者勿罢，赐姓曰王。”唯国师以女配莽子，故不赐姓。改定安太后号曰黄皇室主，绝之于汉也。</p><p>冬十二月，雷。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">60　</span><span class="note-term">戊己校尉：</span>汉设于西域的军职，此处陈良和终带是其属吏。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">刘子舆：</span>此处为常安人武仲假冒的身份，自称成帝子。此事与后来的王郎借用刘子舆名号有别。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">五等之差：</span>封爵公、侯、伯、子、男各等之间的差别。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">黄皇室主：</span>原孝平皇后、后称定安太后的王莽之女，此次改封黄皇室主。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>十一月，立国将军孙建奏道：“西域将但钦报告，九月辛巳日，戊己校尉属吏陈良、终带一同杀死校尉刁护，胁迫、掳走所属官吏和士卒，自称废汉大将军，逃入匈奴。这个月癸酉日，又有一个不知来路的男子拦在我孙建的车前，自称‘我是汉家刘子舆，是成帝地位低微的妃妾所生。刘氏将要复兴，快把皇宫腾出来。’把他逮捕拘禁起来，发现是常安人，姓武，字仲。这些人都违背天意和命令，大逆无道，请依法判处武仲以及陈良等依法应受牵连的亲属。”奏请获准。孙建又说：“汉高皇帝近来不止一次传下明白的警告，说要撤去自己庙中的官吏、兵卒，按宾客礼接受祭祀，这正是想承顺天意，保全子孙。他的宗庙不该设在常安城中；各支刘氏受封为诸侯的，也应同汉朝一起罢废。陛下仁厚，久未作决定。故安众侯刘崇、徐乡侯刘快、陵乡侯刘曾、扶恩侯刘贵等先后聚众图谋反叛。现在这些狂妄狡诈之徒有的妄称自己是亡汉将军，有的自称成帝的儿子刘子舆，屡犯应灭族之罪，仍接连不断。这是陛下施恩，未早日铲除苗头的缘故。我以为汉高皇帝是新朝的宾客，宜在明堂接受祭祀。成帝和陛下是异姓兄弟，平帝是陛下的女婿，都不宜再让陛下入他们的庙祭拜。元帝和皇太后夫妇一体，陛下的恩典给得厚，礼制也容许如此。我请废去汉家在京师的各座庙。刘氏为诸侯的人，依食邑户数分别改归五等爵位；刘氏为官的全都免除职务，留在家中等待重新任命。这样上合天心，也合汉高皇帝神灵的意愿，可以杜绝狂狡之徒作乱的苗头。”王莽说：“可以。嘉新公、国师刘歆凭符命成了我的四辅之一；明德侯刘龚、率礼侯刘嘉等共三十二人，都能懂得天命，有的贡献上天的符瑞，有的提出好的意见，有的拘捕或告发反叛的人，功劳很大。刘氏中和这三十二人同宗共祖的人一律不罢免，赐姓王。”只有国师刘歆因女儿嫁给王莽的儿子，没有获赐王姓。定安太后改号黄皇室主，以断绝她同汉家的名号关系。</p><p>冬季十二月，打雷。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">征发北边与货币禁令</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>更名匈奴单于曰降奴服于。莽曰：“降奴服于知威侮五行，背畔四条，侵犯西域，延及边垂，为元元害，罪当夷灭。命遣立国将军孙建等凡十二将，十道并出，共行皇天之威，罚于知之身。惟知先祖故呼韩邪单于稽侯狦累世忠孝，保塞守徼，不忍以一知之罪，灭稽侯狦之世。今分匈奴国土人民以为十五，立稽侯狦子孙十五人为单于。遣中郎将蔺苞、戴级驰之塞下，召拜当为单于者。诸匈奴人当坐虏知之法者，皆赦除之。”遣五威将军苗䜣、虎贲将军王况出五原，厌难将军陈钦、震狄将军王巡出云中，振武将军王嘉、平狄将军王萌出代郡，相威将军李棽、镇远将军李翁出西河，诛貉将军阳俊、讨秽将军严尤出渔阳，奋武将军王骏、定胡将军王晏出张掖，及褊裨以下百八十人。募天下囚徒、丁男、甲卒三十万人，转众郡委输五大夫衣裘、兵器、粮食，长吏送自负海江淮至北边，使者驰传督趣，以军兴法从事，天下骚动。先至者屯边郡，须毕具乃同时出。</p><p>莽以钱币讫不行，复下书曰：“民以食为命，以货为资，是以八政以食为首。宝货皆重则小用不给，皆轻则僦载烦费，轻重大小各有差品，则用便而民乐。”于是造宝货五品，语在食货志。百姓不从，但行小大钱二品而已。盗铸钱者不可禁，乃重其法，一家铸钱，五家坐之，没入为奴婢。吏民出入，持布钱以副符传，不持者，厨传勿舍，关津苛留。公卿皆持以入宫殿门，欲以重而行之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">64　</span><span class="note-term">降奴服于：</span>刻意将“匈奴单于”改写为屈服、降服之义。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">元元：</span>百姓。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">五大夫：</span>秦汉有此爵名。此处指被动员供应军需的人。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">军兴法：</span>战时征用、转运人力物资的法令。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">宝货五品：</span>金、银、龟、贝、钱，详列于《汉书·食货志下》。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">布钱：</span>新朝货币之一，形似铲状农具，非布帛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽把“匈奴单于”改称“降奴服于”。他说：“降奴服于知轻侮五行，违反四条约束，侵犯西域，进而及于边境，祸害百姓，罪当诛灭。下令派立国将军孙建等共十二员大将，从十路同时出发，共同行使上天的威严，讨伐单于知本人。想起知的先祖、从前的呼韩邪单于稽侯狦，世代忠孝，替我们守护边塞，不忍因知一个人的罪过而断绝稽侯狦的后代。现在把匈奴国土和人民分成十五份，在稽侯狦的子孙中立十五人为单于。派中郎将蔺苞、戴级驰往边塞，召来应当立为单于的人，授予封号。匈奴人中应当因敌酋知而牵连获罪的人，都免去罪责。”于是派五威将军苗䜣、虎贲将军王况从五原出发，厌难将军陈钦、震狄将军王巡从云中出发，振武将军王嘉、平狄将军王萌从代郡出发，相威将军李棽、镇远将军李翁从西河出发，诛貉将军阳俊、讨秽将军严尤从渔阳出发，奋武将军王骏、定胡将军王晏从张掖出发，另有偏将、副将以下一百八十人。朝廷召募天下囚徒、成年男子、披甲士卒共三十万，又调动各郡囤集转运分配给五大夫等人的衣裘、兵器和粮食，命地方长吏从沿海及长江、淮河一带送到北部边疆。使者坐驿车奔走，督促办理，一律适用紧急征发军需的法令，天下骚动。各军先到边疆的屯驻边郡，待物资和人马全部齐备再同时出击。</p><p>王莽见钱币始终流通不开，又下文书说：“百姓靠粮食活命，靠财货办事。因此《洪范》八政以粮食为第一。货币面值都高，小额交易就无法支付；都低，雇车运钱又麻烦费财。如果轻重大小有适当的差等，用起来方便，百姓也会乐于采用。”又造五品宝货，详见《食货志》。百姓照旧不肯采用，仍只流通小钱和大钱两种。私铸钱币屡禁不止，王莽就加重刑罚。一家铸钱，连坐五家，将其人没入为奴婢。官吏、百姓外出时，要携带布钱，同通行文书一起出示。没有布钱，驿站不许留他们住宿，关卡和渡口严加查问，扣留他们。公卿进入宫门都要带布钱，王莽想用这种郑重的办法使布钱得到通行。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">符命反噬，甄丰父子被诛</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是时争为符命封侯，其不为者相戏曰：“独无天帝除书乎？”司令陈崇白莽曰：“此开奸臣作福之路而乱天命，宜绝其原。”莽亦厌之，遂使尚书大夫赵并验治，非五威将率所班，皆下狱。</p><p>初，甄丰、刘歆、王舜为莽腹心，倡导在位，褒扬功德；“安汉”、“宰衡”之号及封莽母、两子、兄子，皆丰等所共谋，而丰、舜、歆亦受其赐，并富贵矣，非复欲令莽居摄也。居摄之萌，出于泉陵侯刘庆、前煇光谢嚣、长安令田终术。莽羽翼已成，意欲称摄。丰等承顺其意，莽辄复封舜、歆两子及丰孙。丰等爵位已盛，心意既满，又实畏汉宗室、天下豪桀。而疏远欲进者，并作符命，莽遂据以即真，舜、歆内惧而已。丰素刚强，莽觉其不说，故徙大阿、右拂、大司空丰，托符命文，为更始将军，与卖饼儿王盛同列。丰父子默默。时子寻为侍中京兆大尹茂德侯，即作符命，言新室当分陕，立二伯，以丰为右伯，太傅平晏为左伯，如周召故事。莽即从之，拜丰为右伯。当述职西出，未行，寻复作符命，言故汉氏平帝后黄皇室主为寻之妻。莽以诈立，心疑大臣怨谤，欲震威以惧下，因是发怒曰：“黄皇室主天下母，此何谓也！”收捕寻。寻亡，丰自杀。寻随方士入华山，岁馀捕得，辞连国师公歆子侍中东通灵将、五司大夫隆威侯棻，棻弟右曹长水校尉伐虏侯泳，大司空邑弟左关将军堂威侯奇，及歆门人侍中骑都尉丁隆等，牵引公卿党亲列侯以下，死者数百人。寻手理有“天子”字，莽解其臂入视之，曰：“此一大子也，或曰一六子也。六者，戮也。明寻父子当戮死也。”乃流棻于幽州，放寻于三危，殛隆于羽山，皆驿车载其尸传致云。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">70　</span><span class="note-term">除书：</span>授官、任命的文书。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">即真：</span>由摄皇帝、假皇帝正式登极，自称皇帝。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">分陕：</span>以陕地为界划分辖区，托用周公主陕东、召公主陕西的旧事。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">幽州：</span>此处与“三危”“羽山”同见，借《尚书·舜典》记舜惩处四凶的旧典。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>当时人们争相造符命来求封侯，没有造的人互相开玩笑说：“就你没有天帝任命你的文书吗？”司令陈崇对王莽说：“这给奸臣开了私自施恩的门路，扰乱了天命，应该从源头加以制止。”王莽也已经厌恶这种事，于是命尚书大夫赵并查验处治。凡不是由五威将帅上报颁行的，把造作者都关进监狱。</p><p>起初，甄丰、刘歆、王舜是王莽的心腹，带头让在朝的人颂扬他的功德。“安汉”“宰衡”的名号，以及给王莽的母亲、两个儿子和侄子封爵，都是甄丰等人共同商议办成的。甄丰、王舜、刘歆也得到了封赏，都富贵了，本无进一步让王莽摄政的打算。促成摄政的苗头，出自泉陵侯刘庆、前煇光谢嚣、长安令田终术。王莽的党羽已经形成，自己想取得摄政名号。甄丰等奉承他的心意，王莽随即又封了王舜、刘歆的两个儿子和甄丰的孙子。甄丰等已经身居显位，心满意足，也确实害怕汉朝宗室和天下的豪杰。那些与王莽关系疏远、想借机晋升的人，纷纷造了符命，王莽就据此正式登极，王舜和刘歆只是暗自害怕。甄丰生性刚强，王莽觉得他不高兴，所以假托符命文，把原为大阿、右拂、大司空的甄丰调为更始将军，同卖饼的王盛位次相同。甄丰父子沉默不语。当时他的儿子甄寻任侍中、京兆大尹，爵茂德侯，便造了一份符命，说新朝应当取陕地为界，设东、西两位诸侯之长，以甄丰为右伯、太傅平晏为左伯，如同周公、召公的旧例。王莽立即听从，授甄丰右伯之职。甄丰正准备西行巡行述职，尚未动身，甄寻又造符命，说故汉平帝的皇后、黄皇室主将做甄寻的妻子。王莽靠谋诈登位，心里怀疑大臣怨恨诽谤他，想以威势震慑群下，便借此发怒，说：“黄皇室主是天下的国母，这是什么话！”他下令捉拿甄寻。甄寻逃亡，甄丰自杀。甄寻随方士进了华山，过了一年多才被捕。他的供辞牵连到国师公刘歆的儿子、任侍中、东通灵将、五司大夫、封隆威侯的刘棻，刘棻的弟弟、任右曹长水校尉、封伐虏侯的刘泳，以及大司空王邑的弟弟、任左关将军、封堂威侯的王奇，还有刘歆的门人、侍中骑都尉丁隆等，连带涉及这些党羽和姻亲中的公卿、列侯以下数百人，尽数丧命。甄寻手掌的纹理有“天子”二字，王莽使人卸下他的臂膀，送入宫中察看，说：“这是‘一大子’，也可以说是‘一六子’。六就是戮，明示甄寻父子应受刑戮而死。”于是判刘棻流放幽州、甄寻流放三危、丁隆受刑于羽山，却是用驿车辗转把他们的尸体运去。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">王莽的外貌与屏障</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>莽为人侈口蹶顄，露眼赤精，大声而嘶。长七尺五寸，好厚履高冠，以牦装衣，反膺高视，瞰临左右。是时有用方技待诏黄门者，或问以莽形貌，待诏曰：“莽所谓鸱目虎吻豺狼之声者也，故能食人，亦当为人所食。”问者告之，莽诛灭待诏，而封告者。后常翳云母屏面，非亲近莫得见也。</p><p>是岁，以初睦侯姚恂为宁始将军。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">74　</span><span class="note-term">侈口蹶顄：</span>大嘴，下巴突出。“顄”读 hàn。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">牦：</span>这里指用于填撑衣服的长毛牛毛。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">待诏黄门：</span>因有方技被召到宫中听候使用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽嘴大，下巴突出，眼球外露，瞳仁发红，嗓音高而嘶哑。他身长七尺五寸，喜欢穿厚底鞋、戴高冠冕，用长毛牛的毛填撑衣服，挺胸仰首，俯视左右的人。当时黄门有精通方技、在宫中候命的人，有人问这位待诏怎么看王莽的相貌，他说：“王莽是俗话说的长着鸱的眼睛、虎的嘴、发豺狼声音的人。所以能吞噬别人，自己也会被别人吞噬。”问的人把这话告诉了王莽。王莽诛杀待诏及其家属，给告密的人封爵。从此他常以云母屏遮面，除了亲近的人，别人都不能看见他。</p><p>这一年，王莽任命初睦侯姚恂为宁始将军。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">沿用汉律、北边征发与封立单于</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>三年，莽曰：“百官改更，职事分移，律令仪法，未及悉定，且因汉律令仪法以从事。令公卿大夫诸侯二千石举吏民有德行通政事能言语明文学者各一人，诣王路四门。”</p><p>遣尚书大夫赵并使劳北边，还言五原北假膏壤殖谷，异时常置田官。乃以并为田禾将军，发戍卒屯田北假，以助军粮。</p><p>是时诸将在边，须大众集，吏士放纵，而内郡愁于征发，民弃城郭流亡为盗贼，并州、平州尤甚。莽令七公六卿号皆兼称将军，遣著武将军逯并等填名都，中郎将、绣衣执法各五十五人，分填缘边大郡，督大奸猾擅弄兵者，皆便为奸于外，挠乱州郡，货赂为市，侵渔百姓。莽下书曰：“虏知罪当夷灭，故遣猛将分十二部，将同时出，一举而决绝之矣。内置司命军正，外设军监十有二人，诚欲以司不奉命，令军人咸正也。今则不然，各为权势，恐猲良民，妄封人颈，得钱者去。毒蠚并作，农民离散。司监若此，可谓称不？自今以来，敢犯此者，辄捕系，以名闻。”然犹放纵自若。</p><p>而蔺苞、戴级到塞下，招诱单于弟咸、咸子登入塞，胁拜咸为孝单于，赐黄金千斤，锦绣甚多，遣去；将登至长安，拜为顺单于，留邸。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">77　</span><span class="note-term">王路四门：</span>新朝将汉公车司马改称王路四门，主管接收章奏、引见应召之人。</p>
+      <p class="note"><span class="note-index">78　</span><span class="note-term">北假：</span>古地名，文中属五原郡，是新朝的北边屯田地。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">填：</span>读 zhèn，同「镇」，此处指镇守。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">绣衣执法：</span>王莽派往各地督察的官员，绣衣为其服饰与身份标志。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">虏知：</span>「知」是王莽改给匈奴单于的侮蔑性名字，诏书用语从其称呼。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">封人颈：</span>如淳释为把良民枉定为僮仆，在颈上留下封记，收钱后才去掉。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">留邸：</span>留住在接待外来人员的馆舍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>始建国三年，王莽说：「百官的名号已经改换，职掌也重新分配，律令和礼仪法度却还没有全部定下来，暂且依据汉朝的律令和礼仪法度办事。命公、卿、大夫、诸侯以及秩二千石的官员，从官吏和平民中，各荐一名品行好、懂政务、善言辞、通文献经学的人，让他们到王路四门报到。」</p><p>王莽派尚书大夫赵并出使，慰劳北部边防将士。赵并回来报告说，五原郡北假一带土地肥沃，适宜种植谷物，过去常在那里设置主管屯田的官员。王莽便任命赵并为田禾将军，调戍边士卒在北假屯田，补给军粮。</p><p>这时各路将领都在边境，等候大军会集。边军的官吏士卒行为放纵，内地诸郡又苦于征调，百姓弃城逃散，沦为盗贼，并州、平州尤其严重。王莽命七公和六卿都兼用将军名号，派著武将军逯并等镇守重要城市，又派中郎将、绣衣执法各五十五人，分别镇守边境大郡，督察为非作歹、擅自调兵的人。这些官员到了外地，却趁机作恶，扰乱州郡，公然收买行贿，搜刮百姓。王莽下诏说：「敌方的知罪当灭亡，所以派猛将分为十二路，准备同时出动，一举解决战事。在内设置司命、军正，在外任命十二名军监，本是要纠察不奉军令的人，使军中人人守纪。现今却全然不同。各自凭借权势，威吓守法的百姓，随便给人封记脖颈，收钱后才撤销封记。各种害人的事一齐发生，农民四散逃离。司命和军监都做到这个地步，能说他们称职吗？从今以后，如还有人这样做，立即逮捕拘禁，把姓名报上来。」然而他们还是照旧放纵。</p><p>蔺苞、戴级抵达边塞后，诱使匈奴单于的弟弟咸和咸的儿子登进入关塞。他们胁迫咸接受孝单于的名号，赏给黄金一千斤和许多锦绣，然后放他回去。他们把登带到长安，授予顺单于的名号，留他住在馆舍里。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">王舜去世、设置太子师友与黄河决口</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太师王舜自莽篡位后病悸，寖剧，死。莽曰：“昔齐太公以淑德累世，为周氏太师，盖予之所监也。其以舜子延袭父爵，为安新公，延弟褒新侯匡为太师将军，永为新室辅。”</p><p>为太子置师友各四人，秩以大夫。以故大司徒马宫为师疑，故少府宗伯凤为傅丞，博士袁圣为阿辅，京兆尹王嘉为保拂，是为四师；故尚书令唐林为胥附，博士李充为奔走，谏大夫赵襄为先后，中郎将廉丹为御侮，是为四友。又置师友祭酒及侍中、谏议、六经祭酒各一人，凡九祭酒，秩上卿。琅邪左咸为讲春秋、颍川满昌为讲诗、长安国由为讲易、平阳唐昌为讲书、沛郡陈咸为讲礼、崔发为讲乐祭酒。遣谒者持安车印绶，即拜楚国龚胜为太子师友祭酒，胜不应征，不食而死。</p><p>宁始将军姚恂免，侍中崇禄侯孔永为宁始将军。</p><p>是岁，池阳县有小人景，长尺馀，或乘车马，或步行，操持万物，小大各相称，三日止。</p><p>濒河郡蝗生。</p><p>河决魏郡，泛清河以东数郡。先是，莽恐河决为元城冢墓害。及决东去，元城不忧水，故遂不堤塞。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">84　</span><span class="note-term">寖剧：</span>寖读 jìn，逐渐。剧指病情加重。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">监：</span>读 jiàn，观照、引为借鉴。</p>
+      <p class="note"><span class="note-index">86　</span><span class="note-term">保拂：</span>拂读 bì，通「弼」，太子四师之一，有辅佐匡正之义。</p>
+      <p class="note"><span class="note-index">87　</span><span class="note-term">祭酒：</span>这里是师友、讲经等各职的领衔官称。</p>
+      <p class="note"><span class="note-index">88　</span><span class="note-term">安车：</span>可坐乘的车，此处是征召德高年长者的礼遇。</p>
+      <p class="note"><span class="note-index">89　</span><span class="note-term">小人景：</span>小人的影像。景，义同「影」。</p>
+      <p class="note"><span class="note-index">90　</span><span class="note-term">操持：</span>手持器具。维基文库录文的“据”据颜注本校为“操”。</p>
+      <p class="note"><span class="note-index">91　</span><span class="note-term">元城：</span>魏郡属县，王莽家族祖先坟墓所在。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太师王舜从王莽篡位后就患了心悸，渐渐加重，终于去世。王莽说：「从前齐太公德行美好，其家世代做周朝的太师，这正是我所取法的。命王舜的儿子王延继承父亲的爵位，做安新公。任命王延的弟弟、褒新侯王匡为太师将军，永远辅佐新朝。」</p><p>王莽给太子设置四位老师、四位辅友，俸秩按大夫给付。以前大司徒马宫为师疑，前少府宗伯凤为傅丞，博士袁圣为阿辅，京兆尹王嘉为保拂，这就是四师。以前尚书令唐林为胥附，博士李充为奔走，谏大夫赵襄为先后，中郎将廉丹为御侮，这就是四友。又设师友祭酒，侍中、谏议及六经祭酒也各设一人，共九位祭酒，秩同上卿。任命琅邪左咸讲《春秋》，颍川满昌讲《诗》，长安国由讲《易》，平阳唐昌讲《书》，沛郡陈咸讲《礼》，崔发讲《乐》，各为相应的祭酒。王莽派谒者携带安车和印绶，到楚国就地任命龚胜为太子师友祭酒。龚胜拒绝应召，绝食而死。</p><p>宁始将军姚恂被免职，王莽任命侍中、崇禄侯孔永为宁始将军。</p><p>这一年，池阳县出现了小人的影像，有一尺多高。有的乘车骑马，有的步行，手持各种器具，器具和车马的大小都与他们相称。这种现象过了三天才停止。</p><p>黄河沿岸的郡县发生蝗灾。</p><p>黄河在魏郡决口，洪水淹了清河郡以东数郡。在这以前，王莽担忧决口会损害家族在元城的坟墓。等洪水决口后向东流去，元城无须担心水患，他便没有堵塞决口、修筑河堤。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">大赦、诛登与京城搜检</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>四年二月，赦天下。</p><p>夏，赤气出东南，竟天。</p><p>厌难将军陈歆言捕虏生口，虏犯边者皆孝单于咸子角所为。莽怒，斩其子登于长安，以视诸蛮夷。</p><p>大司马甄邯死，宁始将军孔永为大司马，侍中大赘侯辅为宁始将军。</p><p>莽每当出，辄先搜索城中，名曰“横搜”。是月，横搜五日。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">92　</span><span class="note-term">竟天：</span>遍及天际。竟，尽。</p>
+      <p class="note"><span class="note-index">93　</span><span class="note-term">陈歆：</span>厌难为将军名号。此处史文作“陈歆”，其余几处同一职衔为陈钦，故今译按陈钦读；四库本此处也作“歆”。</p>
+      <p class="note"><span class="note-index">94　</span><span class="note-term">生口：</span>活着俘获的人。</p>
+      <p class="note"><span class="note-index">95　</span><span class="note-term">以视：</span>视读 shì，义同「示」，展示给对方看，有警告之意。</p>
+      <p class="note"><span class="note-index">96　</span><span class="note-term">横搜：</span>指全面搜查城中。据四库本改维基文库录文的“鹑索”“横鹑”为“搜索”“横搜”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>始建国四年二月，王莽大赦天下。</p><p>这一年夏天，一道赤色云气出现在东南方，横贯天际。</p><p>厌难将军陈钦报告说，他俘获了匈奴的人，得知侵扰边境的事都是孝单于咸的儿子角所为。王莽十分愤怒，在长安斩杀了咸的另一个儿子登，以此警示各地族群。</p><p>大司马甄邯去世。宁始将军孔永接任大司马，侍中、大赘侯辅接任宁始将军。</p><p>王莽每逢要出行，总先在城里搜检，称为「横搜」。这一月，城里的搜检进行了五天。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">明堂封爵与放宽王田禁令</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>莽至明堂，授诸侯茅土。下书曰：“予以不德，袭于圣祖，为万国主。思安黎元，在于建侯，分州正域，以美风俗。追监前代，爰纲爰纪。惟在尧典，十有二州，卫有五服。诗国十五，抪遍九州。殷颂有‘奄有九有’之言。禹贡之九州无并、幽，周礼司马则无徐、梁。帝王相改，各有云为。或昭其事，或大其本，厥义著明，其务一矣。昔周二后受命，故有东都、西都之居。予之受命，盖亦如之。其以洛阳为新室东都，常安为新室西都。邦畿连体，各有采任。州从禹贡为九，爵从周氏有五。诸侯之员千有八百，附城之数亦如之，以俟有功。诸公一同，有众万户，土方百里。侯伯一国，众户五千，土方七十里。子男一则，众户二千有五百，土方五十里。附城大者食邑九成，众户九百，土方三十里。自九以下，降杀以两，至于一成。五差备具，合当一则。今已受茅土者，公十四人，侯九十三人，伯二十一人，子百七十一人，男四百九十七人，凡七百九十六人。附城千五百一十一人。九族之女为任者，八十三人。及汉氏女孙中山承礼君、遵德君、修义君更以为任。十有一公，九卿，十二大夫，二十四元士。定诸国邑采之处，使侍中讲礼大夫孔秉等与州部众郡晓知地理图籍者，共校治于寿成朱鸟堂。予数与群公祭酒上卿亲听视，咸已通矣。夫褒德赏功，所以显仁贤也；九族和睦，所以褒亲亲也。予永惟匪解，思稽前人，将章黜陟，以明好恶，安元元焉。”以图簿未定，未授国邑，且令受奉都内，月钱数千。诸侯皆困乏，至有庸作者。</p><p>中郎区博谏莽曰：“井田虽圣王法，其废久矣。周道既衰，而民不从。秦知顺民之心，可以获大利也，故灭庐井而置阡陌，遂王诸夏，讫今海内未厌其敝。今欲违民心，追复千载绝迹，虽尧舜复起，而无百年之渐，弗能行也。天下初定，万民新附，诚未可施行。”莽知民怨，乃下书曰：“诸名食王田，皆得卖之，勿拘以法。犯私买卖庶人者，且一切勿治。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">97　</span><span class="note-term">茅土：</span>天子封诸侯，以白茅包裹社土授受，象征受封国土。</p>
+      <p class="note"><span class="note-index">98　</span><span class="note-term">抪遍：</span>散布、遍及。抪读 pū。</p>
+      <p class="note"><span class="note-index">99　</span><span class="note-term">采任：</span>采指采邑。任是新朝给予部分宗室女子的封号。</p>
+      <p class="note"><span class="note-index">100　</span><span class="note-term">附城：</span>新朝设置在五等诸侯以下的封爵或封邑。</p>
+      <p class="note"><span class="note-index">101　</span><span class="note-term">降杀以两：</span>每级减两成，依次为九、七、五、三、一成。杀读 shài。</p>
+      <p class="note"><span class="note-index">102　</span><span class="note-term">合当一则：</span>按方形面积算，二十五成合为方五十里，与子、男封地同等。</p>
+      <p class="note"><span class="note-index">103　</span><span class="note-term">都内：</span>掌京师府库的机构，此处是临时给付俸禄之处。</p>
+      <p class="note"><span class="note-index">104　</span><span class="note-term">区博：</span>区读 ōu，姓。</p>
+      <p class="note"><span class="note-index">105　</span><span class="note-term">王田：</span>王莽将天下田地改称王田，规定不许买卖。这里开始放宽禁令。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽到明堂，向诸侯授予象征封国的白茅与社土。他下诏说：「我德行不足，继承了圣祖的事业，成为万国的君主。我想使百姓安定，应当确立封侯制度，划定州域疆界，使风俗淳美。回顾前代的制度，据之制定国家的纲纪。《尧典》记载天下有十二州，以五服卫护王畿。《诗》所见的十五国，遍布九州。《殷颂》有广有九州的话。《禹贡》的九州没有并州和幽州，《周礼》司马职所说的九州则没有徐州和梁州。帝王更替，各有自己的政制。有的着力使政事清明，有的着眼扩充根本，所用的道理都清楚，要做的事却一致。昔日周朝两位君主受天命，于是有东都与西都两个都城。我受天命，想来也该如此。以洛阳为新室东都，常安为新室西都。两都相连，共为王畿，各设采邑，并安置受封为任的人。州按《禹贡》分为九个，爵位依周制分为五等。诸侯定额一千八百个，附城的名额也一样，留作封赏有功之人。公的封地各为一同，共有一万户，方圆百里。侯和伯各封一国，共五千户，方圆七十里。子和男各封一则，共两千五百户，方圆五十里。附城最大的享有九成食邑，有九百户，方圆三十里。从九成往下，每档减两成，直到一成。五等合在一起，面积正相当于一则。现已受封的，公十四人，侯九十三人，伯二十一人，子一百七十一人，男四百九十七人，共七百九十六人。另有附城一千五百一十一人，九族女子中受封为任者八十三人。至于汉室女孙中的中山承礼君、遵德君、修义君，也改封为任。另有十一公、九卿、十二大夫和二十四元士。为了确定各封国和采邑的位置，我已派侍中兼讲礼大夫孔秉等人，以及州郡中熟悉地理图册的人，到寿成朱鸟堂共同勘校。我屡次同诸公、祭酒和上卿亲自听取查验，已经把各项情形弄清楚。表彰美德，赏赐有功，是要显扬仁厚贤能。使九族和睦，是要提倡亲爱宗亲。我长久思量而不懈怠，想考察古人的成法，公开施行官员升降，表明褒贬，让百姓安居。」由于封地的地图和簿册尚未确定，王莽没有真的划给诸侯国邑，暂且让他们从都内领取俸钱，每月数千钱。诸侯都很困乏，有人甚至要靠受雇做工度日。</p><p>中郎区博劝王莽说：「井田虽是古代圣王的制度，废弃已久。周朝衰落后，民众已经不再遵行。秦国明白顺从人心便可获大利，所以废除旧井田，另设田界，终于统治中原。直到今天，天下仍没有厌弃它遗留下来的制度。现在要违背人心，恢复已经断绝上千年的做法，即使尧舜重新出现，没有百年逐步推行，也很难实行。天下初定，百姓刚来归附，实在不宜推行。」王莽知道民间怨恨，便下诏说：「所有列名受有王田的人，都可以卖田，官吏不必依法禁止。私下买卖称作庶人的奴婢，原属犯法，目前也一概不予追究。」</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">句町、高句骊与州郡争端</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>初，五威将帅出，改句町王以为侯，王邯怨怒不附。莽讽牂柯大尹周歆诈杀邯。邯弟承起兵攻杀歆。先是，莽发高句骊兵，当伐胡，不欲行，郡强迫之，皆亡出塞，因犯法为寇。辽西大尹田谭追击之，为所杀。州郡归咎于高句骊侯驺。严尤奏言：“貉人犯法，不从驺起，正有它心，宜令州郡且尉安之。今猥被以大罪，恐其遂畔，夫馀之属必有和者。匈奴未克，夫馀、秽貉复起，此大忧也。”莽不尉安，秽貉遂反，诏尤击之。尤诱高句骊侯驺至而斩焉，传首长安。莽大说，下书曰：“乃者，命遣猛将，共行天罚，诛灭虏知，分为十二部，或断其右臂，或斩其左腋，或溃其胸腹，或䌷其两胁。今年刑在东方，诛貉之部先纵焉。捕斩虏驺，平定东域，虏知殄灭，在于漏刻。此乃天地群神社稷宗庙佑助之福，公卿大夫士民同心将率虓虎之力也。予甚嘉之。其更名高句骊为下句骊，布告天下，令咸知焉。”于是貉人愈犯边，东北与西南夷皆乱云。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">106　</span><span class="note-term">句町：</span>古国名。句町读 qú tǐng，故地在今滇东南、黔西南与桂西一带，范围随时期变化。</p>
+      <p class="note"><span class="note-index">107　</span><span class="note-term">讽：</span>不直接明说，以暗示使对方领会。</p>
+      <p class="note"><span class="note-index">108　</span><span class="note-term">牂柯：</span>汉代郡名，牂读 zāng。大尹是新朝对太守的改称。</p>
+      <p class="note"><span class="note-index">109　</span><span class="note-term">正有它心：</span>颜师古将此句释为「假令」。这里是说即使另有打算，也可以先行安抚。</p>
+      <p class="note"><span class="note-index">110　</span><span class="note-term">䌷其两胁：</span>颜师古注「紬」音同抽。指攻击两胁，属诏书中以身体部位比喻进兵的说法。</p>
+      <p class="note"><span class="note-index">111　</span><span class="note-term">刑在东方：</span>张晏联系当时的壬申年及古代术数所定的军刑方位。</p>
+      <p class="note"><span class="note-index">112　</span><span class="note-term">漏刻：</span>用漏壶滴水计时。此处借指极短的时间。</p>
+      <p class="note"><span class="note-index">113　</span><span class="note-term">虓虎：</span>咆哮的猛虎。虓读 xiāo，用来比喻将帅勇猛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前五威将帅出巡，把句町王降为侯。句町王邯又怨又怒，不肯归附。王莽暗示牂柯大尹周歆设法骗杀邯。邯的弟弟承起兵攻杀周歆。在此之前，王莽征调高句骊军队讨伐匈奴。士卒不愿出征，郡府强迫他们，他们全部逃出关塞，因而触犯禁令，成了官府所称的盗寇。辽西大尹田谭率兵追击，被他们杀死。州郡把过错都归到高句骊侯驺身上。严尤奏报说：「貉人触犯禁令，事情不是由驺发起的。即使驺另有打算，也宜让州郡暂且安抚。现在贸然给他加上重罪，怕他就此反叛，夫馀等部也一定有人响应。匈奴还没有被制服，夫馀和秽貉再起来，那才是大患。」王莽不肯安抚，秽貉果然反叛。王莽下诏让严尤出兵。严尤引高句骊侯驺来到军前，将他斩首，把首级送到长安。王莽十分高兴，下诏说：「先前已命猛将恭行天罚，消灭敌方的知，分兵十二部，像有的切断敌人的右臂，有的斩他的左腋，有的攻破他的胸腹，有的攻打他的两肋。今年刑罚所向在东方，所以先放出诛讨貉人的部队。如今擒斩了驺，平定了东方，知的灭亡就在顷刻之间。这是天地、群神、社稷、宗庙护佑的福分，也是公卿、大夫、士民同心、将帅如猛虎般奋力的结果。我非常赞许。把高句骊改称下句骊，告知天下，让人都知道。」自此貉人更加频繁地犯边，东北与西南各地的边民都发生了动乱。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">筹备巡狩、太后去世与迁都之议</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>莽志方盛，以为四夷不足吞灭，专念稽古之事，复下书曰：“伏念予之皇始祖考虞帝，受终文祖，在璇玑玉衡以齐七政，遂类于上帝，禋于六宗，望秩于山川，遍于群神，巡狩五岳，群后四朝，敷奏以言，明试以功。予之受命即真，到于建国五年，已五载矣。阳九之厄既度，百六之会已过。岁在寿星，填在明堂，仓龙癸酉，德在中宫。观晋掌岁，龟策告从，其以此年二月建寅之节东巡狩，具礼仪调度。”群公奏请募吏民人马布帛绵，又请内郡国十二买马，发帛四十五万匹，输常安，前后毋相须。至者过半，莽下书曰：“文母太后体不安，其且止待后。”</p><p>是岁，改十一公号，以“新”为“心”，后又改“心”为“信”。</p><p>五年二月，文母皇太后崩，葬渭陵，与元帝合而沟绝之。立庙于长安，新室世世献祭。元帝配食，坐于床下。莽为太后服丧三年。</p><p>大司马孔永乞骸骨，赐安车驷马，以特进就朝位。同风侯逯并为大司马。</p><p>是时，长安民闻莽欲都雒阳，不肯缮治室宅，或颇彻之。莽曰：“玄龙石文曰‘定帝德，国雒阳’。符命著明，敢不钦奉！以始建国八年，岁缠星纪，在雒阳之都。其谨缮修常安之都，勿令坏败。敢有犯者，辄以名闻，请其罪。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">114　</span><span class="note-term">受终文祖：</span>化用《尚书·舜典》受终于文祖的记载，指在祖庙接受前王传予的统治之责。</p>
+      <p class="note"><span class="note-index">115　</span><span class="note-term">璇玑玉衡：</span>古书中用来校齐七政的观象器。七政常解释为日、月、五星。</p>
+      <p class="note"><span class="note-index">116　</span><span class="note-term">禋于六宗：</span>以禋礼祭祀六宗。禋读 yīn，是古代祭礼名。六宗所指，古说不一。</p>
+      <p class="note"><span class="note-index">117　</span><span class="note-term">阳九之厄：</span>古代历数和术数称大灾之期。下文“百六之会”与之并举。</p>
+      <p class="note"><span class="note-index">118　</span><span class="note-term">岁在寿星：</span>岁指岁星，即木星。寿星是十二星次之一，大致在角、亢二宿一带。</p>
+      <p class="note"><span class="note-index">119　</span><span class="note-term">填在明堂：</span>填指填星，即土星。晋灼以心宿为明堂，将其星占同王莽所称的土德相联。</p>
+      <p class="note"><span class="note-index">120　</span><span class="note-term">仓龙癸酉：</span>仓通「苍」。服虔以仓龙为太岁，此处用癸酉纪年。</p>
+      <p class="note"><span class="note-index">121　</span><span class="note-term">龟策：</span>龟甲和蓍草，分别用于卜和筮。从，顺从，指占卜结果为吉。</p>
+      <p class="note"><span class="note-index">122　</span><span class="note-term">乞骸骨：</span>大臣向君主请求退职的习语。</p>
+      <p class="note"><span class="note-index">123　</span><span class="note-term">岁缠星纪：</span>岁星运行并到达星纪所在的星区。星纪是十二星次之一，在斗、牛二宿一带。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽正意气高昂，认为吞并四方族群不足为一件大事，一心想仿照古代制度，又下诏说：「我恭敬地想到，远祖虞帝在供奉先帝的文祖庙接受天下之命，使用璇玑玉衡观测天象、审定七政。于是祭告上帝，肃敬地祭祀六宗，按等级遥祭山川，遍祭群神，巡行五岳，接受四方诸侯来朝，让他们陈说治绩，再根据成效查验他们的功劳。自我受命正式登位，到始建国五年，已经过了五年。阳九的灾限已经度过，百六的劫会已经过去。岁星运行到寿星，填星在明堂，仓龙太岁当癸酉，岁德在中宫。参看晋国占岁的先例，龟卜蓍筮都显示此举合宜。就在这一年二月建寅时向东巡狩，备好礼仪和各项物资。」诸公奏请在官吏和民间募集人员、马匹以及布、帛、丝绵，又请求让内地十二个郡国买马，拨出四十五万匹帛，运到常安，各批物资不必互相等候。物资已运到一半以上，王莽又下诏说：「文母太后身体不适，姑且停下，等待日后再办。」</p><p>这一年，王莽改十一公的封号，把「新」字换成「心」，后来又把「心」换成「信」。</p><p>始建国五年二月，文母皇太后去世，葬于渭陵。她与汉元帝合葬一陵，其间挖沟隔开。王莽又在长安为她立庙，使新朝世世献祭。汉元帝作为从祀者，位在她的祭床之下。王莽为太后服丧三年。</p><p>大司马孔永请求退休。王莽赐给他安车和驾车的四匹马，让他以特进的资位就列于朝。同风侯逯并接任大司马。</p><p>这时，长安百姓听说王莽想定都洛阳，就不愿维修房屋，有人甚至已经动手拆了。王莽说：「玄龙石上的文字说『立定帝德，以洛阳为都』。天命的符证明白可见，我怎敢不敬承？始建国八年，当岁星运行到星纪，我将在洛阳的都城。常安的都城仍要仔细修治，不能让房屋颓坏。有敢违反的，立刻上报名姓，按罪论处。」</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">乌孙使臣排序、西域叛离与改元</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是岁，乌孙大小昆弥遣使贡献。大昆弥者，中国外孙也。其胡妇子为小昆弥，而乌孙归附之。莽见匈奴诸边并侵，意欲得乌孙心，乃遣使者引小昆弥使置大昆弥使上。保成师友祭酒满昌劾奏使者曰：“</p><p>夷狄以中国有礼谊，故诎而服从。大昆弥，君也，今序臣使于君使之上，非所以有夷狄也。奉使大不敬！”莽怒，免昌官。</p><p>西域诸国以莽积失恩信，焉耆先畔，杀都护但钦。</p><p>十一月，彗星出，二十馀日，不见。</p><p>是岁，以犯挟铜炭者多，除其法。</p><p>明年改元曰天凤。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">124　</span><span class="note-term">昆弥：</span>乌孙君长的称号，也作昆莫。此时分大、小昆弥。</p>
+      <p class="note"><span class="note-index">125　</span><span class="note-term">中国外孙：</span>指大昆弥有汉室婚姻所生的母系血缘。中国，此处指中原王朝。</p>
+      <p class="note"><span class="note-index">126　</span><span class="note-term">礼谊：</span>同「礼义」。谊通「义」。</p>
+      <p class="note"><span class="note-index">127　</span><span class="note-term">诎：</span>读 qū，通「屈」，退居于下。</p>
+      <p class="note"><span class="note-index">128　</span><span class="note-term">都护：</span>统辖、联络西域诸国的官。文中的但钦是姓名，但为姓。</p>
+      <p class="note"><span class="note-index">129　</span><span class="note-term">挟铜炭：</span>私自携带铜和炭。王莽先前禁止这样做，意在阻止私铸钱币。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这一年，乌孙的大昆弥和小昆弥都遣使来进献。大昆弥是汉室的外孙，小昆弥是乌孙王族娶当地女子所生的儿子，而乌孙人多归附小昆弥。王莽看到匈奴在多处边境同时来犯，想取得乌孙方面的支持，便指派官员引领小昆弥的使者，把他的席位安排在大昆弥使者之上。保成师友祭酒满昌上奏，弹劾办这件事的使者。</p><p>满昌说：「外部族群因为中原朝廷有礼义，才肯自居于下、听从朝廷。大昆弥是君，如今却把处于臣位的一方的使者排在君主的使者之上，这无法维持朝廷与外部族群的关系。使者奉命办事，犯了大不敬！」王莽发怒，免去了满昌的官职。</p><p>西域诸国认为王莽屡次失去恩义和信用，焉耆首先叛离，杀死了西域都护但钦。</p><p>十一月，出现彗星。二十多天后，彗星便看不见了。</p><p>这一年，因触犯私带铜和炭禁令的人太多，王莽撤销了这项禁令。</p><p>次年改用新的年号「天凤」。</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">天凤改元，推迟巡狩和迁都</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天凤元年正月，赦天下。</p><p>莽曰：“予以二月建寅之节行巡狩之礼，太官赍糒干肉，内者行张坐卧，所过毋得有所给。予之东巡，必躬载耒，每县则耕，以劝东作。予之南巡，必躬载耨，每县则薅，以劝南伪。予之西巡，必躬载铚，每县则获，以劝西成。予之北巡，必躬载拂，每县则粟，以劝盖藏。毕北巡狩之礼，即于土中居雒阳之都焉。敢有趋讙犯法，辄以军法从事。”群公奏言：“皇帝至孝，往年文母圣体不豫，躬亲供养，衣冠稀解。因遭弃群臣悲哀，颜色未复，饮食损少。今一岁四巡，道路万里，春秋尊，非糒干肉之所能堪。且无巡狩，须阕大服，以安圣体。臣等尽力养牧兆民，奉称明诏。”莽曰：“群公、群牧、群司、诸侯、庶尹愿尽力相帅养牧兆民，欲以称予，繇此敬听，其勗之哉！毋食言焉。更以天凤七年，岁在大梁，仓龙庚辰，行巡狩之礼。厥明年，岁在实沈，仓龙辛巳，即土之中雒阳之都。”乃遣太傅平晏、大司空王邑之雒阳，营相宅兆，图起宗庙、社稷、郊兆云。</p><p>三月壬申晦，日有食之。大赦天下。策大司马逯并曰：“日食无光，干戈不戢，其上大司马印韨，就侯氏朝位。太傅平晏勿领尚书事，省侍中诸曹兼官者。以利苗男䜣为大司马。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">130　</span><span class="note-term">建寅：</span>古人以斗柄所指的方位配属月份。新朝改用建丑月为正月，建寅因此为二月。</p>
+      <p class="note"><span class="note-index">131　</span><span class="note-term">糒：</span>音备，干饭。太官管膳食，内者安置帷帐坐席等。</p>
+      <p class="note"><span class="note-index">132　</span><span class="note-term">东作：</span>春耕。东、南、西、北分别配春、夏、秋、冬。</p>
+      <p class="note"><span class="note-index">133　</span><span class="note-term">南伪：</span>伪读为讹。语本《尚书·尧典》“平秩南讹”，用来指夏季的农事。</p>
+      <p class="note"><span class="note-index">134　</span><span class="note-term">铚：</span>音制，割禾的小镰刀。</p>
+      <p class="note"><span class="note-index">135　</span><span class="note-term">拂：</span>颜师古注音佛，击打禾穗使谷粒脱落的农具，即连枷。“则粟”指治粟。</p>
+      <p class="note"><span class="note-index">136　</span><span class="note-term">盖藏：</span>加盖收藏，此指收粮入仓以备冬用。</p>
+      <p class="note"><span class="note-index">137　</span><span class="note-term">阕大服：</span>服完重丧。王莽为文母太后服三年丧。</p>
+      <p class="note"><span class="note-index">138　</span><span class="note-term">仓龙：</span>与“大梁”“实沈”的星次合用，是纪年的说法。“天凤七年”是诏定日期，该年后来改称地皇元年。</p>
+      <p class="note"><span class="note-index">139　</span><span class="note-term">印韨：</span>官印及系印的绶带，交还即解除职务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天凤元年正月，下令赦免天下罪人。</p><p>王莽说：“我打算在斗柄建寅的二月举行巡狩。太官带好干饭和干肉，内者随行布置坐卧用的帷帐和席褥，经过的地方一律不得另作供应。我巡行东方，必亲自带着耒，每到一县就耕地，劝勉百姓从事春耕；巡行南方，必亲自带着锄头，每到一县就除草，劝勉百姓做好夏耘；巡行西方，必亲自带着镰刀，每到一县就收割，劝勉百姓做好秋收；巡行北方，必亲自带着连枷，每到一县就把谷物脱粒，劝勉百姓储粮过冬。完成北巡，我就到天下中央的洛阳定都。谁要是奔走喧哗、违反法令，一律按军法处置。”群公上奏说：“皇帝极尽孝道。往年文母太后身体不适，陛下亲自照护，很少解衣卸冠休息。后来太后辞世，陛下悲痛，气色尚未恢复，饮食也比往日少。如今若一年巡行四方，路途万里，陛下年事已高，单靠干饭和干肉，哪里禁受得住？请先暂停巡狩，等服完重丧，好让陛下养护身体。我们一定尽力照管百姓，遵行诏命。”王莽说：“群公、各州州牧、各司、诸侯和各级主官愿彼此率领，尽力照管百姓，以不负我的期望，我因此郑重听从。各位当努力，切莫食言。改在天凤七年，岁星位在大梁、干支为庚辰时，举行巡狩。次年岁星位在实沈、干支为辛巳，我就到天下中央的洛阳定都。”于是派太傅平晏和大司空王邑到洛阳勘选宫室基址，规划营建宗庙、社稷和郊祭坛场。</p><p>三月壬申，是这个月的最后一天，发生日食。朝廷大赦天下。王莽用策书命大司马逯并说：“日食使太阳失去光明，战事又没有停息。你交还大司马的印和绶带，回到侯爵的朝班。太傅平晏不再兼管尚书事务，裁去侍中在各曹兼任的官职。”又令利苗男苗䜣任大司马。</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">抑夺公卿权力，朝廷记录灾异</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>莽即真，尤备大臣，抑夺下权，朝臣有言其过失者，辄拔擢。孔仁、赵博、费兴等以敢击大臣，故见信任，择名官而居之。公卿入宫，吏有常数，太傅平晏从吏过例，掖门仆射苛问不逊，戊曹士收系仆射。莽大怒，使执法发车骑数百围太傅府，捕士，即时死。大司空士夜过奉常亭，亭长苛之，告以官名，亭长醉曰：“宁有符传邪？”士以马棰击亭长，亭长斩士，亡，郡县逐之。家上书，莽曰：“亭长奉公，勿逐。”大司空邑斥士以谢。国将哀章颇不清，莽为选置和叔，敕曰：“非但保国将闺门，当保亲属在西州者。”诸公皆轻贱，而章尤甚。</p><p>四月，陨霜，杀屮木，海濒尤甚。六月，黄雾四塞。七月，大风拔树，飞北阙直城门屋瓦。雨雹，杀牛羊。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">140　</span><span class="note-term">即真：</span>正式即皇帝位，与早先摄行皇帝事务相对。</p>
+      <p class="note"><span class="note-index">141　</span><span class="note-term">掖门仆射：</span>负责宫中侧门的官员。</p>
+      <p class="note"><span class="note-index">142　</span><span class="note-term">戊曹士：</span>太傅府属吏。应劭认为取戊属土，呼应王莽所称土德。</p>
+      <p class="note"><span class="note-index">143　</span><span class="note-term">符传：</span>出入和通行的凭证。传在这里读作 zhuàn。</p>
+      <p class="note"><span class="note-index">144　</span><span class="note-term">和叔：</span>王莽特为哀章选人担任的官职，还负有照管其家属的任务。</p>
+      <p class="note"><span class="note-index">145　</span><span class="note-term">屮木：</span>屮为“草”的古字。</p>
+      <p class="note"><span class="note-index">146　</span><span class="note-term">直城门：</span>长安城门名。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽正式登上皇位之后，尤其提防大臣，压缩并收夺臣下的权力。哪个朝臣指出大臣的过失，他往往就提拔哪个。孔仁、赵博、费兴等人敢弹劾大臣，所以得到信任，被选派担任显要职务。公卿进宫，随行属吏有定额。太傅平晏带的属吏超过了规定，守宫中侧门的仆射盘问事由，话说得不客气，太傅府的戊曹士就把仆射抓了起来。王莽大怒，派执法官调数百车骑包围太傅府，拿下戊曹士，那人当即死去。大司空的一名属吏夜间路过奉常亭，亭长盘问，他报出官名。亭长醉醺醺地问：“难道你有什么通行凭证吗？”属吏用马鞭打他，亭长杀死属吏后逃走，郡县追捕他。亭长家人上书自辩，王莽说：“亭长按公务办事，别再追捕。”大司空王邑革去这名属吏的名籍来谢罪。国将哀章行为颇不检点，王莽特地选人来任和叔，吩咐说：“不只要照管国将家里，也得照管他留在西州的亲属。”诸公的地位都被看轻，哀章最为严重。</p><p>四月降霜，冻死草木，海边尤其严重。六月，黄雾弥漫。七月，狂风拔起树木，吹飞北阙和直城门上的瓦片。下冰雹，打死了牛羊。</p></div>
+  </section>
+  <section class="section" id="section-025">
+    <h2 class="section-heading">分郡易名，地名更改难以记认</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>莽以周官、王制之文，置卒正、连率、大尹，职如太守；属令、属长，职如都尉。置州牧、部监二十五人。见礼如三公。监位上大夫，各主五郡。公氏作牧，侯氏卒正，伯氏连率，子氏属令，男氏属长，皆世其官，其无爵者为尹。分长安城旁六乡，置帅各一人。分三辅为六尉郡，河东、河内、弘农、河南、颍川、南阳为六队郡，置大夫，职如太守；属正，职如都尉。更名河南大尹曰保忠信卿。益河南属县满三十。置六郊州长各一人，人主五县。及它官名悉改。大郡至分为五。郡县以亭为名者三百六十，以应符命文也。缘边又置竟尉，以男为之。诸侯国闲田，为黜陟增减云。莽下书曰：“常安西都曰六乡，众县曰六尉。义阳东都曰六州，众县曰六队。粟米之内曰内郡，其外曰近郡。有鄣徼者曰边郡。合百二十有五郡。九州之内，县二千二百有三。公作甸服，是为惟城；诸在侯服，是为惟宁；在采、任诸侯，是为惟翰；在宾服，是为惟屏；在揆文教，奋武卫，是为惟垣；在九州之外，是为惟藩：各以其方为称，总为万国焉。”其后，岁复变更，一郡至五易名，而还复其故。吏民不能纪，每下诏书，辄系其故名，曰：“制诏陈留大尹、太尉：其以益岁以南付新平。新平，故淮阳。以雍丘以东付陈定。陈定，故梁郡。以封丘以东付治亭。治亭，故东郡。以陈留以西付祈隧。祈隧，故荥阳。陈留已无复有郡矣。大尹、太尉，皆诣行在所。”其号令变易，皆此类也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">147　</span><span class="note-term">周官、王制：</span>分别指《周礼》和《礼记·王制》。</p>
+      <p class="note"><span class="note-index">148　</span><span class="note-term">连率：</span>率音帅，新朝郡官名。</p>
+      <p class="note"><span class="note-index">149　</span><span class="note-term">三辅：</span>汉朝管理长安及其周边的三个行政区的合称。</p>
+      <p class="note"><span class="note-index">150　</span><span class="note-term">义阳东都：</span>义阳是洛阳在新朝的改名。</p>
+      <p class="note"><span class="note-index">151　</span><span class="note-term">粟米之内：</span>颜师古以《尚书·禹贡》解释，距王城四百里纳粟、五百里纳米，都在甸服内。</p>
+      <p class="note"><span class="note-index">152　</span><span class="note-term">鄣徼：</span>鄣通障，指军事堡障；徼是边界及巡防。</p>
+      <p class="note"><span class="note-index">153　</span><span class="note-term">惟城：</span>下文“惟宁”“惟翰”“惟屏”“惟垣”“惟藩”也取自《诗经·大雅·板》，借城墙、屏障等比喻守护王室。</p>
+      <p class="note"><span class="note-index">154　</span><span class="note-term">采、任：</span>颜师古释为采服、男服。甸服、侯服、采服等是以王都为中心划分远近的制度名目。</p>
+      <p class="note"><span class="note-index">155　</span><span class="note-term">益岁：</span>改名前是陈留郡属县圉。</p>
+      <p class="note"><span class="note-index">156　</span><span class="note-term">行在所：</span>皇帝当时驻在的地方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽依据《周官》《王制》的条文设置卒正、连率、大尹，职掌相当于汉朝的太守；又设属令、属长，职掌相当于都尉。设州牧、部监共二十五人，入见时的礼仪比照三公。部监位同上大夫，每人主管五郡。公爵任牧，侯爵任卒正，伯爵任连率，子爵任属令，男爵任属长，皆可世袭职任。没有爵位的称尹。在长安城周围划出六乡，每乡设一名乡帅。把京畿三辅分作六尉郡，把河东、河内、弘农、河南、颍川、南阳改为六队郡，设大夫，职掌相当于太守，又设属正，职掌相当于都尉。河南大尹改称保忠信卿，把河南所辖县增加到三十个。设置六名郊州长，各管五县。其他官名也全改了。大的郡甚至一分为五。以“亭”为名的郡县共三百六十个，用来迎合符命上的文字。沿边又设境尉，由男爵担任。诸侯封国预留空地，以备升降爵位时增减封土。王莽发布诏书说：“西都常安分为六乡，各县归入六尉；东都义阳分为六州，各县归入六队。纳粟米的甸服范围之内称内郡，外面称近郡，有关塞巡防的称边郡，共一百二十五郡。九州之内有两千两百零三个县。公爵处在甸服，称作‘惟城’；诸侯处在侯服，称作‘惟宁’；采服、任服的诸侯称作‘惟翰’；宾服的称作‘惟屏’；统筹文教、举兵防卫的称作‘惟垣’；九州以外的称作‘惟藩’。各依所在方域定名，合称万国。”后来，年年又有变更，有一个郡的名称竟改了五次，最后又恢复原名。官吏百姓都记不清了，每次下诏只好附上旧名。例如：“诏告陈留大尹、太尉，把益岁以南的土地交给新平。新平就是原来的淮阳。把雍丘以东交给陈定。陈定就是原来的梁郡。把封丘以东交给治亭。治亭就是原来的东郡。把陈留以西交给祈隧。祈隧就是原来的荥阳。陈留已经没有辖地可再设郡。大尹、太尉都到我所在之处来。”这类变化不定的命令还有很多。</p></div>
+  </section>
+  <section class="section" id="section-026">
+    <h2 class="section-heading">改干支起序及冠婚择日</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>令天下小学，戊子代甲子为六旬首。冠以戊子为元日，昏以戊寅之旬为忌日。百姓多不从者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">157　</span><span class="note-term">六旬首：</span>干支每六十日循环一周，一旬十日。传统以甲子开始这一轮，王莽改为戊子。</p>
+      <p class="note"><span class="note-index">158　</span><span class="note-term">元日：</span>在这里指吉日。</p>
+      <p class="note"><span class="note-index">159　</span><span class="note-term">昏：</span>即婚，指迎娶。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽让天下的小学教人以戊子代替甲子，作为六十天干支周期的第一日。行冠礼，以戊子为吉日；举行婚礼，忌用从戊寅开始的那一旬中的日子。百姓多不遵从。</p></div>
+  </section>
+  <section class="section" id="section-027">
+    <h2 class="section-heading">匈奴通和破裂，边民逃亡</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>匈奴单于知死，弟咸立为单于，求和亲。莽遣使者厚赂之，诈许还其侍子登，因购求陈良、终带等。单于即执良等付使者，槛车诣长安。莽燔烧良等于城北，令吏民会观之。</p><p>缘边大饥，人相食。谏大夫如普行边兵，还言“军士久屯塞苦，边郡无以相赡。今单于新和，宜因是罢兵。”校尉韩威进曰：“以新室之威而吞胡虏，无异口中蚤虱。臣愿得勇敢之士五千人，不赍斗粮，饥食虏肉，渴饮其血，可以横行。”莽壮其言，以威为将军。然采普言，征还诸将在边者。免陈钦等十八人，又罢四关填都尉诸屯兵。会匈奴使还，单于知侍子登前诛死，发兵寇边，莽复发军屯。于是边民流入内郡，为人奴婢，乃禁吏民敢挟边民者弃市。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">160　</span><span class="note-term">侍子：</span>来到朝廷居留、兼有人质作用的君长子弟。</p>
+      <p class="note"><span class="note-index">161　</span><span class="note-term">购求：</span>悬赏征求，意在将人拘获。</p>
+      <p class="note"><span class="note-index">162　</span><span class="note-term">陈良、终带：</span>前文记两人杀害戊己校尉刁护，裹挟吏士逃入匈奴。</p>
+      <p class="note"><span class="note-index">163　</span><span class="note-term">边郡无以相赡：</span>边郡已经没有财力继续供给驻军。</p>
+      <p class="note"><span class="note-index">164　</span><span class="note-term">填都尉：</span>填读作“镇”，有镇守之意。</p>
+      <p class="note"><span class="note-index">165　</span><span class="note-term">弃市：</span>在市中处死的刑罚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>匈奴单于知去世，他的弟弟咸继位，请求讲和。王莽派使者厚赠财物，假称愿意送还在朝中充当人质的单于之子登，趁机悬赏索取陈良、终带等人。单于立即把陈良等人抓起来交给使者，由囚车押送到长安。王莽在长安城北将陈良等人烧死，命官员和百姓聚集观看。</p><p>沿边发生严重饥荒，人吃人。谏大夫如普巡视边军，回来报告说：“将士长期戍边，十分艰苦，边郡已无力供养军队。如今刚与单于讲和，正应趁此机会撤兵。”校尉韩威进言说：“以新朝的威势吞灭匈奴，和咬死嘴里的跳蚤虱子一样容易。臣愿得五千勇士，连一斗粮也不带，饿了吃敌人的肉，渴了喝敌人的血，便可纵横无阻。”王莽赞赏他的豪言，把韩威升为将军，但采纳了如普的建议，召回边地诸将，罢免陈钦等十八人，又裁撤四关填都尉所辖各地的屯军。恰逢匈奴使者回国，单于得知登先前已被处死，便出兵袭击边境。王莽又发兵驻守。边民因此流入内郡，沦为别人的奴婢，朝廷随即下禁令，官吏和百姓有胆敢挟占边民的，在市中处死。</p></div>
+  </section>
+  <section class="section" id="section-028">
+    <h2 class="section-heading">益州举兵，京师出现黄龙传言</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>益州蛮夷杀大尹程隆，三边尽反。遣平蛮将军冯茂将兵击之。</p><p>宁始将军侯辅免，讲易祭酒戴参为宁始将军。</p><p>二年二月，置酒王路堂，公卿大夫皆佐酒。大赦天下。</p><p>是时，日中见星。</p><p>大司马苗䜣左迁司命，以延德侯陈茂为大司马。</p><p>讹言黄龙堕死黄山宫中，百姓奔走往观者有万数。莽恶之，捕系问语所从起，不能得。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">166　</span><span class="note-term">冯茂：</span>维基文库此处作“马茂”。四库本和传世颜注本均作“冯茂”。下文同见此人受命进攻句町。</p>
+      <p class="note"><span class="note-index">167　</span><span class="note-term">讲易祭酒：</span>新朝以讲习《周易》为职的学官名。</p>
+      <p class="note"><span class="note-index">168　</span><span class="note-term">左迁：</span>降职。</p>
+      <p class="note"><span class="note-index">169　</span><span class="note-term">黄龙：</span>王莽自称承土德，以黄色相配。颜师古以此解释传言受到忌讳的原因。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>益州的少数族群杀死大尹程隆，三处边地全都起来反抗。王莽派平蛮将军冯茂率军进攻。</p><p>宁始将军侯辅被免职，讲易祭酒戴参出任宁始将军。</p><p>天凤二年二月，王路堂设宴，公、卿、大夫都参加行酒。朝廷大赦天下。</p><p>当时，大白天能看见星星。</p><p>大司马苗䜣被贬为司命，延德侯陈茂接任大司马。</p><p>传言有一条黄龙坠落，死在黄山宫里，奔走前去观看的百姓以万计。王莽厌恶这个传言，派人追查，将人拘捕审问，也查不出传言从何而起。</p></div>
+  </section>
+  <section class="section" id="section-029">
+    <h2 class="section-heading">遣王咸归还单于之子遗体</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>单于咸既和亲，求其子登尸，莽欲遣使送致，恐咸怨恨害使者，乃收前言当诛侍子者故将军陈钦，以他罪系狱。钦曰：“是欲以我为说于匈奴也。”遂自杀。莽选儒生能颛对者济南王咸为大使，五威将琅邪伏黯等为帅，使送登尸。敕令掘单于知墓，棘鞭其尸。又令匈奴却塞于漠北，责单于马万匹，牛三万头，羊十万头，及稍所略边民生口在者皆还之。莽好为大言如此。咸到单于庭，陈莽威德，责单于背畔之罪，应敌从横，单于不能诎，遂致命而还之。入塞，咸病死，封其子为伯，伏黯等皆为子。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">170　</span><span class="note-term">为说：</span>拿陈钦作为向单于解释杀死登的说辞。</p>
+      <p class="note"><span class="note-index">171　</span><span class="note-term">颛对：</span>颛通专。指出使时能自行判断、随机应答。</p>
+      <p class="note"><span class="note-index">172　</span><span class="note-term">五威将：</span>受命宣示新朝威德与符命的使者名号。</p>
+      <p class="note"><span class="note-index">173　</span><span class="note-term">生口：</span>被掳的活人。</p>
+      <p class="note"><span class="note-index">174　</span><span class="note-term">致命：</span>传达并办毕君命。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>单于咸既已与新朝讲和，便要求归还儿子登的遗体。王莽想派使者送还，又怕单于咸怀怨伤害使者，就逮捕先前主张杀掉人质的原任将军陈钦，另找了个罪名关进牢里。陈钦说：“这是要拿我去向匈奴交代。”于是自杀。王莽挑选了善于独立应对的儒生、济南人王咸为正使，派五威将、琅邪人伏黯等担任随行的使帅，护送登的遗体。他还命使节挖开前单于知的坟，用荆棘鞭打尸体；又下令让匈奴把边塞退到大漠以北，向单于索取一万匹马、三万头牛、十万只羊，还要求放回以往陆续掳走、如今尚存的边地百姓。王莽就爱说这样的夸口话。王咸到达单于的庭帐，称述王莽的威德，斥责单于背盟，往来辩论时善于应对，单于压服不了他的言辞。王咸办完出使的事就回来了。他入塞后病死，朝廷封他的儿子为伯爵，伏黯等都封为子爵。</p></div>
+  </section>
+  <section class="section" id="section-030">
+    <h2 class="section-heading">制度越改越繁，民务积压</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>莽意以为制定则天下自平，故锐思于地里，制礼作乐，讲合六经之说。公卿旦入暮出，议论连年不决，不暇省狱讼冤结民之急务。县宰缺者，数年守兼，一切贪残日甚。中郎将、绣衣执法在郡国者，并乘权势，传相举奏。又十一公士分布劝农桑，班时令，案诸章，冠盖相望，交错道路，召会吏民，逮捕证左，郡县赋敛，递相赇赂，白黑纷然，守阙告诉者多。莽自见前颛权以得汉政，故务自揽众事，有司受成苟免。诸宝物名、帑藏、钱谷官，皆宦者领之；吏民上封事书，宦官左右开发，尚书不得知。其畏备臣下如此。又好变改制度，政令烦多，当奉行者，辄质问乃以从事，前后相乘，愦眊不渫。莽常御灯火至明，犹不能胜。尚书因是为奸寝事，上书待报者连年不得去，拘系郡县者逢赦而后出，卫卒不交代三岁矣。谷常贵，边兵二十馀万人仰衣食，县官愁苦。五原、代郡尤被其毒，起为盗贼，数千人为辈，转入旁郡。莽遣捕盗将军孔仁将兵与郡县合击，岁馀乃定，边郡亦略将尽。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">175　</span><span class="note-term">守兼：</span>正式官位空缺，由别的官吏暂时兼理。</p>
+      <p class="note"><span class="note-index">176　</span><span class="note-term">十一公士：</span>新朝十一公府的掾属，王莽改称这些属吏为“士”。</p>
+      <p class="note"><span class="note-index">177　</span><span class="note-term">证左：</span>作证的人。左读为佐。</p>
+      <p class="note"><span class="note-index">178　</span><span class="note-term">自揽众事：</span>维基文库录文的“髓”是形讹。识典四库本作“㩜”，颜师古说明与“擥”相同，今用“揽”。</p>
+      <p class="note"><span class="note-index">179　</span><span class="note-term">有司受成苟免：</span>王莽自己处理决定以后才交给主管官员，主管官员只求免于责罚。</p>
+      <p class="note"><span class="note-index">180　</span><span class="note-term">封事书：</span>用封套密封进呈的奏章。</p>
+      <p class="note"><span class="note-index">181　</span><span class="note-term">愦眊不渫：</span>愦眊指混乱不清，渫在此指疏散或清理。</p>
+      <p class="note"><span class="note-index">182　</span><span class="note-term">寝事：</span>搁置该呈报及办理的事情。</p>
+      <p class="note"><span class="note-index">183　</span><span class="note-term">县官：</span>这里指朝廷官府。</p>
+      <p class="note"><span class="note-index">184　</span><span class="note-term">略将尽：</span>颜师古解释为百姓大量逃亡，有的结伙起事，留在当地的人已经很少。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王莽心想，只要把制度定下来，天下自然太平。因此他一心研究疆域区划，制定礼乐，又试图讲求贯通六经的说法。公卿早上入宫，晚上才出来，议论了几年也定不下来，百姓急待平反的案件和长期积压的诉讼却无暇过问。各县县宰出缺，几年间让人兼摄，处置事务只图一时应付，贪婪残暴之风一天比一天重。派往各郡国的中郎将、绣衣执法都凭借权势，接连举奏。十一公属下的士又分赴各地，督促农桑，颁布时令，查验章奏。使者的冠服车盖前后相望，道路上往来交错，他们召集官吏和百姓，逮捕相关证人。地方郡县向百姓摊派征敛，各级间轮番行贿，清白和污浊混在一起，到宫门守候申冤的人很多。王莽想到自己先前正是靠独揽权力夺得汉朝政权，便力图把大小事情全攥在自己手里。主管官员接到已定的指示后，只求自己免于获罪。各类珍宝账目与库藏、钱粮机构，都交给宦官管。官吏和百姓进呈密封奏书，由身边宦官拆开，尚书不能过问。他就这样提防着臣下。他又爱变更制度，政令繁多，对于该遵行的命令，官吏总要查问清楚才敢办。前后的事项堆在一起，昏乱难理。王莽常点着灯处理政务直到天亮，照样办不完。尚书趁机营私，搁置政事。上书等待答复的人，一连几年不能离去；被郡县拘禁的人，往往要等到大赦才能获释；卫卒已有三年没有轮换。粮价一直很高，边军二十多万人的衣食全指望官府供应，官府深受困扰。五原、代郡受害尤其严重，百姓起来成为《汉书》所称的盗贼，几千人聚成一伙，转入邻郡。王莽派捕盗将军孔仁带兵，同郡县合力镇压，一年多才平定，留在边郡的人也几乎没有了。</p></div>
+  </section>
+  <section class="section" id="section-031">
+    <h2 class="section-heading">水灾、地震和王邑请退休</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>邯郸以北大雨雾，水出，深者数丈，流杀数千人。</p><p>立国将军孙建死，司命赵闳为立国将军。宁始将军戴参归故官，南城将军廉丹为宁始将军。</p><p>三年二月乙酉，地震，大雨雪，关东尤甚，深者一丈，竹柏或枯。大司空王邑上书言：“视事八年，功业不效，司空之职尤独废顿，至乃有地震之变。愿乞骸骨。”莽曰：“夫地有动有震，震者有害，动者不害。春秋记地震，易系坤动，动静辟胁，万物生焉。灾异之变，各有云为。天地动威，以戒予躬，公何辜焉，而乞骸骨，非所以助予者也。使诸吏散骑司禄大卫修宁男遵谕予意焉。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">185　</span><span class="note-term">大雨雾：</span>《汉书》记载雨、雾与洪水，《资治通鉴》载大雨和水患，省略了“雾”。</p>
+      <p class="note"><span class="note-index">186　</span><span class="note-term">乞骸骨：</span>臣子自请退职归乡的说法。</p>
+      <p class="note"><span class="note-index">187　</span><span class="note-term">辟胁：</span>辟读闢，展开；胁在这里通翕，收敛。所用语意出自《周易·系辞上》。</p>
+      <p class="note"><span class="note-index">188　</span><span class="note-term">修宁男遵：</span>修宁男为爵号，遵是使者的名字。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>邯郸以北大雨伴着浓雾，洪水泛滥，水深处有几丈，冲走淹死几千人。</p><p>立国将军孙建死后，司命赵闳继任立国将军。宁始将军戴参回任原职，由南城将军廉丹接任宁始将军。</p><p>天凤三年二月乙酉日，地震，又下大雪，函谷关以东尤其严重，积雪深的地方有一丈，有的竹子和柏树都枯死了。大司空王邑上书说：“臣任职八年，没做出什么成绩，司空的事务尤其废弛，以至于发生地震这样的变故。请准我退职归乡。”王莽说：“大地有动有震。震会伤害百姓，动则无害。《春秋》记录地震，《周易·系辞》则讲坤的动静，动则展开，静则收敛，因此万物得以生长。灾害和异象各有不同的意义。天地发威，是警戒我本人，你有什么罪过？请退也不能帮助我。派任诸吏散骑司禄大卫的修宁男遵向你传达我的意思。”</p></div>
+  </section>
+  <section class="section" id="section-032">
+    <h2 class="section-heading">以灾害等级计禄，俸给终未发放</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>五月，莽下吏禄制度，曰：“予遭阳九之厄，百六之会，国用不足，民人骚动，自公卿以下，一月之禄十緵布二匹，或帛一匹。予每念之，未尝不戚焉。今厄会已度，府帑虽未能充，略颇稍给，其以六月朔庚寅始，赋吏禄皆如制度。”四辅公卿大夫士，下至舆僚，凡十五等。僚禄一岁六十六斛，稍以差增，上至四辅而为万斛云。莽又曰：“‘普天之下，莫非王土；率土之宾，莫非王臣。’盖以天下养焉。周礼膳羞百有二十品，今诸侯各食其同、国、则；辟、任、附城食其邑；公、卿、大夫、元士食其采。多少之差，咸有条品。岁丰穰则充其礼，有灾害则有所损，与百姓同忧喜也。其用上计时通计，天下幸无灾害者，太官膳羞备其品矣；即有灾害，以什率多少而损膳焉。东岳太师立国将军保东方三州一部二十五郡；南岳太傅前将军保南方二州一部二十五郡；西岳国师宁始将军保西方一州二部二十五郡；北岳国将卫将军保北方二州一部二十五郡；大司马保纳卿、言卿、仕卿、作卿、京尉、扶尉、兆队、右队、中部左洎前七部；大司徒保乐卿、典卿、宗卿、秩卿、翼尉、光尉、左队、前队、中部、右部，有五郡；大司空保予卿、虞卿、共卿、工卿、师尉、列尉、祈队、后队、中部洎后十郡；及六司，六卿，皆随所属之公保其灾害，亦以十率多少而损其禄。郎、从官、中都官吏食禄都内之委者，以太官膳羞备损而为节。诸侯、辟、任、附城、群吏亦各保其灾害。几上下同心，劝进农业，安元元焉。”莽之制度烦碎如此，课计不可理，吏终不得禄，各因官职为奸，受取赇赂以自共给。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">189　</span><span class="note-term">阳九之厄，百六之会：</span>古代历数说中的灾会名。王莽借以解释新朝的灾难与财用不足。</p>
+      <p class="note"><span class="note-index">190　</span><span class="note-term">十緵布二匹：</span>据识典《前汉书》四库本、传世颜注本和《资治通鉴》改“愑”为“緵”。孟康释一緵为八十缕，指织布规格。</p>
+      <p class="note"><span class="note-index">191　</span><span class="note-term">斛：</span>古代容量单位，此处用来计算以粮食计的俸禄级别。</p>
+      <p class="note"><span class="note-index">192　</span><span class="note-term">普天之下：</span>引《诗经·小雅·北山》。“率土之宾”通行《诗经》作“率土之滨”。</p>
+      <p class="note"><span class="note-index">193　</span><span class="note-term">同、国、则：</span>依颜师古注，公爵取“同”，侯爵、伯爵取“国”，子爵、男爵取“则”，是不同等级的封地。</p>
+      <p class="note"><span class="note-index">194　</span><span class="note-term">辟、任、附城：</span>新朝爵封称谓。颜师古释“辟”为君，“任”为公主；附城约相当于周制附庸。</p>
+      <p class="note"><span class="note-index">195　</span><span class="note-term">上计：</span>地方定期向中央呈报户口、赋税和治绩，供审核考课。</p>
+      <p class="note"><span class="note-index">196　</span><span class="note-term">洎：</span>同“暨”，以及。晋灼说明左与前合为七部。</p>
+      <p class="note"><span class="note-index">197　</span><span class="note-term">都内之委：</span>都内经营中央库藏；委指库中贮积。</p>
+      <p class="note"><span class="note-index">198　</span><span class="note-term">元元：</span>指平民百姓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>五月，王莽颁布官俸制度，说：“我正碰上阳九、百六两重厄运，国家经费不足，百姓不安。公卿以下，每月的俸禄只有十緵规格的布两匹，或者丝帛一匹。我每想起这件事，总是忧伤。如今厄运已经过去，府库即使还不充实，也渐渐够用一些了，自六月朔日庚寅起，按制度发放吏禄。”从四辅、公、卿、大夫、士到舆、僚，一共十五等。僚每年俸禄为六十六斛，一等一等递增，最高到四辅，年俸为一万斛。王莽又说：“‘普天之下，莫非王土；遍及国土四方，莫非王臣。’这就是以天下供养君上。《周礼》所载的膳食有一百二十种。如今诸侯各依爵位，取其同、国、则等级的封地收入；称辟、称任以及附城之人，取其封邑收入；公、卿、大夫、元士，取其采邑收入。收入多少，都有明文分等。年成丰收，就备齐礼所规定的供应；有灾害，就减去一部分，和百姓共担忧喜。待地方上报年度统计时，汇总计算；若天下幸而没有灾害，太官备足规定的膳食品目；若有灾害，就以十分为基准，按灾害程度减损膳食。东岳太师和立国将军负责东方三州、一部、二十五郡；南岳太傅和前将军负责南方二州、一部、二十五郡；西岳国师和宁始将军负责西方一州、二部、二十五郡；北岳国将和卫将军负责北方二州、一部、二十五郡。大司马负责纳卿、言卿、仕卿、作卿、京尉、扶尉、兆队、右队、中部以及左、前共七部。大司徒负责乐卿、典卿、宗卿、秩卿、翼尉、光尉、左队、前队、中部、右部，共涉及五郡。大司空负责予卿、虞卿、共卿、工卿、师尉、列尉、祈队、后队、中部及其后十郡。六司、六卿，都随各自所属的公承担所辖范围的灾害之责，也按十分为计算基准，视灾害程度扣减俸禄。郎官、随从官、京师官署中由府库付给俸禄的人员，以太官膳食的全备或减损为准，相应核定俸禄。诸侯、辟、任、附城和各级官吏也各自对辖区灾害负责。希望上下一心，劝百姓勤于耕作，使他们安定下来。”王莽订的规定如此繁碎，考核和计算都做不清，官员终究没领到俸禄，各自利用职务营私，收受贿赂以维持生活。</p></div>
+  </section>
+  <section class="section" id="section-033">
+    <h2 class="section-heading">泾水改道，朝廷把异象解成吉兆</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是月戊辰，长平馆西岸崩，邕泾水不流，毁而北行。遣大司空王邑行视，还奏状，群臣上寿，以为河图所谓“以土填水”，匈奴灭亡之祥也。乃遣并州牧宋弘、游击都尉任萌等将兵击匈奴，至边止屯。</p><p>七月辛酉，霸城门灾，民间所谓青门也。</p><p>戊子晦，日有食之。大赦天下。复令公卿大夫诸侯二千石举四行各一人。大司马陈茂以日食免，武建伯严尤为大司马。</p><p>十月戊辰，王路朱鸟门鸣，昼夜不绝，崔发等曰：“虞帝辟四门，通四聪。门鸣者，明当修先圣之礼，招四方之士也。”于是令群臣皆贺，所举四行从朱鸟门入而对策焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">199　</span><span class="note-term">邕：</span>这里通壅，堵塞。</p>
+      <p class="note"><span class="note-index">200　</span><span class="note-term">以土填水：</span>填同镇。王莽自称当土德，群臣附会《河图》，将泾水堵塞解释为对敌的吉兆。</p>
+      <p class="note"><span class="note-index">201　</span><span class="note-term">青门：</span>位于长安东面最南的一座城门，民间因其门色为青而得名。</p>
+      <p class="note"><span class="note-index">202　</span><span class="note-term">四行：</span>荐举人才的四项标准。颜师古认为比照汉光禄四科，宋人刘奉世则认为承接上文所说德行、言语、政事、文学。</p>
+      <p class="note"><span class="note-index">203　</span><span class="note-term">通四聪：</span>借用《尚书·舜典》关于虞舜敞开四门、遍听四方的记述。</p>
+      <p class="note"><span class="note-index">204　</span><span class="note-term">对策：</span>应答朝廷提出的书面政务题目。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这月戊辰日，长平馆西边的河岸崩塌，泾水被堵得流不下去，冲破河岸往北流。王莽派大司空王邑前去察看。王邑回来汇报之后，群臣祝酒，说这就是《河图》所称的“以土镇水”，是匈奴将要灭亡的吉兆。于是朝廷派并州牧宋弘、游击都尉任萌等领兵征讨匈奴，军队到了边地就停下来驻守。</p><p>七月辛酉日，霸城门失火，就是民间所称的青门。</p><p>戊子日，是该月最后一天，发生日食。朝廷大赦天下，又命公、卿、大夫、诸侯和禄秩二千石的官员按四行各推荐一人。大司马陈茂因为日食被免职，由武建伯严尤接任。</p><p>十月戊辰日，王路殿的朱鸟门发出声响，昼夜不停。崔发等人说：“虞帝舜敞开四门，好听到四处的声音。如今门发出声响，很明显是要我们修明先圣之礼，招纳四方的人才。”于是王莽令群臣全都庆贺，让按四行推举来的人从朱鸟门入宫，回答策问。</p></div>
+  </section>
+  <section class="section" id="section-034">
+    <h2 class="section-heading">句町用兵损耗益州，冯英请罢兵</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>平蛮将军冯茂击句町，士卒疾疫，死者什六七，赋敛民财什取五，益州虚耗而不克，征还下狱死。更遣宁始将军廉丹与庸部牧史熊击句町，颇斩首，有胜。莽征丹、熊，丹、熊愿益调度，必克乃还。复大赋敛，就都大尹冯英不肯给，上言“自越巂遂久、仇牛、同亭、邪豆之属反畔以来，积且十年，郡县距击不已。续用冯茂，苟施一切之政。僰道以南，山险高深，茂多驱众远居，费以亿计，吏士离毒气死者什七。今丹、熊惧于自诡期会，调发诸郡兵谷，复訾民取其十四，空破梁州，功终不遂。宜罢兵屯田，明设购赏。”莽怒，免英官。后颇觉寤，曰：“英亦未可厚非。”复以英为长沙连率。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">205　</span><span class="note-term">句町：</span>读 qú tǐng，汉代西南地方政权。前文记王莽将句町王降为侯，随后发生抵抗。</p>
+      <p class="note"><span class="note-index">206　</span><span class="note-term">颇斩首：</span>约言杀伤敌兵有相当数量。《资治通鉴》写作“颇斩首数千”。</p>
+      <p class="note"><span class="note-index">207　</span><span class="note-term">就都大尹：</span>就都是王莽改设的地方政区名，胡三省注说在蜀郡广都县设就都大尹。</p>
+      <p class="note"><span class="note-index">208　</span><span class="note-term">遂久：</span>越巂郡属县。服虔以仇牛等为越巂附近的族群。正文依旧注点明遂久、仇牛、同亭、邪豆四个名称。</p>
+      <p class="note"><span class="note-index">209　</span><span class="note-term">自诡期会：</span>自己承诺在规定日期内完成任务。</p>
+      <p class="note"><span class="note-index">210　</span><span class="note-term">十四：</span>即什四，十分之四。颜师古释为按百姓财产征收，十取其四。</p>
+      <p class="note"><span class="note-index">211　</span><span class="note-term">梁州：</span>此处指新朝所改称的原益州。“庸部”也是新朝在同一区域设置的管理名号。</p>
+      <p class="note"><span class="note-index">212　</span><span class="note-term">购赏：</span>悬赏，明定奖赏条件及数额。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>平蛮将军冯茂发兵进攻句町，士兵染上疫病，十个有六七个死去。向百姓征敛财物，十成取了五成，益州被耗空，仍没能攻取句町。冯茂被召回，下狱而死。王莽改派宁始将军廉丹和庸部牧史熊进攻句町，斩获不少，取得一些胜利。王莽召廉丹、史熊回朝。他们请求增调兵力和给养，说一定打赢了才回去。于是朝廷又大举征敛，就都大尹冯英拒绝供应，上书说：“自越巂郡遂久一带的仇牛、同亭邪豆这些族群反抗以来，已经快十年了。各郡县一直出兵抗击。后来改用冯茂，他只用临时应急的办法。僰道以南山高谷深，地势险峻，冯茂驱使许多人到那里长期留驻，耗费以亿计，官兵遭遇有毒气候，十人中死了七个。如今廉丹、史熊怕到自己立下的期限不能交代，从各郡调动兵员和粮食，又按家产征取百姓财物的十分之四。如此徒然败空梁州，到底还是不能建功。应当罢兵屯田，公开悬立赏格。”王莽怒而罢免了冯英。后来王莽稍有醒悟，说：“也不能太严厉地怪罪冯英。”便重新任冯英为长沙连率。</p></div>
+  </section>
+  <section class="section" id="section-035">
+    <h2 class="section-heading">剖验俘虏，出兵西域受挫</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>翟义党王孙庆捕得，莽使太医、尚方与巧屠共刳剥之，量度五藏，以竹筳导其脉，知所终始，云可以治病。</p><p>是岁，遣大使五威将王骏、西域都护李崇将戊己校尉出西域，诸国皆郊迎贡献焉。诸国前杀都护但钦，骏欲袭之，命佐帅何封、戊己校尉郭钦别将。焉耆诈降，伏兵击骏等，皆死。钦、封后到，袭击老弱，从车师还入塞。莽拜钦为填外将军，封劋胡子，何封为集胡男。西域自此绝。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">213　</span><span class="note-term">尚方：</span>宫廷中掌管制作器用的机构，此处指其人员。</p>
+      <p class="note"><span class="note-index">214　</span><span class="note-term">竹筳：</span>筳音庭，这里指细竹条。</p>
+      <p class="note"><span class="note-index">215　</span><span class="note-term">戊己校尉：</span>汉在西域设立的军职，新朝沿设，主管当地屯戍。</p>
+      <p class="note"><span class="note-index">216　</span><span class="note-term">但钦：</span>但为姓。前文具体记焉耆杀死西域都护但钦。</p>
+      <p class="note"><span class="note-index">217　</span><span class="note-term">皆死：</span>这里记王骏一军覆没。《汉书·西域传下》另记李崇收集残兵、退守龟兹，后来失去消息。</p>
+      <p class="note"><span class="note-index">218　</span><span class="note-term">劋胡子：</span>劋音剿，有除灭之义；子为爵位。下文男也是爵位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>翟义党人王孙庆被捕。王莽让太医、尚方的人员和手艺熟练的屠夫一同剖开他的身体，测量五脏，用细竹条探查脉络，以求知道它们从哪里开始、到哪里终结，说这样能用来治病。</p><p>这一年，朝廷派大使五威将王骏和西域都护李崇统领戊己校尉所属部队，出使西域。各国都到城郊迎接并进献贡物。西域各国先前曾杀死都护但钦，王骏想出其不意进攻，命佐帅何封和戊己校尉郭钦另领一支军队。焉耆假装投降，用伏兵袭击，王骏等人都死了。郭钦、何封随后才到，袭击当地的老人和弱者，从车师返回塞内。王莽授郭钦填外将军，封劋胡子爵，封何封为集胡男爵。自此，新朝与西域的联系断绝了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册全录《汉书》卷九十九中班固传文，自“始建国元年正月朔”至“西域自此绝”，含传中所载册命、诏书、符命、奏议。以维基文库《汉书》卷九十九中无注录文为底本，与识典古籍四库本、点校录文的颜师古集注本相参，并核国家图书馆藏《汉书评林》第48册卷首和卷尾（影印第2、26–27页）。后加颜师古及旧家注文、评林夹批随文未录。本册另作词句注释和逐段今译。分节标题为编者所加。</p><p>据四库本等校改“东狱”为“东岳”，“元锾右”为“元肱右”（“肱”的古字作“厷”），“东弟”为“东第”，“延期之述”为“延期之术”，“重门击纤”为“重门击柝”，“当坐著”为“当坐者”（据四库本），“稽侯蛳”为“稽侯狦”，“廷及”为“延及”，“左阙将军”为“左关将军”，“毒酿”为“毒蠚”，“据持”为“操持”，“鹑索”“横鹑”为“搜索”“横搜”，“马茂”为“冯茂”，“自髓众事”为“自揽众事”，“当奏行者”为“当奉行者”，“十愑布”为“十緵布”。依旧注把“遂久、仇牛、同亭、邪豆”点为并列名目。孙建奏事和“奏可”处分清叙事与奏文，合并因录文误拆的“左关将军”句。</p><p>史书所载符命、灾异和五德说，为当时用以论证政权合法性的言辞与史家的叙述。文中“匈奴”“蛮夷”“虏”等沿用史文和诏令用词。“四方”等语依文中所处礼制语境解释。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7099%E4%B8%AD">《汉书》卷九十九中《王莽传》</a>：维基文库无注录文，本册底本。</li><li><a href="https://www.shidianguji.com/zh/book/SK0704/chapter/1l9i9dttlwvg6">四库本《汉书·王莽传第六十九中》</a>：识典古籍，参校异文与正文。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/8/8e/NLC016-009900822-88_%E6%BC%A2%E6%9B%B8%E8%A9%95%E6%9E%97_%E4%B8%80%E7%99%BE%E5%8D%B7%E9%A6%96%E4%B8%80%E5%8D%B7_%E7%AC%AC48%E5%86%8A.pdf#page=2">国家图书馆藏《汉书评林》第48册</a>：《王莽传》中卷的版刻影印，正文见PDF第2–26页。</li><li><a href="https://www.chineseclassic.com/content/1546">数位经典《汉书·王莽传》第六十九</a>：带颜师古集注的录文，用以参校字词、旧注和典故。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

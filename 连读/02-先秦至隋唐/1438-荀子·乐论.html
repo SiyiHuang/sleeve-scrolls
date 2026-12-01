@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="荀子"/>
+<title>荀子·乐论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">荀子·乐论</h1>
+  <p class="book-meta">战国　荀子<span class="book-subtitle">从喜乐之情到礼乐教化</span></p>
+  <p class="book-intro">《乐论》是今本《荀子》第二十篇，回应墨家对礼乐的批评。荀子从声音怎样表达喜乐讲起，再解释礼乐怎样影响志意、行为与风俗，篇末用乡饮酒礼展示敬长、和乐和节制如何共存。可与苏洵同题的《乐论》对读。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>乐是人情</span></a></li><li><a href="#section-002"><span>同听而和</span></a></li><li><a href="#section-003"><span>乐舞整肃行列</span></a></li><li><a href="#section-004"><span>先王的喜怒有节</span></a></li><li><a href="#section-005"><span>声音足以移俗</span></a></li><li><a href="#section-006"><span>回应墨子的非乐之说</span></a></li><li><a href="#section-007"><span>所闻所见感动人心</span></a></li><li><a href="#section-008"><span>正乐引导喜乐</span></a></li><li><a href="#section-009"><span>礼乐如何作用于人心</span></a></li><li><a href="#section-010"><span>各音各器的表现</span></a></li><li><a href="#section-011"><span>乐与舞如何相合</span></a></li><li><a href="#section-012"><span>乡饮酒礼中的尊卑隆杀</span></a></li><li><a href="#section-013"><span>宴中奏乐与敬长</span></a></li><li><a href="#section-014"><span>礼成而国安</span></a></li><li><a href="#section-015"><span>乱世的征象</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">乐是人情</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫乐者，乐也，人情之所必不免也，故人不能无乐。乐则必发于声音，形于动静，而人之道，声音、动静、性术之变尽是矣。故人不能不乐，乐则不能无形，形而不为道，则不能无乱。先王恶其乱也，故制《雅》《颂》之声以道之，使其声足以乐而不流，使其文足以辨而不諰，使其曲直、繁省、廉肉、节奏足以感动人之善心，使夫邪污之气无由得接焉。是先王立乐之方也，而墨子非之，奈何！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">夫乐者，乐也：</span>前一「乐」读 yuè，音乐。后一「乐」读 lè，快乐。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">道之：</span>道，通「导」。引导前文所谓必会发见于声容的喜乐之情。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">諰：</span>《荀子集解》仍录此字。今译参郝懿行所引《礼记·乐记》的「息」，理解为停滞。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">廉肉：</span>廉指声音有棱角，肉指声音有厚度，分别表音乐的清厉与温厚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>音乐缘于人的快乐之情，这种情感人人都有，所以人离不开快乐。快乐必会在声音里发出，在举止动静间表现出来。人的行为和情性变化，也尽在这些声音和举止中流露。人不能没有快乐，快乐不能不表现出来；要是流露出来又没有规范引导，就难免乱了分寸。先王厌恶这种混乱，就制定《雅》《颂》的乐声来引导情感，使声调足以令人快乐而不至于放纵，乐章足以区分层次而不滞塞；使声调的曲折与平直、音符的繁密与简省、声音的锐利与浑厚、乐曲的节拍与转折，足以感动人的向善之心，使邪僻污浊的习气没有机会接近。这是先王制乐的方法，墨子为什么要非议它呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">同听而和</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故乐在宗庙之中，君臣上下同听之，则莫不和敬；闺门之内，父子兄弟同听之，则莫不和亲；乡里族长之中，长少同听之，则莫不和顺。故乐者，审一以定和者也，比物以饰节者也，合奏以成文者也，足以率一道，足以治万变。是先王立乐之术也，而墨子非之，奈何！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">闺门之内：</span>家庭内部。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">审一：</span>审察、确定一种统一的准则。一，取全体相协调之义。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">比物以饰节：</span>将不同器物、声音依次配合来调节乐节。比，排列、配合。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">文：</span>有章法的声调组合，即乐章之文。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以，音乐在宗庙里演奏，君臣上下共同听赏，无不相处和谐而有敬意；在家庭里，父子兄弟共同听赏，无不和谐亲爱；在乡里宗族中，长辈和晚辈共同听赏，无不和睦顺遂。所以，作乐要审定统一的准则来确定和谐的声调，配合各种乐器来修饰节拍，把不同声音合奏成有条理的乐章。这样既能使众人同循一条准则，又能应付众多变化。这是先王制乐的办法，墨子为什么要非议它呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">乐舞整肃行列</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故听其《雅》《颂》之声，而志意得广焉；执其干戚，习其俯仰屈伸，而容貌得庄焉；行其缀兆，要其节奏，而行列得正焉，进退得齐焉。故乐者，出所以征诛也，入所以揖让也。征诛揖让，其义一也。出所以征诛，则莫不听从；入所以揖让，则莫不从服。故乐者，天下之大齐也，中和之纪也，人情之所必不免也。是先王立乐之术也，而墨子非之，奈何！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">干戚：</span>干是盾，戚是斧。古代武舞持作舞具。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">缀兆：</span>礼乐舞队所站的行位和舞动范围。缀指系列的位次，兆指界域。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">要其节奏：</span>要，读 yāo，求合、应合，即使动作与音乐节拍相合。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">大齐：</span>使天下众人整齐协调的原则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以，听到《雅》《颂》的乐声，人的志向和胸襟就能开阔；执着盾牌和斧钺，练习低头抬头、弯身伸身，仪容便能端庄；在规定的舞位上行动，合着乐曲的节拍，行列便能端正，进退便能整齐。所以，乐的这种作用，用到外面，可以使出师讨伐有序；用在内部，可以使礼仪中的揖让有序。讨伐与揖让，背后的道理相同。出师讨伐，众人都听从调度；在内行礼，众人都服从礼节。音乐是使天下协调的大准则，是达到中和的纲纪，是人情中少不得的东西。这是先王制乐的办法，墨子为什么要非议它呢？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">先王的喜怒有节</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且乐者，先王之所以饰喜也；军旅鈇钺者，先王之所以饰怒也。先王喜怒皆得其齐焉。是故喜而天下和之，怒而暴乱畏之。先王之道，礼乐正其盛者也，而墨子非之。故曰：墨子之于道也，犹瞽之于白黑也，犹聋之于清浊也，犹欲之楚而北求之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">饰喜：</span>使喜悦有合于礼的表达形式。下文「饰怒」与之成对。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">鈇钺：</span>鈇，音 fū，斧。钺，大斧。并指军旅武器及惩罚的象征。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">皆得其齐：</span>齐，此处音 jì，限度、分际。喜怒各能适当表达。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">欲之楚而北求之：</span>第一个之意为往。楚在南方，向北找路比喻手段和所追求的方向相背。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再说，音乐是先王用来礼饰喜悦的，军阵与斧钺则是先王用来礼饰愤怒的。先王的喜怒各得其分寸，所以欢喜而天下响应，发怒而为暴作乱的人畏惧。先王之道，最隆盛的表现正在礼乐，墨子却非议它。所以说，墨子对于这条道，就像盲人对于白与黑，聋人对于清音浊音，又像想往楚国去却向北方找路。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">声音足以移俗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫声乐之入人也深，其化人也速，故先王谨为之文。乐中平则民和而不流，乐肃庄则民齐而不乱。民和齐则兵劲城固，敌国不敢婴也。如是，则百姓莫不安其处，乐其乡，以至足其上矣。然后名声于是白，光辉于是大，四海之民莫不愿得以为师。是王者之始也。乐姚冶以险，则民流僈鄙贱矣。流僈则乱，鄙贱则争。乱争则兵弱城犯，敌国危之。如是，则百姓不安其处，不乐其乡，不足其上矣。故礼乐废而邪音起者，危削侮辱之本也。故先王贵礼乐而贱邪音。其在序官也，曰：“修宪命，审诗商，禁淫声，以时顺修，使夷俗邪音不敢乱雅，太师之事也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">谨为之文：</span>审慎地为音乐制定合宜的节文、乐章。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">婴：</span>触犯、侵扰。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">师：</span>这里王先谦释为长，即君长。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">姚冶：</span>艳丽、妖冶。险，乖僻。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">审诗商：</span>据王先谦以同书《王制》校正，原录有「审诛商」「审诛赏」等异文。「商」是五声之一。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">太师：</span>此处为主管雅乐、诗乐教化的乐官。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>音乐进入人的内心很深，感化人也很快，所以先王谨慎制定乐章。乐声中正平和，百姓便和睦而不放纵；乐声肃穆庄重，百姓便整齐有序而不混乱。百姓和睦齐整，军队就强健，城防就牢固，敌国不敢冒犯。到了这一步，百姓无不安于居处、喜欢故乡，进而对在上的人感到满足。统治者的名声由此彰显，声誉由此远播，四海百姓都希望由这样的人做自己的君长。这是行王道的开端。乐声浮艳而乖僻，百姓就会放纵怠慢、卑鄙粗俗。放纵怠慢导致混乱，卑鄙粗俗导致争夺。混乱和争夺使军队衰弱、城防受到侵犯，敌国就能危害这个国家。如此，百姓不能安心居住，不再以家乡为乐，也不满意在上的人。所以礼乐废弛、邪僻乐声兴起，是国势危殆、疆土削减、遭受欺侮的根由。因此，先王崇尚礼乐，鄙弃邪僻的音乐。说到官职的分掌，主管音乐的太师要修明法令，审察《诗》篇曲调、辨别声律，禁绝放纵的乐声，依时整饬，使当时认为鄙陋的风俗与声调不能扰乱雅乐。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">回应墨子的非乐之说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>墨子曰：“乐者，圣王之所非也，而儒者为之，过也。”君子以为不然。乐者，圣王之所乐也，而可以善民心，其感人深，其移风易俗，故先王导之以礼乐而民和睦。夫民有好恶之情而无喜怒之应则乱。先王恶其乱也，故修其行，正其乐，而天下顺焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">墨子曰：</span>荀子概括他所反对的非乐主张。墨家的论证见今本《墨子·非乐上》。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">善民心：</span>善在此用作动词，使百姓的心向善。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">喜怒之应：</span>由爱憎而生的喜怒有相称、合宜的表达。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>墨子说：「乐，是圣王所非议的；儒者还来制礼用乐，这就错了。」君子认为并非如此。音乐正是圣王所喜爱的，而且可以使人的心地向善。它感动人深，可以改变风气、习俗，因此先王用礼乐加以引导，百姓就能和睦相处。百姓有自己的好恶，喜怒却没有合宜的表现，就会出乱子。先王厌恶这种混乱，于是修明人的行止，端正所用的乐，天下便能和顺。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">所闻所见感动人心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故齐衰之服，哭泣之声，使人之心悲；带甲婴胄，歌于行伍，使人之心伤；姚冶之容，郑、卫之音，使人之心淫；绅端章甫，舞《韶》歌《武》，使人之心庄。故君子耳不听淫声，目不视女色，口不出恶言。此三者，君子慎之。凡奸声感人而逆气应之，逆气成象而乱生焉；正声感人而顺气应之，顺气成象而治生焉。唱和有应，善恶相象，故君子慎其所去就也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">齐衰：</span>音 zī cuī，用粗麻布制成、衣边缉整的丧服。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">婴胄：</span>戴头盔。婴，戴，系着。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">使人之心伤：</span>底本作「伤」。今译从《荀子集解》载俞樾的解释，疑为「愓」之讹，形容军歌使人激昂振动。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">绅端章甫：</span>绅，礼带；端，玄端一类的礼服；章甫，古代礼帽名。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">韶：</span>传统归于舜的乐舞。同句《武》是用以表现周武王功业的乐舞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>穿起丧服，听到哭泣声，人心便悲哀；穿盔甲戴头盔，在军队行列中唱军歌，人心便激烈激荡；妩媚艳丽的仪态、郑卫的音乐，使人生出放纵的念头；束起礼带、穿礼服、戴礼帽，跳《韶》舞、唱《武》歌，人心便庄敬。所以君子不用耳朵去听放纵的声乐，不用眼睛去看迷人的女色，也不说恶言。君子对这三件事特别谨慎。凡邪僻乐声感动人，乖戾之气就应和它；乖戾之气显在行动里，混乱就会发生。端正的乐声感动人，和顺之气就应和它；和顺之气化为看得见的行动，秩序就会产生。先发声与随后应和彼此相应，善和恶各自引起同类反应，所以君子谨慎地决定舍弃什么、接受什么。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">正乐引导喜乐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君子以钟鼓道志，以琴瑟乐心，动以干戚，饰以羽旄，从以磬管。故其清明象天，其广大象地，其俯仰周旋有似于四时。故乐行而志清，礼修而行成，耳目聪明，血气和平，移风易俗，天下皆宁，美善相乐。故曰：乐者，乐也。君子乐得其道，小人乐得其欲。以道制欲，则乐而不乱；以欲忘道，则惑而不乐。故乐者，所以道乐也。金石丝竹，所以道德也。乐行而民乡方矣。故乐者，治人之盛者也，而墨子非之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">羽旄：</span>装饰舞具用的鸟羽与牦牛尾一类饰物。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">美善相乐：</span>宋本作此，《集解》从之。有些本子作「莫善于乐」；本句的「乐」取以善相悦的意思。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">金石丝竹：</span>按材质举乐器。金如钟，石如磬，丝如琴瑟，竹如笙管。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">乡方：</span>乡通「向」，方指正道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君子用钟鼓引导志意，用琴瑟使心情愉快。舞者拿盾斧舞动，用鸟羽与旄牛尾装饰，再由石磬和管乐伴奏。乐舞的清明像天，广大像地，俯仰回旋如四季运行。施行这样的乐，志意就清明；修习礼仪，行为就能合度。耳朵听得明，眼睛看得清，血气平和，风俗随之改变，天下安宁，人们以好的德行相互悦乐。所以说，乐就是快乐。君子乐于得道，小人乐于满足欲望。以正道节制欲望，就能快乐而不混乱；因欲望忘了正道，就会陷入迷惑，得不到快乐。所以，音乐用来引导快乐；金石丝竹诸类乐器用来引导人向德。正乐施行起来，百姓就会趋向正道。所以，音乐是治理、教化人的重大途径，墨子却非议它。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">礼乐如何作用于人心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且乐也者，和之不可变者也；礼也者，理之不可易者也。乐合同，礼别异。礼乐之统，管乎人心矣。穷本极变，乐之情也；著诚去伪，礼之经也。墨子非之，几遇刑也。明王已没，莫之正也。愚者学之，危其身也。君子明乐，乃其德也。乱世恶善，不此听也。於乎哀哉！不得成也。弟子勉学，无所营也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">礼别异：</span>别，区分。礼使不同身份、长幼亲疏各有规范。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">管乎人心：</span>掌管、约束人心。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">著诚去伪：</span>使诚意显明，去掉虚伪。著，显明。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">乃其德也：</span>传本文字如此。顾广圻疑「德」有误，俞樾疑原作「乃斯听也」；本版留经文旧读。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">无所营：</span>不求逐另外的事。营，经营、营求。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再说，和谐是音乐不能改变的原则，条理是礼不能改变的原则。乐使人感情相合，礼使不同身份各有分别。礼乐合起来的准则，直管着人心。探究根本而穷尽声音的变化，是乐的实质；使诚意显现，去掉虚假，是礼的常法。墨子非议它们，差点招来刑罚。贤明的君王已经去世，没有人纠正他的主张。糊涂的人学了这一套，就会使自身陷入危境。君子明白音乐的道理，那正是他的德行所在；乱世的人厌恶美善，听不进这些。唉，可悲呀，事情无法成就！弟子们勉力学习吧，别另外求逐什么。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">各音各器的表现</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>声乐之象：鼓大丽，钟统实，磬廉制，竽笙箫和，筦籥发猛，埙篪翁博，瑟易良，琴妇好，歌清尽，舞意天道兼。鼓，其乐之君邪！故鼓似天，钟似地，磬似水，竽笙、箫和、筦籥似星辰日月，鼗、柷、拊、鞷、椌、楬似万物。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">鼓大丽：</span>王先谦从「大」，说鼓体大而声大；丽取偶、彼此相配之义。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">磬廉制：</span>廉，棱角、分际；制，裁断、节制。磬为击奏的石制乐器。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">竽笙箫和：</span>本版存旧字，读竽、笙、箫皆和。王引之据相对的文句，疑「箫」当作「肃」，即竽笙之声肃和。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">筦籥：</span>筦同「管」，籥读 yuè，均是管乐器。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">埙篪翁博：</span>埙、篪读 xūn、chí。埙多陶制，篪为古竹管。俞樾认为翁博可读如滃渤，形容乐声浑厚广远。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">鼗、柷、拊、鞷、椌、楬：</span>均为古代乐器名。鼗读 táo，为小鼓。柷读 zhù，常标示乐起。鞷读 gé，为古鼓。椌、楬为木制击奏器名。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>各种声乐有各自的表现：鼓的声音宏大而相应，钟统领众乐而坚实，磬声分明而有节制；竽、笙、箫声音和谐，竹管、籥声发扬猛烈，埙与篪的声音浑厚广远，瑟声平易柔和，琴声柔婉，歌声清越而能尽其情，舞蹈则兼具天道运行的各样意象。鼓，大概是众乐的君长吧！因此，鼓像天，钟像地，磬像水，竽、笙、和谐的箫、管、籥像星辰日月，小鼓、柷、拊、鞷、椌、楬等好比种种不同的事物。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">乐与舞如何相合</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曷以知舞之意？曰：目不自见，耳不自闻也，然而治俯仰、诎信、进退、迟速莫不廉制，尽筋骨之力以要钟鼓俯会之节，而靡有悖逆者，众积意謘謘乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">46　</span><span class="note-term">诎信：</span>诎，通「屈」；信，通「伸」。指身体弯曲和伸展。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">要钟鼓俯会之节：</span>要，求合、配合。指舞姿俯仰须应合钟鼓会奏的乐节。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">众积意謘謘：</span>謘，音 chí，反复详悉。郝懿行以众音繁会而舞皆应节来解释，其清楚反复如人谆谆相告。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>怎么样才能明白舞蹈的用意？回答说，舞者的眼睛并不会看见自己的全身，耳朵也不会专听自己的动作。但是，他们俯身、仰身，或者屈伸、进退，动作的缓慢与急速，全都有清楚的分寸和节制；他们尽筋骨之力，使动作同钟鼓俯仰相会的节拍合上，没有一处错乱抵牾。众多声音和动作会合，传达的意旨多么周详明确啊！</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">乡饮酒礼中的尊卑隆杀</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾观于乡，而知王道之易易也。主人亲速宾及介，而众宾皆从之，至于门外，主人拜宾及介而众宾皆入，贵贱之义别矣。三揖至于阶，三让以宾升，拜至，献酬，辞让之节繁。及介省矣。至于众宾，升受，坐祭，立饮，不酢而降。隆杀之义辨矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">乡：</span>指乡饮酒礼，古代乡里尊贤、敬长的饮酒礼仪。《礼记·乡饮酒义》有平行记载。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">速宾及介：</span>速，邀请。宾是正宾，介为辅宾。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">献酬：</span>献是主人进酒给宾客，酬是进酒、劝酒。下文「酢」指宾客回敬。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">隆杀：</span>杀读 shài，减省。这里指礼节依受礼者身份而增减。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我看了乡饮酒礼，知道实行王道是容易的。主人亲自邀请正宾和辅宾，众宾跟随他们到门外。主人作揖迎接正宾和辅宾，然后众宾都进去。宾客尊卑的分别在这里很清楚。一路三次行揖，到台阶前又三次相让，主人这才同正宾登堂。宾客到了，主人拜迎，宾主献酒、劝酒、辞让，仪节繁多。轮到辅宾，礼节就简省了。到了众宾，登堂受酒，跪坐祭酒，起立饮下，无须回敬主人就下堂。礼节的隆重与减省，在这里就分辨清楚了。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">宴中奏乐与敬长</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>工入，升歌三终，主人献之；笙入三终，主人献之；闲歌三终，合乐三终，工告乐备，遂出。二人扬觯，乃立司正焉。知其能和乐而不流也。宾酬主人，主人酬介，介酬众宾，少长以齿，终于沃洗者焉。知其能弟长而无遗也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">53　</span><span class="note-term">工：</span>指乐工。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">三终：</span>三个演奏段落，各奏毕称一终。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">闲歌：</span>闲，读 jiàn，交替。人声歌唱和吹笙间次进行。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">扬觯：</span>觯，音 zhì，古代酒杯。扬觯即举杯以行礼。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">司正：</span>主持、监督饮酒礼，约束宾客仪节的人。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">沃洗者：</span>倒水以洗手、洗爵的役者。以此标明礼待周及。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>乐工入堂登阶，唱完三曲，主人向他们敬酒；吹笙者进来奏毕三曲，主人也向他们敬酒。然后唱歌与笙乐轮替各毕三曲，歌与众乐合奏三曲。乐工禀告音乐都演毕了，随即退下。两个人举起酒杯致酒，接着设立司正，维持礼仪。这时可以看出，众人能够和乐而不放纵。宾客向主人劝酒，主人向辅宾劝酒，辅宾再向众宾劝酒，依年龄长幼分定先后，一直到负责倒水洗爵的人。这样可以看出，敬重长者而不漏掉任何人。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">礼成而国安</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>降，说屦，升坐，修爵无数。饮酒之节，朝不废朝，莫不废夕。宾出，主人拜送，节文终遂焉。知其能安燕而不乱也。贵贱明，隆杀辨，和乐而不流，弟长而无遗，安燕而不乱：此五行者，足以正身安国矣。彼国安而天下安。故曰：吾观于乡，而知王道之易易也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">59　</span><span class="note-term">说屦：</span>说通「脱」，音 tuō。屦，音 jù，鞋。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">修爵无数：</span>爵是酒杯。依礼续饮，无固定的杯数。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">朝不废朝，莫不废夕：</span>莫，通「暮」。参《礼记·乡饮酒义》，朝饮、暮饮均有节限。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">安燕：</span>燕通「宴」。指安然宴饮。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">五行：</span>指前列五项实际行礼的表现。行读 xíng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>众人下堂脱掉鞋，再登堂就座，按礼互相举杯，没有固定次数。不过，饮酒有礼节，早间饮宴不得妨误早间的事务，晚间饮宴也不得妨误晚间的事务。宾客出门，主人下拜相送，整套礼仪到此完结。这样便知道众人能够安闲宴饮而不至于失序。身份尊卑清楚，礼节的轻重分明，和乐而不放纵，敬重长者而没有遗漏，安闲宴饮又不混乱。这五种实践，足以端正自身、安定国家。国家安定，天下也就会随之安定。所以说，我看了乡饮酒礼，就明白了王道是如何容易实行的。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">乱世的征象</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>乱世之征：其服组，其容妇，其俗淫，其志利，其行杂，其声乐险，其文章匿而采，其养生无度，其送死瘠墨，贱礼义而贵勇力，贫则为盗，富则为贼。治世反是也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">64　</span><span class="note-term">服组：</span>组是有文采的丝带。此处借指服饰华侈。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">其容妇：</span>容态过于柔媚。这是以当时的礼制观念评乱世仪容。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">匿而采：</span>匿读慝，指邪僻；采，文彩。王先谦注作虽有文采而义旨邪僻。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">瘠墨：</span>指丧葬刻薄节省。一作「瘭墨」；王先谦引郝说，以「墨」联系墨家薄葬。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>乱世的征象是：服饰奢华，举止容貌柔媚，风俗放纵，志意都追求私利，行为杂乱无章，音乐衰颓乖僻，文辞思想邪僻而徒有文采；奉养生者毫无节度，送别死者却过于俭薄；轻贱礼义而崇尚勇猛和力气，穷困就行窃，富有也成为害人的人。治理得当的时代，情形与此相反。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文据维基文库《荀子·乐论篇》经文，以王先谦《荀子集解》卷十四及识典古籍同书录文对校。全收本篇，依语意分节。通常用简体，原录简化作扩展区字的「諰」「鈇」保留可通读的传统字形，「曓」作「暴」。职官引文「审诛商」据王先谦以《王制》校为「审诗商」；保留「心伤」「竽笙箫和」并于随文注列异说。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/荀子/樂論篇">《荀子》第二十篇《乐论》</a>：维基文库通行经文，核对本篇起讫及全部原文。</li><li><a href="https://zh.wikisource.org/zh-hant/荀子集解/卷十四">王先谦《荀子集解》卷十四</a>：据清光绪十七年刻本录入，参照校勘和旧注所列异说。</li><li><a href="https://www.shidianguji.com/book/CADAL02091525/chapter/1lb182ix0e0w0">识典古籍《荀子集解》卷十四</a>：大学数字图书馆国际合作计划藏本电子录文，复核卷次、篇序和文字。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

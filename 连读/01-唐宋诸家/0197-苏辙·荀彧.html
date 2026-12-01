@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>荀彧 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">荀彧</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第十九篇</span></p>
+  <p class="book-intro">面对为曹操加九锡的倡议，荀彧为何反对？苏辙逐一驳回两种动机解释，把问题转向曹氏取得帝位的时机和方式。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>反对加九锡</span></a></li><li><a href="#section-002"><span>急取与徐待</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">反对加九锡</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>荀文若之于曹公，则高帝之子房也。董昭建九锡之议，文若不欲，曹公心不能平，以致其死，君子惜之。或以为文若先识之未究，或以为文若欲终致节于汉氏。二者皆非文若之心也。文若始从曹公于东郡，致其算略，以摧灭群雄，固以帝王之业许之矣，岂其晚节复疑而不予哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">文若：</span>荀彧的字。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">高帝之子房：</span>汉高祖的谋臣张良，字子房。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">董昭：</span>东汉末年曹操谋臣。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">九锡：</span>天子赐给功臣的九种礼器和待遇，后世常见于权臣受禅之前。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">东郡：</span>荀彧离开袁绍后投靠曹操之地，曹操当时任东郡太守。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>荀彧对于曹操，就像张良对于汉高帝。董昭提出授给曹操九锡，荀彧不赞成，曹操心里不能平静，竟导致荀彧的死，君子替他惋惜。有人认为荀彧先前看事情没有看透，也有人认为他想最终对汉室尽忠。这两种说法都不是荀彧的本心。荀彧当初到东郡追随曹操，贡献谋划来摧灭群雄，本来就以帝王事业期许曹操，怎会到后来反而怀疑他、不愿支持他呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">急取与徐待</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>方是时，中原略定，中外之望属于曹公矣，虽不加九锡，天下不归曹氏而将安往？文若之意，以为劫而取之，则我有力争之嫌，人怀不忍之志，徐而俟之，我则无嫌而人亦无憾。要之必得而免争夺之累，此文若之本心也。惜乎曹公志于速得，不忍数年之顷，以致文若之死。九锡虽至，而禅代之事，至子乃遂。此则曹公之陋，而非文若之过也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">属：</span>归向。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">力争：</span>用强力争夺。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">数年之顷：</span>短短几年。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">禅代：</span>以君主禅让名义改朝换代。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>当时中原已经大体平定，朝廷内外的期望都归向曹操。即使不加九锡，天下不归曹家，还能归谁呢？荀彧的意思是，靠强力夺取，自己就有争夺的嫌疑，别人则心有不忍；慢慢等下去，自己不会招来嫌疑，别人也不会有遗憾。终归能够得到天下，还能免去争夺的恶果，这就是荀彧的本心。可惜曹操一心求快，等不了短短几年，竟导致荀彧的死。九锡虽然得到了，改朝换代的事却到曹操儿子那里才办成。这是曹操的浅陋，是不得归罪于荀彧的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库标点本《历代论》卷三，参校四库本《栾城后集》卷九。四库本首句作「汉高帝」，底本「高帝」指涉相同，保留底本文字。《三国志》说荀彧对董昭提出曹操应进爵国公、加九锡的意见表示反对，曹操由此不平；本传说荀彧在寿春忧薨，裴松之注引《魏氏春秋》又有空食器与饮药之说。苏辙所推定的动机属于史论。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B703#%E8%8D%80%E5%BD%A7">《历代论》卷3·荀彧</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B709">《栾城后集》卷9</a>：四库全书本，参校篇目及正文</li><li><a href="https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B710">《三国志》卷十</a>：荀彧传及裴松之注</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

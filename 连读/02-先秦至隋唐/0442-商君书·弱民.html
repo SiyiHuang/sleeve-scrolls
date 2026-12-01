@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="传统题商鞅撰"/>
+<title>商君书·弱民 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">商君书·弱民</h1>
+  <p class="book-meta">先秦　传统题商鞅撰<span class="book-subtitle">第二十篇</span></p>
+  <p class="book-intro">篇名所说「弱」主要指民众缺少独立于君主授予的权势和资源。文章反复换用「强」「弱」评价百姓、军力及国势，需要逐句辨明所指。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>民弱则可役，民强则抗上</span></a></li><li><a href="#section-002"><span>控制取利途径与爵赏的吸引力</span></a></li><li><a href="#section-003"><span>职业滋生的「六虱」与国力</span></a></li><li><a href="#section-004"><span>楚国的条件与法令的作用</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">民弱则可役，民强则抗上</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>民弱国强，民强国弱，故有道之国，务在弱民。朴则强，淫则弱；弱则轨，淫则越志；弱则有用，越志则强。故曰：「以强去强者弱，以弱去强者强。」民善之则和，利之则用；用则有任，和则匮；有任乃富于政。上舍法，任民之所善，故奸多。民贫则力富，民富则淫，淫则有虱。故民富而不用，则使民以食出爵，爵必以其力，则农不偷。农不偷，六虱无萌。故国富而民治，重强。兵易弱难强，民乐生安佚，死难难正，易之则强。事有羞，多奸寡；赏无失，多奸疑。敌失必利，兵至强威。事无羞，利用兵，久处利势，必王。故兵行敌之所不敢行，强；事兴敌之所羞为，利。法有，民安其次；主变，事能得齐；国守安，主操权利。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">轨：</span>守规矩，循法令。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">越志：</span>私欲越出了限制。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">民善之则和：</span>句法有疑，以下「和则匮」亦有传本异同，译文依本篇总体论旨试通。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">虱：</span>侵耗社会的弊害，犹如寄生的虱虫。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">安佚：</span>贪图安逸；「佚」通「逸」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>民众势弱，国家便强；民众势强，国家便弱。所以擅长治国的国家，务在弱民。民众质朴，国家就强；民众放纵，国家就弱。民众势弱就遵守准则，行为放纵就使欲望越出限制。民众势弱可以为国家所用，欲望越出限制，势力便会强大。所以说，用强势的民众除掉强敌，国家反而弱；用弱势的民众除掉强敌，国家反而强。民众对上所善待的会和顺，上给他们好处就可役使他们。能够役使，便可以使他们任事；和顺而不受约制，就会有所匮乏；有了职任的人，便在政事中谋求富裕。君主抛开法令而委任百姓所称善的人，所以奸邪就多。民众贫穷则有充足的劳力可用；民众富裕，就会放纵；民众放纵，便产生危害国家的弊病。所以民众富裕而不能役使，就让他们缴纳粮食求得爵位。爵位必须通过他们自己的劳力取得，务农就没有懈怠的。农事不懈怠，六种弊病无从发生。因此国家富裕、百姓守治，国势便更加强盛。兵力容易变弱，难以变强。民众乐生、贪图安逸，难以使他们不避死难。改变这种情势，兵力就强。事情有羞耻之戒，行奸的人就少；奖赏没有失误，企图奸诈的人就会迟疑。敌方有失着，我方必有好处，出兵就有强大的威势。办有利之事而不讳避，则用兵有利；长久居于有利的地位，必能称王。所以军队走敌人不敢走的路，就能强；举措办敌人耻于办的事，就能获利。已有法令，百姓就安于秩序；君主能够应变，政事就能妥善处置；国家守住安定，君主就掌握权势和利益。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">控制取利途径与爵赏的吸引力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故主贵多变，国贵少变。利出一孔，则国多物；出十孔，则国少物。守一者治，守十者乱。治则强，乱则弱，强则物来，弱则物去。故国致物者强，去物者弱。民辱则贵爵，弱则尊官，贫则重赏。以刑治民则乐用，以赏战民则轻死。故战事兵用曰强。民有私荣，则贱列卑官；富则轻赏。治民羞辱以刑，战则战。民畏死事乱而战，故兵农怠而国弱。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">一孔：</span>专设的获取利益的渠道。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">私荣：</span>脱离君主爵赏体系而在民间取得的荣誉。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以君主贵在能多方应变，国家贵在少变。利益从一个孔道流出，国家物资就多；从十个孔道流出，国家物资就少。守住一条途径便有秩序，守着十条途径便会混乱。有秩序就强，混乱就弱；强就使财货流来，弱就使财货流走。所以能招致财货的国家强，财货外流的国家弱。民众地位低下，就看重爵位；自身势弱，就尊崇官职；财力贫乏，就看重奖赏。用刑罚治理，就容易让百姓接受役使；用奖赏动员百姓作战，他们就不惜死。能办军务、让兵力派上用场，就叫作强。如果民众在私下另有获取荣誉的途径，就会轻视爵位、看低官职；民众富裕，就轻视奖赏。平时用刑罚整治羞辱性的行为，需要打仗时，民众就能参战。民众畏死，政事又乱，却还要出战，则军务农业都会松弛，国家变弱。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">职业滋生的「六虱」与国力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>农商官三者，国之常官也。农辟地，商致物，官治民。三官生虱六；曰岁，曰食，曰美，曰好，曰志，曰行。六者有朴，必削。农有余食，则薄燕于岁。商有淫利，有美好伤器。官设而不用，志行为卒。六虱成俗，兵必大败。法枉治乱，任善言多；治众国乱，言多兵弱。法明治省，任力言息；治省国治，言息兵强。故治大国，小；治小国，大。政作民之所恶，民弱；政作民之所乐，民强。民弱国强，民强国弱。政作民之所乐，民强；民强而强之，兵重弱。政作民之所恶，民弱；民弱而弱之，兵重强。故以强重弱，削；弱重强，王。以强攻强，弱，强存；以弱攻弱，强，强去。强存则削，强去则王。故以强攻弱，削；以弱攻强，王也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">曰岁，曰食，曰美，曰好，曰志，曰行：</span>六虱的列举传文简奥，分别从农、商、官的弊害提出。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">治大国，小；治小国，大：</span>以大小两端谈施政规模，语义有不同解读。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">兵重弱：</span>军队更加衰弱。「重」读 chóng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>农、商、官是国家固定的三种职分。农开垦土地，商招致货物，官治理百姓。这三种职分可能生出六种弊害，叫作岁、食、美、好、志、行。这六种与百姓的质朴并存，也必使国家被削弱。农人有余粮，就轻慢一年的时务而安逸；商人有过多的收益，就有华美和嗜好来损害实用器物；设置官职而不任事，就会用心志和品行一类标榜来敷衍职事。六类弊害形成风气，军队必遭大败。法令失当，政事紊乱，就会任用善言的人；治理头绪多，国家就乱，言论多而军队弱。法令明确、政事简省，就会任用出力者、使空谈平息；政事简省而国家有条理，言论平息则兵力强。所以治大国要把事情简省，治小国要有使它壮大的规模。执政推行民众厌恶的事，民众势力就弱；推行民众喜爱的事，民众势力就强。民众势弱，国家强；民众势强，国家弱。推行民众喜欢的事，民众势强，再让他们强下去，军队便更加弱。推行民众厌恶的事，民众势弱，再使他们弱下去，军队便更强。所以依恃强民而使国力更弱，国家会被削弱；依恃弱民而使国力叠加强盛，国家能称王。用强民对抗强敌，国力变弱，强敌还在；用弱民对抗敌方的弱处，国力变强，强敌被消除。强敌还在，国家就受削弱；强敌消除，国家就能称王。因此，用强民去攻弱者，国家反会受损；用弱民攻强敌，才能成就王业。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">楚国的条件与法令的作用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>明主之使其臣也，用必加于功，赏必尽其劳。人主使其民信如日月，此无敌矣。今离娄见秋毫之末，不能以明目易人；乌获举千钧之重，不能以多力易人；圣人之存体性也，不能以相易也。今当世之用事者，皆欲为上圣，举法之谓也。背法而治，此任重道远而无马牛，济大川而无舡楫也。今夫人众兵强，此帝王之大资也。苟非明法以守之，与危亡为邻。故明主察法。境内之民，无辟淫之心；游处之士，迫于战阵；万民疾于耕农；有以知其然也。楚国之民，齐疾而均，速若飘风；宛鉅铁鉇，利若蜂虿；胁蛟犀兕，坚若金石。江汉以为池，汝颍以为限，隐以邓林，缘以方城。秦师至鄢郢，举若振槁，唐蔑死于垂沙，庄蹻发于内，楚分为五，地非不大也，兵非不众也，甲兵财用非不多也，战不胜，守不固，此无法之所生也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">离娄：</span>传说中目力过人的人。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">乌获：</span>秦国著名力士。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">宛鉅铁鉇：</span>宛地铁制的兵器。「鉇」可借为矛类名称。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">鄢郢：</span>楚国的鄢与郢，白起先后攻取。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">唐蔑：</span>楚将，另见写作「唐眜」「唐昧」。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">庄蹻：</span>此处指楚国内部起事者；与后世记载入滇的同名者是否同一人，不能仅从本文决定。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贤明的君主役使臣子，一定让任用落到有功者的身上，所给奖赏一定与他们的劳绩相称。君主对待百姓，信用可靠如日月运行，这样便无人可敌。离娄能见到秋毫的尖端，却不能拿明亮的眼睛去同别人交换；乌获能举起千钧重物，却不能把过人的力气换给别人；圣人有自身禀性，也不能和别人相互交换。当今掌权的人都想成为最高等的圣人，所谓办法就是推行法令。背离法令而治理，就像担子沉重路途遥远却没有牛马代劳，要渡大河却没有船桨。人口多、兵力强，这是帝王的重要资本。如果不借明确的法令守住这些条件，就与危亡相邻。所以贤明的君主审慎对待法令。国内百姓没有邪僻放纵的心思，游居的士人被促使参战，众百姓尽力耕田。以下便能看出为什么如此。楚国民众整齐敏捷，快如疾风。宛地大铁制成的兵器，锋利如蜂虿的毒刺；用蛟鳄与犀兕皮做的军甲，坚固如金石。长江、汉水作护城河，汝水、颍水作边界，邓林作为屏蔽，方城作为城障。秦兵攻到鄢、郢，攻取就像摇落枯木一样。唐蔑死在垂沙，庄蹻在内部起事，楚国分裂为五。楚地不算小，楚兵不算少，武器和财物也不算不充足，可是作战不能获胜，防守不能稳固。照本篇的判断，这都起于法度不明。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>依维基文库《商君书》卷五第二十篇，收到「此无法之所生也」止。对读中国哲学书电子化计划本，篇首通常作「民弱国强，国强民弱」；本录取卷本「民弱国强，民强国弱」，与下文同样措辞照应。「民善之则和」「六者有朴」等语传文有疑，保留底本，按文脉试译。</p><p>楚国一段把外战、内乱并举，旨在证明比土地、军备更重要的是明法；这是作者选取史事得出的判断，篇中并置的事件不必视为同时发生。</p><p>分节标题为编者所加。本册词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%95%86%E5%90%9B%E6%9B%B8/%E5%8D%B7%E4%BA%94">维基文库《商君书》卷五</a>：取第二十篇《弱民》</li><li><a href="https://ctext.org/text.pl?if=en&amp;node=58726">中国哲学书电子化计划《商君书·弱民》</a>：对读同篇字句和英译所据解释</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

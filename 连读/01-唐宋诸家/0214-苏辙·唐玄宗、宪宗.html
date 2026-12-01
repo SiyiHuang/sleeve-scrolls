@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>唐玄宗、宪宗 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAU0AA8AAAAACgwAAAThAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYQtGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGGwAJEZWc30n+cMAN2ahAbsdYgjOVOd4wczBDKdtl/2282CPFtVxiPXLFUv6n3O/zOoJqjezZfWAFgAqQoxl8NAsXYUioGBXhUj7CAZ0F42r2YL6V0AEnIkIdbHAHm1QK2E4BMHhugZsNfGRNsBdIlXDh7cCnC104yoCbRW0sHFNsTcCsQCJPE4gCXtRv8EVj39+39ls0EiJvMNuveBL7anH/3dz5zjl4KN6gEQst+8Tlfk+aI+Fl2wNMqIsHbgtLNC8MZI4fbnCcRiHEmgyTPuJ6Itr+X62pvZ1TUagy/sa/sFE2wsVlL7R/AcUbLINH8Kwbo0oKVedVWaGsZKUrlOyjNk1OF80KsbH6uXrtkQSo0O62EtytnXKbjd+6Chy2ci9Am63cF1Jn40qY4pEQjh+LSLIVHEDCYuHgsfgQ8mkiMiqTUSRyNu6hhOYceHBLGx68yFSRAnJlosEjhM4lho4NAeeGgmAlUJCmThG1hAyPiqVQ2fhBE5LvJSs1+k1zVE7NdFoYp5V56lhPhAgfLvyqvgdULrH096NIMRiKa2b/D/z7mbHSTt78v4m4QRxJ04uH+foVv/g7XFPKFgcfe2Mhoj3lYHnyw7Zui4e67ZRXOEhcCv8GqesaX+OIvk7TXpAKZ2E2COxOaB2BPSM1e27TGz8am4OHroKK9OP7fz1kEcQOeTkE/08gMIIYC3Uq9Yl+6dQO72Zq9bds6UbZZtk/2jnjvQfX6JDt58Wd+V0e8v498fQ7CJVT1UP38n76PVtE43jSb6z7/BpMxren1kM4aP5ueovPELmH8XeFWe0IjXtep30VdYh8tdF/l7LKk9fQtGDOz3r3h/uxgl1fMetfR6IDK/XtDa3Y0hRgBPHlqU3Eh2ekjx2PLuk3JnypnTd/ZQQFxaRX/7aob1Y3S82Pdn9gWm3n5dJ/xZvxsmFwv5of7L5T/Zk9WgeaA4EqJhbUNC+rwAKKAWdzrp2mK2fkjJyRM3JmpZlowMU5v0WjFNK7VOAQ/yqumghBqmbj4E4sdk9rZ2yteILsFSh5EyoAAaQuaEc3DoL8PAQo6a/HJDC8IvC3Q39gfPl1vq9AIAVn/tb1WPL2l5eZ7/BtO1n/I5zF5CnnyBiAgJI3/w+Qv+tjz5twoCDptnKKMxKo1COjEj7gCreKuBQrBomhpUxqKUtXbM1eKQ6bTyVO88FeRSIpTz53SxAnXhKXDaCsfl1woNIQwTIjirw9KSkXxzoneB+BU8hNWcG1HMQEQUsJyHFCcC5kE/XYEUEXg9AkCbK4tLS8fQZFCkmJkhniuJSxwxnvChuZkzW8xEhoU6ct1LIlLSdsBohBf9swRXpPyUTyx5MWXQjFqKMscvDtFJQhqiCWKgYgMnJfKpR1rnn8aZEvL0cC6zOWA2TwvHEgzqjYGwWDwziSCMRAbKyzDlqg0D8LHD5CgPWTe4X2ea3T1q0HzeZBlQsnwam2PQkc1arHBRJvo1s4xSDjB6BU4GH0jGYJ6bLS9WW8HJgQDBFe02XH3Bie371HLNtWoFG9mDBYv2JqbAZOyWB7JIGi9SE9cLNhraTDMkyrbQAZ+yMRqX6dkuAgMWIruKI4SMeymDSYZ82uxHsfh0rtkgcccnns8HyW9VTp95fHgEPIossaH8LI56cjU7jDlvJKRJA9DAAA) format("woff2");unicode-range:U+2B7F9;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">唐玄宗、宪宗</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第三十七篇</span></p>
+  <p class="book-intro">以唐太宗拒绝言利为对照，比较玄宗、宪宗何以同样能在起初任用贤才，却都在局势好转后使聚敛之臣得进。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>安定前后的任人变化</span></a></li><li><a href="#section-002"><span>同样重财，为何祸害有别</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">安定前后的任人变化</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐玄宗、宪宗，皆中兴之主也。玄宗继中、叡之乱，政紊于内，而外无藩镇分裂之患，约己任贤，而贞观之治可复也。宪宗承代、德之弊，政偾于朝，而畿甸之外皆为畔国，将以求治，则其势尤难。虽然，二君皆善其始，而不善其终，所以失之者一道也。齐桓公用管仲、隰朋，九合诸侯，一匡天下，为五伯首。及管仲死，用竖刁、易牙，身死不得葬。五公子争立，伯业随毁。盖中人可以上下。此三君者，皆中主耳，方其起于忧患厄困之中，知贤人之可任以排难，则勉强而从之，然非其所安也。及其祸难既平，国家无事，则其心之所安者佚乐，所悦者谀佞也，故祸发皆不旋踵，若合符节。昔太宗既平天下，始任房玄龄、杜如晦、魏徵，终用长孙无忌、岑文本、褚遂良，帝亦恭俭节用，去冗官，节浮费，内无宫掖侈靡之奉，旁无近幸赐予之失。贞观之治，斯已过半矣。持书御史权万纪尝言：「宣饶部中凿山冶银，岁可取数百万缗以佐国用。」帝怒骂曰：「吾所乏忠言嘉谟，有益于民者耳！汝为御史，不能进贤退不肖，而訹吾以利，岂谓我汉桓、灵耶？」斥去不用。于是士莫敢以利言者。故房、杜诸人得效其忠力，以致贞观之盛。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">畿甸：</span>京城附近由中央控制的区域。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">中主：</span>才具中等、善恶取舍容易随境改变的君主。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">訹吾以利：</span>以财利诱惑我。訹读 xù。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐玄宗和宪宗都是中兴之主。玄宗继承中宗、睿宗时代的混乱，朝廷政治紊乱，却还没有藩镇割据之患；自己节制、任用贤能，就可再达到贞观之治。宪宗接下代宗、德宗留下的弊病，朝政失序，京城以外几乎都是叛离的地方，要恢复治理尤其难。即便如此，两人都善始而不善终，失误出于同一原因。齐桓公任用管仲、隰朋，多次联合诸侯，整顿天下，成了五霸之首。管仲死后，桓公任用竖刁、易牙，死了不能入葬，五位公子相争，霸业随之毁灭。中等才质的人可以走上坡，也可以走下坡。这三位君主，原都是才质居中的人。在忧患困苦中兴起，知道贤人可排难，便勉强听从，心里并不以此为安。祸患平定、国家无事，安心的是享乐，喜欢的是谀媚，因此祸患很快发生，情形彼此吻合。太宗平定天下，起先用房玄龄、杜如晦、魏徵，后来用长孙无忌、岑文本、褚遂良，自己恭俭节用，裁去冗官，削减浮费，宫廷没有奢侈供给，也不过度赏赐近幸，贞观之治的事已经做了大半。御史权万纪说，宣州、饶州可以开山冶银，每年取数百万缗以助国用。太宗怒斥，我所缺的是有益于百姓的忠言良策！你当御史，不荐贤退奸，拿财利引诱我，难道以我为汉桓、灵帝？于是将他斥退不用。士人从此不敢进言求利，房玄龄、杜如晦等得以尽心尽力，促成贞观盛世。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">同样重财，为何祸害有别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及玄宗初用姚崇、宋璟、卢怀慎、苏颋，后用张说、源乾曜、张九龄；宪宗初用杜黄裳、李吉甫、裴垍、裴度、李绛，后用韦贯之、崔群。虽未足以方驾房、杜，然皆一时名臣也。故开元、元和之初，其治庶几于贞观。然玄宗方用宋璟，而宇文融以括田幸，遽至宰相，后虽以公议罢去，而思之不已，谓宰相曰：「公等暴融恶，朕已罪之矣。然国用不足，将奈何？」裴光庭等不能答。融既死，而言利者争进。韦坚、杨慎矜、王𫟹日以益甚，至杨国忠而聚敛极矣。故天宝之乱，海内分裂，不可复合。宪宗方平淮蔡，裴度未及还朝，而程异、皇甫镈皆以利进。度三上书极论不可。帝以天下略平，欲崇台池宫观以自娱乐，异、镈揣知其意，数贡羡财以顺所欲。故度卒逐去，而异、镈皆相。不三年而祸发于宦官。盖玄宗在位岁久，聚敛之害遍于天下，故天下遂分。宪宗之世，其害未究，故祸止于其身。然方镇之强，宦官之横，遂与唐相终始，可不哀哉！呜呼，太宗之恭俭，所忍无几耳，而福至于不可胜尽；玄、宪之淫佚，所获无几耳，而祸至于不可胜言。而世主终莫之悟，覆车相寻，不绝于世，盖未之思欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">括田：</span>清查登记未入籍的田地。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">淮蔡：</span>淮西军镇，以蔡州为治所。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">羡财：</span>超额收入、财用盈余。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>玄宗先用姚崇、宋璟、卢怀慎、苏颋，后用张说、源乾曜、张九龄；宪宗先用杜黄裳、李吉甫、裴垍、裴度、李绛，后用韦贯之、崔群。虽不能和房玄龄、杜如晦同列，也都是一时名臣。因此开元、元和之初，治理近于贞观。然而玄宗正用宋璟，宇文融因清查田地得宠，很快当上宰相。后来虽因公议罢了他的官，玄宗仍念念不忘，问宰相，你们揭发宇文融的恶行，我已经惩办了他。可是国家经费不足，怎么办？裴光庭等答不上来。宇文融死后，谈财利的人争着求进，韦坚、杨慎矜、王𫟹越做越过分，到杨国忠聚敛达于极点。所以天宝年间大乱，天下分裂，不能再合。宪宗刚平淮蔡，裴度还没回朝，程异、皇甫镈已经凭理财进身。裴度三次上书极力反对。宪宗觉得天下大致平定，想多建台池宫观自娱，二人猜到他的意思，屡次进献多征的收入，以遂他的欲望。裴度最终被逐，程异、皇甫镈都做了宰相。不到三年，宦官便生变。玄宗在位很久，聚敛的危害遍及天下，因此天下分裂；宪宗时，危害还没发展到底，灾祸便止于他本人。然而军镇日强、宦官专横，却始终跟着唐朝，怎能不悲痛？太宗恭俭，所忍受的不过一点，福祉却极多；玄宗、宪宗纵欲，所获得的也不过一点，祸患却说不尽。世上的君主始终不悟，旧日的覆辙一再重演，大概没想过这个道理吧。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>标点底本题作《唐玄宗、宪宗论》，册名按指南。四库本“裴洎”，据底本和《旧唐书·裴垍传》存“裴垍”；“中、叡”四库本作“中、睿”。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B705#%E5%94%90%E7%8E%84%E5%AE%97%E3%80%81%E6%86%B2%E5%AE%97%E8%AB%96">《历代论》卷5·唐玄宗、憲宗論</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B711">《栾城后集》卷11</a>：四库全书本，参校篇目及正文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

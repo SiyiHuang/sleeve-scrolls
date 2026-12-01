@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>谏论上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">谏论上</h1>
+  <p class="book-meta">北宋　苏洵<span class="book-subtitle">《谏论》组篇之 1／2</span></p>
+  <p class="book-intro">本篇属于指南所列《谏论》。从「直谏与讽谏」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>谏论上 · 直谏与讽谏</span></a></li><li><a href="#section-002"><span>谏论上 · 五种方法各如何见效</span></a></li><li><a href="#section-003"><span>谏论上 · 机辩辅忠心</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">谏论上 · 直谏与讽谏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古今论谏，常与讽而少直。其说盖出于仲尼。吾以为讽、直一也，顾用之之术何如耳。伍举进隐语，楚王淫益甚；茅焦解衣危论，秦帝立悟。讽固不可尽与，直亦未易少之。吾故曰：顾用之之术何如耳。然则仲尼之说非乎？曰：仲尼之说，纯乎经者也。吾之说，参乎权而归乎经者也。如得其术，则人君有少不为桀、纣者，吾百谏而百听矣，况虚己者乎？不得其术，则人君有少不若尧舜者，吾百谏而百不听矣，况逆忠者乎？然则奚术而可？曰：机智勇辩如古游说之士而已。夫游说之士，以机智勇辩济其诈，吾欲谏者，以机智勇辩济其忠。请备论其效。周衰，游说炽于列国，自是世有其人。吾独怪夫谏而从者百一，说而从者十九，谏而死者皆是，说而死者未尝闻。然而抵触忌讳，说或甚于谏。由是知不必乎讽，而必乎术也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">与、少：</span>赞同、轻视。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">伍举：</span>楚臣，曾以隐语规谏。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">茅焦：</span>以直接进谏触动秦始皇。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">经、权：</span>常道与随具体情势而行的变通。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古往今来论进谏，常赞成委婉劝告，轻视直言。这说法大概出自孔子。我以为婉讽、直说在进谏这件事上是一回事，只看用它们的办法怎样。伍举进隐语，楚君却越发恣纵。茅焦解下衣服直陈危言，秦始皇马上醒悟。讽谏不能全盘赞同，直谏也不轻易可轻视，所以只看采用的方法怎样。那么孔子的话错了吗？答，孔子的说法完全从常道来说。我说的则参入权变，最终仍回归常道。若方法得当，君主只要不全像夏桀与商纣，我进谏一百次便听一百次，何况肯虚心的人？若方法失当，君主只要略不及尧舜，我进谏一百次也无一次被听从，何况厌恶忠言的人？什么方法才好？答，有古代游说之士的机智、勇气和辩才而已。游说用机智勇辩以行欺诈，我要谏者以机智勇辩来落实忠诚。请让我具体说其效果。周朝衰微，游说盛行于各国，从此各代都出这类人。我只奇怪，进谏而被听从的百中一人，游说而被听从的十有九人，进谏而死的比比皆是，游说而死的却没听说。然而冒犯忌讳，游说有时比进谏更重。可见一定要有方法，并不一定要讽谏。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">谏论上 · 五种方法各如何见效</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>说之术可为谏法者五，理谕之，势禁之，利诱之，激怒之，隐讽之之谓也。触龙以赵后爱女贤于爱子，未旋踵而长安君出质；甘罗以杜邮之死诘张唐，而相燕之行有日；赵卒以两贤王之意语燕，而立归武臣，此理而谕之也。子贡以内忧教田常，而齐不得伐鲁；武公以麋鹿胁顷襄，而楚不敢图周；鲁连以烹醢惧垣衍，而魏不果帝秦，此势而禁之也。田生以万户侯启张卿，而刘泽封；朱建以富贵饵闳孺，而辟阳赦；邹阳以爱幸悦长君，而乐王释，此利而诱之也。苏秦以牛后羞韩，而惠王按剑太息；范睢以无王耻秦，而昭王长跪请教；郦生以助秦凌汉，而沛公辍洗听计，此激而怒之也。苏代以土偶笑田文，楚人以弓缴感襄王，蒯通以娶妇悟齐相，此隐而讽之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">触龙、长安君：</span>赵臣触龙说动赵太后送其子长安君入齐做人质。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">杜邮：</span>秦赐死白起处。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">田生、闳孺、长君：</span>分别见《史记》中的刘泽、辟阳侯及邹阳事迹。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">土偶、弓缴、娶妇：</span>用泥偶遇水、射鸟系绳、再嫁故事讽喻。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>游说的方法可以拿来进谏的有五项，讲道理使人明白，用形势约束他，以利益引导他，激起他的愤怒，用隐语委婉劝他。触龙用赵太后疼爱女儿胜过儿子的道理说服她，转眼长安君就出国做人质。甘罗拿白起在杜邮被赐死反问张唐，张唐赴燕为相的日子便定了。赵国一个士卒以两位贤王的立场劝燕，燕立即把武臣放回赵。这是讲道理使人明白。子贡用国内的忧患劝告田常，齐国就不能攻鲁。武公用麋鹿将来出没都邑的话吓住楚顷襄王，楚就不敢图谋周室。鲁仲连以烹杀制酱的命运威吓辛垣衍，魏终于不奉秦为帝。这是拿形势约束人。田生用封万户侯的好处启导张卿，于是刘泽得封。朱建以保住富贵引闳孺帮忙，辟阳侯得赦。邹阳用亲爱信任的关系取悦王长君，于是乐王被释放。这是以利益引导。苏秦说当牛屁股可耻，羞激韩王，韩王按剑长叹。范雎用秦人心中没有君王的话使秦君感到羞辱，秦昭王直身跪下请教。郦食其用帮助秦、压过汉的话激刘邦，刘邦停止洗脚听他的计策。这是刺激他们愤怒。苏代用泥偶嘲笑孟尝君田文，楚人用系绳的箭打动襄王，蒯通用娶妇的故事让齐相醒悟。这是用隐语婉劝。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">谏论上 · 机辩辅忠心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>五者，相倾险诐之论，虽然，施之忠臣足以成功。何则？理而谕之，主虽昏必悟；势而禁之，主虽骄必惧；利而诱之，主虽怠必奋；激而怒之，主虽懦必立；隐而讽之，主虽暴必容。悟则明，惧则恭，奋则勤，立则勇，容则宽，致君之道尽于此矣。吾观昔之臣言必从，理必济，莫如唐魏郑公，其初实学纵横之说，此所谓得其术者欤？噫！龙逢、比干不获称良臣，无苏秦、张仪之术也；苏秦、张仪不免为游说，无龙逢、比干之心也。是以龙逢、比干吾取其心，不取其术；苏秦、张仪吾取其术，不取其心，以为谏法。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">险诐：</span>险僻偏邪。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">魏郑公：</span>魏征，封郑国公。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">龙逢、比干：</span>传统叙事中分别因谏夏桀、殷纣而死的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这五种原是相互倾轧的险僻说法，但由忠臣用于进谏，足可成事。为什么？用道理劝明白，君即昏昧也必醒悟。用形势约束，君即骄横也必畏惧。用好处引领，君即懈怠也必奋发。激起怒气，君即怯弱也会有决断。婉言讽劝，君即暴躁也必能容纳。醒悟便明察，畏惧便谨敬，奋发便勤勉，有决断便勇敢，有所容便宽厚。辅助君主的道理尽于此。我看以往臣子进言必被采用、主张必能实现的，没有超过唐朝魏郑公的。起初他实曾学习纵横游说的说法，这便叫得其方法吧。唉，龙逢、比干不能成就良臣的事功，因为没有苏秦、张仪的办法。苏秦、张仪终于只是游说之士，因为没有龙逢、比干的心。我因此取龙逢、比干的心，取苏秦、张仪的办法，合起来作为进谏的方法。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《谏论上》。</p><p>组篇导读　上篇从游说故事中提炼进谏的方法，下篇转向君主如何使人在风险下仍肯进谏。两篇合读，可分别检验臣与君的责任。</p><p>组篇校读　底本据维基文库《嘉祐集》卷九，《谏论上》《谏论下》合收，保留上下分篇。文中多据《战国策》《史记》等以简称转述。「十九」读作十人中有九人，和「百一」对照。「臣下不正，其刑墨」传世《尚书·伊训》作「臣下不匡，其刑墨」，是这里所引字句不同。古代刑罚内容照原文释义。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%B9%9D%C2%B7%E5%8F%B2%E8%AB%96">维基文库《嘉祐集》卷九·史论</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

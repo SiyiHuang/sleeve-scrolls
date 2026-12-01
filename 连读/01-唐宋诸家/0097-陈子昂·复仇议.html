@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈子昂"/>
+<title>复仇议 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">复仇议</h1>
+  <p class="book-meta">唐　陈子昂</p>
+  <p class="book-intro">徐元庆杀了父亲的仇人，随后向官府投案。礼所赞许的孝行与法律所处罚的杀人，在这个同一行为上发生冲突。陈子昂提出的判处方案后来遭柳宗元反驳。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>徐元庆案与礼刑各自的作用</span></a></li><li><a href="#section-002"><span>依法应死，依礼不宜杀</span></a></li><li><a href="#section-003"><span>一案的动机与通行的规则</span></a></li><li><a href="#section-004"><span>正刑并旌其闾墓</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">徐元庆案与礼刑各自的作用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣伏见同州下邽人徐元庆，父爽，为县吏赵师韫所杀，卒能手刃父仇，束身归罪。议曰：先王立礼，所以进人也；明罚，所以齐政也。夫枕干仇敌，人子之义；诛罪禁乱，王政之纲。然则无义不可以训人，乱纲不可以明法，故圣人修礼理内，饬法防外，使夫守法者不以礼废刑，居礼者不以法伤义，然后能使暴乱不作，廉耻以兴，天下所以直道而行也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">下邽：</span>邽，guī。唐代同州属县。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">束身归罪：</span>约束自身而自行投案，接受追究。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">枕干：</span>枕着盾牌，表示决心报父仇。语本《礼记·檀弓上》所载「寝苫枕干」之训。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">理内、饬法防外：</span>以礼整治人的内在操守，以法约束外部行为。「理」有治理义，「饬」指整饬。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣见同州下邽人徐元庆的父亲徐爽被县吏赵师韫杀害。元庆终于亲手杀了父亲的仇人，自行投案领罪。臣议论如下：古代君王立礼，是为了使人向善；明定刑罚，是为了整肃政务。枕盾等待报仇，是为人子女者依礼应尽的义务；惩治犯罪、禁止作乱，是王政的根本纲纪。没有合乎义理的准则就无法教导人民，纲纪混乱也不能把法令说清楚。因此，圣人用礼整理人的内心，整顿法律防范外在的行为，使执法的人不因礼而废刑，守礼的人不因法而损害义。这样才能使暴行和动乱无从发生，使廉洁和知耻的风气兴起，天下由此得以遵循正道。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">依法应死，依礼不宜杀</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃见同州下邽人徐元庆（一作徐君光），先时父为县吏赵师韫所杀，元庆鬻身庸保，为父报仇，手刃师韫，束身归罪，虽古烈者，亦何以多？诚足以激清名教，旁感忍辱，义士之靡者也。然按之国章，杀人者死，则国家画一之法也，法之不二，元庆宜伏辜。又按《礼经》“父仇不同天”，亦国家劝人之教也，教之不苟，元庆不宜诛。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">鬻身庸保：</span>出卖劳力为人佣作。「保」在这里和「庸」连用，指受雇者。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">多：</span>称许。反问说即使古代节烈之士也不能胜过徐元庆。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">靡：</span>倒伏，引申为感化所及。「义士之靡者」从前文读作足以折服尚义之士。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">国章：</span>国家明定的法条。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">伏辜：</span>认罪受刑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣私下看到，同州下邽人徐元庆（另有作徐君光的本子），先前父亲被县吏赵师韫杀害。元庆委身做佣工，只为替父亲报仇。亲手杀了赵师韫之后，他自行投案领罪。即使古代的节烈之士，又有谁能让人比称许元庆更加称许呢？这确实足以激励名分教化中清正的操守，也能感发那些忍辱负重的人，使尚义之士为之心折。可是，按照国家明定的法条，杀人者应当偿命，这是国家一体适用的规则。法律没有两套标准，元庆理应认罪受刑。再按照《礼经》父仇不共戴天的原则，这也是国家用来劝导人民的教训。既要认真遵守这项教训，元庆又不该被处死。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">一案的动机与通行的规则</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然臣闻昔刑之所生，本以遏乱；仁之所利，盖以崇德。今元庆报父之仇，意非乱也；行子之道，义能仁也，仁而无利，与乱同诛，是曰能刑，未可以训，元庆之可显宥于此矣。然则邪由正生，理必乱作，昔礼防至密，其弊不胜，先王所以明刑，本实由此。今傥义元庆之节，废国之刑，将为后图，政必多难，则元庆之罪，不可废也。何者？人必有子，子必有亲，亲亲相仇，其乱谁救？圣人作始，必图其终，非一朝一夕之故，所以全其政也。故曰：“信人之义，其政必行。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">显宥：</span>公开给予宽免。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">义元庆之节：</span>把徐元庆的节操看作合义之举。「义」用作动词。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">亲亲相仇：</span>各人为亲人复仇，导致彼此成为仇家。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">信人之义：</span>文中的「信」按使人所守之义能得到信从理解；此句具体引文出处未能确认。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>可是臣听说，刑罚的设立本来是为了阻止动乱，仁德之所以有益是因为它能推崇德行。现在元庆报父仇，他并没有作乱的意思。他履行子女的道义，这种合义的行为体现了仁。如此行仁却得不到任何宽待，与作乱者一同处死，虽可算作执行了刑罚，却不可以作为教人的准则。就这一点而言，元庆似乎可以公开得到宽免。然而，邪行也会从正当行为中衍生，合乎道理的事也可能带来动乱。从前礼的防备极周密，弊端仍不可胜数，先王之所以明定刑罚，缘故正在于此。如果因为赞许元庆的操守，就废弃国家的刑罚，考虑到后来会发生的事，政务必会多所为难，因此他犯下的罪又不能免除。为什么呢？人有子女，子女就有亲人；人人都为了亲人去结仇报仇，这种乱局谁能挽救？圣人筹划一件事的开端，必定想到它最后会变成什么。这是因为政事必须长久保全，不能只顾一朝一夕。所以说，让人们遵行并相信应守的道义，政令才必能施行。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">正刑并旌其闾墓</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且夫以私义而害公法，仁者不为；以公法而徇私节，王道不设。元庆之所以仁高振古，义伏当时，以其能忘生而及于德也。今若释元庆之罪，以利其生，是夺其德而亏其义，非所谓杀身成仁、全死无生之节也。如臣等所见，谓宜正国之法，置之以刑，然后旌其闾墓，嘉其徽列，可使天下直道而行，编之于令，就为国典。谨议。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">徇私节：</span>迁就个人的节操。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">杀身成仁：</span>语出《论语·卫灵公》，谓舍生而成就仁德。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">旌其闾墓：</span>在居处或墓所公开表彰其行。闾，乡里之门，亦可代指乡里。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">徽列：</span>美好的名节与事迹。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>拿个人的义去损害公共的法律，仁人不会这样做；在适用公共法律时迁就个人气节，就建立不起王道。元庆的仁德之所以高过古人，义行之所以使当世人心服，是因为他能够把生死置之度外而成就德行。如果现在放免他的罪，让他活下去，反而会夺去他的德行，损害他的义，背离舍身成仁、以死保全操守的精神。依臣等的意见，应当纠正国家法令的施用，依法处置元庆，然后在他的乡里和墓前公开表彰，嘉许他的美好事迹。这样能够使天下遵循正道。请把这种处置写进法令，定为国家常法。谨提出这一意见。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为《全唐文》卷二一三所载《复仇义状》，沿用指南常见题名《复仇议》。卷本录文首句「徐元庆得，父爽」的「得」疑衍，参《新唐书》卷一九五《孝友·徐元庆传》作「徐元庆父爽」及本文重叙径称「徐元庆」，本册去「得」；同篇「一作徐君光」保留。《新唐书》称武后有意赦死，本文末尾的处刑和表彰是陈子昂提出的方案。柳宗元后来的驳议提出，应先分别审定父亲之死是否合法。</p><p>小标题为编者所加。词句注释与现代汉语译文为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%BE%A9%E8%AE%8E%E7%BE%A9%E7%8B%80">《全唐文》卷二一三《复仇义状》</a>：底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7195">《新唐书》卷一九五《孝友·徐元庆传》</a>：案情及处置</li><li><a href="https://zh.wikisource.org/zh-hans/%E9%A9%B3%E5%BE%A9%E8%AE%8E%E8%AD%B0">柳宗元《驳复仇议》</a>：对读</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

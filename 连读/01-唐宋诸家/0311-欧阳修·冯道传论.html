@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>冯道传论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">冯道传论</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">《新五代史》卷五十四卷首论</span></p>
+  <p class="book-intro">欧阳修将冯道自述的荣耀与自己认定的士大夫气节对置。读到王凝妻的故事时，可以分辨史家用它证明什么。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>礼义廉耻与大臣之节</span></a></li><li><a href="#section-002"><span>忠义在谁身上</span></a></li><li><a href="#section-003"><span>王凝妻的故事与士人的羞耻</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">礼义廉耻与大臣之节</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>传曰：「礼义廉耻，国之四维；四维不张，国乃灭亡。」善乎，管生之能言也！礼义，治人之大法；廉耻，立人之大节。盖不廉，则无所不取；不耻，则无所不为。人而如此，则祸乱败亡，亦无所不至，况为大臣而无所不取不为，则天下其有不乱，国家其有不亡者乎！予读冯道《长乐老叙》，见其自述以为荣，其可谓无廉耻者矣，则天下国家可从而知也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">四维：</span>四条维系国家的纲纪。引文见《管子·牧民》。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">管生：</span>对管子的称呼。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">长乐老叙：</span>冯道自号长乐老，写文自述历仕所得官阶勋爵。卷内本传引其自述。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古书说：「礼、义、廉、耻是国家的四条纲纪。四条纲纪立不起来，国家就要灭亡。」管子这话说得好啊！礼义，是治理人的根本规范。廉耻，是做人立身的大节。不廉洁，就什么都敢拿。不知羞耻，就什么都敢做。普通人这样做，已经没有什么祸乱败亡不会发生了。何况当了大臣还什么都敢取、什么都敢做，天下怎么可能不乱，国家怎么可能不亡呢！我读冯道的《长乐老叙》，看到他自己叙述这些经历，还当作荣耀，他真可称得上不知廉耻了。那么那时的天下和国家是怎样的，也可以由此想见。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">忠义在谁身上</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>予于五代得全节之士三，死事之臣十有五，而怪士之被服儒者以学古自名，而享人之禄、任人之国者多矣，然使忠义之节，独出于武夫战卒，岂于儒者果无其人哉？岂非高节之士恶时之乱，薄其世而不肯出欤？抑君天下者不足顾，而莫能致之欤？孔子以谓：「十室之邑，必有忠信。」岂虚言也哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">全节：</span>在政局变易中保全自己的节操。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">高节：</span>高尚的志节。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">十室之邑：</span>孔子原话还以自己的好学作比较。此处截取前半，作为乱世亦有人存守忠信的论据。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我在五代史事中找到保全节操的士人三名、为国事而死的臣子十五名。我惊讶的是，那些穿着儒者衣服、自称学习古道的士人，领人家的俸禄、担负一国政务的很多，忠义的气节却偏偏只见于武将和兵卒，难道儒者中果真没有这样的人吗？难道是高洁的人厌恶时局动乱，鄙薄这个世道，不愿出来任职吗？还是统治天下的人不值得他们看重，无法招来这样的人呢？孔子说：「十户人家的小地方，也一定有忠信的人。」这难道是空话吗！</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">王凝妻的故事与士人的羞耻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>予尝得五代时小说一篇，载王凝妻李氏事，以一妇人犹能如此，则知世固尝有其人而不得见也。凝家青、齐之间，为虢州司户参军，以疾卒于官。凝家素贫，一子尚幼，李氏携其子，负其遗骸以归。东过开封，止旅舍，旅舍主人见其妇人独携一子而疑之，不许其宿。李氏顾天已暮，不肯去，主人牵其臂而出之。李氏仰天长恸曰：「我为妇人，不能守节，而此手为人执邪？不可以一手并污吾身！」即引斧自断其臂。路人见者环聚而嗟之，或为弹指，或为之泣下。开封尹闻之，白其事于朝，官为赐药封疮，厚恤李氏，而笞其主人者。呜呼，士不自爱其身而忍耻以偷生者，闻李氏之风宜少知愧哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">小说：</span>这里指杂记传闻一类著作。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">虢州司户参军：</span>虢州分管户籍等事务的属官。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">开封尹：</span>主管开封地方行政的长官。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">偷生：</span>苟且求活，语含道德贬斥。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我曾经找到五代时一篇杂记，记下王凝的妻子李氏的事情。从一名妇人尚且能做到这个地步，可知世上原有这类人，只是我无从知道。王凝原住青州、齐州之间，担任虢州司户参军，因病死在任上。他家一向贫困，有个孩子还小。李氏带着孩子，背负他的遗骸回乡。往东经过开封，在旅店停歇。店主人看见她一个妇人独自带着一个孩子，对她起了疑心，不准她住宿。李氏看天已经晚了，不肯再走，主人拉着她的胳膊，要把她赶出去。李氏仰天悲哭，说：「我身为妇人，不能守住节操，竟让这只手给人抓了去吗？不能因为一只手，把我整个人都一并玷污了！」便拿起斧头砍断自己的胳膊。看见这事的路人聚拢起来叹息，有人弹指感叹，有人为她落泪。开封尹知道后，把这件事报到朝廷。官府给她药裹住伤口，给予优厚的抚恤，并用竹板责打那个店主人。唉，那些不珍惜自身的操守、忍受羞辱只求活命的士人，听了李氏的节行，总该稍微知道惭愧吧！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>收录《新五代史》卷五十四《杂传》第四十二开篇三段，起「传曰」至「宜少知愧哉」，下一标题即《冯道》传记。原卷无独立标题，本册沿用指南的习称。以维基文库该卷录文为底本，与识典古籍同卷卷首对校。两者有「敍／敘」「汚／污」等字形差别，正文顺作「叙」「污」。「被服儒者」字面指穿儒者的服装，今译据上下文补出「衣冠」。</p><p>冯道传中记载了他的赈济、历仕与处置政局的行动。卷首论集中追究屡易其君而自荣的伦理问题。王凝妻事出作者所见五代小说，欧阳修以当时的妇女节烈观组织类比，史料性质与修辞用意均应一并辨明。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B754">《新五代史》卷五十四《杂传》第四十二</a>：卷首三段为本册所收史论，传内保存冯道自述的引文</li><li><a href="https://www.shidianguji.com/zh/book/LS0019/chapter/LS0019_371">《新五代史·杂传第四十二》</a>：识典古籍，对校卷首论</li><li><a href="https://zh.wikisource.org/wiki/%E7%AE%A1%E5%AD%90/%E7%89%A7%E6%B0%91">《管子·牧民》</a>：查阅“四维”所据语句</li><li><a href="https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%AC%E5%86%B6%E9%95%B7">《论语·公冶长》</a>：查阅“十室之邑”的原章</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

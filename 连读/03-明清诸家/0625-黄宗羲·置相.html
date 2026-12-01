@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="黄宗羲"/>
+<title>置相 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">置相</h1>
+  <p class="book-meta">明末清初　黄宗羲<span class="book-subtitle">《明夷待访录》</span></p>
+  <p class="book-intro">在黄宗羲看来，撤去宰相以后，原由宰相担负的职权仍要落到某个位置。他从谁实际掌握权力出发，提出恢复相职、共同议政的方案。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从罢相追问设官的用意</span></a></li><li><a href="#section-002"><span>以不世袭之相弥补世袭之君</span></a></li><li><a href="#section-003"><span>内阁之名与宫奴之实</span></a></li><li><a href="#section-004"><span>让批答回到共同议政</span></a></li><li><a href="#section-005"><span>政事堂与上书的渠道</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从罢相追问设官的用意</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有明之无善治，自高皇帝罢丞相始也。</p><p>原夫作君之意，所以治天下也。天下不能一人而治，则设官以治之；是官者，分身之君也。孟子曰：「天子一位，公一位，侯一位，伯一位，子男同一位，凡五等。君一位，卿一位，大夫一位，上士一位，中士一位，下士一位，凡六等。」盖自外言之，天子之去公，犹公、侯、伯、子、男之递相去；自内而言之，君之去卿，犹卿、大夫、士之递相去。非独至于天子遂截然无等级也。昔者伊尹、周公之摄政，以宰相而摄天子，亦不殊于大夫之摄卿，士之摄大夫耳。后世君骄臣谄，天子之位始不列于卿、大夫、士之间，而小儒遂河汉其摄位之事，以至君崩子立，忘哭泣衰绖之哀，讲礼乐征伐之治，君臣之义未必全，父子之恩已先绝矣。不幸国无长君，委之母后，为宰相者方避嫌而处，宁使其决裂败坏，贻笑千古，无乃视天子之位过高所致乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">高皇帝罢丞相：</span>明太祖朱元璋在洪武十三年（1380）废中书省及丞相。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">孟子曰：</span>所引见《孟子·万章下》，在原书为「下士一位，凡六等」；他处还有各级俸禄、禄田制度的讨论。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">伊尹、周公：</span>古代典籍中，伊尹辅佐商王，周公在成王年幼时摄政。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">河汉：</span>把某事视作辽远不可信，如《庄子·逍遥游》「吾惊怖其言犹河汉而无极也」。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">衰绖：</span>丧服与麻带。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>明代之所以没有良好治理，是从明太祖撤去丞相开始的。</p><p>追究设立君位原来的用意，是为了治理天下。天下无法由一个人独治，便设立各级官员治理。因此，官员分担的正是君主身上的职任。孟子说：「天子一级，公一级，侯一级，伯一级，子男同一级，共五等。国君一级，卿一级，大夫一级，上士一级，中士一级，下士一级，共六等。」就诸侯等爵位而言，天子和公的等差，犹如公、侯、伯、子、男彼此依次相差；就国内的官位而言，君和卿的等差，犹如卿、大夫、士彼此依次相差。等级不会一到天子便截然断绝。过去伊尹、周公摄政，以宰相身分代理天子政事，也和大夫代理卿、士代理大夫没什么不同。后世君主骄横，臣下谄媚，天子的地位才被抬出了卿、大夫、士的等级序列。见识狭窄的儒者于是断言代理君位的事荒诞不可信，以至于君主一死、儿子即位，儿子便忘了着丧服哭泣悼念的悲哀，忙于礼乐征伐的政务。君臣的道义未必保全，父子的恩亲倒先断了。万一国家没有成年的君主，只得委给太后，做宰相的人却顾虑嫌疑，宁肯让国事破裂败坏，留下千秋笑柄。这难道不是因为把天子位置抬得过高吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">以不世袭之相弥补世袭之君</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古者君之待臣也，臣拜，君必答拜。秦、汉以后，废而不讲，然丞相进，天子御座为起，在舆为下。宰相既罢，天子更无与为礼者矣。遂谓百官之设，所以事我，能事我者我贤之，不能事我者我否之。设官之意既讹，尚能得作君之意乎？古者不传子而传贤，其视天子之位，去留犹夫宰相也。其后天子传子，宰相不传子。天子之子不皆贤，尚赖宰相传贤足相补救，则天子亦不失传贤之意。宰相既罢，天子之子一不贤，更无与为贤者矣，不亦并传子之意而失者乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">答拜：</span>回拜；以礼相待。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">御座为起，在舆为下：</span>就丞相进见的礼仪而言，天子在座时为之起身，在车上时为之下车。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">更无与为贤者：</span>结合「尚赖宰相传贤足相补救」读，指再没贤相参与扶助君主行善政。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代君主对待臣下，臣行拜礼，君一定答拜。秦汉以后，这一礼数废而不行，不过丞相进见，天子在座位上便特为起身，在车上便特地下车。宰相撤去后，就再没有能同天子依礼相见的人。天子便说百官的设置是来服侍我的，能服侍我的，我就认为他贤能；服侍不好我的，我就说他不行。设官的用意既然已经讹变，又怎能理解设立君位的本意？古人授位给贤人而不传给儿子，看待天子之位的去留就像看待宰相之位一样。后来天子传子，宰相却不传子。天子的儿子并非个个贤能，但还可凭宰相之位传给贤者加以补救，那么天子的继承制度也还没有丢掉任用贤人这一本意。等到宰相撤去，天子的儿子一旦不贤，再没有能帮他作出贤明判断的人了，这岂不是连传给儿子的用意也一并丢掉了吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">内阁之名与宫奴之实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或谓后之入阁办事，无宰相之名，有宰相之实也。曰：不然。入阁办事者，职在批答，犹开府之书记也。其事既轻，而批答之意，又必自内授之而后拟之，可谓有其实乎？吾以谓有宰相之实者，今之宫奴也。盖大权不能无所寄，彼宫奴者，见宰相之政事坠地不收，从而设为科条，增其职掌，生杀予夺出自宰相者，次第而尽归焉。有明之阁下，贤者贷其残膏剩馥，不贤者假其喜笑怒骂，道路传之，国史书之，则以为其人之相业矣。故使宫奴有宰相之实者，则罢丞相之过也。阁下之贤者，尽其能事则曰法祖，亦非为祖宗之必足法也。其事位既轻，不得不假祖宗以压后王，以塞宫奴。祖宗之所行未必皆当，宫奴之黠者又复条举其疵行，亦曰法祖，而法祖之论荒矣。使宰相不罢，自得以古圣哲王之行摩切其主，其主亦有所畏而不敢不从也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">开府之书记：</span>获准建立官署、组织属吏的高级官员之下，负责文书的幕僚。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">残膏剩馥：</span>残余的脂膏和香气，比喻掌权者分出的一点利益或权柄。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">法祖：</span>效法祖宗；本段揭示援引祖制的政治用途。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">摩切：</span>砥砺规劝。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说，后来入内阁办事的人没有宰相的名，却有宰相的实。答：不是这样。入阁办事，职分在起草对章奏的批复，就如某位高官开府后的掌文字幕僚。事情已经不重，批复的意思还一定是先由宫内授下，再由他起草。这可以说是拥有宰相的实权吗？我认为，实际拥有宰相权力的，是如今那些宫里的内侍。大权总得有人掌握，那些内侍看见宰相政务无人收拾，就逐步立出规条，扩大自己的权限。原先出自宰相的生杀予夺之权，逐步全落到他们手上。明代阁臣中的贤者分得他们的一点余泽，不贤的便借助他们对人的好恶怒笑以运作，路上相传，国史写入，竟成了此人的相业。所以，让内侍实际做了宰相，是取消丞相的过失。贤明的阁臣使尽本领，也只能说要遵从祖制；这并非祖宗所有做法都可效法。他们的职事和地位轻弱，不得不借祖宗来压制后代君主、阻挡宦官。祖宗做的事未必件件妥当，黠慧的内侍又可以逐条举出祖宗做过的不当之事，也说要效法祖宗，于是效法祖宗的说法便荒唐了。如果宰相没有撤去，自能用古代圣明君主的行为砥砺现在的君主，而君主也有所畏惧，不敢不听从。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">让批答回到共同议政</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>宰相一人，参知政事无常员。每日便殿议政，天子南面，宰相、六卿、谏官东西面以次坐。其执事皆用士人。凡章奏进呈，六科给事中主之，给事中以白宰相，宰相以白天子，同议可否。天子批红。天子不能尽，则宰相批之，下六部施行。更不用呈之御前，转发阁中票拟，阁中又缴之御前，而后下该衙门，如故事往返，使大权自宫奴出也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">参知政事：</span>辅佐处理政务的官职。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">便殿：</span>便于日常召见、议事的宫殿。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">六卿：</span>此处指参议政务的六部长官。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">六科给事中：</span>按吏、户、礼、兵、刑、工六科分事的言官。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">批红、票拟：</span>批红指用朱笔批示；票拟是内阁对章奏拟定处理意见，送皇帝裁决。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>设置一名宰相，参与大政的参知政事不定人数。每日在便殿议政，天子坐在北侧面向南，宰相、六卿、谏官面向东或西依次就座，承办各项事务的用士人。章奏呈递，由六科给事中主管。给事中向宰相报告，宰相再向天子报告，共同议定可否。天子用朱笔批示。天子不能全部批完，就由宰相批示，交六部施行。勿再把章奏送呈御前，又交内阁拟批，内阁再缴还御前，最后才下发该衙门，像过去那样周折往返，让大权出自内侍。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">政事堂与上书的渠道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>宰相设政事堂，使新进士主之，或用待诏者。唐张说为相，列五房于政事堂之后：一曰吏房，二曰枢机房，三曰兵房，四曰户房，五曰刑礼房，分曹以主众务，此其例也。四方上书言利弊者及待诏之人皆集焉，凡事无不得达。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">政事堂：</span>唐代宰相合议政务之所；作者取其分房办事作为设想的参照。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">待诏：</span>等候皇帝召命，此处也涉及候选的人才。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">张说：</span>唐玄宗时宰相，说读 yuè。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>宰相设立政事堂，让新登第的进士来主持其事务，也可任用待诏听候的人。唐代张说任宰相时，在政事堂后分置五房：第一吏房，第二枢机房，第三兵房，第四户房，第五刑礼房，各分事务主持众务，这就是例子。各地上书陈说利弊的人和等待征召的人都聚到那里，所有政事便都能向上通达。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《明夷待访录》录文，转为简体并调整引号与分段；保留有训诂意义的旧字。收录《置相》全篇。注释与今译为本册新编。</p><p>对照海山仙馆丛书本和 SimpleLits 录文，「往返」有海山仙馆本可据，维基录文作「住返」；「上士一位」据原文及《孟子》所引保留，SimpleLits「一垃」为形误。</p><p>明代内阁票拟、内廷批红的运作随时代、君主与辅臣而异。文中说内侍有「宰相之实」、阁臣只有批答职能，是黄宗羲为论证恢复相职所下的判断。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84#%E7%BD%AE%E7%9B%B8">维基文库《明夷待访录·置相》</a>：录文底本</li><li><a href="https://simplelits.com/books/classical/classical-03881-%E6%98%8E%E5%A4%B7%E5%BE%85%E8%AE%BF%E5%BD%95/6">SimpleLits《明夷待访录·置相》</a>：公版原文简体录文，核对篇章及字句</li><li><a href="https://www.shidianguji.com/book/CADAL01020691/chapter/1kzwzeugyox6x">《海山仙馆丛书》本《明夷待访录》</a>：道光丁未镌本，识典古籍影像及录文</li><li><a href="https://ctext.org/mengzi/wan-zhang-ii/zhs">《孟子·万章下》</a>：爵位、官位序列之引文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

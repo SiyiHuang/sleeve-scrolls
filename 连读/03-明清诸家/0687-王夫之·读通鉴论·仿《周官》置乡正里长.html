@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·仿《周官》置乡正里长 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·仿《周官》置乡正里长</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">卷十九·隋文帝·八</span></p>
+  <p class="book-intro">从乡官由谁出任、俸役如何负担两方面，检验把周代制度搬到郡县国家会产生什么后果。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>古代乡官从何选任</span></a></li><li><a href="#section-002"><span>郡县不能靠典文重造周制</span></a></li><li><a href="#section-003"><span>官吏过密与地方负担</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">古代乡官从何选任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>周礼：乡则比、闾、族、党，遂则邻、里、酂、鄙，各有长司其教令，未详其使何人为之也。就晨民而为之，则比户之中，朴野之氓非所任也，其黠而可为者，又足为民害者也。且比邻之长虽微，而列于六官之属，则既列于君子而别于野人矣，舍其耒相而即与于班联，不已媟乎？意者士之未执贽以见君而小试之于其乡，凡饮射宾兴所进于君之士，皆此属也，固不耕而有禄食，士也，非民也。唯然，则可士、可大夫，而登进之涂远，则当其居乡而任乡之教，固自爱而不敢淫泆于其乡，庶几不为民病，而教化可资以兴。然周礼但记其职名，而所从授者无得而考焉，则郡县之天下，其不可附托以立乡官也，利害炳然，岂待再计而决哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">比、闾、族、党：</span>《周礼·地官·大司徒》规定的乡里编制。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">邻、里、酂、鄙：</span>《周礼·地官·遂人》所列的遂内编制。酂在这里读 cuó。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">晨民、耒相：</span>两处录文字义难通。分别按普通百姓与农具来读，详见校读说明。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">媟：</span>随便而有失敬重，读 xiè。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">执贽：</span>拿着初见的礼物，按礼拜见君主。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">饮射宾兴：</span>乡饮之礼、乡射之礼以及依礼兴举人才。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《周礼》说，乡分为比、闾、族、党，遂分为邻、里、酂、鄙，各有首长掌管教化和政令。究竟让什么人去担任，没有详细说明。假使就从平常百姓中找人来做，所有住户中，质朴村野的人担当不了；那些机巧而能办事的人，又足以为害百姓。况且比、邻之长的位分虽低，却也是六官属下的职位，这就已经把他们列入在位的君子，与乡野百姓分别开来。放下农具便列入官班，岂不太随便了？可能是让还没有捧着见面礼去拜见君主的士人，先在自己的乡里稍加试用。凡经过乡饮酒、乡射和宾兴礼而被举荐给君主的士，都属于这一类人。他们本来不靠耕作而有禄米，是士人，不是普通农户。只有这样，他们才可以从士做到大夫，晋升的前途也长。身在家乡主管地方教化，自然就会自重，不敢在家乡放纵，这样或许既不为害百姓，教化也有赖于他们而得以推广。然而《周礼》只载这些职位的名称，授官所据的资格无从查考。那么，郡县治下不能依托它设置乡官，其利害如此明显，难道还要算第二遍才可决定吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">郡县不能靠典文重造周制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>成周之治，履中蹈和，以调生民之性情，垂为大经大法以正天下之纲纪者，固不可以意言求合也；故曰：人也，非政也。但据缺略散见之文，强郡县之天下，铢累以肖之，王莽之所以乱天下也。而苏威效之，令五百家而置乡正，百家而置里长，以治其辞讼，是散千万虎狼于天下，以攫贫弱之民也。李德林争之，而威挟周礼以钳清议之口，民之膏血殚于威占毕之中矣。悲夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">履中蹈和：</span>按照中道与和谐的原则行事。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">铢累以肖之：</span>按极细小的条目一一叠加，求得仿效相似。铢是古代重量单位。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">苏威、李德林：</span>均为隋初重臣，关于乡官听讼之争见《资治通鉴》卷一七七。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">占毕：</span>指诵读简册，这里含有拘泥文字的批评。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>成周的治理，合乎中正协调的原则，调适百姓的性情，留下根本的法度来端正天下纲纪。这本来就不是凭几句揣测之言能够求合的，所以说它系于实行的人，不系于某种具体政令。单凭古书中零散缺略的记载，强迫郡县治下的天下一点一点地做得与古制相像，这就是王莽扰乱天下的办法。苏威也仿效这种做法，下令五百家设一乡正，一百家设一里长，由他们审理纠纷诉讼。这无异于把千万虎狼放到天下去残害贫弱的百姓。李德林对此提出反对，而苏威挟《周礼》堵住公正议论者的口舌。苏威诵习书本的结果，是耗尽了百姓的膏血。可悲啊！</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">官吏过密与地方负担</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>封建之天下分而简，简可治之以密；郡县之天下合而繁，繁必御之以简。春秋之世，万国并，五霸兴，而夫子许行简者以南面，况合中夏于一王，而欲十姓百家置听讼之长以爚乱之哉？周之衰也，诸侯僭而多其吏，以渔民而自尊，蕞尔之邹，有司之死者三十三人，未死者不知凡几，皆乡里之猾，上慢而残下者也。一国之提封，抵今一县耳，卿大夫士之食禄者以百计。今一县而百其吏，禄入已竭民之产矣。卿一行而五百人从，今丞尉一出而役民者五百，其徭役已竭民之力矣。仁君廉吏且足以死民于赋役，汙暴者又奚若也？况使乡里之豪，测畜藏以侧目，挟恩怨以逞私，拥子弟姻亚以横行，则孤寒朴拙者之供其刀俎又奚若也？易曰：“通其变，使民不倦。”君子所师于三代者，道也，非法也。窃其一端之文具以殃民，是亦不容于尧、舜之世者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">行简、南面：</span>《论语·雍也》记孔子答仲弓说，居敬行简以临民是合宜的。古代君位向南，南面指临民为政。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">爚乱：</span>搅扰、扰乱。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">有司之死者三十三人：</span>典出《孟子·梁惠王下》，邹穆公与鲁交战，三十三名官员死而百姓没有相助，孟子归咎于有司平日对百姓的虐待。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">提封：</span>一国或一地的疆界范围。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">丞尉：</span>县丞、县尉，地方属官。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">姻亚：</span>姻亲。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">通其变，使民不倦：</span>语见《周易·系辞下》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>分封的天下各国分立，治理事务比较简单，简单的事务可以用细密的组织管理。郡县的天下集于一统，事务繁多，越繁多越必须用简明的制度治理。春秋之时，许多国并立，五霸相继兴起，孔子还赞许行事简要的人可以南面为政。何况华夏合于一君之下，难道还要在十来姓、百来户间就设置听审诉讼的乡长来搅扰他们吗？周室衰弱时，诸侯越礼，多设官吏，搜刮百姓以自尊。小小的邹国，战死的官吏就有三十三人，没死的还有不知多少。他们都是乡里的狡猾人物，对上傲慢、对下残暴。一国的封域相当于如今一个县，领俸禄的卿、大夫、士却以百计。如果现在一个县有几百个官吏，仅付俸禄已能耗尽百姓的财产。古代一个卿出行，跟随的有五百人；如今县丞、县尉一出门就使唤五百人，徭役已足以耗尽民力。即使仁君廉吏也可能使百姓死于赋役，贪污暴虐的人就更不必说了。何况倘让乡里的豪强斜眼窥测人家藏了多少财物，凭恩怨发泄私愤，又带着儿孙姻亲横行乡里，那么孤单贫寒、质朴本分的人，任他们宰割时又会怎样？《周易》说：「通达变革，使百姓不至疲倦。」君子取法夏、商、周，学的是其中的道理。把其中一件外在形式取来祸害百姓，在尧、舜之世也不会被容许啊。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为中华典藏简体录文《读通鉴论》卷十九《隋文帝》第八条，古文岛对应章同条从「周礼」起，到「不容于尧、舜之世者也」止。两份通行电子录文的正文相合，共见「晨民」「耒相」，两处字形可疑，今译据上下文解释为普通百姓与耕作农具，未据刻本径改。</p><p>国图出版社选目题为「苏威仿《周官》置乡正里长徒以殃民」。《资治通鉴》卷一七七记苏威请设乡正治民间辞讼及李德林之争。作者比较郡县与分封制度，关于豪强可能侵夺百姓是其立论。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.diancangwang.cn/lishizhuanji/4f0e7b8678f1/5588828657dc.html">中华典藏《读通鉴论》卷十九·隋文帝</a>：第八条底本</li><li><a href="https://m.gushiwen.cn/guwen/bookv_fe403a3675a7.aspx">古文岛《读通鉴论》卷十九·隋文帝</a>：第八条对校</li><li><a href="https://www.nlcpress.com/ProductView.aspx?Id=12497">国家图书馆出版社《中华传统文化百部经典·读通鉴论》</a>：核对选目与对应论题，仅用目录定位</li><li><a href="https://zh.wikisource.org/zh-hans/資治通鑑/卷177">《资治通鉴》卷一七七</a>：苏威请置乡正和里长</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

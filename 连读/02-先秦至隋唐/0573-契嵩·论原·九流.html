@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="契嵩"/>
+<title>论原·九流 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论原·九流</h1>
+  <p class="book-meta">北宋　契嵩</p>
+  <p class="book-intro">契嵩先列九家之长，再检验班固与司马迁各自的评判方式。可留意他怎样把孟子评价人物的尺度用于品评学派。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>九家各有所长</span></a></li><li><a href="#section-002"><span>班固和司马迁的评判尺度</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">九家各有所长</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>儒家者流，其道尚备；老氏者流，其道尚简；阴阳家者流，其道尚时；墨家者流，其道尚节；法家者流，其道尚严；名家者流，其道尚察；纵横家者流，其道尚变；杂家者流，其道尚通；农家者流，其道尚足。然皆有所短长也。苟拂短而会长，亦足以资治道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">九流：</span>九种学术流派。这里列举儒、道、阴阳、墨、法、名、纵横、杂、农，与《汉书·艺文志》九流系统相应。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">尚察：</span>重视辨析名与实。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">尚足：</span>以农事使衣食丰足。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">拂短而会长：</span>舍弃各家的缺点，汇合各家的长处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>儒家一派的学说重视完备，道家重视简约，阴阳家重视顺应时序，墨家重视节俭，法家重视严明，名家重视细密辨察，纵横家重视灵活应变，杂家重视会通，农家重视使民用丰足。不过各家都有短处和长处。如果舍弃短处，汇集长处，这些学说也足以帮助治理天下。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">班固和司马迁的评判尺度</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>班固本其所出，尊儒也；司马迁会其所归，尊始也。尊始者，其心弘也；尊儒者，其心专也。固尝非马氏，以其先黄老为甚缪，是亦固不见其尊儒之至者也。若黄帝之道，其在《易》矣。《易》也者，万物之本、六艺之原也。其先之，不亦宜乎？岂班氏之智亦有所不及乎？伯夷之所长者清，而所短者隘；柳下惠之所长者和，而所短者不恭。孟子尊二子之所长，则曰：「圣人，百世之师也，伯夷、柳下惠是也。」迁之心，抑亦与孟氏合矣。故君子善之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">本其所出：</span>从各家学说的出处论起。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">会其所归：</span>会合各家学说，考察其共同归趋。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">先黄老：</span>把黄帝、老子的学说置于首先推重的位置。「先」用作动词。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">六艺：</span>这里指《诗》《书》《礼》《乐》《易》《春秋》等经籍传统。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">清、和：</span>孟子评伯夷为「圣之清者」，柳下惠为「圣之和者」。本篇还引《孟子·公孙丑上》关于两人「隘」「不恭」的评价。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>班固从各家学说的出处论起，所尊崇的是儒家。司马迁会通各家学说的共同归趋，所尊崇的是它们的根源。尊崇根源，心胸就开阔。专尊儒家，立场就集中于一家。班固曾非议司马迁，认为他把黄老学说放在首位，是严重的谬误。这也是班固没有看出司马迁尊儒到了怎样的地步。黄帝的道，大概就在《易》里。《易》是万物的根本、六艺的源头。把它放在前面，不也是合宜的吗？班固的见识大概也有达不到的地方吧？伯夷的长处是清正，短处是狭隘。柳下惠的长处是平和，短处是不够恭敬。孟子推崇两人的长处，就说：「圣人是百世的老师，伯夷和柳下惠就是这样的人。」司马迁的想法也许正与孟子相合，所以君子赞许这种看法。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为大正藏本《镡津文集》卷六《论原》，据 CBETA 录文。篇题、段落和文字对照《四部丛刊》本录文。两本正文在本册所列关键词上相合；大正藏录文在「先。黄老」之间断句，《四部丛刊》本录作「先黄老」，本册从后者连读。其余点校为编辑调整。</p><p>归到司马迁名下的评说，宜与《史记·太史公自序》所载司马谈《论六家要指》合读。班固批评的对象也是《史记》的编纂取向。契嵩把论争归结为「尊始」与「尊儒」，并以《易》贯通黄帝之道与六艺，这是他的诠释。注释和今译新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2115/6#h-T2115-006-14">《镡津文集》卷六《九流》</a>：大正藏第 52 册第 2115 号，677a24–677b11，CBETA 录文</li><li><a href="https://www.shidianguji.com/book/SBCK448/chapter/SBCK448_73">《四部丛刊》本《镡津集》卷六《九流》</a>：对校录文</li><li><a href="https://zh.wikisource.org/zh-hans/漢書/卷062">《汉书·司马迁传》</a>：篇末赞语批评司马迁「先黄老而后六经」</li><li><a href="https://ctext.org/mengzi/jin-xin-ii/zh">《孟子·尽心下》</a>：伯夷与柳下惠为百世之师</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

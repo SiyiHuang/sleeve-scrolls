@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="荀况"/>
+<title>荀子·非十二子 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAQsAA0AAAAABrQAAAPeAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYUUHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhvNBRGFVAL8PLCNaQ8WHu5hXAANgQN+GTOIZabzoIjrLa7mHnkg+C/2+527+9WiSQq4VJNoGhKp4YlUqTTmTcfkp/3cmxximXgRNfuiMo0QWmPEjPsutEQnCvvRv2qUZKXMGqgB4MT6iv4q6P1Z/s81eWu9N6BIshOfyF3vL4oqKNs2K5IJdnOk+MRmA+INYxc9wPkiZCyJLRzwKX6eMuKWnWLHKDMqXWJqjCqbUeOoe3MZBd7Xk7tAwQek1sl9FlNXBXjYEtMCd0nwEtMVUDEd8JVmIbGxhLVP3PluzAlNNQ0iJlbD6CI5tp/tyPSOGvrPBhMtkONKooRDx38safFqI+to6f8XcHYKwIwlTB/7BD9iaO6IPCpPqJPatDFrzjmLwTyqa2ttKsoURUb9sT685+i+0hi6nj6dOZjfWlhdWlgZHEf3DXgOusno6tBOzxK6d6jGiSqCZnLTMN5Q24TuTcCRbCy/TkOFfrWB2strv2spAm98c/MhEZW1pslwy2L1YrAULsZLjctNK80rrattV43hUejxBj7SDzkI+LgmmYUWuo8i4fnCN/f89HQEomCIZjvxvVtZTgIzoYE2veQ7qbA05b1Ng5XfuXXIme0+vT40iebJcNvEyvgG2GJkBXXi/tGXuSN+eR211FQKoJuvI9DBg6Mj08NAP1lJxuDEwPjAWImOngHXffgmc8gradbbGurr66LxtXVhGIRe1GggYHVNdYD+F3J8jm7SstHmJqF7DrA5Qara78eBT1saufM08IPON1pWj2YyB4aECYX4wu1NCCeUq+/Bf2kT4SWEqNjsXTJBjBIj4K8x6mJ6AwItmf9qOeYPTSoACboGFPsGTm6gb2tZZKBfGeD/mWC5+7NMQGAX9gAwmg5pgaliHQAhApShPX/3ZwD/b3D5vx0/4A8EoFf7BHVFBL5dA04oXlIigZEekJRBXNjpU0xknyMgFr27vFw9e5dceY25BwA83rgW6SWb/8pPfBrAMepjpo30QRli04StD0BFAfipMAUMiLGhhEJxYAZkK0XbldLIcNjoxRpDUBnmXK6MUA+LMvQEM2XChHmj7N6TFmD7eA4Z7R6DwxiDbeLxsCsMCk2n2WqChqAyofaPMdd4I2EBo/g3lVQ9UU38wCexyijFwGNEdQdqGS6GxA7DFoyZMG3CMppE983AhNxJvRgmOcyVky/4xCHKjJMIdpNhCnJmXXNmw28umobt2HVn14lzF07tOnPTxvWMZk6ajrXIloxbqb4jskCqDqGMSxnfiLiGMFZ1noBXItD5f2IylaPw8icWf9QDVi32HmjcCHs+qwAA) format("woff2");unicode-range:U+27ADF;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">荀子·非十二子</h1>
+  <p class="book-meta">先秦　荀况</p>
+  <p class="book-intro">荀子承认对手各有依据和内部道理，仍以能否统一礼义、整饬社会秩序为标准批评六家。读过十二子的辩论后，留意他如何把同一标准用于君子进退和仪容。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一、各持一说的五家</span></a></li><li><a href="#section-002"><span>二、荀子所批评的思孟五行</span></a></li><li><a href="#section-003"><span>三、圣人的礼义与位置</span></a></li><li><a href="#section-004"><span>四、辨别言行与德性</span></a></li><li><a href="#section-005"><span>五、出仕、退处与君子自守</span></a></li><li><a href="#section-006"><span>六、仪容、伪学与因时应变</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一、各持一说的五家</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>假今之世，饰邪说，文奸言，以枭乱天下，矞宇嵬琐，使天下混然不知是非治乱之所在者有人矣。</p><p>纵情性，安恣睢，禽兽行，不足以合文通治；然而其持之有故，其言之成理，足以欺惑愚众，是它嚻、魏牟也。</p><p>忍情性，綦谿利跂，苟以分异人为高，不足以合大众，明大分；然而其持之有故，其言之成理，足以欺惑愚众，是陈仲、史鰌也。</p><p>不知壹天下建国家之权称，上功用、大俭约而僈差等，曾不足以容辨异、县君臣；然而其持之有故，其言之成理，足以欺惑愚众，是墨翟、宋銒也。</p><p>尚法而无法，下脩而好作，上则取听于上，下则取从于俗，终日言成文典，反紃察之，则倜然无所归宿，不可以经国定分；然而其持之有故，其言之成理，足以欺惑愚众，是慎到、田骈也。</p><p>不法先王，不是礼义，而好治怪说，玩琦辞，甚察而不惠，辩而无用，多事而寡功，不可以为治纲纪；然而其持之有故，其言之成理，足以欺惑愚众，是惠施、邓析也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">假今之世：</span>「假」按借解。借着当今治道混乱之势。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">矞宇嵬琐：</span>矞通「谲」。此四字训释各有分合，大致斥其言行诡诈、怪异而琐细。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">持之有故：</span>持守某种主张自有一套依据，和「成理」一起说明荀子承认对手言之有据，仍反对其政治后果。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">綦谿利跂：</span>形容过度矫饰、离俗自高。杨倞注以「离跂」释「利跂」。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">权称：</span>称为衡器，「权称」在此指权衡轻重。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">僈差等：</span>轻视尊卑等级。「僈」读 màn。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">紃察：</span>「紃」同循，循其说反复察验。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">不惠：</span>杨倞训「惠」为顺，指不能顺合于理。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>借着当今世道动荡，粉饰邪说，润饰奸邪的言辞来扰乱天下，以怪诞欺诈的言行把天下人搅得糊里糊涂，不知道什么为是、什么为非，什么能治、什么会乱，确实有这样一些人。</p><p>放纵性情，安于恣意妄为，举止如同禽兽，无法合乎有节文的礼制，也无法通达治理。然而，他们所持的见解有说辞作根据，讲起来也有一套道理，足以欺骗迷惑不明事理的民众。这就是它嚣和魏牟。</p><p>抑制性情，矫激自高，只求与众人相异，以此自命高尚，无法团结众人，也无法明辨关乎社会秩序的大节。然而，他们的主张有其根据，讲起来也有一套道理，足以欺骗迷惑不明事理的民众。这就是陈仲和史鰌。</p><p>他们不懂统一天下、建立国家所需权衡的轻重，崇尚实用，过度节俭，又轻视等级差别。这些主张甚至容不下礼制所确立的分别，不能使君臣等级有别。然而，他们的主张有其根据，讲起来也有一套道理，足以欺骗迷惑不明事理的民众。这就是墨翟和宋钘。</p><p>他们把法举得很高，自身却没有可循的法则。他们把修养置于下位，又喜欢另造学说。向上只求取得君上的听纳，向下只求得到世俗的顺从。成天说得像成文典章，反复推求起来，却散漫无归，无法据此治理国家、明确名分。然而，他们的主张有其根据，讲起来也有一套道理，足以欺骗迷惑不明事理的民众。这就是慎到和田骈。</p><p>他们不取法先王，不认为礼义正确，喜欢钻研怪异的论说，玩弄奇特的辞令。分析很细密，却不能顺合事理。善于争辩，却没有实际用处。做的事情多，取得的成效少，不能成为治理的纲纪。然而，他们的主张有其根据，讲起来也有一套道理，足以欺骗迷惑不明事理的民众。这就是惠施和邓析。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二、荀子所批评的思孟五行</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>略法先王而不知其统，犹然而材剧志大，闻见杂博。案往旧造说，谓之五行，甚僻违而无类，幽隐而无说，闭约而无解。案饰其辞而祗敬之曰：此真先君子之言也。子思唱之，孟轲和之，世俗之沟犹瞀儒，嚾嚾然不知其所非也，遂受而传之，以为仲尼、子游为兹厚于后世，是则子思、孟轲之罪也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">统：</span>纲纪、贯通诸端的根本。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">案往旧造说：</span>「案」通按，指依据旧事立说。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">五行：</span>这里是对德行学说的称呼。杨倞以仁、义、礼、智、信解释，郭店及马王堆《五行》材料则见仁、义、礼、智、圣。今译保留术语。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">沟犹瞀儒：</span>杨倞将「沟」通「拘」，「瞀」为昏暗。整句批评儒者拘陋、不明事理。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">嚾嚾然：</span>喧嚷争说的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有些人粗略模仿先王，却不懂先王之道的根本纲领。他们显得从容，才干繁多、志向远大，所见所闻也驳杂广博。他们依据旧事另外创立学说，称为五行。这种说法极其乖僻，失去恰当的条理，幽暗而说不明白，封闭简约而无法解释。他们还装饰言辞，对它毕恭毕敬，说这才是真正的先辈君子之言。子思开头倡说，孟轲随声应和，世上拘暗的儒者大声争说，不知道其中的错误，就接受下来加以传授，认为这是孔子和子游赠给后代的厚惠。这就是子思、孟轲的过失。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三、圣人的礼义与位置</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若夫总方略，齐言行，壹统类，而群天下之英杰而告之以大古，教之以至顺，奥窔之闲，簟席之上，敛然圣王之文章具焉，佛然平世之俗起焉，六说者不能入也，十二子者不能亲也，无置锥之地而王公不能与之争名，在一大夫之位则一君不能独畜，一国不能独容，成名况乎诸侯，莫不愿以为臣，是圣人之不得势者也，仲尼、子弓是也。</p><p>一天下，财万物，长养人民，兼利天下，通达之属，莫不从服，六说者立息，十二子者迁化，则圣人之得势者，舜、禹是也。</p><p>今夫仁人也，将何务哉？上则法舜、禹之制，下则法仲尼、子弓之义，以务息十二子之说，如是则天下之害除，仁人之事毕，圣王之迹着矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">壹统类：</span>把礼义的纲纪与类推准则统一起来。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">奥窔：</span>「奥」与「窔」分别为堂室的西南角和东南角，泛指堂室。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">簟席：</span>竹席，指讲学所在。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">佛然：</span>杨倞读为「勃」，蓬勃兴起的样子。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">成名况乎诸侯：</span>句读、训释有争议。译文取成名之后受到诸侯广泛推重的意思。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">子弓：</span>荀子常与孔子并称的人物。具体身份异说较多，照正文保留。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">财万物：</span>「财」通裁，治理、裁制万物。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>至于能够总领方法和谋略、整齐众人的言行、统一纲纪和条理的人，召集天下英杰，把上古之道告诉他们，使他们学会最顺合事理的准则。在小小的堂室、竹席之间，圣王的礼乐文教就聚集齐备，太平时代的风俗就蓬勃兴起。那六种言论便无法进入其中，那十二位人物也无从接近。这样的人即使没有插一根锥子的土地，王公也不能同他争名。在一名大夫的位置上，单独一个君主不能将他独自留住，一国不能将他的才能完全容纳。当他的声名成就，在诸侯间传扬时，诸侯都希望让他做臣子。这是没有掌握政治权势的圣人，孔子和子弓便是如此。</p><p>能够统一天下、裁制万物、养育百姓，让天下普遍受益，凡可以通达的地方都心悦诚服。那六种学说立即止息，那十二位人物也改变旧说而受教化，这就是掌握了政治权势的圣人，舜和禹便是如此。</p><p>眼下仁者应当致力于什么呢？上取法舜、禹的制度，下取法孔子和子弓的义理，努力使十二人的学说止息。如此，天下的祸害便消除，仁者的事业便完成，圣王的事迹也就显明了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四、辨别言行与德性</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>信信，信也；疑疑，亦信也。贵贤，仁也；贱不肖，亦仁也。言而当，知也；默而当，亦知也。故知默犹知言也。故多言而类，圣人也；少言而法，君子也；多言无法而流湎然，虽辩，小人也。故劳力而不当民务谓之奸事，劳知而不律先王谓之奸心，辩说譬谕、齐给便利而不顺礼义谓之奸说。此三奸者，圣王之所禁也。知而险，贼而神，为诈而巧，言无用而辩，辩不惠而察，治之大殃也。行辟而坚，饰非而好，玩奸而泽，言辩而逆，古之大禁也。知而无法，勇而无惮，察辩而操僻淫，大而用之，好奸而与众，利足而迷，负石而坠，是天下之所弃也。</p><p>兼服天下之心：高上尊贵不以骄人，聪明圣知不以穷人，齐给速通不争先人，刚毅勇敢不以伤人；不知则问，不能则学，虽能必让，然后为德。遇君则修臣下之义，遇乡则修长幼之义，遇长则修子弟之义，遇友则修礼节辞让之义，遇贱而少者则修告导宽容之义。无不爱也，无不敬也，无与人争也，恢然如天地之苞万物，如是则贤者贵之，不肖者亲之。如是而不服者，则可谓訞怪狡猾之人矣，虽厕子弟之中，刑及之而宜。《诗》云：「匪上帝不时，殷不用旧。虽无老成人，尚有典刑。曾是莫听，大命以倾。」此之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">信信：</span>前一「信」为相信，后一「信」为可信之事。下文「疑疑」句法相同。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">多言而类：</span>言论丰富而合乎礼义分类和准则。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">流湎：</span>放纵而沉溺。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">齐给：</span>「齐」取疾义，「给」读 jǐ，敏捷而足以应对。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">负石而坠：</span>杨倞以申徒狄背石投河的典故理解。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">苞万物：</span>苞通包，包容万物。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">典刑：</span>固定的准则、可效法的制度。「刑」在这里取范型义。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>相信可信的事，是诚实。怀疑可疑的事，也是诚实。尊重贤人，是仁。贬抑不肖之人，也是仁。适宜说话时就说，是明智。适宜沉默时就沉默，也是明智。所以懂得沉默和懂得发言一样。说得多而合乎礼义的类别和准则，是圣人。说得少而依循法度，是君子。说得多却没有法度，一味放纵沉溺，即使有口才，也是小人。所以，劳费力气却不合民众应做的事务，叫作奸邪之事。劳费智力却不取法先王，叫作奸邪之心。辩说譬喻，敏捷流利，却不顺从礼义，叫作奸邪之说。这三种奸邪是圣王加以禁止的。有才智却险恶，害人而手段难测，欺骗巧妙，所说的话无用却富有辩才，辩论不顺事理却很细密，都是治理的大祸。行为乖僻却顽固，掩饰错误而使它好看，熟习奸邪而加以润饰，言辞善辩却违逆常理，都是自古所严禁的。聪明却蔑视法度，勇猛却无所忌惮，明察善辩却操持偏僻放荡的行径，又大肆推行，以奸为乐而引众人入伙，只求利益满足自己而迷失方向，以至背负石头投水而死，都是天下人所弃绝的。</p><p>要使天下人由衷信服，地位崇高却不傲慢待人，聪明睿智却不使人陷于窘境，应对迅速通达却不抢在人先，刚毅勇敢却不伤害他人。不懂便问，不会便学，即使有能力也必谦让，然后才称得上有德。对君主，实践臣下之义。身在乡里，实践长幼之义。对年长者，实践晚辈之义。与朋友相交，恪守礼节，辞让自持。对地位低、年纪小的人，履行教导和宽容的义务。没有不爱护的人，没有不敬重的人，也不与人争锋，宽广得像天地包容万物。这样，贤能的人尊重他，不肖的人也愿意亲近他。这样处事仍不能使某些人信服，那些人就可称为怪异狡诈之人，即使厕身于自家子弟之中，惩罚落到他们身上也是适宜的。《诗》说：「并非上帝不善待殷，是殷人不用旧法。虽然没有年高有德的人，尚有传统法则。这些竟全不听从，天命就因此倾覆。」说的正是这个道理。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">五、出仕、退处与君子自守</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之所谓仕士者，厚敦者也，合群者也，乐富贵者也，乐分施者也，远罪过者也，务事理者也，羞独富者也。今之所谓仕士者，污漫者也，贼乱者也，恣睢者也，贪利者也，触抵者也，无礼义而唯权势之嗜者也。古之所谓处士者，德盛者也，能静者也，修正者也，知命者也，着是者也。今之所谓处士者，无能而云能者也，无知而云知者也，利心无足而佯无欲者也，行伪险秽而彊高言谨悫者也，以不俗为俗，离纵而跂訾者也。</p><p>士君子之所能不能为：君子能为可贵，而不能使人必贵己；能为可信，而不能使人必信己；能为可用，而不能使人必用己。故君子耻不修，不耻见污；耻不信，不耻不见信；耻不能，不耻不见用。是以不诱于誉，不恐于诽，率道而行，端然正己，不为物倾侧，夫是之谓诚君子。《诗》云：「温温恭人，维德之基。」此之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">仕士：</span>入仕任职的士人。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">触抵：</span>依仗权势与人冲突、冒犯他人。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">处士：</span>未仕或不仕的士人。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">离纵而跂訾：</span>字形及是否读「訾」为「恣」有异解，概括指刻意离俗、自高而任意责人。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">见污：</span>受到污蔑。「见」表被动。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">温温恭人：</span>出《诗经·大雅·抑》。温和恭敬的品格。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代所谓出仕的士人，敦厚诚恳，能团结众人，乐于接受合宜的富贵，也乐于分给他人，远离罪过，致力于使事情有条理，以独自富有为羞。如今所谓出仕的士人，却污浊放纵、为害滋乱、恣意妄为、贪求利益、与人抵触，无视礼义而一心追逐权势。古代所谓不入仕的士人，德行丰厚，能够安静自守，修身正己，明白命分，显明正确的准则。如今所谓不入仕的士人，却没有能力而说自己能，没有见识却说自己懂，求利的欲望没有止境却假装无所求，行为虚伪险恶却硬说自己谨慎诚实，把刻意背离风俗当作自己的风俗，放纵不循常轨，高举身分而任性非议他人。</p><p>说到士君子所能做到和不能做到的事：君子能做到值得尊重，却不能使别人一定尊重自己。能做到值得信任，却不能使别人一定信任自己。能使自己有可任用的才德，却不能使别人一定任用自己。因此君子耻于自己不修养，不耻于被人污蔑。耻于自己不守信，不耻于别人不相信自己。耻于自己没有能力，不耻于不受任用。所以他不受赞誉诱惑，也不害怕诽谤，沿着正道而行，端正自己，不被外物带得偏斜，这才叫真正的君子。《诗》说：「温厚恭敬的人，具备德行的根基。」说的正是这个道理。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">六、仪容、伪学与因时应变</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>士君子之容：其冠进，其衣逢，其容良，俨然，壮然，祺然，蕼然，恢恢然，广广然，昭昭然，荡荡然，是父兄之容也。其冠进，其衣逢，其容悫，俭然，恀然，辅然，端然，紫然，洞然，缀缀然，瞀瞀然，是子弟之容也。吾语汝学者之嵬容：其冠絻，其缨禁缓，其容简连；填填然，狄狄然，莫莫然，瞡瞡然，瞿瞿然，尽尽然，盱盱然，酒食声色之中则瞒瞒然，瞑瞑然；礼节之中则疾疾然，訾訾然；劳苦事业之中则儢儢然，离离然，偷儒而罔，无廉耻而忍謑訽：是学者之嵬也。</p><p>弟佗其冠，衶禫其辞，禹行而舜趋，是子张氏之贱儒也。正其衣冠，齐其颜色，嗛然而终日不言，是子夏氏之贱儒也。偷儒惮事，无廉耻而耆饮食，必曰君子固不用力，是子游氏之贱儒也。彼君子则不然。佚而不惰，劳而不僈，宗原应变，曲得其宜，如是，然后圣人也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">冠进／衣逢：</span>冠帽在前，衣袖宽大。杨倞以宽大的衣袖「逢掖」解释「逢」。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">恀然：</span>读 chǐ，依恃、亲近尊长。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">紫然：</span>杨倞以为可能同「孳」，形容柔弱。此处从四库本，今译依这一解释。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">絻：</span>在「冠絻」中杨倞疑是「俛」，即冠帽偏低。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">儢儢然：</span>「儢」读 lǚ，不肯尽力的样子。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">謑訽：</span>读 xǐ gòu，侮辱、责骂。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">弟佗其冠：</span>对冠帽外观的描写，确切训释未定。四库本录文作「第作其冠」。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">衶禫：</span>杨倞疑当作「冲澹」，言辞冲淡。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">宗原应变：</span>遵从礼义根本，同时能适应具体情况。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>士君子的仪态：帽子端正而略向前，衣袖宽大，容貌和善，庄严、壮重、安泰、舒展，气象宽宏，胸怀广大，明朗而坦荡，这是为人父兄的仪容。他们的帽子正而略向前，衣袖宽大，神色恭谨，谦抑，敬依尊长，态度亲附，站得端正，态度柔顺，恭敬深笃，彼此相连，目光不敢逼视，这是为人子弟的仪容。我告诉你那种求学者的怪样子：帽子低俯，帽缨松弛，举止倨傲。时而自得满满，时而举止跳荡，时而闷不作声，时而眼界狭小，时而瞪眼、极力细看、张大眼睛。置身饮宴声色之中就装作闭目、视而无睹，到了该守礼节的场合就嫌恶、指摘，遇到辛苦事务就不肯勉力，疏远避事，苟且畏缩而毫无顾忌，没有廉耻，能忍受辱骂。这就是求学者的怪弊。</p><p>摆弄冠帽，话说得冲淡，模仿禹走路的样子和舜快步行走的姿态，这是子张一派中卑陋的儒者。整理衣冠，端肃表情，自得而整天不说话，这是子夏一派中卑陋的儒者。苟且偷安，畏惧做事，不知羞耻却嗜好饮食，总说君子原本不用出力，这是子游一派中卑陋的儒者。真正的君子做法有别：安逸而不懈怠，劳苦而不松懈，遵循根本又能应付变化，在每一处都处理得合宜，这样才能称为圣人。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>收录《荀子》第六篇全文，从「假今之世」至「然后圣人也」。以维基文库《荀子·非十二子篇》录文为底本，正文与杨倞注分开，参校四库全书本《荀子》卷三。简体和标点依阅读需要处理。分节题、注释和今译为本次新编。</p><p>底本断句「不知壹、天下建国家之权称」，四库本不加句逗，杨注连说「齐一天下建立国家」，据此删去「壹」后顿号。底本「虽则子弟之中」「端然，訾然」「忍𧫟訾」从四库文本改作「虽厕子弟之中」「端然，紫然」「忍謑訽」，分别合于「厕身其中」、柔弱仪态及詈辱的旧注。「弟佗其冠」在四库本作「第作其冠」，旧注已经存疑，故从底本保留，不据译意改文。个别传写字如「玩琦辞」（四库本作「玩琦辩」）保留底本。</p><p>本篇概述各家主张以服务批评，不能替代各家原著。尤须区分杨倞的五行说和出土《五行》所见仁、义、礼、智、圣五德，这项分歧不改变荀子正文。末章密集描写仪容，多处训释不能坐实，今译参考杨倞所注，用可读的描写传达其大意，词证仍宜看两份原录。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/荀子/非十二子篇">《荀子·非十二子篇》</a>：第六篇底本录文，载杨倞注</li><li><a href="https://zh.wikisource.org/wiki/荀子_%28四庫全書本%29/卷03">四库全书本《荀子》卷三</a>：参校字形、断句与旧注</li><li><a href="https://zh.wikisource.org/wiki/詩經/蕩">《诗经·大雅·荡》</a>：「匪上帝不时」章原文</li><li><a href="https://zh.wikisource.org/wiki/詩經/抑">《诗经·大雅·抑》</a>：「温温恭人」章原文</li><li><a href="https://www.phil.tsinghua.edu.cn/info/1037/1360.htm">梁涛《早期儒家的德行论》</a>：郭店楚简《六德》《五行》的比较研究</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

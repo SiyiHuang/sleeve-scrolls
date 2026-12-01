@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="黄宗羲"/>
+<title>财计一 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">财计一</h1>
+  <p class="book-meta">明末清初　黄宗羲<span class="book-subtitle">《财计》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《财计》。从「粟帛、铜钱和金银」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>财计一 · 粟帛、铜钱和金银</span></a></li><li><a href="#section-002"><span>财计一 · 唐宋元的货币沿革</span></a></li><li><a href="#section-003"><span>财计一 · 银源枯竭与废金银之议</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">财计一 · 粟帛、铜钱和金银</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后之圣王而欲天下安富，其必废金银乎？</p><p>古之征贵、征贱，以粟帛为俯仰。故公上赋税，有粟米之征、布缕之征是也。民间市易，《诗》言「握粟出卜」，《孟子》言「通工易事，男粟女布」是也。其时之金银，与珠玉无异，为馈问、器饰之用而已。</p><p>三代以下，用者粟帛而衡之以钱，故钱与粟帛相为轻重。汉章帝时，谷帛价贵，张林言：「此钱多故也，宜令天下悉以布帛为租，市贾皆用之，封钱勿出，物皆贱矣。」魏明帝时，废钱用谷。桓玄辅晋，亦欲废钱。孔琳之曰：「先王制无用之货，以通有用之财，此钱之所以嗣功龟贝也。谷帛本充衣食，分以为货，劳毁于商贩之手，耗弃于割截之用，此之为弊者，着自于曩。」然则昔之有天下者，虽钱与谷帛杂用，犹不欲使其重在钱也。梁初唯京师及三吴、荆、郢、江、湘、梁、益用钱，其余州郡杂以谷帛，交、广之域全以金银为货。陈用钱兼以锡、铁、粟、帛，岭南多以盐、米、布，交易不用钱。北齐冀州之北，钱皆不行，交贸者皆绢布。后周河西诸郡，或用西域金银钱，而官不禁。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">俯仰：</span>这里指物价随作为尺度的粟帛价值上下浮动。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">握粟出卜：</span>见《诗经·小雅·小宛》，握粟去占问。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">通工易事：</span>《孟子·滕文公下》言交换不同工种的产品；「男粟女布」是本文对生产分工的概括。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">龟贝：</span>古时龟甲与贝壳有礼物、财货等用途；孔琳之借以说明铸币可以充当流通工具。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">后周：</span>河西一例指北周。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>将来的圣王要使天下安稳富足，恐怕一定要废除金银通货吧？</p><p>古代衡量物价贵贱，以粟帛的价为准据。所以官府征赋，有征粮米、征布缕的。至于民间买卖，《诗经》里说拿一把粟去占卜，《孟子》篇中有互通工产、交易所务、男子供粟、女子供布的说法。在那时，金银与珍珠玉石没有分别，只用于馈赠问候、制作器物装饰罢了。</p><p>三代以后，直接使用的仍是粟帛，却用铜钱来衡量其价值，因此铜钱与粟帛价格彼此消长。汉章帝时，谷物布帛价格昂贵，张林说：「这是因为钱多。应让天下都用布帛缴租，市场买卖也都用布帛，把钱封存起来不放出，各物都会便宜。」魏明帝时，废钱用谷。桓玄辅晋，也想废钱。孔琳之说：「古代圣王设置没有实际用途的货币，用以交换一切实际有用的东西，这是钱继承龟贝作用的缘由。谷物布帛本用来吃和穿，分出去用作货币，经过商贩的手，辗转劳损，也在分割裁切中耗费丢弃。这种作法的弊病，从前已经显出来了。」如此看来，古时有天下的君主虽混用铜钱与谷帛，还不想使铜钱占优势地位。梁初只有京城以及三吴、荆州、郢州、江州、湘州、梁州、益州用钱，其他州郡混用谷帛，交州、广州地区全把金银当作货币。陈代用钱并兼用锡、铁、粮谷和布帛，岭南多用盐、米、布交易，不用钱。北齐冀州以北，钱也都不通行，交易用的全是绢布。北周河西各郡，有的用来自西域的金银钱币，官府也不禁止。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">财计一 · 唐宋元的货币沿革</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐时民间用布帛处多，用钱处少。大历以前，岭南用钱之外，杂以金银、丹砂、象齿。贞元二十年，命市井交易，以绫罗、绢布、杂货与钱兼用。宪宗诏天下：有银之山必有铜，唯银无益于人，五岭以北，采银一两者流他州，官吏论罪。元和六年，贸易钱十缗以上参布帛。太和三年，饰佛像许以金银，唯不得用铜。四年，交易百缗以上者，粟帛居半。按唐以前，自交、广外，上而赋税，下而市易，一切无事于金银，其可考彰彰若是。</p><p>宋元丰十二年，蔡京当国，凡以金银丝帛等贸易，勿受夹锡钱者，以法惩治。盖其时有以金银为用者矣。然重和之令，命官之家，留见钱二万贯，民庶半之，余限二年听易金银之类，则是市易之在下者，未始不以钱为重也。绍兴以来，岁额金一百二十八两，银无额，七分入内库，三分归有司，则是租赋之在上者，亦未始以金银为正供，为有司之经费也。及元起北方，钱法不行，于是以金银为母，钞为子，子母相权而行，而金银遂为流通之货矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">缗、贯：</span>穿钱的绳及成串计钱的单位，名义上一般以千文为一贯，不同时期的实数不必相同。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">夹锡钱：</span>宋代蔡京主持推行的铸币之一，《宋史·食货志》记有以一枚夹锡钱折两枚铜钱的办法。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">见钱：</span>现钱，本文主要指铸钱。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">正供：</span>官府依法定期征收的常额收入。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">子母相权：</span>以实物金银与钞票相配合调通货之轻重；作者认为纸钞能补实银流通能力之不足。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐代民间使用布帛的地方多，使用铜钱的地方少。大历以前岭南除了铜钱还混用金银、朱砂、象牙。贞元二十年下令，市场交易，绫罗绢布、各类货物与铜钱一起用。宪宗下诏：有银的山一定有铜，只有银对人无益。五岭以北，采银一两便流放别州，相关官吏也论罪。元和六年，交易金额达十缗以上要兼用布帛。太和三年，规定给佛像上装饰可以用金银，却不许用铜。太和四年，交易达百缗以上，粟帛占一半。按唐以前的情况，除交州、广州以外，上至官方所征赋税，下至百姓平常交易，都不靠金银，史料中可考之处显明如上。</p><p>宋代「元丰十二年」，蔡京执政。凡用金银、丝帛等物交易，不肯接受夹锡钱的，依照法律惩治。可见那时已有使用金银的。不过重和年间的命令规定：官员家里可留现钱二万贯，平民可留一半，余下限两年换成金银之类。可见民间交换，还是看重铜钱。自绍兴以来，每年金的定额是一百二十八两，银没有定额；其中七成纳入内库，三成归主管官署。可见朝廷征收租赋也不曾把金银作为正额收入、用作主管官署的经费。等到元朝兴起于北方，钱法不通，便以金银作母、以纸钞作子，以两者配合调节的办法通行天下，金银由此成为流通货物。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">财计一 · 银源枯竭与废金银之议</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>明初亦尝禁金银交易，而许以金银易钞于官，则是罔民而收其利也，其谁信之！故至今日而赋税市易，银乃单行，以为天下之大害。盖银与钞为表里，银之力绌，钞以舒之，故元之税粮，折钞而不折银。今钞既不行，钱仅为小市之用，不入贡赋，使百务并于一途，则银力竭。元又立提举司，置淘金户，开设金银场，各路听民煽炼，则金银之出于民间者尚多。今矿所封闭，间一开采，又使宫奴主之，以入大内，与民间无与，则银力竭。二百余年，天下金银，纲运至于燕京，如水赴壑。承平之时，犹有商贾官吏返其十分之二三；多故以来，在燕京者既尽泄之边外，而富商大贾、达官猾吏，自北而南，又能以其资力尽敛天下之金银而去。此其理尚有往而复返者乎？</p><p>夫银力已竭，而赋税如故也，市易如故也。皇皇求银，将于何所！故田土之价，不当异时之什一，岂其壤瘠与？曰：「否，不能为赋税也。」百货之价，亦不当异时之什一，岂其物阜与？曰：「否，市易无资也。」</p><p>当今之世，宛转汤火之民，即时和年丰无益也，即劝农沛泽无益也，吾以为非废金银不可。废金银，其利有七：粟帛之属，小民力能自致，则家易足，一也。铸钱以通有无，铸者不息，货无匮竭，二也。不藏金银，无甚贫甚富之家，三也。轻赍不便，民难去其乡，四也。官吏赃私难覆，五也。盗贼胠箧，负重易迹，六也。钱钞路通，七也。然须重为之禁，盗矿者死刑，金银市易者以盗铸钱论而后可。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">绌：</span>不足。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">淘金户：</span>承担淘采金砂等任务的户籍或专业户。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">纲运：</span>按编组批次专门运输财货。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">什一：</span>十分之一。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">时和年丰：</span>时气调顺、农年丰收。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">轻赍：</span>携带便于远行的轻便财物。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">胠箧：</span>从旁打开箱箧，指盗窃。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>明初也曾禁止金银交易，却允许去官府把金银换成纸钞。这就是欺骗民众以收其利，谁会相信它呢！所以到了如今，纳税购物都只有银在通行，成为天下的大害。银和钞本可相互补充，银的能力不够，可以用钞舒缓，因此元代的税粮折收为钞而不折为银。现在钞已不通行，钱仅在小额交易使用，也不纳入贡赋，让各种需要都压在银一条途径上，银的作用就到了尽头。元朝又设提举司、淘金户，开设金银场，各路准许民众冶炼，所以还有较多金银在民间出产。现在矿场封闭，偶尔开采，也由内侍主持，将出产送进皇宫，与民间无关，这又使银的能力枯竭。两百多年间，天下金银成批运到北京，好比水流入深谷。天下安定时还有商人和官员带回十分之二三；多事以来，在北京的银已流泄到边地之外，富商大贾、高官狡吏由北来南，又能靠财力把天下金银搜集带走。照这个势头，流走的还有可能回来吗？</p><p>银的流通能力已经枯竭，赋税还是从前那样收，市场也还要照常交易。大家急急忙忙寻银，该到哪里去找！因此田土价格不值从前的十分之一，是土壤贫瘠了吗？答：不是，是因为田土无法直接交作税赋。各类货物的价格，也不值从前十分之一，是东西多了吗？答：不是，是因为市场交换缺少媒介。</p><p>在今天，百姓辗转于水深火热中，即使风调雨顺、庄稼丰收，也没有用；即使劝人耕种、大施恩惠，也没有用。我认为非废除金银通货不可。废掉金银，有七项好处：第一，粮食、布帛一类，小民凭自己劳力便可取得，家庭容易富足。第二，铸钱用来互通有无，只要能持续铸造，通货便不至匮竭。第三，不储藏金银，便没有极贫或极富的家庭。第四，要带财货轻便远行就很难，百姓也难以离开乡土。第五，官吏贪赃所获难以遮掩。第六，盗贼打开别人的箱柜盗窃，财物沉重，容易循迹追查。第七，钱、钞的流通之路可以打通。不过须制定严厉禁令：私自采矿的判死刑，用金银在市场上换购的，以私自铸钱的罪名论处，然后才行得通。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《财计一》。</p><p>组篇导读　第一篇主张不以金银为主要通货，第二篇讨论铜钱和纸钞如何流通，第三篇进一步说明作者想减少哪类消费、保留哪类生业。</p><p>组篇校读　底本采用维基文库《明夷待访录》录文，转为简体并调整引号与分段；保留有训诂意义的旧字。收录《财计一》《财计二》《财计三》三篇。注释与今译为组篇新编。</p><p>对照海山仙馆丛书本及 SimpleLits 录文，「利源者无赖」两对校本均作「利源皆无赖」，取后者；「称提之法具置不讲」从两对校本「俱置」。底本「斋蘸」按礼仪词订「斋醮」。第二篇「岁造[钞]」保留底本括注，[钞] 为录文的语义补字。</p><p>第一篇「宋元丰十二年」在维基文库、海山仙馆丛书本等录文均见，保留原状。元丰止于八年，《宋史·食货志》所叙政策见于徽宗时政和夹锡钱诸事，阅读时须分开。关于金银流失及废银可使贫富收敛、限制风俗消费可使民富，均为作者的论断与政策设想。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84#%E8%B2%A1%E8%A8%88">维基文库《明夷待访录·财计》</a>：录文底本</li><li><a href="https://simplelits.com/books/classical/classical-03881-%E6%98%8E%E5%A4%B7%E5%BE%85%E8%AE%BF%E5%BD%95/12">SimpleLits《明夷待访录·财计》</a>：公版原文简体录文，核对篇章及字句</li><li><a href="https://www.shidianguji.com/book/CADAL01020691/chapter/1kzwzeugyox6x">《海山仙馆丛书》本《明夷待访录》</a>：道光丁未镌本，识典古籍影像及录文</li><li><a href="https://zh.wikisource.org/wiki/宋史/卷180">《宋史》卷一百八十《食货志·钱币》</a>：蔡京、夹锡钱及政和年间史事</li><li><a href="https://ctext.org/book-of-poetry/xiao-wan/zhs">《诗经·小雅·小宛》</a>：「握粟出卜」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

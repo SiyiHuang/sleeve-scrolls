@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="契嵩"/>
+<title>非韩·第十六篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">非韩·第十六篇</h1>
+  <p class="book-meta">北宋　契嵩<span class="book-subtitle">《非韩》组篇之 16／30</span></p>
+  <p class="book-intro">本篇属于指南所列《非韩》。从「祭鳄鱼之文」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下卷 · 第十六 · 祭鳄鱼之文</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下卷 · 第十六 · 祭鳄鱼之文</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩子为鳄鱼文，与鱼而告之。世谓鳄鱼因之而逝，吾以为不然。鳄鱼乃昆虫无知之物者也，岂能辨韩子之文耶？然使韩子有诚，必能感动于物，以诚即已，何必文乎？文者，圣人所以待人者也。遗虫鱼以文，不亦贱乎人哉？文之，其人犹有所不知，况昆虫欤？谓鳄鱼去之，吾恐其未然。唐书虽称之，亦史氏之不辨也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">昆虫：</span>古文中有时泛指小动物、虫类，并非这里以现代分类学称鳄鱼为昆虫。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈写《鳄鱼文》给鳄鱼，告知世人，说鳄鱼因这篇文章离去。我认为并非如此。鳄鱼是没有知觉的虫类，怎么懂韩愈的文章？假如韩愈有诚心，真能感动生物，只需诚信便够了，何必写文？文章是圣人用来对待人的，把文章给虫鱼，难道不轻贱它？写文章给人，还会有人读不懂，何况虫类。说鳄鱼因此离开，我恐怕未必。《唐书》虽然记载了这件事，也只是史家不善辨别。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《非韩·第十六篇》。</p><p>组篇导读　北宋僧人契嵩以经史为据，逐篇评议韩愈《原道》《原性》《原人》等论说，也评到书信、表奏、碑志及仕宦行事。第一篇专辩《原道》，涉及道德与仁义的次序、道的传授及儒释道对人伦和治理的作用。全书为上、中、下三卷，本册收自序和三十篇全篇。</p><p>组篇校读　以 CBETA《大正藏》T52 no. 2115《镡津文集》卷十四至十六为文字底本，与《钦定四库全书》本《镡津集》卷十七至十九逐篇核定范围、对齐正文和参照标点。上卷包含自序及第一篇，中卷第二至第十三篇，下卷第十四至第三十篇。</p><p>古籍原以数字编号。组篇按议题为各篇补题，第一篇另分小节。原文繁转简，个别底本夹注加〔〕，移除电子版脚注回指标记。保留底本用字及分歧。如第一篇《说卦》前有“昧或作衰”夹注，第六篇“杀或救字”，第十四篇“马遂”，第十五篇“汉孝景”，第二十五篇“晋泰熙之五载”，相关疑义见各篇注释。引文按契嵩书录。今译按组篇原文编写，书中宗教论述和史例均依作者论证语境理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2115/14">CBETA《大正藏》T52 no. 2115 卷十四</a>：《非韩上》，含自序及第一篇。</li><li><a href="https://deerpark.app/cbeta/T2115/15">CBETA《大正藏》T52 no. 2115 卷十五</a>：《非韩中》，第二至第十三篇。</li><li><a href="https://deerpark.app/cbeta/T2115/16">CBETA《大正藏》T52 no. 2115 卷十六</a>：《非韩下》，第十四至第三十篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1k05yw3cdzeau">《钦定四库全书》本《镡津集》卷十七</a>：异本对照，自序及第一篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m1ff2j685j5a">《钦定四库全书》本《镡津集》卷十八</a>：异本对照，第二至第十三篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m12r1dei30oe">《钦定四库全书》本《镡津集》卷十九</a>：异本对照，第十四至第三十篇。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

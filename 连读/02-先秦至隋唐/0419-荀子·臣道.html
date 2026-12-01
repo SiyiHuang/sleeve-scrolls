@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="荀子"/>
+<title>荀子·臣道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">荀子·臣道</h1>
+  <p class="book-meta">先秦　荀子</p>
+  <p class="book-intro">《臣道》是《荀子》第十三篇。荀子把臣子分为态臣、篡臣、功臣和圣臣，也用行为是否有利于君主和国家来判断是顺承、谄媚、忠诚还是篡夺。阅读时可以对照三个区分：服从和违命如何得到不同评价，面对不同君主如何进言，以及忠诚如何因手段和结果而分出层次。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>任用哪种人决定国势</span></a></li><li><a href="#section-002"><span>臣下的忠诚与君命的得失</span></a></li><li><a href="#section-003"><span>面对不同君主时怎样进言</span></a></li><li><a href="#section-004"><span>忠的高下和对人的礼敬</span></a></li><li><a href="#section-005"><span>抗命、权变与盲从的区别</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">任用哪种人决定国势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人臣之论：有态臣者，有篡臣者，有功臣者，有圣臣者。内不足使一民，外不足使距难，百姓不亲，诸侯不信，然而巧敏佞说，善取宠乎上，是态臣者也。上不忠乎君，下善取誉乎民，不恤公道通义，朋党比周，以环主图私为务，是篡臣者也。内足使以一民，外足使以距难，民亲之，士信之，上忠乎君，下爱百姓而不倦，是功臣者也。上则能尊君，下则能爱民，政令教化，刑下如影，应卒遇变，齐给如响，推类接誉，以待无方，曲成制象，是圣臣者也。</p><p>故用圣臣者王，用功臣者强，用篡臣者危，用态臣者亡。态臣用则必死，篡臣用则必危，功臣用则必荣，圣臣用则必尊。故齐之苏秦，楚之州侯，秦之张仪，可谓态臣者也。韩之张去疾，赵之奉阳，齐之孟尝，可谓篡臣也。齐之管仲，晋之咎犯，楚之孙叔敖，可谓功臣矣。殷之伊尹，周之太公，可谓圣臣矣。是人臣之论也，吉凶贤不肖之极也，必谨志之而慎自为择取焉，足以稽矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">态臣：</span>靠处处取媚而获得宠信的臣子。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">一民：</span>协调民众、使其组织统一。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">距难：</span>「距」通「拒」，抵御外来的危难。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">环主：</span>臣下结党围住君主，使君主难以接纳其他人的意见。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">应卒／齐给：</span>卒通猝，指突发。齐，迅疾。给，及时应对。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">曲成制象：</span>凡所应对皆合宜，并形成可遵循的制度、规范。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">咎犯：</span>即狐偃，晋文公的舅父。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>谈论臣子，可以分成四类：取媚的态臣、图夺权力的篡臣、足以建功的功臣、事理无所不通的圣臣。内不能使人民协同，外不能抵御危难，百姓不亲近、诸侯不信任，却机敏善于谄媚，能获得君主宠爱，这叫态臣。对上不忠于国君，对下善于在民间取得好名声，不顾公正通行的义理，结党串联，以包围蒙蔽国君、谋求私利为务，这叫篡臣。对内足以使人民协同，对外足以抵御危难，百姓亲近他，士人信任他，对上忠于国君，对下爱护百姓而不厌倦，这叫功臣。对上能尊奉君主，对下能爱护百姓，以政令和教化整齐下属，使人像影子跟随形体一样遵行。遇到意外和变故，响应迅速如回声。能推求相近事理、参取声誉，预作准备以应对无一定之规的变化，处处都能建立有效而合法的规范，这叫圣臣。</p><p>因此任用圣臣的国君能够成就王业，任用功臣能够强大，任用篡臣则危险，任用态臣则灭亡。任用态臣便有灭身之祸，任用篡臣便陷入危险，任用功臣便得到荣耀，任用圣臣便受到尊崇。齐国的苏秦、楚国的州侯、秦国的张仪，可以说是态臣。韩国的张去疾、赵国的奉阳君、齐国的孟尝君，可以说是篡臣。齐国的管仲、晋国的咎犯、楚国的孙叔敖，可以说是功臣。商代的伊尹、周代的太公，可以说是圣臣。这就是辨别臣子的办法，足以考察国家的吉凶，以及君主是否贤明。务必把它谨慎记住，慎重作出选择，这就足以用来考核用人的得失了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">臣下的忠诚与君命的得失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>从命而利君谓之顺，从命而不利君谓之谄；逆命而利君谓之忠，逆命而不利君谓之篡；不恤君之荣辱，不恤国之臧否，偷合苟容，以持禄养交而已耳，谓之国贼。</p><p>君有过谋过事，将危国家、陨社稷之惧也，大臣父兄有能进言于君，用则可，不用则去，谓之谏；有能进言于君，用则可，不用则死，谓之争；有能比知同力，率群臣百吏而相与强君挢君，君虽不安，不能不听，遂以解国之大患，除国之大害，成于尊君安国，谓之辅；有能抗君之命，窃君之重，反君之事，以安国之危，除君之辱，功伐足以成国之大利，谓之拂。故谏、争、辅、拂之人，社稷之臣也，国君之宝也，明君之所尊厚也，而暗主惑君以为己贼也。故明君之所赏，暗君之所罚也；暗君之所赏，明君之所杀也。伊尹、箕子，可谓谏矣；比干、子胥，可谓争矣；平原君之于赵，可谓辅矣；信陵君之于魏，可谓拂矣。《传》曰：「从道不从君。」此之谓也。</p><p>故正义之臣设，则朝廷不颇；谏、争、辅、拂之人信，则君过不远；爪牙之士施，则仇雠不作；边境之臣处，则疆垂不丧。故明主好同而暗主好独，明主尚贤使能而飨其盛，暗主妬贤畏能而灭其功。罚其忠，赏其贼，夫是之谓至暗，桀、纣所以灭也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">臧否：</span>善恶、好坏。「否」读 pǐ。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">争：</span>同「诤」。本篇特指即使君主不采纳也以死力争的进谏。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">强君挢君：</span>对君主施加压力而矫正之。挢与「矫」相通。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">窃君之重：</span>擅取君主掌握的权柄。杨倞以信陵君窃符救赵解释。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">拂：</span>杨倞注可读作弼（bì），扶助、矫正，也可取违逆之意。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">爪牙之士：</span>能承担军事等护卫职责的勇力之臣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>依君命行事又有益于君主，叫作顺。奉行君命却有害于君主，叫作谄。违抗君命而有益于君主，叫作忠。违抗君命又有害于君主，叫作篡。不关心君主荣辱，也不关心国家好坏，只求苟且迎合、得到容纳，保住俸禄并维持自己的关系，叫作国贼。</p><p>君主谋划或行事有误，有危害国家、覆亡社稷的危险。大臣和同宗长辈有人能向君主进言，若采用就留下，若不采用就离去，叫作谏。有人能进言，若采用就好，若不采用便以死力争，叫作争。有人能汇合众人智力，带领群臣百官一起坚定地约束、矫正君主，君主虽然不满意，也不能不听，终于解除国家的大患，消除国家的大害，使君主获得尊重，使国家安定，叫作辅。有人能抗拒君命，取用君主掌握的权柄，反转君主所做的事，以解除国家的危险，免除君主的羞辱，所立的功绩足以为国家带来大利，叫作拂。因此敢于谏、争、辅、拂的人是社稷所依赖的臣子、君主的宝贝，明君尊崇、厚待他们，昏君却把他们当成害自己的人。因此明君所奖赏的，昏君会惩罚；昏君所奖赏的，明君会诛杀。伊尹和箕子可以称为谏，比干、子胥可以称为争。平原君对赵国可以称为辅，信陵君对魏国可以称为拂。《传》说：「遵从道义，君主的命令也不能使人违背道义。」说的就是这种情况。</p><p>因此任用正直守义的臣子，朝廷就不会偏邪。信任敢于谏、争、辅、拂的人，君主的过错就不致扩大。让勇武之士施展能力，仇敌便不会兴事。让守边的臣子恪守岗位，边疆就不会丢失。所以明君爱与别人共同谋划，昏君喜欢独断。明君尊贤用能，也能共享他们盛大的功业。昏君嫉妒贤人，畏惧有本领的人，便抹灭他们的功劳。惩罚忠臣，奖赏祸害国家的人，叫作极端昏昧，桀、纣就是因此而覆亡的。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">面对不同君主时怎样进言</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>事圣君者，有听从，无谏争；事中君者，有谏争，无谄谀；事暴君者，有补削，无挢拂。迫胁于乱时，穷居于暴国，而无所避之，则崇其美，扬其善，违其恶，隐其败，言其所长，不称其所短，以为成俗。《诗》曰：「国有大命，不可以告人，妨其躬身。」此之谓也。</p><p>恭敬而逊，听从而敏，不敢有以私决择也，不敢有以私取与也，以顺上为志，是事圣君之义也。忠信而不谀，谏争而不谄，挢然刚折，端志而无倾侧之心，是案曰是，非案曰非，是事中君之义也。调而不流，柔而不屈，宽容而不乱，晓然以至道而无不调和也，而能化易，时关内之，是事暴君之义也。若驭朴马，若养赤子，若食餧人，故因其惧也，而改其过；因其忧也，而辨其故；因其喜也，而入其道；因其怒也，而除其怨：曲得所谓焉。《书》曰：「从命而不拂，微谏而不倦，为上则明，为下则逊。」此之谓也。</p><p>事人而不顺者，不疾者也；疾而不顺者，不敬者也；敬而不顺者，不忠者也；忠而不顺者，无功者也；有功而不顺者，无德者也。故无德之为道也，伤疾、堕功、灭苦，故君子不为也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">补削：</span>补救缺失，减少恶行。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">成俗：</span>使这种处事方式日久成为常规。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">挢然刚折：</span>刚正地当面指出过失。挢，刚强貌。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">案：</span>相当于「则」、「便」。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">时关内之：</span>杨倞认为「关」或当作「开」，内通纳。今译取适时导入正道义。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">食餧人：</span>给饥饿的人吃。「食」在这里读 sì，「餧」据旧注取饥饿义。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">疾：</span>这里指做事快，与怠慢相对。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">伤疾、堕功、灭苦：</span>杨倞认为句义未详，怀疑文字有误。今译按句面与上文列举次序作解释。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>侍奉圣明的君主，听从命令，用不着进谏力争。侍奉中等的君主，该进谏力争，不加谄媚。侍奉暴君，要补他的缺失、削除他的坏处，少去正面强行矫正和抵触。在乱世受逼迫，困在暴君统治的国里，避无可避，便应崇尚他好的一面，发扬善处，避开恶行，隐去其失败，说他的长处，不宣扬短处，把这样的做法保持下来。《诗》说：「国家有大事，不可随便告诉别人，免得伤及自身。」说的就是这种情形。</p><p>举止恭敬谦逊，听从命令行动敏捷，不敢以私意决断取舍，也不敢因私交给予或取得什么，把遵行君主正当的命令作为志向，是侍奉圣明君主的道理。忠信而不谄谀，进谏力争而不逢迎，刚直地当面指出过失，端正志向，心意不偏，是的便说是，非的便说非，是侍奉中等君主的道理。调和而无所放纵，柔顺而无所屈曲，宽容而不参与作乱，明明白白地拿通达的道理来调和各事，逐步改变君主的性情，适时把好的做法引进去，这是侍奉暴君的道理。如同驾驭未经调习的马、养育婴儿、给饥饿的人供食。因此趁君主感到恐惧，引导他改过；在他忧虑时，辨明起因；在他高兴时，把适当的道理告诉他；在他愤怒时，消除怨恨的由来。如此在种种情形中都能达到逐步化导的目的。《书》说：「服从命令而不抵触，委婉劝谏而不厌倦，居上能做到明察，居下能保持谦逊。」说的就是这种做法。</p><p>侍奉他人而不能得到上司认同，是做得不够勤快。勤快仍不被认同，是不够恭敬。恭敬还不被认同，是诚意不够。忠诚却不被认同，是还没有功绩。有了功绩还没有认同，是德行不够。缺少德行的做法会损害勤勉，败坏功绩，连辛劳也归于徒劳。所以君子不这样做。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">忠的高下和对人的礼敬</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有大忠者，有次忠者，有下忠者，有国贼者：以德覆君而化之，大忠也；以德调君而辅之，次忠也；以是谏非而怒之，下忠也；不恤君之荣辱，不恤国之臧否，偷合苟容，以持禄养交而已耳，国贼也。若周公之于成王也，可谓大忠矣；若管仲之于桓公，可谓次忠矣；若子胥之于夫差，可谓下忠矣；若曹触龙之于纣者，可谓国贼矣。</p><p>仁者必敬人。凡人非贤则案不肖也。人贤而不敬，则是禽兽也；人不肖而不敬，则是狎虎也。禽兽则乱，狎虎则危，灾及其身矣。《诗》曰：「不敢暴虎，不敢冯河。人知其一，莫知其它。战战兢兢，如临深渊，如履薄冰。」此之谓也。故仁者必敬人。敬人有道：贤者则贵而敬之，不肖者则畏而敬之；贤者则亲而敬之，不肖者则疏而敬之。其敬一也，其情二也。若夫忠信端悫而不害伤，则无接而不然，是仁人之质也。忠信以为质，端悫以为统，礼义以为文，伦类以为理，喘而言，臑而动，而一可以为法则。《诗》曰：「不僭不贼，鲜不为则。」此之谓也。</p><p>恭敬，礼也；调和，乐也；谨慎，利也；斗怒，害也。故君子安礼乐利，谨慎而无斗怒，是以百举而不过也。小人反是。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">覆君：</span>杨倞注读为「复」，用以德行之事启告君主、使之自行向善解释。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">曹触龙：</span>本篇列为纣的臣子，杨倞指出《说苑》另称触龙为夏桀的左师，归属难定。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">暴虎／冯河：</span>徒手搏虎、徒步渡河。「冯」读 píng。两句见《诗经·小雅·小旻》。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">端悫：</span>端正而诚谨。悫读 què。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">喘而言／臑而动：</span>用极细微的说话和举动来说明无处不合于法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有大忠、次忠、下忠和国贼。以德行感化君主，是大忠。用德行调节并辅正君主，是次忠。以正确的道理进谏君主的错误，使他发怒，是下忠。不关心君主荣辱，也不关心国家好坏，只求苟且迎合、得到容纳，保住俸禄并维持自己的关系，这是国贼。周公对周成王，可以说是大忠。管仲对齐桓公，可以说是次忠。伍子胥对吴王夫差，可以说是下忠。曹触龙对于商纣，则可以说是国贼。</p><p>有仁德的人必定尊重别人。人或为贤者，或为不贤者。遇贤而不敬，便像不知礼数的禽兽。遇到不贤而轻慢对方，又像随便去亲近老虎。像禽兽便会乱，与老虎随便亲近便会有危险，灾难会伤及自身。《诗》说：「不敢空手搏虎，不敢徒步蹚河。人们知道那一类危险，却没有留意别处也有危险。戒慎惕惕，像面对深渊，像踩在薄冰上。」说的就是这种情形。所以有仁德的人必定尊重别人。尊重人有不同做法：把贤者看得贵重而敬之，对不贤者保持警惕而敬之；亲近贤者而敬之，疏远不贤者仍敬之。尊重是相同的，用心有所区别。至于忠实守信、端正谨厚、不加伤害，对任何交往对象都如此，这是仁者的本质。把忠信作为本质，把端正谨厚作为纲纪，把礼义作为外在的仪式规矩，把各种人际关系和事物分类作为条理。乃至轻声说话、细微动作，也都能作为法则。《诗》说：「不逾分，不害人，这样的品行很少有不能成为法则的。」说的就是这种情况。</p><p>恭敬合乎礼，调和合乎乐，谨慎能够获益，好斗和发怒会造成伤害。因此君子以礼乐和谨慎带来的好处为安，行事小心，不争斗发怒，所以种种行动不会犯错。小人的做法相反。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">抗命、权变与盲从的区别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>通忠之顺，权险之平，祸乱之从声，三者，非明主莫之能知也。争然后善，戾然后功，生死无私，致忠而公，夫是之谓通忠之顺，信陵君似之矣。夺然后义，杀然后仁，上下易位然后贞，功参天地，泽被生民，夫是之谓权险之平，汤、武是也。过而通情，和而无经，不恤是非，不论曲宜，偷合苟容，迷乱狂生，夫是之谓祸乱之从声，飞廉、恶来是也。传曰：「斩而齐，枉而顺，不同而壹。」《诗》曰：「受小球大球，为下国缀旒。」此之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">通忠之顺：</span>忠心受到阻碍，设法让它得以实现，最后在保国上达到真正的顺。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">权险之平：</span>权衡、变通险局，使之回复平治。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">飞廉／恶来：</span>商末君主纣的臣下，文中以他们说明盲从。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">小球大球：</span>《诗经·商颂·长发》所称小、大礼玉。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">缀旒：</span>本指连接于旌旗的垂饰，引申为共同依附。旒读 liú。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>忠心得以通达而最终成就合乎道理的顺，因时权变而使危险归于平治，应声附和而助长祸乱，这三种情形，只有明君能分辨。必须争辩，才有好的结果；必须违命，才立得下功劳。不以私利计较自身的生死，尽心于忠而且所做出于公义，这叫使忠心得以通达、最终合乎正道的顺，信陵君就接近这种情形。夺取权位才实现义，杀伐之后才保全仁，上下易位才实现正，功效与天地并列，恩泽遍及百姓，这叫因权变而使危险归于平治，商汤、周武王便是这样。对君主的过错也表示同心，顺着他的意思却毫无一定的准则，不顾是非，不辨取舍，只求讨好近幸之人以苟且见容，最终使君主更加昏乱，这叫应声附和而助长祸乱，飞廉和恶来就是这样。传记说：「有所裁断才能齐整，有所弯曲才能顺通，有所不同才可归一。」《诗》说：「商汤领受大大小小的礼玉，成为下面诸侯国所依附的纲纪。」说的就是这样的道理。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文以维基文库所载分篇正文为底，略去夹注并排为简体，依论述层次将首段拆分。参校《四部丛刊》本卷九及杨倞注。「覆君」底文从覆，旧注以复解。「伤疾、堕功、灭苦」依底文，旧注已提示疑误，译文仅作顺文的读法。篇中引《诗》《书》均依本篇转引文字。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/荀子/臣道篇">《荀子·臣道篇》</a>：正文底本，取至篇末「此之谓也」。</li><li><a href="https://zh.wikisource.org/wiki/荀子_%28四部叢刊本%29/卷第九">《荀子》四部丛刊本卷第九</a>：第十三篇原文与旧注对照。</li><li><a href="https://zh.wikisource.org/wiki/史記/卷077">《史记·魏公子列传》</a>：信陵君窃符救赵的史事，供「拂」与「通忠之顺」对读。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

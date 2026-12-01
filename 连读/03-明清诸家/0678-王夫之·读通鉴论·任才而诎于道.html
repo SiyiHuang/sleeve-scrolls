@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·任才而诎于道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·任才而诎于道</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">卷三·武帝·二八</span></p>
+  <p class="book-intro">汉武帝为何能够告诫后人别效法自己，却又没能约束自己的欲望？王夫之从才、情、性与道的关系解释。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>使才情归于道</span></a></li><li><a href="#section-002"><span>留下转变政策的余地</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">使才情归于道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>情之所发，才之所利，皆于理有当焉。而特有所止以戒其流，则才情皆以广道之用。止才情之流者，性之贞也。故先王之情深矣，其才大矣，以通天下之志、成天下之务，而一顺乎道。武帝曰：“朕不变更制度，后世无法；不出师征伐，天下不安；为此者不得不劳民。若后世又如朕所为，是袭亡秦之迹也。”有是心，为是言，而岂不贤乎？戒后世以为情，立大法、谨大防以为才，固通志成务者所不废也。然而终以丧德而危天下者，才利而遂无所择，情动而因滥于他也。因是而慕神仟、营宫室、侈行游，若将见为游刃有余之资，可以唯吾意而无伤；而淫侈妖巫之气，暗引之而流。无他，才无所诎而忘其诎于道，情无所定而不知定以性也。固其得于天者，偏于长而即有所短。而方其崇儒访道，董仲舒、兒宽之流，言道言性，抑皆性道之郛郭，而味其精核，无能儆所不逮，而引之深思以自乐其天也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">性之贞：</span>本性的坚定正直。在文中用以制止情感和才干的流荡。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">通天下之志、成天下之务：</span>语出《周易·系辞上》，此处用来衡量才与情的实际功用。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">后世又如朕所为：</span>王夫之引述汉武帝自言后世不当仿行的故事。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">大防：</span>应当严守的根本界限。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">神仟：</span>即「神仙」，保留录文字形。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">游刃：</span>借《庄子·养生主》庖丁解牛有余地比喻行事从容。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">诎于道：</span>让才干屈从于道，受道的约束。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">兒宽：</span>汉武帝时大臣，姓兒在此读 Ní，又写「倪」。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">郛郭：</span>外城。比喻只到达性与道的外围。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人的情感有所发动，才干有所施展，都有合乎事理之处。只是须给它们设定止境，防止流荡，那么才干和情感就都能拓展道的功用。遏止才情流荡的是本性中的坚贞。所以先王的情感深厚，才干宏大，足以贯通天下人的意愿、办成天下的事务，又完全顺乎正道。汉武帝说：「我若不改变制度，后世就没有法度；不出兵征伐，天下就不得安宁。做这些事不得不使百姓劳苦。如果后人还像我一样做，就是重走秦朝灭亡的老路。」怀有这种心思，说出这种话，难道不算贤明吗？用情怀来告诫后人，用才干来确立大法、严守根本界限，本是贯通志愿、办成事务不可缺的。然而他最后还是德行有亏，危及天下。因为才能施展得顺利，就再也不加选择，情感一动，就随意泛滥到别的事情上。他于是羡慕神仙，兴建宫殿，巡游铺张，仿佛自以为有游刃有余的才干，可以随心所欲而不会有什么妨害；奢靡淫逸、崇信妖巫的习气却在暗中把他引向放纵。缘故没有别的，才干毫无约束，他却忘了让才干服从正道；情感没有定向，他又不知道用本性来安定情感。他天赋的资质本就有所偏长，同时又有所短缺。当他尊崇儒学、寻求正道时，董仲舒、儿宽等人讲道、讲性，讲的终归只是性道的外围。细体其中的精微实质，这些学说未能警醒他的不足，引他深思而自得于天赋之性。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">留下转变政策的余地</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，武帝之能及此也，故昭帝、霍光承之，可以布宽大之政，而无改道之嫌。宋神宗唯不知此，而司马君实被三年改政之讥，为小人假绍述以行私之口实。则武帝之为此言也，其贤矣乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">昭帝、霍光：</span>汉昭帝刘弗陵继位时年幼，由霍光等辅政。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">司马君实：</span>司马光，字君实。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">绍述：</span>继承先前的政策。这里涉及北宋围绕神宗新法的争论。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>即便如此，汉武帝既能达到这个地步，汉昭帝、霍光继承他的政业时，就可以推行宽和的政策，也不致被怀疑是在改变立国的根本道路。宋神宗偏偏不知道这一点，所以司马光被人指责说三年之内便改变先帝政令，而小人就把继续先帝事业当作谋私的借口。那么，汉武帝能说出这句话，也称得上贤明了吧！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《读通鉴论》简体录文，范围为卷三·武帝·二八全文。原书各条通常只有序号，本册封面的论题沿用或改写自阅读指南。</p><p>与中华典藏同条对校，两段边界相同。底本作「兒宽」「精核」，对校本作「儿宽」「精覈」，保留底本。作者分别评价武帝的功业、个人德行与留给后人的政治余地。「武帝曰」所引作为王夫之的引语处理。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E9%80%9A%E9%91%92%E8%AB%96/%E5%8D%B703#%E4%BA%8C%E5%85%AB">维基文库《读通鉴论》</a>：卷三·武帝·二八（底本文字）</li><li><a href="https://www.diancangwang.cn/lishizhuanji/4f0e7b8678f1/210987c7542c.html">中华典藏《读通鉴论》卷三·武帝</a>：第二十八条对校</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

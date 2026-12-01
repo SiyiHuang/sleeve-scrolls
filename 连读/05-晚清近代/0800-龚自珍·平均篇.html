@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="龚自珍"/>
+<title>平均篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+362A,U+4BC2;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">平均篇</h1>
+  <p class="book-meta">清　龚自珍</p>
+  <p class="book-intro">龚自珍用从水中舀取和向不足处注水的比喻，讨论贫富差距怎样影响人心和国运。他再用古代官制、阴阳气化与《诗经》的语言，设想怎样察觉积聚过度，并按时势调剂。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　像从水中取用一样分配财富</span></a></li><li><a href="#section-002"><span>二　贫富分化怎样损坏风俗</span></a></li><li><a href="#section-003"><span>三　怎样发现积聚与偏重</span></a></li><li><a href="#section-004"><span>四　承平已久，尤其难改</span></a></li><li><a href="#section-005"><span>五　怎样做财用的调剂</span></a></li><li><a href="#section-006"><span>六　龚自珍自记</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　像从水中取用一样分配财富</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>龚子曰：有天下者，莫高于平之之尚也，其邃初乎！降是，安天下而已；又降是，与天下安而已；又降是，食天下而已。最上之世，君民聚醵然。三代之极其犹水。君取盂焉，臣取勺焉，民取卮焉。降是，则勺者下侵矣，卮者上侵矣。又降，则君取一石，民亦欲得一石，故或涸而踣。石而浮，则不平甚；涸而踣，则又不平甚。有天下者曰：吾欲为邃初，则取其浮者而挹之乎？不足者而注之乎？则䯂然喙之矣。大略计之，浮不足之数相去愈远，则亡愈速，去稍近，治亦稍速。千万载治乱兴亡之数，直以是券矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">邃初：</span>可追溯至极远的早期。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">聚醵：</span>醵音 jù，众人共同出资，引申为合力维持公共用度。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">盂、勺、卮：</span>三种不同的取水容器。卮音 zhī，小杯。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">石：</span>这里是古代计量容积的较大单位，音 dàn。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">挹：</span>音 yì，从一处舀取或汲取。下文「注」指向他处添入。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">䯂然喙之：</span>䯂形从众马，此处写众多人口齐出，出言反对。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">券：</span>凭券、凭据，喻可以据此验证。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>龚先生说，掌握天下的人，最高的作为，是使天下的用度平衡。大概要追到极古的时候才见得到！退一步是使天下安定，再退一步是与天下的人相安，又退一步便只是靠消耗天下的资源过活。最好的时代里，君主与民众像在共同凑集用度。夏商周三代达到理想状态时，资源好比一池水，君主用盂取，臣下用勺取，民众用小杯取。再差一点，拿勺的人侵夺下面的人，拿小杯的人又要侵夺上面的人。还往下走，君主一下取一石，民众也想取到一石，于是有人取不到水而倒下。有人多得近乎溢出，已经极不平衡。有人完全干涸以至倒下，就更加不平衡。掌握天下的人说，我若想恢复最早的办法，是不是该从过多的人那里舀出一些，向不够的人那里注入一些？许多人的嘴便要一齐向他发难。粗略估量，过多与不足的距离越远，国家覆亡越快。两端的差距稍近，国家就较快得到治理。千万年治乱兴亡的走向，简直可以凭这一条来印证。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　贫富分化怎样损坏风俗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人心者，世俗之本也；世俗者，王运之本也。人心亡，则世俗坏；世俗坏，则王运中易。王者欲自为计，盍为人心世俗计矣。有如贫相轧，富相耀；贫者阽，富者安；贫者日愈倾，富者日愈壅。或以羡慕，或以愤怨，或以骄汰，或以啬吝，浇漓诡异之俗，百出不可止，至极不祥之气，郁于天地之间，郁之久乃必发为兵燧，为疫疠，生民噍类，靡有孑遗，人畜悲痛，鬼神思变置。其始，不过贫富不相齐之为之尔。小不相齐，渐至大不相齐；大不相齐，即至丧天下。呜呼！此贵乎操其本源，与随其时而剂调之。上有五气，下有五行，民有五丑，物有五才，消焉息焉，渟焉决焉，王心而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">阽：</span>音 diàn，临近危险。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">壅：</span>积聚不通。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">浇漓：</span>形容风气浅薄。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">噍类：</span>仍能咀嚼食物的生民，代指活人。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">剂调：</span>剂作动词，指按一定分量调节。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">五丑：</span>丑是类，意为不同的民众类别。原文用传统的五分观念说明治理须综观各类事物。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">渟：</span>水停积。与下文「决」疏通水道相对。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人心是社会风气的根基，社会风气又是王朝国运的根基。人心散失，风气便败坏，风气一败坏，王朝的命运便会中途改变。君主若想替自己打算，何不先替人心和风气打算？比如穷人相互倾轧，富人相互炫耀，穷人面临危险，富人却安然无事。穷人一天比一天困窘，富人一天比一天积聚更多。有人羡慕，有人愤怨，有人骄奢，有人吝啬，浮薄而反常的社会风气层出不穷，根本止不住。极端不祥的气息在天地之间积郁，久而久之便会爆发战争和疫病，活着的人可能一个也剩不下。人畜悲痛，连鬼神也盼着改变局面。追到事情的起点，不过是贫富不均。差一点，渐渐就会差得很远。差到极远，就能导致整个天下丧失。唉，重要的是抓住根源，根据不同的时势来调节。天有五气，地有五行，民有五类，物有五材。有时减少，有时增益，有时蓄止，有时疏放，统摄于君王的一颗心罢了。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三　怎样发现积聚与偏重</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故古者天子之礼：岁终，太师执律而告声；月终，太史候望而告气。东无陼水，西无陼财，南无陼粟，北无陼土，南无陼民，北无陼风，王心则平，听平乐，百僚受福。其《诗》有之曰：“秉心塞渊，騋牝三千。”王心诚深平，畜产且腾跃众多，而况于人乎？又有之曰：“皇之池，其马喷沙，皇人威仪。”其次章曰：“皇之泽，其马喷玉，皇人受谷。”言物产蕃庶，故人得肄威仪，茹内众善，有善名也。太史告曰：东有陼水，西有陼财，南有陼粟，北有陼土，南有陼民，北有陼风，王心则不平，听倾乐，乘欹车，握偏衡，百僚受戒，相天下之积重轻者而变易之。其《诗》有之曰：“相其阴阳，观其流泉。”又曰：“度其夕阳。”言营度也。故积财粟之气滞，滞多雾，民声苦，苦伤惠；积民之气淫，淫多雨，民声嚣，嚣伤礼义；积土之气㘪，㘪多日，民声浊，浊伤智；积水积风，皆以其国瘥昏；官所掌也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">陼：</span>音 zhǔ，聚集、积聚。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">塞渊：</span>诚实而深厚。见《诗经·鄘风·定之方中》。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">騋牝：</span>騋音 lái，七尺高的马。牝指母畜。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">欹车、偏衡：</span>倾斜的车和偏离平衡的衡器。本段以偏斜的器物警示君臣。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">夕阳：</span>山的西面，受傍晚日照的一坡。「相其阴阳」和「度其夕阳」见《诗经·大雅·公刘》。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">㘪：</span>音 hào。字从土从毛，古训涉及土质干疏，此处写积土之气。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">瘥昏：</span>瘥音 cuó，此处指疾疫。「昏」指昏乱。龚氏借阴阳气化解释积聚失调。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以，古代天子的制度规定，年终由太师执掌律管，报告声音的情况。月终由太史察候，报告气象。东边无积水，西边无聚财，南边无积粮，北边无蓄土，南边没有过密的人口，北边的风气也没有郁结，君王的心便保持平正。他听平和的音乐，群臣也得到福佑。《诗》说，用心诚实而深厚，身高七尺的公马和母马有三千。君王的心确实深厚平正，畜产尚且繁多而有生气，何况人呢？又有诗说，皇家的水池边，马奔驰得扬起沙尘，王家的人容仪端庄。下一章说，皇家的水泽边，马奔腾得溅起玉一样的水珠，王家的人得到福禄。这是说物产丰盛，人才得以学习礼仪，把各种美善内化于心，并有好的名声。太史如果报告说，东边聚水，西边聚财，南边聚粮，北边聚土，南方人口积聚，北方风气积聚，君王的心便失去平正。他听偏颇的音乐，乘倾斜的车，执不平的衡，群臣都得到警示。于是要观察天下哪里积聚太重，哪里过轻，设法改动它。《诗》说，观察山坡的向阳面与背阴面，察看泉水从哪里流过。又说，度量山的西坡。这都是讲经营谋划。财货粮食积聚之气滞塞，便多雾，百姓的声音苦楚，苦楚会损害人之间的惠爱。人口积聚之气过盛，便多雨，百姓争吵喧嚷，喧嚷会损害礼义。积土之气躁散，便多烈日，百姓声气浑浊，浑浊会损害明智。积聚的水和风，也会相应地使国家多病而昏乱。这些都是官员所管的事情。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四　承平已久，尤其难改</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且夫继丧亡者，福禄之主；继福禄者，危迫之主。语百姓曰：尔惧兵燹乎？则将起其高曾于九京而问之。惧荒饥乎？则有农夫在。上之继福禄之盛者难矣哉！龚子曰：可以虑矣！可以虑，可以更，不可以骤。且夫唐、虞之君，分一官，事一事，如是其谆也，民固未知贸迁，未能相有无，然君已惧矣。曰：后世有道吾民于富者，道吾民于贫者，莫如我自富贫之，犹可以收也。其《诗》曰：“不识不知，顺帝之则。”夫尧固甚虑民之识知，莫如使民不识知，则顺我也。水土平矣，男女生矣，三千年以还，何底之有？彼富贵至不急之物，贱贫者犹且筋力以成之，岁月以靡之，舍是则贱贫且无所托命。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">兵燹：</span>燹音 xiǎn，兵火及其破坏。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">高曾：</span>高祖、曾祖，泛指先人。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">九京：</span>墓地、坟冢。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">唐、虞：</span>唐尧与虞舜。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">贸迁：</span>货物辗转交易。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">顺帝之则：</span>见《诗经·大雅·皇矣》。龚氏在此借尧的口吻说明统治者希望主动调节民间贫富。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">底：</span>止境。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>接手一片衰败局面的，是后来享受福禄的君主。接手福禄盛世的，反而可能成为面临危局的君主。问百姓，你们怕战火吗？他们要到坟墓里请高祖和曾祖起来问，自己没有经历过。问他们怕饥荒吗？地里还有农夫在种粮。由此可见，接手鼎盛局面的君主尤其难做！龚先生说，可以思考对策了。可以思考，可以改，但不可一下子全改。唐尧、虞舜分设一官，专办一事，教告如此周详。当时民众还不懂辗转贸易，没有办法互通有无，可国君已经担忧，认为以后会有人把百姓引向富足，也会有人把百姓引向贫穷。还不如由我来调节民间贫富，或许尚能把局面控制住。《诗》说，不用人人都识知治理的机理，自可顺从天帝的法则。尧对民间日益机巧很担忧，心想，不如让人们少些机巧，便会顺着既定的秩序来。水土已经治平，男女已经繁衍，可再过三千年还会发展到什么地步？富贵人家最不急需的物件，贫贱人也得花费力气做出来，耗上自己的岁月。离开这些差事，贫贱者又找不到维持生计的地方。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">五　怎样做财用的调剂</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然而五家之堡必有肆，十家之村必有贾，三十家之城必有商；若服妖之肆，若食妖之肆，若玩好妖之肆，若男子咿唔求爵禄之肆，若盗圣贤市仁谊之肆，若女子鬻容之肆；肆有魁，贾有枭，商有贤桀，其心皆欲并十家、五家之财而有之，其智力虽不逮，其号既然矣。然而有天下者更之，则非号令也。有四挹四注：挹之天，挹之地，注之民；挹之民，注之天，注之地；挹之天，注之地；挹之地，注之天。其《诗》曰：“挹彼注兹，可以饙饎”；“岂弟君子，民之父母。”有三畏：畏旬、畏月、畏岁。有四不畏：大言不畏，细言不畏，浮言不畏，挟言不畏。而乃试之以至难之法，齐之以至信之刑，统之以至澹之心。龚子曰：有天下者，不十年几于平矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">贾：</span>音 gǔ，可指坐店经营的人。此处与来往行商相对。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">服妖、食妖、玩好妖：</span>以传统的「妖」字指责超出通常用度的奇服、豪食与玩物。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">盗圣贤市仁谊：</span>假借圣贤名义，把仁义当作可以买卖的货物。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">四挹四注：</span>四种在天、地、民之间取用资源并回补的做法。原文保留以天地生养资源为前提的表述。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">饙饎：</span>饙音 fēn，饎音 chì，均和做饭、蒸煮谷物有关。引自《诗经·大雅·泂酌》，下句亦出此篇。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">旬：</span>十日。作者连用旬、月、岁，提醒执政者注意治理的时日。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">至澹：</span>极为淡泊，无意为自己聚敛或争名。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>即便只有五户的村堡，也有店铺。十户的村落，有坐店做买卖的人。三十户的城，有往来贩运的商人。有人买卖奢异的衣服、饮食、玩物，有男子把咿唔诵书当成赚取爵禄的生意，有人盗用圣贤的名义、兜售仁义，还有女子靠容貌谋生。店铺有头领，贾人有枭雄，商人有精明强干的领头者。他们都想兼并十家五家的财富据为己有。即使实际才智还做不到，摆出来的势头也是这样了。但是，掌握天下的人想要改变这种局面，光发号施令做不成。调剂共有四种做法：从天所产、地所出取来，补给民众；从民间征取，回用在天地的生养上；从天所产取来，补益地力；从地所出取来，返回天地间其他地方去。《诗》说，从那里舀出来，向这里注进去，就可以蒸煮饭食；又说，和乐的君子是百姓的父母。施政有三种须保持敬畏的时间，从旬到月到年。有四种话不必怕，声势很大的话、细碎的议论、浮夸之词和挟着私意的话。再实行艰难而切实的法度，以最讲信用的刑罚整齐行为，以清静淡泊的心来统摄这一切。龚先生说，这样治理天下，不到十年便接近均平了。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">六　龚自珍自记</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>越七年，乃作《农宗》篇与此篇大指不同，并存之，不追改，使备一，聊自考也。乙未冬自记。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">大指：</span>主要旨意。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">乙未：</span>道光十五年，即1835年。作者标此为写下自记的年份。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>又过七年，我写了《农宗》一篇，主要意思与此篇不同。我把两篇都留下，仍维持旧作的原样，作为一种看法备存，姑且供自己考察。乙未年冬天记。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库录文整理，参校《龚定盦全集》第三版影像第23—27页、中国哲学书电子化计划《定盦文集》卷上录文。影像版心卷上叶四的「䯂然喙之」及叶六的「㘪」用于校正网录简体的「桑」及私用区缺字。另收篇末乙未冬作者自记，保留龚氏提示《农宗》与本篇立意不同的两说。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%B9%B3%E5%9D%87%E7%AF%87">《平均篇》</a>：底本，含作者自记。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/5/5a/SSID-11388235_%E9%BE%94%E5%AE%9A%E7%9B%A6%E5%85%A8%E9%9B%86_%E7%AC%AC3%E7%89%88.pdf">《龚定盦全集》第三版影像</a>：第23—27页，对照异文及作者附记。</li><li><a href="https://ctext.org/wiki.pl?chapter=77341&amp;if=gb">《定盦文集》卷上录文</a>：对照「䯂」「㘪」字的录入。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%A9%A9%E7%B6%93">《诗经》</a>：核对《定之方中》《公刘》《皇矣》《泂酌》的引诗。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

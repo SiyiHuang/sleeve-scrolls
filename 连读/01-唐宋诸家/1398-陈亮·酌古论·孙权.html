@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·孙权 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUwAA8AAAAACggAAATcAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYQoGyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGG/8IEZWc6wn+cMDWrc4+gFhjUBnJDkEON8PNm2z5ljd5HLz88qqcsovN7fzrbdNH8LUfuu8uSYFRAYNCAIs4vqpT36lEVSMD/K/sqntnDvALTN8xGTkVIoRw5e8gtLJ35bNXewFQIv9PT9siKcI4oCjJIJGCsgxO+PvWfqKNROXN+wn9pklEE2dz5zu3e/IhZCIpEoqFRqu8bWcJ7uF8bh062q3OzBdBBe3WsKenQdayIokTKIEMgvO3y4HuJ7zgExHW9mpN7e2cisq8kKHxPxEuyka4uOyF7jeggKBAEsGzboWMKtlGldi2srIstOuim2iKWvC0mJ2zay8kgKZabVdCMmfeaHU0ctubcI+m7RLoHE3bLTPjaCRjFtvH5Avvl0N2NI0YIKHcAoRYzoF8MyUto7EoFrlAFJQwo3u26Ypy8EJLQxLksY5tRzCrTgw7fhgQBgJNgIHmZRTSUmZBczAM1OefNCHivWRVO3jnNLqrXci7Od5DeCsVIpTkfXJtgPeitPdwSH8yW3p6ARRbqnpqU/XaclD1TMugqo92JIFidcO5950fr/l53uOaNL54AGnRjxFRMAx0AeJ61yxHrJ8Ex/jRXAz/BynmG1/lcL1SUxSmJpHIiwS9DNoEfdr8mQUOPP9sbBaFKqIh/fx+YnBUEkgkClVwgkDKFN6LTi1S/hlQXCBwgdxuay/jEqQ765y+//box7D1y2D2l1itM9kD4XNAp9WopV4/X+LVc2wf/y4VFtZBZSsv9eM9XvrsWke+SfmoEz45VrOx/jrSde+9udBw8QsaAs/7NmekPtXfxQbZrcnXffX1a9Nf9ajrBTmQ1FmFfHiVupDwuQJdLJBl+LnO64wpm5y+OR1N3brerXlLXLUGLlCmq/ZThjz+q321f3zwbl87Yvwm445JMFD5X+X8b5O6ouIbBASac3LDldmvKQooAtzGIvNWLh/Hx/FxfBwft9y4psDpOd/GY6Ug3U11WBz/VWw0KopJLUQQ0Dc10fzl0+7RjLFPf5N8uEDJ7fADApD6pHf0JYYgHwYJyEBHBCoK5QclDJtj/xWB1c9HCLhqCvHXofn1l+spFdJMfuB/OlbuU1GU53IGkHEqDyq53fio1HuVtfmhAAEZCLmdXdQKEtBMvwxLZADWkGZBQaosHLWBxSR/MZUtIo1uWsT8/FlUaTHkZ1FLyiu+9JUgTrwk0SAT5Jv4yUekkYLgjhmGflUqxA/ZJBn7EZJU8lLuJS1dxBjBUhXkugHoyWyBRuTKYoMisIiBrKS0tLwak0IV0YxBhslk/OSMshpPdhA9WsdXbEgW5F5FBUVpOXLTgBuaK9MiqnRIhimwBJ0OZLF5F/LhrqUiC1ADEdNQgNAcgb/3R2DqI+tg6agheJp2LCCD4fUDgqTFlVC0lSikCZQEsqNOqC9Bv5kAGukI8HTytr/qTdcrWV1fLOqTZL/dxMnTBWhOJ62K0A9MMNBBZ/geDPtY7CKJ1iiJ8RJzRr4QFABRrmJ5SddyKCny7iOO736g09xQULWpWnoFgpWosTVZlo054T54oWBmAsE4BrR1gKi9oRyypkFxE8CwcTV4o0gEImpJ0mGOs7tccgdSsH4Nlh9SkmLSTYqaMFIz0BydCtgtOGt4tD0ub2x5Ojk6zl0OwhnTxgEAAAA=) format("woff2");unicode-range:U+35D6;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·孙权</h1>
+  <p class="book-meta">南宋　陈亮</p>
+  <p class="book-intro">陈亮并论刘邦面对项羽与孙权面对曹操的两次决断。他根据对手的处境和性情推演应变办法，再用孙权与曹丕的关系说明，评判决断还要考虑当事人掌握的条件。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>强敌逼来时的进退</span></a></li><li><a href="#section-002"><span>项羽可接纳，曹操须抵抗</span></a></li><li><a href="#section-003"><span>陈亮设拟刘邦当面贺功</span></a></li><li><a href="#section-004"><span>设拟刘邦谢功并请按约封王</span></a></li><li><a href="#section-005"><span>刘邦本有更好的机会</span></a></li><li><a href="#section-006"><span>孙权用周瑜并伺机对付曹丕</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">强敌逼来时的进退</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下之事最为难应者，百万之众卒然临之，而群情有不测之忧。坐观其来而望风请命，则惧至于失吾之大计；起而欲拒之，则又惧力之不足，而反为大患。唯英雄之君为能出身以当之而其气不慑，观其势，审其人，随其事变而沛然应之，切中机会而未尝有失。此固非侥幸于或成，而畏谨者之所能为也。故吾欲拒之，则以至寡当至众，而吾能保其必胜。而不拒之，则啖以甘言，济以深谋，而彼必不敢动。二者之所为不同，而均于有成效。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">卒然：</span>突然。卒读 cù。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">请命：</span>听候来犯敌军处置，指屈服求免祸。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">啖以甘言：</span>以讨对方喜欢的话说服他。啖，本指吃、让人吃，此指用利益或甜言引诱。四库本作“㗖”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下事最难应付的，是百万大军突然逼近，人心惊恐，不知将有什么祸患。坐看大军到来，望风求降，恐怕会毁掉自己的大计；起身抵抗，又怕力量不足，反招来大祸。只有豪杰之君能够挺身应对，气势毫不怯懦。他看对方的形势，审察为人，随着事情变化从容应付，准确抓住时机，决断从不落空。这绝非时而碰巧成功、平时畏缩谨慎的人所能做到的。所以，我若决定抵抗，便能以极少兵力面对极多的敌军，并确保取胜；若决定不抵抗，则用悦耳的话稳住对方，以深远的谋划相配合，使他不敢有所动作。两种办法不同，却都能达到目的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">项羽可接纳，曹操须抵抗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者汉高帝之据关，尝欲纳项籍矣。而孙权之据江东，则举兵而拒曹公。事变不同，应之亦异。何以言之？项籍劫诸侯之兵，西向入秦，所当者破，胜气百倍，此其势固不可拒也。而籍之为人，勇而无谋，气虽行然，而有不忍之心，可下以言，则亦何必拒之哉？曹公并荆州之众，东向俱下，而轻骑兼进，千里趋利，复与吴争长于舟楫之间，此其势易拒也。而公之为人，智而多诈，其言甘，其心忍，一罹其手，莫之能救，则虽欲不拒，不可得已。观其势，审其人，而后可以当大变也。当时之人乃教高祖拒而劝孙权降，可谓两失机矣。方帝封秦府库，还军灞上，其计善矣。一惑其说，遽命拒关。鸿门之役，微项伯几殆。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">关：</span>指函谷关。刘邦先入关中后，曾遣兵守关以阻项羽。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">项籍：</span>项羽名籍。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">争长：</span>较量长处。此指曹军在水上同擅长舟战的吴军竞争，原无标点，文库作“争，长于”。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">鸿门之役：</span>指项羽在鸿门设宴、刘邦到场谢罪，见《史记·项羽本纪》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前汉高祖占住关中，本可以接纳项羽。孙权占据江东，却起兵抵抗曹操。情势不同，办法也就不同。为什么这么说？项羽挟诸侯军队向西攻秦，所向披靡，胜势正盛，这支军队的势头本来就挡不住。不过项羽此人勇敢而少谋，气势虽然逼人，心中却有不忍的一面，可以用言辞使他低头，何必硬挡？曹操吞并荆州军队，举兵向东，又派轻骑加速行进，奔波千里来争利，还要在水上同吴军比长短，所以这支军队容易抵挡。曹操本人却聪明而多诈，嘴上说得甜，心里忍得下手。一旦落在他手里，谁也救不了你。这样就算想不迎战，也办不到了。先看他的态势，察明他的性情，然后才应付得了这样的变故。可当时有人教刘邦拒绝项羽，又有人劝孙权向曹操投降，两个主意都误了时机。当初刘邦封存秦的府库，退兵驻扎灞上，原是好打算，却被那种说法一时迷惑，立即下令守关。鸿门那件事，若没有项伯，他几乎没命。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">陈亮设拟刘邦当面贺功</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>使帝能因籍之来，开关延之，身往见籍，再拜贺救赵之功，作而曰：“秦为亡道，英雄并起。章邯举全国之师出关击之，驱灭群英如猎狐兔。当此之时，邯以为天下易与耳，渡河击赵，偃然不顾。将军整数万之众，趋救钜鹿，焚弃辎重，身先士卒，叱咤生风，震呼响应。将军有死之心，士卒无生之气，人百其勇，秦军大溃。诸侯观之心战胆栗，始知将军为真英雄，膝行而前莫敢仰视。敢贺。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">亡道：</span>失道、无道。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">钜鹿：</span>秦代郡县名，今河北境内。项羽曾在此击破围赵的秦军。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">人百其勇：</span>人人的勇气百倍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>假如高祖趁着项羽来到，打开关门迎请，亲自去见他，拜了两拜，庆贺他救赵的功劳，起身说道：“秦国无道，英雄纷纷起兵。章邯带全国的军队出关进击，歼灭各路豪杰如同猎取狐兔。当时章邯以为对付天下人很容易，渡河攻赵时十分骄横，旁若无人。将军整顿数万兵马，奔赴钜鹿救援，烧弃辎重，冲在士卒前头，一声叱咤激起士气，众人应声奋起。将军决心一死，士卒也不以求生为念，个个勇增百倍，秦军大败。诸侯看到都惊恐胆寒，这才知道将军是真英雄，跪着向前挪，谁也不敢仰视。这里谨向将军道贺。”</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">设拟刘邦谢功并请按约封王</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又再拜谢所以破秦，作而曰：“臣与将军戮力攻秦。将军渡河救赵，大破秦军。秦之良将劲卒尽于钜鹿。臣得引兵略地，通行无累，乘虚入关，遂降子婴，凭借威灵得展尺寸。不然，臣何以至此？敢谢。”又再拜，请分王之约，作而曰：“臣自入关，秋毫无所取，籍吏民，封府库，还军灞上以待将军。将军存亡定危救败继绝，于天下功最多，宜为盟主，以幸天下，裂土行封，加惠于诸侯。将军世居大楚，身为霸王，臣愿得如约居关中，与诸侯比肩错壤。臣事大楚世为西藩，异者击之，非臣之私，实将军之大义。敢请。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">子婴：</span>秦末君主，向刘邦投降。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">分王之约：</span>本文所指为楚怀王许诺先入关中者王其地，见《史记·高祖本纪》。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">籍吏民：</span>登记官吏和百姓。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">错壤：</span>壤土相交，指领地相邻。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再拜两拜，感谢他为破秦立下根本功劳，起身说道：“我与将军同心协力攻秦。将军渡河救赵，大破秦军，秦的良将劲卒都折在钜鹿。我才得以领兵略地，顺利行军，趁虚入关，使子婴投降。我全靠将军的声威，才成就一点小事。不然，我哪里能做到这样？谨此道谢。”又拜两拜，请求照先入关中的约定封王，起身说道：“我入关以来，秋毫无犯，登记吏民，封存府库，退兵驻扎灞上恭候将军。将军使将亡者得存，使危难者安定，救起败亡者，接续将绝之国，对天下功劳最大。应当做盟主，造福天下，划地封国，使诸侯蒙受您的恩泽。将军世居大楚，身为霸王。我愿按约居于关中，与诸侯比邻立足，世代奉事大楚，为西边的屏障；对不服的人就讨伐他。这不是我谋私利，实在是为了将军的大义。谨此请求。”</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">刘邦本有更好的机会</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>彼籍素不忍，可啖以言，吾曲意推之，则必欣然而受，固不背吾关中之约矣。吾得王关中，然后收英雄之士，合义从之众。厉兵南向，则全蜀可谈笑而取；抗旌北首，则两河可指挥而定。席卷燕赵，电扫齐鲁，据形势之雄，慑项籍之气。然后三面并进以攻之，则彼将拱手就缚，亦何至于屡战屡败重残天下之民哉？张子房号为知天下之大计者，见其距关不能预为之谋，事迫而仅能解之，此岂其虑有所不及耶？抑知之而不敢告耶？然幸而谢过之后，籍犹使之王巴蜀，得乘衅而取关中，而争天下。苟王之于燕赵若齐鲁之间则大失机矣。天下岂遽为汉有哉？此其成特出于幸也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">王关中：</span>在关中称王。王读 wàng。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">抗旌：</span>举旗。抗，举。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">两河：</span>泛指黄河南北之地，本文又举燕赵、齐鲁说明。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">张子房：</span>张良，字子房。距关即拒关，把守关隘不让项羽进来。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>项羽一向有不忍之心，可以拿话打动。我要是放低身段推举他，他必定乐于接受，不会背弃让我留在关中的约定。我若在关中称王，然后招揽豪杰，汇合仗义追随的人，向南练兵进发，谈笑间就能夺取整个蜀地；向北举旗，指挥之间就能平定两河。再席卷燕赵，闪电般扫平齐鲁，占据雄险之地，威慑项羽。然后由三面进攻，他就只能束手就缚，何至于反复交战、反复失败，使天下百姓再次遭殃？张良以明白天下大计著称，眼见刘邦守关却不能事先为他谋划，祸事紧急时也只能勉强解围。这是他虑事有不到之处，还是明白却不敢告诉刘邦？幸而刘邦谢罪之后，项羽还让他在巴蜀称王，他才得以抓住时机取得关中，进而争夺天下。假如把刘邦封在燕赵或齐鲁之间，就大大错过机会，天下岂能那么快归汉？所以汉高祖的成功有侥幸的成分。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">孙权用周瑜并伺机对付曹丕</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若夫孙权盖亦不惑于流议矣。审操可拒，卒置众说而断用周瑜，使与刘备叶力期必拒之。遂破孟德，开拓荆州，非惟免虎口，而且有大功，此其临大变而不慑。岂幸也哉？权既不慑于孟德，而魏文继立，始曲意事之，啖以甘言，效其珍物，有求则从，惟恐少拂其意，欲待其骄而乘其变，其谋深矣。不幸而司马仲达在魏，而其谋卒不获骋。此则遇时之不幸，而非权之罪也。夫高帝之英雄，非权之所能髣髴，而帝之成实出于幸，权之不成实出于不幸。故夫天下之事，未可以成败而定论也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">叶力：</span>协力。叶读 xié，同“协”。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">孟德：</span>曹操，字孟德。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">魏文：</span>魏文帝曹丕，220年继位。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">司马仲达：</span>司马懿，字仲达。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">髣髴：</span>仿佛。这里说孙权比不上汉高祖。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孙权却没有被四处流行的主张迷惑。他判断曹操可以抵御，终于搁置各种意见，果断任用周瑜，让周瑜与刘备合力，务必挡住曹军。于是击破曹操，开拓荆州。他不仅逃离虎口，还建立大功，因为他面对大变故并不畏惧。这难道是侥幸？孙权没有被曹操吓住，但曹丕继位后，他开始委曲侍奉对方，用好听的话应付，进献珍宝，有求必应，只怕稍违其意，等曹丕骄傲时再趁势取利，可见谋划深远。不幸魏国有司马懿，他的计谋终未能施展。这是时势造成的不幸，不能归过孙权。论英雄才略，孙权远不及汉高祖，但高祖的成功确有侥幸，孙权的失败也有时运不济的因素。世事不能只凭最后成败定论。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>全文据《龙川集》卷五及《酌古论一》。四库本两见“㗖”，阅读正文用标点本同义字“啖”。“争长于舟楫之间”断句从句意，标点本断“复与吴争，长于舟楫之间”。“气虽行然”两录均如此，原字保留，按语意译为气势逼人。“茍王之”用今规范字“苟”。拟写的三次拜辞、刘邦若按理应对的结果，均为陈亮的设想。</p><p>注释和今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/龍川集_%28四庫全書本%29/卷05">《龙川集》卷五《孙权》</a>：四库本电子转录，核正文与篇界。</li><li><a href="https://zh.wikisource.org/zh-hans/酌古論/酌古論一">《酌古论一·孙权》</a>：独立标点本，参校断句与字词。</li><li><a href="https://zh.wikisource.org/zh-hans/史記/卷007">《史记》卷七《项羽本纪》</a>：对读巨鹿、鸿门与楚汉诸侯分封。</li><li><a href="https://zh.wikisource.org/zh-hans/三國志/卷47">《三国志》卷四十七《吴主传》</a>：对读孙权联刘抗曹、赤壁及曹丕时的吴魏关系。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

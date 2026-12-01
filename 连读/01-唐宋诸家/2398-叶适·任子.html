@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="叶适"/>
+<title>任子 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">任子</h1>
+  <p class="book-meta">南宋　叶适<span class="book-subtitle">《水心先生文集》卷三 · 奏议</span></p>
+  <p class="book-intro">叶适分四层检讨官员荫补子弟的办法，比较恩礼、任官资格和任职成效，提出依功德授荫并让公卿子弟先受学校教育。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>员郎致仕与荫补</span></a></li><li><a href="#section-002"><span>太中大夫、待制子弟径得京官</span></a></li><li><a href="#section-003"><span>世代授官不止</span></a></li><li><a href="#section-004"><span>应按功德定荫补</span></a></li><li><a href="#section-005"><span>以学校培养公卿子弟</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">员郎致仕与荫补</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓“自员郎致仕即得荫补为一害”？人臣以子任官，亦国之重事也。其与之，宜当于义而称于恩，使朝廷录功纪旧之意有所表见。今自举主而改官，率十余年而至员郎，由常调入仕，不过佐郡而止，其功业未有以异，且从而官其子，岂以为是庸庸无所短长之士，而必使继世为之邪？且又其仕而显者，职任功效或见称于天下，而不幸其官止于员郎，则所以得任其子弟者，亦无异于常调而至此者。此所谓其义不当而恩不称也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">员郎：</span>员外郎的简称，这里按所论制度指作为可荫补节点的官阶。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">致仕：</span>退休，交还官职。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">荫补：</span>官员子弟凭父祖官爵或功劳获得入仕资格、授官的制度。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">举主：</span>对被荐之人的资格、表现负有一定责任的保举官。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">佐郡：</span>作为副职辅佐郡守，如通判一类职任。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么“官到员外郎退休便能给子弟荫补”是一个弊害？因臣下的地位而让子弟出任官职，也是国家的大事。给人这样的待遇，宜合乎义理、相称于所施恩礼，让朝廷记取功勋、照顾旧臣的用意表明出来。如今靠举主保举而改官的人，通常十几年就到员外郎，按常规入仕，所任至多是州郡副职，功业并无过人之处。却还给他们的儿子官职，难道认为这些庸常、没有特别本事的人一定得让儿子世代接着做官吗？还有些官员仕途成就显著，职务事功为天下所称道，不幸官职止于员外郎，能得的荫补待遇竟与依常规升到这个官位的人相同。这便是所给不合义理，恩遇也与功德不称。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">太中大夫、待制子弟径得京官</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓“自太中大夫待制以上荫补得京官为一害”？京官者，朝廷之所贵重，使天下士大夫更六七考，用举主五六人而后得之。今阙远而待之者多，入仕久者，至三十年始得改官，疾病忧患，公私愆犯，有终身不得者。或一人特与改官，上下相目，以为异事。今至使其为太中大夫、待制者，即以京官任子弟，何重于彼而不惜于此邪？岂为侍从大臣之子，则无俟乎举主考第，而已能度越天下之贤士大夫者欤？重之则其法穷而不能变，轻之则其恩滥而不能变，所谓轻重彼此不相应也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">太中大夫：</span>宋代文官阶称之一。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">待制：</span>宋代殿阁等处的职名，常授予资望较高的官员。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">愆犯：</span>工作或个人行为中的过失、违犯。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">相目：</span>相互注视、以眼示意，引申为彼此以此事为异。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么“自太中大夫、待制以上荫补子弟，可以直接给京官”是一个弊害？京官在朝廷的制度中受看重。士大夫要经历六七次考核，得到五六个保举人，才能升到这一等官。如今空缺难得、候补的人多，入仕久的，有三十年才改官的；遇上疾病、丧事、公务和私事中的过失，有的终身都未能改官。偶尔特许某人改官，上下相视，都当作少见的事。如今却让做到太中大夫、待制的人，直接替子弟得到京官，为什么对前一类人如此郑重，对后一类人便如此轻易？难道是侍从大臣的儿子，就不必等候举主和资考，早已超越天下的贤士大夫了？看重考资保举的人一头，按旧法走到尽处也改不了；轻易给官的一头，使恩荫泛滥也改不了。这就是两头轻重不能彼此相应。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">世代授官不止</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓“一人入仕世官无穷为一害”？古者裂地分茅，以报人臣之有功，使其子孙嗣之，所以酬祖宗、垂后裔也。至于官使，必有所宜，不可以一。夫官簿之所至，苟应法令而直与之，以为恩则滥，以为法则弊，以为义则悖。且朝廷不尚贤而尚贵，朱紫混然，夷跖杂处。崇、观以来七八十年，人臣不以道而得贵仕者，在其元身则自宜削夺。而今也子孙仕宦，不知艺极，骄侈无忌，自称世家，将使世之贤者何以劝焉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">裂地分茅：</span>分割土地，以包茅授之，古代封爵授土的礼制。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">官簿：</span>官员名册、资历记录。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">朱紫：</span>不同品秩朝官的服色，借指显贵身份。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">夷跖：</span>伯夷与盗跖，旧说分别为高洁和恶行的代表。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">崇、观：</span>宋徽宗年号崇宁与大观。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">艺极：</span>限度、规矩，承下文骄侈无忌而言。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么“一人入仕，后世做官没有穷尽”是一个弊害？古人把土地分封给有功的臣子，让子孙继承，用来酬报祖先、泽及后代。至于任官任事，必须视职责与人选相宜，不能一概而论。官簿上的资历到了这一等，只要合例就直接授官，把它当恩惠就过滥，当法规就有弊，按道义衡量也悖谬。朝廷如此崇贵而不崇贤，官服朱紫混杂，伯夷、盗跖同处一列。崇宁、大观以来七八十年，臣子凭不正当途径得到高官的，本人本来就该削夺官爵。如今他们的子孙仍在做官，不知限度，骄横奢侈、无所顾忌，自称世代公卿之家，这又能拿什么勉励当世的贤者呢？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">应按功德定荫补</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓“今者汰其谬滥，限以员数为一害”？且朝廷向之所以尽与之者，不知其谬滥而姑为是无穷之恩也。今也知而汰之，而徒限以员数，则亦不可。夫为上者，使其下以知义而已。义所可与，虽尽与之，吾何所得吝？不然，与其一而弃其一，曰“此在吾限员之外耳，此不得独贤，彼不得独愚”，义理愈蔽，而人纪隳矣。故员郎非朝廷所甚重之官，其常调而至此者，可复勿与。其果有勤劳，或贤有德闻于上者，与之可也。京官为朝廷之所贵，奈何以与从官执政之子？第以今之所与员郎卿监者与之可也。计其入官之世次，考其所任之多寡，以稽其人有功无功，贤与不贤，为之止法可也。如是，则可与者与之，何必以员数限之乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">汰其谬滥：</span>淘汰不当、泛滥的授官。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">人纪：</span>人伦与社会秩序的纲纪。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">从官：</span>侍从官，亲近皇帝、可就政事备顾问的一类高官。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">卿监：</span>诸寺卿与诸监长官的合称。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">止法：</span>写明荫补应在哪些情形、到第几代停止的制度。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么“如今为了淘汰荒谬泛滥的荫补，只设名额”也是弊害？从前朝廷一概给官，因为不认识制度的荒谬泛滥，姑且以此作无穷的恩惠。如今察觉了毛病而加以淘汰，如果只是限定人数，也不行。居上位的，应使下属懂得何谓合义。按义理可以给，即使都给，我有什么可吝惜的？反过来，只给一个、舍弃另一个，说“那人只因在名额以外，他并非独贤，这一位也并非独愚”，这样一来，义理更加遮蔽，人伦纲纪败坏了。员外郎不是朝廷十分看重的官，按常途升到这一级的人，可以不再给其子弟荫补。确有勤劳事功，或有德行、声名传到朝廷的人，可以授给。京官是朝廷看重的官位，怎么能轻易给侍从、执政的儿子？只须按现在给员外郎、卿、监子弟的官位给他们即可。然后计算受荫入官已经历了几代，考查前人的任职功劳有多少，据此核实功劳和德行，立定应当停止荫补的规则。这样，只给当给之人，何必先定一律的名额呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">以学校培养公卿子弟</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，因今之法而有所变改，不得不出于是。若举公卿大夫之子弟而养之于学校，择天下之明师良友以成就之，使其材品卓然，可以为家国用，则于此官使之，而昔之法烦前冲后，皆可一决而去，而先王之意见矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">明师良友：</span>明达的教师和善于相互切磋的朋友。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">官使：</span>任官并使其承担实际职务。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">前冲后：</span>指旧制前后冲突、相互抵牾。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>即便如此，从现行办法入手，只作部分改变，不得不先采取上述做法。若把公卿大夫的子弟都送到学校培养，选择天下的好教师、好同学来帮助他们成长，使人才和品行卓然出众，可以为家国所用，再任官、派事。那么从前烦琐、前后冲突的法规，便能一次决然废去，先王安排此制的用意也能显出来了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册完整收录《任子》。底本为《四部丛刊》影印明正统戊辰刊本《水心先生文集》卷三的识典古籍转录，参校同版总录及《四库全书》本《水心集》卷三。统一常用简体与部分异体，按文意安排分段和标点。</p><p>“为之止法”，四库本“止”作“正”。本册从底本，“止法”就上文世袭无穷立限而言。“荫补”是古本所用异体的常用写法。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK228/chapter/SBCK228_45">《水心先生文集》卷三·任子</a>：识典古籍四部丛刊本单篇录文。</li><li><a href="https://zh.wikisource.org/wiki/水心先生文集_%28四部叢刊本%29/卷第三">《水心先生文集》卷三总录</a>：四部丛刊影乌程刘氏嘉业堂藏明正统戊辰刊本。</li><li><a href="https://www.shidianguji.com/zh/book/SK2566/chapter/1lyf3d2j55p97">《水心集》卷三·任子</a>：四库全书本，核对篇章边界及主要异文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

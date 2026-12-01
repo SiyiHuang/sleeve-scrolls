@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>礼论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">礼论</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">礼由天性开始，由人为成就</span></p>
+  <p class="book-intro">借木器与驯马的例子，辨认礼仪中外在训练与内在禀性的关系，再与荀子的「化性起伪」对读。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>荀卿有没有理解礼的来处</span></a></li><li><a href="#section-002"><span>礼在外观上确实会约束人</span></a></li><li><a href="#section-003"><span>人力须有可以施力的天资</span></a></li><li><a href="#section-004"><span>猿猱何以不能受礼</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">荀卿有没有理解礼的来处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>呜呼，荀卿之不知礼也！其言曰“圣人化性而起伪”，吾是以知其不知礼也。知礼者，贵乎知礼之意，而荀卿盛称其法度节奏之美，至于言化，则以为伪也。亦乌知礼之意哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">化性而起伪：</span>荀子所说改变或调节自然禀性，发起人为作为。「伪」指人为制作。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">法度节奏：</span>礼的规制和有节律的仪程。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，荀卿不了解礼啊！他说「圣人转化天性而产生人为作为」，由此我知道他不了解礼。懂礼的可贵之处，在于能明白礼为什么这样。他盛赞礼制与礼仪节奏的完善，可一说到教化，就把它看作是人为而起的。哪里算得上理解礼的用意呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">礼在外观上确实会约束人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫礼始于天而成于人，知天而不知人则野，知人而不知天则伪。圣人恶其野而疾其伪，以是礼兴焉。今荀卿以谓圣人之化性为起伪，则是不知天之过也，然彼亦有见而云尔。凡为礼者，必诎其放傲之心，逆其嗜欲之性。莫不欲逸而为尊者劳，莫不欲得而为长者让，擎跽曲拳，以见其恭。夫民之于此，岂皆有乐之之心哉？患上之恶己，而随之以刑也。故荀卿以为特劫之法度之威，而为之于外尔，此亦不思之过也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">野、伪：</span>粗野质朴；人工造作脱离实情。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">诎：</span>通「屈」，抑制。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">擎跽曲拳：</span>举手、长跪、身体蜷曲等表示恭敬的仪态。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>礼始于天性，由人的作为将它成就。只知道天性而不知道人为修治，就会粗野；只知道人力而不懂天性，就会失于造作。圣人厌恶粗野又痛恨造作，因此礼才产生。荀卿认为圣人的化性就只是生出人为活动，是由于不懂天性的过失。不过他那样说，也有所看到的事情。凡是行礼，总要抑制自己放纵骄傲的心，逆转贪好欲望的习性。人都想安逸，却为尊者劳作；人都想多得，却为长者让出；举手、长跪、弯曲身体，表现恭敬。百姓面对这些，难道都有乐意这样做的心？他们怕上位者厌恶自己，随后用刑罚处置他们。所以荀卿以为，不过依靠制度规章的威势逼迫他们，使他们从外表上去做罢了。这也是考虑得不周全的过失。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">人力须有可以施力的天资</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫斫木而为之器，服马而为之驾，此非生而能者也，故必削之以斧斤，直之以绳墨，圆之以规而方之以矩，束联胶漆之，而后器适于用焉。前之以衔勒之制，后之以鞭策之威，驰骤舒疾，无得自放，而一听于人，而后马适于驾焉。由是观之，莫不劫之于外而服之以力者也。</p><p>然圣人舍木而不为器，舍马而不为驾者，固亦因其天资之材也。今人生而有严父爱母之心，圣人因其性之欲而为之制焉，故其制虽有以强人，而乃以顺其性之欲也。圣人茍不为之礼，则天下盖将有慢其父而疾其母者矣。此亦可谓失其性也。得性者以为伪，则失其性者乃可以为真乎？此荀卿之所以为不思也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">绳墨、规矩：</span>取直的墨线及画圆画方的工具。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">衔勒：</span>马衔与笼头，控制马的器具。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">严父：</span>尊敬父亲。严，尊敬。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>砍削木材制成器具，驯服马匹用以驾车，都不是生来就能做到的。所以必须用斧斤削治，用墨线定直，用规画圆、用矩取方，联结捆扎，再用胶漆粘合涂饰，这样器具才可以使用。把衔勒放在马前加以羁制，在后面以鞭打相威慑，奔跑、快行、缓行、疾行都不能由马自己放纵，必须全听人的使唤，马这才适于驾车。由此来看，无一不是从外部施加约束，用力量使它服从。</p><p>然而，圣人不用别的东西代替木材来造器具，不用别的动物代替马匹来驾车，本来也是因为顺应了它们天生能胜任的材质。人生下来就有尊敬父亲、爱母亲的心，圣人顺着这种天性的愿望为人制定礼法。这样的规制虽有强制人之处，却是要顺着人的本性所欲。圣人如果不为人制定礼，那么天下将会有人怠慢父亲、憎恶母亲，这也可说是丧失本性。保持了本性却被叫作人为造作，那丧失本性难道反而可以叫作真吗？这就是荀卿考虑不周的地方。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">猿猱何以不能受礼</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫狙猿之形，非不若人也，欲绳之以尊卑而节之以揖让，则彼有趋于深山大麓而走耳，虽畏之以威而驯之以化，其可服邪？以谓天性无是而可以化之使伪耶，则狙猿亦可使为礼矣。</p><p>故曰礼始于天而成于人，天则无是，而人欲为之者，举天下之物，吾盖未之见也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">狙猿：</span>猿猴之类。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">绳、节：</span>按规则约束；以礼仪调节。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">麓：</span>山脚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>猿猴的形体并非不像人，想用尊卑秩序约束它，用作揖谦让节制它，它就会跑进深山和山麓罢了。即使用威势使它害怕，再用教化来驯服它，能使它遵从吗？如果说本性没有这种禀赋，却能用教化强造这种行为，那么猿猴也能学会礼了。</p><p>所以说礼起于天性，由人为作为成就。天性没有某种禀赋，而人还想凭空造出对应的东西，举尽天下的事物，我都没有见到过一件。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《王临川集》卷六十六录文为底本，校以四库同卷。底本「夫礼始于天」的「夫」在四库本作「故」，因前段问语已毕，下段开启本论，照录底本。原网页的夹入式异文校记已移出正文。《荀子·性恶》所用「伪」通常指人的后天作为，王安石据自己的天性说加以批评。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7066#%E7%A6%AE%E8%AB%96">《王临川集》卷66 · 礼论</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7066">《临川文集》（四库全书本）卷66</a>：同卷对校录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%8D%80%E5%AD%90/%E6%80%A7%E6%83%A1%E7%AF%87">《荀子·性恶》</a>：「化性而起伪」的原典及上下文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

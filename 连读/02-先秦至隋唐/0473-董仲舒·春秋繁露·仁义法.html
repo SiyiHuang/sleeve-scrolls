@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="董仲舒"/>
+<title>春秋繁露·仁义法 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">春秋繁露·仁义法</h1>
+  <p class="book-meta">西汉　董仲舒</p>
+  <p class="book-intro">这篇文章借《春秋》的用词和历史判断区分仁与义。作者将对人的关怀归于仁，把对自己的约束归于义，并以这一区别解释何以治身与治民各有先后。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>以仁安人，以义正己</span></a></li><li><a href="#section-002"><span>仁须及人，救患贵早</span></a></li><li><a href="#section-003"><span>国运随关怀范围而变</span></a></li><li><a href="#section-004"><span>以纠正他人论义的局限</span></a></li><li><a href="#section-005"><span>先问自己的作为</span></a></li><li><a href="#section-006"><span>治身与治民各有先后</span></a></li><li><a href="#section-007"><span>严以责己，宽以待人</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">以仁安人，以义正己</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>春秋之所治，人与我也；所以治人与我者，仁与义也；以仁安人，以义正我；故仁之为言人也，义之为言我也，言名以别矣。仁之于人，义之于我者，不可不察也，众人不察，乃反以仁自裕，而以义设人，诡其处而逆其理，鲜不乱矣。是故人莫欲乱，而大抵常乱，凡以暗于人我之分，而不省仁义之所在也。是故春秋为仁义法，仁之法在爱人，不在爱我；义之法在正我，不在正人；我不自正，虽能正人，弗予为义；人不被其爱，虽厚自爱，不予为仁。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">自裕：</span>宽待自己。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">设人：</span>用义的规则要求别人。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">诡其处：</span>颠倒仁与义应当用在谁身上的位置。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">被其爱：</span>蒙受他的关爱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《春秋》所要规范的，涉及他人和自己。规范两者所用的准则是仁和义。用仁安顿他人，用义端正自己。所以，仁这个名称说的是人，义这个名称说的是自己。从名称上就分出了两者的用处。仁用于待人，义用于要求自己，这一点必须仔细辨别。一般人往往看不清，反倒以仁宽待自己，以义约束别人。这样颠倒了位置、违逆了道理，很少有不导致混乱的。所以，人们没有谁想招来混乱，却还是常常陷入混乱，都是因为分不清人和我，也不审察仁义各自该用在什么地方。因此，《春秋》立下仁义的准则。行仁在于关爱他人，不在于爱自己。行义在于端正自己，不在于纠正别人。自己没有端正，即使能纠正别人，《春秋》也不承认是义。他人得不到他的关怀，即使他把自己照顾得很好，《春秋》也不承认是仁。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">仁须及人，救患贵早</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者，晋灵公杀膳宰以淑饮食，弹大夫以娱其意，非不厚自爱也，然而不得为淑人者，不爱人也。质于爱民以下，至于鸟兽昆虫莫不爱，不爱，奚足谓仁！仁者，爱人之名也，嶲，《传》无大之之辞，自为追，则善其所恤远也；兵已加焉，乃往救之，则弗美；未至，豫备之，则美之，善其救害之先也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">膳宰：</span>掌管饮食的官员。晋灵公因熊掌未煮熟而将其杀死。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">质于爱民：</span>真诚地爱护百姓。质在这里可读作挚。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">嶲：</span>齐国地名，也作酅。鲁僖公追击入境的齐师，一直追到此地。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">大之：</span>《公羊传》用以明确褒扬某事的说法。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">豫备：</span>预先戒备。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前，晋灵公为了让自己吃得满意杀了膳宰，又用弹丸打大夫来取乐。他待自己不可谓不好，却称不上善人，因为他不爱别人。真诚地爱百姓，进一步连鸟兽昆虫也无不爱惜。缺少这份爱，怎么能称为仁？仁就是关爱他人的名称。鲁君追赶齐军到嶲，《公羊传》没有用大加称扬的话。这里接着论鲁君出兵追逐的用意，所称许的是他的关切能及于远处。敌军已经打过来才前往救援，《春秋》就不赞许这做法。敌军未到便先行设防，《春秋》就赞许，因为有害之事得以及早防范。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">国运随关怀范围而变</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫救蚤而先之，则害无由起，而天下无害矣。然则观物之动，而先觉其萌，绝乱塞害于将然而未形之时，春秋之志也，其明至矣，非尧舜之智，知礼之本，庸能当此；故救害而先，知之明也，公之所恤远，而春秋美之，详其美恤远之意，则天地之间，然后快其仁矣，非三王之德，选贤之精，庸能如此。是以知明先，以仁厚远，远而愈贤，近而愈不肖者，爱也，故王者爱及四夷，霸者爱及诸侯，安者爱及封内，危者爱及旁侧，亡者爱及独身，独身者，虽立天子诸侯之位，一夫之人耳，无臣民之用矣，如此者，莫之亡而自亡也。春秋不言伐梁者，而言梁亡，盖爱独及其身者也，故曰：仁者爱人，不在爱我，此其法也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">蚤：</span>同“早”。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">公之所恤远：</span>指鲁君顾念得远，由追戎的解释引出。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">快其仁：</span>畅尽、充分实现他的仁。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">梁亡：</span>《春秋》僖公十九年记“梁亡”。本篇以自致覆亡解释其书法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>及早救护，赶在祸患前面，祸患就没有由头发生，天下也就可以免受其害。因此，由事情的动向预先察觉它的苗头，在动乱和灾害将发而尚未成形时将其阻断，这是《春秋》的用心，明察到了极处。没有尧、舜的智慧和对礼的根本的理解，哪里做得到？防患能够抢在祸患前头，便是见识的明达。鲁君关切远处的人，《春秋》因而称美他。细想《春秋》赞美这种远虑的意思，一个人的仁爱要放到天地之间才得以充分伸展。若没有夏、商、周三代王者的德行，没有那样精审地选用贤才，如何能做到？所以用明智看清在先的迹象，用仁厚的心照拂远处。关怀及得远便更显贤德，局限在近处便更显不肖。行王道的人关怀到四方各族，成就霸业的人关怀到诸侯，保得本国安定的人关怀到国境以内，处境危险的人只顾身边的人，将要亡国的人则只爱自己。只顾自己，即便坐在天子或诸侯的位置上，也只是孤零零的一个人，臣民都不能为他所用。这样的人无须别人来灭他，自己就会走向灭亡。《春秋》没有说谁讨伐了梁，只说梁灭亡了，大约正是因为梁君只爱自身。所以说，仁者关爱他人，不在于爱自己。这就是仁的准则。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">以纠正他人论义的局限</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>义云者，非谓正人，谓正我，虽有乱世枉上，莫不欲正人，奚谓义！昔者，楚灵王讨陈蔡之贼，齐桓公执袁涛涂之罪，非不能正人也，然而春秋弗予，不得为义者，我不正也；阖庐能正楚蔡之难矣，而春秋夺之义辞，以其身不正也；潞子之于诸侯，无所能正，春秋予之有义，其身正也；趋而利也，故曰：义在正我，不在正人，此其法也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">枉上：</span>行为不正的在上者。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">讨陈蔡之贼：</span>《春秋·昭公八年》记楚师灭陈并杀陈国内乱肇事者；其后楚又灭蔡。相关义例见本书《王道》。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">袁涛涂：</span>陈国大夫。见《春秋》僖公四年，齐人执陈袁涛涂。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">阖庐：</span>吴王阖闾，曾出兵救蔡并大败楚军。《公羊传》定公四年论其兴兵始末。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">潞子：</span>潞国国君，见《春秋》宣公十五年，晋灭赤狄潞氏。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">趋而利也：</span>文义未明。可联系上文理解为自身走正道才有所成。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓义，说的是端正自己，并非说纠正别人。就算在混乱的时代，行为不正的君主也都想纠正他人，怎么能凭这一点称他有义？从前，楚灵王声称讨伐陈、蔡的罪人，齐桓公问罪并拘捕袁涛涂，他们并非没有能力惩治别人。《春秋》却不予肯定，因为他们自身不端正。吴王阖庐有能力解救楚、蔡之间的危难，《春秋》却没有给予合于义的评价，因为他自身不端正。潞子没有力量去纠正诸侯的过错，《春秋》却承认他有义，因为他自身端正。推行得正，才是有益的。所以说，义要端正自己，不在于纠正别人。这就是义的准则。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">先问自己的作为</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫我无之而求诸人，我有之而诽诸人，人之所不能受也，其理逆矣，何可谓义！义者，谓宜在我者，宜在我者，而后可以称义，故言义者，合我与宜以为一言，以此操之，义之为言我也，故曰：有为而得义者，谓之自得，有为而失义者，谓之自失；人好义者，谓之自好，人不好义者，谓之不自好；以此参之，义我也明矣。是义与仁殊，仁谓往，义谓来；仁大远，义大近；爱在人，谓之仁，宜在我，谓之义；仁主人，义主我也；故曰：仁者，人也，义者，我也，此之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">诽诸人：</span>责难别人。诸，是“之于”的合音。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">宜在我：</span>自己应当做得合宜。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">合我与宜：</span>作者以字音和词义作联系来阐发“义”，并非关于字源的考证。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">参之：</span>相互印证这些说法。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">往：</span>向外施及他人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>自己做不到却要求别人做到，自己有过却指责别人有同样的过错，这样没人能够接受，道理也被弄反了，如何称得上义？义是说自己得做得合宜。自己做得合宜，才谈得上义。因此，把“我”和“宜”的意思合到一个称谓中，用这个办法把握“义”，“义”说的就是自己。所以，做一件事合乎义，叫为自己得到；做一件事失去义，叫自己有失。喜爱义的人，称得上爱惜自己；不喜爱义的人，称不上爱惜自己。将这些说法合在一起看，义用在自己身上就很明白了。义与仁由此有所区别。仁向外施及他人，义回到自己身上。仁贵在及得远，义贵在从近处着眼。爱给了别人就是仁，自己做得合宜就是义。仁着眼于他人，义着眼于自己。因此说，仁说的是人，义说的是我，意思就在这里。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">治身与治民各有先后</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君子求仁义之别，以纪人我之间，然后辨乎内外之分，而著于顺逆之处也，是故内治反理以正身，据礼以劝福，外治推恩以广施，宽制以容众。孔子谓冉子曰：治民者，先富之而后加教。语樊迟曰：治身者，先难后获。以此之谓治身之与治民所先后者不同焉矣。诗曰：“饮之食之，教之诲之。”先饮食而后教诲，谓治人也；又曰：“坎坎伐辐，彼君子兮，不素餐兮！”先其事，后其食，谓治身也。春秋刺上之过，而矜下之苦；小恶在外弗举，在我书而诽之；凡此六者，以仁治人，义治我；躬自厚而薄责于外，此之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">纪人我之间：</span>使对人对己各有条理。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">劝福：</span>勉力行善以求得福。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">冉子：</span>冉有。《论语·子路》记孔子论先富后教。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">先难后获：</span>先做艰难的事，再谈获得的回报，见《论语·雍也》。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">饮之食之：</span>意为给他吃喝，引自《诗经·小雅·绵蛮》。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">不素餐：</span>不白吃饭，引自《诗经·魏风·伐檀》。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">矜下之苦：</span>怜悯下层的苦楚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君子要弄清仁义的分别，理清自己和别人的关系，然后才能分明内外，知道哪些做法合宜，哪些做法违逆。所以，对内以事理自省来端正自己，依照礼勉力行善。对外推展恩惠，使人们广泛受益，制度宽厚才能容纳众人。孔子对冉子说，治民应先使他们富足，然后施加教化。对樊迟说，修身要先做艰难的事，然后再谈收获。这就是治身和治民有不同的先后次序。《诗经》说，给他喝，给他吃，再教导他、告诫他。先给饮食，再作教诲，说的是如何待人。《诗经》又说，砍木做车辐，响声坎坎，那位君子啊，不会白吃别人的饭。先尽自己的职责，然后才享用所得，说的是如何修身。《春秋》指责在上者的过错，却体察在下者的苦处。小的过错发生在别国，可以不加记载，在本国却记下来并加以指责。以上六种做法，都是以仁待人，以义约束自己。这正所谓严格要求自己，少责备他人。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">严以责己，宽以待人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且论已见之，而人不察，曰：君子攻其恶，不攻人之恶。不攻人之恶，非仁之宽与！自攻其恶，非义之全与！此之谓仁造人，义造我，何以异乎！故自称其恶，谓之情，称人之恶，谓之贼；求诸己，谓之厚，求诸人，谓之薄；自责以备，谓之明，责人以备，谓之惑；是故以自治之节治人，是居上不宽也，以治人之度自治，是为礼不敬也；为礼不敬则伤行，而民弗尊，居上不宽则伤厚，而民弗亲；弗亲则弗信，弗尊则弗敬；二端之政诡于上而僻行之，则诽于下；仁义之处，可无论乎！夫目不视，弗见；心弗论，不得；虽有天下之至味，弗嚼，弗知其旨也；虽有圣人之至道，弗论，不知其义也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">且论已见之：</span>《论语》已有这个道理。下句近于《论语·颜渊》“攻其恶，无攻人之恶”。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">仁造人，义造我：</span>仁施于人，义施于己。造，有到达之意。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">情：</span>实情，也指诚实。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">以备：</span>全面地，要求周全。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">诡于上而僻行之：</span>在上位时将两种原则用反，以错误的方式施行。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">旨：</span>滋味。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《论语》已经说到这个道理，人们却没有留意。君子应攻治自己的过错，不要攻责别人的过错。不攻责别人，难道不体现仁的宽厚？改正自己的过错，难道不体现义的周全？这正说明仁施于人，义施于己，两者所指的并没有两样。说出自己的过错，叫诚实，专说别人的过错，叫伤害。向自己求索，叫敦厚，向别人索求，叫刻薄。全面反省自己，叫明达，以同样周全的程度去责备别人，叫糊涂。因此，以约束自己的尺度治理别人，是在上位而不宽厚。以宽待别人的尺度约束自己，是行礼而不恭敬。行礼不恭敬，损害个人品行，百姓就不会尊重你。在上位不宽厚，损害待人的厚道，百姓就不会亲近你。不亲近便不信任，不尊重便不敬重。身居上位时若把这两条原则用反，偏离正道去施行，下边的人就会非议。仁和义各应用在哪里，能不仔细讨论吗？眼睛不看就看不见，心里不思量便无所得。即便有天下最好的食物，不亲口咀嚼就不知道它的滋味。即便有圣人的最高道理，不仔细思量就领会不了它的含义。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>采用维基文库简体录文《春秋繁露》卷八《仁义法》第二十九全篇，参校《春秋繁露集解》扫描本正文和校说，正文后一次“义在我”依扫描本作“宜在我”。“嶲传”依文义断作“嶲，《传》”，《古今图书集成》引字作“酅”。“自为追”一段有疑脱，集解所载卢文弨疑原有“公追戎于济西”六字，正文保持底本，译文从上下文交代追齐与及早御戎两个例子的转折。通行题署董仲舒，本篇在传世《春秋繁露》的归属照录。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2/%E5%8D%B708#仁義法第二十九">《春秋繁露》卷八《仁义法》</a>：正文底本，取该篇全篇。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/2b/SSID-11348017_%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2%E9%9B%86%E8%A7%A3.pdf">《春秋繁露集解》影印本</a>：参校《仁义法》“宜在我”用字和济西一处校说。</li><li><a href="https://www.shidianguji.com/book/GJTS21/chapter/1lpfpaj8d8sov">《古今图书集成·经籍典》引《春秋繁露》</a>：比对“酅”及“人不被其泽”等异文。</li><li><a href="https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%85%AC%E7%BE%8A%E5%82%B3%E8%A8%BB%E7%96%8F/%E5%8D%B712">《春秋公羊传注疏》卷十二</a>：核对追齐至嶲的记事及何休、徐彦所解。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

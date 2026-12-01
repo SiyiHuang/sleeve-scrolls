@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>中庸论下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">中庸论下</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《中庸论》组篇之 3／3</span></p>
+  <p class="book-intro">本篇属于指南所列《中庸论》。从「能做过头的事，仍未必能走通」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下篇 · 能做过头的事，仍未必能走通</span></a></li><li><a href="#section-002"><span>下篇 · 随时而中不等于没有约束</span></a></li><li><a href="#section-003"><span>下篇 · 乡愿怎样借用中庸</span></a></li><li><a href="#section-004"><span>下篇 · 去尝其中的味道</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下篇 · 能做过头的事，仍未必能走通</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫君子虽能乐之，而不知中庸，则其道必穷。《记》曰：“君子遵道而行，半途而废，吾弗能已矣。”君子非其信道之不笃也，非其力行之不至也，得其偏而忘其中，不得终日安行乎通途，夫虽欲不废，其可得耶？《记》曰：“道之不行也，我知之矣，贤者过之，不肖者不及也。”以为过者之难欤，复之中者之难欤？宜若过者之难也。然天下有能过而未有能中，则是复之中者之难也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">遵道而行：</span>《中庸》引孔子语，篇中另据“贤者过之”的句子分析偏向。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">复之中：</span>从某个偏向回复到合宜的中。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君子虽能真心乐于实行，如果不知道中庸，所行的道也必走到尽头。《礼记》说：“君子沿道而行，走到半路放弃，我却不能就此停止。”半途而废的君子，不是信道不深，也不是没有努力做到。只是得了偏向，忘了中，不能在通行正道上安然走哪怕一整天，便是想不废，又能做到吗？《礼记》说：“道不能通行的缘故，我知道了：贤者做过头，不肖者做不到。”做过头难，还是从过头回到中难？似乎过头更难，可是天下有能过头的，却没有能适中的，那么回到中才真是难事。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">下篇 · 随时而中不等于没有约束</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《记》曰：“天下国家可均也，爵禄可辞也，白刃可蹈也，中庸不可能也。”既不可过，又不可不及，如斯而已乎？曰：未也。孟子曰：“执中为近。执中无权，犹执一也。”《书》曰：“不协于极，不罹于咎，皇则受之。”又曰：“会其有极，归其有极。”而《记》曰：“君子之中庸也，君子而时中。”皇极者，有所不极，而会于极；时中者，有所不中，而归于中。吾见中庸之至于此而尤难也，是有小人之中庸焉。有所不中，而归于中，是道也，君子之所以为时中，而小人之所以为无忌惮。《记》曰：“小人之中庸也，小人而无忌惮也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">国家可均：</span>天下、国家可以治理得均平。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">执中无权：</span>权是衡量，死守某一点而不能随情势权衡。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">皇极、时中：</span>皇极出自《尚书·洪范》，指可以共同归依的中正准则；时中是每遇不同处境都争取做到合宜。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《礼记》说：“天下和国家可以治理均平，爵位俸禄可以推辞，白刃可以踩上去，中庸却做不到。”既不可以过，也不可以不及，这样就够了吗？还没有。孟子说：“守中接近道。守中而不会权衡，如同死守一端。”《尚书》说：“不完全合于准则，也不陷于罪过，君主就接纳他们。”又说：“使有这准则的人聚会，归向这准则。”《礼记》说：“君子之所以中庸，是因为君子能随时做到合宜。”所谓皇极，容有不合极的时候，最终会于极；所谓时中，容有不合中的时候，最终归于中。我看中庸到了这一步尤其难，因为还有小人所称的中庸。起初某些地方不合中，最后重新归于中，这是君子的办法；小人也会借它作无所忌惮的说辞。《礼记》说：“小人的中庸，就是小人没有任何忌惮。”</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">下篇 · 乡愿怎样借用中庸</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>嗟夫，道之难言也，有小人焉，因其近似而窃其名，圣人忧思恐惧，是故反复而言之不厌。何则？是道也，固小人之所窃以自便者也。君子见危则能死，勉而不死，以求合于中庸。见利则能辞，勉而不辞，以求合于中庸。小人贪利而苟免，而亦欲以中庸之名私自便也。此孔子、孟子之所为恶乡原也。一乡皆称原人焉，无所往而不为原人，同乎流俗，合乎污世，曰：“古之人，行何为踽踽凉凉，生斯世也，善斯可矣。”以古之人为迂，而以今世之所善为足以已矣，则是不亦近似于中庸耶？故曰：“恶紫，恐其乱朱也，恶莠，恐其乱苗也。”何则？恶其似也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">乡原：</span>又写乡愿，表面忠厚、处处讨好，却缺少辨别是非的操守。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">踽踽凉凉：</span>形容孤独疏远、不肯随流俗。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">恶紫乱朱、恶莠乱苗：</span>据《孟子·尽心下》，紫近正色朱，莠似苗，都因外形近似而易混淆。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，道难以讲清：有小人凭近似而窃取它的名号，圣人为此忧虑恐惧，所以反复说也不嫌多。为什么？因为这个道理本是小人窃来为自己方便的东西。君子见到危难能赴死，却努力克制自己，不轻易去死，以求符合中庸；见到利益能辞让，却努力克制自己，不轻易推辞，以求符合中庸。小人贪利并且苟且免祸，也想借中庸的名号给自己行方便。这是孔子、孟子厌恶乡愿的原因。一乡都称他谨厚，走到哪里都被认为是谨厚人；他和流俗相同，与污浊世道相合。他说：“古人行事为什么那样孤僻寡合？活在这个时代，合于这个时代所谓的好就行了。”认为古人迂阔，以当世所认的好为足，这不是与中庸有些近似吗？所以说：“厌恶紫，因为怕它混同正红；厌恶莠草，因为怕它混同禾苗。”为什么？厌恶外形太近而难辨。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">下篇 · 去尝其中的味道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>信矣中庸之难言也。君子之欲从事乎此，无循其迹而求其味，则几矣。《记》曰：“人莫不饮食也，鲜能知味也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">迹、味：</span>迹是别人实行留下的外在样式，味是自己体会所到之处。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">鲜：</span>读 xiǎn，少。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>中庸确实难讲清啊。君子想在这上头用力，只要不沿着现成的行迹依样做，而去体会其中滋味，就快接近了。《礼记》说：“人没有不饮食的，却很少有人真能尝出滋味。”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《中庸论下》。</p><p>组篇导读　苏轼把《中庸》里相连的三个问题分作三篇。上篇从诚与明说到真正乐于所学，中篇从普通人也有的感受追溯礼的由来，下篇讨论行动怎样随时势而合宜，并区别实践中的权衡与乡愿的苟且。三篇都用容易体会的处境检验抽象说法。</p><p>组篇校读　三篇据《东坡全集》录文，参宋郎晔注《经进东坡文集事略》卷四。常见的“茍”依通行字形写作“苟”。下篇网络底本“合乎……世”中一字显示为私用区字符，依郎晔本写作“合乎污世”；同据补“贪利”的“利”字，校“善期”为“善斯”。</p><p>引《礼记》《尚书》等文字照苏轼所引。篇中对《中庸》语句的理解有苏轼自己的方向，译注依文解释。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E4%B8%AD%E5%BA%B8%E8%AB%96%E4%B8%8A">维基文库录文｜《中庸论上》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E4%B8%AD%E5%BA%B8%E8%AB%96%E4%B8%AD">维基文库录文｜《中庸论中》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E4%B8%AD%E5%BA%B8%E8%AB%96%E4%B8%8B">维基文库录文｜《中庸论下》</a>：原文底本</li><li><a href="https://zh.wikisource.org/wiki/Page:Sibu_Congkan0954-蘇軾-經進東坡文集事略-10-01.djvu/110">《经进东坡文集事略》卷四原书影印</a>：卷四起页列中庸论三篇，依序可查郎晔注本原字。</li><li><a href="https://ctext.org/wiki.pl?chapter=430857&amp;if=gb">《经进东坡文集事略》卷四录文</a>：对校下篇“污世”“贪利”“善斯”处。</li><li><a href="https://ctext.org/liji/zhong-yong/zh">《礼记·中庸》</a>：苏轼所论原篇。</li><li><a href="https://ctext.org/mengzi/gaozi-i/zh">《孟子·告子上》</a>：中篇所引箪食豆羹。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

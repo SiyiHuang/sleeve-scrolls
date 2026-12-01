@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="契嵩"/>
+<title>非韩·第七篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">非韩·第七篇</h1>
+  <p class="book-meta">北宋　契嵩<span class="book-subtitle">《非韩》组篇之 7／30</span></p>
+  <p class="book-intro">本篇属于指南所列《非韩》。从「获麟何以见于《春秋》」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>中卷 · 第七 · 获麟何以见于《春秋》</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">中卷 · 第七 · 获麟何以见于《春秋》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩子为获麟解曰：麟之出，必有圣人在乎位。麟为圣人出也。圣人者必知麟，麟之果不为不祥。此谓麟为孔子出，孔子知麟，麟为祥，以解夫鲁人昔谓麟为不祥者也。韩子之所谓，何其未识经也！麟所以兴春秋，苟不能发明孔子作春秋之意，何用解麟？夫麟，学者亦能辩之也。孔子圣人，岂止能知麟尔？言麟谓孔子出者，苟取杂家妄说，无经据谬论也。韩子为知圣人称麟，非徒为其出不出也。昔孔子因麟而作春秋者，盖以麟凤四灵，大率系于王政，故礼运曰：圣人作则，四灵以为畜。孔子之时，周室积衰，王道已绝，有麟而无政，圣人感此，遂以度吾将存乎王法也。故其书起于平王，而绝笔获麟。而杜预注获麟，其说漫漶不决。既曰麟为圣王之嘉瑞，又曰时无明王，感嘉瑞而无应。既无明王，何以感其出耶？此盖杜氏不能考其出不出之意也。礼运：孔子谓圣王之政大顺，故凤皇麒麟皆在郊棷，龟龙在宫沼。郊谓其逼王城也，棷谓其樵薪之浅丛也。谓大顺所感，则麟凤如其所畜养也。此言处乎近郊樵薪之间耳，其谓麟之出也如此。左氏曰：西狩大野，获麟。大野者，盖鲁之大泽也。其荒远险绝，视楚之云梦、吴之具区，皆天下所谓十薮者也。然深山大泽，固异物之所隐伏也。麟不幸为鲁搜而致之，岂感而自出耶？吾故曰：麟未始出。必谓此为麟之出也，则礼运孔子之言为谬矣。圣人岂谬乎哉？经曰：西狩获麟。麟不自然而出可知也。圣人笔此，非善之之谓也。春秋凡称获者，不单训于得，盖兵戈勍劲得胜之谓也。经曰获晋侯之例是也。今曰西狩者，盖恶其非时而暴物也。获麟乃有讥耳。异义者曰：孔子修春秋，立言为素王之法，麟乃应之。或曰：兴者为瑞，亡者为灾，谓麟为后代受命者之符瑞。此皆经传所不见载，苟以臆裁，殊不足取之。谓孔子为素王，其诬圣人之甚也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">四灵：</span>麒麟、凤凰、龟、龙。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">大野：</span>古鲁国的大沼泽。契嵩以鲁人捕获之地远于城郊论证麟并非祥瑞自动出现。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">素王：</span>没有王位但有王者之德并立法的人。此段拒绝以此称孔子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈写《获麟解》说，麟出现定有圣人在位，它是为圣人而出的。圣人定能识麟，麟果然不是不祥之物。这是说麟为孔子而出，孔子认识它，麟是祥瑞，以此解释昔日鲁人为何以麟为不祥。韩愈的话太不懂经典了。获麟是孔子兴作《春秋》的缘由。如果不能说明孔子作《春秋》的用意，解释麟有什么用？一般学者也能辨认麒麟，孔子是圣人，难道只懂得辨认麒麟？说麟为孔子而出，只是采信杂家的荒唐说法，立论没有经典根据。韩愈如果知道圣人记载麟，该知道用意不限于说它出不出。孔子因麟而作《春秋》，因为麒麟、凤凰等四灵多与王政相关，《礼运》才说，圣人兴作，四灵如同家养。孔子时周室长期衰微，王道已经断绝，世上有麟却无王政。圣人感叹，决心保存王者的法度。因此这部书从周平王时写起，记到获麟便停笔了。杜预注“获麟”，说法含糊不决。他既说麟是圣王的美好祥瑞，又说时代没有明王，感到祥瑞而无人可以承当。既然没有明王，谁感召麟出来？杜预没有考清楚麟究竟有没有自己出世。《礼运》中孔子说，圣王政事极其和顺，所以凤凰、麒麟在郊外的薪丛，龟龙在宫中池沼。“郊”说离王城近，“棷”是取柴薪的浅丛。这样的政治感动麟凤，它们就像家养一样，在城郊樵薪之间。这才是麟出世的情况。《左传》说，在西边的大野地方打猎，捕到了麟。大野是鲁国的大沼泽，荒远险绝，像楚国的云梦、吴国的具区，同属天下十个大沼泽。深山大泽本来是奇异生灵隐伏之处，麟不幸被鲁人捕猎所得，怎能说是受感召自己出来的？所以我说麟未曾出世。一定说这就是麟出世，《礼运》中孔子的话便错了。圣人会错吗？经文说西狩获麟，麟并非自来，很明白。圣人写下此事，意在表示贬责。《春秋》凡写“获”，不能只解释成一般的取得，往往说以强劲武力取胜，例如“获晋侯”。这里说“西狩”，是不赞成不按时令捕猎、残害生灵。“获麟”含有讥讽。另有说法说，孔子修《春秋》，立言作为无位之王的法度，麟所以出来呼应。有的说兴者遇祥、亡者遇灾，麟是后世受天命的符瑞。这些话没有记载于经传，凭臆测裁断，实在不足取。称孔子为“素王”，这是很严重地歪曲了圣人。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《非韩·第七篇》。</p><p>组篇导读　北宋僧人契嵩以经史为据，逐篇评议韩愈《原道》《原性》《原人》等论说，也评到书信、表奏、碑志及仕宦行事。第一篇专辩《原道》，涉及道德与仁义的次序、道的传授及儒释道对人伦和治理的作用。全书为上、中、下三卷，本册收自序和三十篇全篇。</p><p>组篇校读　以 CBETA《大正藏》T52 no. 2115《镡津文集》卷十四至十六为文字底本，与《钦定四库全书》本《镡津集》卷十七至十九逐篇核定范围、对齐正文和参照标点。上卷包含自序及第一篇，中卷第二至第十三篇，下卷第十四至第三十篇。</p><p>古籍原以数字编号。组篇按议题为各篇补题，第一篇另分小节。原文繁转简，个别底本夹注加〔〕，移除电子版脚注回指标记。保留底本用字及分歧。如第一篇《说卦》前有“昧或作衰”夹注，第六篇“杀或救字”，第十四篇“马遂”，第十五篇“汉孝景”，第二十五篇“晋泰熙之五载”，相关疑义见各篇注释。引文按契嵩书录。今译按组篇原文编写，书中宗教论述和史例均依作者论证语境理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2115/14">CBETA《大正藏》T52 no. 2115 卷十四</a>：《非韩上》，含自序及第一篇。</li><li><a href="https://deerpark.app/cbeta/T2115/15">CBETA《大正藏》T52 no. 2115 卷十五</a>：《非韩中》，第二至第十三篇。</li><li><a href="https://deerpark.app/cbeta/T2115/16">CBETA《大正藏》T52 no. 2115 卷十六</a>：《非韩下》，第十四至第三十篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1k05yw3cdzeau">《钦定四库全书》本《镡津集》卷十七</a>：异本对照，自序及第一篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m1ff2j685j5a">《钦定四库全书》本《镡津集》卷十八</a>：异本对照，第二至第十三篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m12r1dei30oe">《钦定四库全书》本《镡津集》卷十九</a>：异本对照，第十四至第三十篇。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="皮日休"/>
+<title>皮子文薮·十原系述 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">皮子文薮·十原系述</h1>
+  <p class="book-meta">唐　皮日休<span class="book-subtitle">《皮子文薮》卷三 · 《十原》组文序</span></p>
+  <p class="book-intro">皮日休说明“原”这一文体怎样追究事理的由来。他把《十原》看作探究圣人之性、追溯古人行义的尝试，并以补修古代经典自期。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>为什么写《十原》</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">为什么写《十原》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文原者何也？原其所自始也。穷大圣之始性，根古人之终义，其在《十原》乎？呜呼！谁能穷理尽性，通幽洞微，为吾补三坟之逸篇，修五典之堕策，重为圣人之一经者哉？否则吾于文尚有歉然者乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">原：</span>追溯起源，也用作篇名，表示推究某一问题的由来和根本。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">根：</span>用作动词，指探求根源。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">穷理尽性：</span>语见《周易·说卦传》，指穷究义理、充分认识和实现本性。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">三坟、五典：</span>相传为三皇、五帝的古书。并称见《左传》昭公十二年。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">逸篇、堕策：</span>都是指散佚的古文。策指书写文字的竹简。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">歉然：</span>遗憾而感到不足的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>就文章来说，所谓“原”是什么？是追溯事情从哪里开始。穷究大圣最初所具的本性，追溯古人最终所实行的义理，这样的抱负大概就在《十原》里吧。唉，谁能够穷究道理、充分认识性，洞察幽隐微妙之处，为我补足《三坟》遗失的篇章、修复《五典》散佚的简册，使这样的文章再成为圣人的一部经典呢？如果做不到，我在文章上还有遗憾吧。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库四部丛刊本《皮子文薮》卷三《十原系述》为底本。卷三此篇起“文原者何也”，止“尚有歉然者乎”，下另起《原化》。保留篇首“文原”和篇末问句。底本及识典古籍所收另一卷三录“通出”，取《全唐文》卷七九八所载“通幽”。本篇为《十原》组文序的全文，组内十论分列于序后。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%9A%AE%E5%AD%90%E6%96%87%E8%97%AA_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B8%89">维基文库四部丛刊本《皮子文薮》卷三</a>：取《十原系述》独立篇题和首尾，卷中“原化”紧随其后。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8D%81%E5%8E%9F#%E5%8D%81%E5%8E%9F%E7%B3%BB%E8%BF%B0">维基文库《全唐文》卷七九八《十原》</a>：参校“通幽洞微”及篇首“夫原”异读。</li><li><a href="https://www.shidianguji.com/book/NGJ89241199902653548203/chapter/1lp328bhszwo6">识典古籍《唐皮日休文薮》卷三</a>：参校本篇的独立标题、首尾和“文原”读法。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

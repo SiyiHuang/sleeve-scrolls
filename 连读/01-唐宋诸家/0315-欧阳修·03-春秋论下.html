@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>春秋论下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">春秋论下</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">《春秋论》组篇之 3／5</span></p>
+  <p class="book-intro">本篇属于指南所列《春秋论》。从「弑君名义不能轻加」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>三　春秋论下｜弑君名义不能轻加</span></a></li><li><a href="#section-002"><span>三　春秋论下｜许世子止与尝药之责</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">三　春秋论下｜弑君名义不能轻加</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>弑逆，大恶也！其为罪也莫赎，其于人也不容，其在法也无赦。法施于人，虽小必慎，况举大法而加大恶乎。既辄加之，又辄赦之，则自侮其法而人不畏。《春秋》用法，不如是之轻易也。</p><p>三子说《春秋》书赵盾以不讨贼，故加之大恶，既而以盾非实弑，则又复见于经，以明盾之无罪。是辄加之而辄赦之尔。以盾为无弑心乎？其可轻以大恶加之？以盾不讨贼，情可责而宜加之乎？则其后顽然未尝讨贼，既不改过以自赎，何为遽赦，使同无罪之人？其于进退皆不可，此非《春秋》意也。赵穿弑君，大恶也。盾不讨贼，不能为君复仇，而失刑于下。二者轻重，不较可知。就使盾为可责，然穿焉得免也？今免首罪为善人，使无辜者受大恶，此决知其不然也。《春秋》之法，使为恶者不得幸免，疑似者有所辨明，所谓是非之公也。</p><p>据三子之说：初，灵公欲杀盾，盾走而免。穿，盾族也，遂弑。而盾不讨，其迹涉于与弑矣。此疑似难明之事，圣人尤当求情责实以明白之。使盾果有弑心乎？则自然罪在盾矣，不得曰为法受恶而称其贤也。使果无弑心乎？则当为之辨明，必先正穿之恶，使罪有所归，然后责盾纵贼，则穿之大恶不可幸而免，盾之疑似之迹获辨，而不讨之责亦不得辞。如此，则是非善恶明矣。今为恶者获免，而疑似之人陷于大恶，此决知其不然也。若曰盾不讨贼，有幸弑之心，与自弑同，故宁舍穿而罪盾。此乃逆诈用情之吏矫激之为尔，非孔子忠恕、《春秋》以王道治人之法也。孔子患旧史是非错乱而善恶不明，所以修《春秋》，就令旧史如此，其肯从而不正之乎？其肯从而称美，又教人以越境逃恶乎？此可知其谬传也。问者曰：「然则夷皋孰弑之？」曰：「孔子所书是矣，赵盾弑其君也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">责实：</span>按事情的实情追究。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">逆诈：</span>预先猜测别人有诈。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">矫激：</span>用偏激做法纠正弊端，以至过度。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">越境逃恶：</span>《左传》宣公二年记董狐责赵盾出逃未越境，返国不讨贼。其下引孔子说，若越境便可免此史责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣杀君、子杀父，是极大的恶行。这是无法赎免的罪，为人情所不容，依法无可宽免。施法于人，即使轻罪都必须谨慎，何况援引大法来定极大罪名呢？一转眼判他有罪，一转眼又赦免他，就是自己轻侮法律，人也不畏怕。《春秋》施法并不这样轻率。</p><p>三子解释说，《春秋》记赵盾弑君，是由于他没有讨伐凶手，所以给他加上大罪。随后因赵盾没有实际弑君，他的名字又见于经，说明他没有罪。这就是随便加罪，又随便赦免。认为赵盾没有弑君之心吗？怎么能把极大的恶名轻易加给他？认为他没有讨伐凶手，情实可责，宜于加罪吗？他后来执迷不改，从未讨伐凶手，既未改过为自己赎罪，怎能突然宽免，让他同无罪的人一样？进而定罪、退而赦免，都说不通，这不是《春秋》的意思。赵穿弑君，是极大的恶行。赵盾不讨凶手，不能替国君复仇，没能对臣下执行刑法。二者轻重用不着比便知道。就算赵盾该受责，赵穿怎么能免罪？现在放过首犯，使他如同善人，让无辜的人承受大罪，可以断知事情并非如此。《春秋》的法则，使行恶的人不能幸免，形迹可疑的人得到辨明，这便是判断是非的公正。</p><p>据三子的说法，起初灵公要杀赵盾，赵盾逃走而免于杀害。赵穿是赵盾的同族，便弑杀灵公，赵盾没有讨伐赵穿，他的形迹便有参与弑君的嫌疑。这是有嫌疑而难以辨明的事，圣人尤其应该探寻实情，核实事实，使它清楚明白。赵盾果真有弑君之心吗？那么罪自然在赵盾，不能说他因为史法才承受恶名，还称他为贤人。赵盾果真没有弑君之心吗？那就应当替他辨明，必须先判定赵穿的罪，使罪有所归，然后责备赵盾纵放凶手。如此赵穿的大恶不能侥幸免罪，赵盾可疑的行迹得以辨明，不讨贼的责任也无可推辞。这样是非善恶就显明了。如今作恶的人免罪，可疑的人陷于大罪，这断然不合《春秋》的道理。倘说赵盾未讨凶手，是因以君被杀为幸，与亲手弑君相同，所以宁愿放过赵穿而给赵盾定罪。这是预先假定别人阴诈、揣度其内心的官吏做出的矫枉过正之事，有违孔子的忠恕与《春秋》据王道处置人的原则。孔子忧虑旧史混淆是非、善恶不明，所以纂修《春秋》。即使旧史有这种记载，他怎么肯沿用而不修正？怎么肯照此称美，还教人靠逃出国境摆脱恶名呢？由此可知那是误传。问者说：「这样，夷皋到底被谁杀了？」回答：「孔子写的是可信的，赵盾弑杀了他的君主。」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">三　春秋论下｜许世子止与尝药之责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今有一人焉，父病，躬进药而不尝。又有一人焉，父病而不躬进药，而二父皆死。又有一人焉，操刃而弑其父。使吏治之，是三人者，其罪同乎？曰：「虽庸吏犹知其不可同也。躬药而不知尝者，有爱父之孝心而不习于礼，是可哀也，无罪之人尔。不躬药者，诚不孝矣，虽无爱亲之心，然未有杀父之意，使善治狱者，犹当与操刃殊科。况以躬药之孝，反与操刃同其罪乎？此庸吏之不为也。然则许世子止实不尝药，则孔子决不书曰弑君；孔子书为弑君，则止决非不尝药。」难者曰：「圣人借止以垂教尔。」对曰：「不然。夫所谓借止以垂教者，不过欲人之知尝药耳。圣人一言明以告人，则万世法也，何必加孝子以大恶之名，而尝药之事卒不见于文，使后世但知止为弑君，而莫知药之当尝也。教未可垂而已陷人于大恶矣，圣人垂教，不如是之迂也。果曰责止，不如是之刻也。」</p><p>难者曰：「然则盾曷为复见于经？许悼公曷为书葬？」曰：「弑君之臣不见经，此自三子说尔，果圣人法乎？悼公之葬，且安知其不讨贼而书葬也？自止以弑见经，后四年，吴败许师，又十有八年，当定公之四年，许男始见于经而不名。许之书于经者略矣，止之事迹，不可得而知也。」</p><p>难者曰：「三子之说，非其臆出也，其得于所传如此。然则所传者皆不可信乎？」曰：「传闻何可尽信？公羊、穀梁以尹氏卒为正卿，左氏以尹氏卒为隐母，一以为男子，一以为妇人。得于所传者盖如是，是可尽信乎？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">躬药：</span>亲手进药。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">治狱：</span>审理案件。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">殊科：</span>以不同罪名处断。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">曷：</span>何，为何。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">许男：</span>许国国君。男，为爵位。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">尹氏卒：</span>三传在隐公三年处理此条有异，左氏系统的经文另作「君氏卒」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>譬如有一个人，父亲生病，亲自送上药却不先尝。又有一个人，父亲生病却不亲自送药，两人的父亲都死了。又有一个人拿刀杀死父亲。让官吏审理，三个人的罪一样吗？回答：「连平庸的官吏也知道不能一视同仁。亲自送药却不知先尝的，有爱其父亲的孝心，却不熟悉礼仪，值得同情，是没罪的人。不亲自进药的，确实不孝。虽然没爱亲的心，也无杀害父亲之意。让善于断案的人来处理，仍应该让他与持刀杀父者分属不同罪名。何况有亲自送药的孝行，反而与拿刀杀人同罪？平庸的官吏也不会这样做。这样说来，如果许世子止的确只是没尝药，孔子决不会写他弑君。孔子写他弑君，那么止一定不只是没尝药。」诘难者说：「圣人是借止的事情留下教训罢了。」回答：「不是这样。所谓借止留教，不过是使人知道要先尝药。圣人一句话明白告诉众人，便可成为后世永久的法则。何必要给孝子加上大恶的名声，可是尝药的事始终没写在文字里，致使后世只晓得止是弑君，却不晓得喝药前要先尝。教训还没能留下，已让人陷入大恶之名。圣人留教，不会如此迂远。果真是责罚止，也不会如此刻薄。」</p><p>诘难者说：「这样，赵盾为什么再一次在经文中出现？许悼公为什么有记葬礼？」回答：「弑君的臣不再见于经文，本来是三子之说，果真是圣人的法则吗？至于悼公的葬，又怎知没有讨贼却记葬礼？从止以弑君见于经文之后四年，吴击败许军，又过了十八年，到鲁定公四年，许国的国君才以男爵的身份见于经文，而且没有记录名字。许国写入经的事情很少，止的事迹无法知道。」</p><p>诘难者说：「三子的说法不是出于凭空猜想，而是他们从相传的消息得来的。这样难道传下来的都不能信吗？」回答：「传闻怎么可以全信？公羊、穀梁把尹氏去世说成主管政务的大臣去世，左氏的记录却是鲁隐公母亲去世。一方说是男子，一方说是妇人。传下来的说法已如此不同，哪能全信呢？」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《春秋论下》。</p><p>组篇导读　欧阳修从鲁隐公的名分、晋灵公与许悼公被弑的记载入手，讨论经文与三传发生冲突时如何判断，并以两则问答说明《春秋》的起讫及他取舍传文的尺度。</p><p>组篇校读　以维基文库《欧阳修集》卷十八为底本。前三篇题作上、中、下，后二篇是《春秋或问》的两问，按《欧阳文粹》的五篇编法分开呈现。「蔑」保留底本字，《春秋左氏传》同作「蔑」，《公羊》经文作「昧」。题内「穀梁」为经学传名，保留「穀」，其余按简体排写。</p><p>经文诸条与传文解释有异，文中先有欧阳修对三传主张的撮述，又有他为推论而设的情形，应与经文记载和传文原文分别核对。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7018">《欧阳修集》卷十八</a>：底本，完整收《春秋论》上中下和《春秋或问》</li><li><a href="https://ctext.org/wiki.pl?chapter=697587&amp;if=gb&amp;remap=gb">《欧阳文粹》卷一至卷三</a>：五篇题序及末两问的分篇参照</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6g4q2kui">《欧阳文忠公文集·春秋论上》</a>：对校上篇</li><li><a href="https://www.shidianguji.com/zh/book/HY0023/chapter/1lpdrh9q0z5ta">《历代文粹·春秋论》</a>：对校下篇</li><li><a href="https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E6%88%96%E5%95%8F_%28%E6%AD%90%E9%99%BD%E4%BF%AE%29">《春秋或问》</a>：对校末两问</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

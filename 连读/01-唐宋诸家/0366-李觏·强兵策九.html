@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>强兵策第九 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">强兵策第九</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">因材任人</span></p>
+  <p class="book-intro">李觏反对拿同一套尺度挑选所有人。他以伊尹治土、苏秦说燕以及《六韬》的将领分等为例，讨论本领如何与职任相称。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>才能与所任相宜</span></a></li><li><a href="#section-002"><span>美德也有不适用之处</span></a></li><li><a href="#section-003"><span>依行事之长分任</span></a></li><li><a href="#section-004"><span>量才得用的结果</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">才能与所任相宜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人莫不有才，才莫不可用，才取其长，用当其宜，则天下之士，皆吾臂指也。故曰：使智使勇，使贪使愚。智者乐立其功，勇者好行其志，贪者决取其利，愚者不爱其死，因其至情而用之，此军之微权也。昔伊尹之兴土功也，强脊者使之负土，眇者使之推，伛者使之涂，各有所宜，而人性齐矣。窃观世俗之论，则有异于此。不求于已而专责于人，不用其长而专攻其短，适时则谓之违礼，从权则谓之坏法，刚毅则谓之不逊，倜傥则谓之不检，轻财则谓之不俭，为生则谓之不廉。见其一不问其二，观诸外不察诸内。以帷幄之谈而校之老生之议，以戎马之任而同之俗吏之选，是犹责越客以骑射，望燕卒以乘舟，虽其贤才，何益于事哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">臂指：</span>手臂、手指，比喻人才能听指挥、尽其用。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">眇：</span>眼有缺陷。下文「伛」指驼背。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">帷幄：</span>军帐，这里代指军事谋略的场所。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>没有人全无才能，没有什么才能全不可用。取人的长处，安排合适的职任，天下士人用起来便如同自己的手臂和手指。所以古人说，智者、勇者、贪者、愚者都可以任用。智者乐于立功，勇者喜欢实行自己的意志，贪者决心获取利益，愚者不惜一死。因其最真实的性情来任用，这是军中微妙的权变。过去伊尹发动土木工程，让脊背强健的人背土，眼睛有疾的人去推土，背驼的人抹墙。各有人所宜，人不同而都能有用。我看世俗的议论正相反：不要求自己，专门苛责别人；不用其长，专攻其短。顺应时势，便说他违礼；通权达变，便说他坏法；刚毅，便说他不谦逊；倜傥，便说他不检点；轻财，便说他不节俭；经营生计，便说他不清廉。只见其一，不问其二，只看外表，不察内在。用老儒的议论衡量军中谋划，用选拔通常官吏的标准选领兵者，就像要求越人骑马射箭、指望燕兵善于驾舟。虽是贤才，对事又有什么帮助？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">美德也有不适用之处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>苏秦谓燕易王曰：孝如曾参，义不离其亲宿息于外，王又安能使之步行千里而事弱燕之危王哉？廉如伯夷，义不为孤竹君之嗣，不肯为武王之臣，不受封侯，而饿死于首阳之下。有廉如此，王又安能使之步行千里而进取于齐哉？信如尾生，与女子期于梁柱之下，女子不来，水至不去，抱梁柱而死。有信如此，何肯扬燕、秦之威，却齐之强兵哉？故知善不必皆可，恶不必皆否，置之有地，使之有时，一不可废也。小才之于大用，是匹雏不能以举千钧也；大才之于小用，是尧舜不能以牧羊也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">燕易王：</span>战国时燕国国君。苏秦这段话见《战国策·燕策》。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">尾生：</span>以守约著称的传说人物。梁指桥。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">千钧：</span>极言其重。古制一钧三十斤。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>苏秦对燕易王说：像曾参那样孝顺的人，按道义不肯离开父母而在外过夜，大王怎么能让他徒步千里，来为弱燕的危困君主效力？像伯夷那样清廉的人，按道义不愿继承孤竹君之位，不愿做周武王的臣子，不受封侯，饿死于首阳山下。如此清廉，大王怎么能让他徒步千里，进取齐国？像尾生那样守信，与女子约在桥下，女子没来，水涨也不离开，抱着桥柱而死。如此守信之人，又怎么肯宣扬燕、秦的威势，去击退齐国强兵？所以善处不见得一概适用，缺点也不见得一概不可取。给人安排合适的位置、在合适的时机任用，就没有能随意弃掉的人。小材担当大任，像小鸟举不起千钧重担；大才放在小用处，就像尧舜拿去放羊也未必合适。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">依行事之长分任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故曰：多言多语，恶口恶舌，终日言恶，寝卧不绝，为众所憎，为人所疾，此可使要遮闾巷，察奸伺祸也。权数好事，夜卧早起，虽剧不悔，此妻子之将也。先语察事，劝而与食，实长希言，财物平均，此十人之将也。切切截截，垂意肃肃，不用谏言，数行刑戮，刑必见血，不避亲戚，此百人之将也。讼辨好胜，嫉贼侵陵，斥人以刑，欲整一众，此千人之将也。外貌怍怍，言语时出，知人饥饱，习人剧易，此万人之将也。战战栗栗，日慎一日，近贤进谋，使人知节，言语不慢，忠心诚毕，此十万人之将也。温良实长，用心无两，见贤进之，行法不枉，此百万人之将也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">要遮：</span>拦阻、盘问。「要」读 yāo。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">切切截截：</span>严厉、决断。此段分等的旧文见《群书治要》卷三十一引《六韬》，与李觏引文有异。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">怍怍：</span>读 zuò zuò，按本段语势指谦恭而不自满。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以有这样的说法：话多，口齿恶毒，成天说坏话，连躺下也不休，人人憎恶，可以派他在里巷拦问，察看奸邪、侦候祸患。善于机变、热心办事，晚睡早起，事情繁重也不后悔，可以管一家妻儿。事前晓谕，察明事情，能劝勉人也供给饭食，笃实稳重、少说话，把财物分配均匀，可以带十人。严厉果断，措意严肃，不采纳劝谏，屡次施行刑杀，动刑必见血，不回避亲属，可以带百人。善辩好胜，痛恨残害侵凌，以刑罚责人，要求整齐全体，可以带千人。外貌谦恭，发言乘时，知道别人饥饱，了解各人事情的难易劳逸，可以带万人。常存戒惧，一天天更加谨慎，亲近贤才、让谋划得以进用，按节度派人做事，言辞不傲慢，忠诚尽心，可以带十万人。温厚善良，笃实宽厚，心无二意，见到贤人便举荐，执行法度不枉曲，可以带百万人。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">量才得用的结果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>明主诚能不牵于世俗之论，而尽乎才用之宜，则不视而形，不听而声，不降席而横行乎四夷矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">不降席：</span>不离开所坐的席。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">四夷：</span>古人对四方边远诸族的统称，这里泛写威令所及。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>明主若能不被世俗的议论牵制，充分做到按人才的长处妥善任用，不必亲自去看，事物自会显出；不必亲自去听，情况自然传来；不必走下座席，威势也能远行于四方。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文取《旴江集》四库本卷十七，参校四部丛刊明刊录文和识典所列标点。按文意分节，字形以简体通行字为主。篇中各级将领类型按原文所列逐一译出。「实长」在文中两见，依上下分别解释为稳实厚道的品格。今译和随文注为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/旴江集_%28四庫全書本%29/卷17">《旴江集》四库全书本卷十七</a>：底本，四库本录文</li><li><a href="https://wk.100ke.info/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十七">四部丛刊景明刊《直讲李先生文集》卷十七</a>：参校旧本录文</li><li><a href="https://www.shidianguji.com/book/NA13087/chapter/1m8pdxfuon6di">明刊《直讲李先生文集》卷十七</a>：识典古籍所收原版及标点录文</li><li><a href="https://ctext.org/text.pl?if=gb&amp;node=417846&amp;show=parallel">《群书治要》卷三十一引《六韬》</a>：关于不同将才的对读文本</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

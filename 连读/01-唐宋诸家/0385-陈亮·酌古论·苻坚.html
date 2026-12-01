@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·苻坚 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·苻坚</h1>
+  <p class="book-meta">南宋　陈亮</p>
+  <p class="book-intro">陈亮认为淝水一战的胜负不能只用偶然退兵来解释。文章先比较前秦和东晋的内外条件，再用两种设想分析苻坚即使换一种部署会遇到什么困难。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>决定出兵之前先量彼己</span></a></li><li><a href="#section-002"><span>两军的众寡与士气</span></a></li><li><a href="#section-003"><span>世人把晋胜归于秦军退乱</span></a></li><li><a href="#section-004"><span>设想一｜苻坚如果不退</span></a></li><li><a href="#section-005"><span>分十路取胜需要哪些条件</span></a></li><li><a href="#section-006"><span>设想二｜苻坚如果分兵</span></a></li><li><a href="#section-007"><span>两种设想回到同一个判断</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">决定出兵之前先量彼己</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>智者之所以保其国者无他，善量彼己之势而已矣。彼有衅，吾亦有衅，智者不举也；吾无衅，彼亦无衅，智者不伐也。至于彼无衅而吾有衅，则兢兢自全，犹惧其不保，而何敢议人乎！苻坚者，好大而自忘其丑，贪功而不顾其后者也。以有衅攻无衅，虽妇人孺子、末工贱隶，皆知其不可，而坚决为之，则安得而不亡哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">彼己：</span>对方与自己。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">衅：</span>指可被对手利用的内部裂隙或可乘之机。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有智谋的人能够保全自己的国家，没有别的窍门，只是善于估量敌我双方的形势。对方有破绽，我也有破绽，智者就不发动战争。我方无破绽，对方也无破绽，智者就不攻打对方。至于对方没有破绽而我方有破绽，那就应小心翼翼保全自己，唯恐自己尚不能保全，又怎么敢谋算别人？苻坚贪图大功而忘记自己的短处，追逐功业而不顾后方。自己有破绽，还去攻打没有破绽的对手，连妇女、孩子、身份低微的工匠和仆役都明白做不得，苻坚却决意去做，又怎么能免于灭亡呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">两军的众寡与士气</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>始坚以氐人之雄，举三国如拉朽，自以为无敌于天下，侈心一动，遽欲移师而吞晋。晋虽弱，中国也；秦虽强，西氐也；自古西氐之人，岂有能尽吞中国者哉！率百万之师，东向而俱下，谓可以传呼而定矣。谢玄以数万应之。百万，至众也；数万，至寡也。以至寡当至众，坚轻之不以屑意，将横截于岸而尽剿之。而晋之数万，自知非敌，士致其谋，人奋其勇，一以当百，百以当万，坚虽有百万之师，焉得而不败！故尝谓谢玄提孤军以当秦，盖亦识用兵之法也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">氐：</span>历史上的族群名称。此段用「中国」「西氐」论政统，是陈亮的历史立场。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">拉朽：</span>折断朽木，比喻轻易取胜。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">秦、晋：</span>这里指前秦、东晋。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>起初，苻坚是氐人中的英杰，夺取三个国家如同折断朽木，自以为天下无敌。骄纵的念头一动，立刻想挥兵吞并晋朝。晋虽然弱，在作者看来却是中原政统的代表。秦虽然强，却是西方的氐人国家。自古西方的氐人，岂有能吞并整个中原政统的呢？他率百万人马东向一同进兵，以为传令之间就可以平定。谢玄不过率数万兵马迎击。百万极多，数万极少。用极少的人对抗极多的人，苻坚看轻对方，觉得不值得留意，准备用大军横截于河岸，全部消灭他们。晋朝的几万士卒自知兵力远不及对手，谋士竭尽谋划，众人奋勇作战，一个抵得上百个，百个抵得上万人。苻坚纵然有百万之师，怎么可能不败呢？所以我曾说，谢玄领孤军来抵挡秦军，大概也懂得用兵的道理。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">世人把晋胜归于秦军退乱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然师次淝水，胜负未判，玄使人请坚麾兵少退，以决一战。坚命麾退，自相蹂践，晋人乘之，因以大败。世遂以为秦自败而晋偶胜，非玄之善，坚之不善也。使其不退，则胜负未可知也；使其分为十道，偕发并至，则可以胜归也。吾尝筹之，此二说者，常见其败，未见其胜。夫坚之事，胜亦亡，败亦亡，盖不足论。而世犹惜其可以胜而不知用之，则吾不可以无论也。故为之说曰：许退者，晋之不幸也；不分者，又晋之大不幸也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">次：</span>军队驻扎。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">麾兵：</span>指挥军队。麾读 huī。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">偕发并至：</span>一同出兵，同时到达。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>两军驻扎在淝水边时，胜负还没决定。谢玄派人请求苻坚指挥军队稍稍后退，以便决战。苻坚下令后撤，秦军却互相践踏，晋军趁此进击，秦军因此大败。世人就认为是秦自己败了，晋偶然取胜，不在于谢玄高明、苻坚不高明。他们认为，苻坚若不后撤，胜负就难说。如果分兵十路一起出发，同时到达，就可以得胜而归。我曾仔细推敲这两种说法，只看到苻坚会失败，没有看到他会取胜。苻坚的情形，打胜也会亡，打败也会亡，本来不用再争论。可世人还在惋惜，说他原本有办法获胜，却不懂得采用。我就不能不说。所以我的看法是，苻坚答应撤军，是晋的不幸。他没有分兵，是晋更大的不幸。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">设想一｜苻坚如果不退</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫夹水而阵，一众一寡，寡者未敢前，众者不肯还。晋苟退军三十里，示坚以怯，坚必轻之，卷甲疾行，趋兵急渡，食不暇饱，粮不及赍。而吾先以两道伏兵，张左右翼，乘其未阵，整兵向之，麾其东，鼓其西，正兵当其前，伏兵冲其腹，奇兵蹑其后，三面夹击，奋力鏖战，此陷虎法也。虎之见人，常欲吞之，而人先设陷阱，然后脱身反走，虎必来奔，趋于陷阱，执戈临之，杀之必矣。使坚而不退，则晋之计将出于此，而百万之师一败涂地，天下之人将以为谋略不世出矣。不幸而不然，则人遂以晋为偶胜。故曰：许退者，晋之不幸也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">赍：</span>携带。赍读 jī。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">陷虎法：</span>陈亮对所设想的办法的称呼，比喻诱对方进入预设的圈套。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>两军隔水列阵，一方兵多，一方兵少。兵少的不敢上前，兵多的不肯撤退。晋军如果后退三十里，向苻坚示弱，苻坚必会轻视它，卷束铠甲疾进，催促军队迅速渡过，来不及吃饱，也来不及带足军粮。我方先布置两路伏兵，张开左右两翼，趁敌人还没有列阵时整军向前。东边指挥，西边击鼓，正兵当住敌军前方，伏兵冲击它的中腹，奇兵追击它的后方，三面夹攻，奋力苦战。这就是设陷阱捕虎的办法。老虎见到人，常常想吞了人。人先安置好陷阱，然后脱身回跑，老虎必定追来，奔向陷阱，人拿戈对着它，必能杀它。假如苻坚没有退军，晋的计划就会照此实行，百万军队将彻底失败，天下人便会以为是难得一见的奇谋。可惜没有发生这样的事，人们就以为晋的取胜全属偶然。所以说，他答应后撤，是晋的不幸。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">分十路取胜需要哪些条件</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>大率百万之众，分为十道，求以攻人，必其兵皆精锐，将皆智勇，君明臣忠，内外无衅，始可以胜。今坚发诸州公私马，十丁一兵，其精锐何在？诸将虽众，人自为志，可倚信者惟一苻融，其智勇何有？君肆其骄，臣献其谀，弱卒数万，留守关中，而根本空虚；鲜卑、羌、羯攒聚如林，而萧墙衅起。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">苻融：</span>苻坚的弟弟，前秦将领。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">萧墙：</span>古代宫门内的屏墙，借指宫廷之内或国家内部。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>大致说，把百万大军分为十路攻打别人，必须是士兵精锐、将领智勇兼具、君主明察、臣下忠诚、内外没有破绽，才可能取胜。现在苻坚征发各州官家和百姓的马匹，十个男丁征一人为兵，哪里有精锐可言？将领虽然多，人人各怀心思，可信任和倚重的只有苻融一个，哪里又有足够的智勇？君主纵容自己的骄傲，臣下进奉奉承的话，留下几万不精强的士卒守关中，根本空虚。鲜卑、羌、羯各部众多，聚在身边，内乱正要发生。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">设想二｜苻坚如果分兵</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>晋苟待其既分，诏诸道坚壁清野，至勿与战，命桓冲、谢玄等提精兵数万抵襄阳，设奇逆击，破其一军。而自均至金，入武关，趋长安，倍道兼行，出其不意，捣其空虚，慰抚居民，秋毫不犯。耆老感思晋德，得见官军，欣然相告，箪食来迎，不出旬月，关中举定。则秦之诸道之兵，强者不顾而自立，弱者不战而自惧，而蜀必孤。使关中之兵冲其膺，荆楚之兵捣其胁，而蜀定矣。此断蛇法也。蛇出其穴，横身于路，求以噬人。吾从其中而断之，径塞其穴，使之首尾不相救，欲进不能，欲退不可，虽有余毒，将自毙矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">均、金：</span>均州、金州。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">武关：</span>今陕西东南的关隘，为关中与南阳盆地之间的古代通道。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">旬月：</span>可以泛指很短的一段时间。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">断蛇法：</span>作者用斩断蛇身来比喻切断不同地区敌军之间的联系。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>晋如果等到苻坚分兵，就传令各路坚守城垒，清空野外的物资，让秦军到了也不跟它交战。命桓冲、谢玄等带领数万精兵到襄阳，出奇谋迎击，打破其中一支军队。随后从均州到金州，经武关直趋长安，加倍赶路，出其不意，打入对方空虚之处，再安抚当地居民，对他们秋毫不犯。当地老人感念晋朝的恩德，见到晋朝官军，高兴地互相告知，用筐盛饭赶来迎接，不过旬月，关中就能全部平定。这样，秦朝各路军队中，强的会抛开秦朝自行割据，弱的不用打就害怕，蜀地一定孤立。再派关中的军队从正面进攻，荆楚的军队从侧面击打，蜀地也会平定。这就是斩蛇的办法。蛇出了洞穴，横在路上要咬人，我们从中段切断它，直接堵上它的穴口，使头尾不能相救，想进不能，想退不可，即使还有余毒，也会自行毙命。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">两种设想回到同一个判断</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>使坚而分为十道，则晋之计又将出于此，而坐关东瞰，以制天下，百里之内，牛酒日至，大享士卒，传檄河洛，则中原之地可复，百年之雠可雪矣。不幸而不然，则玄虽乘胜直抵黎阳，而不得关中，守之不固，所取之地卒没于贼。故曰：不分者，又晋之大不幸也。此二策者，天下之胜策也。顾玄虽未足以尽知之，而坚决无胜理也。世言王猛之将终也，叮咛告戒，谓晋不可伐。彼亦知势之不可，虽制奇合变，而亦无所用欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">黎阳：</span>古城名，在今河南浚县一带。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">王猛：</span>前秦重臣。临终谏苻坚勿图晋的文字见《晋书·苻坚载记》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如果苻坚把部队分为十路，晋方的谋划就会如此。然后坐据关中，向东控制天下。百里以内每天送来牛与酒，用来犒享士卒，传布檄文到黄河、洛水一带，中原的土地就可以收复，积了百年的仇也可以洗雪。不幸的是，事情没有这样发展。所以即使谢玄乘胜直追到黎阳，因为未能取得关中，所占领的地方守不稳，最后仍落入对方手里。因此说，苻坚没有分路，是晋更大的不幸。这两种计策，都是天下的胜策。谢玄尽管未必能全部想到，苻坚也断无取胜的道理。世间传说王猛将死的时候，反复告诫不可伐晋。他大概也知道，形势本来就不允许，即便能出奇计、应付变化，也没有用处吧？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据识典古籍四库本《龙川集》卷六《苻坚》全文，从「智者之所以保其国」至「亦无所用欤」。四库电子本「鲜、卑、羌、羯」中的「鲜卑」为一个族名，依维基文库所录连读。底本文句「彼已」据上下文校为「彼己」。篇中两套方案是陈亮针对前人解释所作的设想。本册段题为编者所加。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SK2596/chapter/1k0aua841mk36">《龙川集》卷六《苻坚》</a>：四库底本</li><li><a href="https://zh.wikisource.org/zh-hant/%E9%85%8C%E5%8F%A4%E8%AB%96/%E9%85%8C%E5%8F%A4%E8%AB%96%E4%BA%8C#%E8%8B%BB%E5%A0%85">《酌古论二·苻坚》</a>：断句及族名参校</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7113">《晋书》卷一一三《苻坚载记上》</a>：王猛谏伐晋原典</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%99%89%E6%9B%B8/%E5%8D%B7114">《晋书》卷一一四《苻坚载记下》</a>：淝水之战原典</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

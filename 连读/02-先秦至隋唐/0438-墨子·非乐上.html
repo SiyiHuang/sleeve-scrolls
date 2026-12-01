@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="墨翟及墨家后学"/>
+<title>墨子·非乐上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAR8AA0AAAAABtwAAAQwAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYU5HCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhvyBRGVnHlAfhbYjS8FD4m6LWubMuKFWJLRO4nNwRBqxSGPhfEixmAbQbRWVs88ovoAC5MoIHIE5IBlhAdWgC76ZRQ6oNvnnx9n05ur0lwZ15R/nI4cqdCPNe1qLr+wadm9rbToOh4QL3TZAD8AqxIZQcYCGv1+a7HGkIkvYuqXkO+a7/+/n/zof1skRtuGPJHIu+R7vo2qKNI+4QSH2ZQNPLE9dBsGrMKuy86hLImI6rkbLPfo3aIxLcYVHcWgK919xeAoOEkeNhfssjfzzxO6PpQPudzy380dtBPRR5QmNZaUdaO7xteNKs1oxkBERcPYmbpv3ZwfM9WMxLqjerKn4+jc5Le9PaRx/NVg68izAlaLlYe2fXNFQDM1QXHHt8LQjB6kJKT40fCxONde3ik0QGzjEXw/anuBnhpA24jGqkTnMWmkzSCzMlbWHjNn562ChcezbrPP4jMHLAFr0Bpi64bhEmHXgy1YfueNDn9+wcfnNsa07V1R+l7RgyqqR0KlOxX7ZDQGoxeeko/pvF52i/AiX95NOCAyspT1ZwKpYDIY8SOWRkp+fzOSMPk/A6Yw9Jw6SS8unoxwrLIH9Xx/y7jsvv/S0vZkbOplFLZLa8PIKyCpsAjYRitAJjNcz/z+a69tZAfAS14fohaqhauN58kjwm+kfGl/JpA2JRIb0V48RSSKRxGDgsag4SsFQ7fg5O2cnTW/IK3FgGdk89raCfuymYNdS8gcMAVM/k/vp+fDbYKbTIlWaEgMioCM5tbfxg9l42KyFfLnw07Xg/ORSR1Pjudm9hePvVGKq3ElwUCllnJSAYuaycBZ8Dxw7r8E2nfdcvBm8K58587ZCQcy0Reflj3eq/cY05FV1j3YTsDPorJ/DxTFSnIIS6vtN1FfOXV4erSbrC5HHTFn7MLjjOs8GV+4E95kJUr3FtC7jV684NaNufU5bzmf9mv7+MMQQI0xEoIzZ28uiG3fIHOIC8PAANA958+RESFdTgawoCqCWKvUpgGU8ZzEyKoF9x0wsGZWB1jIR/ggIP6lLgwTFCa4v3dSFmsTUlPFiyIYBLGQnr+LN4UQqKq8d/Vuf/C2sfOvKufvQOdF+BPMVxv4ytssB1kCwfS4v7enDa2m3kO0A5AcSyFhla15eZRVYznUqcMoJ3XS4Cg7t2GXgbrcaf/qCsNCfoPpQZQUAlOXrR6/qIGYE3lUrDuOgJNrToYREXFCYNoyJqMeKUaMOpvg1y2cEahgbQIEY186pW9rH7GFN7m/CMMi5jzdDfT2yFFwOqIhp6CsoI2lMH0xZiOKgDnFHGqUK3kTUN3p0yguipRIFWuq4Z9NZcTE1M3Uxt7B1tTOZXrr0YHIMnO5qiUfZJYN5YDSF4+Rl3O+qJiBkus3RyIK8SYHnipJjyaBv/108dP8XV89PwSxZYSyqg8=) format("woff2");unicode-range:U+2B7C3;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">墨子·非乐上</h1>
+  <p class="book-meta">先秦　墨翟及墨家后学<span class="book-subtitle">第三十二篇</span></p>
+  <p class="book-intro">墨家承认音乐给人带来感官享受，却用万民利益衡量统治者兴办礼乐的代价。篇中依次考察造器、演奏、听乐和供养乐队怎样占用人力物力。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>以万民之利判断兴乐</span></a></li><li><a href="#section-002"><span>器具能否让出资者得利</span></a></li><li><a href="#section-003"><span>演奏、听乐和供养乐队的代价</span></a></li><li><a href="#section-004"><span>社会分工与生产依赖</span></a></li><li><a href="#section-005"><span>先王文献中的禁乐说</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">以万民之利判断兴乐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子墨子言曰：仁人之事者，必务求兴天下之利，除天下之害。将以为法乎天下，利人乎即为，不利人乎即止。且夫仁者之为天下度也，非为其目之所美，耳之所乐，口之所甘，身体之所安，以此亏夺民衣食之财，仁者弗为也。</p><p>是故子墨子之所以非乐者，非以大钟、鸣鼓、琴瑟、竽笙之声以为不乐也，非以刻镂华文章之色以为不美也，非以犓豢、煎炙之味以为不甘也，非以高台、厚榭、邃野之居以为不安也。虽身知其安也，口知其甘也，目知其美也，耳知其乐也，然上考之不中圣王之事，下度之不中万民之利。是故子墨子曰：为乐非也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">非乐：</span>反对兴办耗费民力的音乐活动。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">犓豢：</span>喂养的牲畜，这里指其肉。犓读 chú。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">厚榭：</span>建在高台上的宏大房屋。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">中：</span>符合，读 zhòng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>墨子说，行仁的人，所务必求的是增加天下的利益，消除天下的祸害。要给天下定一个准则，有益于人就做，无益于人就停。仁人为天下谋划，不会为了眼睛爱看的、耳朵爱听的、嘴里爱吃的、身体觉得舒适的享受，而去减损、夺取百姓维持衣食的财物。这样的事，仁人不做。</p><p>所以我墨翟反对兴乐，不是认为大钟、响鼓、琴瑟、竽笙的声音不悦耳，也不是认为雕刻、华丽纹样的颜色不好看，不是认为饲养的牲畜和煎烤的肉不好吃，不是认为居住在高台、大榭和深广的郊野不舒适。虽然身体知道舒适，口舌知道甘美，眼睛知道美观，耳朵知道悦耳，但向上考察，不符合圣王的事迹；向下衡量，不符合万民的利益。所以墨子说，兴办这样的音乐是错的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">器具能否让出资者得利</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今王公大人虽无造为乐器，以为事乎国家，非直掊潦水、拆坏垣而为之也，将必厚措敛乎万民，以为大钟、鸣鼓、琴瑟、竽笙之声。然则当用乐器，譬之若圣王之为舟车也，即我弗敢非也。古者圣王亦尝厚措敛乎万民，以为舟车，既以成矣，曰：「吾将恶许用之？」曰：「舟用之水，车用之陆，君子息其足焉，小人休其肩背焉。」故万民出财，赍而予之，不敢以为戚恨者，何也？以其反中民之利也。然则乐器反中民之利亦若此，即我弗敢非也。</p><p>民有三患：饥者不得食，寒者不得衣，劳者不得息，三者民之巨患也。然即当为之撞巨钟、击鸣鼓、弹琴瑟、吹竽笙而扬干戚，民衣食之财将安可得乎？即我以为未必然也。意舍此，今有大国即攻小国，有大家即伐小家，强刼弱，众暴寡，诈欺愚，贵傲贱，寇乱盗贼并兴，不可禁止也。然即当为之撞巨钟、击鸣鼓、弹琴瑟、吹竽笙而扬干戚，天下之乱也，将安可得而治与？即我以为未必然也。是故子墨子曰：姑尝厚措敛乎万民，以为大钟、鸣鼓、琴瑟、竽笙之声，以求兴天下之利，除天下之害，而无补也。是故子墨子曰：为乐非也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">厚措敛：</span>大量征收财物。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">恶许：</span>哪里。这里的「恶」读 wū。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">反中：</span>反过来符合，指征收财物所办的事最终回馈出资者。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">干戚：</span>盾牌和斧钺，也是舞具。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在王公贵人要制造乐器，作为国家事务来办，当然不能只舀出积水、拆几段坏墙便做成，一定要向所有百姓大量征集财物，才能有大钟、响鼓、琴瑟、竽笙的声音。可是，如果使用乐器好比圣王制作车船，我便不敢指责。从前圣王也曾向所有百姓大量征集财物来造车船。造完后问：「我将在哪里使用它们？」回答说：「船在水上用，车在陆上用；贵人可以让脚得以休息，劳作者可以让肩背得以休息。」所以百姓拿出财物送去，不敢怨恨，为什么？因为所得反过来符合百姓的利益。如果乐器也能这样给百姓带来好处，我也不敢反对。</p><p>百姓有三样大难处：饥饿的人没有食物，受冻的人没有衣服，劳累的人得不到休息。这三样是他们的大患。那么对着他们撞大钟、击响鼓、弹琴瑟、吹竽笙、挥动盾斧起舞，百姓维持衣食的财物又从哪里得到？我看未必行得通。再撇开这一点，如今大国攻小国，大宗族讨伐小宗族，强者劫掠弱者，人多的欺侮人少的，奸诈的欺骗愚昧的，高贵的傲视卑贱的，乱贼和盗寇纷纷起来，禁也禁不住。那么在他们面前撞大钟、击响鼓、弹琴瑟、吹竽笙、挥动盾斧起舞，天下的乱事又怎么能得到治理？我以为未必行得通。所以墨子说，重敛于民以奏钟鼓琴瑟、竽笙，企图藉此兴利除害，却毫无助益。因此，兴办这样的音乐是错的。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">演奏、听乐和供养乐队的代价</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今王公大人惟毋处高台厚榭之上而视之，钟犹是延鼎也，弗撞击，将何乐得焉哉？其说将必撞击之。惟勿撞击，将必不使老与迟者，老与迟者耳目不聪明，股肱不毕强，声不和调，明不转朴。将必使当年，因其耳目之聪明，股肱之毕强，声之和调，明之转朴。使丈夫为之，废丈夫耕稼树蓺之时；使妇人为之，废妇人纺绩织𫟃之事。今王公大人惟毋为乐，亏夺民衣食之时以拊乐，如此多也。是故子墨子曰：为乐非也。</p><p>今大钟、鸣鼓、琴瑟、竽笙之声既已具矣，大人锈然奏而独听之，将何乐得焉哉？其说将必与人。不与君子听之，废君子听治；与贱人听之，废贱人之从事。今王公大人惟毋为乐，亏夺民之衣食之财以拊乐，如此多也。是故子墨子曰：为乐非也。</p><p>昔者齐康公兴乐万，万人不可衣短褐，不可食穅糟。曰：「食饮不美，面目颜色不足视也；衣服不美，身体从容不足观也。」是以食必粱肉，衣必文绣。此掌不从事乎衣食之财，而掌食乎人者也。是故子墨子曰：今王公大人惟无为乐，亏夺民衣食之财以拊乐，如此多也。是故子墨子曰：为乐非也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">延鼎：</span>外形近于敞长的鼎，文中比喻不敲时的钟。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">老与迟：</span>迟，孙诒让从王念孙读为「稚」，即年幼。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">明不转朴：</span>有校家以「明」为「眉」的讹字。下同，今译取相貌仪态之意。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">当年：</span>正值壮年。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">拊乐：</span>供侍或演奏音乐。「拊」有击奏义。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">乐万：</span>「万」是舞的名称，此处非数量。下文「万人」为参加万舞的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今王公贵人总不会只坐在高台、大榭上看着乐器。钟要是不敲，仍像一只颈长的大鼎，从哪里能得到乐趣呢？照兴乐的办法，一定要有人敲。要敲钟，必定不用老人和年幼的人，因为他们耳不够灵、眼不够明，臂腿不够有力，声音不够谐调，眉眼形态也不够合宜。必定要使用正当壮年的人，凭他们敏锐的耳目、强健的臂腿、谐调的声音和合宜的眉眼。让男子演奏，耽误男子犁地、种植的时节；让妇人演奏，耽误妇人的纺织。现在王公贵人如果要兴乐，要夺去百姓制作衣食所用的时间用来演奏，竟有这么多。所以墨子说，兴办这样的音乐是错的。</p><p>如今大钟、响鼓、琴瑟、竽笙之声都已具备，贵人肃然奏乐，独自听，又能有什么乐趣呢？照兴乐的办法，一定要同别人一起听。让在位的士人来听，耽误他们处理政务；让地位低下的百姓来听，耽误他们从事劳动。现在王公贵人如果要兴乐，夺去百姓用于衣食的财力来供侍音乐，竟有这么多。所以墨子说，兴办这样的音乐是错的。</p><p>以前齐康公大兴万舞。跳舞的人不能穿粗布短衣，也不能吃粗糠酒糟。说是：「饮食不好，面目气色就经不起看；衣服不好，身体的举止也不够好看。」因此一定要吃精粮和肉，穿有纹样的绣衣。这些人全都不从事生产衣食的工作，而是完全吃用别人的。所以墨子说，如今王公贵人只要兴乐，用来供奉演奏而耗去百姓维持衣食的财物，竟有这么多。所以兴办这样的音乐是错的。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">社会分工与生产依赖</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今人固与禽兽、麋鹿、蜚鸟、贞虫异者也。今之禽兽、麋鹿、蜚鸟、贞虫，因其羽毛以为衣裘，因其蹄蚤以为绔屦，因其水草以为饮食。故唯使雄不耕稼树蓺，雌亦不纺绩织𫟃，衣食之财固已具矣。今人与此异者也，赖其力者生，不赖其力者不生。君子不强听治，即刑政乱；贱人不强从事，即财用不足。今天下之士君子以吾言不然，然即姑尝数天下分事，而观乐之害。王公大人蚤朝晏退，听狱治政，此其分事也。士君子竭股肱之力，亶其思虑之智，内治官府，外收敛关市、山林、泽梁之利，以实仓廪府库，此其分事也。农夫蚤出暮入，耕稼树蓺，多聚叔粟，此其分事也。妇人夙兴夜寐，纺绩织𫟃，多治麻丝葛绪，捆布縿，此其分事也。</p><p>今惟毋在乎王公大人说乐而听之，即必不能蚤朝晏退，听狱治政，是故国家乱而社稷危矣。今惟毋在乎士君子说乐而听之，即必不能竭股肱之力，亶其思虑之智，内治官府，外收敛关市、山林、泽梁之利，以实仓廪府库，是故仓廪府库不实。今惟毋在乎农夫说乐而听之，即必不能蚤出暮入，耕稼树蓺，多聚叔粟，是故叔粟不足。今惟毋在乎妇人说乐而听之，即不必能夙兴夜寐，纺绩织𫟃，多治麻丝葛绪，捆布縿，是故布縿不兴。曰：孰为大人之听治而废国家之从事，曰乐也。是故子墨子曰：为乐非也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">贞虫：</span>传文中的一类虫。具体所指不明，与飞鸟对举来读。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">亶：</span>诚尽、用尽。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">泽梁：</span>陂泽与鱼梁，鱼梁指拦水捕鱼的设施。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">叔粟：</span>「叔」通「菽」，豆类；与「粟」并称，泛指粮食。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">縿：</span>音 shān，本文指丝织品一类。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人本来和禽兽、麋鹿、飞鸟、走虫不同。那些禽兽、麋鹿、飞鸟、走虫，靠羽毛作衣服，靠蹄爪作裤鞋，靠水草作饮食。即使雄兽不耕种，雌兽不纺织，维持衣食的本钱原本都已具备。人可不同，靠各自劳力才能生存，不靠劳力就不能生存。士人不努力办理政务，刑法和政事就乱；百姓不努力从事生产，物资就不够。当今天下读书人认为我的话不对，那就试着一一列出天下人应办的各项事务，来看看兴乐的害处。王公大人早上朝、晚退朝，审理案件，处理政务，这是他们职分里的事。士人竭尽四肢的力气和思虑的智慧，在内治理官府，在外把关卡、市场、山林、陂泽和鱼梁的收益收起来，充实粮仓府库，这是他们职分里的事。农夫早出晚归，耕地种植，多收豆和粮，这是他们职分里的事。妇人早起晚睡，纺线织布，多加工麻、丝和葛纤维，捆整麻布丝帛，这是她们职分里的事。</p><p>如今要是王公大人喜爱音乐，专心去听，就不能早上朝、晚退朝、审案理政，国家便混乱，社稷便危险。要是士人喜欢音乐，专心去听，就不能竭尽身心，在内治理官府，在外收集关卡、市场、山林、陂泽和鱼梁的收益，来充实仓库，因而仓库便不充足。要是农夫喜欢音乐，专心去听，就不能早出晚归、耕地种植、多收豆粮，国家的豆粮便不够。要是妇人喜欢音乐，专心去听，就未必能早起晚睡、纺线织布、多制麻丝葛纤维、捆整麻布丝帛，布帛便不能增产。问是什么妨害执政者听理政务，使国家该做的事务遭到废弃？答是音乐。所以墨子说，兴办这样的音乐是错的。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">先王文献中的禁乐说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何以知其然也？曰：先王之书汤之《官刑》有之，曰：「其恒舞于宫，是谓巫风。其刑，君子出丝二卫，小人否，似二伯黄径。」乃言曰：「呜呼！舞佯佯，黄言孔章，上帝弗常，九有以亡。上帝不顺，降之百殃，其家必坏丧。」察九有之所以亡者，徒从饰乐也。于《武观》曰：「启乃淫溢康乐，野于饮食，将将铭，苋磬以力。湛浊于酒，渝食于野，万舞翼翼，章闻于天，天用弗式。」故上者天鬼弗式，下者万民弗利。</p><p>是故子墨子曰：今天下士君子，请将欲求兴天下之利，除天下之害，当在乐之为物，将不可不禁而止也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">官刑：</span>文中所称商汤的旧典，所引文字并非完整保存在今本《尚书》。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">丝二卫：</span>帛丝或丝缕的处罚数量。「卫」如何计量，旧注有分歧。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">似二伯黄径：</span>接「小人否」，传本难通。今译仅标明区分身份施刑，不能确定对应的刑名与数量。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">九有：</span>九州，泛指天下。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">百殃：</span>种种灾祸。底本末字原用 U+26359，本册参照《伪书通考》的引文录作「殃」。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">武观：</span>文中引的旧书篇名，辞多讹脱。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">将将铭，苋磬以力：</span>引文的字形、断句均有疑，今译按敲击钟磬取乐的上下文试通。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么知道是这样？回答说，先王留下的书、商汤的《官刑》有话说：「在宫中常常起舞，这叫作巫风。论其刑罚，贵族要缴丝二卫；平民另有处置。」其后说：「唉，舞态轻扬，言辞华而显，上帝认为这种作法不可作为常规，九州因此要灭亡。上帝不顺其事，降下种种灾祸，那家一定衰败灭亡。」察看九州之所以灭亡，就是只追求铺张的乐舞。《武观》里说：「夏启荒淫逸乐，一味纵情于饮食，敲击钟和磬来取乐。沉湎于酒，在野外宴饮，热闹地表演万舞，声名显著，上达天听，上天因此不认可。」所以上面天与鬼神不认可，下面百姓得不到利益。</p><p>所以墨子说，如今天下的士人君子，要谋求兴起天下的利益、除去天下的祸害，对于如此耗费民力的乐舞，不可不加以禁止和停止。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本用维基文库《墨子·非乐上》第三十二，现存《非乐》只有上篇。录文从「子墨子言曰」至「不可不禁而止也」，不含公开网页的版权页尾。参考孙诒让《墨子闲诂》卷八，依其所引校说把「迟」通读作「稚」，正文仍保留「迟」。</p><p>底本「不与君子听之」的首字「不」与后文对举不合，今译按「与君子听之」理解。「似二伯黄径」「将将铭，苋磬以力」等旧书引语传文多有疑难，照录并标明不能确定之处。篇中「为乐非也」依具体批判对象理解为统治者用民众资源兴办乐舞，并保留原文对音乐之乐的承认。</p><p>分节标题为编者所加。本册词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E9%9D%9E%E6%A8%82%E4%B8%8A">维基文库《墨子·非乐上》</a>：第三十二篇正文</li><li><a href="https://ctext.org/mozi-jiangu/fei-yue-shang/zh">孙诒让《墨子闲诂·非乐上》</a>：对校录文与训释</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/25/NLC511-023031404016372-25409_%E5%81%BD%E6%9B%B8%E9%80%9A%E8%80%83_%E4%B8%8A%E5%86%8A.pdf">《伪书通考》所录《墨子》引旧《书》</a>：对照《官刑》《武观》引语，如「百殃」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

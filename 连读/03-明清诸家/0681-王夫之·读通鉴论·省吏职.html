@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·省吏职 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·省吏职</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">卷六·光武一九</span></p>
+  <p class="book-intro">东汉初年战事渐平，光武帝大规模裁并县、裁减吏职。王夫之比较战后与承平时的官吏需求，解释裁减行政编制为何一时有效，也为何会在不同情势下损害治理。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>官制有繁简两端的难题</span></a></li><li><a href="#section-002"><span>常理可守，做法因时</span></a></li><li><a href="#section-003"><span>乱后初定，宜简宜省</span></a></li><li><a href="#section-004"><span>承平日久，过简有害</span></a></li><li><a href="#section-005"><span>光武裁省为何合时</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">官制有繁简两端的难题</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>建官之法，与选举用异而体合，难言之矣。省官将以息民，而士之待用者，滞于进而无以劝人于善。不省，则一行之士，可自试以交奖于才能；然而役多民劳，苦于不给，且也议论滋多，文法滋繁，责分而权不一，任事者难而事多牵制以疑沮。吏省而法简，则墨吏暴人，拥权自恣，无以相察；而胥史豪疆，易避就以仇其奸。故一兴一废一繁一简之际，难言之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">选举：</span>荐举与选用人才。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">墨吏：</span>贪污的官吏。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">胥史：</span>地方官署中的办事小吏。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">仇其奸：</span>“仇”在此训为遂、成其事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>设官之法与选举人才作用不同，根本却相通，很难讲出一成之论。减官能让百姓休息，却使待用的士人升进无路，无法用仕进勉励人向善。不减官，有一节之行的士人可以一试其才，互相勉励；但差役多了，百姓劳苦，不堪供给。议论和文法也随之繁多，责任分散，权力不统一，任事者难以做主，政务受到牵制而迟疑难行。官吏少、法令简，贪吏、暴人又可能独揽权力，任意行事，无人监察。胥吏和豪强容易作趋避，以遂其奸。因此何时应兴、应废、应繁、应简，实难一言而定。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">常理可守，做法因时</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下有定理而无定法。定理者，知人而已矣，安民而已矣，进贤远奸而已矣；无定法者，一兴一废一繁一简之闭，因乎时而不可执也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">定理：</span>这里指识人、安民、进贤远奸诸原则。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">闭：</span>底本作“闭”，承上文“际”理解为分际或关节点。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下有不变的原则，没有一成不变的办法。不变的原则，是识别人、安定民众、进用贤者而疏远奸人。没有定法，是说兴废、繁简的关节点在时势，不能执守一端。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">乱后初定，宜简宜省</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>乱之初息，不患士之不劝于功名也，而患其竞。一夫有技击之能，一士有口舌刀笔之长，尝以试之纷纠之际而幸仇，效者接踵焉；而又多与以进取之涂，荡其心志，则损父母、弃坟墓、舍田畴以冒进者不息。唯官省而难容，乃退安于静处，而爵禄贵、廉耻兴焉。且也民当垫隘之余，偷安以自免之情胜。其有犯不轨者，类皆暴横恣睢，恶显而易见；不则疲敝亡赖而不知避就者；未容有深奸奇巧，诡于法而难于觉察者焉。则网疏吏寡，而治之也有余。抑百务艸创，而姑与天下以休息，虽有不举，且可俟之生遂之余，则郡县阔远而事为不详，正以绥不宁而使之大定，此则省官之法善矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">刀笔：</span>指办理案牍文书的本领。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">垫隘：</span>困迫窘厄。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">艸创：</span>草创，初起。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">生遂：</span>百姓生活得以遂其生养。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>动乱刚停时，不怕士人不求功名，只怕他们争相冒进。有技击本领的人，会辩说或管文书的士人，曾在纷争时把本事拿来一试，侥幸奏效，后面便有人接着模仿。再开许多进身之路摇荡其心，他们便不断损害奉养父母的事，抛弃祖坟和田地，冒险求取进身。官少难以容纳，他们才退求安稳，官爵才被人尊重，廉耻才逐渐兴起。况且百姓刚从困苦中脱身，最强的愿望是姑保平安，逃过祸患。犯禁作乱的人，多是凶暴横行、恶迹显眼，或者已经穷困到无所依恃，也不懂得避罪；难有深奸巧诈、钻法令漏洞又难被察觉的人。所以法网疏、官吏少，也足以治理。各项政务才开创，姑且让天下休养。即使有些事没办，也可等百姓衣食生计恢复再说。郡县幅员广大、政事不求细密，正可安抚尚未安定的人，达成长期安定。此时裁减官职是好的。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">承平日久，过简有害</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若夫天下已定，人席于安矣，政教弛而待张矣；于斯时也，士无诡出歧涂以幸功名之路，温饱安居而遂忘于进，则衣冠之胄，俊秀之子，亦且隳志于痒序，而自限于农圃。非多为之员、广为之科，以引掖之于君子之涂，则朴率之风，流为鄙倍，而诗书礼乐不足以兴方起之才。且彊暴不足以逞，而匿为巧诈；豪民日以磐固，而玩法自便；则百里一亭，千里一邑，长吏疏，掾督缺，而耳目易穷。乃官习于简略，而事日以积，教化之详，衣裙之备，官不给而无以齐民，事不夙而无以待变。是则并官以慎选，而不能尽天下之才；省吏以息民，而无以理万民之治；吝爵吝权之害，岂浅于滥冗哉？故曰：理有定而法无定，因乎其时而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">席于安：</span>依恃安定的环境。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">痒序：</span>通称“庠序”，学校。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">鄙倍：</span>鄙陋而违理。倍，通“背”。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">掾督：</span>佐理或督察的吏员。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">衣裙之备：</span>底本如此，按礼教、服用等常政应当周备解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到了天下已定、人们安于太平、政教松弛应当整顿时，士人没有借旁门求取功名的路，衣食有着落、住得安稳，便容易把进取忘掉。官宦子弟和俊秀之才也会在学校丧其志向，自己局限于农圃。不多设官职、广设科目，引他们走入君子之途，朴实便会流于鄙陋背理，诗书礼乐也不能培养才质正在发展的年轻人。靠强暴已不能如意，奸人便隐入巧诈；地方豪强根基越扎越牢，任意玩弄法令。若百里只有一亭，千里只有一邑，长吏稀少，佐吏与督察不足，耳目就很容易受蒙蔽。官府惯于省略，事务却日益堆积，教化与典章服制本应周备，官员供应不足，无法使百姓行为齐整；政事来不及预做，也没有办法应付变故。因此，并官求选任慎重，却不能用尽天下人才；省吏想减轻百姓负担，却无从治好万民。过分吝啬官爵和权力的危害，难道比滥设冗员小？所以理有一定，法无一定，只看当时条件。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">光武裁省为何合时</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>光武建武六年，河北初定，江、淮初平，关中初靖，承王莽割裂郡县、改置百官、苛细之后，抑当四海纷纭、蛇龙竞起之余，侥幸功名之情，中于人心而未易涤，井省四百余县，吏职减损，十置其一，斯其时乎！斯其时乎！要之非不易之法也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">建武六年：</span>公元30年。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">蛇龙竞起：</span>比喻各路豪杰势力竞相起兵。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">井省：</span>按“并省”义读，见《后汉书·光武帝纪下》并省县国之记。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>光武建武六年，河北、江淮、关中刚平定，又承受王莽切割郡县、重设百官和行政过细的遗弊。海内纷乱、豪杰竞起的时代刚过，侥幸追逐功名已深入人心，很难洗除。于是并省了四百余县，裁减吏职至原来的十分之一。这真合于当时的条件！但绝不是永不更易的办法。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《读通鉴论》简体录文，范围为卷六·光武一九全文。原书各条通常只有序号，本册封面的论题沿用或改写自阅读指南。</p><p>中华典藏“仇”作“雠”，“冗”作“宂”，“侥幸”作“徼幸”。底本“闭”“痒序”“衣裙”“井省”等字形照录，相关句义见注释。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E9%80%9A%E9%91%92%E8%AB%96/%E5%8D%B706#%E4%B8%80%E4%B9%9D">维基文库《读通鉴论》</a>：卷六·光武一九（底本文字）</li><li><a href="https://www.diancangwang.cn/lishizhuanji/4f0e7b8678f1/1fc38c648937.html">中华典藏《读通鉴论》</a>：卷六·光武一九（对校文字）</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

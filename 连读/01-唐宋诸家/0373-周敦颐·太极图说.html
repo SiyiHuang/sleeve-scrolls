@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="周敦颐"/>
+<title>太极图说 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">太极图说</h1>
+  <p class="book-meta">北宋　周敦颐</p>
+  <p class="book-intro">全文先解释动静、阴阳与万物的生成，再从人的知觉和善恶讲到圣人如何确立道德准则。原图见文末《周元公集》链接。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从动静、阴阳到万物</span></a></li><li><a href="#section-002"><span>人的最灵与圣人的准则</span></a></li><li><a href="#section-003"><span>天、地、人三才与《易》</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从动静、阴阳到万物</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>无极而太极。太极动而生阳，动极而静，静而生阴，静极复动。一动一静，互为其根；分阴分阳，两仪立焉。阳变阴合，而生水、火、木、金、土。五气顺布，四时行焉。</p><p>五行，一阴阳也；阴阳，一太极也；太极，本无极也。五行之生也，各一其性。无极之真，二五之精，妙合而凝。「乾道成男，坤道成女」，二气交感，化生万物。万物生生，而变化无穷焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">无极而太极：</span>此译据底本和朱熹解释，将「无极」理解为太极无形迹可指，并保留二者同指根本的意思。传本异文见末尾。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">两仪：</span>此处指阴、阳。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">二五：</span>「二」指阴阳二气，「五」指水、火、木、金、土五行。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">乾道成男，坤道成女：</span>见《周易·系辞上传》，此处与万物化生连读。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>无形无方而为至极的根本，这就是太极。太极发动，生出阳；动到了极处便转为静，静而生出阴；静到了极处又转为动。动与静互相以对方为根源，分化为阴、阳，阴阳两种基本形态便由此确立。阳气变化、阴气会合，生出水、火、木、金、土。五行之气依次布行，四季由此运转。</p><p>五行统一于阴阳，阴阳统一于太极，太极本来就是无极。五行各自生成，也各具相应的性质。无极的真实根本与阴阳、五行的精气玄妙地合在一起，凝聚成形。乾的作用成就雄性，坤的作用成就雌性；阴阳二气相互感应，化生世间万物。万物代代生息，变化没有穷尽。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">人的最灵与圣人的准则</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唯人也，得其秀而最灵。形既生矣，神发知矣，五性感动，而善恶分，万事出矣。圣人定之以中正仁义〈圣人之道，仁义中正而已矣〉，而主静〈无欲故静〉，立人极焉。故「圣人与天地合其德，日月合其明，四时合其序，鬼神合其吉凶」。君子修之吉，小人悖之凶。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">五性：</span>一般依朱熹所注理解为仁、义、礼、智、信，与上文五行的禀赋相关。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">中正仁义：</span>中指合乎分寸，正指端正不偏，仁义分别关涉爱人和行事合宜。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">主静：</span>据原有夹注「无欲故静」，指心以不受私欲扰乱为本。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">人极：</span>为人的最高准则。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">圣人与天地合其德：</span>语本《周易·乾·文言》。原文称「大人」，周敦颐以「圣人」述之。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>只有人得到最精秀的禀赋，也最为灵明。人的形体形成以后，精神便发出知觉；五种性情受外物感发而活动，善恶分化，各种人事也就由此产生。圣人用中、正、仁、义安定这些活动，以静为主，确立做人最高的准则。（圣人的道就是仁义中正。没有私欲，所以能静。）因此，圣人的德与天地相合，光明与日月相合，施行的先后与四季的秩序相合，吉凶的判断与鬼神相合。君子修行这种准则便得吉，小人违背它便遭凶。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">天、地、人三才与《易》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故曰：「立天之道，曰阴与阳；立地之道，曰柔与刚；立人之道，曰仁与义。」又曰：「原始反终，故知死生之说。」大哉《易》也，斯其至矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">立天之道：</span>语见《周易·说卦》，今通行本多作「曰阴曰阳」「曰柔曰刚」「曰仁曰义」。此处保留本文引法。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">原始反终：</span>见《周易·系辞上传》，原，推究。反终，返回来考察事物的终结。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以《易传》说：「确立天的规律，叫作阴与阳；确立地的规律，叫作柔与刚；确立人的准则，叫作仁与义。」又说：「推究事物的起始，返回来观察它的终结，因此懂得死生的道理。」《周易》真是广大啊，这里彰显了它的至理！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《宋文鉴》（又题《皇朝文鉴》）四库本卷一百七《太极图说》录文为底本，转简并重加标点。正文全录，保留「圣人之道」和「无欲故静」两条夹注。页首所述原图可在《周元公集》卷一查阅。</p><p>首句底本作「无极而太极」，《周元公集》维基文库录文作「自无极而为太极」，《宋史纪事本末》卷八十引作「无极而太极」。在现存传文所见的措辞范围内，短句着眼于同一根本的两个侧面，「自……而为……」字面上更容易被理解为先后转化。本册取底本文字与同篇「太极，本无极也」连读，不裁定周敦颐手定原字。卷内以太极图、正文、朱解的体例可参《周元公集》。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%AE%8B%E6%96%87%E9%91%91%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7107">《宋文鉴》四库本卷一百七</a>：底本，检索「太极图说」</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%91%A8%E5%85%83%E5%85%AC%E9%9B%86/%E5%8D%B7%E4%B8%80">《周元公集》卷一</a>：对照首句异文及查阅太极图</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%AE%8B%E5%8F%B2%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB/%E5%8D%B780">《宋史纪事本末》卷八十</a>：对照宋儒道学条引《太极图说》</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%91%A8%E6%98%93">《周易》</a>：《乾·文言》《系辞上传》《说卦》供核对引文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>史论上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUMAA8AAAAACigAAAS7AAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYRLGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGGx4JEZWc7Ql+HtjGtAdDg3pNT4j0uAbz0UBDjBY3++9zPNTv9zu7+wWpNK/8klHLLiW+ITRSgJaYTuh2D/t7mzy4gHBql+SJVPKbRQBsTvMH4T3do85fE40xod9Rsq2crbQboFJciHu1pnZvTkWhisTxL2yUjXBx2Q3tb1IC8AiedWNUiVXnVYnGV7LSFU7VorYRUUMvR9UT1JcPJIAxnVpxxKX0xSHlezFYh6n4mz4YpOJvm5ST8lXBgwcQlh+bWKXiCQCJY8+Zu0Upqk7SGDI1AbVPqJLttg7H3O+5a7FvW489C0lTpBoO7Q2WNv6w/2ZAGBTAJaBA5vndTHuhTH82N/LlJ00IvJdYYkNsp2r2xA4Re4Y4sMSSo94auyG2p1F3n7f3hqj3lZqDHUBrWg7fNcAPNDeyWnPFj41ADCTotwz93XT2mV/iHdeI4cUdyPS7jVDGYvA8AXG5m00ptHwqvPwdac6E/4Ok6canHLEnNY1ZXTIPYlcY5GYoSQF5zPTxGc68/GxsAplaslqRfn5/jEmxgXhZnzoIKrXx/xMsR07kVfh6DgQmEHNYH3vp7pv1p15t1C3Pd9noTX0XjpJ2nNx8a80jCdsLwyvejx/O30DLjcc2P191u8ZRoe5OSsU/E7Mlq9etwUnYbeziERvHr6SCvyWxT/nj5qys7jVnmIRX64zN6C4cIxZTxsPTqXrZiFW9Fg55f+T1m/MYpJ8jN/FR8cTi/cKd04Klq9ctXRh5OPhr5RcJJ+FdtP09HnWNjhK+J4uudHDa/2BfkdrkmGEbGuhkh1txYBQ4VDja6XdlV9mIOGrus8geY+Lk9D9o3DPM9LeZVjjLpBeeRt9yqbOdKizYN2//3AOSKlb3cT9/7haNVAEBE2zZQ7P3IgkHaA0AW54qfXbrcB2uw3W4Dp8rvCrl/KobMQt4kG9MJYDN8K/iGIIjDSAnefDYk8Hq7nqcSmxvwMb/O9DrkCOAAOQ88wgLBAjUaymq1zmFpQhODbhnQGdgPt7470pAQIZwbNnbt8Eg9pfEsm/ha9eMMP6PsGm762KlAygMQIBe9+8pqG/TbOui4HAAfKlahT2QwLg+WKgnAzgCcUHEVWmQoW/QTDZ9JscHea0mBAWO3gf1cgFSLqMvtFbBZiJHZUUlVS8Kl/mrgq5FNwT3XOa4raDgzVebJ9CPkCcpKniQtw8RXxHspaYwNGAi1A6dJBT6hNp4pEBZXlFRVYdLLIHOV1BSOR/eu6SpIxIBwsNtfMeKuMZzPZRVV1QhN4YSVzoPrkfUOSJhFgaTzW9ksXoCo4W9nkSrBi2QKAs1YHcAyqcLq2IdFxndwOxFRfA89lBAifxLBwTFCjtZd98SpqmoEgjLmNPdg2lnDujFo6Ke9z5PD5P18cAbu7tdd1U5HVbBa3sv0F+vBlMA42I2jKjY4CuYT1FsohK9QaLhoimTmAkxilCq04sqQ8+SPMsbjzi82cCmqRFTtFN6dgGBhShqSbIIxaZExyrKNROTMcOYsZYBQptZsNrp0GsVoKhyI/igRGcSajiBaE1ycufKb0Axy9frxSx5ipVhntUKpzABnYsseMK2scEGh2H65z/tcIp05KGOgIiGzBE=) format("woff2");unicode-range:U+2B5E7;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">史论上</h1>
+  <p class="book-meta">北宋　苏洵<span class="book-subtitle">《史论》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《史论》。从「作史之难」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>序 · 作史之难</span></a></li><li><a href="#section-002"><span>上 · 史书忧惧何事</span></a></li><li><a href="#section-003"><span>上 · 史与经怎样相辅</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">序 · 作史之难</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>史之难其人久矣。魏、晋、宋、齐、梁、隋间，观其文则亦固当然也。所可怪者，唐三百年，文章非三代两汉当无敌，史之才宜有如丘明、迁，固辈，而卒无一人可与范晔、陈寿比肩。巢子之书，世称其详且博，然多俚辞俳状，使之纪事，当复甚乎其尝所讥诮者。唯子餗《例》为差愈。吁！其难而然哉。夫知其难，故思之深，思之深，故有得，因作《史论》三篇。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">丘明、迁、固：</span>左丘明、司马迁、班固。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">巢子：</span>唐刘知几，曾封居巢县开国子，著《史通》。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">俚辞俳状：</span>俚俗的文辞、近于戏谑的写法。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">子餗：</span>刘餗，刘知几之子。电子录文以简化字形「𫗧」录其名，本册写作「餗」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>史学难得合适的人才，已经很久了。看魏、晋、宋、齐、梁、隋之间的文章，史学水平如此，倒也理所当然。可奇怪的是，唐朝三百年，若把三代和两汉除外，文章堪称无敌，理应有左丘明、司马迁、班固那样的史才，最终竟无人能与范晔、陈寿并肩。世人称刘知几的书详细广博，但其中俚俗谐谑的文辞很多，真让他记述史事，只怕要比他自己批评过的写法更加过分。只有刘餗的《例》略好些。唉，可见治史确乎很难！知道它难，于是深思，深入思考才有所领会，因此作《史论》三篇。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上 · 史书忧惧何事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>史何为而作乎，其有忧也。何忧乎，忧小人也。何由知之，以其名知之。楚之史曰《梼杌》。梼杌，四凶之一也。君子不待褒而劝，不待贬而惩；然则史之所惩劝者独小人耳。仲尼之志大，故其忧愈大，忧愈大，故其作愈大。是以因史修经，卒之论其效者，必曰乱臣贼子惧。由是知史与经皆忧小人而作，其义一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">梼杌（táo wù）：</span>古代传说中的四凶之一，亦是楚国史书名。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">褒、贬：</span>史书通过叙事与措辞表示赞许或批评。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>史书为什么写作呢？是因为有所忧虑。忧虑什么？忧虑小人。怎么知道？从史书的名字得知。楚国的史书叫《梼杌》，梼杌是古代四凶之一。君子不等得到褒扬就会自勉，不等受到贬斥就能警醒，那么史书惩戒、劝勉的对象便是小人了。孔子志向远大，因此忧虑也更大，忧虑越大，著作的作用也越大。所以他依据史书修订经典。后来议论其效果的人，一定会说乱臣贼子因此畏惧。由此可知史与经都是因忧虑小人而作，意旨相同。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上 · 史与经怎样相辅</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其义一，其体二，故曰史焉，曰经焉。大凡文之用四：事以实之，词以章之，道以通之，法以检之。此经、史所兼而有之者也。虽然，经以道、法胜，史以事、词胜；经不得史无以证其褒贬，史不得经无以酌其轻重；经非一代之实录，史非万世之常法，体不相沿，而用实相资焉。夫《易》、《礼》、《乐》、《诗》、《书》，言圣人之道与法详矣，然弗验之行事。仲尼惧后世以是为圣人之私言，故因赴告策书以修《春秋》，旌善而惩恶，此经之道也。犹惧后世以为己之臆断，故本《周礼》以为凡，此经之法也。至于事则举其略，词则务于简。吾故曰：经以道、法胜。史则不然，事既曲详，词亦夸耀，所谓褒贬，论赞之外无几。吾故曰：史以事、词胜。使后人不知史而观经，则所褒莫见其善状，所贬弗闻其恶实。吾故曰：经不得史，无以证其褒贬。使后人不通经而专史，则称赞不知所法，惩劝不知所祖。吾故曰：史不得经，无以酌其轻重。经或从伪赴而书，或隐讳而不书，若此者众，皆适于教而已。吾故曰：经非一代之实录。史之一纪、一世家、一传，其间美恶得失固不可以一二数。则其论赞数十百言之中，安能事为之褒贬，使天下之人动有所法如《春秋》哉？吾故曰：史非万世之常法。夫规矩准绳所以制器，器所待而正者也。然而不得器则规无所效其圆，矩无所用其方，准无所施其平，绳无所措其直。史待经而正，不得史则经晦。吾故曰：体不相沿，而用实相资焉。噫！一规，一矩，一准，一绳，足以制万器。后之人其务希迁、固实录可也，慎无若王通、陆长源辈，嚣嚣然冗且僭，则善矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">凡：</span>体例、通则。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">赴告策书：</span>列国送来的通报以及记录国事的简册。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">论赞：</span>史传末尾评论人物与事件的文字。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">希：</span>企望达到。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>意旨相同，体例却是两种，所以有史与经的分别。文章的功用大致有四项，拿事实充实它，拿文辞彰显它，用义理贯通它，以法则约束它。经与史兼有这四项功用。不过，经长于义理和法则，史长于事实和文辞。经缺了史，就无从证明它的褒贬；史缺了经，就无从权衡轻重。经不是一代的实录，史不是万世的成法，体例各异，功用却彼此补益。《易》《礼》《乐》《诗》《书》对圣人的义理和法则已经讲得很详尽，却没有用实际行事来印证。孔子担心后人把它们当作圣人的一己之言，所以依据各国通报和史官记录修订《春秋》，表彰善行、惩戒恶行，这是经的义理。又怕后人认作他自己的臆断，所以依照《周礼》定下通则，这是经的法则。至于事实只记大略，措辞也力求简洁。所以说经长于义理和法则。史则不同，事情曲折详尽，文辞也可以铺扬，所谓褒贬，除了论赞之外没有多少。所以说史长于事实和文辞。后人若不知史而读经，受到赞许的，看不出好在哪里，受到贬斥的，也听不到坏事的实情。所以说经缺了史，无从证明其褒贬。后人若不通经而只读史，赞扬时不知遵循什么，惩戒和劝勉时也不知本于什么。所以说史缺了经，无从权衡轻重。经有时沿用虚假的通报写入，有时因为避讳而不写，诸如此类的情况很多，都是为了合乎教化目的。所以说经并非一代的实录。史里一篇本纪、一篇世家、一篇列传，其中好坏成败当然数也数不尽；那几十至几百字的论赞，怎能把每件事都加以褒贬，让天下人一举一动都像面对《春秋》一般有所遵循？所以说史并非万世的成法。圆规、曲尺、水准器、墨线用来制作器物，器物依靠它们才能端正；但没有器物，圆规无处表现自己的圆，曲尺无处施展自己的方，水准器没有地方用来取平，墨线也没有地方用来校直。史依靠经而端正，缺了史，经也就晦暗不明。所以说两种体例互不沿袭，功用却彼此补益。唉，一套规、矩、准、绳足以制作无数器物。后世之人努力达到司马迁、班固实录的成就即可，谨慎些，别像王通、陆长源那样喧嚷炫示、繁冗而僭越，那就好。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《史论上》。</p><p>组篇导读　苏洵在序、上、中、下四部分中追问史书为何而写、史书与经典如何相互印证，并借《史记》《汉书》《后汉书》《三国志》的具体写法说明。他既赞赏两汉史家的隐微笔法，也追究他们在取材、立传、议论上的失当。</p><p>组篇校读　依《嘉祐集》卷九，完整收入序及上、中、下。参校四库本，中篇据其改「多其家人长者」为「多其爱人长者」、「诸侯之未」为「诸侯之末」。序中罕用字「𫗧」据四库本写作「餗」；上篇《史记》苏洵所论人物与下篇《后汉书》列传归类，今译保留他的褒贬尺度。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%B9%9D%C2%B7%E5%8F%B2%E8%AB%96">维基文库《嘉祐集》卷九·史论</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

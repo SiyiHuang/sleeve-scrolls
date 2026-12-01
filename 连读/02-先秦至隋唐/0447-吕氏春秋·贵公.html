@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="吕不韦及其门客"/>
+<title>吕氏春秋·贵公 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">吕氏春秋·贵公</h1>
+  <p class="book-meta">先秦　吕不韦及其门客<span class="book-subtitle">《孟春纪》第四篇</span></p>
+  <p class="book-intro">文章以天地生养万物及管仲临终荐相为例，说明主政者怎样把公共利益置于亲疏和个人好恶之上。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>王道以公为始</span></a></li><li><a href="#section-002"><span>天下为天下人共有</span></a></li><li><a href="#section-003"><span>管仲临疾荐相</span></a></li><li><a href="#section-004"><span>有智也不可用私</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">王道以公为始</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>四曰——昔先圣王之治天下也，必先公，公则天下平矣。平得于公。尝试观于上志，有得天下者众矣，其得之以公，其失之必以偏。凡主之立也，生于公。故《鸿范》曰：「无偏无党，王道荡荡；无偏无颇，遵王之义；无或作好，遵王之道；无或作恶，遵王之路。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">上志：</span>古代遗留下来的记载。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">鸿范：</span>今《尚书》作《洪范》。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">无或作好：</span>不可私下施惠以满足个人偏爱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第四篇说，从前圣明君王治理天下，必把公平无私放在首位。做到了公，天下就会平和，平和出于公。试看看古代的记载，曾经得到天下的人很多，他们由于公而得到天下，又由于偏私而失去天下。凡主政者所以能够立位，根基就在公。因此《洪范》说：「不偏不私、不结党，王道就坦荡；不偏不倚，遵从王道的准则；不要任着私好作主张，遵循王道；不要任着私恶作主张，循着王道的大路。」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">天下为天下人共有</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下非一人之天下也，天下之天下也。阴阳之和，不长一类；甘露时雨，不私一物；万民之主，不阿一人。伯禽将行，请所以治鲁，周公曰：「利而勿利也。」荆人有遗弓者，而不肯索，曰：「荆人遗之，荆人得之，又何索焉？」孔子闻之曰：「去其『荆』而可矣。」老聃闻之曰：「去其『人』而可矣。」故老聃则至公矣。天地大矣，生而弗子，成而弗有，万物皆被其泽、得其利，而莫知其所由始，此三皇、五帝之德也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">伯禽：</span>周公之子，受封于鲁。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">荆：</span>楚国。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">子：</span>用作动词，以之为自身子女。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下不是一人私有的天下，是天下人共有的天下。阴阳调和，不光养育某一类事物；甘露和及时雨，不偏爱某一种东西；万民的君主，也不应偏袒某一个人。伯禽启程前请教怎样治理鲁国。周公说：「使他人获利，不图自己获利。」楚国有个人丢了弓，不肯寻找。他说：「是楚人丢的，也会由楚人拾到，又何必找呢？」孔子听说后说：「去掉那个『楚』字就好了。」老聃听说后说：「去掉那个『人』字就好了。」所以说老聃做到了至公。天地的作为真广大啊，生育万物，却不当作自己的子女；使它们长成，却不据为己有。万物都蒙受天地的恩泽，得到它们的好处，却不知道这些好处从哪里开始。这就是三皇、五帝那样的德行。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">管仲临疾荐相</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>管仲有病，桓公往问之，曰：「仲父之病矣，渍甚，国人弗讳，寡人将谁属国？」管仲对曰：「昔者臣尽力竭智，犹未足以知之也，今病在于朝夕之中，臣奚能言？」桓公曰：「此大事也，愿仲父之教寡人也。」管仲敬诺，曰：「公谁欲相？」公曰：「鲍叔牙可乎？」管仲对曰：「不可。夷吾善鲍叔牙，鲍叔牙之为人也：清廉洁直，视不己若者，不比于人；一闻人之过，终身不忘。」「勿已，则隰朋其可乎？」「隰朋之为人也：上志而下求，丑不若黄帝，而哀不己若者；其于国也，有不闻也；其于物也，有不知也；其于人也，有不见也。勿已乎，则隰朋可也。」夫相，大官也。处大官者，不欲小察，不欲小智，故曰：「大匠不斲，大庖不豆，大勇不鬭，大兵不寇。」桓公行公去私恶，用管子而为五伯长；行私阿所爱，用竖刀而虫出于户。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">仲父：</span>齐桓公尊称管仲。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">夷吾：</span>管仲的名。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">隰朋：</span>齐国大夫，隰读 xí。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">斲：</span>砍削，读 zhuó。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">豆：</span>古代盛食物的器具，这里用作动词，指排设食器。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">竖刀：</span>即竖刁，齐桓公所亲信的近臣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>管仲病了，齐桓公去探问，说：「仲父得了病，病得厉害，国里人都知道怕是好不了了。我的国家将来交给谁呢？」管仲回答：「以前我尽了全力、竭尽智谋，尚且不足以识别人。现在我的死期就在早晚之间，我还能说什么呢？」桓公说：「这是大事，请仲父指点我。」管仲恭敬地答应，问：「您想让谁做宰相？」桓公说：「鲍叔牙可以吗？」管仲说：「不行。我夷吾和鲍叔牙交好，但他为人清廉正直，看见不如自己的人，就不把对方看在眼里；一旦听说别人的过错，一辈子也忘不了。」桓公问：「那一定要选的话，隰朋可以吗？」管仲说：「隰朋仰慕前代贤人，也肯向地位低的人请教。他以自己不及黄帝为耻，又怜惜不如自己的人。对于国中的事，有些他不求听说；对于各项事务，有些他不求知道；对于人，也有他不必亲自见到的。一定要推举的话，隰朋可以担任。」宰相是大官。担任大官的人不该苛察小事，也不该卖弄小聪明。所以说：「高明的工匠不必亲自动刀砍削，高明的厨师不必亲自排设盛菜的器物，大勇之士不必逞斗，行王道的大军不劫掠百姓。」齐桓公起先公正地抛开个人的憎恶，任用管仲，成了五霸之首；后来营私偏袒所喜欢的人，任用竖刀，以致自己死后尸身的蛆虫爬出了门。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">有智也不可用私</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人之少也愚，其长也智，故智而用私，不若愚而用公。日醉而饰服，私利而立公，贪戾而求王，舜弗能为。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">饰服：</span>高诱读「饰」为「敕」，按饮酒荒废丧纪解释。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">戾：</span>乖违、暴戾。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人在年轻时较愚，年长以后才变聪明。然而有智而出于私心，不如愚拙而出于公心。天天饮酒沉醉却要整饬丧服礼仪，心存私利却要建立公正，贪婪暴戾却要成就王业，这样的事即使是舜也做不到。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《吕氏春秋》卷一《孟春纪·贵公》，剥离内嵌高诱注文，保留「四曰」及正文章次。「无偏无党，王道荡荡」采用篇中次序；传世《尚书·洪范》另将「无偏无颇，遵王之义」置于「无偏无党」之前，保留引用文本的原有排列。</p><p>「天下之天下」是此篇关于执政须「公」的论述。弃弓故事和桓公死后的叙事在文中用于论证公私之别。</p><p>分节标题为编者所加。本册词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B/%E5%8D%B7%E4%B8%80">维基文库《吕氏春秋》卷一</a>：《孟春纪·贵公》正文和高诱注</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%B0%9A%E6%9B%B8/%E6%B4%AA%E7%AF%84">维基文库《尚书·洪范》</a>：核对篇中引语的排列</li><li><a href="https://ctext.org/library.pl?by_node=47091&amp;if=gb&amp;res=77431">《四部丛刊初编》本《吕氏春秋》</a>：影印本目录，《吕氏春秋一》收《贵公》</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

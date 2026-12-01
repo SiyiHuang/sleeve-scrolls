@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>春秋论上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">春秋论上</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">《春秋论》组篇之 1／5</span></p>
+  <p class="book-intro">本篇属于指南所列《春秋论》。从「经传相异时凭什么取信」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　春秋论上｜经传相异时凭什么取信</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　春秋论上｜经传相异时凭什么取信</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>事有不幸出于久远而传乎二说，则奚从？曰：从其一之可信者。然则安知可信者而从之？曰：从其人而信之，可也。众人之说如彼，君子之说如此，则舍众人而从君子。君子博学而多闻矣，然其传不能无失也。君子之说如彼，圣人之说如此，则舍君子而从圣人。此举世之人皆知其然，而学《春秋》者独异乎是。孔子，圣人也，万世取信，一人而已。若公羊高、穀梁赤、左氏三子者，博学而多闻矣，其传不能无失者也。孔子之于经，三子之于传，有所不同，则学者宁舍经而从传，不信孔子而信三子，甚哉其惑也！经于鲁隐公之事，书曰「公及邾仪父盟于蔑」，其卒也，书曰「公薨」，孔子始终谓之公。三子者曰：非公也，是摄也。学者不从孔子谓之公，而从三子谓之摄。其于晋灵公之事，孔子书曰「赵盾弑其君夷皋」。三子者曰：非赵盾也，是赵穿也。学者不从孔子信为赵盾，而从三子信为赵穿。其于许悼公之事，孔子书曰「许世子止弑其君买」。三子者曰：非弑之也，买病死而止不尝药耳。学者不从孔子信为弑君，而从三子信为不尝药。其舍经而从传者何哉？经简而直，传新而奇，简直无悦耳之言，而新奇多可喜之论，是以学者乐闻而易惑也。予非敢曰不惑，然信于孔子而笃者也。经之所书，予所信也；经所不言，予不知也。</p><p>难者曰：「子之言有激而云尔。夫三子者，皆学乎圣人，而传所以述经也。经文隐而意深，三子者从而发之，故经有不言，传得而详尔，非为二说也。」予曰：「经所不书，三子者何从而知其然也？」曰：「推其前后而知之，且其有所传而得也。国君必即位，而隐不书即位，此传得知其摄也。弑君者不复见经，而盾复见经，此传得知弑君非盾也。君弑贼不讨，则不书葬，而许悼公书葬，此传得知世子止之非实弑也。经文隐矣，传曲而畅之。学者以谓三子之说，圣人之深意也，是以从之耳，非谓舍孔子而信三子也。」予曰：「然则妄意圣人而惑学者，三子之过而已。使学者必信乎三子，予不能夺也。使其惟是之求，则予不得不为之辨。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">三子：</span>公羊高、穀梁赤、左氏分别对应《公羊传》《穀梁传》《左传》，这里沿用传统归名。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">邾仪父：</span>邾国国君，名克，仪父是字。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">蔑：</span>鲁地，亦见写作「眜」「昧」。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">薨：</span>旧礼用于诸侯等之死。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">赵盾弑其君：</span>经文见《春秋》宣公二年；许止一事见昭公十九年。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">夺：</span>改变对方持有的意见。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>事情不幸发生在久远年代，而流传下来的是两种说法，应该听从哪种？答：听从里面较可信的一种。那么，怎样知道哪种可信，才去采用它？答：可以根据说话的人来判断。一般人这样说，君子那样说，就舍一般人的说法而听君子的。君子博学多闻，流传的说法仍免不了有疏失。君子这样说，圣人那样说，就舍君子的说法而听圣人的。这是世人都懂的道理，研究《春秋》的人唯独不是这样。孔子是圣人，千秋万代以之为可信的，只有他一人。至于公羊高、穀梁赤、左氏三位，虽博学多闻，传说不能没有失误。孔子的经与三子的传有所不同，学者竟宁愿放下经文而听传文，宁愿信三子而不信孔子，困惑得厉害！经文记鲁隐公之事，写「公与邾仪父在蔑地结盟」，他死时又写「公薨」，孔子从头到尾都称他为公。三子却说他并非公，只是摄位。学者不随孔子称他为公，却随三子称他为摄位。晋灵公的事，孔子写「赵盾杀死了他的国君夷皋」。三子说并非赵盾，是赵穿。学者不随孔子信是赵盾，却随三子信是赵穿。许悼公的事，孔子写「许国太子止杀死了他的国君买」。三子说没有弑君，买是病死的，只是止没预先尝药。学者不随孔子信是弑君，却随三子信是没尝药。为什么舍弃经文而听传文？经文简明直截，传文新奇。简直的话没有悦耳的说辞，新奇的话多有叫人喜欢的论述，学者因此乐于听闻，也容易受到迷惑。我不敢说自己没有疑惑，但我深信孔子。经文有记载的，我相信。经文没有说的，我不知道。</p><p>诘难者说：「您的话未免说得过激。三子都学圣人之道，传正是用来阐述经的。经文隐微，意思深远，三子就把里面的意思发挥出来，所以经文没说的，传能够详说罢了。这并不是两种说法。」我说：「经里没有写，三子从哪里知道实际情形是这样？」他说：「推究事件前后便知道了；他们也从流传下来的说法得知的。国君必行即位礼，《春秋》却没有写鲁隐公即位，所以传知道他是暂摄君位。弑君的人不再见于经，赵盾却再次见于经，所以传知道弑君的不是赵盾。国君被弑而凶手未讨，就不写安葬。《春秋》却写许悼公的葬礼，所以传知道世子止并未弑君。经文含蓄，传文细致而通畅地说出来。学者认为三子的说法正是圣人的深意，所以认同他们罢了，并不是舍孔子而信三子。」我说：「这样看来，胡乱揣测圣人意图而使学者疑惑，是三子的过错罢了。学者要定信三子，我不能改变。他们若只求是非分明，我便不得不为此辨说。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《春秋论上》。</p><p>组篇导读　欧阳修从鲁隐公的名分、晋灵公与许悼公被弑的记载入手，讨论经文与三传发生冲突时如何判断，并以两则问答说明《春秋》的起讫及他取舍传文的尺度。</p><p>组篇校读　以维基文库《欧阳修集》卷十八为底本。前三篇题作上、中、下，后二篇是《春秋或问》的两问，按《欧阳文粹》的五篇编法分开呈现。「蔑」保留底本字，《春秋左氏传》同作「蔑」，《公羊》经文作「昧」。题内「穀梁」为经学传名，保留「穀」，其余按简体排写。</p><p>经文诸条与传文解释有异，文中先有欧阳修对三传主张的撮述，又有他为推论而设的情形，应与经文记载和传文原文分别核对。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7018">《欧阳修集》卷十八</a>：底本，完整收《春秋论》上中下和《春秋或问》</li><li><a href="https://ctext.org/wiki.pl?chapter=697587&amp;if=gb&amp;remap=gb">《欧阳文粹》卷一至卷三</a>：五篇题序及末两问的分篇参照</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6g4q2kui">《欧阳文忠公文集·春秋论上》</a>：对校上篇</li><li><a href="https://www.shidianguji.com/zh/book/HY0023/chapter/1lpdrh9q0z5ta">《历代文粹·春秋论》</a>：对校下篇</li><li><a href="https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E6%88%96%E5%95%8F_%28%E6%AD%90%E9%99%BD%E4%BF%AE%29">《春秋或问》</a>：对校末两问</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

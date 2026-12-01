@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩非"/>
+<title>韩非子·定法 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">韩非子·定法</h1>
+  <p class="book-meta">先秦　韩非</p>
+  <p class="book-intro">《定法》是《韩非子》第四十三篇。全文用三轮问答，先分别说明法与术，再以韩、秦说明偏用其一的后果，最后批评申不害的越职禁令和商鞅按军功授官的规则。第三轮尤其值得细读：守职和知情上报能否同时做到，奖励战功的办法又何以不能直接用来任命官员？</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>法与术都是治国所需</span></a></li><li><a href="#section-002"><span>韩国的术与秦国的法各有缺失</span></a></li><li><a href="#section-003"><span>守职仍须通报，赏功须与授官分开</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">法与术都是治国所需</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问者曰：「申不害、公孙鞅，此二家之言孰急于国？」</p><p>应之曰：「是不可程也。人不食，十日则死；大寒之隆，不衣亦死。谓之衣食孰急于人，则是不可一无也，皆养生之具也。今申不害言术而公孙鞅为法。术者，因任而授官，循名而责实，操杀生之柄，课群臣之能者也。此人主之所执也。法者，宪令着于官府，刑罚必于民心，赏存乎慎法，而罚加乎奸令者也。此臣之所师也。君无术则弊于上，臣无法则乱于下，此不可一无，皆帝王之具也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">申不害／公孙鞅：</span>申不害为韩昭侯相。公孙鞅即商鞅，曾在秦孝公时推行变法。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">程：</span>衡量、比较。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">因任而授官：</span>依其所能担任的事务授予官职。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">循名而责实：</span>按照职位、名分或承诺，检查实际行为和成效。责，要求并查验。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">课：</span>考核。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">臣之所师：</span>臣下效法、遵循的准则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问的人说：「申不害和公孙鞅两家的主张，哪一家是国家更急需的？」</p><p>回答说：「这不能放在同一把尺子上比较。人不吃东西，十天就会死。极冷时不穿衣保暖，也会死。若问衣和食哪一样更要紧，只能说两样都不可少，都是维持生命所必需的。申不害讲术，公孙鞅立法。所谓术，是按照各人所能胜任的事授予官职，依据名分和承诺核验实绩，掌握生杀权柄，考查群臣的才干。这是君主手里拿的工具。所谓法，是把规章法令公布在官府，使百姓确定知道刑罚会实行，把奖赏给谨守法令的人，把处罚加于触犯法令的人。这是臣下遵循的准则。君主没有术，朝廷上面就会受蒙蔽。臣下没有法，下面就会陷入混乱。两样缺一不可，都是帝王用来治理国家的工具。」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">韩国的术与秦国的法各有缺失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问者曰：「徒术而无法，徒法而无术，其不可何哉？」</p><p>对曰：「申不害，韩昭侯之佐也。韩者，晋之别国也。晋之故法未息，而韩之新法又生；先君之令未收，而后君之令又下。申不害不擅其法，不一其宪令，则奸多。故利在故法前令则道之，利在新法后令则道之，利在故新相反，前后相勃，则申不害虽十使昭侯用术，而奸臣犹有所谲其辞矣。故托万乘之劲韩，十七年而不至于霸王者，虽用术于上，法不勤饰于官之患也。</p><p>公孙鞅之治秦也，设告相坐而责其实，连什伍而同其罪，赏厚而信，刑重而必。是以其民用力劳而不休，逐敌危而不却，故其国富而兵强；然而无术以知奸，则以其富强也资人臣而已矣。及孝公、商君死，惠王即位，秦法未败也，而张仪以秦殉韩、魏。惠王死，武王即位，甘茂以秦殉周。武王死，昭襄王即位，穰侯越韩、魏而东攻齐，五年而秦不益尺土之地，乃城其陶邑之封。应侯攻韩八年，成其汝南之封。自是以来，诸用秦者，皆应、穰之类也。故战胜则大臣尊，益地则私封立，主无术以知奸也。商君虽十饰其法，人臣反用其资。故乘强秦之资数十年而不至于帝王者，法虽勤饰于官，主无术于上之患也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">晋之别国：</span>韩与赵、魏分晋而立国。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">不擅其法：</span>不能统摄法令，使其统一。「擅」有独掌之意。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">道之：</span>援引合于自己利益的命令。「道」在此作称说、引述解。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">相勃：</span>互相抵触。勃通悖。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">万乘：</span>万辆兵车，形容国家的军事实力。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">相坐／什伍：</span>相坐指因相关者犯罪而一并受罚。什伍是把民众按若干户编组，以便相互监督。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">殉：</span>使之为某人或某国的利益效力。各国得失是文章对历史的归纳。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">穰侯／应侯：</span>穰侯是魏冉，应侯是范雎，二人都曾为秦相。陶、汝南为本文指出的封地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问的人说：「仅用术而无法，仅用法而无术，各有什么弊病呢？」</p><p>回答说：「申不害是韩昭侯的辅佐。韩国是从晋国分出来的。晋国的旧法尚未废止，韩国的新法又立了。先君的命令尚未撤销，后君的命令又发布了。申不害没能统一立法，也没有使法令归一，因而给了人很多钻空子的机会。哪一项旧法、旧令对自己有利，便援引哪一项。新法、新令有利，便援引新令。要是利用新旧相反、前后冲突有利，即使申不害让昭侯十倍运用术，奸臣还是能设法用话术搪塞。所以申不害凭借有万辆兵车的强韩，十七年还未成就王业或霸业。虽然上面用了术，官府里的法没有勤于整饬，这便是弊病。</p><p>公孙鞅治理秦国，规定互相检举和连带坐罪，并核验被告发的事实。编组什伍，使组内的人同担罪责。奖赏丰厚而兑现，刑罚严厉而必定执行。因此秦民劳作辛苦也不停止，追击敌人遇到危险也不退却，国家就富足、军队就强大。然而国君没有用以察知欺诈的术，富强也就成了大臣手上的本钱。秦孝公和商君死后，惠王即位，秦的法还没有坏，张仪却让秦为韩、魏的利益效力。惠王死后，武王即位，甘茂让秦为周效力。武王死后，昭襄王即位，穰侯越过韩、魏向东攻打齐国，五年没有给秦增添一尺土地，却筑起了自己封地陶邑的城墙。应侯打了韩国八年，成就了自己在汝南的封地。从那以后运用秦国力量的大臣，都像应侯和穰侯这样。战胜敌军，大臣获得尊位。开拓土地，大臣便有私人封地。根由在于君主缺少查知欺诈的术。商君再怎么整饬法令，大臣反而可以运用法带来的力量。因此靠着强秦的资源几十年还未成就帝王之业，弊病就在于官府虽然勤于整饬法令，君主自身却没有术。」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">守职仍须通报，赏功须与授官分开</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问者曰：「主用申子之术，而官行商君之法，可乎？」</p><p>对曰：「申子未尽于术，商君未尽于法也。申子言：『治不逾官，虽知弗言。』法不逾官，谓之守职也可；知而弗言，是不谓过也。人主以一国目视，故视莫明焉；以一国耳听，故听莫聪焉。今知而弗言，则人主尚安假借矣？商君之法曰：『斩一首者爵一级，欲为官者为五十石之官；斩二首者爵二级，欲为官者为百石之官。』官爵之迁与斩首之功相称也。今有法曰：『斩首者令为医、匠。』则屋不成而病不已。夫匠者手巧也，而医者齐药也，而以斩首之功为之，则不当其能。今治官者，智能也；今斩首者，勇力之所加也。以勇力之所加而治智能之官，是以斩首之功为医、匠也。故曰：二子之于法术，皆未尽善也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">不谓过：</span>不报告过失。「谓」在这里作言说、告知解。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">假借：</span>借助他人的耳目。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">五十石／百石：</span>用粮食计量的官俸等第。石，读 dàn。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">齐药：</span>调配药物。「齐」读 jì，与药剂的配制相关。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问的人说：「君主用申子的术，官府施行商君的法，可以吗？」</p><p>回答说：「申子的术还不周全，商君的法也还不周全。申子说：『治事不得越过职权，即使知道，也不说。』依法不越权，可以叫作守职。知道却不说，就没有把过错报告出来。君主凭借一国人的眼睛看，所以看得最清楚，凭借一国人的耳朵听，所以听得最明白。现在知道的人都不说，君主又能借谁的耳目呢？商君的法规定：『斩获一个敌人的首级，爵位升一级。如果想做官，授五十石俸禄的官。斩获两个首级，爵位升两级。如果想做官，授一百石俸禄的官。』官职和爵位的升迁，和斩首战功按数量配给。假设现在有一条法：『能斩首的人就去当医生、当工匠。』那么房子建不成，病也治不好。工匠靠灵巧的手艺，医生靠配制药物的本事，只凭斩首的功劳派他们做这些事，差事便与本领不相当。现在办官府的事需要才智，斩首则凭勇气和力气。拿勇力取得的成绩任命需要才智的官，等于叫有斩首之功的人做医生和工匠。所以说，这两个人的法与术，都还没有做到尽善。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文据维基文库点校本文，简体排印。第二轮回答在韩、秦两例之间分段，其余保留问答顺序。实核《四部丛刊》景宋钞校本卷十七。「课群臣之能」，丛刊本转录作「谏群臣之能」。「十七年」，丛刊本转录作「七十年」。末段「斩二首者爵二级」，丛刊本转录作「爵一级」。三处均从点校本，其中「二级」也与下文所说赏与功相称相合。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/韓非子/定法">《韩非子·定法》点校本文</a>：全文底本，原载三轮问答。</li><li><a href="https://zh.wikisource.org/wiki/韓非子_%28四部叢刊本%29/卷第十七">《韩非子》四部丛刊本卷第十七</a>：第四十三篇对校，核对「课」「十七年」和「二级」等异文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

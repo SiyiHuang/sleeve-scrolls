@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·邓禹 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·邓禹</h1>
+  <p class="book-meta">南宋　陈亮</p>
+  <p class="book-intro">陈亮借韩信和邓禹的经历，讨论军队胜后疲惫、对手已经畏服时，怎样判断该不该继续出兵。文章把邓禹的失败追溯到长安失守前的决策和部将内斗。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>胜后仍要判断军队可不可用</span></a></li><li><a href="#section-002"><span>韩信用檄文继续扩大战果</span></a></li><li><a href="#section-003"><span>催进长安与战局逆转</span></a></li><li><a href="#section-004"><span>陈亮主张稳住长安，凭威信使敌归服</span></a></li><li><a href="#section-005"><span>守将争权暴露失守的根由</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">胜后仍要判断军队可不可用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>善用兵者，识用不用之宜，而后能以全争于天下矣。夫战久胜则兵不可用，敌已惧则兵不必用。不可用而用之则挫，不必用而用之则劳。劳且挫，则敌人反得乘其敝而覆之。上损国家之灵，下亏一身之名，一跌之后前功尽弃，其为患也可胜道哉！是故智者戒之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">以全争：</span>保全自己的力量，并与天下之敌争胜。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">挫：</span>受挫。劳，消耗兵力。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">国家之灵：</span>国家的威望。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>懂得用兵的人，会辨明何时适宜出兵、何时适宜停手，才有可能保全实力而与天下争胜。长期征战，即使连胜，军队也会疲惫到不宜再用兵；对手已经畏惧，便没有必要再用兵。用不动仍强用就要受挫，无需用而仍然出动则白费兵力。既耗费又受挫，敌人反倒有机会趁着我军疲弱，把我军击溃。这会损伤国家的威望，也会损伤主将个人的名声。一旦跌了跟头，先前的功劳全都白费，这祸患哪里说得尽？所以明智的人以此为戒。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">韩信用檄文继续扩大战果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者韩信之用兵也，一举而定三秦，再举而虏魏豹，三举而擒夏说，四举而枭成安君，出奇制胜，变化如神，兵锋所加，敌人授首。盖举无遗策，而天下皆知其不可当也。然当此之时，战虽胜而兵已疲矣，兵虽疲而敌已惧矣。故兵虽不可用，亦不必用也。声恐而气喝之固足以胜。是以广武君告以传檄下燕，然后举兵临齐。信从其说，卒以成功。然吾以为广武君虽不言，信之计亦将出于此矣。何者？势当然也。夫强弩之末不能穿鲁缟，势不可用也；伤弓之鸟可以虚弦下，势不必用也。不可用、不必用，智者固将不用矣。今信之势何以异此？其所以区区咨计于广武君者，盖大功垂成，不敢不谨也。不然则安能百举百全，而未尝小衄欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">三秦：</span>项羽所封的雍、塞、翟三国及其关中地盘。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">夏说：</span>赵国将领，名说读 yuè。成安君，陈馀。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">广武君：</span>李左车，原为赵将，降韩信后为其谋划取燕、齐。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">鲁缟：</span>鲁地所产的薄绢。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">虚弦：</span>空拉弓弦，使曾被弓箭击伤的鸟闻声而下。另见《战国策·楚策四》更羸故事。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">衄：</span>受挫。读 nǜ。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前韩信用兵，一次出击就平定三秦，又一出击就俘了魏豹，第三次擒住夏说，第四次杀掉成安君并悬其首。他出奇制胜，变化神妙，兵锋所到，敌手被杀。他几乎没有失策，天下也知道难以抵挡他。然而到了这时，仗虽然打胜了，军队已疲惫；军队疲惫之时，对手也已经害怕。所以兵虽然不能接着用，也无须接着用。凭声威使人害怕，再用气势震慑，原已足以取胜。因此广武君劝他先传发檄文，使燕国归服，然后再出兵逼近齐国。韩信依从这个建议，终于成功。但依我看，即使广武君不说，韩信也会想到这一步。为什么？形势本该如此。强弩射出的箭到了末端，连鲁地薄绢也不能穿透，势头衰了便不能用；曾被弓射伤的鸟，听到空弦声也会掉下来，既已畏惧，也用不着再射。用不了、用不着，明智的人自然不用兵。韩信当时的情势与此有什么不同？他所以殷勤向广武君请教，只因大功即将告成，丝毫不敢疏忽。要不然，如何能每次出手都保全无损，连小挫折也没有呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">催进长安与战局逆转</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>邓禹起身徒步，杖策军门，一见光武，遂论霸王大略，陈天下之大计。此其胸中固有大过人者矣。连兵西讨，所当者破，既定河东，复平关中。威声响震，敌人破胆。诸将劝禹乘胜径攻长安，而禹定计欲待其毙。光武迫之，使急进兵，赤眉西走，遂拔长安。已而粮运不继，降者离散，赤眉还兵，长安复失，威名大损，功卒不成。论者皆以为禹之计则然，而光武实迫之使败者。吾独以为不然。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">杖策军门：</span>拄着马鞭前往军营求见。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">赤眉：</span>西汉末年农民起兵，部众曾涂赤其眉以为识别。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">拔长安：</span>本文概括为攻取长安。《后汉书·邓禹传》记作赤眉西走后邓禹至长安，于昆明池驻军。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>邓禹从平民起身，拿着马鞭来到军门，一见光武，便谈成为霸王的大方略，陈说平定天下的大计。可见他的见识有远超过常人的地方。他连续率兵向西征讨，所遇敌手无不击破，平定河东，又平定关中，声威远播，敌人惊破了胆。诸将劝他趁着胜势直攻长安，他却定下主意，打算等对方困败。光武催促他赶快进兵，赤眉西逃，他便拿下长安。不久粮运接不上，归降的人散去。赤眉回师，长安又丢了，他的威望大损，功业到底没有完成。议论的人都认为邓禹本来谋划正确，是光武逼他进军才使他败了。我独以为不是这样。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">陈亮主张稳住长安，凭威信使敌归服</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>斯民涂炭，皇皇无告，奋力拯之，惟恐不及，而况吾胜而后沮，不进兵将何待也？使其既据长安，大张胜气，分慰居民，合飨士卒，使辩士以尺书风谕威德，则赤眉、延岑可指麾而定矣。此韩信破赵之势也。不知出此，廼举敝兵而与延岑合战，败于蓝田可以止矣。且愤其功之不成，复收馀卒，求与贼战。粮运日乏，屡战屡败，岂非禹之才略有所不及？而亦无谋士以传檄之说告之耶？吾观禹之失，而后知识用不用之宜者，盖亦难矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">皇皇无告：</span>惶惶不安，找不到申诉和求助之处。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">分慰：</span>分头安抚。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">尺书风谕：</span>用短信晓谕威望和恩德。风读 fěng。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">延岑：</span>新末汉初割据武将，邓禹曾与之战于蓝田。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>百姓陷在苦难里，惶惶无处求告，奋力救他们还怕来不及。何况我军打了胜仗之后停下来，就会挫损士气，此时不进兵，要等到什么时候？假使他占据长安后，振起胜军的声势，分头安抚百姓，召聚将士犒劳，再遣能言的人用短函传示自己的声威恩德，那么赤眉和延岑都能从容平定。那正是韩信击破赵国之后的态势。邓禹没想到这样做，反动用疲惫的军队同延岑作战。在蓝田失败后，本可以停手，他却又因未能完成大功而忿恨，收集败散后的士兵，再求与敌军交战。运来的粮食一天天减少，却屡战屡败，这不正是邓禹的才略有不到之处吗？难道也没有谋士把传檄使人归服的办法告诉他吗？看了邓禹的失误，我才懂得，辨明什么时候该用兵、什么时候不该用，其实很难。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">守将争权暴露失守的根由</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>嗟夫！禹之败亦有自来矣。禹令冯愔、宗歆等守栒邑，二人争权相攻，愔杀歆而反击禹。禹懵然无所措，求计于光武，赖黄防而仅能得其首。愔歆偏裨也，始不能防之，终不能制之，敌人固有以窥我矣。使其能御愔歆而不至于相攻，则栒邑不摇，栒邑不摇则敌人不能窥，而粮运必不乏。敌人不能窥，则馀党不降而自服，粮运既不乏，则居民降附者日众。长安之功固不在冯异，而在禹矣。以此观之，禹实有以取之，而光武何罪焉？语曰：“行百里者半于九十。”故夫古之智者常尽心于垂成之际也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">栒邑：</span>汉县名，在今陕西旬邑一带。栒读 xún。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">得其首：</span>擒得为首的冯愔。《后汉书》记黄防擒冯愔，冯愔送至洛阳后获赦。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">偏裨：</span>副将、部属军将。裨读 pí。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">行百里者半于九十：</span>《战国策·秦策五》引为《诗》语，喻越近成功越应谨慎。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，邓禹的失败也早有根由。邓禹命冯愔、宗歆等人守栒邑，两人争权相攻，冯愔杀了宗歆，又反过来攻击邓禹。邓禹茫然不知怎么办，向光武求计，依靠黄防才勉强拿到为首的冯愔。冯愔和宗歆只是部将，邓禹事先不能防范，后来也不能制服，敌人自然看出了我方的虚实。假使他能管住冯愔、宗歆，不让他们相互攻击，栒邑就不会动摇；栒邑不动摇，敌人就窥不见我方的虚实，粮运也必定不会匮乏。敌人无机可乘，余部即使还没投降，也会自行归服；粮运不缺，百姓归附的便会日益增多。平定长安的功劳也就会归于邓禹，而不在冯异了。由此看来，邓禹的失败确是自己招来的，光武有什么过失？俗话说，“走一百里路，走到九十里才算走了一半。”所以古来明智的人总在事情快成功时格外尽心。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以四库本《龙川集》卷六所载《邓禹》与《酌古论二》互校。“虚”与“下”之间四库转录阙字，据标点本补“弦”。末段标点本作“曰”，据四库卷六作“语曰”。正文从“善用兵者”至“垂成之际也”。篇中归责与反事实推演是陈亮的评论。</p><p>注释和今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/龍川集_%28四庫全書本%29/卷06">《龙川集》卷六《邓禹》</a>：四库本电子转录，核正文与篇界。</li><li><a href="https://zh.wikisource.org/zh-hans/酌古論/酌古論二">《酌古论二·邓禹》</a>：独立标点本，参校断句与字词。</li><li><a href="https://zh.wikisource.org/zh-hans/後漢書/卷16">《后汉书》卷十六《邓禹列传》</a>：对读邓禹西征、冯愔叛变和长安战事。</li><li><a href="https://zh.wikisource.org/zh-hans/史記/卷092">《史记》卷九十二《淮阴侯列传》</a>：对读韩信取三秦和广武君献策。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

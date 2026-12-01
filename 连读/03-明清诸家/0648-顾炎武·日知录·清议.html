@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="顾炎武"/>
+<title>日知录·清议 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">日知录·清议</h1>
+  <p class="book-meta">明末清初　顾炎武<span class="book-subtitle">《日知录》卷十三</span></p>
+  <p class="book-intro">本条追踪乡里评价如何影响选官、礼制和法律，并保留顾炎武用来说明其作用的故事。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>清议用来补刑罚之不足</span></a></li><li><a href="#section-002"><span>从乡里议论到国家判断</span></a></li><li><a href="#section-003"><span>清议如何影响官员的仕途</span></a></li><li><a href="#section-004"><span>乡评不再管用时</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">清议用来补刑罚之不足</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之哲王所以正百辟者，既已制官刑儆于有位矣，而又为之立闾师，设乡校，存清议于州里，以佐刑罚之穷。移之郊遂，载在礼经。殊厥井疆，称于毕命。两汉以来犹循此制，乡举里选，必先考其生平，一玷清议，终身不齿。君子有怀刑之惧，小人存耻格之风，教成于下而上不严，论定于乡而民不犯。降及魏晋，而九品中正之设，虽多失实，遗意未亡。凡被纠弹付清议者，即废弃终身，同之禁锢。（原注：《晋书•卞壶传》）</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">百辟：</span>众诸侯、百官。此处泛指在位者。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">闾师、乡校：</span>前者为乡里职官，后者为乡里学校，也可成为当地公共议论之所。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">郊遂、井疆：</span>分别指都城外的乡遂及按井田等所划分的乡界。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">毕命：</span>《尚书》篇名。「殊厥井疆」即分别其乡井疆界。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">九品中正：</span>魏晋以中正官品评士人、供选官参考的制度。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">纠弹、禁锢：</span>弹劾举发；禁止出仕。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代贤明的君主之所以能使百官端正，是因为除了制定官刑、警戒在位之人，还设置闾师、设立乡校，把公正的评议保留在乡里，用来补足刑罚不能做到的事。在郊野乡里对犯者迁置的办法载在《周礼》所记古礼，划分他们聚居的边界，则见于《尚书·毕命》。西汉、东汉仍沿用此意，在乡里推选人才，一定先考察他的平生行迹。一旦名声受到清议指责，终身不能被列在可以交往进用的人中。君子有畏惧刑法之心，小人也有因知耻而自我端正的风气。教化在下形成，上面无需用严法，乡里已有公共评价，人民便不至于轻易触犯。到了魏晋，九品中正的制度虽然常常评得不实，旧制度的用意还未全失。凡经弹劾、交清议处理的人，便会终身见弃，同被禁锢一样。原注说，事见《晋书·卞壶传》。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">从乡里议论到国家判断</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至宋武帝篡位，乃诏，有犯乡论清议，赃污淫盗，一皆荡涤洗除，与之更始。自后凡遇非常之恩，赦文并有此语。（原注：齐、梁、陈诏并云洗除先注，当日乡论清议必有记注之目）小雅废而中国微，风俗衰而叛乱作矣。然乡论之污，至烦诏书为之洗刷，岂非三代之直道尚在于斯民，而畏人之多言犹见于变风之日乎？予闻在下有鳏，所以登庸。以比三凶，不才，所以投畀。虽二帝之举错，亦未尝不询于刍荛。然则崇月旦以佐秋官，进乡评以扶国是，傥亦四聪之所先，而王治之不可阙也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">宋武帝：</span>刘裕。此处从易代角度以「篡」评其取代东晋，属顾氏用字。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">在下有鳏：</span>《尚书·尧典》「有鳏在下，曰虞舜」。登庸，举用。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">投畀：</span>放逐、交付处置。顾氏将驱逐不才者与举荐贤士并举。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">刍荛：</span>割草打柴者，借指平民。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">月旦：</span>月旦评。汉代许劭等按月品评人物。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">秋官：</span>《周礼》职司刑狱的官称。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">四聪：</span>广听四方。阙，缺。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>及至刘宋武帝夺取帝位，下诏说：「凡有遭乡论清议指责的，有赃污、淫乱、盗窃的，一概洗去此前记录，准其重新开始。」此后凡遇特别的大赦，赦文里都有这种话。原注说，齐、梁、陈的诏令都说「洗除先注」，可见当时乡论清议必有专门记载名目。《小雅》讽谏之道废弃，中原便衰微，风俗衰败，叛乱便兴起。不过乡里名声受污，竟还要劳烦皇帝下诏为人洗刷，这不正说明三代正直评议之道还留在这些百姓当中吗？在风俗已变的年月，人们害怕众人的议论，仍然可以看得出来。</p><p>我听说，人们荐举在下位的鳏夫舜，所以他得到任用；有人行为等同三凶一类，既然不肖，就该放逐。即使尧舜两帝行赏罚、举贤才，也不曾不询问普通人。那么，推重月旦评式的人物评议以辅助掌刑的官员，采用乡里的评价来帮助国家形成正确的见解，或许也是明君广听四方当先要做的事情，是王道治理不可缺的吧。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">清议如何影响官员的仕途</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陈寿居父丧，有疾，使婢丸药，客往见之，乡党以为贬议，坐是沈滞者累年。阮简父丧，行遇大雪，寒冻，遂诣浚仪令，令为他宾设黍臛，简食之，以致清议，废顿几三十年。温峤为刘司空使劝进，母崔氏固留之，峤绝裾而去，迄于崇贵，乡品犹不过也，每爵皆发诏。谢惠连先爱会稽郡吏杜德灵，及居父忧，赠以五言诗十馀首，文行于世，坐废不豫荣伍。张率以父忧去职，其父侍伎数十人，善讴者有色貌，邑子仪曹郎顾玩之求聘焉。讴者不愿，遂出家为尼。尝因斋会率宅，玩之为飞书，言与率奸，南司以事奏闻，高祖惜其才，寝其奏，然犹致世论，服阕后久之不仕。官职之升沈本于乡评之与夺，其犹近古之风乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">陈寿：</span>西晋史学家，《三国志》作者。丸药，调制药丸。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">阮简、黍臛：</span>阮简为晋人；黍臛（huò）为用黍米和肉汁等做的羹。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">温峤、刘司空：</span>温峤为东晋大臣，刘司空指刘琨。劝进，奉表请人即位。绝裾，扯断衣襟。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">乡品：</span>乡里对人物所评品级；「不过」指未能取得相应的高等乡品。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">父忧：</span>父亲丧事。服阕（què），守丧期满。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">飞书、寝其奏：</span>匿名书信；搁下奏报不办。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">高祖：</span>此则为梁高祖萧衍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陈寿守父丧时生了病，让婢女制药丸。有客人来探望时看到了，乡里对此有贬议，他因此多年未获升用。阮简奔父丧时路遇大雪，感到寒冷，便到浚仪县令那里去。县令为别的客人备了黍米肉羹，阮简吃了，因此受清议指责，将近三十年没有得到任用。温峤奉刘司空之命前去劝进，母亲崔氏执意留他，他扯断被拉住的衣襟离开。到他位列高贵时，乡品还过不去，每次加官授爵都要另发诏命。谢惠连原先喜爱会稽郡吏杜德灵，后来在父丧期间赠他十来首五言诗，诗传播出去，谢惠连因此罢废，不能参与仕途上的荣宠。</p><p>张率因父丧去职。他父亲原来有几十名侍伎，其中一名善唱而容貌出众。同乡仪曹郎顾玩之前去求聘。她不愿意，遂出家为尼。她曾因斋会到张率宅里，顾玩之写匿名信说她与张率私通。南司把事情奏报上去，梁武帝爱惜张率的才华，把奏章搁下不办，可此事仍然招来舆论。守丧期满后，张率很久没能做官。官职升沉取决于乡评的赞许或否定，这大概还是接近古代的风气吧？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">乡评不再管用时</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下风俗最坏之地，清议尚存，犹足以维持一二。至于清议亡，而干戈至矣。</p><p>洪武十五年八月乙酉，礼部议，凡十恶、奸盗诈伪、干名犯义、有伤风俗及犯赃至徒者，书其名于申明亭，以示惩戒。有私毁亭舍、涂抹姓名者，监察御史、按察司官以时按视，罪如律。制可。十八年四月辛丑，命刑部录内外诸司官之犯法罪状明著者，书之申明亭。此前代乡议之遗意也，后之人视为文具。风纪之官但以刑名为事，而于弼教新民之意若不相关，无惑乎江河之日下已！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">干戈：</span>兵器，借指兵乱。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">徒：</span>徒刑，处罚劳役。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">申明亭：</span>明初部分州县乡里的设施，用于公开申明法令、书示有过失者。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">文具：</span>虚设的形式。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">风纪之官、刑名：</span>负责监察风纪的官员；定罪、刑罚的事务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下风俗最坏的地方，只要清议还在，也还能够维持一点秩序。清议一旦消失，兵乱就会跟着到来。</p><p>洪武十五年八月乙酉日，礼部提出，凡犯十恶、盗奸欺诈、冒名犯义、伤害风俗，或犯赃罪以至于应判徒刑的，把姓名写在申明亭以示警戒。有人私自毁坏亭舍、涂掉姓名的，由监察御史和按察司官员按时察看，依律治罪。皇帝准许。洪武十八年四月辛丑日，又命刑部记录京内外各衙门官员罪状确凿者，写到申明亭上。这还保留着前代乡里评议的用意。后来的人把它们当成表面形式。负责风纪的官只顾定刑断罪，好像推动教化、使民风有所更新的事与自己全不相干，难怪世道如江河下流，一天天衰败了！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《日知录集释》卷十三「清议」条。取顾炎武正文，保留卷内标为「原注」的文字；后出集释各家按语不在本册正文范围。与识典古籍《四库全书》本对读。底本「遗意末亡」，四库录「遗意未亡」，据上下文取「未」；底本「奸咨诈伪」，四库录「奸盗诈伪」，据明初禁令所列罪名取「盗」。顾氏将乡评视为刑罚的辅助；陈寿、阮简的例子也显示具体的名誉惩罚可以相当严苛。</p><p>分节小标题为编者所拟；各篇原题另行保留。词句注释与今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%97%A5%E7%9F%A5%E9%8C%84%E9%9B%86%E9%87%8B/13#%E6%B8%85%E8%AD%B0">《日知录集释》卷十三·清议（维基文库）</a>：底本。读本取顾炎武正文，保留标为「原注」的文字。</li><li><a href="https://www.shidianguji.com/book/SK1826/chapter/1m1dulu0w0cne">《日知录》·清议（识典古籍）</a>：《四库全书》本对读录文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

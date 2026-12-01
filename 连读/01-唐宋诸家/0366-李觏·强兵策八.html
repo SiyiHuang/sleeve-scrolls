@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>强兵策第八 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAWoAA8AAAAACpgAAAVUAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYU2GyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGG40JUZRMTpPkZ4JNp2+BRSiREK71XGgZM8KxwguKkoiNP4w3LxIPX2O093dPPYlovKiaRTFJN1SxkqiQOpEGpUG9/b+19k+0YvYxO1PENM7t/pWTmX0zs0goUEk8UiZ0EqXwQCbccstSPOLvvy7rnuC3Eg+EWxaQAvK28hHCbd/Un9Tiak3t7ZyKyryMxPE/ES7KRri47IX2N6CQyiARPOvGqJJChaArK8tCy+o+0G1dWIw1q1DPvHwhgRqPmcKqV9dPbmDp+lW2Ye2RpBasPWbchiVduOKZYBd+zjSHNVGQVOg1YcbXVciHNWjR7U2UDpG3YOsRFbpky5Nrq7HztGuSkKLDa3W/IPpNZsX3wxDuoyJBRKB3X2hxzbjaPjpWxsz+HzQh+lZ6UC3VHZcMVM9Sg4wao6gqGj1SVLujc27kZYzBw3TNLpSMeoYpRbLAqwR4K9npfMkGH5IYEmxs/Pztx6vuvOIXfIdrzNDi7mP4n0RUqoTJdffDpW7MvaqWTtYdMHGca/o3SDXV+BqH/3Wa2tBV8wMkbAeZ1CbT+P4mdUJs8s5G/T8am0KK5qELFq7+8f3ftZ7JwQoJKUf2HjPsWX78hLjviEkvoj5WZPqyGSEFK9seTx9E+lqFP0MiAXnWipyF6cs5tGP3m79gt+cOdLPo99ZuuritmUMZvpJjNrHvw/hBaYbcfSWb0ndxr79lghbiNTAxjBfJnE3rd+41ZOzOWXd2R3p2Qf7vF4eyD5QfzZ+wQAX/Ce2Doy2CWUinVM/s4OI57MsnUZPkOEO3JlMz7LsruXNHalhu/E/OpDDRwZLFZVdAdgtlIoRukibz467hhRdy8ooyM6Znzy1dWlOVV19cXTK3QbV567K1qzZtLt1evruSg1GX/3SHHrTr7T878XMsug/hjAFoNeQeqNyYtZt7Ar4M2Aghzc37KJF5O7bt2m8Q5UE8NgaO4TBi1i8ynt92fv2pbdy1+hMXSowl6Wfy6jQwzCR8IXhqvjwrvTQd5A3c0ayjJTka2/oYUT4ZPl0mCH+uyhvmt4zPW3yxVrWtYd5Vu5kTrQmBOt1GBbbIaXEVUApAWb1qbwvJkizJkizJ0kKlcsDJOf/Gh0rSt/QA7MAfxZlcrIFUH4HAXGO0jZ3vw0bf1VfJXjlCxZdAICD1pb/oFxXk1wAJGR1CQtLC+qFCRMfmlUJz+XcCcNUU0fufM5mzm1f+czn0B3+aThXFUxZKbv7JB0CW5OxT8eXhLTl+MWko/xIIKFC60S8KhyCh1lshUZEATsG5Mwy7cSZN7udmbG6F6Kx0481Zpd+/szF9RvIsTZbzdz/0y8nIKljWKCfeFW0yCQ0EzXFomqcmLe05LKUw2ntIMQgdafNSrrUR8oSgawZJaGtT0AGGu0JsvjZGukMkxSVwKCclI6OgziFoBkpPusxSCmayKpSBHUwLEYdayAsqhYoilUBDSUae2QRaQOu44XBZansEa/4DBYv2zBTLViRfTqvLQBdViAn5OBORkOZ0PnPoxMmd8+jjSp9/UgosTTgMkMV45ZAdm1DTZFeDT3MEkUPM0U/YdA0ddkxAW9dQg6WD7x26ceDcrRtRv+nKlU1nuUO7+encbUXbzhGTHUTx3O/CHuYZ+AgdO6Rh+TniDpAaKjVd7HWAlcYC0VydXJvrcKq7W09oaBuRRUwLq3wdBpdFZlyEzJcjMeCfDulBJ64mJaqGMGouASRs1xitd9iEp/zAsWQ9eiX4ZNTnhZOHzjQndqHU5mO1dK0uj+YUv1xbqps5W3rwaydCAo/lvUUDo0Xg34N0MHk7riv/RviAMQ4AAAA=) format("woff2");unicode-range:U+4887;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">强兵策第八</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">待事成而行赏</span></p>
+  <p class="book-intro">本篇承接第七篇的一胜勿遽赏，讨论爵禄如何使人尽力，以及过早或过重的赏赐如何消耗国用、削弱激励。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>爵禄为什么能使人尽力</span></a></li><li><a href="#section-002"><span>赏得太早，超出实功</span></a></li><li><a href="#section-003"><span>赏至于极的后果</span></a></li><li><a href="#section-004"><span>以实功和实德定爵赏</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">爵禄为什么能使人尽力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：一败勿罚，过可畧也；一胜勿赏，何以使人？曰：胜而勿赏，是所以使人之术也。愚尝深迹有国者之行事，未始不以赏使人也，而或失使之之道焉。夫爵者，所以贵也，禄者，所以富也。富贵者，是人之所欲也。仁非伯夷叔齐，廉非于陵仲子，孰能不动其心哉？故智者竭虑，勇者尽力，辨者以说，文者以檄，不敢家其家，不敢身其身，不远于蛮貊之外，不威于矢石之间。日不为暑，风不为寒，渴不暇饮，饥不暇食，孳孳焉从于王事者，赏使之然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">伯夷叔齐：</span>商周之际以节操闻名的兄弟。于陵仲子即陈仲子，以清廉见称。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">檄：</span>征召、声讨等用途的公文。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">家其家：</span>把自己家中的事当作首务。下文「身其身」指一心爱惜自身。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：败一次不罚，姑可原谅过错；可是胜了也不赏，凭什么让人效力？答：胜而暂不行赏，正是让人效力的办法。我曾深究君主的做法。君主无不靠奖赏让人效力，却有人不懂得怎样行赏。爵位给人尊贵，俸禄给人财富，富贵是人们所求的。仁行不像伯夷、叔齐，廉节不像于陵仲子，谁能完全不动心呢？所以有智谋的竭尽思虑，勇敢的竭尽力量，善辩的献说辞，善文的作檄文。不敢顾家，不敢爱身，不以远出边地为远，不以箭矢飞石为可怕。不以太阳为暑，不以风吹为寒，渴了顾不得饮，饥了顾不得食，勤勉奔走于王事，奖赏促使他们这样。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">赏得太早，超出实功</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽有至性自天，至诚发中，不待劝沮而决所去就者，兹盖非常之士，岂可以众人望之哉？乃知赏之于使人至矣，其为失者，赏之太速而浮于功也。徒知赏之可以使人，而不知赏极则弗能使之矣。举亿万之众，赢千里之粮，足未履于山川，手未烦于枹鼓，虏获未盈车，斩首未数级，而幕府已献捷矣，朝廷已议功矣，爵等有数，而敌人无数，赐物有尽，而贼众无尽。故天讨未行，而策命极矣；尺地未收，而府库殚矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">劝沮：</span>鼓励与阻止。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">枹鼓：</span>鼓槌和军鼓。枹在此读 fú。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">策命：</span>以文书颁告任命、册封。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>虽然也有天性笃厚、纯诚发自内心，毋须奖励或阻止便自己决定进退的人，那是不同寻常的人才，怎么可用来要求一般人？由此可知，奖赏用来驱动人已经很有效了。出弊端就在于奖赏行得太快，超过实功。只知道奖赏使人用力，不知道赏到尽头便使不动人。召集大批军队，带着长途所需的粮，脚还未踏进战地山川，手还未动用鼓槌，缴获还没装满车，斩获不过数级，将帅幕府便上报捷报，朝廷已经评议功劳了。爵级有限，敌人却数不清；所赐财物有限，敌众却无尽。因此真正的征讨尚未开始，授爵的策命已经到了极限；一尺地还没收回来，府库却空了。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">赏至于极的后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>身既已贵，家既已富，子女玉帛，所欲者陈于前矣，兄弟亲戚，所爱者受其赐矣。体习宴安，志在骄佚，胜则无以加，败则失其旧。画蛇之足，世所戒也。是赏典虽在，安能复使之哉？其间亦有矜功跋扈，以求姑息，国家之弊，多或由之。唐季五代，可覆而视也。此无他，赏之太速而浮于功之咎也。故曰胜而勿赏，是所以使人之术也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">宴安：</span>安逸享乐的生活。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">画蛇之足：</span>画蛇添足，典出《战国策·齐策二》。此处说再求有功反会冒失去已有利益的风险。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">唐季：</span>唐朝末年。季意为一代的末期。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>本人既显贵，家里也富足，所想要的子女、玉帛摆在眼前，疼爱的兄弟亲属也得了赏赐。他已经习惯安逸，心志转向骄纵享乐。再赢也无物可加，一旦败了却要失去原来已有的一切，这与画蛇添足受人警戒一样。奖赏的规章虽然还在，怎么再靠它催人效力？其间还有人倚仗功劳而骄横，要国家姑息他们。国家的弊病往往由此而起，唐末五代的往事可以翻检。这无非是行赏太快、奖幅超过实功的过失。所以说，取胜便暂不行赏，才是继续使人尽力的办法。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">以实功和实德定爵赏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古者师还，饮至、策勋，事成而赏，谁云晚耶？抑又闻之，《书》曰：德懋懋官，功懋懋赏。无德而官，则官不足以劝有德；无功而赏，则赏不足以劝有功。如使傝䢇受位，私昵受赐，则何以待功德之臣哉？位虽高，与傝䢇同；赐虽厚，与私昵同，是德不足贵，而功不足重，其谁勉之哉？今者明明在上，诚日慎于赏爵，则师可使武，臣可使力，而四方无虞矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">饮至：</span>军队凯旋后告庙宴饮的礼。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">德懋懋官：</span>见《尚书·仲虺之诰》，讲按德行授官以示奖勉。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">傝䢇：</span>读 tà rǒng，平庸无能。四库电子录文后字转写不全，按四部丛刊本「䢇」字补。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代军队凯旋，举行告庙宴饮之礼，记载功勋。等事情办完再赏，谁说晚了？还听《尚书》说，要奖勉德行就授以官职，要奖勉功劳就给予奖赏。没有德行也授官，官职就不足以劝勉有德者。没有功劳也行赏，奖赏就不足以劝勉有功者。如果庸劣之人得到职位，亲昵的人得到赐物，还拿什么礼遇有功有德的大臣？官虽高，和庸劣者同列；赏虽厚，和受私宠者一样。这样德不值得尊贵，功不值得看重，谁还愿意勉力？如今明主在上，果真天天慎重对待赐赏、授爵，就可以让全军奋武、臣下尽力，四方也便安然无忧。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文取《旴江集》四库本卷十七，参校四部丛刊明刊录文和识典所列标点。按文意分节，字形以简体通行字为主。四库电子录文两处「傝⿰」未完整转写，据四部丛刊本两处校作「傝䢇」。「天讨」等保留宋人立场下的表述。今译和随文注为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/旴江集_%28四庫全書本%29/卷17">《旴江集》四库全书本卷十七</a>：底本，四库本录文</li><li><a href="https://wk.100ke.info/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十七">四部丛刊景明刊《直讲李先生文集》卷十七</a>：参校旧本录文</li><li><a href="https://www.shidianguji.com/book/NA13087/chapter/1m8pdxfuon6di">明刊《直讲李先生文集》卷十七</a>：识典古籍所收原版及标点录文</li><li><a href="https://www.shidianguji.com/zh/book/SBCK402/chapter/1klgluep7mrl0">《尚书正义·仲虺之诰》</a>：德懋懋官、功懋懋赏的出处</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="朱熹"/>
+<title>《资治通鉴纲目》序例 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">《资治通鉴纲目》序例</h1>
+  <p class="book-meta">南宋　朱熹<span class="book-subtitle">《御批资治通鉴纲目》卷首上</span></p>
+  <p class="book-intro">朱熹说明如何从司马光、胡安国的史书中取材，并以纪年、正统、大书、分注组织材料。阅读时可留意：同一个政权纪年写在何处、用多大的字，已经体现作者的判断。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从司马光、胡安国四书说起</span></a></li><li><a href="#section-002"><span>表岁著统，大书提要</span></a></li><li><a href="#section-003"><span>分注备言，合看异同</span></a></li><li><a href="#section-004"><span>纲举目张与格物致知</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从司马光、胡安国四书说起</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>先正温国司马文正公受诏编辑《资治通鉴》既成，又撮其精要之语，别为《目录》三十卷，并上之。晚病本书太详，《目录》太简，更著《举要历》八十卷以适厥中，而未成也。绍兴初，故侍读南阳胡文定公始复因公遗稿，修成《举要补遗》若干卷，则其文愈约而事愈备矣。然往者得于其家而伏读之，犹窃自病记识之弗强，不能有以领其要而及其详也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">先正：</span>对前代德高有望者的敬称。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">温国司马文正公：</span>司马光封温国公，谥文正。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">绍兴：</span>宋高宗年号，1131–1162 年。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">胡文定公：</span>胡安国，字康侯，谥文定；侍读为给皇帝讲读典籍的官职。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">伏读、记识：</span>前者是自谦的敬读；后者指记忆识认，识读 zhì。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>前辈温国公司马光奉诏编成《资治通鉴》，又摘录其中最精要的文字，另编《目录》三十卷，一同呈给朝廷。晚年，他觉得本书过于详细，《目录》又过于简略，便另著《举要历》八十卷，想在两者之间取得平衡，可惜未能完成。绍兴初年，曾任侍读的南阳胡安国据司马光遗稿修成《举要补遗》若干卷，文字更加简约，史事却更齐备。早先我从胡家得到此书，恭敬地读过，仍私下觉得自己的记性不够强，难以兼顾要旨和细节。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">表岁著统，大书提要</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故尝过不自料，辄与同志因两公四书，别为义例，增损櫽括，以就此编。盖表岁以首年〈逐年之上行，外书某甲子，遇甲字、子字，则朱书以别之。虽无事，依《举要》亦备岁年〉，而因年以著统〈凡正统之年，岁下大书；非正统者，两行分注〉。大书以提要〈凡大书有正例，有变例。正例，如始终、兴废、灾祥、沿革及号令、征伐、杀生、除拜之大者；变例，如不在此例而善可为法、恶可为戒者，皆特书之也〉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">两公四书：</span>司马光的《资治通鉴》《目录》《举要历》，以及胡安国据遗稿整理的《举要补遗》。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">义例：</span>统贯全书的意义取向与具体编写规则。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">櫽括：</span>櫽是矫直木料的器具。这里指裁整已有材料使合于体例。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">某甲子：</span>泛指该年所用的干支组合。单独的甲、子分别为十干、十二支之首；原注说遇任一字即用朱书。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">大书、分注：</span>大书所记为纲；分注补足纲下的材料，为目。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">除拜：</span>授予官职。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以我曾不自量力，和志同道合的人以两位前辈的四部书为基础，另外订立编写规则，增删裁整，编成此书。首先把纪年放在每年之首〈逐年在上行另写当年的干支。干支中遇「甲」或「子」字，就用红色标出。即便一年没有须记的大事，仍照《举要历》的办法把纪年列足〉，再借纪年表明正统所归〈凡属正统的政权，其纪年列在岁次下面，用大字写；不属正统的，分两行小字注写〉。用大字写出要点〈大字书写分通常的规则和特殊的规则。通常照例大书的，有政局的始终兴废、灾异祥瑞、制度沿革，以及重要的号令、征讨、生杀、任官诸事。特殊的情形，即使原本不在例内，凡善事可以效法、恶事可以引为警戒的，都专用大字记下〉。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">分注备言，合看异同</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>而分注以备言〈凡分注有追原其始者，有遂言其终者，有详陈其事者，有备载其言者，有因始终而见者，有因拜罢而见者，有因事类而见者，有因家世而见者，有温公所立之言、所取之论，有胡氏所收之说、所著之评。而两公所遗，与夫近世大儒先生折衷之语，今亦颇采以附于其间云〉。使夫岁年之久近，国统之离合，事辞之详略，议论之同异，通贯晓析，如指诸掌。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">因……而见：</span>借由另一件事将某人物、事迹或言论带出。见读 xiàn。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">拜罢：</span>授予职务与免去职务。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">折衷：</span>衡量不同意见，权衡后作出判断。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">指诸掌：</span>指之于掌，形容一目了然。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>又用分注把应说的话说全〈有些注回溯事情的开头，有些交代结局，有些详叙事情，有些完整录下言论。也有从同一事情的开始或结束带出相关史事的，从授官或罢官带出人物事迹的，从相近的事件或一人的世系带出有关材料的。还收录司马光所发的议论及所选取的别家观点，以及胡安国所收的学说及所作的评论。两位前辈未收的材料、近代大儒衡量诸说后所作的论断，我们也选了不少附入其中〉。要使年代的远近、政权的分裂与合一、史事和记述的详略、不同议论的异同，彼此贯通，条理分明，就像指示掌中之物一样清楚。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">纲举目张与格物致知</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>名曰《资治通鉴纲目》，凡若干卷，藏之巾笥，姑以私便检阅，自备遗忘而已。若两公述作之本意，则有非区区所敢及者。虽然，岁周于上而天道明矣，统正于下而人道定矣，大纲概举而监戒昭矣，众目毕张而几微著矣。是则凡为致知格物之学者，亦将慨然有感于斯，而两公之志，或庶乎其可以默识矣。因述其指意、条例如此，列于篇端，以俟后之君子云。乾道壬辰夏四月甲子，新安朱熹谨书。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">巾笥：</span>盛放巾帛、书卷的箱子。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">监戒：</span>鉴戒，可借鉴或引以为戒的事。底本作「监」。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">几微：</span>隐微的端倪，几读 jī。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">致知格物：</span>语本《大学》，朱熹以探究事物之理为扩充知识的途径。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">乾道壬辰：</span>宋孝宗乾道八年，1172 年。新安是朱熹祖籍婺源所在郡的旧称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>书名定为《资治通鉴纲目》，共若干卷，藏在箱中，姑且供自己查阅，以备忘记。说到两位前辈著书的本意，有些境界是我不敢企及的。话虽如此，岁序周而复始，列在上面，天道便清楚了；正统确立，列在下面，人道便有定准了；以大纲举出要事，借鉴和警戒便明白了；各条细目全部展开，深藏而细微的变化也显明了。这样，凡致力于格物致知之学的人，也会深有感触，或许就能默会两位前辈的志向。因此把编书的旨意和体例这样写在卷首，以俟后世的君子。乾道壬辰年夏四月甲子，新安朱熹谨书。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>全收《御批资治通鉴纲目》四库本卷首上题为「朱子序例」的一篇，保留四处双行原注，以〈〉标示。标点、分节、注释及今译为本册所加。以《晦庵先生朱文公文集》卷三十六《资治通鉴纲目序》对校；两本题名及少数字序有异，如此底本作「事辞」，朱文公文集录文作「辞事」，存底本。</p><p>同卷稍后另有〈资治通鉴纲目凡例序〉、〈凡例目录〉及分类详列的《凡例》，并非这篇「朱子序例」的续文。倪士毅在元至正二年序中叙述《凡例》的传抄和校正。四库馆臣把《凡例》视为朱熹手定、门人据以编纲，称分注之目由赵师渊编成；本篇的撰者则有朱熹自署为据。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/御批資治通鑑綱目_%28四庫全書本%29/卷首上">《御批资治通鉴纲目》卷首上</a>：录文底本；卷内可同时查到〈朱子序例〉与另列《凡例》</li><li><a href="https://ctext.org/wiki.pl?chapter=413699&amp;if=gb">《晦庵先生朱文公文集》卷三十六</a>：《资治通鉴纲目序》，可对校题名及正文</li><li><a href="https://zh.wikisource.org/wiki/御批資治通鑑綱目_%28四庫全書本%29">《御批资治通鉴纲目》四库提要</a>：卷前提要叙《凡例》及编纂的传统归属</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

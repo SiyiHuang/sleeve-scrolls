@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="荀悦"/>
+<title>申鉴·时事 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">申鉴·时事</h1>
+  <p class="book-meta">东汉　荀悦</p>
+  <p class="book-intro">《申鉴》卷二。开头说明敦厚民风的条件，继而分论十九项制度，涉及官员考升、俸禄、土地、五铢钱、史官和宫廷记注。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>本篇所议十九事</span></a></li><li><a href="#section-002"><span>盘庚迁都与因时改制</span></a></li><li><a href="#section-003"><span>民风由时势、环境和政治造成</span></a></li><li><a href="#section-004"><span>一　任前试事，任后考绩</span></a></li><li><a href="#section-005"><span>二　官职升降取决于能否称职</span></a></li><li><a href="#section-006"><span>三　设置掌武事和考军功的官职</span></a></li><li><a href="#section-007"><span>四　州牧权力须参照当时郡县形势</span></a></li><li><a href="#section-008"><span>五　议以原来的肉刑替代部分死刑</span></a></li><li><a href="#section-009"><span>六　德教和刑法都须循序渐进</span></a></li><li><a href="#section-010"><span>七　使处理私仇有成文规定</span></a></li><li><a href="#section-011"><span>八　俸禄须与职责和财政相称</span></a></li><li><a href="#section-012"><span>九　限制豪富独占田地</span></a></li><li><a href="#section-013"><span>十　恢复五铢钱，先通市后补铸</span></a></li><li><a href="#section-014"><span>十一　民事未定时，祭祀从简</span></a></li><li><a href="#section-015"><span>十二　按规程观察和上报天象</span></a></li><li><a href="#section-016"><span>十三　正朔听朝应遵旧仪</span></a></li><li><a href="#section-017"><span>十四　宫内也要考查品行</span></a></li><li><a href="#section-018"><span>十五　博士应兼容不同经学传承</span></a></li><li><a href="#section-019"><span>十六　读书贵广，讲明道理贵简</span></a></li><li><a href="#section-020"><span>十七　赦令是应变办法，不宜屡发</span></a></li><li><a href="#section-021"><span>十八　以古礼议论公主婚制</span></a></li><li><a href="#section-022"><span>十九　恢复宫内外的史官记注</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">本篇所议十九事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>最凡有二十一首，其初二首，尚知贵敦也。其二首有申重可举者，十有九事：一曰明考试；二曰公卿不拘为郡，二千石不拘为县；三曰置上武之官；四曰议州牧；五曰生刑而死者，但加肉刑；六曰德刑并用；七曰避仇有科；八曰议禄；九曰议专地；十曰议钱货；十一曰约祀举重；十二曰天人之应；十三曰月正听朝；十四曰崇内教；十五曰备博士；十六曰至德要道；十七曰禁数赦令；十八曰正尚主之制；十九曰复内外注记者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">最凡：</span>总计、总纲。黄省曾以为以下是全篇的提要。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">二千石：</span>汉代的俸秩，此处借指郡守一类官员。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">禁数赦令：</span>限制屡次颁布赦令。“数”音shuò，屡次。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>全篇二十一段，开头两段专论重视朴厚。以下值得进一步申明的有十九件事：一是明确考核，二是公卿可以改任郡官、二千石官可以改任县官，三是设置掌尚武的官，四是讨论州牧，五是有些原判非死刑、后来改为死罪的只施以肉刑，六是德教与刑法并用，七是为仇人回避立规，八是讨论俸禄，九是讨论独占田地，十是讨论钱币，十一是从简祭祀而选重礼举行，十二是讨论天与人的感应，十三是正朔听朝，十四是重视宫内教化，十五是备置经学博士，十六是探求至德要道，十七是限制屡发赦令，十八是改正娶公主的制度，十九是恢复宫内宫外的记注。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">盘庚迁都与因时改制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盘庚迁殷，革奢即约，化而裁之，与时消息；众寡盈虚，不常厥道，尚知贵敦，古今之法也。民寡则用易足，土广则物易生，事简则业易定。厌乱则思治，创难则思静。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">盘庚迁殷：</span>商王盘庚迁都于殷，见《尚书·盘庚》。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">消息：</span>消减和生长，这里指随时势决定取舍增减。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">创难：</span>遭受祸难而受到创痛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>盘庚迁都到殷，革除奢侈，归于俭约，施行教化还要依时裁度，随时势而有所减增。人口多少、物用盈亏不同，做法不可固定，但仍须看重朴实厚道，这是古今通用的办法。人民少，费用容易充足；土地广，物产容易生长；政事简，民生事业容易安定。受够了混乱便盼望治理，受尽了祸难便盼望安宁。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">民风由时势、环境和政治造成</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：“三皇民至敦也，其治至清也，天性乎？”曰：“皇民敦，秦民弊，时也；山民朴，市民玩，处也；桀、纣不易民而乱，汤、武不易民而治，政也。皇民寡，寡斯敦，皇治纯，纯斯清，奚惟性？不求无益之物，不蓄难得之货，节华丽之饰，退利进之路，则民俗清矣。简小忌，去淫祀，绝奇怪，则妖伪息矣。致精诚，求诸己，正大事，则神明应矣。放邪说，去淫智，抑百家，崇圣典，则道义定矣。去浮华，举功实，绝末伎，同本务，则事业修矣。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">市民玩：</span>市居者易流于轻忽浮华。“玩”指习见而轻慢。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">利进：</span>求财利、求仕进。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">淫祀：</span>超越正礼的祭祀。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">末伎：</span>古人相对于农桑等本业所称的末业技艺。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：“三皇之民最为敦厚，治理最为清明，是天性如此吗？”答：“三皇之民厚道，秦代之民困弊，是时代使然；山居者朴实，市居者浮华，是环境使然；桀、纣未换百姓就把天下搞乱，汤、武未换百姓就使天下治，是政治使然。三皇时百姓少，人少自然厚道，治理纯一，纯一自然清明，哪里只是天性？不追求无益之物，不蓄积难得的货品，节制华丽的装饰，堵住取巧求财和求官的道路，风俗就清正。减少琐碎的禁忌，去掉不合规的祭祀，禁绝离奇怪诞之事，妖妄欺诈就止息了。竭尽诚意，反求自身，把大事办正，神明就会响应。排除邪说，摒弃不正当的智巧，抑制诸子异说，尊崇圣人典章，道义就能确立。除掉浮华，推举有实绩的人，断绝末业小技，让众人归于本业，民生事业就能修明。”</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">一　任前试事，任后考绩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>谁毁谁誉，誉其有试者，万事之概量也。以兹举者，试其事，处斯职者考其绩，赏罚失实，以恶反之，人焉饰哉？语曰：“盗跖不能盗田尺寸。”寸不可盗，况尺乎？夫事验，必若土田之张于野也，则为私者寡矣。若乱之坠于澳也，则可信者解矣。故有事考功，有言考用，动则考行，静则考守。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">概量：</span>用量器度量，并以平木刮平，比喻以共同尺度检验。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">事验：</span>实际成效或可据以核定的证验。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">乱之坠于澳：</span>横渡的船落入岸边水湾。黄省曾以其失于常态、无法遮掩，说明虚饰终会败露。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>毁誉谁呢？赞誉经过检验的人，这就是度量万事的尺度。被举荐的人要看他实际办事，已经就职的人要考核他的表现。有奖惩背离实际的，就以惩罚返责其事，人还怎么掩饰？古语说：“连盗跖也偷不了一寸地。”寸土尚不可偷，何况一尺？事实的证据应像田地铺在原野一样明白，为私的人便少了。渡船偏离原处，滞在岸边，一眼便看得见，哪些人可信就容易分辨。因此所办的事要考察成效，提出的建议要考察用处，行动时看他所做，平时看他所守。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">二　官职升降取决于能否称职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公卿不为郡，二千石不为县，未是也。小能其职以极登于大，故下位竞；大挠其任以坠于下，故上位慎。其鼎覆刑焉，何惮于降？若夫千里之任，不能充于郡，而县邑之功废，惜矣哉！不以过职绌则勿降，所以优贤也；以过职绌则降，所以惩愆也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">二千石：</span>此处指郡守等享受二千石俸秩的官。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">鼎覆：</span>《周易·鼎》有鼎折足、覆公餗的比喻，指大臣不胜其任而坏国事。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">过职绌：</span>因不称职而遭黜退。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>规定公卿不可改任郡官、二千石官不可改任县官，并不妥当。在小职位能尽职就可以升到高位，在低位的人因而争着尽力；在高位坏了职责就降到低位，在高位的人因而谨慎。大臣坏了国事，施以刑罚都可以，又何必害怕降职？如果负责一郡却不能胜任，而原可以在县邑做出成效的才力也荒废了，实在可惜。不因失职而黜退的人不要降职，这是优待贤能；因失职而黜退的应当降职，这是惩罚过错。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">三　设置掌武事和考军功的官职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孝武皇帝以四夷未宾，寇贼奸宄，初置武功赏官，以宠战士。若今依此科而崇其制，置尚武之官，以《司马兵法》选位，秩比博士，讲司马之典，简蒐狩之事，掌军功爵赏，小统于五校，大统于太尉，既周时务，礼亦宜之。周之末叶，兵革繁矣，莫乱于秦，民不荒殄。今国家忘战日久，每寇难之作，民瘁几尽。“不教民战，是谓弃之。”信矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">《司马兵法》：</span>即与司马职掌相关的古代兵法，古书亦称《司马法》。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">蒐狩：</span>古代田猎，兼以习兵、检阅。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">五校：</span>东汉所置五营校尉。太尉为掌兵事的最高官之一。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉武帝因四方诸族未服、又有暴徒盗贼为害，初设按武功授奖的官爵，以优宠战士。如果当今依此科目扩大建制，设置负责尚武的官，用《司马兵法》选人授职，俸秩比照博士，让他讲习司马旧典，检阅田猎习练，主管军事功绩和爵赏；较近由五校统辖，最高归太尉统辖，既切合眼下事务，也合于礼。周朝末年战争繁多，秦代尤其乱，但百姓还没有大批流亡死绝。如今国家长期忘了战备，每逢战乱，百姓困病得几乎穷尽了。“不教百姓备战，就等于抛弃他们。”确是如此。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">四　州牧权力须参照当时郡县形势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或问曰：“州牧、刺史、监察御史，三制孰优？”曰：“时制而已。”曰：“天下不既定其牧乎？”曰：“古诸侯建国家，世位权柄存焉，于是置诸侯之贤者以牧，总其纪纲而已，不统其政，不御其民。今郡县无常，权轻不固，而州牧秉其权重，势异于古，非所以强干弱枝也，而无益治民之实，监察御史斯可也。若权时之宜，则异论也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">世位：</span>世代承袭的爵位、地位。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">强干弱枝：</span>使中央强而地方的权力受到节制。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">权时：</span>衡量时代条件、权宜酌定。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：“州牧、刺史、监察御史三种制度，哪一种更好？”答：“依时代定制度罢了。”又问：“天下不已经设好州牧了吗？”答：“古代诸侯建国，世代承袭的爵位和权柄原就在，所以在诸侯中选贤者做州牧，只总揽各国纲纪，不直接统领它们的政事和百姓。如今郡县长官不常驻任，权轻而不稳，州牧却掌重权，情势和古代不同。有了州牧，无法使中央强而地方受节制，也没有给治民带来实际好处，可以用监察御史。若另有一时的必要，那就另行商议。”</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">五　议以原来的肉刑替代部分死刑</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>肉刑古也。或曰：“复之乎？”曰：“古者人民盛焉，今也至寡，整众以威，抚寡以宽，道也。复刑非务必也，生刑而极死者，复之可也。自古肉刑之除也，斩右趾者死也，惟复肉刑，是谓生死而息民。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">生刑而极死：</span>原属可保性命的刑罚，改制后达到死刑。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">斩右趾者死：</span>汉文帝改刑时，原处斩右趾者改作弃市，见《汉书·刑法志》。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">生死：</span>“生”作使动，指使本将处死的人得以保全生命。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>肉刑在古已有之。有人问：“要恢复它吗？”答：“古时人口众多，如今人很少，以威严约束众多的百姓，用宽厚安抚少数百姓，这是治理的原则。并不非要恢复肉刑不可，但那些原可保全性命、改制后却判死的，可以恢复它。取消肉刑之后，本来判斩右趾的人一律处死；只在这类情形上恢复肉刑，就可以使本要判死的人保全性命，让百姓休养。”</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">六　德教和刑法都须循序渐进</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问德刑并用。“常典也。或先或后，时宜。刑教不行，势极也。教初必简，刑始必略，事渐也。教化之隆，莫不兴行，然后责备；刑法之定，莫不避罪，然后求密。未可以备，谓之虚教；未可以密，谓之峻刑。虚教伤化，峻刑害民，君子弗由也。设必违之教，不量民力之未能，是招民于恶也，故谓之伤化；设必犯之法，不度民情之不堪，是陷民于罪也，故谓之害民。莫不兴行，则一毫之善可得而劝也，然后教备；莫不避罪，则纤介之恶可得而禁也，然后刑密。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">责备：</span>要求完备、严格。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">虚教：</span>实行条件未到，先定无法落实的教条。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">纤介：</span>细微至极。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问德教、刑法并行的事。答：“并用是常制，哪个先、哪个后，则看当时条件。刑法和教化推行不了，是把事情推到了极端。教化开始必须简单，刑法开始也须简略，事情都当渐进。等教化兴盛，无人不按规矩行事，然后可以要求周密；等法令稳固，无人不知避罪，然后可以订得细密。条件还不足却要求周全的，是空教；条件还不足却把刑条订得细密的，是峻刑。空教损害教化，峻刑伤害百姓，君子不采用。订出人人必违的教条，不衡量百姓尚没有实力做到，等于诱他们行恶，所以说它损害教化；定出人人难免触犯的法律，不衡量人们实际上承受不了，等于陷人于罪，所以说它伤害民众。等人人都已奋发向善，点滴善行也可劝勉，然后教化才能周全；等人人都能避免犯罪，极细微的恶也可以责禁，然后刑法才能细密。”</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">七　使处理私仇有成文规定</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或问复仇。“古义也。”曰：“纵复仇可乎？”曰：“不可。”曰：“然则如之何？”曰：“有纵有禁，有生有杀，制之以义，断之以法，是谓义法并立。”曰：“何谓也？”“依古复仇之科，使父仇避诸异州千里，兄弟之仇避诸异郡五百里，从父从兄弟之仇避诸异县百里；弗避而报者无罪，避而报之，杀。犯王禁者罪也，复仇者义也，以义报罪。从王制，顺也；犯制，逆也，以逆顺生杀之。凡以公命行止者，不为弗避。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">科：</span>法令条目、规范。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">从父从兄弟：</span>指伯叔父一系的兄弟亲属，依下文明注与《周礼》为从父兄弟。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">以公命行止：</span>依国君或官府的命令行动、停止。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问复仇。答：“是古人看重的义。”问：“可以放任复仇吗？”答：“不可以。”问：“那么怎么办？”答：“该放的放，该禁的禁；该活的活，该杀的杀；以义定原则，以法裁决，这就是让义和法同时成立。”问：“具体怎么做？”答：“按古时复仇的规定，使杀害父亲的仇人避往他州千里之外，杀害兄弟的仇人避往他郡五百里之外，杀害堂兄弟的仇人避往他县百里之外。对方没有按令回避而报仇，复仇者无罪；对方已经回避仍报仇，复仇者处死。违反王令就是罪，报仇又有亲亲之义，是用义报罪。遵守王制为顺，违犯王制为逆，依其逆顺决定生杀。奉公命行动、停留的，不能算作没有回避。”</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">八　俸禄须与职责和财政相称</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或问禄。曰：“古之禄也备，汉之禄也轻。大禄必称位，一物不称，非制也。公禄贬则私利生，私利生则廉者匮而贪者丰也。夫丰贪生私，匮廉贬公，是乱也。先王重之。”曰：“禄可增乎？”曰：“民家财愆，增之宜矣。”或曰：“今禄如何？”曰：“时匮也，禄依食，食依民，参相澹。必也正贪禄，省闲冗，与时消息，昭惠恤下，损益以度可也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">称位：</span>待遇与职位相称。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">参相澹：</span>三者相互供养。“参”即三，澹音shàn，同“赡”。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">正贪禄：</span>据黄省曾注，惩治靠职位营私的贪官。“闲冗”指闲职冗员。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问俸禄。答：“古时俸禄供给完备，汉朝俸禄轻薄。禄给须与职位相称，一样不相称就不符合制度。正式俸禄过薄，私下牟利便出现；私利盛行，清廉者穷困，贪婪者富足。使贪者富有，便是助长私利；使廉者困穷，便是损伤公义，这就乱了。先王很重视这事。”问：“俸禄能提高吗？”答：“家财不足，便适宜增加。”又问：“如今怎么做？”答：“时下物用贫乏，俸禄靠粮食，粮食靠民众，三者递相供养。应当整治贪官，减少闲职冗员，随时势作增减，明示惠政，体恤下民，有分寸地增减就可以了。”</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">九　限制豪富独占田地</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>诸侯不专封，富人名田逾限，富过公侯，是自封也。大夫不专地，人卖买由己，是专地也。或曰：“复井田与？”曰：“否。专地非古也，井田非今也。”“然则如之何？”曰：“耕而勿有，以俟制度可也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">专封：</span>擅自封有土地与人民。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">名田：</span>以自家名义登记占有田地。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">井田：</span>相传古代按一定田块组织耕作的制度。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>诸侯不可擅自封国，富人登记的田地超过限额，财富多于公侯，等于自己给自己封国。大夫不可独占土地，如今人买卖土地随自己的意思，这是私自占有土地。有人问：“要恢复井田吗？”答：“不必。私自占有土地不合古制，而井田也不适合如今。”问：“那怎么办？”答：“可以耕种，但不能把田据为私产、任意买卖，等制度有明确规定便依制度施行。”</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">十　恢复五铢钱，先通市后补铸</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或问货。曰：“五铢之制宜矣。”曰：“今废，如之何？”曰：“海内既平，行之而已。”曰：“钱散矣，京畿虚矣，其势必积于远方。若果行之，则彼以无用之钱市吾有用之物，是匮近而丰远也。”曰：“事势有不得。官之所急者谷也，牛马之禁，不得出百里之外，若其他物，彼以其钱，取之左，用之于右，贸迁有无，周而通之，海内一家，何患焉？”曰：“钱寡矣。”曰：“钱寡民易矣，若钱既通而不周于用，然后官铸而补之。”或曰：“收民之藏钱者，输之官，牧远输之京师，然后行之。”曰：“事枉而难实者，欺慢必众，奸伪必作，争讼必繁，刑杀必深，吁嗟纷扰之声章乎天下矣，非所以抚遗民，成缉熙也。”曰：“然则收而积之与？”曰：“通市其可也。”或曰：“改铸四铢。”曰：“难矣。”或曰：“遂废之。”曰：“钱实便于事用，民乐行之，禁之难。今开难令以绝便事，禁民所乐，不茂矣。”曰：“起而行之，钱不可，如之何？”曰：“尚之废之，弗得已，何忧焉？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">五铢：</span>西汉武帝开铸的钱币，东汉恢复用五铢；献帝时董卓坏五铢另铸小钱。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">市：</span>作动词，买。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">贸迁有无：</span>买卖流转，互通有无。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">缉熙：</span>和睦光明，指政治安定清明。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问货币。答：“五铢钱的制度合适。”问：“如今已经废了，怎么办？”答：“天下既已平定，恢复流通就行。”问：“钱币四散，京城附近已经空了，只可能积在远处。真恢复，他们便能拿过去没用的钱买我们的有用之物，让近处匮乏，远处富足。”答：“事情受条件限制。官府最急需的是粮食，而农用牛马也有禁令，不得运出百里以外。至于其他物品，商家在这一处用钱购货，又到另一处去用，以此相互交换有无，使其到处流通。全国本是一家，又有什么可担心的？”问：“钱少了。”答：“钱少，百姓容易采用它；等五铢通行后确实不够用，再由官府铸钱补足。”有人说：“收百姓收藏的钱，交给地方官，再由远方送到京师，然后才能通行。”答：“做法曲折又很难核实，必使欺瞒者众多、奸诈滋生、争讼繁多、刑罚深重，天下都将响起悲叹和纷扰之声，不能借此安抚战乱之后的人民、恢复清明。”问：“那么收上来囤积吗？”答：“让市场流通就行。”有人提议改铸四铢，答：“难。”有人提议就此废掉，答：“五铢实际使用方便，百姓乐意接受，很难禁掉。颁布难实行的法令来废除方便的东西，禁绝百姓喜爱的选择，不可取。”问：“真恢复流通了，却发现钱不能使用，该怎么办？”答：“崇尚或者废止，由实际需要决定，又为什么担忧呢？”</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">十一　民事未定时，祭祀从简</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣王先成民而后致力于神，民事未定，郡祀有阙，不为尤矣。必也举其重而祀之，望祀五岳四渎，其神之祀，县有旧常，若今郡祀之，而其祀礼物，从鲜可也。礼重本，示民不偷，且昭典物，其备物以丰年，日月之灾降异，非旧也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">望祀：</span>对着山川所在方向遥祭。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">五岳四渎：</span>五大名山以及江、河、淮、济四大水系。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">从鲜：</span>依少量、简约的规格。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣明的君主先使百姓的生活安定，再花力气奉祀神明。民事还没有安顿，郡里的祭礼略有缺漏，也不能算大过失。真要祭祀，可以挑选重大的，遥祭五岳、四渎。这些神的祭祀，所在的县各有常规；非要现在由郡举行，供礼可以从简。礼重在根本，明示百姓不苟且，又把典礼的器物和祭品明示出来。把祭品完全备下应等丰年；因日月出现灾异就破格加祭，不是旧制。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">十二　按规程观察和上报天象</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天人之应，所由来渐矣。故履霜坚冰，非一时也，仲尼之祷，非一朝也。且日食行事，或稠或旷，一年二交，非其常也。《洪范传》云：“六沴作见。”若是王都未见之，无闻焉尔，官修其方，而先王之礼，保章视祲，安宅叙降，必书云物，为备故也。太史上事无隐焉，勿寝可也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">45　</span><span class="note-term">履霜坚冰：</span>《周易·坤》初六语，借霜到厚冰说明变化逐渐形成。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">六沴：</span>六类害气、灾异。“沴”音lì。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">保章视祲：</span>保章氏、视祲是《周礼》所载观测天象等的职官。“安宅叙降”指安定人所居之处，辨识异象降临的次序。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">勿寝：</span>不搁置、不隐没。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天象和人事的感应，总是慢慢形成的。从踩到霜到结成硬冰，不是同时发生；孔子所说的祷告，也不是一天才做的。日食发生有时密集、有时稀少，一年两次交会并非恒常。《洪范传》说：“六类乖戾之气产生而显现。”这类现象如果王都没有见到，就没有相应的闻报；主管官应整治自己的处理办法，依先王礼制，让保章、视祲察看天象，安定民居，辨认吉凶征象降临的次序，一定记录云气等异象，以备非常。太史如实上报，不加隐瞒，也不可把报告压下不办。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">十三　正朔听朝应遵旧仪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天子南面听天下，向明而治，盖取诸《离》，天之道也。月正听朝，国家之大事也，宜正其仪，以明旧典。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">《离》：</span>《周易》卦名，卦象有光明、南方等含义。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">月正：</span>岁首正朔或正朔朝会的时日；黄注联系东汉正月受朝贺与汉家旧仪。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天子面向南方听政，面朝光明治理天下，大概取法于《离》卦，这是天道的表现。正朔听朝是国家的大事，应端正其仪节，使旧有典章发扬出来。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">十四　宫内也要考查品行</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古有掌阴阳之礼之官，以教后宫，掌妇学之法，妇德妇言妇功，各率其属，而以时御序于王，先王礼也。宜崇其教，以先内政，览列图，诵列传，遵典行。内史执其彤管，记善书过，考行黜陟，以章好恶。男女正位乎内外，正家而天下定矣。故二仪立而大业成，君子之道，匪阙终日，造次必于是。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">51　</span><span class="note-term">御序：</span>按礼定宫中妇女侍奉君主的次序。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">彤管：</span>红漆笔管，古代女史记事用。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">考行黜陟：</span>考察品行而决定升黜。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">造次：</span>情势匆促的时候。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古时设掌管男女、内外相应礼制的官来教后宫，掌有关妇人德行、言语、劳作的教习法，各领所属众人，按照时日和次序侍奉君王，这是先王的礼制。应当重视这种教育来整饬宫内，观看成列的图像，诵读人物列传，依照典章行事。内史执红漆笔，记录善行和过错，考察品行据以升降，使朝廷好恶分明。男女各正其内外的位置，把家理正，天下就能安定。所以阴阳两端各自确立，大事便能成功。君子的规矩，整天不让它有缺失，仓促之际也必定守在这里。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">十五　博士应兼容不同经学传承</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>备博士，广太学，而祀孔子焉，礼也。仲尼作经，本一而已，古今文不同，而皆自谓真本经；古今先师，义一而已，异家别说不同，而皆自谓古今。仲尼邈而靡质，昔先师没而无间，将谁使折之者？秦之灭学也，书藏于屋壁，义绝于朝野。逮至汉兴，收摭散滞，固已无全学矣，文有磨灭，言有楚夏，出有先后；或学者先意，有所借定；后进相放，弥以滋蔓。故一源十流，天水违行，而讼者纷如也。执不俱是，比而论之，必有可参者焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">55　</span><span class="note-term">博士：</span>汉代通经教授弟子、解答疑义的学官。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">古今文：</span>汉代经书因文字、传授来源而分成的不同传本，如古文字所写和当时文字所录。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">邈而靡质：</span>时代久远，已无从向孔子质证。“间”在下句与询问有关。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">后进相放：</span>后来学习者互相仿效。放通“仿”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>配齐博士、扩充太学，再在那里祭祀孔子，合乎礼。孔子传下的经本本来相同，但古文和今文不一样，都说本门所传是真本；先师的义理原本相通，各家的解释却不同，又都自称能承接古今的学说。孔子去世久远，不能向他质证，旧日先师已经过世，也无法向他们追问，该叫谁来裁断？秦摧毁学术，书被藏进房屋的墙壁，旧义在朝廷民间几无传承。到了汉兴，才把散失和积滞的文献收集起来，学问本来已经不全，字迹有磨灭，语言有楚语和华夏语之别，发现又有先后。有的学者先有成见，借片段断定经义，后学相互仿效，越发蔓延。因此同一源头流成多支，像天与水各自运转，争辩纷纷。各家说法不见得都对，但将它们比较讨论，必有可以相互印证的地方。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">十六　读书贵广，讲明道理贵简</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：“至德要道约尔，典籍甚富，如而博之以求约也？”“语有之曰：‘有鸟将来，张罗待之。’得鸟者一目也，今为一目之罗，无时得鸟矣。道虽要也，非博无以通矣。博其方，约其说。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">59　</span><span class="note-term">罗：</span>捕鸟的网，喻众多典籍。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">目：</span>网眼，喻广博材料里实际得其要的一处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：“最高的德行和最根本的道理本来简要，典籍却这样丰富，怎样广读而求得简要的道理呢？”答：“有句话说，鸟要来了，先张开网等它。真正捕住鸟的虽只是一个网目，可要是只造一个网目的网，什么时候也捉不到鸟。道虽简要，见闻不广便无法贯通。应扩大求道的途径，而把得到的道理说得简明。”</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">十七　赦令是应变办法，不宜屡发</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>赦令，权也。或曰：“有制乎？”曰：“权无制，制其义，不制其事。《巽》以行权，义制也。权者反经，无事也。”问其象。曰：“《无妄》之灾，《大过》凶，其象矣。不得已而行之，禁其屡也。”曰：“绝之乎？”曰：“权曰宜，弗之绝也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">61　</span><span class="note-term">权：</span>为应付特殊情形而变通。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">《巽》以行权：</span>《易·系辞》语，指依义理采取权宜的办法。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">反经：</span>因应特殊情况而偏离常规。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">《无妄》之灾：</span>《无妄》《大过》皆《周易》卦名，用卦中意象说明意外灾难及变通的危险。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>颁赦令是权宜之举。有人问：“有固定制度吗？”答：“权宜没有固定办法；可以制订义理原则，不能把每次事情事先规定。《易》说《巽》用来行权，这是按义理制约权变。权是变通常规，平时无特别事故便无须用。”问：“在《易》中有什么卦象？”答：“《无妄》所言的灾和《大过》所言的凶，就是相应的意象。不得已才办，禁止一再颁赦。”问：“彻底废掉吗？”答：“因时制宜才叫行权，不能彻底断绝。”</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">十八　以古礼议论公主婚制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>尚主之制非古也。釐降二女，陶唐之典；《归妹》元吉，帝乙之训；王姬归齐，宗周之礼。以阴乘阳，违天；以妇凌夫，违人。违天不祥，违人不义。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">65　</span><span class="note-term">尚主：</span>男子娶公主。汉代仪制以公主身份特别尊贵而称“尚”。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">釐降二女：</span>尧使两位女儿嫁舜。釐音lí，可释治理、整饬；降指出嫁。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">王姬归齐：</span>周天子之女嫁入齐国。“归”指出嫁。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>让男子以特殊仪制娶公主并不是古制。尧把两个女儿嫁给舜，是陶唐氏的旧典；帝乙嫁妹而大吉，是《易》记述的训示；周王之女嫁入齐国，是周的礼。作者认为，阴压倒阳，违背天道；妻压过夫，违背他所认定的人伦。违背天道便不吉祥，违背人伦便不合义。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">十九　恢复宫内外的史官记注</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古者天子诸侯，有事必告于庙。朝有二史，左史记言，右史记动；动为《春秋》，言为《尚书》；君举必记，臧否成败，无不存焉。下及士庶，等各有异，咸在载籍，或欲显而不得，或欲隐而名章，得失一朝，而荣辱千载，善人劝焉，淫人惧焉。故先王重之，以嗣赏罚，以辅法教。宜于今者，官以其日，各书其尽，则集之于尚书，若史官，使掌典其事，不书诡常，为善恶则书，言行足以为法式则书，立功事则书，兵戎动众则书，四夷朝献则书，皇后、贵人、太子拜立则书，公主、大臣拜免则书，福淫祸乱则书，祥瑞灾异则书。先帝故事，有起居注，日用动静之节必书焉。宜复其式，内史掌之，以纪内事。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">68　</span><span class="note-term">左史记言，右史记动：</span>古代史官分记言行的说法。《礼记·玉藻》恰把左右的分工交换。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">臧否：</span>好坏。臧音zāng，否音pǐ。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">各书其尽：</span>各官按日尽量备记。今本前后有难明处，史传平行文明确说岁终交尚书。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">起居注：</span>记录君主的日常起居与言行的文书。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古时天子、诸侯遇事一定在宗庙禀告。朝廷有两位史官，左史记言，右史记行动；记事汇为《春秋》，记言汇为《尚书》；君主所行必录，善恶成败无不留下。下至士与庶人，等级虽不尽同，有关事迹也见于典籍。有人想留名却不能，有人想隐藏而名声反被显露。得失在一朝，荣辱却流传千年，善人受到劝勉，作恶的人便有所畏惧。因此先王重视史录，让它接续奖惩，辅助法令教化。适用当世的做法，是各官按日把该记之事写下，再把记录汇交尚书。史官主管典章、记事，不把条目任意和寻常事混杂，涉及善恶的事要录，言行足以示范的要录，立功办大事的要录，动员众人的兵事要录，四夷来朝贡献要录，皇后、贵人、太子的授号册立要录，公主和大臣的任免授命要录，是否对邪恶降福、对乱行施惩等要录，祥瑞和灾异也要录。先帝的旧制设有起居注，日常行动、燕居的举止都必记录。应恢复这旧制，让内史主管，以记录宫内之事。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《申鉴》卷二所录正文为底，剔除尖括号内的明黄省曾后注而保留篇首总目及下列二十一段。对校识典古籍的文渊阁四库全书本和《后汉书·荀悦传》所引“尚主”“史官”两段。“目兹”据四库改“以兹”，“以义顺”据四库作“以逆顺”，“各重其尽”据四库作“各书其尽”。“各书其尽”等处两本语句疑有脱误，采用史传平行段落帮助释读，正文保留书本传语。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E7%94%B3%E9%91%92/2">《申鉴》卷二·时事第二</a>：底本，明确区分正文与黄省曾注。</li><li><a href="https://www.shidianguji.com/zh/book/SK1275/chapter/1ly09zrpze3gp">四库全书本《申鉴》卷二·时事第二</a>：与维基文库的四库本复核，校改疑误。</li><li><a href="https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B762">《后汉书》卷六十二·荀悦传</a>：“尚主之制”“史官记注”的平行史传文字。</li><li><a href="https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7023">《汉书》卷二十三·刑法志</a>：核第五事所说西汉改肉刑。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

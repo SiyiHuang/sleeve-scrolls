@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>策别训兵旅 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAXIAA8AAAAACvAAAAV0AAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYVVGyAcSAZgDggAbAE2AiQDCAQGBYhGByAXJBgIG+gJUVRsegQ/C+xml0M4kjF1VmK8cuThYW1KJQuRNv7ylmolHv7bj3bfzKxJcknrcZMqZJI3DmlDxKNmb6alUTndG9T99639BhFJvMHsizlmibM5+bb39vaQbCHTGq1TCghu23mOB6slPChoCf2HdVVG6YydBX2C9BJeV5mtvfvuNZ19S6G8D5iyFPqgIQ1YcHZTZifpV2r1WrzzReia9g787eiA9VRwE/ViwYuVzU+99kMC9S7TDKtbXa1bOOl33oXM4dSBzJX7BpzYYMED+cFfFn3IGAVJMWDLnp8KkV/WrN2yb1G9F3nZQHVd0WH4SuuKdvSEpRHjrNcfOfoRrPtMw+ePIZyEkkRExz4T7IGmnQcMrahTd2jXpJ80IeCVQuEVvrm6gPDLREAuggrhUmK8TrE3o7Jp6L0qEE/yVm/UBf2EVJVuC+4b4YkuKpSli4QXZiKFjBq6jp2769Zrfsn3uGZsL16BbNLTiK5ZzWPvgHi6284V+vRpiEvmPFfy/4PUcuOrHOaVms7aA7omgzgX4mY3b1rBzTmr519wNulnYwuo1VO7W/eBP7+3QzfmWSoMUi3pkf4eJyJITiQkj6O5IfRY+W77yJbdSvu3vTLchRPo+W3jTnV93P2Cu96gA60O1lrb3o36GtAfI7BpdWiKKTgh+89OwAEvYADMeYxzIAXaPsa2EAFjHnH/3pNHH+y7zv5faW2fhOZRaO+TvXb6zvGrJrM1p1dfX3GXvcHZtM6oRmPbT1xf4oLEMyp8fh++SyAdnPYYSV8VjJCAPKVIQK6NnWtRrjFANfHXvqfXwdZr+jzc6xq7t8fZvvsZnMNv9jNNrhRvafPgoGvI2SYv2l5hVUdELXstGJv97BNsS3n2JUzzvjwPt1m/W4Jk9NsTpTntVPi5BnyiozCqHEtwFVrWT9g2eMUYOADBF9BiPeQx+EAn4YYJfMhQNmnypFkjvMPqzltcO7hm+LK+C4bdmn1nzr4FB+dvWbpp+/7DK0G9Cp6zeSvnbp/rqYqj806rfkgGkkKmNguui14UqmsRYXR8I0vlONs/u1peZMXajIuOLIzudpRpYcIDnKCVVqBRnw0D59FF4wpU/4C2fVXlPJMRGZERGZGRtSJ9Cefn/C0WqSHdTI/ADv1TnBOI6iA11Uj4G3nFxr6oQq6M/yrbc51yPRAISIPpPYaMCvJVgIKMMaBg1ZAoDgxppHHYEGJLNY5gyK2/PoIAzWAKgASZIEJIr/5itQ3tiVF7d2vj/nlu6T/L+Qd8f3k3TJ+Psyv/5jqQJRCU66efyD8MOVR3EBIUwMfOQ3FwCDIaXDMkSgPOgiIVxtyqpNXJyhysLKqqcd63qjXkT7WkezF5l1aLuckLQwJ8/EJOLQqoL0F5GkZB0AGTINgSvCn52uoho97yUDE9Xoc8bnQR8oKgGyqO6epyoBpZ3zVicHXJuHuEc1iYPjPy2OA7Q5KJEVSAXmzpJw+t94thk3tkHQRP15E31BOFVYqQigifILu5LGMN3jJZTJ0KxmIJ4xmd8AoqjmB9l6ULanSQkOQWCU3wRsFsc9aNuhZ0wVZmjbC61ROczL0V4NfprUOGrFFH4MMKl+Bp+maZuLfk3UD1wS2oUIyWODn7Qd2tmgt3blV33rVreeeNdeU+6CI8CxVdOFdSB7DIIFDR7SY/QU11FMdoJNYm6e3SkrG9CHYsZpWOpdfYZQXsWfLBE9reSqRj0rDTdlBl0VswnojcPyVJJkYSaYte3hEm62xjVjsNEDosyIQ9aGBe+oC+7t2N3jEunnW5oYAYLFLctTwXIDunb8BiE+zh2NjlWWqjwStAZ8uQRMzqw7zJ0W7g36nu9hT/JMxbCILYAwAAAA==) format("woff2");unicode-range:U+4367,U+2B1ED;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">策别训兵旅</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">策别十五《蓄材用》、十六《练军实》、十七《倡勇敢》</span></p>
+  <p class="book-intro">《策别》的第四组有三篇。苏轼分别讨论将才怎样招致并验证、长期养兵怎样导致老弱不得退、危急之际为何有人愿意首先担当。他把军队的强弱追溯到平日的人才发现、招募退出、带头者与群体士气的关系。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>十五 · 蓄材用：兵弱不一定在装备</span></a></li><li><a href="#section-002"><span>十五 · 有无将才，对方也在判断</span></a></li><li><a href="#section-003"><span>十五 · 先用名目广求，再按实绩挑选</span></a></li><li><a href="#section-004"><span>十五 · 战起才临时招募会怎样</span></a></li><li><a href="#section-005"><span>十五 · 看是否有治兵的实能</span></a></li><li><a href="#section-006"><span>十六 · 练军实：壮者为兵的古制</span></a></li><li><a href="#section-007"><span>十六 · 战事伤亡为什么不同</span></a></li><li><a href="#section-008"><span>十六 · 职业兵的退路与责任</span></a></li><li><a href="#section-009"><span>十六 · 养而不能用、用而不能战</span></a></li><li><a href="#section-010"><span>十六 · 灾年入伍者已很多</span></a></li><li><a href="#section-011"><span>十六 · 给受募者明定退役期限</span></a></li><li><a href="#section-012"><span>十六 · 分批替代，老兵教新兵</span></a></li><li><a href="#section-013"><span>十七 · 倡勇敢：怎样使人愿当先</span></a></li><li><a href="#section-014"><span>十七 · 个人胆量与一军之气不同</span></a></li><li><a href="#section-015"><span>十七 · 带头者能改变一群人的举动</span></a></li><li><a href="#section-016"><span>十七 · 只有临事出赏，难找到肯担当者</span></a></li><li><a href="#section-017"><span>十七 · 格外信重与私心不同</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">十五 · 蓄材用：兵弱不一定在装备</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>训兵旅者，其别有三。一曰蓄材用。夫今之所患兵弱而不振者，岂士卒寡少而不足使欤？器械钝弊而不足用欤？抑为城郭不足守欤？廪食不足给欤？此数者，皆非也。然所以弱而不振，则是无材用也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">蓄材用：</span>储备可担当军务的能人。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">廪食：</span>军粮和口粮供给。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>整训兵旅，有三个分目。第一是储备人才。今日所担忧的军队弱、振作不起来，难道是士卒少，派不过来？武器钝坏，不能用？还是城防不足，守不住？粮食不足，供不起？这些都不是。真正不能振作，是没有可任用的人才。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">十五 · 有无将才，对方也在判断</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫国之有材，譬如山泽之有猛兽，江河之有蛟龙，伏乎其中而威见乎其外，悚然有所不可狎者。至于鳅蚖之所蟠，牂豚之所牧，虽千仞之山，百寻之溪，而人易之。何则？其见于外者不可欺也。天下之大，不可谓无人。朝廷之尊，百官之富，不可谓无才。然以区区之二虏，举数州之众，以临中国，抗天子之威，犯天下之怒，而其气未尝少衰，其词未尝少挫，则是其心无所畏也。主忧则臣辱，主辱则臣死。今朝廷之上，不能无忧，而大臣恬然未尝有拒绝之议，非不欲绝也，而未有以待之。则是朝廷无所恃也。缘边之民，西顾而战栗。牧马之士，不敢弯弓而北向。吏士未战而先期于败，则是民轻其上也。外之蛮夷无所畏，内之朝廷无所恃，而民之自轻其上，此犹足以为有人乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">蛟龙、鳅蚖、牂豚：</span>蛟龙为传说中的水中强物；鳅蚖为小类水族或虫类；牂是母羊，豚是小猪。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">二虏：</span>此处指辽和西夏；译文使用国名。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">仞、寻：</span>古代长度单位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>一国有人才，犹如山泽藏猛兽、江河有蛟龙。伏在里面，威势现于外面，使人心中悚然，不敢轻视。只有泥鳅、蚖虫盘伏、羊猪放牧的地方，即使山高千仞、溪深百寻，人也轻视，因为只看外面即可判断其状况。天下如此广大，不能说没有人；朝廷地位尊崇，百官那么多，不能说没有人才。可是小小的辽与西夏，发动数州的人马来逼中原，抗天子之威，冒天下之怒，气焰一点没有减弱，言辞丝毫没有挫败，可见心里无所畏惧。君主有忧是臣子的羞辱，君主受辱臣子应以死报答。如今朝廷免不了忧虑，大臣却安然无人提议决绝。并非不想决绝，而是没有什么准备来应付，可见朝廷无所依恃。沿边百姓向西望便战栗，牧马的人不敢向北弯弓，官吏士兵还没开战就觉得必败，可见百姓也轻视上面。对外敌国无所畏，对内朝廷无所仗恃，百姓也看轻君上，这还能叫有人才吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">十五 · 先用名目广求，再按实绩挑选</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下未尝无才，患所以求才之道不至。古之圣人，以无益之名，而致天下之实，以可见之实，而较天下之虚名。二者相为用而不可废。是故其始也，天下莫不纷然奔走从事于其间，而要之以其终，不肖者无以欺其上。此无他，先名而后实也。不先其名，而唯实之求，则来者寡。来者寡，则不可以有所择。以一旦之急，而用不择之人，则是不先名之过也。天子之所向，天下之所奔也。今夫孙、吴之书，其读之者，未必能战也。多言之士，喜论兵者，未必能用也。进之以武举，而试之以骑射，天下之奇才，未必至也。然将以求天下之实，则非此三者不可以致。以为未必然而弃之，则是其必然者，终不可得而见也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">先名而后实：</span>先开名目使人来，再验有无相关实能。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">武举、骑射：</span>选拔武官的考试，其中有骑马射箭的项目。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">孙、吴：</span>孙武、吴起及各自名下兵书。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下从来不缺才能，所担心的是征求人才的办法没有做到家。古代圣人用本无实际效用的名目招来真正人才，再用可见的实际表现检验那些虚名。这两项相互为用，都不能少。所以起初天下人纷纷奔走来应；到最后检验，不贤者便无从欺骗上面。无非是先用名，再验实。不用名目就一味寻找确有实能的人，来的人少，人数少便无法选择。遇上突发之急，只能用没有精选过的人，这是不先设名目的过失。天子倾向何处，天下人就向何处奔走。读孙武、吴起的兵书，读者未必能作战；多话又喜欢谈兵的人未必能任用；设武举，使人凭骑射考试进身，也未必能得到异才。然而求货真价实的人才，离开这三种渠道也招不来。如果因这些方式未必奏效而全丢掉，那确实有本领的人也永远无从看见。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">十五 · 战起才临时招募会怎样</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>往者西师之兴，其先也，惟不以虚名多致天下之才而择之，以待一旦之用。故其兵兴之际，四顾惶惑而不知所措。于是设武举，购方略，收勇悍之士，而开猖狂之言，不爱高爵重赏，以求强兵之术。当此之时，天下嚣然，莫不自以为知兵也。来者日多，而其言益以无据，至于临事，终不可用。执事之臣，亦遂厌之，而知其无益，故兵休之日，举从而废之。今之论者，以为武举、方略之类，适足以开侥幸之门，而天下之实才，终不可以求得。此二者，皆过也。夫既已用天下之虚名，而不较之以实，至其弊也，又举而废其名，使天下之士不复以兵术进，亦已过矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">西师：</span>指北宋与西夏交战时所兴之师。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">购方略：</span>以奖赏征求防务建议和有谋划的人。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">不爱：</span>不吝惜。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>先前对西夏用兵，事发前没有先设名目多招人才、加以挑选，等有急用。到开战时才四顾惶惑，不知怎么办。于是设武举，出赏求方略，招勇猛之士，也容人狂言，不惜高爵重赏来求强兵办法。一时间天下纷纷自以为懂兵。人越多，话越没有依据，到实际办事时，终究不可用。主管官员也厌倦，知道没有益处，战事停止后把这些都废了。如今议者以为，武举、方略不过开了碰运气的门，真正的人才终究求不到。这两种做法都有过错。已经用虚名召来天下人，却不按实际检验；出了弊病，又把名目统统废掉，使天下人不能凭兵学进身，这也错得多了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">十五 · 看是否有治兵的实能</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下之实才，不可以求之于言语，又不可以较之于武力，独见之于战耳。战不可得而试也，是故见之于治兵。子玉治兵于蒍，终日而毕，鞭七人，贯三人耳。蒍贾观之，以为刚而无礼，知其必败。孙武始见，试以妇人，而犹足以取信于阖闾，使知其可用。故凡欲观将帅之才否，莫如治兵之不可欺也。今夫新募之兵，骄豪而难令，勇悍而不知战，此真足以观天下之才也。武举、方略之类以来之，新兵以试之。观其颜色和易，则足以见其气；约束坚明，则足以见其威；坐作进退，各得其所，则足以见其能。凡此者皆不可强也。故曰：先之以无益之虚名，而较之以可见之实。庶乎可得而用也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">治兵：</span>组织、纪律和演习等军队管理表现。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">子玉、蒍地、蒍贾：</span>子玉是楚令尹成得臣，蒍为演武之地；蒍贾是旁观并加以评论的楚大夫。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">约束坚明、坐作进退：</span>纪律和命令坚定明确；士兵坐立、前后动作有序。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>确有才能的人，不能光从言谈寻找，也不能凭个人武力来比较，只能从战事看出来。战事不能拿来试人，所以从平日整治军队看。子玉在蒍地练兵，一整日才结束，鞭打七人、刺穿三人。蒍贾观察，认为他强硬而无礼，知道他必然失败。孙武初见吴王，以宫中女子试演，仍能取信于阖闾，使他知道可以任用。因此要看将帅有无才干，没有比练兵表现更难作假的。新募士卒强悍难以号令，勇猛却不懂作战，正好用以观察人才。用武举、方略招来人，用新兵来验他。看他举止平和可以见气度，纪律严明可以见威信，坐起进退各有秩序可以见本领。这些都是勉强装不出来的。所以说，先以本无实益的名目招人，再用可以看见的事实来验，才有希望得到可用的人。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">十六 · 练军实：壮者为兵的古制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其二曰练军实。三代之兵，不待择而精，其故何也？兵出于农，有常数而无常人，国有事，要以一家而备一正卒，如斯而已矣。是故老者得以养，疾病者得以为闲民，而役于官者，莫不皆其壮子弟。故其无事而田猎，则未尝发老弱之民；师行而馈粮，则未尝食无用之卒。使之足轻险阻，而手易器械。聪明足以察旗鼓之节，强锐足以犯死伤之地，千乘之众，而人人足以自捍。故杀人少而成功多，费用省而兵卒强。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">正卒：</span>按规定承担军役的士卒。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">田猎：</span>有组织的狩猎，也可借以演武。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">千乘：</span>大的军队规模。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第二是精练兵员。三代士卒不用另加挑选便精壮，为什么？士兵出于农家，有固定编额却没有固定的一批人。国家有事，大体每家出一名正式士兵，就这样。所以年老人可得奉养，病弱者可留做普通百姓，受役于官的全是家中健壮子弟。平时举行田猎，不征召老弱；出征时运送粮食，也不必给用不上的人。他们脚步轻快，能越险阻，手上能熟练用兵器，耳聪目明，能辨旗鼓节奏，强健锐利，能承担死伤之险。即使有千乘的人马，个个足以自卫。所以死伤少，成功多，费用省，士卒强。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">十六 · 战事伤亡为什么不同</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖春秋之时，诸侯相并，天下百战，其经传所见谓之败绩者，如城濮、鄢陵之役，皆不过犯其偏师而猎其游卒，敛兵而退，未有僵尸百万流血于江河如后世之战者，何也？民各推其家之壮者以为兵，则其势不可得而多杀也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">城濮、鄢陵：</span>春秋时著名的晋楚交兵之役。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">败绩、偏师、游卒：</span>败绩指军阵大败；偏师指局部兵力；游卒指在外巡游机动的士卒。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>春秋时诸侯兼并，百战不休。经传中写作军阵大败的，如城濮、鄢陵，也不过打击对方一部，捕捉巡游的士卒，就收兵退回。没有像后世用兵那样，百万人尸横遍野、流血入江河。为什么？民户都送出家里精壮者当兵，要杀伤很多人，形势上也办不到。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">十六 · 职业兵的退路与责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及至后世，兵民既分，兵不得复而为民，于是始有老弱之卒。夫既已募民而为兵，其妻子屋庐，既已托于营伍之中，其姓名既已书于官府之籍，行不得为商，居不得为农，而仰食于官，至于衰老而无归，则其道诚不可以弃去，是故无用之卒，虽薄其资粮，而皆廪之终身。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">仰食于官：</span>生活靠官府发放食粮。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">廪之终身：</span>终身按例给养，即使已经不堪军役。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后来军民分开，军人不能恢复平民身份，这才有大批老弱士兵。既然召百姓来当兵，他们的妻儿、房屋都依附在营伍之中，姓名也写到官府军籍里，外出不能经商，在家不能务农，全仰赖官府供养。到年老时没有去处，按道理确实不能抛弃。所以没有用的士兵，虽可少给一些资粮，却也要终身供养。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">十六 · 养而不能用、用而不能战</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡民之生，自二十以上至于衰老，不过四十余年之间。勇锐强力之气足以犯坚冒刃者，不过二十余年。今廪之终身，则是一卒凡二十年无用而食于官也。自此而推之，养兵十万，则是五万人可去也；屯兵十年，则是五年为无益之费也。民者，天下之本；而财者，民之所以生也。有兵而不可使战，是谓弃财。不可使战而驱之战，是谓弃民。臣观秦、汉之后，天下何其残败之多耶！其弊皆起于分民而为兵。兵不得休，使老弱不堪之卒，拱手而就戮。故有以百万之众，而见屠于数千之兵者。其良将善用，不过以为饵，委之啖贼。嗟夫！三代之衰，民之无罪而死者，其不可胜数矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">犯坚冒刃：</span>冲越坚固阵地，冒白刃之险。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">见屠：</span>被杀。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">为饵：</span>让不能上阵者充作诱敌的牺牲。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>一般人从二十岁以上到衰老，不过四十多年；勇猛强健、能够冲坚冒刃的不过其中二十多年。若终身供养，每个士卒有二十年不能作战而食官粮。依此推算，养十万人，其中五万可减；屯十年，其中五年开支无益。民是天下根本，财是人民赖以生存的东西。有兵却不能使其作战，是浪费民财；不能作战却赶去作战，是抛弃百姓。臣见秦汉以后，天下残败死伤何其多，毛病都起于把百姓划出一部分终身做兵。兵不能退下来，老弱不能战的只好束手受戮。所以百万人也可能被几千人屠杀；良将善于用兵，也不过把他们作诱饵，扔给敌人吃。唉，三代制度衰落以后，无罪而死的百姓数不尽了。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">十六 · 灾年入伍者已很多</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今天下募兵至多，往者陜西之役，举籍平民以为兵。继以明道、宝元之间，天下旱蝗，次及近岁青、齐之饥，与河朔之水灾，民急而为兵者，日以益众。举籍而按之，近世以来，募兵之多，无如今日。然皆老弱不教，不能当古之十五，而衣食之费，百倍于古。此甚非所以长久而不变者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">陜西：</span>陜按地名通常写“陕”。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">明道、宝元：</span>宋仁宗年号，先后相隔数年，文中合叙其间灾情。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">河朔：</span>黄河以北；青、齐为山东一带。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今募兵很多。先前陕西有战事，登记平民使他们当兵；接着明道、宝元年间各地发生旱灾、蝗灾，又有近年的青齐饥荒和河北水灾，百姓因生活急迫而投军，日渐增多。翻查名册，近来募兵没有像今天这样多的，但不少老弱、未经训练，战力比不上古人的十分之五，衣食开支却比古时百倍。这绝不是可以长久不变的做法。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">十六 · 给受募者明定退役期限</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡民之为兵者，其类多非良民。方其少壮之时，博弈饮酒，不安于家，而后能捐其身。至其少衰而气沮，盖亦有悔而不可复者矣。臣以谓：五十已上，愿复而为民者，宜听；自今以往，民之愿为兵者，皆三十以下则收，限以十年而除其籍。民三十而为兵，十年而复归，其精力思虑，犹可以养生送死，为终身之计。使其应募之日，心知其不出十年，而为十年之计，则除其籍而不怨。以无用之兵终身坐食之费，而为重募，则应者必众。如此，县官长无老弱之兵，而民之不任战者，不至于无罪而死。彼皆知其不过十年而复为平民，则自爱其身而重犯法，不至于叫呼无赖以自弃于凶人。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">除其籍：</span>撤去军籍，准其为民。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">重募、重犯法：</span>用厚资招募；把犯法视为大事，不敢轻易触犯。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">养生送死：</span>奉养、安顿生者以及办理死者丧葬。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>去当兵的百姓，照臣看来，大多不算良民。少壮时赌博饮酒，不安于家，才敢把性命投出去。等到身体渐衰、气力渐减，大概也有后悔而不能回去的人。臣认为，五十岁以上愿恢复平民身份，应允许。从今以后，要当兵的三十岁以下才收，限十年，期满撤去军籍。三十岁当兵，十年后返乡，精力和心智还足以照料一家生死，谋一辈子的生计。让人应募时就知道不过十年，并有十年的打算，到期撤军籍就不会怨。用供养不能作战的兵一生坐食的费用，改作厚资招募，响应的人必多。这样官府不再长期供养老弱士兵，不能作战的人不致无罪而死。人人知道不出十年还要做百姓，也会爱惜自己，不敢轻易犯法，不致叫喊耍赖，自弃为凶暴之人。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">十六 · 分批替代，老兵教新兵</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今夫天下之患，在于民不知兵。故兵常骄悍而民常怯。盗贼攻之而不能御，戎狄掠之而不能抗。今使民得更代而为兵，兵得复还而为民，则天下之知兵者众，而盗贼戎狄将有所忌。然犹有言者，将以为十年而代，故者已去而新者未教，则缓急有所不济。夫所谓十年而代者，岂举军而并去之？有始至者，有既久者，有将去者，有当代者，新故杂居而教之，则缓急可以无忧矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">更代：</span>依次轮换。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">缓急：</span>突然发生、须应付的紧急事情。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">新故：</span>新来者和已服役的旧卒。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在天下的患处，在于百姓不懂军事，所以士兵一向骄横，平民一向怯弱；盗贼攻来不能抵挡，边外军队掠过来不能抗拒。若让百姓轮流当兵，使士兵也能回去当百姓，天下懂军事的人就多了，盗贼和外部来犯者就会顾忌。还有人会说：十年替换，旧兵离去，新兵未经训练，遇到急事可能撑不住。说十年一换，难道全军同一天走吗？有人刚到，有人已服役很久，有人临近离开，有人正到更替期。新老同处，相互教授，遇紧急事便可无忧。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">十七 · 倡勇敢：怎样使人愿当先</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其三曰倡勇敢。臣闻战以勇为主，以气为决。天子无皆勇之将，而将军无皆勇之士，是故致勇有术。致勇莫先乎倡，倡莫善乎私。此二者，兵之微权，英雄豪杰之士，所以阴用而不言于人，而人亦莫之识也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">倡：</span>最先发动，带动他人。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">私：</span>本文指君主、将领格外看重并厚待个别人才。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">微权：</span>精微的权宜办法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第三是鼓励勇敢。臣听说，战事以勇为主，以气势决定胜负。天子手下不会全是勇将，将领手下不会全是勇士，所以要有激发勇气的办法。激发勇气，首先要有人带头；要人带头，最好使能担当者得到格外的看重。这两件事是用兵微妙的权宜，英雄豪杰暗用而不告诉人，旁人也察觉不了。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">十七 · 个人胆量与一军之气不同</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣请得以备言之。夫倡者，何也？气之先也。有人人之勇怯，有三军之勇怯。人人而较之，则勇怯之相去，若莛与楹。至于三军之勇怯，则一也。出于反复之间，而差于豪厘之际，故其权在将与君。人固有暴猛兽而不操兵，出入于白刃之中而色不变者。有见虺蜴而却走，闻钟鼓之声而战栗者。是勇怯之不齐，至于如此。然闾阎之小民，争斗戏笑，卒然之间，而或至于杀人。当其发也，其心翻然，其色勃然，若不可以已者，虽天下之勇夫，无以过之。及其退而思其身，顾其妻子，未始不恻然悔也。此非必勇者也。气之所乘，则夺其性而忘其故。故古之善用兵者，用其翻然勃然于未悔之间。而其不善者，沮其翻然勃然之心，而开其自悔之意。则是不战而先自败也。故曰致勇有术。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">37　</span><span class="note-term">莛、楹：</span>莛是细草茎，楹是屋柱，用以比喻相差悬殊。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">暴猛兽、虺蜴：</span>徒手搏猛兽；小蛇和蜥蜴。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">闾阎：</span>里巷人家，泛指民间。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>请臣详细说明。所谓“倡”，是气势最先发动。人的勇怯，有各人的，也有整支军队的。逐人比较，勇怯相差像草茎和屋柱那么大。全军则可同勇同怯，转变在反掌之间，区别只在毫厘，主动权在将领与君主。世上确有徒手搏猛兽、出入白刃而不变色的人；也有见到小蛇蜥蜴就跑、听到钟鼓就发抖的。人的勇怯悬殊到这样。但民间普通百姓嬉笑争斗，忽然也可能闹到杀人。意气一发，心意突然转变，脸上气盛得似乎不能制止，天下勇夫也不能超过他。等他退下来想想自己，回看妻儿，又没有不难过后悔的。他本来未必勇，只是气势上来，夺去了常性，让人忘了本来的想法。古来善于用兵的，趁着气势忽然奋发、还没转为悔惧时任用它；不善于用兵的，挫伤那股心气，让士兵忙着想退悔，还没打就自己败了。所以激发勇气有方法。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">十七 · 带头者能改变一群人的举动</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>致勇莫先乎倡。均是人也，皆食其食，皆任其事，天下有急，而有一人焉奋而争先而致其死，则翻然者众矣。弓矢相及，剑盾相搏，胜负之势，未有所决，而三军之士，属目于一夫之先登，则勃然者相继矣。天下之大，可以名劫也。三军之众，可以气使也。谚曰：“一人善射，百夫决拾。”苟有以发之，及其翻然勃然之间而用其锋，是之谓倡。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">属目：</span>集中目光注视。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">名劫、气使：</span>靠名声震慑，靠士气调动。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">决拾：</span>古代射箭用的扳指和护臂，谚语说一人表现卓拔，百人相习。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>激发人勇气，先要有人带头。一样的人，一样吃饭，一样担事，天下出现紧急时，只要一人挺身争先，肯拼命，很多人便突然振作起来。弓箭已经相及、剑盾已经相击，胜负还没定时，全军将士都注视首先登上的那个人，便会一个接一个奋发。天下虽大，可用名声震动；军士虽多，可用士气调动。谚语说：“一人善射，百人备好扳指和护臂。”只要有办法让这股气表现出来，在大家骤然振作时用其锐气，便是所谓带头。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">十七 · 只有临事出赏，难找到肯担当者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>倡莫善乎私。天下之人，怯者居其百，勇者居其一，是勇者难得也。捐其妻子，弃其身以蹈白刃，是勇者难能也。以难得之人，行难能之事，此必有难报之恩者矣。天子必有所私之将，将军必有所私之士，视其勇者而阴厚之。人之有异材者，虽未有功，而其心莫不自异。自异而上不异之，则缓急不可以望其为倡。故凡缓急而肯为倡者，必其上之所异也。昔汉武帝欲观兵于四夷，以逞其无厌之求，不爱通侯之赏，以招勇士，风告天下，以求奋击之人，然卒无有应者。于是严刑峻法，致之死地，而听其以深入赎罪，使勉强不得已之人，驰骤于万死之地，是故其将降，其兵破败，而天下几至于不测。何者？先无所异之人，而望其为倡，不已难乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">43　</span><span class="note-term">居其百、居其一：</span>以极悬殊的比例强调勇者罕见，非实统计。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">异之：</span>对具特别才力的人另眼看待。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">观兵、通侯、风告：</span>向外显示兵威；汉代高爵；用公开方式传告。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>使人带头，最好在平时就格外看重一些人。天下人中，怯者有百，勇者才一，所以勇者难得。舍下妻儿、不顾性命，投入白刃，勇者也难做到。要难得之人做难做的事，势必得让他觉得有难报答的恩情。天子要有格外信重的将领，将领要有格外信重的士兵，发现勇者，就私下优待。有特殊才能的人虽未立功，心中自己便知道可与别人有别。本人自知不凡，上面却不区别对待，急难时不能指望他带头。所以急难肯带头的人，必是居上者一直另眼看待的人。汉武帝要向四方显示兵威，满足无尽欲求，不惜通侯之爵招勇士，广布告示找愿奋击的人，终究无人响应。于是用严刑峻法逼到死地，准他们深入敌境来赎罪，驱使勉强不得已的人奔往极危险的处所。结果将领投降，军队败坏，天下几乎遭大难。为什么？平时没有特别看重的人，却想危急时有人带头，不太难了吗？</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">十七 · 格外信重与私心不同</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>私者，天下之所恶也。然而为己而私之，则私不可用。为其贤于人而私之，则非私无以济。盖有无功而可赏，有罪而可赦者，凡所以愧其心而责其为倡也。天下之祸，莫大于上作而下不应。上作而下不应，则上亦将穷而自止。方西戎之叛也，天子非不欲赫然诛之，而将帅之臣，谨守封略，收视内顾，莫有一人先奋而致命，而士卒亦循循焉莫肯尽力，不得已而出，争先而归，故西戎得以肆其猖狂，而吾无以应，则其势不得不重赂而求和。其患起于天子无同忧患之臣，而将军无心腹之士。西师之休，十有余年矣，用法益密，而进人益艰，贤者不见异，勇者不见私，天下务为奉法循令，要以如式而止，臣不知其缓急将谁为之倡哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">46　</span><span class="note-term">责其为倡：</span>指望并要求对方在危急关头带头。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">封略、收视内顾：</span>疆域边界；收住视线向内看，比喻只求保住自己的一面。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">赫然：</span>声威盛大貌。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>偏私是天下憎恶的。若因自己的私心优待人，这做法就不能用；若因他比别人贤能而格外相待，却非如此不能济事。有人虽未有功也可赏，有罪也可赦，是使他们有所感愧，日后可以要求他们带头。天下最大的祸患，是上面发动，下面不应；上面发动而下面不应，上面就走投无路，只好自己停止。西夏反叛时，天子不是不想大举讨伐，可诸将只谨守自己疆界，向内顾望，无一人先奋起效死。士卒也因循，无人肯出全力。不得已才出兵，回来却争先。因此西夏得以放纵，朝廷没有办法应对，势必得拿厚重财帛求和。祸端在于天子没有肯同担忧患的臣，将领没有可以信任的士卒。西线停战已十多年，法令日益繁密，举用人才越来越难，贤者未蒙特别看重，勇者未受格外礼遇，天下只求奉法依令，照规定做完便止。臣不知道遇到急事还会有谁带头！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>按《进策别一十七篇》自序，“训兵旅”收《蓄材用》《练军实》《倡勇敢》，分别为《策别》第十五至十七篇。三篇均据《东坡全集》录文。</p><p>“𫇭”用通行古字“蒍”；“䍧豚”用“牂豚”。第十七篇底本“剑”后一字显示为私用区字符，郎晔本“劒楯”在此写作“剑盾”。“茍”“为已”写作“苟”“为己”。篇中批评与历史叙述照本文翻译。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E5%8D%81%E4%BA%94">维基文库录文｜《策别十五·蓄材用》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E5%8D%81%E5%85%AD">维基文库录文｜《策别十六·练军实》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E5%8D%81%E4%B8%83">维基文库录文｜《策别十七·倡勇敢》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK205/chapter/1km9ymwf4rx2d">《经进东坡文集事略·进策别一十七篇》</a>：核训兵旅三篇边界与篇名。</li><li><a href="https://ctext.org/wiki.pl?chapter=644166&amp;if=en&amp;remap=gb">《经进东坡文集事略》卷十六至卷十八</a>：宋郎晔注本古籍及“劒楯”字样。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>史论下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUMAA8AAAAACigAAAS7AAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYRLGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGGx4JEZWc7Ql+HtjGtAdDg3pNT4j0uAbz0UBDjBY3++9zPNTv9zu7+wWpNK/8klHLLiW+ITRSgJaYTuh2D/t7mzy4gHBql+SJVPKbRQBsTvMH4T3do85fE40xod9Rsq2crbQboFJciHu1pnZvTkWhisTxL2yUjXBx2Q3tb1IC8AiedWNUiVXnVYnGV7LSFU7VorYRUUMvR9UT1JcPJIAxnVpxxKX0xSHlezFYh6n4mz4YpOJvm5ST8lXBgwcQlh+bWKXiCQCJY8+Zu0Upqk7SGDI1AbVPqJLttg7H3O+5a7FvW489C0lTpBoO7Q2WNv6w/2ZAGBTAJaBA5vndTHuhTH82N/LlJ00IvJdYYkNsp2r2xA4Re4Y4sMSSo94auyG2p1F3n7f3hqj3lZqDHUBrWg7fNcAPNDeyWnPFj41ADCTotwz93XT2mV/iHdeI4cUdyPS7jVDGYvA8AXG5m00ptHwqvPwdac6E/4Ok6canHLEnNY1ZXTIPYlcY5GYoSQF5zPTxGc68/GxsAplaslqRfn5/jEmxgXhZnzoIKrXx/xMsR07kVfh6DgQmEHNYH3vp7pv1p15t1C3Pd9noTX0XjpJ2nNx8a80jCdsLwyvejx/O30DLjcc2P191u8ZRoe5OSsU/E7Mlq9etwUnYbeziERvHr6SCvyWxT/nj5qys7jVnmIRX64zN6C4cIxZTxsPTqXrZiFW9Fg55f+T1m/MYpJ8jN/FR8cTi/cKd04Klq9ctXRh5OPhr5RcJJ+FdtP09HnWNjhK+J4uudHDa/2BfkdrkmGEbGuhkh1txYBQ4VDja6XdlV9mIOGrus8geY+Lk9D9o3DPM9LeZVjjLpBeeRt9yqbOdKizYN2//3AOSKlb3cT9/7haNVAEBE2zZQ7P3IgkHaA0AW54qfXbrcB2uw3W4Dp8rvCrl/KobMQt4kG9MJYDN8K/iGIIjDSAnefDYk8Hq7nqcSmxvwMb/O9DrkCOAAOQ88wgLBAjUaymq1zmFpQhODbhnQGdgPt7470pAQIZwbNnbt8Eg9pfEsm/ha9eMMP6PsGm762KlAygMQIBe9+8pqG/TbOui4HAAfKlahT2QwLg+WKgnAzgCcUHEVWmQoW/QTDZ9JscHea0mBAWO3gf1cgFSLqMvtFbBZiJHZUUlVS8Kl/mrgq5FNwT3XOa4raDgzVebJ9CPkCcpKniQtw8RXxHspaYwNGAi1A6dJBT6hNp4pEBZXlFRVYdLLIHOV1BSOR/eu6SpIxIBwsNtfMeKuMZzPZRVV1QhN4YSVzoPrkfUOSJhFgaTzW9ksXoCo4W9nkSrBi2QKAs1YHcAyqcLq2IdFxndwOxFRfA89lBAifxLBwTFCjtZd98SpqmoEgjLmNPdg2lnDujFo6Ke9z5PD5P18cAbu7tdd1U5HVbBa3sv0F+vBlMA42I2jKjY4CuYT1FsohK9QaLhoimTmAkxilCq04sqQ8+SPMsbjzi82cCmqRFTtFN6dgGBhShqSbIIxaZExyrKNROTMcOYsZYBQptZsNrp0GsVoKhyI/igRGcSajiBaE1ycufKb0Axy9frxSx5ipVhntUKpzABnYsseMK2scEGh2H65z/tcIp05KGOgIiGzBE=) format("woff2");unicode-range:U+2B5E7;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">史论下</h1>
+  <p class="book-meta">北宋　苏洵<span class="book-subtitle">《史论》组篇之 3／3</span></p>
+  <p class="book-intro">本篇属于指南所列《史论》。从「司马迁的失误」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下 · 司马迁的失误</span></a></li><li><a href="#section-002"><span>下 · 班固的失误</span></a></li><li><a href="#section-003"><span>下 · 范晔与陈寿的失误</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下 · 司马迁的失误</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或问：子之论史，钩抉仲尼、迁、固潜法隐义，善矣。仲尼则非吾所可评，吾意迁、固非圣人，其能如仲尼无一可指之失乎？曰：迁喜杂说，不顾道所可否；固贵谀伪，贱死义。大者此既陈议矣，又欲寸量铢称以摘其失，则烦不可举，今姑告尔其尤大彰明者焉。迁之辞淳健简直，足称一家。而乃裂取六经、传、记，杂于其间，以破碎汩乱其体。《五帝》、《三代纪》多《尚书》之文，齐、鲁、晋、楚、宋、卫、陈、郑、吴、越《世家》，多《左传》、《国语》之文，《孔子世家》、《仲尼弟子传》多《论语》之文。夫《尚书》、《左传》、《国语》、《论语》之文非不善也，杂之则不善也。今夫绣绘锦縠，衣服之穷美者也，尺寸而割之，错而纫之以为服，则绨缯之不若。迁之书无乃类是乎。其《自叙》曰：“谈为太史公。”又曰：“太史公遭李陵之祸”。是与父无异称也。先儒反谓固没彪之名，不若迁让美于谈。吾不知迁于纪、于表、于书、于世家、于列传所谓太史公者，果其父耶抑其身耶？此迁之失也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">钩抉：</span>探求并揭出。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">铢：</span>古代重量单位，二十四铢为一两。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">锦縠、绨缯：</span>前者指华美的织物，后者为较普通的绸帛。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">彪、谈：</span>班固之父班彪，司马迁之父司马谈。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，你讲史书，把孔子、司马迁、班固隐微的法则与意旨发掘出来，做得很好。孔子非我可以品评，但我想司马迁、班固不是圣人，难道能像孔子一样没有可指摘的失误吗？回答说，司马迁爱收杂说，不顾合不合道义；班固推崇谀伪之人，轻看为义而死之人。大的方面，我已经作过评论；如果还要一寸一寸量、一铢一铢称，逐一找出他们的过失，就繁多得列举不完。如今姑且告诉你其中重大而明显的几点。司马迁文章质朴劲健、简洁率直，足以自成一家，却从六经及古代传记中截取文字混杂其中，把自己的体例打碎搅乱。五帝和三代的本纪采用许多《尚书》文辞，齐、鲁、晋、楚、宋、卫、陈、郑、吴、越的《世家》采用许多《左传》《国语》文辞，《孔子世家》《仲尼弟子列传》采用许多《论语》文辞。《尚书》《左传》《国语》《论语》本来写得好，掺杂起来却会写坏。譬如刺绣、绘彩和锦缎轻纱是做衣服最美的材料，若寸寸割开，交错缝成衣服，连普通绸布都不如。司马迁的书不就像这样吗？他的《自序》说「司马谈任太史公」，又说「太史公遭遇李陵之祸」，这样他和父亲便没有分别的称呼了。前代儒者反说班固隐没了班彪之名，赶不上司马迁把美名归于司马谈。我不知道司马迁在本纪、表、书、世家、列传中说的太史公，果真是他父亲呢，还是他自己？这就是司马迁的失误。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">下 · 班固的失误</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>固赞汉自创业至麟趾之间，袭蹈迁论以足其书者过半。且褒贤贬不肖，诚己意也。尽己意而已。今又剽他人之言以足之，彼既言矣，申言之何益。及其传迁、扬雄，皆取其《自叙》，屑屑然曲记其世系。固于他载，岂若是之备哉？彼迁、雄自叙可也，己因之，非也。此固之失也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">麟趾：</span>字面意为麒麟足，本段借指汉武帝获麟前后的时期。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">屑屑然：</span>琐细繁复的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>班固写论赞评论汉朝自创业至获麟这一段，沿用司马迁的议论来凑足篇章的，超过一半。何况褒奖贤者、贬斥不肖者，本是表达自己的看法，把自己的看法说充分即可。如今还剽取旁人的话来凑写，人家既然说过了，再说一遍有什么用？至于给司马迁、扬雄写传，都用两人的自序，琐碎详尽地记述他们的世系。班固的其他记载，哪里像这样完备？司马迁和扬雄自己叙述可以，班固照着写却不妥。这就是班固的失误。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">下 · 范晔与陈寿的失误</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：迁、固之失既尔，迁、固之后为史者多矣，范晔、陈寿实巨擘焉，然亦有失乎？曰：乌免哉！晔之史之传，若《酷吏》、《宦者》、《列女》、《独行》，多失其人。间尤甚者，董宣以忠毅概之《酷吏》，郑众、吕强以廉明直谅概之《宦者》，蔡琰以忍耻失身，概之《列女》，李善、王忳以深仁厚义，概之《独行》；与夫前书张汤不载于《酷吏》，《史记》姚、杜、仇、赵之徒不载于《游侠》远矣。又其是非颇与圣人异。论窦武、何进，则戒以宋襄之违天，论西域则惜张骞、班勇之遗佛书，是欲相将苟免以为顺天乎？中国叛圣人以奉佛法乎？此晔之失也。寿之志三国也，纪魏而传吴、蜀。夫三国鼎立称帝，魏之不能有吴、蜀，犹吴、蜀之不能有魏也。寿独以帝当魏而以臣视吴、蜀，吴、蜀于魏何有而然哉？此寿之失也。噫！固讥迁失，而固亦未为得。晔讥固失，而晔益甚，至寿复尔。史之才诚难矣！后之史宜以是为鉴，无徒讥之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">巨擘（bò）：</span>大拇指，比喻杰出人物。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">概之：</span>把他们一并归入。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">宋襄：</span>宋襄公；此处牵涉范晔《后汉书》讨论窦武、何进失败时关于行事失机的议论。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">纪、传：</span>本纪与列传。苏洵批评陈寿用本纪体例写魏帝，用传主的体例来写吴、蜀之主。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>又有人问，司马迁、班固的失误既然如此，继他们之后修史的人很多，范晔、陈寿实在是其中的杰出人物，也有失误吗？回答说，怎能避免呢！范晔作史传，《酷吏》《宦者》《列女》《独行》诸传，许多人都归错了类。其中尤其严重的是，董宣忠诚坚毅，范晔把他编入《酷吏》，郑众、吕强清廉明理、正直诚信，编入《宦者》，蔡琰忍受羞辱、失去名节，编入《列女》，李善、王忳深具仁义，编入《独行》。和《汉书》不把张汤放在《酷吏》，《史记》不把姚、杜、仇、赵之类放在《游侠》相比，相去太远了。他对于是非的判断也多与圣人不同。评论窦武和何进，用宋襄公违背天时的故事来告诫；评论西域，却可惜张骞、班勇没有带回佛书。这是想让大家相率苟且求免，就算顺应天意吗？还是要中原背离圣人来奉行佛法吗？这是范晔的失误。陈寿记录三国，为魏作本纪，为吴、蜀作传。三国并立称帝，魏不能占有吴、蜀，就像吴、蜀不能占有魏一样。唯独陈寿以帝来看待魏，以臣来看待吴、蜀。吴、蜀与魏有什么君臣关系，竟然这样写？这是陈寿的失误。唉，班固批评司马迁的失误，他自己也有不当。范晔批评班固的失误，却更为严重，到了陈寿又是如此。史才实在难得！后来的史家应当把这些当作鉴戒，别徒然讥议前人。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《史论下》。</p><p>组篇导读　苏洵在序、上、中、下四部分中追问史书为何而写、史书与经典如何相互印证，并借《史记》《汉书》《后汉书》《三国志》的具体写法说明。他既赞赏两汉史家的隐微笔法，也追究他们在取材、立传、议论上的失当。</p><p>组篇校读　依《嘉祐集》卷九，完整收入序及上、中、下。参校四库本，中篇据其改「多其家人长者」为「多其爱人长者」、「诸侯之未」为「诸侯之末」。序中罕用字「𫗧」据四库本写作「餗」；上篇《史记》苏洵所论人物与下篇《后汉书》列传归类，今译保留他的褒贬尺度。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%B9%9D%C2%B7%E5%8F%B2%E8%AB%96">维基文库《嘉祐集》卷九·史论</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

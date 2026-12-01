@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="孙武"/>
+<title>孙子兵法·虚实 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">孙子兵法·虚实</h1>
+  <p class="book-meta">春秋　孙武<span class="book-subtitle">察虚实，因势而变</span></p>
+  <p class="book-intro">孙武传统题署。《孙子兵法》第六篇讨论何为虚实，以及为什么力量的多寡要在双方实际相遇的地方、时刻和条件下比较。篇末用流水作比，把随形变化与形成相对优势联系起来。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>致人而不致于人</span></a></li><li><a href="#section-002"><span>攻守皆难窥测</span></a></li><li><a href="#section-003"><span>择战与避战</span></a></li><li><a href="#section-004"><span>使敌分而我专</span></a></li><li><a href="#section-005"><span>知地知日</span></a></li><li><a href="#section-006"><span>应形于无穷</span></a></li><li><a href="#section-007"><span>兵形象水</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">致人而不致于人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孙子曰：凡先处战地而待敌者，佚。后处战地而趋战者，劳。故善战者，致人而不致于人。能使敌人自至者，利之也；能使敌人不得至者，害之也。故敌佚能劳之，饱能饥之，安能动之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">佚：</span>通「逸」，安逸，从容休息。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">致人而不致于人：</span>致，使来到或使行动。前一个「人」指对方，后一句说自己不被对方调动。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孙子说，凡是先到战地等待敌人的，就能养足体力；后到战地、匆忙赶去交战的人，就会疲劳。所以，善战者设法让对方按照自己的意图行动，自己的行动不受对方摆布。能使敌人自动前来，是因为给它看到有利可图；能使敌人不能前来，是因为让它看到前来会遭受损害。所以，敌人安逸，可以使它劳累；敌人饱足，可以使它饥饿；敌人安定，可以使它转移。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">攻守皆难窥测</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>出其所不趋，趋其所不意。行千里而不劳者，行于无人之地也；攻而必取者，攻其所不守也；守而必固者，守其所不攻也；故善攻者，敌不知其所守；善守者，敌不知其所攻。微乎微乎，至于无形，神乎神乎，至于无声，故能为敌之司命。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">出其所不趋：</span>从对方来不及奔赴应对的地方出动。旧注也有将其解释为在敌人不得不急赴处出动的读法。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">司命：</span>掌管寿命之神的称呼，这里借指掌握对方的命运。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从敌人来不及赶向的地方出动，走向敌人意料不到的地方。行军千里仍不疲惫，是因为走的是没有敌军的地带；进攻必能取得目标，是因为攻的是敌人没有防守的地方；防守必能稳固，是因为守的是敌人无法找到进攻机会的地方。会进攻的人，使敌人不知道该守哪里；会防守的人，使敌人不知道该攻哪里。微妙到了极点，叫人看不出形迹；灵妙到了极点，叫人听不出声息。这样便能掌握敌人的生死。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">择战与避战</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>进而不可御者，冲其虚也；退而不可追者，速而不可及也。故我欲战，敌虽高垒深沟，不得不与我战者，攻其所必救也。我不欲战，画地而守之。敌不得与我战者，乖其所之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">冲其虚：</span>直赴敌方阵势空虚的地方。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">乖其所之：</span>使对方所指向的地方或设想落空。乖，背离。之，往、到。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>往前推进而敌人无法阻挡，是因为冲到它空虚之处；退兵而敌人无法追击，是因为动作快得对方赶不上。所以，我方想战斗，敌人即使筑了高垒、挖了深沟，也不得不出来同我交战，那是因为我方打的是它一定要来救援的地方。我方不想战斗，即使只画出一道防守界线，敌人也无法跟我们交战，那是因为它要交战的方向和目的都被错开了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">使敌分而我专</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故形人而我无形，则我专而敌分；我专为一，敌分为十，是以十攻其一也；则我众而敌寡。能以众击寡者，则吾之所与战者约矣。吾所与战之地不可知。不可知，则敌所备者多；敌所备者多，则吾所与战者寡矣。故备前则后寡，备后则前寡，备左则右寡，备右则左寡，无所不备，则无所不寡。寡者，备人者也；众者，使人备己者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">形人而我无形：</span>形人，使敌人暴露部署。无形，己方的部署和意图无从被对方看清。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">吾之所与战者约矣：</span>约，少。指真正跟我方接战的敌兵少，并非论敌方总兵力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以，使敌人显露兵力部署，自己却不露形迹，我方就可以集中，而敌人就得分散。我方集中到一处，敌方分到十处，这样就是拿十份力量打它的一份，我方在交锋处人多，敌方在那里人少。能用多的打少的，我方实际要对付的兵力就有限。敌人不知道我们准备在哪里同它交战，就有许多要防备的地方；敌人防备的地方一多，我方真正遇到的敌军就少。所以它防备正面，后面的人就少；防备后面，正面的人就少；防备左边，右边的人就少；防备右边，左边的人就少；处处都防备，处处兵力就薄弱。变得兵少，是因为要处处防备别人；能在关键处兵多，是因为能叫别人四面防备自己。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">知地知日</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故知战之地，知战之日，则可千里而会战。不知战地，不知战日，则左不能救右，右不能救左，前不能救后，后不能救前，而况远者数十里，近者数里乎？以吾度之，越人之兵虽多，亦奚益于胜败哉？故曰：胜可为也。敌虽众，可使无斗。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">千里而会战：</span>军队即使远隔千里，也可按确定的时间、地点会合交战。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">越人：</span>古代越国之人。传统以吴、越形势解释孙子此处的设问。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">胜可为也：</span>这里着重讲通过调动、牵制等改变相对强弱。可以和《形篇》「胜可知，而不可为」所说的胜机不能强求参读。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>知道交战地点，又知道交战日期，即使各军相隔千里，仍可会合而战。不知道哪儿打、哪天打，左边救不了右边，右边救不了左边，前边救不了后边，后边救不了前边，何况远的相隔几十里，近的也隔着几里呢？依我估计，越国兵士虽然多，对于决定胜负又能有什么帮助？所以说，胜利的条件可以设法造成。敌方即使人多，也能使它有兵而无法有效参战。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">应形于无穷</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故策之而知得失之计。作之而知动静之理。形之而知死生之地。角之而知有余不足之处。故形兵之极，至于无形，无形则深间不能窥，智者不能谋。因形而错胜于众，众不能知。人皆知我所以胜之形，而莫知吾所以制胜之形。故其战胜不复，而应形于无穷。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">作之：</span>通过行动促使敌人作出反应。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">角之：</span>较量、试探力量。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">深间：</span>深入对方内部、潜伏很深的间谍。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">因形而错胜于众：</span>错，通「措」，安排、施行。按敌人所露形势将制胜举措落实于众军。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以，筹度敌情，才能弄清双方谋划的利弊。用行动引起它的反应，才能看懂它行动或静止的规律。使它显露部署，才能知道哪些地方关系存亡。同它较量，才能看出它在哪些地方有余力、哪些地方力量不足。做到最高明时，自己的军队看不出固定形迹。部署既无迹可循，即使潜伏很深的间谍也看不到，聪明的人也无从设谋。顺着敌人显出的形势，把制胜的安排落到军队的行动中，众人也不晓得其中缘由。人人都知道我方得胜时的样子，却没人看得出我方怎样造就这一胜势。所以取胜的方式不会重复，而能应对无穷无尽的形势。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">兵形象水</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫兵形象水。水之形，避高而趋下。兵之形，避实而击虚。水因地而制流。兵因敌而制胜。故兵无常势，水无常形。能因敌变化而取胜者，谓之神。故五行无常胜，四时无常位。日有短长，月有死生。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">兵形：</span>军队因不同条件而形成的部署和行动态势。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">五行：</span>古人的木、火、土、金、水体系，彼此有制约关系。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">月有死生：</span>用死与生说月亮的消隐和初生，指月相循环。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>军队的行动形势像水。水的走势，是避开高处、流向低处；用兵的走势，是避开坚实之处、指向空虚之处。水随着地势形成流路，用兵随着敌情造成胜局。所以，用兵没有始终固定的态势，水也没有始终固定的形态。能随着敌情变化而取得胜利，称得上神妙。五行之间没有哪一行总能克胜，四季没有哪一季永远居于主位；白昼有长有短，月亮有隐没也有重新出现。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>经文据四部丛刊《孙子集注》卷六《虚实篇》，以同书十一家注校读。本版全文收录孙子经文，除去各家注文及卷尾题，按文义分节。采用底本文字「备左则右寡」「深间」「因形而错胜于众」。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK063/chapter/SBCK063_12">四部丛刊本《孙子集注》·虚实篇</a>：识典古籍电子录文，取本篇经文。</li><li><a href="https://zh.wikisource.org/zh-hant/十一家注孫子/虛實篇">《十一家注孙子》·虚实篇</a>：维基文库录文，校读经文字句，参照旧注。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

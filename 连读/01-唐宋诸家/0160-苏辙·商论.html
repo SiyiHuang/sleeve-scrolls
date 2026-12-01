@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>商论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUoAA8AAAAAChwAAATVAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYQ5GyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGGxAJUZRLTkjw5QEvQ2TlfsLAoKnLi3zQUFtsHIcOhJVVFca0zmZv/1RhB5xO/KpePMDrYe8nKTEeYGzCSk4LMfZ2KvXhXALSjeiJBsQy316/eUgKOEI3hUJO2SWirW8ADKzLlweigWKCmOC0tHbujB1YWf1/P8D+ak3t7ZyKyrwRN/4nwkXZCBeXvdD+BYCLKBE868aokkKFoCsry0pWONmXOaukMqdGneY4mvlTX3shQZ5sslikdMTazkne5HJXy+bNrdYwkze3hrBU3qRhlK1n5MIbiMHy5pTIQ6RIj37DfmsgPqxKnSZvob4QL+G9JFoUrRWkZLjzDCoi13iOTWx9nLWZeOicWwFzcXuCJMKFgBeclJKZ4hGWnGFh75ARofGTJiS8FcNUDBZvYPWkEvi0h5D2EtM2UvU4K14eWGWIvGQ0aqfv+RFWb0Pq5ff/Pyv6/5/fMh2rGvx/U5IV8BROxP6G2YvX/NzvcY2RF69ARsenEdkwLq18B0R3N8JqpPtkVDo14TlX+v8gpd74KofzlZqqXXKEJhGXQtJxXdrDQjqesH5yi/0aPxubQqOGXWRUys/v/y8ZOHJ3EUQBT3gofHCs+Vb/ajd09O7KnvDuaG5CVlJ6mshg2WJ6TymkDJksQM1f0H/2//2SwzXsDptNjiktLK8paKTZixtaAqS6c9qTmnI2azcb5prnm0c6R+ZWdrsh4154GnJr9FVojHKkusvBMIGp5Z1LH9JvjnYL90cPhvWFY/fnwgAECPnbnP2a8A6/NN+UAOzoVfjV3/xvOqzOel54LtalU62YGpMemZOWW9OR2x3dXDjcNtcC2X/aYoVbnVMSIryT4zIqO3N6kgitcHH70nlSaVarc/B6QyqD++40VBU2gQLJHVr5hICn0bpPzjVI5gnI1UAjYa2eli2BeoC2eoRRa5n34r14L96L91qo11Dg5Dh+DudkEJ2ILjAe/ygs0i2MJMoj4w7M2UYbPdnFBjekx3v8KttSL09yLAACRI2j92giUyDeAiLEKBcLgZZoAgkLHT0qABZPhwJcNQqU5O/vGyFcA/7SCol/UNGHlv9Xm9df+BevIhaBQHKs7pv4g+aGxPcEQgoEWmEuagoRcmwTCwkdxwzKRNDCDBEptGduXD838UWGFY6ITE18EgVRd6g4S6Ee8TX3m+imi6566AjUzb+rPmBR5EkEo2TDUBK8vOyjogehvgcPgee8xngcZxEtBMeCxrNZHWwQdoQpM0u0M9R0yhkI8PDxCZkmc0MgkGW4nzw47RejDcyRDJKHSujgQBT2KYKaInyC7CYAF3ScyJSptsaVYcNALhk2WxzeSXx4lgrIdBSByUTUgCEL8PvNHbCvIJtg/s5AMDmhFODH45UDhkrEmqF1JU2DJ/AsIBt9v8VjsNnRDyyVI8DkweebJxv7pye+fvHoaHEvu7k6BO1vDwLL+3srmwQsc25hDbsNvATbm1ScIotUJCmX1EwpVigdFK/VaC6bpRvlsXnrEeVtBhLXRuldOwQqdUBNs4S5JBHk1IQrkAvqyvh1Gf2iGyBpu0EM05Hi1hDAcHA9cLmp+U1uWS7BNNVdyHMBZnVBYVIgq3s4ZrMeWzMprwIdO4UObNY/dzMwFOf/qau6Odk7YTye4EBGewAA) format("woff2");unicode-range:U+34DC;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">商论</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《栾城应诏集》进论</span></p>
+  <p class="book-intro">商代复兴的君王比周代多，国祚却较短。苏辙把这个反差同刚强、柔忍两种经营政治的取向联系起来，再拿齐、鲁检验。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>周的柔与商的刚</span></a></li><li><a href="#section-002"><span>长处和短处怎样消长</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">周的柔与商的刚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>商之有天下者三十世，而周之世三十有七。商之既衰而复兴者五王，而周之既衰而复兴者，宣王一人而已。盖商之多贤君，宜若其世之过于周，而反不如；周之贤君不如商之多，而其久于商者乃数百岁也。此二者所以使天下之人疑焉，而不知其故也。</p><p>盖常以为周公之治天下，务为文章繁缛之礼，以和柔驯扰天下刚强之民。故其道本于尊尊而亲亲，贵老而慈幼，使民之父子相爱而兄弟相悦，以无犯上难制之气。行其至柔之道，以揉天下之戾心，而去其刚毅勇果之政。故其享天下至久，而诸侯内侵，京师不振，卒于废为至弱之国。何者？优柔和易之道，可以为久，而不可以为强也。</p><p>若夫商人所以为天下者，不可复见矣。窃常求之于《诗》《书》之间，见夫《诗》之宽缓而和柔、《书》之委曲而繁重者，举皆周也。而商人之《诗》骏发而严厉，其《书》简洁而明肃，以为商人之风俗盖在乎此矣。夫惟天下之有刚强不屈之俗也，故其后世有以自振于衰微。然至于其败也，一散而不可复止。故夫物之强者易以折，而柔忍者可以久存。柔者可以久存而常困于不胜，强者易以折而其末也乃可以有所立。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">驯扰：</span>驯服、顺和。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">揉：</span>使弯曲，引申为矫正。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">骏发：</span>气势迅疾刚健。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>商占有天下三十世，周有三十七世。商衰落后使它复兴的君王有五个，周只有宣王一人。商贤君多，本料它的国祚超过周，反而不及周；周贤君没有商多，却长了几百年。这两处使人疑惑，不懂缘故。</p><p>我一向认为，周公治理天下，讲求有文采而周密的礼，以温和的办法教化刚强的人。他的办法以尊敬尊长、亲爱亲属为根本，敬老慈幼，使百姓父子相爱、兄弟相悦，没有犯上难制的脾气。他实行至柔之道，矫正世人的乖戾之心，去掉刚强勇猛的政治方式。周因此极长久，却受诸侯侵逼，京师无力振作，最后沦为最弱的国家。因为温和柔顺可以维持长久，不能使国家强盛。</p><p>商人怎么治天下，已难亲见。我试从《诗》《书》找线索，发现诗宽缓柔和、书委婉繁详的都是周的作品。商的诗气势迅疾严厉，书精简明肃，商人风俗大概在这里。人们性情刚强不屈，所以后世尚能从衰微中振作。但是一败，溃散就无从止住。因此刚强之物容易折，柔韧之物能长存。柔者虽久却常苦于不能取胜，刚强者容易折断，到最后也还有重新立起的机会。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">长处和短处怎样消长</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且此非圣人之罪也。物莫不有所短。方其盛也，长用而短伏；及其衰也，长伏而短见。夫圣人惟能就其所畏而用之也。是故当其盛时，天下惟其长之知，而不知其短之所在。及其后世用之不当，其长日已消亡，而短日出。故夫能久者常不能强，能以自奋者常不能久。此商之所以不长，而周之所以不振也。</p><p>呜呼，圣人之虑天下，亦有所就而已，盖不能使之无弊也。使之能久而不能强，能以自奋而不能以及远，此二者存乎其后世之贤与不贤也。故太公封于齐，尊贤而尚功，周公曰：「后世必有篡夺之臣。」周公治鲁，亲亲而尊尊，太公曰：「后世寖衰矣。」夫尊贤尚功，则近于强；亲亲尊尊，则近于弱。终于齐有田氏之祸，而鲁人困于盟主之令。盖商之政近于齐，而周公之所以治周者，其所以治鲁也。故齐强而鲁弱，鲁未亡而齐亡也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">长伏而短见：</span>优势隐藏了，弱点显露出来。见读 xiàn。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">寖：</span>逐渐。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">田氏之祸：</span>田氏取代姜姓齐国，仍沿齐国之名。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这不是圣人的罪过，事物都有短处。盛时长处发挥、短处隐藏；衰时长处潜伏、短处暴露。圣人只能看准那些值得戒惧之处，因其情形而施用。盛时天下只见优点，不知道还有缺点。后人运用失当，长处日渐消亡，短处一天比一天显著。能持久往往不够强，自能振作往往不能持久。这就是商不长久、周不能复振的缘故。</p><p>唉，圣人筹划天下，也只能成就一方面，无法使制度毫无弊端。能久而不能强，能振作而不能久远，这两种局面有赖于后人是否贤明。太公封于齐，尊重贤才、重视功劳。周公说，后世必有篡位夺国的臣子。周公治鲁，重亲情、尊长上，太公说后世会慢慢衰弱。尊贤尚功趋向强，亲亲尊尊趋向弱。齐终有田氏夺国，鲁也受制于盟主的命令。商的政事近齐，周公治周、治鲁的方法类似。所以齐强而鲁弱，鲁还未亡的时候，原来的齐国却先亡了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以四库本《栾城应诏集》卷一为底本，保留“且此非圣人之罪也”至“能以自奋者常不能久”这一整段，标点本《商论》无此段。四库作“篡夺之臣”，文钞作“篡弑之臣”。简化“㓜”为“幼”。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E6%87%89%E8%A9%94%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B701">《栾城应诏集》卷1</a>：四库全书本</li><li><a href="https://zh.wikisource.org/wiki/%E5%95%86%E8%AB%96">《商论》标点录文</a>：《颍滨文钞》系统，核对篇章异文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

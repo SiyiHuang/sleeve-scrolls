@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="黄宗羲"/>
+<title>兵制二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">兵制二</h1>
+  <p class="book-meta">明末清初　黄宗羲<span class="book-subtitle">《兵制》组篇之 2／3</span></p>
+  <p class="book-intro">本篇属于指南所列《兵制》。从「谁能担当将帅」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>兵制二 · 谁能担当将帅</span></a></li><li><a href="#section-002"><span>兵士的长处与将帅的职责</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">兵制二 · 谁能担当将帅</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国家当承平之时，武人至大帅者，干谒文臣，即其品级悬绝，亦必戎服，左握刀，右属弓矢，帕首裤靴，趋入庭拜，其门状自称走狗，退而与其仆隶齿。兵兴以后，有言于天子者曰：「今日不重武臣，故武功不立。」于是毅宗皇帝专任大帅，不使文臣节制。不二三年，武臣拥众，与贼相望，同事虏略。李贼入京师，三辅至于青、齐诸镇，栉比而营，天子封公侯结其欢心，终莫肯以一矢入援。呜呼，毅宗重武之效如此！</p><p>然则武固不当重与？曰：毅宗轻武而不重武者也。武之所重者将；汤之伐桀，伊尹为将；武之入商，太公为将；晋作六军，其为将者皆六卿之选也。有明虽失其制，总兵皆用武人，然必听节制于督抚或经略。则是督抚、经略，将也；总兵，偏裨也。总兵有将之名而无将之实，然且不可，况竟与之以实乎！</p><p>夫安国家，全社稷，君子之事也；供指使，用气力，小人之事也。国家社稷之事，孰有大于将？使小人而优为之，又何贵乎君子耶？今以天下之大托之于小人，为重武耶，为轻武耶？是故与毅宗从死者，皆文臣也。当其时，属之以一旅，赴贼具死，尚冀十有一二相全，何至自殊城破之日乎！是故建义于郡县者，皆文臣及儒生也。当其时，有所借手以从事，胜负亦未可知，何至驱市人而战，受其屠醢乎？彼武人之为大帅者，方且飙浮云起，昔之不敢一当敌者，乘时易帜，各以利刃而齿腐朽，鲍永所谓以其众幸富贵矣，而后知承平之时待以仆隶者之未为非也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">干谒、门状：</span>求见并有所请托；递到门下的自报身分的名帖。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">毅宗、李贼：</span>前者是明崇祯帝朱由检；后者是作者对李自成的称呼。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">三辅、青齐：</span>前指京师周围地区，后以古地名代指山东一带。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">经略、偏裨：</span>前为奉派总领某地军事的高级职官，后指副将或辅助主帅的将领。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">自殊：</span>自尽。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">鲍永：</span>东汉初年官员，曾说「岂可拥兵以幸富贵乎」，见《后汉书·鲍永传》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>在太平时，武臣便是位列大帅，求见文臣时，即使品级悬殊，也要穿好戎服，左手握刀，右边系着弓箭，头裹巾，穿裤靴，快步走进庭院行拜。递上的名帖自称走狗，退下后与文臣的仆役同列。战事起来，有人向天子说：「今天不尊重武臣，所以没有战功。」于是毅宗皇帝专任大帅，不让文臣节制他们。不到两三年，武将拥兵，与乱军阵营相望，一样抢掠。李自成进入京师之前，从京畿到山东诸镇，官军营垒密布。天子封他们为公为侯以求欢心，终于无人肯派一箭之兵进京救援。唉，毅宗尊重武臣的结果竟是如此！</p><p>那么武事原本不该看重吗？答：毅宗其实轻看武事。武事最可看重的是将帅。商汤讨桀，由伊尹为将；周武王进军商都，由太公为将；晋设置六军，统兵的都是六卿中选出来的人。明朝即使丢了这一制度，总兵一律用武人，仍必须受总督、巡抚或经略节制。这样看来，督抚、经略才是帅，总兵只是副将。总兵已有将帅之名并无实权，尚且出了问题，更何况连实权都全给他们呢？</p><p>安定国家、保全社稷，是君子的事；受命差使、出力，是作者所谓小人的事。国家社稷之事，有什么比任命将帅还大？如果作者所谓小人也能胜任，又何必尊重君子？今天把这样大的天下交给小人，算重视武事，还是轻视武事？因此，跟毅宗一起死的都是文臣。倘若当时交给他们一支军队，让他们赴难，或还能有一两成的人彼此保全，何至城破那天只能自尽？因此，在各州县举义的都是文臣和儒生。倘若当时有可靠的兵可以借助，胜负未可知，何必驱赶从街市召来的人上阵，去受屠杀？那些当大帅的武人却纷纷起来，往日不敢当敌的，趁势改换旗帜，各仗着兵刀摧折已衰弱的人，正是鲍永所说，凭借自己的人众侥幸求得富贵。由此才明白太平时把这一类人当仆役看，也未必错。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">兵士的长处与将帅的职责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则彭越、黥布非古之良将与？曰：彭越、黥布，非汉王将之者也，布、越无所借于汉王而汉王借之，犹治病者之服乌喙、藜芦也。人见彭越、黥布之有功而欲将武人，亦犹见乌喙、藜芦之愈病而欲以为服食也。彼粗暴之徒，乘世之衰，窃乱天常，吾可以权授之，使之出落钤键也哉！然则叔孙通专言斩将搴旗之士，儒生无所言进，何也？曰：当是时，汉王已将韩信，彼通之所进者，以首争首、以力搏力之兵子耳，岂所谓将哉？然则壮健轻死善击刺者，非所贵与？曰：壮健轻死善击刺之在人，犹精致犀利之在器甲也。弓必欲无灂，冶必欲援胡之称，甲必欲上旅下旅札续之坚，人必欲壮健轻死善击刺，其道一也。器甲之精致犀利，用之者人也；人之壮健轻死善击刺者，用之者将也。今以壮健轻死善击刺之人而可使之为将，是精致犀利之器甲可以不待人而战也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">彭越、黥布：</span>秦汉之际各有部众的将领，黥布又名英布。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">服食：</span>日常服用。本文以一时用药和日常服食比照权宜借力和常设军职。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">钤键：</span>锁钥，引申为机枢、权柄；「出落」在此随全句译作掌理。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">叔孙通：</span>秦末汉初儒生，曾向刘邦推荐壮士，见《史记·刘敬叔孙通列传》。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">灂、援胡、札续：</span>灂是弓的漆涂，援、胡是戈相接的构件，札续指铠甲甲片的连接。几者列举器具精良的标准。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>彭越、黥布难道算不得古代良将吗？答：彭越、黥布并非靠汉王授予将位才有军队。他们并不依靠汉王，汉王却借用他们的力量，像治病时用特殊药物一样。看到彭越、黥布有功，就想把强悍武人一律推为主将，犹如见一时能治病的药就想日常服食。他们性情粗暴，乘乱坏了常道，我岂能再授以大权，让他们掌握军政的枢纽？再问：叔孙通专向汉王荐举善攻战的人，为什么没有推荐儒生？答：那时汉王已经任韩信为将。叔孙通所推荐的人，是靠斩首取胜、凭武力相搏的士兵，怎能算所说的将帅呢？又问：强健、不怕死、会格斗的人难道不可贵吗？答：这些素质对士兵很要紧，如同精良坚利之于兵器甲胄。弓重弓漆平匀，制戈重部件合宜，铠甲重甲片联缀坚牢，士兵要强健、不畏死、会击刺，道理是一样的。精良的器甲靠人使用，勇健而善战的兵士靠将帅指挥。因为一个人强健、不怕死、会战斗，就说他能任主将，等于说兵器做得精利，便能自行作战。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《兵制二》。</p><p>组篇导读　《兵制》三篇以明代军制的沿革为线索，依次讨论兵员和供饷、将帅的责任、文武职官的分合。</p><p>组篇校读　底本采用维基文库《明夷待访录》录文，转为简体并调整引号与分段；保留有训诂意义的旧字。收录《兵制一》《兵制二》《兵制三》全篇。注释与今译为组篇新编。</p><p>三篇按底本次序合收。对照海山仙馆本录文订「瞻」为「赡」、「治必欲」为「冶必欲」，并据其断为「十有二总，领卫一百四十，旗军……」。「出落钤键」两本相同，保留原字。军员和户口均依作者所记，如金陵人口按五十口一兵折算约为二十一万零五十三人与原文所列「二十一万五百」有出入，保留底本。</p><p>本文关于文武人才、军制成败的论断各有特定时代背景，甄选与征调比例均为黄宗羲的制度设想。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84#%E5%85%B5%E5%88%B6">维基文库《明夷待访录·兵制》</a>：录文底本</li><li><a href="https://simplelits.com/books/classical/classical-03881-%E6%98%8E%E5%A4%B7%E5%BE%85%E8%AE%BF%E5%BD%95/11">SimpleLits《明夷待访录·兵制》</a>：公版原文简体录文，核对篇章及字句</li><li><a href="https://www.shidianguji.com/book/CADAL01020691/chapter/1kzwzeugyox6x">《海山仙馆丛书》本《明夷待访录》</a>：道光丁未镌本，识典古籍影像及录文</li><li><a href="https://zh.wikisource.org/wiki/明史/卷89">《明史·兵志》</a>：卫所、军户和晚明的军事组织</li><li><a href="https://zh.wikisource.org/wiki/後漢書/卷29">《后汉书·鲍永传》</a>：鲍永论不可拥兵侥幸求富贵</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

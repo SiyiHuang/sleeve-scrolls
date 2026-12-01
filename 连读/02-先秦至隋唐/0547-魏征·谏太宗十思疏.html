@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="魏征"/>
+<title>谏太宗十思疏 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">谏太宗十思疏</h1>
+  <p class="book-meta">唐　魏征</p>
+  <p class="book-intro">魏征以树根、水源比喻治国之本，再提出十条日常自省的要求，最后谈任贤分职。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>安国必积德义</span></a></li><li><a href="#section-002"><span>得志以后，为何难以守成</span></a></li><li><a href="#section-003"><span>十思与任贤</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">安国必积德义</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻求木之长者，必固其根本；欲流之远者，必浚其泉源；思国之安者，必积其德义。源不深而望流之远？根不固而求木之长？德不厚而思国之治，臣虽下愚，知其不可，而况于明哲乎？人君当神器之重，居域中之大，将崇极天之峻，永保无疆之休。不念居安思危，戒奢以俭，德不处其厚，情不胜其欲，斯亦伐根以求木茂，塞源而欲流长也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">浚：</span>读 jùn，疏浚、挖深。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">神器：</span>帝位、国家权柄。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">休：</span>美善、福运。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我听说，要树木长得高大，必先使它的根扎牢；要河水流得远，必先疏浚它的源头；要国家安定，必先积累德行和正义。源头不深，怎么能指望水流远呢？根系不牢，怎么能要求树木长高呢？德行不厚却想国家治理得好，我虽然愚钝，也知道这不可能，何况明察睿智的人呢？君主承负帝位的重任，占有天下极高的地位，要使功业如天一般崇高，永远保有无尽的福运。若不考虑安定时也要想到危险，以节俭防止奢侈，德行不求深厚，理智又无法压住欲望，这就像砍断树根却想树木茂盛，堵住源头却想流水长远。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">得志以后，为何难以守成</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡百元首，承天景命，莫不殷忧而道著，功成而德衰。有善始者实繁，能克终者盖寡，岂其取之易守之难乎？昔取之而有余，今守之而不足，何也？夫在殷忧，必竭诚以待下；既得志，则纵情以傲物。竭诚则吴越为一体，傲物则骨肉为行路。虽董之以严刑，震之以威怒，终苟免而不怀仁，貌恭而不心服。怨不在大，可畏惟人。载舟覆舟，所宜深慎，奔车朽索，其可忽乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">景命：</span>上天授予的大命，景为大。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">殷忧：</span>深重的忧患。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">傲物：</span>傲慢待人，物指他人。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">董：</span>督察、督责。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">载舟覆舟：</span>以水和船比喻民众和君主的关系，《荀子·王制》有同类命题。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>历代君主受上天重大使命，在深重忧患中无不彰显治道，功业成就后德行却渐渐衰减。开头做得好的人实在很多，能坚持到最后的人却大概很少。难道真是取得天下容易、守住天下困难吗？从前争取天下时，力量还有余裕，如今保存它时却显得不足，为什么呢？处在深重忧患中，必定竭尽诚心待下；一旦得志，便任性地傲慢待人。竭诚待人，原先敌对的吴、越也能成为一个整体；傲慢待人，亲骨肉也会成为路人。即使以严刑督责臣民，以震怒恐吓他们，他们到头来只求侥幸免罪，心中不感念仁德，表面恭敬，内心并不服从。怨恨不必很大，真正值得敬畏的是人心。水能载舟，也能翻船，理当万分谨慎。疾驰的车却用腐朽的缰绳驾驭，怎么能疏忽呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">十思与任贤</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君人者，诚能见可欲，则思知足以自戒；将有作，则思知止以安人；念高危，则思谦冲而自牧；惧满溢，则思江海下百川；乐盘游，则思三驱以为度；忧懈怠，则思慎始而敬终；虑壅蔽，则思虚心以纳下；惧谗邪，则思正身以黜恶；恩所加，则思无因喜以谬赏，罚所及，则思无以怒而滥刑。总此十思，宏兹九德，简能而任之，择善而从之；则智者尽其谋，勇者竭其力，仁者播其惠，信者效其忠。文武争驰，君臣无事，可以尽豫游之乐，可以养松乔之寿，鸣琴垂拱，不言而化。何必劳神苦思，代下司职，役聪明之耳目，亏无为之大道哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">谦冲、自牧：</span>冲是谦虚。牧是养，指自我涵养。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">江海下百川：</span>取意《老子》江海善处百谷之下。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">盘游、三驱：</span>盘游指游乐、田猎。三驱见《周易·比》九五，旧释有三面驱围等说，此处是狩猎合度的典故。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">九德：</span>见《尚书·皋陶谟》，如宽而栗、柔而立等九种相配相济的德行。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">简能：</span>选拔有才能者。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">松乔：</span>仙人赤松子、王子乔，借指长寿。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>统治人民的人，如果看见令人想得到的东西，就想到知足以警戒自己；将要兴建工程，就想到适可而止，使百姓安宁；想到地位高而处境险，就想到以谦虚涵养自己；怕自满过度，就想到江海处在百川的下游；喜爱游猎，就想到给田猎定下三驱之限；担心懈怠，就想到开头和结尾都须慎重；担心消息遭到阻塞、蒙蔽，就想到虚心接纳臣下的意见；怕谗谄邪佞，就想到端正自身、罢退邪恶的人；施恩时就想到不可因高兴而错误行赏；处罚时就想到不可因愤怒而滥施刑罚。做到这十项思虑，发扬九种德行，选出有能力的人委以职务，听取好的意见并依从它，那么有智慧的人会献尽计谋，勇敢的人会竭尽力气，仁厚的人会广施恩惠，诚信的人会献出忠心。文武百官竞相效力，君臣没有烦扰，君主可以尽享出游之乐，可以求得赤松子、王子乔那样的寿命，可以从容弹琴、垂衣拱手，不多发号令而百姓自受教化。何必使自己劳神苦思，替下面的官吏经办事务，劳役自己的耳目聪明，损害无为而治的大道呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《古文观止》系统的维基文库单篇录文为底本。对读陈邦彦《历代名臣奏疏》所收不同传文及《全唐文纪事》卷二十一所引；后二书所载篇末及分句有详略之别，这里从所选长本完整收录。</p><p>「三驱」与田猎限度有关，古注有多解。文中「无为」与任贤分职相接，意在君主不以个人耳目包揽一切。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E8%AB%AB%E5%A4%AA%E5%AE%97%E5%8D%81%E6%80%9D%E7%96%8F">《古文观止》所收《谏太宗十思疏》</a>：维基文库单篇录文，底本</li><li><a href="https://www.shidianguji.com/zh/book/CADAL02110243/chapter/1lcryezrfp1rz">《全唐文纪事》卷二十一</a>：引魏征奏疏与传本说明</li><li><a href="https://www.shidianguji.com/zh/book/CADAL02082456/chapter/1lanmyxz31xrz">《历代名臣奏疏》卷四</a>：参照魏征两疏传文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

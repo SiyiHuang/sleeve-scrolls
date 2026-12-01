@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>隐公不幸 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">隐公不幸</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《东坡志林》卷五 · 论古</span></p>
+  <p class="book-intro">鲁隐公打算还位，竟因拒绝一桩谋杀而遭害。苏轼由此比较里克、李斯等人的处境，思考秉持仁义、识别危险和及时行动之间的关系。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>公子翚转谋隐公</span></a></li><li><a href="#section-002"><span>隐公之仁与失察</span></a></li><li><a href="#section-003"><span>里克与李斯的选择</span></a></li><li><a href="#section-004"><span>祸乱中的自保</span></a></li><li><a href="#section-005"><span>写下五人的用意</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">公子翚转谋隐公</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公子翚请杀桓公，以求太宰。隐公曰：“为其少故也，吾将授之矣。使营菟裘，吾将老焉。”翚惧，反谮公于桓公而弑之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">翚：</span>音 huī，鲁国公子，亦称羽父。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">菟裘：</span>鲁国地名，隐公想在那里养老。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">谮：</span>音 zèn，进谗毁谤。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公子翚请求杀死后来即位的桓公，以求自己当太宰。隐公说：“从前是因为他年纪小，我才主政。我就要把国君之位交给他了。派人为我营建菟裘，我要在那里养老。”公子翚害怕起来，反而在桓公面前诬陷隐公，杀了他。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">隐公之仁与失察</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>苏子曰：盗以兵拟人，人必杀之，夫岂独其所拟，涂之人皆捕击之。涂之人与盗非仇也，以为不击则盗且并杀己也。隐公之智，曾不若是涂人也，哀哉！隐公，惠公继室之子也，其为非嫡，与桓均耳，而长于桓。隐公追先君之志而授国焉，可不谓仁人乎？惜乎其不敏于智也。使隐公诛翚而让桓，虽夷、齐何以尚兹？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">拟：</span>以兵器对着人。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">继室：</span>本篇用于说明鲁隐公出生于鲁惠公的继室。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">夷、齐：</span>伯夷、叔齐，传统叙事中互相让国。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>苏子说：盗贼持兵指着人，人必定要杀他。不只是被他指着的人，过路的人也会动手捕打他。路人与盗贼无仇，只是知道不动手，盗贼就要连自己也杀了。隐公的判断力竟然比不上这些路人，可悲呀！隐公是惠公继室的儿子，和桓公一样都不是嫡子，年纪却比桓公大。隐公遵循先君的意愿，要把国家交给桓公，能不称为仁人吗？可惜他在当断的时候看不明白。假如他处死公子翚，再把位子让给桓公，即使伯夷、叔齐，也哪里能胜过他呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">里克与李斯的选择</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>骊姬欲杀申生而难里克，则施优来之；二世欲杀扶苏而难李斯，则赵高来之。此二人所行相同，而其受祸亦不少异：里克不免于惠公之诛，李斯不免于二世之戮，皆无足哀者。吾独表而出之，为世戒。君子之为仁义也，非有计于利害，然君子之所为，义利常兼，而小人反是。李斯听赵高之谋，非其本意，独畏蒙氏之夺其位，故俛而听高。使斯闻高之言，即召百官、陈六师而斩之，其德于扶苏，岂有既乎？何蒙氏之足忧！释此不为，而具五刑于市，非下愚而何？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">施优：</span>晋国优人施，以言语试探和影响里克。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">陈六师：</span>布列军队。六师原指天子所领的军队。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">具五刑于市：</span>在市中施加数种刑罚处死。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>骊姬想杀申生，又怕里克碍事，就派优施去游说他。后来的秦二世想杀扶苏，又怕李斯碍事，就由赵高出面说服他。里克和李斯的做法相同，蒙受的灾祸也没有多少不同。里克终究被晋惠公所杀，李斯也没有逃过秦二世的诛戮，都不值得哀悯。只是我要特地把这两件事标出来，给世人作警戒。君子实行仁义，并不出于盘算利害，然而他们的作为常能兼得道义与利益，小人却正好相反。李斯听从赵高的计谋，本来并非心愿，只是害怕蒙氏夺去他的职位，才低头顺从。假如李斯听了赵高的话，立刻召集百官、调集军队，处死赵高，那他对扶苏的功劳，哪里说得尽？蒙氏又有什么可忧虑的？放着这件事不做，到头来在市中受尽刑罚，岂不是愚蠢至极？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">祸乱中的自保</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>呜呼，乱臣贼子犹蝮蛇也，其所螫草木犹足以杀人，况其所噬啮者欤？郑小同为高贵乡公侍中，尝诣司马师，师有密疏未屏也，如厕还，问小同：“见吾疏乎？”曰：“不见。”师曰：“宁我负卿，无卿负我。”遂鸩之。王允之从王敦夜饮，辞醉先寝。敦与钱凤谋逆，允之已醒，悉闻其言，虑敦疑己，遂大吐，衣面皆污。敦果照视之，见允之卧吐中，乃已。哀哉小同，殆哉岌岌乎允之也！孔子曰：“危邦不入，乱邦不居。”有以也夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">郑小同：</span>郑玄之孙，曾任魏高贵乡公曹髦的侍中。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">王允之：</span>东晋人，王敦的从弟王舒之子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，作乱犯上的臣子像毒蛇，它咬过的草木还足以害人，何况被它直接咬到的人呢？郑小同任高贵乡公的侍中，曾去见司马师。司马师的密疏还没有收起，去了一趟厕所回来，就问小同：“看到我的奏疏了吗？”小同答：“没有看见。”司马师说：“宁可我辜负你，也不能让你辜负我。”于是毒死了他。王允之随王敦夜间饮酒，推说喝醉了，先去睡觉。王敦和钱凤谋划叛乱，王允之已经醒来，把话全听见了。他担心王敦怀疑自己，就大吐起来，脸上、衣上都弄脏了。王敦果然拿灯来照，见王允之卧在呕吐物中，才作罢。小同可悲啊，王允之处境也太危险了！孔子说：“危险的国家不进去，发生动乱的国家不居住。”说得有缘故啊！</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">写下五人的用意</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾读史得隐公、里克、李斯、郑小同、王允之五人，感其所遇祸福如此，故特书其事，后之君子可以览观焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">览观：</span>阅读察看，此处兼有取鉴之意。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我读史书，看到隐公、里克、李斯、郑小同、王允之五个人，为他们遭遇的祸福感慨，故特地写下这些事，供后代君子阅读。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《东坡志林》卷五录文，参校明焦竑评本。“二世欲杀扶苏”是按后来称谓说胡亥。《左传》所载隐公遇弑经过用于对读。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%9D%B1%E5%9D%A1%E5%BF%97%E6%9E%97/%E5%8D%B7%E4%BA%94#%E9%9A%B1%E5%85%AC%E4%B8%8D%E5%B9%B8">维基文库录文｜《东坡志林·隐公不幸》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902079142293/chapter/1ln2dzvvaemnm">明焦竑评本｜《东坡先生志林》卷五</a>：异本核校，在线识读中的评语及错行未入正文</li><li><a href="https://zh.wikisource.org/wiki/春秋左氏傳/隱公">《左传·隐公十一年》</a>：隐公遇弑和公子翚的记述</li><li><a href="https://zh.wikisource.org/wiki/史記/卷087">《史记·李斯列传》</a>：李斯听从赵高谋立胡亥及后受刑</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

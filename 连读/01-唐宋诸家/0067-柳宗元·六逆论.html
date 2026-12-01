@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>六逆论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">六逆论</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">《左传》把卫州吁乱政归在「六逆」之下。柳宗元接受其中三条，把另外三条重新放回君位继承和用人决策中考察。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>六逆之中有三条待问</span></a></li><li><a href="#section-002"><span>择嗣与用人要看贤愚</span></a></li><li><a href="#section-003"><span>六个史例怎样检验古训</span></a></li><li><a href="#section-004"><span>把古训写成定论的后果</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">六逆之中有三条待问</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《春秋左氏》言卫州吁之事，因载六逆之说曰：贱妨贵、少陵长、远间亲、新间旧、小加大、淫破义，六者，乱之本也。余谓少陵长、小加大、淫破义，是三者，固诚为乱矣。然其所谓贱妨贵、远间亲、新间旧者，虽为理之本可也，何必曰乱？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">卫州吁：</span>卫庄公的儿子。庄公偏爱他，卫大夫石碏进谏，《左传》在此记下「六逆」。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">陵：</span>欺压、凌越。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">间：</span>排挤，使疏离。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">理：</span>治。唐人常用「理」替代「治」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《春秋左氏传》说到卫州吁的事，记下了六种悖逆的情形：地位低的妨碍地位高的，年少的欺凌年长的，疏远的排挤亲近的，新来的排挤旧有的，势力小的侵犯势力大的，放纵的行为破坏正义。这六种都是祸乱的根源。我认为，年少的欺凌年长的、势力小的侵犯势力大的、放纵的行为破坏正义，这三种固然会造成祸乱。然而所谓地位低的妨碍地位高的、疏远的排挤亲近的、新来的排挤旧有的，也可能成为治世的根本，何以一定说它们导致祸乱呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">择嗣与用人要看贤愚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫所谓贱妨贵者，盖斥言择嗣之道，子以母贵者也。若贵而愚，贱而圣且贤，以是而妨之，其为理本大矣，而可舍之以从斯言乎？此其不可固也。夫所谓远间亲、新间旧者，盖言任用者之道也。使亲而旧者愚，远而新者圣且贤，以是而间之，其为理本亦大矣，又可舍之以从斯言乎？必从斯言而乱天下，谓之师古训可乎？此又不可者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">斥言：</span>直指、专就某事而言。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">子以母贵：</span>儿子的继承名分随着母亲的身份而尊贵。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓地位低的妨碍地位高的，明说的是选择继承人的原则，即儿子因母亲的地位而尊贵。假如身份尊贵的愚昧，身份低微的却圣明贤能，由后者取代前者，关系到治国的大根本，难道可以丢开这一层利害去遵行那句话吗？这显然行不通。所谓疏远的排挤亲近的、新来的排挤旧有的，说的是任用人的原则。假如亲近而相交已久的人愚昧，疏远而新来的人却圣明贤能，由后者取代前者，同样关系到治国的大根本，难道又能丢开这一层利害去遵行那句话吗？执守这句话，终于使天下陷入祸乱，可以称为学习古训吗？这也行不通。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">六个史例怎样检验古训</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>呜呼！是三者，择君置臣之事，天下理乱之大本也。为书者执斯言，著一定之论，以遗后代，上智之人固不惑于是矣；自中人而降，守是为大据而以致败乱者，固不乏焉。晋厉死而悼公入，乃理；宋襄嗣而子鱼退，乃乱：贵不足尚也。秦用张禄而黜穰侯，乃安；魏相成璜而疏吴起，乃危：亲不足与也。符氏进王猛而杀樊世，乃兴；胡亥任赵高而族李斯，乃亡：旧不足倚也。顾所信何如尔。然则斯言殆可以废矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">择君置臣：</span>选择君主和任命臣下。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">子鱼：</span>即目夷，宋襄公兄长。襄公曾请父亲立他为继承人，目夷辞让。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">张禄：</span>范雎入秦后使用的化名。穰侯是秦昭王舅父魏冉。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">成璜：</span>原文连书「成璜」。可联系战国初年魏相任用的相关记载，文中仅取其与吴起的对照。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">符氏：</span>指前秦苻氏。秦王苻坚重用王猛，杀反对他的樊世。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">族李斯：</span>对李斯施以族诛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉！这三条涉及选择君主和任命臣下，是天下安定或动乱的根本大事。写书的人抓住这些话，写成不可更改的定论留给后人，智慧极高的人固然不会被它迷惑。中等才智以下的人把它当作重大的依据，终于事败致乱的，却的确不少。晋厉公死后，晋悼公入国即位，国家得治。宋襄公继位，子鱼退让，宋国却乱。可见尊贵的名分不足以抬高一个人。秦国任用张禄，罢免穰侯，国家得安。魏国用成璜为相，疏远吴起，国家却危。可见关系亲近不足以成为任用的理由。前秦苻氏提拔王猛、杀掉樊世，前秦兴盛。秦二世胡亥任用赵高、族诛李斯，秦朝却亡。可见相从已久也不足恃。只须看真正受信任的人究竟如何。这样说来，那几条断语大概可以废弃。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">把古训写成定论的后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>噫！古之言理者，罕能尽其说。建一言，立一辞，则臲卼而不安，谓之是可也，谓之非亦可也，混然而已。教于后世，莫知其所以去就。明者慨然将定其是非，则拘儒瞽生相与群而咻之，以为狂为怪，而欲世之多有知者，可乎？夫中人可以及化者，天下为不少矣，然而罕有知圣人之道，则固为书者之罪也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">臲卼：</span>niè wù，摇动而不稳。这里形容说法两可。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">去就：</span>舍弃与采纳。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">拘儒瞽生：</span>拘泥的儒者与缺少见识的书生。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">咻：</span>xiū，喧扰。此处指群起攻击。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">及化：</span>接触并接受教化。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉！古代谈论治道的人很少能把道理说充分。建立一种意见，写下一句断语，立场却摇摆不定，说是也行，说非也行，只留下一片含混。传给后世，谁也不知道该舍弃什么、采纳什么。明白的人慨然想把是非辨清，拘泥的儒者和无见识的书生就群起攻击，说他狂妄怪异。这样还想世上多一些有见识的人，可能吗？天下才智中等、足以接受教化的人其实不少，却很少有人明白圣人的道理。这确实是写书者的过错。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《六逆论》，参校四部丛刊书影。电子本「践而圣且贤」据文意及书影字样改「贱」。电子本「符氏」保留，指前秦苻氏。史例按原文解释，并在有歧义处注明。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%85%AD%E9%80%86%E8%AB%96">《六逆论》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://digicoll.lib.berkeley.edu/record/73695/files/000000000523544240_1C008.pdf">《增广注释音辩唐柳先生集》书影</a>：伯克利馆藏宋集书影，用于核对「贱而圣」字样。</li><li><a href="https://ctext.org/chun-qiu-zuo-zhuan/yin-gong-san-nian/zhs">《春秋左氏传·隐公三年》</a>：石碏向卫庄公陈说六逆的原始语境。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

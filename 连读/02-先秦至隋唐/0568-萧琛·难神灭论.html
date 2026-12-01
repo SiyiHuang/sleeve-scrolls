@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="萧琛"/>
+<title>难神灭论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+2CD0A;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">难神灭论</h1>
+  <p class="book-meta">南朝齐梁　萧琛</p>
+  <p class="book-intro">萧琛把范缜的问答原文编入自己的驳论，以梦、钝刀、草木的荣枯和身体残疾等例子挑战「形神相即」。结尾又回应范缜对佛教社会影响的指责。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>序</span></a></li><li><a href="#section-002"><span>梦中所见能否说明形神有别</span></a></li><li><a href="#section-003"><span>钝刀仍然是刀吗</span></a></li><li><a href="#section-004"><span>木的荣枯与人的生死</span></a></li><li><a href="#section-005"><span>器官、知觉和不同人的思虑</span></a></li><li><a href="#section-006"><span>圣凡形貌及鬼神书证</span></a></li><li><a href="#section-007"><span>佛教的流弊、用处与教法</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">序</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>内兄范子真著神灭论。以明无佛。自谓辩摧众口日服千人。予意犹有惑焉。聊欲薄其稽疑。询其未悟。论至今所持者形神。所讼者精理。若乃春秋孝享为之宗庙。则以为圣人神道设教立礼防愚。杜伯关弓伯有被介。复谓天地之间自有怪物。非人死为鬼。如此便不得诘以诗书校以往事。唯可于形神之中。辩其离合。脱形神一体存灭罔异。则范子奋扬蹈厉金汤邈然。如灵质分途兴毁区别。则予克敌得俊。能事毕矣。又予虽明有佛而体佛不与俗同尔。兼陈本意系之论左焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">内兄范子真：</span>范缜，字子真。内兄是姻亲称谓。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">薄其稽疑：</span>「薄」姑且、略，指略作诘问，稽考疑处。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">春秋孝享：</span>按时举行奉祭祖先的礼仪。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">杜伯关弓，伯有被介：</span>杜伯死后持弓射杀周宣王，见《墨子·明鬼下》。伯有死后披甲作祟，见《左传·昭公七年》。关，拉弓。介，甲胄。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">金汤：</span>金城汤池，比喻严固不可攻。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">得俊：</span>获胜。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>姻亲兄长范子真写《神灭论》来表明没有佛。他自以为论辩足以摧折众人的言辞，一天能让上千人信服。我心里还有疑惑，姑且稍作稽考，请教还没有明白的地方。如今论辩一方坚持的主张关乎形与神，双方争执的是其中深微的道理。至于春秋四时奉祭祖先，建造宗庙，他认为是圣人借神道施行教化，立礼来约束愚昧的人。谈到杜伯张弓、伯有披甲，他又说，天地间本来就有怪物，无须解释成人死变鬼。这样便不能用《诗》《书》来质问他，用过去的事来检验他，只能就形和神本身辨明二者的分合。倘若形和神同属一体，存在与消灭都没有分别，范先生的论辩便能昂扬振奋，防守同金城汤池一样牢固。假如神与形质各走一途，生成和毁灭可以区分，我便胜过对手，论辩大事也就完成了。再者，我虽然申明有佛，但对佛教的体会与世俗不尽相同，也一并说明本意，附在这篇论后。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">梦中所见能否说明形神有别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问曰：子云神灭。何以知其灭耶？答曰：神即形也。形即神也。是以形存则神存。形谢则神灭也。</p><p>问曰：形者。无知之称。神者。有知之名。知与无知即事有异。神之与形理不容一。形神相即非所闻也？答曰：形者。神之质。神者。形之用。是则形称其质。神言其用。形之与神不得相异。</p><p>难曰：今论形神合体则应有不离之证。而直云神即形形即神。形之与神不得相异。此辩而无征有乖笃喻矣。予今据梦以验形神不得共体。当人寝时其形是无知之物。而有见焉。此神游之所接也。神不孤立必凭形器。犹人不露处须有居室。但形器是秽暗之质。居室是蔽塞之地。神反形内则其识微惛惛。故以见为梦。人归室中则其神暂壅壅。故以明为昧。夫人或梦上腾玄虚远适万里。若非神行便是形往耶？形既不往神又不离。复焉得如此。若谓是想所见者。及其安寐身似僵木，气若寒灰呼之不闻。抚之无觉即云神与形均则是表里俱勌。既不外接声音。宁能内兴思想。此即形静神驰断可知矣。</p><p>又疑凡所梦者。或反中诡遇赵简子。梦童子裸歌可吴入邹；晋小臣梦负公登天而负公出诸厕是也。或理所不容吕锜梦射月，中之；吴后梦肠出绕阊门之类是也。或先觉未兆，吕姜梦天名其子曰虞；曹人梦众君子谋欲亡曹之类是。或假借象类，蔡茂禾失为秩；王濬梦三刀为州之类是也。或即事所无，胡人梦舟；越人梦骑之类是也。或乍验乍否，殷宗梦得傅说、汉文梦获邓通验也。否事众多不复具载也。此皆神化茫眇幽明不测易以约通难用理检不许以神游必宜求诸形内恐块尔潜灵外绝觐觌虽复扶以六梦济以想因。理亦不得然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">形、神：</span>形为可见的身体，双方对神有分歧。范缜论精神是活体的作用，萧琛主张神能凭借形器而有独立的活动。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">可吴入邹：</span>赵简子梦中童谣残句，底本和四库本都保留这四字，确解待考。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">晋小臣：</span>《左传·成公十年》记晋景公陷厕而死，小臣先梦负君登天，后来将其尸首负出厕所。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">吕锜、曹人：</span>《左传·成公十六年》载吕锜梦射月中之，见《哀公七年》载曹人梦君子谋亡曹。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">六梦：</span>《周礼·春官·占梦》分梦为正梦、噩梦、思梦、寤梦、喜梦、惧梦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：「您说精神会消灭，怎么知道它会消灭？」答：「说精神就是在说形体，说形体也就是在说精神。因此，形体存在，精神就存在。形体消亡，精神也就消灭。」</p><p>问：「形体是对无知觉者的称呼，精神是对有知觉者的称呼。有知觉与无知觉，就实情看是不同的。精神和形体照理不能合一，所谓形神相即，我没有听说过。」答：「形体是精神的形质，精神是形体的功用。形体说的是实体，精神说的是功能。形体和精神不能各是一个异体。」</p><p>诘难说：既然说形、神合为一体，就应当给出两者不可分离的证据。若径直说神就是形、形就是神，二者不能分开，便是有辩说却无证据，与确切的说明相去甚远。现在我用梦来检验，说明形神不可能共为一体。人在沉睡时，形体是没有知觉的东西，梦中却有所见，这就是精神游历所接触的事物。精神不能独立存在，必须凭借形体这个工具，正如人不能总在野外，得有居室。可是形体的质地浊暗，居室也有门窗的遮蔽。神返回形体里面，知觉就变得昏蒙微弱，于是把所见当成梦。人回到室内，耳目暂被遮挡，于是觉得光明暗了。有人梦见自己腾上高空，远行万里。假如没有精神在行走，难道是形体去了？形体既然没有去，精神如果也没有脱开，又怎么能有这种经历？倘若你说是由思虑而见，深睡的人，身体像僵木，气息像冷灰，呼唤他没听见，触摸他没感到。既然认为神和形是同一回事，便是表里都疲倦了。既不能从外接收声响，又哪里能从内兴起思虑？由此可断定，形是静止的，神却在驰游。</p><p>再考察各类梦，有的以反面的景象应验。赵简子梦见裸体童子歌唱，有「可吴入邹」的怪辞。晋国小臣梦见背负国君登天，实际是背着国君尸首出厕。有的在常理上不能发生。吕锜梦见射月而命中，吴后梦见肠子出来盘绕吴都阊门。有的在征兆出现前已经知道，吕姜梦见上天给儿子取名「虞」，曹人梦见一些君子谋议灭掉曹国。有的假借相似意象，蔡茂梦见禾穗失手，应在禾失合成的「秩」，王濬梦见三把刀，应在三刀合成的「州」。有的是经历中从未接触过的事物，如北方胡人梦见船，南方越人梦见骑马。有的应验，有的不应验。商王武丁因梦得到傅说、汉文帝因梦得到邓通，都是应验的事。其余不应验的事很多，就不一一列举了。这些精神的变化缥缈难明，隐显不可测，只能大略讲通，难以用常理检核。如果不许说是精神出游，就一定要在身体内部找根据。只怕潜藏在那块形体里的精神与外界全然隔绝，即便拿六种梦来辅助解释，再用想象的原因来补足，也讲不通。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">钝刀仍然是刀吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问曰：神故非质，形故非用，不得为异其义安在？答曰：名殊而体一也。</p><p>问曰：名既已殊。体何得一？答曰：神之于质犹利之于刀。形之于用犹刀之于利。利之名非刀也。刀之名非利也。然而舍利无刀舍刀无利。未闻刀没而利存。岂容形亡而神在也。</p><p>难曰：夫刀之有利砥砺之功。故能水截蛟螭。陆断兕虎。若穷利尽用必摧其锋锷。化成钝刃。如此则利灭而刀存。即是神亡而形在。何云舍利无刃。名殊而体一耶？刀利既不俱灭。形神则不共亡。虽能近取于譬理实乖矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">砥砺：</span>磨刀和磨刀石，此处指用磨刀石使刀变利。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">兕：</span>古书所记的兽，常释为犀牛一类。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">刃：</span>此处也指刀本身，对应前文的「刀」。四库本前文范缜问答及此处反驳多用「刃」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：「精神本来不等于形质，形体本来不等于功用。为什么又说它们不能分立？」答：「名称不同，所说的是同一个整体。」</p><p>问：「名称已经不同，实体怎么能是同一个？」答：「精神对于形质，就像锋利对于刀。形体对于精神的作用，就像刀对于锋利。锋利这个名称不等于刀，刀这个名称也不等于锋利。然而，离开锋利便没有作为利器的刀，离开刀也没有它的锋利。没有听说刀毁了还留有那把刀的锋利。哪里能说形体消亡之后精神还在呢？」</p><p>诘难说：刀之所以锋利，是磨砺的功夫，所以能在水中斩断蛟龙，在陆地斩杀犀牛和老虎。要是一味尽情使用刀的锋利，锋刃一定会受损，变成钝刀。这样锋利已经消失，刀却还在，这就是精神消亡而形体仍在的例子。怎么能说没有锋利就没有刀、名称虽异却是同一个整体呢？刀和它的锋利既不会同时消灭，形体与精神也就不会一同消亡。即使能从近处取譬，道理并不通。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">木的荣枯与人的生死</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问曰：刀之与利或如来说形之与神其义不然。何以言之。木之质无知也。人之质有知也。人既有如木之质。而有异木之知。岂非木有其一人有其二耶？答曰：异哉言乎？人若有如木之质以为形。又有异木之知以为神。则可如来论也。今人之质质有知也。木之质质无知也。人之质非木质也。木之质非人质也。安在有如木之质。而复有异木之知。</p><p>问曰：人之质所以异木质者。以其有知耳。人而无知与木何异？答曰：人无无知之质。犹木无有知之形。</p><p>问曰：死者之形骸岂非无知之质耶？答曰：是无知之质也。</p><p>问曰：若然者人果有如木之质。而有异木之知矣？答曰：死者有如木之质。而无异木之知。生者有异木之知。而无如木之质。</p><p>问曰：死者之骨骸非生者之形骸耶？答曰：生形之非死形。死形之非生形。区已革矣。安有生人之形骸。而有死人之骨骸哉？</p><p>问曰：若生者之形骸非死者之骨骸。死者之骨骸则应不由生者之形骸。不由生者之形骸。则此骨骸从何而至？答曰：是生者之形骸变为死者之骨骸也。</p><p>问曰：生者之形骸虽变为死者之骨骸。岂不因生而有死。则知死体犹生体也？答曰：如因荣木变为枯木。枯木之质宁是荣木之体。</p><p>问曰：荣体变为枯体。枯体即是荣体。如丝体变为缕体。缕体即是丝体。有何咎焉？答曰：若枯即是荣。荣即是枯。则应荣时凋零枯时结实。又荣木不应变为枯木。以荣即是枯故。枯无所复变也。又荣枯是一何不先枯后荣。要先荣后枯何耶？丝缕同时不得为喻。</p><p>问曰：生形之谢便应豁然都尽。何故方受死形绵历未已耶？答曰：生灭之体要有其次故也。夫欻而生者。必欻而灭。渐而生者。必渐而灭。欻而生者。飘骤是也。渐而生者。动植是也。有欻有渐物之理也。</p><p>难曰：论云。人之质有知也。木之质无知也。岂不以人识凉燠知痛痒。养之则生。伤之则死耶？夫木亦然矣。当春则荣。在秋则悴。树之必生拔之必死。何谓无知。今人之质犹如木也。神留则形立。神去则形废。立也即是荣木。废也即是枯木。子何以辩此非神知而谓质有知乎？凡万有皆以神知无以质知者也。但草木昆虫之性。裁觉荣悴生死。生民之识则通安危利害。何谓非有如木之质以为形。又有异木之知以为神耶？此则形神有二居可别也。但木禀阴阳之偏风。人含一灵之精照。其识或同。其神则异矣。骨骸形骸之论死生授受之说。义既前定。事又不经。安用曲辩哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">区已革：</span>类别已发生改变。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">飘骤：</span>骤然而起、骤然而止的风雨。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">偏风：</span>相对文意可作偏于一方的阴阳之气，四库本作「偏气」。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">骨骸、形骸：</span>上下文分别指遗骨和生时形体。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：「刀和锋利的关系或许如您所说，形体和精神的道理却不同。为什么呢？木头本身没有知觉，人的本质有知觉。人既有像木头那样的形质，又有不同于木头的知觉，这岂不是说木头只有一样，人有两样？」答：「这说法真奇怪！如果人用一种像木头那样的形质作为身体，又另有一种不同于木头的知觉作为精神，自然可以按您的意思说。可是，人的形质本身就有知觉，木头的形质本身没有知觉。人的形质并非木头的形质，木头的形质也并非人的形质。怎么能说人既有木头一样的形质，又另有不同于木头的知觉呢？」</p><p>问：「人的形质与木头不同，正因为人有知觉。人要是没有知觉，与木头有什么不同？」答：「人没有那种本来无知觉的形质，好比木头没有有知觉的形体。」</p><p>问：「遗体岂不是无知觉的形质吗？」答：「这正是无知觉的形质。」</p><p>问：「这样看来，人果然具备像木头一样的形质，又具有不同于木头的知觉。」答：「死者像木头，没有不同于木头的知觉。活人有不同于木头的知觉，却没有与木头相同的形质。」</p><p>问：「死者的骨骼不就是他活着时的身体吗？」答：「活人的身体不同于死后的形体，死后的形体也不同于活人的身体。二者的类别已经变了。怎么会有一个活人的身体，同时又有死人的骨骼呢？」</p><p>问：「如果活人的身体不是死者的骨骼，死者的骨骼就不该由活人的身体而来。要是不从活人的身体而来，这具骨骼又是从哪里来的呢？」答：「是活人的身体变成了死者的骨骼。」</p><p>问：「活人的身体虽已变成死者的骨骼，死亡难道不以先有生命为前提吗？因此可知，死去的身体仍是活着的那个身体。」答：「就像繁茂的树木变成枯木，枯木的形质，难道还是繁茂的树木原有的形体和性质？」</p><p>问：「繁茂的树变成枯树，枯树就是原先那棵繁茂的树。就像丝制成线，线还是原来的丝。有什么区别呢？」答：「若枯萎就是繁茂，繁茂就是枯萎，那么繁茂时应当正在凋零，枯萎时应当正在结果。繁茂的树也不该发生变成枯木的过程，因为它繁茂时就已经枯了，没有什么可再变的。繁茂和枯萎既是同一件事，何不先枯再荣？为什么一定先荣后枯呢？丝和线可以同时存在，不能用来比拟这件事。」</p><p>问：「有生命的形体消亡，就该一下全部消失。为什么这时才形成死者的形体，继续存在了那么久？」答：「生命和消亡本有先后的次序。突然生成的东西必突然消散，逐渐生成的东西必逐渐消散。突然生成的，如骤起的风雨。逐渐生成的，如动物植物。有的快，有的慢，是事物本来的规律。」</p><p>诘难说：你说人这个形质本身有知觉，木的形质本身没有知觉，难道不是以人为例，他能辨冷暖、觉痛痒，调养则生，损害则死？草木也是这样，春天繁茂，秋天凋零，栽种便活，拔掉便死。怎么叫作没有知觉呢？如今人的形质也像木。神还留着，形就得到维持。神离去了，形就败坏。得到维持的形就像繁茂的木，败坏的形就像枯木。你凭什么判定这不是神在知觉，而是形质本身有知觉？凡万物都靠神而有知觉，形质本身起不了这个作用。只是草木昆虫的本性，只能觉知自身盛衰生死，人的认识则能通晓安危利害。为什么说人不能一边有像木一样的形质作形体，一边又有不同于木的知觉作精神呢？这是形神有不同归属、可以区分的地方。木禀受阴阳偏于一方的气，人含有精明观照的灵性。有些知觉或许一样，神却不同。关于骨骸与形骸的议论，关于死与生如何接续的说法，义理在前面已经说定，事情也不合常理，何必再拐弯辩说呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">器官、知觉和不同人的思虑</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问曰：形即神者手等亦是神耶？答曰：皆是神分。</p><p>问曰：若皆是神分神应能虑。手等亦应能虑也？答曰：手等有痛痒之知。而无是非之虑。</p><p>问曰：知之与虑为一为异？答曰：知即是虑。浅则为知。深则为虑。</p><p>问曰：若尔应有二虑。虑既有二。神有二乎？答曰：人体唯一。神何得二。</p><p>问曰：若不得二安有痛痒之知而复有是非之虑？答曰：如手足虽异总为一人。是非痛痒虽复有异。亦总为一神矣。</p><p>问曰：是非之虑不关手足。当关何也？答曰：是非之虑心器所主。</p><p>问曰：心器是五藏之心非耶？答曰：是也。</p><p>问曰：五藏有何殊别。而心独有是非之虑？答曰：七窍亦复何殊。而司用不均何也。</p><p>问曰：虑思无方。何以知是心器所主？答曰：心病则思乖。是以知心为虑本。</p><p>问曰：何知不寄在眼等分中耶？答曰：若虑可寄于眼分。眼何故不寄于耳分也。</p><p>问曰：虑体无本故可寄之于眼分。眼自有本。不假寄于他分？答曰：眼何故有本而虑无本。苟无本于我形。而可遍寄于异地。亦可张甲之情。寄王乙之躯。李丙之性。托赵丁之体。然乎哉？不然也。</p><p>难曰：论云。形神不殊手等皆是神分。此则神以形为体。体全即神全。体伤即神缺矣。神者何？识虑也。今人或断手足残肌肤。而智思不乱。犹孙膑刖趾兵略愈明。卢浮解腕儒道方谧。此神与形离。形伤神不害之切证也。但神任智以役物。托器以通照。视听香味各有所凭。而思识归乎心器。譬如人之有宅东阁延贤。南轩引景。北牖招风。西櫺映月。主人端居中霤以收四事之用焉。若如来论口鼻耳目各有神分。一目病即视神毁。二目应俱盲矣。一耳疾即听神伤。两耳俱应聋矣。今则不然。是知神以为器非以为体也。</p><p>又云：心为虑本虑不可寄之他分。若在于口眼耳鼻。斯论然也。若在于他心则不然矣。耳鼻虽共此体。不可以相杂。以其所司不同器。器用各异也。他心虽在彼形而可得相涉。以其神理均妙识虑齐功也。故书称。启尔心沃朕心。诗云。他人有心。予忖度之。齐桓师管仲之谋。汉祖用张良之策。是皆本之于我形。寄之于他分。何云张甲之情不可托王乙之躯。李丙之性勿得寄赵丁之体乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">卢浮解腕：</span>大正藏本作「卢浮」，四库本作「肤浮」。萧琛用为手腕受损而才学如常的事例，其人待考。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">中霤：</span>堂室的中央。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">启尔心沃朕心：</span>见《尚书·说命上》，商王请傅说启发自己的心志。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">他人有心，予忖度之：</span>见《诗经·小雅·巧言》。忖度，推想，揣测。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：「既说形体就是精神，手等部位也是精神吗？」答：「它们都是精神的一部分。」</p><p>问：「既然都是精神的一部分，而精神能思考，手等部位也应该能思考吧？」答：「手等部位能感觉痛痒，却没有辨别是非的思虑活动。」</p><p>问：「感觉和思虑是一回事，还是两回事？」答：「感觉就是思虑，浅层的叫感觉，深层的叫思虑。」</p><p>问：「如此说来就有两种思虑。思虑既然有两种，精神也有两个吗？」答：「人的身体只有一个，精神怎么会有两个？」</p><p>问：「如果精神不能有两个，怎么既能感觉痛痒，又能辨别是非呢？」答：「例如手脚虽不同，总归是一个人。辨别是非和知觉痛痒虽有差别，也总归为一个精神整体。」</p><p>问：「辨别是非的思虑和手脚无关，那么和哪里有关？」答：「辨别是非的思虑由心这个器官主管。」</p><p>问：「心这个器官，是不是五脏中的心？」答：「是的。」</p><p>问：「五脏有什么区别，为什么偏偏心有辨别是非的功能？」答：「同样长在脸上的七个孔窍又有什么分别，为什么职司的功能不同？」</p><p>问：「思虑没有固定部位，您怎么知道是心这个器官主管的？」答：「心受疾病侵扰，思考便发生紊乱，所以知道心是思虑的根本。」</p><p>问：「思虑为什么不能寄托在眼睛等部位？」答：「如果思虑可以寄在眼的部位，眼的功能为什么不可以寄在耳的部位？」</p><p>问：「思虑本身没有固定依托，所以可以寄在眼的部位。眼自有它的依托，不需要寄托在别的部位。」答：「为什么眼的功能有依托，而思虑没有依托？假如思虑在我身上没有依托，可以随意寄托到别处，那么也能把张甲的情识寄到王乙身上，把李丙的性情托给赵丁的身体。是这样吗？当然不是。」</p><p>诘难说：你的论说认为形、神不分，手等器官都是神的一部分。照此，神以形为实体，形体完整则神也完整，形体受伤则神有所缺失。神是什么？是认识和思考。有的人断了手脚，肌肤损伤，智慧和思虑却不紊乱。好比孙膑受了断足的刑罚，兵略反而更加精明，卢浮手腕被割断，儒业仍然通达。这是神与形可分离、形受损而神不受损害的确切证据。神运用智力驾驭外物，依凭器官来通达事物。看、听、闻、尝各有依附的器官，认识和思考则归到心这个器官。好比人有房子，东边的楼阁请贤人来，南窗引进日光，北窗招来凉风，西窗映着月光。主人安坐在屋子中央，享用它们这四种功用。如果按你的论说，口鼻耳目各是神的一部分，一只眼得病，视觉的神就受损，那两只眼就应该都看不见了。一只耳朵有病，听觉的神就受损，那两只耳朵也应当都聋了。事实并不如此，可见神拿形体当作所用的器具，它自身另有实体。</p><p>又说：你认为心是思虑的根本，思虑不能寄托在身体别的部分。若说寄托到口、眼、耳、鼻，这话说得通。若说寄托到他人的心，情况就不同了。耳鼻虽在同一身体内，功能不能混杂，因为各自主管的事情不同，器具的用途不同。别人的心虽在另一个身体中，和我的心却能相互沟通，因为神的道理同样微妙，知觉思虑能起同样的作用。《书》说：「打开你的心，启沃我的心。」《诗》说：「别人有心思，我可以揣度。」齐桓公以管仲的谋划为指引，汉高祖采用张良的计策，都是自己形体内起的意图，寄托于别人的心去实现。凭什么说张甲的情识不能寄托到王乙身上、李丙的性情不能寄托到赵丁身上呢？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">圣凡形貌及鬼神书证</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问曰：圣人之形犹凡人之形。而有凡圣之殊。故知形神异矣？答曰：不然。金之精者能照。秽者不能照。能照之精金宁有不照之秽质。又岂有圣人之神。而寄凡人之器。亦无凡人之神。而托圣人之体。是以八彩重瞳勋华之容。龙颜马口轩皐之状。此形表之异也。比干之心七窍并列。伯约之胆其大如拳。此心器之殊也。是以圣人区分每异常品。非唯道革群生。乃亦形超万有。凡圣均体所未敢安。</p><p>问曰：子云。圣人之形必异于凡。敢问，阳货类仲尼。项籍似帝舜。舜项孔阳智革形同。其故何耶？答曰：珉似玉而非玉。鶋类凤而非凤。物诚有之。人故宜尔。项阳貌似而非实。以心器不均虽貌无益也。</p><p>问曰：凡圣之殊形器不一可也。圣人员极理无有二而且殊姿。阳文异状神不系色。于此益明？答曰：圣与圣同。同于圣器而器不必同也。犹马殊毛而齐逸。玉异色而均美。是以晋棘楚和等价连城。𬴊骝盗骊俱致千里。</p><p>问曰：形神不二既闻之矣。形谢神灭理固宜然。敢问。经云。为之宗庙以鬼飨之。何谓也？答曰：圣人之教然也。所以从孝子之心。而厉媮薄之意。神而明之。此之谓矣。</p><p>问曰：伯有被甲彭生豕见。坟素著其事。宁是设教而已耶？答曰：妖怪茫茫或存或亡，死者众不皆为鬼。彭生伯有何独能然。乍人乍豕。未必齐郑之公子也。</p><p>问曰：易称故知鬼神之情状与天地相似而不违。又曰。载鬼一车其义云何？答曰：有禽焉有兽焉。飞走之别也。有人焉有鬼焉。幽明之别也。人灭而为鬼。鬼灭而为人。则吾未知也。</p><p>难曰：论云。岂有圣人之神。而寄凡人之器。亦无凡人之神。而托圣人之体。今阳货类仲尼。项籍似帝舜。即是凡人之神托圣人之体也。珉玉鶋凤不得为喻。今珉自名珉玉实名玉。鶋号鶢鶋凤曰神凤。名既殊称貌亦爽实。今舜重瞳子。项羽亦重瞳子。非有珉玉二名。唯覩重瞳相类。又有女娲蛇躯。皐陶马口。非直圣神入于凡器。遂乃托乎虫畜之体。此形神殊别明暗不同。兹益昭显也。若形神为一理绝前因者。则圣应诞圣。贤必产贤。勇怯愚智悉类其本。即形神之所陶甄。一气之所孕育。不得有尧睿朱嚚瞍顽舜圣矣。</p><p>论又云：圣同圣气而器不必同。犹马殊毛而齐逸。今毛复是逸器耶？马有同毛色而异驽骏者如此。则毛非逸相。由体无圣器矣。人形骸无凡圣之别。而有贞脆之异。故遐灵栖于远质。促神寓乎近体。则唯斯而已耳。向所云圣人之体旨。直语丘舜之形。不言器有圣智。非矛盾之说。勿近于此惑。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">而且殊姿：</span>此处底本语意略，四库本作「而立旦殊姿」，「立旦」也是讹异，参《梁书》本作体貌各异理解。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">鶢鶋：</span>古书中的鸟名。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">重瞳子：</span>一只眼中似有两个瞳仁，古代传说据以描述舜、项羽等人的外貌。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">堯睿朱嚚，瞍顽舜圣：</span>尧与其子丹朱、瞽叟与其子舜两对父子智愚不同。《尚书·尧典》有「嚚讼」「父顽」等描述。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">遐灵、远质：</span>以「遐」「远」言寿长，与紧接着的「促神」「近体」相对。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：「圣人的形体就像普通人的形体，普通人与圣人却有差别，因此可知形体与精神是不同的东西。」答：「不是这样。精纯的金属能映出物象，杂质太多的金属就不能映照。能映照的精金，岂能同时具有不能映照的杂质材料？哪有圣人的精神寄托在普通人的器官里，也没有普通人的精神托在圣人的形体里。因此，特别的眉目和重瞳，是尧与舜的容貌特征。龙形的额面和马状的嘴，是轩辕和皋陶的外貌特征。这些是外形的差别。比干的心相传并列七窍，姜维的胆据说有拳头那么大，这是脏器上的差别。由此知道，圣人与生俱来的资质，常超出一般人的范围，不只道德境界异于众人，形体也超越其他人。说普通人与圣人形体无别，我不敢接受。」</p><p>问：「您说圣人的形体必定不同于凡人。请问阳货相貌像孔子，项羽相貌像舜。舜和项羽、孔子和阳货，智慧不同，形貌却相同，是什么缘故？」答：「珉石像玉，却并不是玉。鶢鶋有几分像凤凰，却不是凤凰。物确实有这样的情形，人也一样。项羽和阳货只是外貌相似，内里其实不像。心的器官不同，外表相似也无济于事。」</p><p>问：「凡人和圣人的差别，在于形体器官不同，这姑且可以接受。圣人的境界却都圆满至极，道理上不会有两种，却有人体态不同，或容貌各异。精神不和外貌相等，由此越发明白了。」答：「圣人相同，在于心这一器官都具有成圣的能力，形貌未必要相同。就像马的毛色不同，却一样擅长奔驰。玉的颜色不同，却一样精美。所以晋地美玉和楚地的和氏之玉，都价值连城。驎骝和盗骊，都能驰行千里。」</p><p>问：「形神并非两回事，已经听明白了。形体消亡，精神消灭，照理当然如此。请问经典说『建起宗庙，让祖先的神灵来享受祭祀』，讲的是什么？」答：「这是圣人施行的教化，借此顺应孝子追念先人的心，也勉励怠惰薄情的人。把道理以神妙的礼仪显示出来，说的就是这个。」</p><p>问：「伯有披甲现身，彭生变作猪出现，古书写下了这些事情，岂只是设置教化罢了？」答：「妖怪的情形茫然难明，有的或许存在，有的或许根本没有。死去的人不少，并非个个都成了鬼，彭生、伯有为什么独能如此？一会儿是人，一会儿是猪，未必真是齐国和郑国的那两位贵族。」</p><p>问：「《易》说『因此知道鬼神的情状，与天地相似而并不相违』，又说『载了一车鬼』，是什么意思？」答：「有禽鸟，也有走兽，飞行的和走动的有别。有人，也有鬼，幽暗不见的和明白可见的有别。至于人死之后变为鬼，鬼消亡后变为人，那我就不知道了。」</p><p>诘难说：你的论说认为，哪有圣人的神寄托在普通人的器官，也没有普通人的神寄托在圣人的形体。如今阳货像孔子，项羽像舜，这就是普通人的神寄托在圣人的形体上。珉石和玉、鶢鶋与凤凰，不能作相应的譬喻。珉石自有珉石的名字，玉确实名为玉，鶋名为鶢鶋，凤凰叫作神凤，名字各异，形貌实际也相差。舜有重瞳，项羽同样有重瞳，这里没有像珉与玉那样的两种名称，只看见二人的重瞳相似。此外还有女娲是蛇身，皋陶是马嘴。圣人的神非但可以进入凡人的形体，还可以寄托在虫兽的形体上。形神有别，精神的明暗与形体不同，这就更加明白了。如果形神是一回事，理路中又没有前世因缘，那么圣人应当生圣人，贤人一定生贤人，勇怯愚智都应与父母相似。既由形和神所塑造，由同一气禀所孕育，就不该有尧睿智而丹朱愚顽、瞽叟愚顽而舜圣明的情形。</p><p>你的论说又说，圣人都有相同的圣者之气，所用的器官却不必一样，如同马的毛色各有不同，却一样善于奔驰。毛色难道是马用来善跑的器官？马有毛色相同、能力却分良劣的。这样，毛色就不是善跑的标记，由此可见形体没有可以据以断定圣人的器官。人的形骸没有凡人的形骸和圣人的形骸这种差别，却有坚固和孱弱的差别。因此，寿长的神居于耐久的形质，寿短的神寄于易坏的形体，也就仅此而已。上面所说圣人的形体，只是说孔子和舜的形体，并没有说器官自带圣人的智慧。这样说前后并不矛盾，请不要被这一点迷惑。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">佛教的流弊、用处与教法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问曰：知此神灭有何利用？答曰：浮屠害政桑门蠧俗风惊雾起驰荡不休。吾哀其弊思拯其溺。夫竭财以赴僧。破产以趋佛。而不恤亲戚不怜穷匮者何耶？良由厚我之情深济物之意浅。是以圭撮涉于贫友。吝情动于颜色。千钟委于富僧欢怀畅于容发。岂不以僧有多稌之期。友无遗秉之报。务施不关周急。立德必于在己。惑以茫昧之言。惧以阿鼻之苦。诱以虚诞之词。欣以兜率之乐。故弃缝掖袭横衣。废爼豆列瓶钵。家家弃其亲爱。人人绝其嗣续。至使兵挫于行间。吏空于官府。粟罄于惰游。货殚于土木。所以奸宄不胜颂声尚权。惟此之故也。其流莫已其病无垠。若知陶甄禀于自然。森罗均于独化。忽焉自有恍尔而无。来也不御。去也不追。乘夫天理各安其性。小人甘其垄亩。君子保其恬素。耕而食。食不可穷也。蚕以衣。衣不可尽也。下有余以奉其上。上无为以待其下。可以全生可以养亲。可以为己可以为人。可以匡国可以霸君用此道也。</p><p>难曰：佛之有无寄于神理存灭。既有往论。且欲略言。今指辩其损益语其利害。以弼夫子过正之谈。子云。释氏蠧俗伤化费货损役。或者为之。非佛之尤也。佛之立教本以好生恶杀修善务施。好生非正欲繁育鸟兽。以人灵为重。恶杀岂可得缓宥逋逃。以哀矜断察。修善不必瞻丈六之形。以忠信为上。务施不苟使殚财土木。以周急为美。若绝嗣续则必法种不传。如并起浮图。又亦种殖无地。凡且犹知之。况我慈氏宁乐尔乎？</p><p>今守株桑门迷瞀俗士。见寒者不施之短褐。遇饥者不锡以糠豆。而竞聚无识之僧。争造众多之佛。亲戚弃而不眄。祭祀废而不修。良缯碎于刹上。丹金縻于塔下。而谓为福田期以报业。此并体佛未深解法不妙。虽呼佛为佛。岂晓归佛之旨。号僧为僧宁达依僧之意。此亦神不降福。予无取焉。夫六家之术各有流弊。儒失于僻。墨失于蔽。法失于峻。名失于诈。咸由祖述者。失其传以致泥溺。今子不以僻蔽诛孔墨峻诈责韩邓。而独罪我如来贬兹正觉。是忿风涛而毁舟檝也。</p><p>今逆悖之人无赖之子。上罔君亲下虚俦类。或不忌明宪而乍惧幽司。惮阎罗之猛畏牛头之酷。遂悔其秽恶。化而迁善。此之益也。又罪福之理。不应殊于世教背乎人情。若有事君以忠。奉亲唯孝。与朋友信。如斯人者犹以一眚掩德蔑而弃之。裁犯虫鱼陷于地狱。斯必不然矣。夫忠莫逾于伊尹。孝莫尚乎曾参。伊公宰一畜以膳汤。曾子烹只禽以养点。而皆同趋炎镬俱赴锋树。是则大功没于小过。奉上反于惠下。昔弥子矫驾犹以义弘免戮。呜呼曾谓灵匠不如卫君乎？故知此为忍人之防。而非仁人之诫也。</p><p>若能监彼流宕衅不在佛。观此祸福悟教开诱。思息末以尊本。不拔本以极末。念忘我以弘法。不后法以利我。则虽曰未佛。吾必谓之佛矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">丈六：</span>一丈六尺，常指典型的佛陀化身或佛像尺寸。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">福田：</span>能种下福德并带来善报的对象和行善机会。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">六家：</span>司马谈《论六家要指》所概括的阴阳、儒、墨、名、法、道德六家，正文举其中四家。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">韩邓：</span>此处通常释韩非、邓析，分指法家和名家。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">一眚：</span>一个小过失。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">炎镬、锋树：</span>佛经所说地狱酷刑，用沸锅和刀刃树表现苦报。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">弥子矫驾：</span>《韩非子·说难》记弥子瑕擅驾卫君车辆探望生病的母亲，卫君当时称许他的孝行。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">灵匠：</span>借指佛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：「知道精神会消灭，有什么实际用途？」答：「佛教妨害政治，沙门败坏风俗，这股风气像风骤起、雾涌来，一路奔行扩散，没有止息。我为它的弊害悲哀，想救出陷在其中的人。为什么有人耗尽钱财供养僧侣、倾家荡产礼佛，却不体恤亲戚，不怜悯穷困的人？这是因为想加厚自己的利益的心很重，接济他人的意愿很浅。因此，拿一点极少的粮食给贫穷朋友，吝啬已经表现在脸上。把成千钟粮食交给富僧，欢喜却满脸可见。难道不是因为向僧人布施可以指望换回许多好处，接济朋友却连别人遗下一把稻谷作为报答也指望不到吗？专力布施却不接济急难，积德归功必定落在自己身上。又用渺茫含混的话使人迷惑，用阿鼻地狱的苦使人害怕，用虚妄荒诞的言辞引诱，用兜率天的快乐使人向往。所以脱下宽袖儒服，换上僧衣，弃置祭祀的器物，摆出僧人的水瓶和食钵。家家弃绝亲爱，人人断绝后嗣，弄得行伍缺兵而受挫，官府缺吏而空虚，粮食耗在游惰的人身上，财货花尽在泥木营建中。奸邪难以禁绝，颂扬太平的声音还被壅塞，正是由于这个缘故。它的流势不停，弊病就没有限度。如果知道天地造物出于自然，万物都各自变化，忽然出现，又恍然消失，来时不阻拦，去时不追逐，顺着自然的道理，各安其本性。平民乐于耕田，君子保持安静质朴。耕作以求食，吃的不会穷尽。养蚕以制衣，穿的不会匮乏。在下的人有余力供奉在上的人，在上的人无为以待在下的人。这样可以保全生命，可以奉养父母，可以修养自己，可以为他人办事，可以匡正国家，可以使君主建立霸业。用途就在这个道理上。」</p><p>诘难说：如何看待佛教，有赖于辨明神是会延存还是消灭。已有前面的论说，我就简略地说。如今只辨它的损益、说它的利害，用以补正你矫枉过正的话。你说佛教败坏风俗、伤害教化、虚耗财货、减少徭役人力，这是一些信徒做的，责任并不在佛。佛设立教法，根本在爱惜生命、厌恶杀害、修养善行、尽力布施。爱惜生命并不只是繁育鸟兽，而是以人的灵性为重。反对杀生岂能因此放过逃犯？应带着体恤之心审断。修善不一定要瞻仰一丈六尺的佛像，以忠诚信实为上。尽力布施也没有一定要耗尽财富营造寺塔，以济人急难为美。如果后嗣断绝，佛法的种子必无人承传。要是到处兴造佛塔，就没有地方耕种。普通人尚且懂得这些，慈悲的佛怎么会喜欢这样？</p><p>如今拘执的沙门和迷昧的俗人，看见受冻的人连粗布衣也不给，遇见挨饿的人连糠豆也不分一些，却争相聚集没有见识的僧人，竞造许多佛像。把亲戚抛在一边不来看顾，把祭祀废弃不去举行。好绢布在寺塔上剪碎，朱砂和金子耗费在佛塔之下，却说这是培植福田，指望所得业报。这样的人对佛的体会不深，对法的理解浅薄，即便能把佛称为佛，哪里明白皈依佛的宗旨？把僧人称作僧人，又哪里明白依止僧众的用意？神也不会给他们降福，我不赞成这样做。六家之术各有传习日久带来的弊病：儒家流于偏狭，墨家流于蔽塞，法家流于严峻，名家流于诡诈。全是后学失去了传承的真意，以至于陷入偏执。如今你不因后人的偏蔽惩罚孔子和墨子，不因严酷诡诈追究韩非和邓析，单单归罪于如来，贬抑这位正觉者，就像因为愤恨风浪而毁掉船桨。</p><p>如今悖逆无赖的人，在上欺罔君主父母，在下欺瞒同辈，有时不把公开的法令放在眼里，却一时害怕冥界的主管，害怕阎罗威猛、牛头酷烈，于是悔改恶行，受到感化而迁向善行。这便是佛教的益处。至于罪福的道理，不应和世间教化分歧、同人情相背。一人忠心侍奉君主，孝敬奉养父母，信实对待朋友，如果仍会因为一次小错就被抹杀品德、遭鄙弃，仅仅损伤虫鱼，就要陷入地狱，这必定说不通。论忠没有人胜过伊尹，论孝没有人超过曾参。伊尹杀一头牲畜来供奉商汤，曾参烹一只鸟来奉养父亲曾点，两人若都要落入火锅或走上刀树，那便是小错抹灭大功，向下施恩反倒损害向上尽责。从前弥子瑕假托君命乘用君车，还因为孝义深重而免了罪罚。唉，难道说佛还不及卫国君主吗？可见这些重罚的话是防束残忍的人，对仁者并不需要这样告诫。</p><p>如果能看清流弊是如何发生的，明白祸因不在佛，观察这些祸福之说，领悟教法的启发与引导，想的是收束末流以尊重根本，不拔掉根基来遂末流，念的是忘却自我以弘扬法，不把法放在后头以图自己的好处，那么即便说这样的人还没成佛，我也一定认为他已经成佛了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>采用《大正新修大藏经》所收《弘明集》卷九正文，收录序和全文，保留范缜的问答与萧琛的「难曰」「又云」，按议题为小屏分节。参校四库本，梦例的「予今」「吕锜」「亡曹」和末段引文「奸宄不胜」据此校改；范缜的字「子真」和譬喻用字「刀」从大正藏本，四库本相应处作「范子缜」和「刃」。个别地名怪辞与人物事迹尚有疑义，相关注释标明。引文依萧琛传本今译，异于独立《神灭论》处以此篇底本为准。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2102/9">CBETA《弘明集》卷九</a>：底本，T52，no. 2102。起《难神灭论序》，至「吾必谓之佛矣」。</li><li><a href="https://zh.wikisource.org/zh/%F0%A2%8E%9E%E6%98%8E%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B709">四库全书本《弘明集》卷九</a>：参校梦事、钝刃比喻、篇末，并校核与曹思文文的分界。</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%A2%81%E6%9B%B8/%E5%8D%B748#%E8%8C%83%E7%B8%9D">《梁书》卷四十八《范缜传》</a>：对照范缜的独立文本。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

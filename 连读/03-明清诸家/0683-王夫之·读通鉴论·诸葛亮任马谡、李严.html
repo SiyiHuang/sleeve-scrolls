@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·诸葛亮任马谡、李严 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·诸葛亮任马谡、李严</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">卷十·三国·一三</span></p>
+  <p class="book-intro">诸葛亮两次用人失当，王夫之把原因追到选人者的优点怎样反过来造成遮蔽。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>明察与端方也能妨碍识人</span></a></li><li><a href="#section-002"><span>长处成了对方可利用的盲点</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">明察与端方也能妨碍识人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>武侯之任人，一失于马谡，再失于李严，诚哉知人之难也。暗者不足以知，而明察者即以明察为所蔽；妄者不足以知，而端方者即以端方为所蔽。明察则有短而必见，端方则有瑕而必不容。士之智略果毅者，短长相间，瑕瑜相杂，多不能纯。察之密，待之严，则无以自全而或见弃，即加意收录，而固不任之矣。于是而饰其行以无过、饰其言以无尤者，周旋委曲以免摘；言果辨，行果坚，而孰知其不可大任者，正在于此。似密似慎，外饰而中枵，恶足任哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">武侯：</span>诸葛亮，死后谥忠武侯。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">端方：</span>端正、守规矩。作者认为以此单一品格衡量他人，会排除有缺点却有真才的人。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">瑕瑜：</span>玉的斑点与美处，借指短处与优点。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">中枵：</span>内里空虚。「枵」读 xiāo。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>武侯用人，第一次错用了马谡，第二次又错用了李严。了解人确实很难。昏昧的人无法识人，明察的人又恰好被自己的明察蒙蔽。浮妄的人不能识人，端庄方正的人又恰好被自己的端方蒙蔽。明察，遇到别人的短处便一定会看见；端方，遇到一点瑕疵便容不得。富于智谋、果决坚毅的人，长处中夹着短处，美玉上也有杂斑，大多不能完美无缺。观察得过分细密，要求得过分严格，他们便不能保全自己，有时被弃而不用；即使存心收纳下来，也不会真的托付重任。于是有些人刻意修饰行为以求没有过失，修饰言辞以求不受责备，处处周旋迁就，避免被挑出错误。说话果然清楚，行动果然坚定，谁知道他们担不起大任，原因恰好就在这里。表面好像周密谨慎，外头有修饰，内里空虚，怎么值得委以重任呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">长处成了对方可利用的盲点</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故先主过实之论，不能远马谡，而任以三军；陈震鳞甲之言，不能退李严，而倚以大计；则唯武侯端严精密，二子即乘之以蔽而受其蔽也。于是而曹孟德之能用人见矣，以治天下则不足，以争天下则有余。蔽于道而不蔽于才，不能烛司马懿之奸，而荀彧、郭嘉、钟繇、贾诩，惟所任而无不称矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">先主过实之论：</span>《三国志·马良传》附马谡传记刘备说马谡「言过其实，不可大用」。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">陈震鳞甲之言：</span>《三国志·李严传》记诸葛亮转述陈震曾说李严腹中有鳞甲，比喻心术多而难以接近。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">曹孟德：</span>曹操，字孟德。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">蔽于道而不蔽于才：</span>为王夫之对曹操政治取向与用人能力作出的分项评价。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">钟繇：</span>曹魏重臣，繇读 yóu。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以刘备说马谡言过其实，也没能使诸葛亮疏远他，反而委给他统军之任。陈震说李严腹中有鳞甲，也没能使诸葛亮黜退他，反而让他承担大计。正因为武侯端严而精密，两人就顺势掩盖真情，而武侯也受到了蒙蔽。至此可以看到曹操善于用人之处。他治理天下尚有不足，争夺天下却绰绰有余。他在道义上的判断受到了遮蔽，对人的才能却能辨认。虽然不能照见司马懿的奸心，荀彧、郭嘉、钟繇、贾诩却是任用一个就有一个称职。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《读通鉴论》简体录文，范围为卷十·三国·一三全文。原书各条通常只有序号，本册封面的论题沿用或改写自阅读指南。</p><p>与中华典藏十三条逐段对校，首尾相合。「暗者」对校本作「闇者」，意义相同，采用简体底本。作者对两人与诸葛亮得失的因果推断为史论；两人的任用与失误细节，可分别对读《三国志》。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E9%80%9A%E9%91%92%E8%AB%96/%E5%8D%B710#%E4%B8%80%E4%B8%89">维基文库《读通鉴论》</a>：卷十·三国·一三（底本文字）</li><li><a href="https://www.diancangwang.cn/lishizhuanji/4f0e7b8678f1/90a759549219.html">中华典藏《读通鉴论》卷十·三国</a>：第十三条对校</li><li><a href="https://zh.wikisource.org/zh-hans/三國志/卷39">《三国志·蜀书·董刘马陈董吕传》</a>：马良传附马谡传及陈震传</li><li><a href="https://zh.wikisource.org/zh-hans/三國志/卷40">《三国志·蜀书·刘彭廖李刘魏杨传》</a>：李严传</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

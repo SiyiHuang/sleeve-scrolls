@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="谭嗣同"/>
+<title>仁学·第三十八篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">仁学·第三十八篇</h1>
+  <p class="book-meta">清　谭嗣同<span class="book-subtitle">《仁学》组篇之 7／8</span></p>
+  <p class="book-intro">本篇属于指南所列《仁学》。从「朋友之道与自主」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>卷下第三十八篇 · 朋友之道与自主</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">卷下第三十八篇 · 朋友之道与自主</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>五伦中于人生最无弊而有益，无纤毫之苦，有淡水之乐，其惟朋友乎。顾择交何如耳，所以者何？一曰「平等」；二曰「自由」；三曰「节宣惟意」。总括其义，曰不失自主之权而已矣。兄弟于朋友之道差近，可为其次。余皆为三纲所蒙蔀，如地狱矣。上观天文，下察地理，远取诸物，近取之身，能自主者兴，不能者败。公理昭然，罔不率此。伦有五，而全具自主之权者一，安得不矜重之乎！</p><p>且夫朋友者，固统乎住世出世所不得废也。自孔、耶以来，先儒牧师所以为教，所以为学，莫不倡学会，联大群，动辄合数千万人以为朋友。盖匪是即不有教，不有学，亦即不有国，不有人。凡吾所谓仁，要不能不恃乎此。为孔者知之，故背其井里，捐弃其君臣父子夫妇兄弟之伦，而从孔游。其或干禄为宰，虽群索居，孔必斥之，甚至罪为贼夫人之子，而称吾与点也以诱之；及至终不可留，睽迸四出，犹咨叹曰：「从我于陈、蔡者，皆不及门也。」其惋惜也如此。</p><p>为耶者知之，故背其井里，捐弃其君臣父子夫妇兄弟之伦，而从耶游。甚至税吏渔师，皆舍其素业，而同归于天国。虽亲死归葬，耶犹不许曰：「听其死人葬死人。」其固结也又如此。</p><p>然此犹世法也。若夫释迦文佛，诚超出矣，君臣父子夫妇兄弟之伦，皆空诸所有，弃之如无，而独于朋友，则出定入定，无须臾离。说法必与几万千人俱，必有十方诸佛诸菩萨来会，而已亦不离狮子座，现身一切处，遍往无量无边恒河沙数世界与诸佛诸菩萨会，往来问答，曾无休息。甚至如《华严经》所说：「虽暂住胎中，而往来聚会说法如故。」此其于朋友何如矣？</p><p>世俗泥于体魄，妄生分别，为亲疏远近之名，而末视朋友。夫朋友岂真贵于余四伦而已，将为四伦之圭臬。而四伦咸以朋友之道贯之，是四伦可废也。此非谰言也。其在孔教，臣哉邻哉，与国人交，君臣朋友也；不独父其父，不独子其子，父子朋友也；夫妇者，嗣为兄弟，可合可离，故孔氏不讳出妻，夫妇朋友也；至兄弟之为友于，更无论矣。</p><p>其在耶教，明标其旨曰：「视敌如友。」故民主者，天国之义也，君臣朋友也；父子异宫异财，父子朋友也；夫妇择偶判妻，皆由两情自愿，而成婚于教堂，夫妇朋友也；至于兄弟，更无论矣。其在佛教，则尽率其君若臣与夫父母妻子兄弟眷属天亲，一一出家受戒，会于法会，是又普化彼四伦者，同为朋友矣。</p><p>无所谓国，若一国；无所谓家，若一家；无所谓身，若一身。夫惟朋友之伦独尊，然后彼四伦不废自废。亦惟明四伦之当废，然后朋友之权力始大。今中外皆侈谈变法，而五伦不变，则举凡至理要道，悉无从起点，又况于三纲哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">淡水之乐：</span>用《庄子·山木》「君子之交淡若水」。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">节宣惟意：</span>节是约束，宣是舒展，指交往的伸缩疏密可按自己的意愿安排。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">贼夫人之子：</span>《论语·先进》记子路使子羔为费宰，孔子这样批评，意思是害了别人家的孩子。「吾与点也」见同篇，认可曾点所言出游咏归的志向。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">听其死人葬死人：</span>《新约·马太福音》8:22 有「任凭死人埋葬他们的死人，你跟从我吧」。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">出定、入定：</span>定是佛教禅修中安定专注的心境，出定和入定是从中出来和进入其中。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">狮子座、恒河沙数：</span>狮子座是佛说法的座席，恒河沙数用来比喻数量极多。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">与国人交、不独父其父：</span>前者近《大学》「与国人交，止于信」，后者化用《礼记·礼运》「人不独亲其亲，不独子其子」。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">友于：</span>语见《尚书·君陈》，表示对兄弟友爱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>五伦当中，对人生最有益而又没有弊病，没有丝毫痛苦，却有清淡如水的乐趣，大概只有朋友这一伦。只看如何选择朋友罢了。这是为什么？一是平等，二是自由，三是交往的疏密、收放都由自己定。总起来说，是不失去自己作主的权利。兄弟关系与朋友关系稍近，可以排在其次。其余全被三纲遮得严严实实，仿佛地狱。仰观天文、俯察地理，远则考察万物，近则反观自己，能自主的兴盛，不能自主的衰败。这个公理明白得很，无不如此。伦常有五种，能完具自主权的只有一种，怎能不珍重它呢？</p><p>朋友关系本来贯穿世间和出世间，都不可废弃。自孔子、耶稣以来，先儒和牧师传教、治学，无不倡办学会、团结广大众人，动辄联合成千上万人做朋友。没有这层关系，就没有教，没有学，也就没有国家，没有作为群体的人。我所说的仁，无论怎么说都必须靠它。从孔子学习的人懂得这一点，所以离开家乡，放下君臣、父子、夫妇、兄弟等关系，跟孔子交游。有的去追求俸禄做地方官，即便分散独处，孔子还是会斥责他们，甚至说这是害了别人的孩子，又说「我赞成曾点啊」来诱导他们。到了最后留不住，大家分散到各处，孔子还叹息说，「当年跟我在陈、蔡的人，如今都不在门下了。」他就是这样珍惜他们。</p><p>跟从耶稣的人知道这个道理，所以离开家乡，放下君臣、父子、夫妇、兄弟等关系，跟随耶稣。连收税的和打鱼的也是如此，都放下原来的职业，一道归向天国。即使亲人去世，想回去安葬，耶稣还不准许，说「由那些死人埋葬他们自己的死人吧」。他们的聚合坚固到这个地步。</p><p>然而这些还在世间法以内。释迦牟尼佛则真正超出了。君臣、父子、夫妇、兄弟的关系，他都视所执著的为无，放下如同没有。唯独对朋友，出定入定都片刻不离。说法一定同成千上万人在一起，一定有十方的佛和菩萨来聚会。他自己也不离说法的狮子座，却又现身于一切地方，遍往多如恒河沙、无量无边的世界，与各处佛和菩萨相会，往来问答，未有休息。甚至如《华严经》所说，虽暂住母胎中，仍旧往来聚会、照常说法。他对朋友关系的重视如此深厚。</p><p>世俗拘泥于形体，妄作分别，设下亲疏远近的名目，把朋友放在末等。朋友哪里只是比另外四伦宝贵而已，它还应给四伦树立标准。四伦都以朋友的方式贯串起来，这四伦的旧名就可以废掉。这并非欺人的话。按孔教，臣也是邻，与国人交往，君臣可以成朋友。人不只把自己的父亲和儿子当父亲和儿子，父子可以成朋友。夫妇接下来如同兄弟，可以结合，也可以分开，所以孔家并不避讳休妻，夫妇可以成朋友。至于兄弟本应互相友爱，更不用多说了。</p><p>按耶教，明白标出宗旨说「把仇敌当朋友」。因此，以民为主是天国的道理，君臣可以成朋友。父与子分开居住，各有财产，父子可以成朋友。夫妇择偶、离异，都由双方自愿，又在教堂成婚，夫妇可以成朋友。至于兄弟，更不用多说。按佛教，则引导国君、大臣和父母、妻子、儿女、兄弟、亲属以至天界亲眷，一一出家受戒，在法会聚集，这是把那四伦中的人都化成朋友了。</p><p>没有所谓某一国，却如同一国，没有所谓某一家，却如同一家，没有所谓一个人，却如同一身。只有把朋友关系提到最受尊重的地方，另外四伦才会不经废除而自然消解。也只有懂得四伦应当消解，朋友关系的力量才会真正壮大。如今中外都大谈变法，五伦却不改变，那么种种最根本的原则和办法，都找不到起步之处，更何况还有三纲！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《仁学·第三十八篇》。</p><p>组篇导读　谭嗣同从「仁以通为第一义」出发，以平等为通之象，由此重估君臣、父子与夫妇关系。这里全收《界说》二十七条，选收卷上第八、二十九、三十篇与卷下第三十一、三十七、三十八、四十一篇，每篇均收全文。可将第二十九篇引录、反驳的君臣民三句与韩愈《原道》对读，再读第三十一篇所谓「君末也，民本也」。</p><p>组篇校读　指南要求《界说》及政治相关篇章，未指定篇号。所选七篇按原书次序排列，涉及名教、君统、君的公举公废、三纲、交友自主与兴学民权。</p><p>据维基文库《仁学》录文整理，以国家图书馆藏《仁学》影印核补《界说》第二十三条的图式，并在所选政治篇章中抽校明显误字。原本纵排，原文简体横排。原书无组篇小标题，标题和分段由整理者所加。</p><p>原文有关孔学传承、王朝兴亡、族群和欧洲宗教政治的说法，属于谭在晚清的论辩。今译依原意，注释说明典故与必要的历史背景。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/仁學界說">维基文库《仁学界说》</a>：正文二十七条的工作录文，代数图式另参纸本。</li><li><a href="https://zh.wikisource.org/zh-hant/仁學/1">维基文库《仁学》卷上</a>：第八、二十九、三十篇正文及篇次。</li><li><a href="https://zh.wikisource.org/zh-hant/仁學/2">维基文库《仁学》卷下</a>：第三十一、三十七、三十八、四十一篇正文及篇次。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/c/c9/NLC416-15jh008538-76105_%E4%BB%81%E5%AD%B8.pdf#page=17">国家图书馆藏《仁学》影印</a>：核补《界说》代数算式，见扫描件第17—18页（原书第3—4页）。并参见第76—80页校第二十九、三十篇人名及误字。</li><li><a href="https://ctext.org/wiki.pl?if=gb&amp;res=84836">中国哲学书电子化计划《仁学》</a>：国民报社本的卷次与文字参照。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

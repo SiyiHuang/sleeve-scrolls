@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>汉光武下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+471F;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">汉光武下</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《汉光武（上下）》组篇之 2／2</span></p>
+  <p class="book-intro">本篇属于指南所列《汉光武（上下）》。从「西汉大臣权重与权轻」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下篇｜西汉大臣权重与权轻</span></a></li><li><a href="#section-002"><span>下篇｜东汉由内而外的失控</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下篇｜西汉大臣权重与权轻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>高帝举天下后世之重属之大臣。大臣亦尽其心力以报之。故吕氏之乱，平、勃得置力焉，诛产、禄，立文帝，若反复手之易。当是时，大臣权任之盛，风流相接，至申屠嘉犹召辱邓通，议斩晁错，而文、景不以为忤，则高帝之用人，其重如此。</p><p>景、武之后，此风衰矣。大臣用舍，仅如仆隶。武帝之老也，将立少主，知非大臣不可，乃委任霍光。霍光之权，在诸臣右，故能翊昭建宣，天下莫敢异议。至于宣帝，虽明察有馀，而性本忌克，非张安世之谨畏，陈万年之顺从，鲜有能容者。恶杨恽、盖宽饶，害赵广汉、韩延寿，悍然无恻怛之意。高才之士侧足而履其朝。陵迟至于元、成，朝无重臣，养成王氏之祸。故莽以斗筲之才，济之以欺罔，而士无一人敢指其非者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">吕氏之乱：</span>吕后死后，陈平、周勃等诛吕产、吕禄等人，迎立文帝。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">风流相接：</span>前后大臣的风范相继。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">申屠嘉：</span>文帝后期至景帝初年的宰相。邓通得文帝宠爱，晁错得景帝信用。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">翊昭建宣：</span>辅佐汉昭帝，拥立汉宣帝。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">忌克：</span>猜忌刻薄。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">斗筲之才：</span>容器很小，比喻才识浅薄。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>高帝把关系天下后世的重大责任托给大臣，大臣也尽其心力报答他。因此发生诸吕之乱，陈平、周勃能够出力，诛了吕产、吕禄，立文帝，容易得如同翻一下手。当时大臣所受权力与信任到了极高的地步，风范代代相承。到申屠嘉，尚能召来邓通斥责，建议斩晁错，文帝、景帝并不认为他冒犯，高帝当初用人是如此看重他们。</p><p>景帝、武帝之后，这种气象就衰落了。起用或废置大臣，简直像对待仆役。武帝老时将立幼主，知道不能缺少足以托付的大臣，便委任霍光。霍光的权限，在群臣之上，所以能辅昭帝、立宣帝，天下没有人敢有异议。到了宣帝，虽然明察绰绰有余，性情却猜忌苛刻，若不是张安世那样谨慎畏惧、陈万年那样顺从，很少有能被他容纳的。他厌恶杨恽、盖宽饶，害死赵广汉、韩延寿，凶悍而没有一点恻隐怜惜之意。有卓异才能的人立在他朝中，连站直都不敢。逐步衰败到元帝、成帝时，朝中没有足以任重的大臣，终于养成王氏祸患。所以王莽凭浅薄的才能，再加上欺瞒，士人竟无一人敢指斥他的过错。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">下篇｜东汉由内而外的失控</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>光武之兴，虽文武之略，足以鼓舞一世，而不知用人之长以济其所不足。幸而子孙皆贤，权在人主，故其害不见。及和帝幼少，窦后擅朝。窦宪兄弟恣横，杀都乡侯畅于朝，事发，请击匈奴以自赎。及其成功，又欲立北单于，以树恩固位。袁安、任隗皆以三公守义力争，而不能胜，幸而宪以逆谋败。盖光武不任大臣之积其弊乃见于此。其后汉日以衰。及其诛阎显，立顺帝，功出于宦官；黜清河王，杀李固，事成于外戚。大臣皆无所与。</p><p>及其末流，梁冀之害重，天下不能容，复假宦官以去之。宦官之害极，天下不能堪，至召外兵以除之。外兵既入，而东汉之祚尽矣。盖光武不任大臣之祸，势极于此。</p><p>夫人君不能皆贤。君有不能，而属之大臣，朝廷之正也。事出于正，则其成多，其败少。历观古今大臣任事而祸至于不测者，必有故也。今畏忌大臣，而使他人得乘其隙，不在外戚，必在宦官。外戚宦官更相屠灭，至以外兵继之。呜呼，殆哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">鼓舞一世：</span>振作和驱动一时的人心。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">和帝幼少：</span>汉和帝幼年即位，窦太后临朝。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">树恩固位：</span>给人恩惠来树立私恩、巩固地位。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">阎显：</span>安帝阎皇后之兄。安帝死后，阎氏立北乡侯，宦官拥立顺帝，阎显败亡。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">祚：</span>国运。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">畏忌：</span>又怕又猜忌。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>光武帝兴起，文武谋略足以振作一时，却不知道借用别人的长处来补自己的不足。幸而他的子孙还都贤能有为，权又在君主手里，所以害处还未显现。到和帝年幼，窦太后专揽朝政，窦宪兄弟横行，在京城杀了都乡侯刘畅。事情败露，窦宪请求出兵匈奴，将功赎罪。等到他成功，又想另立北单于，以施恩来稳住自己的地位。袁安、任隗都以三公身份守义力争，却不能得胜。幸好窦宪因谋逆而败。光武长期不使大臣承担实权，积弊到此才显现。此后东汉日益衰败。诛阎显、立顺帝，是宦官做的；黜清河王、杀李固，是外戚做的。大臣都无从参与。</p><p>到了后期，梁冀危害严重，天下不能容，又借宦官的力量除掉他。宦官危害发展到极点，天下不能忍受，便召外地军队来清除他们。外兵进京，东汉的国运便完了。光武不任大臣的祸患，终究到了这一步。</p><p>君主不可能个个贤明。君主有不擅长的事，托付给大臣，这是朝廷应循的正道。事情从正道出发，成功的多，失败的少。遍观古今，大臣受命办事而发生意外祸患的，一定另有缘故。如今猜忌大臣，让别人得以乘虚而入，那些人不是外戚就是宦官。外戚、宦官交替屠灭，最后又召外兵来接替，唉，危险啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《汉光武下》。</p><p>组篇导读　刘秀兼擅文武，却为什么在政事上自任过多？上篇比较两汉的任贤，下篇沿着外戚、宦官与外兵的递进，追究大臣无权的后果。</p><p>组篇校读　底本为维基文库标点本《历代论》卷二，参校四库全书本《栾城后集》卷八，完整收录《汉光武》上、下两篇。「置力」与四库本「寘力」、「谶」与「䜟」属于异写，按底本文字。《史记·张丞相列传》记申屠嘉召邓通、请诛晁错，苏辙用以说明宰相曾有相当发言权。窦宪失势、外戚宦官轮番掌权和董卓入洛相隔数代，本文把它们串成因果链，是苏辙的制度史解释。</p><p>组篇按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B702#%E6%BC%A2%E5%85%89%E6%AD%A6%EF%BC%88%E4%B8%8A%EF%BC%89">《历代论》卷2·漢光武（上）</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B702#%E6%BC%A2%E5%85%89%E6%AD%A6%EF%BC%88%E4%B8%8B%EF%BC%89">《历代论》卷2·漢光武（下）</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B708">《栾城后集》卷8</a>：四库全书本，参校篇目及正文</li><li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7096">《史记》卷九十六</a>：张丞相列传附申屠嘉</li><li><a href="https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B71%E4%B8%8A">《后汉书》卷一</a>：光武帝纪上</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="黄宗羲"/>
+<title>奄宦上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">奄宦上</h1>
+  <p class="book-meta">明末清初　黄宗羲<span class="book-subtitle">《阉宦》组篇之 1／2</span></p>
+  <p class="book-intro">本篇属于指南所列《阉宦》。从「外朝成为内廷的执行者」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>奄宦上 · 外朝成为内廷的执行者</span></a></li><li><a href="#section-002"><span>奄宦上 · 天下缩到禁城之内</span></a></li><li><a href="#section-003"><span>奄宦上 · 内侍与师友各有职责</span></a></li><li><a href="#section-004"><span>奄宦上 · 内臣的尺度扩及外臣</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">奄宦上 · 外朝成为内廷的执行者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>奄宦之祸，历汉、唐、宋而相寻无已，然未有若有明之为烈也。汉、唐、宋有干与朝政之奄宦，无奉行奄宦之朝政。今夫宰相六部，朝政所自出也。而本章之批答，先有口传，后有票拟。天下之财赋，先内库而后太仓。天下之刑狱，先东厂而后法司。其他无不皆然。则是宰相六部，为奄宦奉行之员而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">本章：</span>臣下呈递的章奏。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">票拟：</span>内阁拟定对奏章的处理意见。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">太仓：</span>明代外朝掌公用财政的中央库藏。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">东厂、法司：</span>东厂为由宦官掌领的侦缉机构；法司为主管司法的正式部门。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>宦官造成的祸害，从汉、唐到宋接连不断，却没有像明代这么严重。汉、唐、宋有干预朝政的宦官，却没有专门奉行宦官意旨的朝政。宰相和六部原是朝政的发源处。可是章奏批答先由宫内口传旨意，再由内阁起草；天下钱粮先归内库，而后才到太仓；全国刑狱先由东厂处置，然后才轮到正式司法官署。其余无不如此。这样一来，宰相和六部只是照宦官的意思执行的官员罢了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">奄宦上 · 天下缩到禁城之内</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人主以天下为家，故以府库之有为己有，环卫之强为己强者，尚然末王之事。今也衣服、饮食、马匹、甲仗、礼乐、货贿、造作，无不取办于禁城数里之内，而外庭所设之衙门，所供之财赋，亦遂视之为非其有，哓哓而争。使人主之天下不过此禁城数里之内者，皆奄宦为之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">环卫：</span>围护宫禁的卫兵。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">末王：</span>末世的君主，有贬义。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">取办：</span>取用、采办。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">外庭：</span>即外廷，与宫禁内廷相对。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">哓哓：</span>争辩叫嚷，读 xiāo xiāo。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君主以天下为自己的家产，所以把官府库藏据为己有，把环绕护卫的兵力当作自己的力量，这还只是末代君王的做法。到了如今，服装饮食、马匹兵甲、礼乐器具、金帛财物、工艺制造，无不在禁城几里的范围内置办。于是外朝设置的官署，外朝提供的钱粮，反倒被看作不是君主自己的，内外喧嚷争夺。君主的天下竟只剩这片禁城，都是宦官造成的。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">奄宦上 · 内侍与师友各有职责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉、唐、宋之奄宦，乘人主之昏而后可以得志。有明则格局已定，牵挽相维，以毅宗之哲王，始而疑之，终不能舍之，卒之临死而不能与廷臣一见，其祸未有若是之烈也！且夫人主之有奄宦，奴婢也，其有廷臣，师友也。所求乎奴婢者使令，所求乎师友者道德。故奴婢以伺喜怒为贤，师友而喜怒其喜怒，则为容悦矣；师友以规过失为贤，奴婢而过失其过失，则为悖逆矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">牵挽相维：</span>各处相互牵连，彼此支撑。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">毅宗：</span>明朝末帝朱由检，年号崇祯。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">容悦：</span>表现出讨好取悦的态度。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉、唐、宋的宦官，要乘君主昏愚才得逞。明代的制度格局已经定下，各环节相互牵制；即使贤明如崇祯帝，起初怀疑他们，最终也离不开他们，结果临死不能与廷臣见一面。祸害没有像这样惨烈的。再说，君主身边的宦官是奴婢，外廷的官员是老师和朋友。对奴婢要求的是服从使唤，对师友要求的是引导道德。所以奴婢以善于看主人的喜怒为能；师友若跟着他的喜怒而喜怒，就是取悦讨好了。师友以指出过失为贤；奴婢若指责主人的过失，就是悖逆了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">奄宦上 · 内臣的尺度扩及外臣</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自夫奄人以为内臣，士大夫以为外臣，奄人既以奴婢之道事其主，其主之妄喜妄怒，外臣从而违之者，奄人曰：「夫非尽人之臣与，奈之何其不敬也！」人主亦即以奴婢之道为人臣之道，以其喜怒加之于奄人而受，加之于士大夫而不受，则曰：「夫非尽人之臣与，奈之何有敬有不敬也！盖内臣爱我者也，外臣自爱者也。」于是天下之为人臣者，见夫上之所贤所否者在是，亦遂舍其师友之道而相趋于奴颜婢膝之一途。习之既久，小儒不通大义，又从而附会之曰：「君父，天也。」故有明奏疏，吾见其是非甚明也，而不敢明言其是非，或举其小过而遗其大恶，或勉以近事而阙于古则，以为事君之道当然。岂知一世之人心学术为奴婢之归者，皆奄宦为之也。祸不若是其烈与！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">尽人之臣：</span>这里是说内外诸臣都属于君主。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">所贤所否：</span>君主认为谁贤能、谁不贤能。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">奴颜婢膝：</span>卑屈地迎合上位者。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">阙于古则：</span>搁置或回避古代的准则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>自从宦官被当成内臣，士大夫被当成外臣，宦官本来以服役的人侍奉君主。碰到君主没道理地喜怒，外臣不肯顺从，宦官便说：「他们不也全是君主的臣子吗，怎么这样不恭敬？」君主也把服役的人侍奉自己的道理当作臣道。自己的喜怒加给宦官，宦官承受；加给士大夫，士大夫却不承受，于是君主说：「他们不都全是我的臣子吗，怎么有的恭敬，有的不恭敬！内臣爱我，外臣爱惜自己。」于是天下做臣的人，见君主以此来断定谁贤谁不贤，便抛弃师友应尽的道义，纷纷走上卑躬屈膝的一条路。积习日久，不懂大义的儒者又附会说：「君主是父亲，是天。」所以我读明代奏疏，看到作者本来十分明白是非，却不敢明说，有的举出小过而略去大恶，有的只用近期的事情勉励君主，回避古代准则，认为事君之道原该如此。哪知道一代人的思想和学术竟一齐归于服侍君主，正是宦官造成的。祸害岂不严重到这个地步了么！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《奄宦上》。</p><p>组篇导读　黄宗羲先问宦官为什么能掌握外朝政务，再追问庞大的宫廷内侍体系出自谁的需要。全册按原书上、下两篇顺序收录。</p><p>组篇校读　底本采用维基文库《明夷待访录》录文，转为简体并调整引号与分段；保留有训诂意义的旧字。收录《奄宦上》《奄宦下》两篇。注释与今译为组篇新编。</p><p>指南题作「阉宦」，底本与海山仙馆丛书本分篇均作「奄宦上」「奄宦下」，两篇原题在分节中保留。末节「何常之有」据底本，SimpleLits 作「何尝之有」；上承嗣育之忧，下接尧舜禅让，以「常」解长久占有。</p><p>明代司礼监参与章奏批红，东厂参与侦缉刑狱，均可参看《明史》。本文说每项事务先经内廷、内廷之祸烈于历代，是黄宗羲针对明代政制的概括。「刑余之人」一段承袭作者时代对受宫刑者的贬断，此为作者论述中的偏见。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84#%E5%A5%84%E5%AE%A6">维基文库《明夷待访录·奄宦》</a>：录文底本</li><li><a href="https://simplelits.com/books/classical/classical-03881-%E6%98%8E%E5%A4%B7%E5%BE%85%E8%AE%BF%E5%BD%95/14">SimpleLits《明夷待访录·奄宦》</a>：公版原文简体录文，核对篇章及字句</li><li><a href="https://www.shidianguji.com/book/CADAL01020691/chapter/1kzwzeugyox6x">《海山仙馆丛书》本《明夷待访录》</a>：道光丁未镌本，识典古籍影像及录文</li><li><a href="https://ctext.org/mengzi/jin-xin-ii/zhs">《孟子·尽心下》</a>：「侍妾数百人」引语</li><li><a href="https://zh.wikisource.org/wiki/明史/卷304">《明史》卷三百零四《宦官一》</a>：明代内官机构和权力演变</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

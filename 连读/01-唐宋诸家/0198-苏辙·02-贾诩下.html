@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>贾诩下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">贾诩下</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《贾诩（上下）》组篇之 2／2</span></p>
+  <p class="book-intro">本篇属于指南所列《贾诩（上下）》。从「先胜后战」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下篇｜先胜后战</span></a></li><li><a href="#section-002"><span>下篇｜苻坚与谢安</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下篇｜先胜后战</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>用兵之难，盖有怵于外而动者矣。力之所及，而义不可，君子不为也；义之所可，而力不及，君子不强也。魏文帝始受汉禅，欲用兵吴、蜀，以问贾诩。诩曰：「吴、蜀虽蕞尔小国，依阻山水。刘备有雄才，诸葛亮善治国，孙权识虚实，陆逊见兵势，据险守要，泛舟江湖，皆难卒谋也。用兵之道，先胜后战，量敌论将，故举无遗策。臣窃料群臣，无权、备对，虽以天威临之，未见万全之势也。」帝不能用，遂兴江陵之役，士卒多死。</p><p>是时帝始受禅，欲以武功夸示四方，贪得幸胜，未暇虑兵败势屈之辱也。魏多谋臣，盖必有知之者矣，然皆莫敢言。诩能言之，可谓不怵于外矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">怵于外：</span>受到外来的刺激或压力，心神不定而行动。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">蕞尔：</span>微小的样子。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">卒谋：</span>仓促图取。卒通「猝」。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">先胜后战：</span>先具备取胜的条件再开战，语见《孙子·形》。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">天威：</span>天子的威势。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">势屈：</span>形势困窘，不得伸展。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>用兵的难处，有人在外来的刺激下就出兵了。力量所能及而道义不许可的，君子不做；道义所许可而力量不及的，君子不勉强去做。魏文帝刚接受汉的禅让，想对吴、蜀用兵，问贾诩。贾诩回答：「吴、蜀虽然是小国，却依靠山水险阻。刘备有雄才，诸葛亮擅长治国；孙权能识虚实，陆逊看得懂兵势，凭险守要，舟师活动在江河湖泊之间，都难以仓促图取。用兵之道，先具备取胜的条件再交战，衡量敌军和对方将领，这样每次行动才不会有遗漏的谋划。臣私下估计群臣，没有足与孙权、刘备匹敌的人，就算以天子的威势来压他们，尚看不出万全的形势。」魏文帝没有采用，发起江陵战事，士卒多有死亡。</p><p>当时魏文帝刚受禅，想向四方夸示武功，一心贪图收获、侥幸取胜，没顾上考虑兵败势穷的耻辱。魏国谋臣很多，定有人知道这个问题，却没人敢说。贾诩能够说出来，可称得上不受外界压力动摇。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">下篇｜苻坚与谢安</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>晋末苻坚拥百万之众，耻吴会之未服，欲一举下之，而不知晋之无衅。谢安乘苻坚之败，知中原之荡析，而不知江南之微弱，势必不能成大功。故苻坚至于失国，而谢安至于丧师。二人者皆耻不若人，怵于外之患也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">吴会：</span>大致指今江浙一带，此处以吴会代东晋。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">荡析：</span>动荡离析。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">丧师：</span>损失军队。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>晋末苻坚拥有百万之众，以江南没有归服为耻，想一举攻下，却不知道东晋没有足以趁机颠覆的内患。谢安趁苻坚失败，知道中原动荡分裂，却没认识到江南兵力薄弱，势必不能取得大功。所以苻坚到了亡国的地步，谢安也遭到丧师的损失。两人都是以不如别人为耻，这是受外物刺激而行动的祸患。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《贾诩下》。</p><p>组篇导读　赤壁之战前，贾诩建议曹操先安定荆州；曹丕准备攻吴时，他又劝先权衡力量。苏辙把这两次意见连起来，讨论如何对抗乘胜急进和以用兵求威的冲动。</p><p>组篇校读　底本为维基文库标点本《历代论》卷三，参校四库全书本《栾城后集》卷九，完整收录上、下两篇。下篇「晋未」依四库本改「晋末」，指东晋末段前秦与东晋的冲突；四库本姓字作「符」，沿用底本「苻」。上篇「其愚智盖以远矣」的「以」依四库本「巳」校作「已」。《三国志·贾诩传》载贾诩劝曹操安荆州及谏魏文帝伐吴；苏辙设想贾诩之谋可使孙权拒绝助刘、曹操不从刘晔之策是吸取赤壁教训，都是论者推断。</p><p>组篇按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B703#%E8%B3%88%E8%A9%A1%EF%BC%88%E4%B8%8A%EF%BC%89">《历代论》卷3·賈詡（上）</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B703#%E8%B3%88%E8%A9%A1%EF%BC%88%E4%B8%8B%EF%BC%89">《历代论》卷3·賈詡（下）</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B709">《栾城后集》卷9</a>：四库全书本，参校篇目及正文</li><li><a href="https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B710">《三国志》卷十</a>：贾诩传载两次进谏</li><li><a href="https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B714">《三国志》卷十四</a>：刘晔传载请取蜀</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

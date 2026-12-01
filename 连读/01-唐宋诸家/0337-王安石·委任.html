@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>委任 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">委任</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">责任、事权与信任</span></p>
+  <p class="book-intro">从汉初委任的成效，读到东汉三公有名无权的困境，再看文章如何将授权与相互信任连在一起。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>汉高祖如何授权</span></a></li><li><a href="#section-002"><span>有责任而无事权的弊端</span></a></li><li><a href="#section-003"><span>君臣推诚才能相互尽责</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">汉高祖如何授权</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人主以委任为难，人臣以塞责为重。任之重而责之重，可也；任之轻而责 之重，不可也。愚无他识，请以汉之事明之。高祖之任人也，可以任则任，可 以止则止。至于一人之身，才有长短，取其长则不问其短，情有忠伪，信其忠则不疑其伪。其意曰：“我以其人长于某事而任之，在他事虽短何害焉？我以其人忠于我心而任之，在它人虽伪何害焉？”故萧何刀笔之吏也，委之关中，无复西顾之忧。陈平亡命之虏也，出捐四万馀金，不问出入。韩信轻猾之徒也，与之百万之众而不疑。是三子者，岂素著忠名哉？盖高祖推己之心而寘于其心，则它人不能离间而事以济矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">塞责：</span>尽到应负的责任。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">刀笔之吏：</span>掌管刀笔文书的下级吏员。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">刀笔、关中：</span>萧何为汉高祖管理关中，供给军需。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">亡命之虏：</span>亡命逃亡之人。「虏」带贬意。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">寘：</span>放置、推置。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君主觉得慎重委任是难事，臣下把尽责当成重事。授予重权而要求承担重责可以，授予轻权却要求承担重责不可以。我的见识不多，愿拿汉朝的事来说明。高祖用人，可以委任就委任，应当停用就停用。至于个人才能有长短，采用长处便不追究短处；待人的心意有真伪，相信他的忠诚便不猜疑其虚假。高祖的意思是：「我因为他擅长某一件事，就让他办这件事，别的事不擅长又有什么害处？我因为他忠于我便委任他，他对别人不真诚又有什么害处？」所以萧何原是办理文书的小吏，高祖把关中交给他，便不再有回顾西方的忧虑。陈平是逃亡来投的人，高祖拿出四万多金让他使用，从不过问出入。韩信被看作轻浮狡黠的人，高祖交百万之众给他而不猜疑。这三人难道素来以忠诚闻名吗？是高祖推度自己的心，将它推置到三人的心里，旁人便不能挑拨离间，事情由此办成。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">有责任而无事权的弊端</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后世循高祖则鲜有败事，不循则失。故孝文虽爱邓通，犹逞申屠之志；孝武不疑金、霍，终定天下大策。当是时，守文之盛者，二君而已。元、成之后则不然，虽有何武、王嘉、师丹之贤，而胁于外戚竖宦之宠，牵于帷嫱近习之制，是以王道寖微，而不免负谤于天下也。中兴之后，唯世祖能驭大臣，以寇、邓、耿、贾之徒为任职，所以威名不减于高祖。至于为子孙虑则不然，反以元、成之后，三公之任多胁于外戚、竖宦、帷嫱近习之人而致败，由是置三公之任，而事归台阁，以虚尊加之而已。然而台阁之臣，位卑事冗，无所统一，而夺于众多之口，此其为胁于外戚、竖宦、帷嫱近习者愈矣。至于治有不进，水旱不时，灾异或起，则曰三公不能燮理阴阳而策免之， 甚者至于诛死，岂不痛哉！冲、质之后，桓、灵之间，因循以为故事。虽有李固、陈蕃之贤，皆挫于阉寺之手，其馀则希世用事全躯而已，何政治之能立哉？此所谓任轻责重之弊也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">邓通、申屠：</span>邓通为汉文帝宠臣；申屠嘉为丞相，曾责罚邓通。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">金、霍：</span>金日磾、霍光，受武帝临终委托。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">帷嫱近习：</span>宫中嫔妃和君主惯常亲近的人。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">世祖：</span>东汉光武帝刘秀。寇、邓、耿、贾指寇恂、邓禹、耿弇、贾复。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">台阁、燮理阴阳：</span>此处台阁指尚书台等实际处理政务的部门；燮理阴阳为调和阴阳，传统上可把灾异归责三公。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">策免、故事：</span>以书策免职；前例。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后世遵循高祖的办法，很少把事办坏；不照这办法做，就有损失。所以文帝虽然宠爱邓通，还能让申屠嘉依自己的意思办事；武帝不猜疑金日磾和霍光，最终确定国家大计。那一时期，守成最有成就的是这两位君主。元帝、成帝以后就不同了，虽有何武、王嘉、师丹等贤者，君主却受宠信的外戚宦官的胁迫，又受后宫和近臣的牵制，王道因此渐渐衰微，也不能免于天下人的非议。汉朝中兴以后，只有光武帝能驾驭大臣，使寇恂、邓禹、耿弇、贾复那一班人担起职任，所以威望不减于高祖。可是他替子孙考虑时便不同了，反而认为元帝、成帝以后，居三公之位的人多受外戚、宦官、嫔妃和近臣胁迫而失败，因此仍设置三公的职位，却把实际政务归给台阁，只给三公加上虚尊。然而，台阁官员地位低、杂事多，不能统掌政务，又受众口所牵夺，受外戚、宦官、后宫与近臣的胁迫反而更深。到政事没有进展，水旱失时，有时发生灾异，就说三公不能调和阴阳，一道文书罢免了他们，严重的甚至处死，怎不令人痛心？冲帝、质帝以后，桓帝、灵帝之间，沿用这个做法作为成例。虽然还有李固、陈蕃这样贤明的人，都受到宦官的摧折，其他人只是迎合当世、掌权以保全自身，怎么可能建立好的政治和教化呢？这就是委任太轻、追责太重的弊端。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">君臣推诚才能相互尽责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>噫！常人之性，有能有不能，有忠有不忠，知其能则任之重可也，谓其忠则委之诚可也。委之诚者人亦输其诚，任之重者人亦荷其重。使上下之诚相照，恩结于其心，是岂禽息鸟视而不知荷恩尽力哉？故曰：“不疑于物， 物亦诚焉。”且苏秦不信天下，为燕尾生，此一苏秦倾侧数国之间，于燕独以然者，诚燕君厚之之谓也。故人主以狗彘畜人者，人亦狗彘其行，以国士待人者，人亦国士自奋。故曰：常人之性，有能有不能，有忠有不忠，顾人君待之之意何如耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">禽息鸟视：</span>像鸟兽一样只知呼吸、注视，意谓毫无知觉和报答之意。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">尾生：</span>传说中守约而不顾性命的人，此处比喻苏秦效忠燕国。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">国士：</span>一国杰出之士。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉！常人的禀性，有擅长和不擅长的方面，有忠诚和不忠诚的时候。确知他能办，就可以重加任用；认定他忠诚，就可以诚心信托。诚心信托他，他也会竭尽自己的真诚；重加任用他，他也会担起这份重责。假使上下彼此以真诚相照，恩义结在臣下心中，他们怎么会像禽鸟一样无知，不懂得承受恩情而竭尽力量呢？所以说，对外人不存猜疑，外人也会真诚。况且苏秦对天下不守信用，却对燕国像尾生一样重信。同一个苏秦，周旋于诸国之间，只有对燕国如此，这正所谓燕君厚待他。所以君主把人当狗猪养，人也会当作狗猪那样行动；把人当国家杰出之士对待，人也会像国家杰出之士那样自勉奋发。所以说，常人的禀性，有擅长与不擅长的方面，有忠诚或不忠诚的时候，要看君主以怎样的心意待他罢了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《王临川集》卷六十九录文为底本，对校四库本。底本「相照，思结」「荷思」的两处「思」，四库本皆作「恩」；末段「于秦」四库本作「于燕」。下文言燕君厚待苏秦，且「荷恩」与上下推诚相承，三处取四库本。以光武帝为三公事权变化的起点，是作者对历史制度的归因。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7069#%E5%A7%94%E4%BB%BB">《王临川集》卷69 · 委任</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7069">《临川文集》（四库全书本）卷69</a>：同卷对校录文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

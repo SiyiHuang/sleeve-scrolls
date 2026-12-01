@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陆贽"/>
+<title>奉天论赦书事条状 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">奉天论赦书事条状</h1>
+  <p class="book-meta">唐　陆贽</p>
+  <p class="book-intro">德宗避兵奉天，中书拟好赦文，交陆贽审议。奏状先说旧式公文为何不足以救急，最后要求皇帝只承诺确有把握做到的事。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>例行赦文不足以解危</span></a></li><li><a href="#section-002"><span>兵役、财赋与刑政积成危局</span></a></li><li><a href="#section-003"><span>解围之后，还须得到人心</span></a></li><li><a href="#section-004"><span>罪己之辞应当具体而深切</span></a></li><li><a href="#section-005"><span>能做到的事才写入赦文</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">例行赦文不足以解危</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>右，隐朝奉宣圣旨，并以中书所撰赦文示臣，令臣审看可否。“如有须改张处，及事宜不尽，条录奏来者”。</p><p>臣谨如诏旨，详省再三，犹惧所见不周，兼与诸学士等参考得失。佥以为纲条粗举，文理亦通，事多循常，辞不失旧，用于平昔，颇亦可行，施之当今，则恐未称。何则？履非常之危者，不可以常道安；解非常之纷者，不可以常语谕。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">右：</span>公文套语，指所陈的事。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">隐朝：</span>两个古本电子录文均如此，确切训释待考，译作日前朝中接旨。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">中书：</span>中书省，掌出政令。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">改张：</span>改动、调整。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">诸学士：</span>在君主左右供职、起草诏令等的学士。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">未称：</span>不相称，不合当时情势。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>就上述事项，日前在朝中承圣旨，且承命阅看中书拟定的赦文，由臣审查是否可用。如有需要改动之处，或条文的意思还不周全，就逐条写下，奏报上来。臣按照诏旨，仔细审查了多次，还怕看得不周全，又和诸位学士共同参酌得失。众人都认为赦文的总纲已大致列出，文义也通顺，大多按常例办事，文辞不离旧式，平时使用，颇能行得通。用在今天，恐怕就不相称了。为什么？遇到非同寻常的危险，不能用寻常办法使人安定；化解非同寻常的纷乱，不能用寻常话语去晓谕。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">兵役、财赋与刑政积成危局</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自陛下嗣承大宝，志壹中区，穷用甲兵，竭取财赋。甿庶未达于暂劳之旨，而怨谘已深；昊穹不假以悔祸之期，而患难继起。复以刑谪太峻，禁防伤严，上下不亲，情志多壅。乃至变生都辇，盗据宫闱，九庙鞠陷于匪人，六师出次于郊邑，奔逼忧厄，言之痛心，自古祸乱所钟，罕有若此之暴。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">大宝：</span>帝位。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">中区：</span>中原，引申指治下的国土。「壹」指归于统一。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">昊穹：</span>苍天。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">九庙：</span>帝王的宗庙，此处代指皇朝基业。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">出次：</span>出外驻扎。「六师」原指天子六军。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">都辇、宫闱：</span>都城与皇宫。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>自陛下继承帝位，一心要使天下归于统一，竭尽力量动用军队，穷尽办法征取财赋。老百姓还不明白让他们辛苦一时的用意，怨愤已经很深；苍天没有再留出能悔改以免祸患的时日，灾难接连而起。处罚贬责又过于严厉，防范禁制也太苛严，上下不能相亲，彼此的实情和意愿阻塞难通。以致都城突发变乱，乱军占据皇宫，宗庙竟落到不法之徒手中，天子军队离朝驻到城郊，受逼奔走，遭遇危困，谈到此事实在痛心。自古灾祸和变乱集中发作，很少有这样猛烈的。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">解围之后，还须得到人心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今重围虽解，逋寇尚存，裂土假王者四凶，滔天僭帝者二竖，又有顾瞻怀贰，叛援党奸，其流实繁，不可悉数。皇舆未复，国柄未归，劳者未获休，功者未及赏，困穷者未暇恤，滞抑者未克伸，将欲纾多难而收群心，唯在赦令诚言而已。安危所属，其可忽诸！动人以言，所感已浅，言又不切，人谁肯怀？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">逋寇：</span>逃遁未平的叛众。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">四凶、二竖：</span>作者贬称割据称王的四人和僭号称帝的二人。割据者通常指朱滔、田悦、王武俊、李纳，僭帝者指朱泚、李希烈。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">顾瞻怀贰：</span>观望形势，怀有二心。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">皇舆未复，国柄未归：</span>天子尚未回都，主政权柄尚未复归；「皇舆」本指帝王车舆。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">滞抑：</span>申诉受阻或仕途受屈，此处泛指有冤屈未能昭雪者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今重围虽解，逃散的叛军尚存，分割国土擅自称王的有四个，罪恶滔天而僭称皇帝的有两个；还有观望形势、怀有二心，或与叛军相互援引、结党作恶的人，人数实在很多，算不过来。陛下还未回到都城，朝廷的权柄没有恢复，劳苦的人还没能休息，有功的人还来不及奖赏，困乏的人无暇抚恤，受压抑的人未得申明。想要解开多重危难、收拢众人的心，仅有一份诚恳的赦令可用。安危系于此事，怎么可以忽略呢？用话打动人，本来能引起的感动已浅，话再说不到切要处，谁肯心向朝廷？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">罪己之辞应当具体而深切</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔成汤遇灾而祷于桑野，躬自髡剔以为牺牲。古人所谓割发宜及肤，翦爪宜侵体，良以诚不至者物不感，损不极者益不臻。今兹德音，亦类于是，悔过之意，不得不深，引咎之辞，不得不尽，招延不可以不广，润泽不可以不宏，宣畅郁堙，不可不洞开襟抱，洗刷疵垢，不可不荡去瘢痕，使天下闻之，廓然一变，若披重昏而睹朗曜，人人得其所欲，则何有不从者乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">成汤祷于桑野：</span>与商汤遇旱、祷于桑林的传说相通。髡剔指剃除毛发，以自身作为祭品的说法用于说明诚意。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">德音：</span>施恩的诏令，此处指待定的赦文。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">郁堙：</span>被壅塞、不能发泄的怨情。「堙」读 yīn。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">瘢痕：</span>伤疤。疵垢、瘢痕以往政积弊与伤害作比。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>昔日成汤遇到灾害，在桑野祈祷，亲自剃去毛发，预备以自己作祭品。古人说剪去头发应触及皮肤，剪去指甲应伤到身体，正因为诚意不到，其它事物不会受感动；减损自己不到极处，增益也不会达到。这次宣布德泽的诏令也是如此，悔过不能不深，承担过错的话不能不说尽，招抚延纳不能不广，给予的恩泽不能不大。要使久积受阻的情志得到疏通，就不能不敞开胸怀；要清洗往日污垢，就不能不洗掉留下的伤痕。让天下听到赦令，心境开明而一变，像拨开昏暗见到阳光；人人得到他们希望得到的，又有谁不愿归顺呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">能做到的事才写入赦文</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>应须改革事条，谨具别状同进，除此之外，尚有所虞。窃以知过非难，改过为难；言善非难，行善为难。假使赦文至精，止于知过言善，犹愿圣虑，更思所难。《易》曰：“圣人感人心而天下和平。”夫感者，诚发于心，而形于事，人或未谕，而宣之以言，言必顾心，心必副事，三者符合，不相越逾，本于至诚，乃可求感。事或未致，则不如勿言，一亏其诚，终莫之信。伏惟陛下先断厥志，乃施于辞，度其可行而宣之，其不可者措之，无苟于言，以重其悔，言克诚而人心必感，人心既感而天下必平。事何可不详，言何可不务？罄输愚恳，伏听圣裁。谨奏。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">别状：</span>另列的奏状。本文提到另有逐条奏陈的具体修改。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">形于事：</span>在所办的事情、实际行为中体现出来。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">副：</span>相符。此处说行动应符合内心承诺。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">厥志：</span>陛下本人的决心。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">措之：</span>搁下。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">罄输愚恳：</span>把自己浅陋却诚恳的想法全数陈述出来。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>应当改革的条文，臣谨另具一份奏状一同呈上。除此之外，还有一件事可忧。臣私下以为，知道有错不难，改错才难；说善言不难，行善才难。即使赦文写到最精到的程度，也只是知错和说出善言，仍愿陛下多想想难做到的事。《易》说，圣人能感动人心，天下就和平。所谓感动，由内心的诚意发出，在实际的事情中表现出来；人或还不明白，再以话语告诉他们。话必须顾及实际用心，心必须与行动相副，三项互相符合，不相逾越，以至诚为本，才能期望感动人。事情做不到，就不如不说。一点损坏诚信的事，会使人再也不信你。恳请陛下先下定决心，再写入文字；估量可以施行的就宣告，不可施行的就放下，别草率许诺，使应该悔过的事越发严重。话能实诚，人心必受感动；人心受感动，天下才可安定。事情怎么能不详审，话怎么能不认真措置？臣已尽述衷肠，伏听陛下裁定。谨奏。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为《全唐文》卷四六九电子录文，导航题作《奏天论赦书事条状》，篇首按陆贽奏草本、指南作《奉天论赦书事条状》。中国哲学书电子化计划所录《陆宣公集》奏草本与《全唐文》录文对读，按文义改「旋」为「施」，补「甿」，校补两处否定与「度」，正文改「求盛」为「求感」。另参四库本《文章辨体汇选》卷一六〇确定「不如勿言」。原文「别状」是奏书所指的另件，本篇依三种录文均到「谨奏」或「谨进」为止。</p><p>小标题为编者所加。词句注释与现代汉语译文为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%A5%8F%E5%A4%A9%E8%AB%96%E8%B5%A6%E6%9B%B8%E4%BA%8B%E6%A2%9D%E7%8B%80">《全唐文》卷四六九《奉天论赦书事条状》</a>：底本，页面标题误作「奏天」</li><li><a href="https://ctext.org/wiki.pl?chapter=740173&amp;if=gb">《陆宣公集》奏草卷一至卷三</a>：同篇对校</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%96%87%E7%AB%A0%E8%BE%A8%E9%AB%94%E5%BD%9A%E9%81%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7160">四库本《文章辨体汇选》卷一六〇</a>：选本对照</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

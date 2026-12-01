@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="司马迁"/>
+<title>史记·伯夷列传 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">史记·伯夷列传</h1>
+  <p class="book-meta">西汉　司马迁<span class="book-subtitle">《史记》卷六十一·列传第一</span></p>
+  <p class="book-intro">司马迁把伯夷、叔齐的故事放在列传第一篇。先读他怎样比较经书与传闻，再留意「有德之人会得到什么」怎样转成「有德之人为何会被后世记住」。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>经书、传闻与让国者</span></a></li><li><a href="#section-002"><span>孤竹让位、扣马进谏与采薇</span></a></li><li><a href="#section-003"><span>天道是否佑善</span></a></li><li><a href="#section-004"><span>各从其志与身后成名</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">经书、传闻与让国者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫学者载籍极博，犹考信于六艺。《诗》《书》虽缺，然虞夏之文可知也。尧将逊位，让于虞舜，舜禹之间，岳牧咸荐，乃试之于位，典职数十年，功用既兴，然后授政。示天下重器，王者大统，传天下若斯之难也。而说者曰尧让天下于许由，许由不受，耻之逃隐。及夏之时，有卞随、务光者。此何以称焉？太史公曰：余登箕山，其上盖有许由冢云。孔子序列古之仁圣贤人，如吴太伯、伯夷之伦详矣。余以所闻由、光义至高，其文辞不少概见，何哉？</p><p>孔子曰：「伯夷、叔齐，不念旧恶，怨是用希。」「求仁得仁，又何怨乎？」余悲伯夷之意，睹轶诗可异焉。其传曰：</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">六艺：</span>这里指六经。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">岳牧：</span>传统说法中的四岳和各州之长。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">典职：</span>主持所任职务。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">重器：</span>重大的器物，喻君位与国家。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">许由、卞随、务光：</span>传说中拒绝受让天下的隐士。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">冢：</span>坟墓。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">不少概见：</span>连一点大概的事迹也看不到。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">是用希：</span>因此很少。「用」表原因，「希」同「稀」。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">轶诗：</span>未列入传世经典、另外流传的诗。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>学者能见到的典籍极其丰富，判断哪些说法可信，还是要从六经考证。《诗》《书》虽有散失，虞、夏的记载却还可以由此了解。尧将退位，让位于有虞氏的舜；舜传至禹的过程中，岳、牧都来举荐。继位的人先在职务上试用，主持政务数十年，功业已经建立，才交付国政。这表明天下是一件重器，是王者传承的大统，把天下传给别人，慎重到这样的地步。可是传说的人讲，尧把天下让给许由，许由不接受，并以此为耻，逃去隐居。到了夏代，又有卞随、务光这样的人。根据什么记述他们呢？太史公说：我登上过箕山，据说山上有许由的坟墓。孔子列举古代仁人圣贤，像吴太伯、伯夷这一类，说得很详尽。据我所闻，许由、务光坚守的道义极高，相关事迹却连一点梗概也没见载于这些文字，为什么呢？</p><p>孔子说：「伯夷、叔齐不记人从前的坏处，所以怨恨很少。」又说：「求仁而得到了仁，还有什么可怨恨的呢？」我为伯夷的心意感到悲伤，看到那首流传在经籍之外的诗，觉得有值得诧异的地方。有关他们事迹的传述这样说：</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">孤竹让位、扣马进谏与采薇</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>伯夷、叔齐，孤竹君之二子也。父欲立叔齐，及父卒，叔齐让伯夷。伯夷曰：「父命也。」遂逃去。叔齐亦不肯立而逃之。国人立其中子。</p><p>于是伯夷、叔齐闻西伯昌善养老，盍往归焉。及至，西伯卒，武王载木主，号为文王，东伐纣。伯夷、叔齐叩马而谏曰：「父死不葬，爰及干戈，可谓孝乎？以臣弑君，可谓仁乎？」左右欲兵之。太公曰：「此义人也。」扶而去之。</p><p>武王已平殷乱，天下宗周，而伯夷、叔齐耻之，义不食周粟，隐于首阳山，采薇而食之。及饿且死，作歌。其辞曰：「登彼西山兮，采其薇矣。以暴易暴兮，不知其非矣。神农、虞、夏忽焉没兮，我安适归矣？于嗟徂兮，命之衰矣！」</p><p>遂饿死于首阳山。由此观之，怨邪非邪？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">孤竹：</span>商周之际的古国。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">盍：</span>何不。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">木主：</span>木制神主牌。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">爰及干戈：</span>于是动用兵器。干为盾，戈是兵器。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">兵之：</span>用兵器伤害、杀死他们。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">太公：</span>吕尚，即姜太公。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">宗周：</span>尊周为宗主。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">首阳山：</span>传说中夷齐饿死处，历代有不同地望说。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">薇：</span>可采食的野生植物，古书所指物种解释不一。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">徂：</span>往，这里指将死。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>伯夷、叔齐是孤竹国君的两个儿子。父亲想立叔齐，父亲去世后，叔齐把君位让给伯夷。伯夷说：「立你是父亲的命令。」于是逃走了。叔齐也不肯继位，随之逃离。国人便拥立了排行居中的儿子。</p><p>后来，伯夷、叔齐听说西伯姬昌善待老人，心想何不前去归附。等到了那里，西伯已死。武王用车载着父亲的木制神主，尊号为文王，向东讨伐纣。伯夷和叔齐拦住车马进谏，说：「父亲死了还没有安葬，就发动战争，可以叫孝吗？身为臣下却杀君主，可以叫仁吗？」武王身边的人想用兵器杀他们。太公说：「这两个人有义。」便令人扶他们离开。</p><p>武王已经平定殷商之乱，天下尊周为宗主，伯夷、叔齐却认为这令人羞耻，依自己认定的义不肯吃周朝的粮食。他们隐居在首阳山，采野菜充饥。饿得快要死时，他们作了一首歌。歌词说：「登上那座西山啊，采那里的薇菜。用一种暴虐替代另一种暴虐啊，他们竟不知道这是错的。神农和虞、夏的时代转瞬消逝啊，我能够投归何处？唉，就要离去了啊，我的命运何其衰败！」</p><p>两个人就这样饿死在首阳山。由此看，他们有怨呢，还是没有怨呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">天道是否佑善</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：「天道无亲，常与善人。」若伯夷、叔齐，可谓善人者非邪？积仁絜行如此而饿死！且七十子之徒，仲尼独荐颜渊为好学。然回也屡空，糟糠不厌，而卒蚤夭。天之报施善人，其何如哉？盗跖日杀不辜，肝人之肉，暴戾恣睢，聚党数千人横行天下，竟以寿终。是遵何德哉？此其尤大彰明较著者也。若至近世，操行不轨，专犯忌讳，而终身逸乐，富厚累世不绝。或择地而蹈之，时然后出言，行不由径，非公正不发愤，而遇祸灾者，不可胜数也。余甚惑焉，傥所谓天道，是邪非邪？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">常与善人：</span>与，扶助。见传世《老子》第七十九章。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">絜行：</span>清洁的操行。「絜」在此同「洁」。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">不厌：</span>吃不饱。「厌」通「餍」。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">盗跖：</span>先秦两汉文献里的暴盗形象。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">肝人之肉：</span>据字面作以人的肉为肝而食，用以极言其残暴。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">由径：</span>从偏窄的小路走，喻取不当的捷径。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">傥：</span>倘若，含试探疑问。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说：「天道不偏爱谁，总是帮助善人。」像伯夷、叔齐这样的人，难道不能叫善人吗？像这样积累仁德、保持清白的操守，却饿死了！再看孔子的七十来个弟子，孔子单单推许颜渊好学。然而颜回常常穷得一无所有，连糟糠也吃不饱，最后还早早死去。上天这样报答善人，究竟算什么呢？盗跖天天杀害无辜，把人的肉当肝来吃，残暴放纵，聚集几千人横行天下，竟活到寿终。这又是遵循了什么德行呢？以上是格外突出、明白显著的例子。说到近世，有些人行为不合规矩，一味触犯禁忌，却终身安逸快乐，富足殷厚，接连几代享用不尽。也有人选择可行之处才踏上去，到合适的时候才开口，行为不走小路，没有公正的理由就不激愤发作，却遇到灾祸，这样的人数不胜数。我真感到迷惑。那所谓的天道，究竟对不对呢？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">各从其志与身后成名</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子曰「道不同不相为谋」，亦各从其志也。故曰「富贵如可求，虽执鞭之士，吾亦为之。如不可求，从吾所好」。「岁寒，然后知松柏之后凋」。举世混浊，清士乃见。岂以其重若彼，其轻若此哉？</p><p>「君子疾没世而名不称焉。」贾子曰：「贪夫徇财，烈士徇名，夸者死权，众庶冯生。」「同明相照，同类相求。」「云从龙，风从虎，圣人作而万物睹。」伯夷、叔齐虽贤，得夫子而名益彰。颜渊虽笃学，附骥尾而行益显。岩穴之士，趣舍有时若此，类名堙灭而不称，悲夫！闾巷之人，欲砥行立名者，非附青云之士，恶能施于后世哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">道不同：</span>引自《论语·卫灵公》。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">执鞭之士：</span>手持鞭子的低级执事；旧注有释为守门、治市场或御车之役。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">没世：</span>终了此生。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">贾子：</span>贾谊。这几句见《鵩鸟赋》。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">徇：</span>追逐并以身相赴。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">冯生：</span>凭依生存，以活命为重。「冯」读 píng。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">云从龙，风从虎：</span>见《周易·乾·文言》，用以比喻同类相应。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">骥尾：</span>良马的尾巴，喻依附贤者而得以显达。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">青云之士：</span>地位、声名显达的人。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">施：</span>延展，传布。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：「道路不同，不在一起谋划。」那也就是各自遵从自己的志向。所以他说：「富贵如果是可以求得的，即使做个手拿鞭子的小吏，我也去做。如果不可求得，我就依从自己的爱好。」又说：「到了天气寒冷的时候，才知道松柏比其他树木晚凋谢。」举世混浊之时，清白的人才显出来。难道是因为他们把一方看得那样重，把另一方看得这样轻吗？</p><p>「君子忧心终了一生，名声却没有人称说。」贾谊说：「贪婪的人把自己交给财利，重节义的人把自己交给名声，好夸耀的人为权势而死，平常百姓凭依生存而活。」「同样明亮的东西互相照映，同类互相寻求。」「云追随龙，风追随虎，圣人兴起，万物由此显现。」伯夷、叔齐虽然贤德，得到孔子表彰，名字才更加显扬。颜渊虽然勤奋好学，依随孔子，他的品行才越发显明。岩穴里的隐士，有时在取舍上也能做到这种地步，却多半声名埋没，无人称道，可悲啊！住在市井里巷的普通人，想砥砺操行、树立声名，若没有享有盛名的士人可以依附，又怎能使自己的声名流传到后世呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库点校录文《史记》卷六十一，收自「夫学者载籍极博」至「恶能施于后世哉」的全部传文。以中国哲学书电子化计划《史记集解》卷六十一录文对照，底本「积仁絜行」另本作「积仁累行」，本册从底本，解为积累仁德、操守洁净。「不可胜数」对校录文作「不可称数」，不影响句旨。</p><p>孔子两语分见《论语·公冶长》《论语·述而》，「天道无亲，常与善人」见传世《老子》第七十九章。史家明确将箕山墓冢称为传闻，采薇歌也标为「轶诗」。这些材料如何形成，可以与本篇运用它们所作的道德论证分别考察。</p><p>分节标题、注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/史記/卷061">《史记》卷六十一《伯夷列传》</a>：录文底本</li><li><a href="https://ctext.org/wiki.pl?chapter=668272&amp;if=gb">《史记集解》卷六十一</a>：对照录文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

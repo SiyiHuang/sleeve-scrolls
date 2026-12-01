@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>任相 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">任相</h1>
+  <p class="book-meta">北宋　苏洵</p>
+  <p class="book-intro">苏洵区分任相与任将，把礼遇和问责放到一起讨论。他用贾谊对大臣受辱的批评，反观近世宰相的处境。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>宰相与将帅如何分别任用</span></a></li><li><a href="#section-002"><span>礼遇和责任为什么需要并存</span></a></li><li><a href="#section-003"><span>汉文帝时的议论与近世的待遇</span></a></li><li><a href="#section-004"><span>失礼会怎样损及问责</span></a></li><li><a href="#section-005"><span>礼与责任也符合君相的利益</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">宰相与将帅如何分别任用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之善观人之国者，观其相何如人而已。议者常曰：将与相均。将特一大有司耳，非相侔也。国有征伐而后将权重。有征伐无征伐，相皆不可一日轻。相贤耶，则群有司皆贤，而将亦贤矣。将贤耶，相虽不贤，将不可易也。故曰：将特一大有司耳，非相侔也。任相之道与任将不同。为将者大概多才而或顽钝无耻，非皆节廉好礼不可犯者也。故不必优以礼貌，而其有不羁不法之事，则亦不可以常法御。何则？豪纵不趋约束者，亦将之常态也。武帝视大将军，往往踞厕，而李广利破大宛，侵杀士卒之罪则寝而不问。此任将之道也。若夫相，必节廉好礼者为也，又非豪纵不趋约束者为也，故接之以礼而重责之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">有司：</span>掌管一定事务的官员。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">侔：</span>相当。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">踞厕：</span>坐在厕侧、床边的说法均见训释。典出《史记·汲郑列传》「上尝踞厕而视之」，文中用以表示接见随便。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">李广利：</span>汉武帝时将领，曾远征大宛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古时善于审视别国的人，看看该国的宰相是怎样的人就够了。议论者常说，将与相的地位相等。其实将帅只是一个职权较大的主管官，还不能与宰相相提并论。国家有征讨时，将的权才重。无论有无征讨，宰相一天也不能轻视。宰相贤能，则各主管官都会贤能，将帅也能选得贤能。将帅若贤能，即使宰相并不贤能，将也不能随时换掉宰相。所以说，将帅只是一个职权较大的主管官，不能与宰相相比。任用宰相与任用将帅的办法不同。做将的人大多有才干，其中有些人冥顽迟钝、不知羞耻，并非个个都持守节操、廉正好礼，容不得别人冒犯。所以不必以隆重的礼节和态度优待他们。他们有不受拘束、不循法的举动，也不能全按平常的法则管束。为什么？豪放恣纵、不肯就范，也是将帅常有的情态。汉武帝见大将军，常随意坐在厕边。李广利攻破大宛，虐杀士卒的罪却搁置不问。这就是任用将帅的方法。至于宰相，必须由有节操、廉洁、好礼的人担任，也不当由豪纵而不肯受约束的人担任。所以要以礼相待，同时严责其职。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">礼遇和责任为什么需要并存</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古者相见于天子，天子为之离席起立，在道，为之下舆，有病，亲问，不幸而死，亲吊。待之如此其厚，然其有罪亦不私也。天地大变，天下大过，而相以不起闻矣，相不胜任，策书至而布衣出府免矣。相有他失，而栈车牝马归以思过矣。夫接之以礼，然后可以重其责而使无怨言。责之重，然后接之以礼而不为过。礼薄而责重，彼将曰：主上遇我以何礼，而重我以此责也，甚矣。责轻而礼重，彼将遂弛然不肯自饬。故礼以维其心，而重责以勉其怠，而后为相者，莫不尽忠于朝廷而不恤其私。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">以不起闻：</span>传达宰相因变故闭门引咎、不能起视事的消息。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">策书：</span>皇帝任免大臣时所用的文书。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">栈车牝马：</span>简陋的车和母马，指免相退归时的规格。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">自饬：</span>约束、整治自己。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古时候宰相去见天子，天子会为他离席起立，在路上遇见他则下车。他生病，天子亲自去探问。他不幸去世，天子亲自吊唁。待遇如此优厚，他若有罪，也不徇私。天地出现重大变异，天下发生重大过失，宰相便不上朝，呈报引咎。宰相不能胜任，免职的策书一到，就换上布衣走出相府，被免了职。宰相还有其他过失，就坐着简陋的车，驾着母马回去反省。以礼相待，才能使他的责任很重而没有怨言。把责任定得重，礼遇厚一些也就不算过分。礼遇薄而要求严，他会说，君主用什么礼节待我，却把这样重的责任加给我，太过分了吧。责任轻而礼遇重，他就会放松，不能自我约束。因此，用礼维系他的心志，用严格的问责使他奋勉、免得懈怠，做宰相的人才能全心为朝廷效忠，顾不得自己的私利。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">汉文帝时的议论与近世的待遇</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾观贾谊书，至所谓“长太息者”，常反复读不能已。以为谊生文帝时，文帝遇将相大臣不为无礼，独周勃一下狱，谊遂发此。使谊生于近世，见其所以遇宰相者，则当复何如也？夫汤、武之德，三尺竖子皆知其为圣人，而犹有伊尹、太公者为师友焉。伊尹、太公非贤于汤、武也，而二圣人者，特不顾以师友之，以明有尊也。噫！近世之君姑勿责于此，天子御坐，见宰相而起者有之乎？无矣。在舆而下者有之乎？亦无矣。天子坐殿上，宰相与百官趋走于下，掌仪之官名而呼之，若郡守召胥吏耳。虽臣子为此亦不为过，而尊尊贵贵之道，不若是亵也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">长太息者：</span>贾谊《治安策》开头论政语，文中借指关于大臣被系与刑辱的议论。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">周勃一下狱：</span>周勃曾被告谋反，下狱后获释。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">掌仪之官：</span>掌管朝仪的官。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">尊尊贵贵：</span>对处于尊位的人以尊礼相待，对位居贵爵的人以相应礼节相待。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我读贾谊的上书，读到他说的那些值得长叹的事，往往反复读，不能停下来。贾谊生在汉文帝时，文帝对将、相、大臣还不算无礼，不过周勃有一次被关进监狱，贾谊就发出这番议论。倘若贾谊生在近世，看见近世对待宰相的办法，又将怎么说呢？商汤、周武王的德行，连孩童也知道那是圣人。他们还分别把伊尹、太公当作师友。伊尹、太公的贤能并不超过汤、武，二位圣人却不在意高下，仍然以师友待之，表明有所敬重。唉，姑且不以这点要求近世君主。天子就座，看见宰相会站起来吗？已经没有了。天子乘车时为宰相下车吗？也没有了。天子坐在殿上，宰相与百官在殿下小步奔走，掌礼仪的官叫着宰相的名字呼唤他，就像郡守传呼小吏罢了。以臣子的身份行这样的礼，即使这样也算不得过分。但尊重地位崇高的人、礼遇身居贵位的人的原则，没有这样轻慢的。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">失礼会怎样损及问责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫既不能接之以礼，则其罪之也，吾法将亦不得用。何者？不果于用礼而果于用刑，则其心不服。故法曰：有某罪则加之以某刑。及其免相也，既曰有某罪，而刑不加焉，不过削之以官而出之大藩镇。此其弊皆始于不为之礼。贾谊曰：“中罪而自弛，大罪而自裁。”夫人不我诛，而安忍弃其身，此必有大愧于其君。故人君者，必有以愧其臣，故其臣有所不为。武帝尝以不冠见平津侯，故当天下多事，朝廷忧惧之际，使石庆得容于其间而无怪焉。然则必其待之如礼，而后可以责之如法也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">中罪而自弛：</span>贾谊论大臣犯中等罪时自行解职、听命处置。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">平津侯：</span>公孙弘，汉武帝时曾任丞相，封平津侯。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">石庆：</span>汉武帝时继公孙弘等人任丞相，以谨慎自保著称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>既然不能以礼相待，宰相有罪时，法律也恐怕用不上了。为什么？君主不肯好好施礼，却很果断地加刑，宰相心里便不服。法律规定，有某罪就用某刑。等到免他的职，既说他有某种罪，却不加那种刑，只给他降官，调往一个大藩镇罢了。这些弊病，都从不对他行礼开始。贾谊说，大臣犯中等罪，就自行解职待罪，犯大罪，就自尽。别人不杀我，我怎么忍心放弃自己的性命？主动这样做，必定是对君主深感惭愧。所以君主必须做得到让臣子对自己惭愧，臣子才会有所不做。汉武帝曾经不戴帽子就接见平津侯。因此，天下多事、朝廷忧惧的时候，却能容许石庆那样的人在相位上保全自己，没人觉得奇怪。可见，一个君主必须能按照礼数对待宰相，才可以按照法度追究他的责任。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">礼与责任也符合君相的利益</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且吾闻之，待以礼，而彼不自效以报其上；重其责，而彼不自勉以全其身，安其禄位，成其功名者，天下无有也。彼人主傲然于上，不礼宰相以自尊大者，孰若使宰相自效以报其上之为利。宰相利其君之不责而丰其私者，孰若自勉以全其身，安其禄位，成其功名之为福。吾又未见去利而就害、远福而求祸者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">自效：</span>亲自尽力报效。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">丰其私：</span>增加自己的私利。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>况且我听说，君主礼遇宰相，宰相却不尽力报答君主，君主严格要求宰相，宰相却不自我勉励以保全自身、安处禄位、成就功名，这样的事天下没有。君主高高在上，傲慢不礼，用轻视宰相的方式抬高自己，哪里比得上使宰相竭力报效自己有利？宰相以君主不追责为有利，藉此增添私利，哪里比得上自我勉励、保全自己、稳住禄位、成就功名所得的福分？我也没见过谁舍弃利益去追求损害，远离福分去求取祸患的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷四。与《四库全书》本卷四对看，其「非相侔也」与底本一致。此句指将帅不能与宰相等量齐观，下文「将不可易」省略了所换对象，读作将帅无权换掉宰相。贾谊原议可参读《汉书·贾谊传》。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E5%9B%9B%C2%B7%E8%A1%A1%E8%AB%96%E4%B8%8A">《嘉祐集》卷四《衡论上》</a>：底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：对校卷四</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7048">《汉书》卷四十八《贾谊传》</a>：所引贾谊上疏的史籍出处</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

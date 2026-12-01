@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="顾炎武"/>
+<title>生员论下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAO8AA0AAAAABjgAAANtAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYQWHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhtPBVGUC0oO8sWBbUw76CLEMMMIkYfjvsMVu1qAAxEs0diEneD5HCvfT3Y5RwBlgPEHqgoQZKeWJMkq9JQs3/82D2t7y4s/AlNLIhL9cMsjZtx3OUY6AZ//7+7TFVrljLf33yiWTGiVqVMpFzCKjz3/t1DXNKz2/ueWl7ZmhKSv09tx6KFZvH0OPBTWliKkZp5NE41MJSQW9cpUmnVttOBRiEhw+gbrvVOtiRswxJW40kFT7srElSt9Yu0KPdbMjJZFPqJ8QKdMRencWlNtx2bYCabOnTW1dnIWnIgvvWfy0o/dgl8zdY0F99RI2/m4Mm136ihPaQK/NRjH3pbZlk3mbPxQkZg0Oclyx+8BQN0BoBSCklnp1uz9Z+V9ndXRXSQW+OdJiMyPXMyLT7z6TfTd54+1hZHo9g9YSYt60L3L8QhFDQanuC82rN4LP3+T13mVF9FLBgpnxHiPXZt32NKY/IwIPkWUrTr5HiW3vp6jJYgADCEAYAcbWMEM+1Wwz2NdeR3knhtO7b7pqpusdXs77jGX2sTEDQUMYLttUpPFxy0T4gfs6jzkt8245Ivl+xSQnO31z1NfrMCW+BvMuuV/c/6uwDExVhJb/XKB8la7Py9A96/zxV64iXnhBX9xZ2cxl1hskaVOs+c+87CLbGjtKZzXZ5+044SUoBk70jeAm7sKU9+4W9nR07n/P3n+QgEh6vHoyVO3V8hv32CpUMACpFKI47X+Lq1woAbUcoBZVQJkLY02PQAeoqrwYMkee4DUDfT+VB/0ETKAAMg/FQGVaAT0/t4lD+diCFE9B7ZSwIL6eCPfFQQBAv4n71IzPq3LGP0voPVvgK/n/Ia3O/5v26+HAWgUAALTE/7dXvFEZ44k7QixLcwHCgiwFYN4gsBCUOcWap3dinSOWnUbqwe7vZz2d/uoDOPSmZhKGmpquspw6roeYsGQcigeVDpVBTFiMBBnKpki4Lt1kQ95Iuin4sKAUBDB/OWx+8Y+eOnN6k/IQgbVPXfy2qdUNqxH9FTUNNUMKWyBL3CEqGOqVAFQp4tO05sOu2MJSsZLDSy1Ux3t9M++JmJq5m5m6+BoZ2bvOr1mCADOKQjhGKimpLxs5JjsvnRZ1a76QvahSr8/NRkYAEi91i02SybU36RRX9W/GaHb54BsGWW9nz4AAAA=) format("woff2");unicode-range:U+2CBA2;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">生员论下</h1>
+  <p class="book-meta">明末清初　顾炎武<span class="book-subtitle">《生员论（上、中、下）》组篇之 3／3</span></p>
+  <p class="book-intro">本篇属于指南所列《生员论（上、中、下）》。从「保留学校与开辟荐举渠道」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>生员论下 · 保留学校与开辟荐举渠道</span></a></li><li><a href="#section-002"><span>何时补缺以及为何要开放荐举</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">生员论下 · 保留学校与开辟荐举渠道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问曰：废天下之生员，则何以取士？曰：吾所谓废生员者，非废生员也，废今日之生员也。请用辟举之法，而并存生儒之制，天下之人，无问其生员与否，皆得举而荐之于朝廷，则我之所收者，既已博矣，而其廪之学者为之限额，略仿唐人郡县之等：小郡十人，等而上之，大郡四十人而止；小县三人，等而上之，大县二十人而止。约其户口之多寡，人材之高下而差次之，有阙则补，而罢岁贡举人之二法。其为诸生者，选其通隽，皆得就试于礼部，而成进士者，不过授以簿尉亲民之职，而无使之骤进，以平其贪躁之情。其设之教官，必聘其乡之贤者以为师，而无隶于仕籍；罢提学之官，而领其事于郡守。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">辟举：</span>征辟与荐举。顾氏反对选官资格独由现行生员制度发出。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">廪：</span>官府供给口粮、津贴。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">岁贡：</span>生员按年由地方贡送中央的一种方式。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">簿尉：</span>主簿、县尉，此处用以概括应从基层实务做起的职务。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">提学：</span>掌管地方学校、科举选试等事务的职官。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：废止天下生员制度，又靠什么来录取人才呢？我说：我说的废掉生员，并不是彻底废掉生员，废掉的是现在的生员制度。请采用征辟荐举的办法，同时保留培养学生的制度。天下人无论是不是生员，都可以有人把他荐举给朝廷，这样国家选取的人已经很广；但在学校由官府给以廪食的学生，要限定人数。大致仿照唐人郡县设学的等级，小郡十个人，分等逐级增上，大郡四十人为限；小县三人，逐级往上，大县二十人为限。参酌各地户口多寡、人才等第排列，空缺则补，废罢岁贡和举人两种旧办法。诸生之中经过选拔而通达才华出众者，都可以到礼部应试。成为进士也不过授给主簿、县尉等亲理民务的职务，不让他们迅速高升，来平抑贪求和急躁的心理。国家设置教职，必须聘当地贤者做老师，无须使其隶属于官员名籍；撤销提学官，由郡守负责此事。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">何时补缺以及为何要开放荐举</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>此诸生之中，有荐举而入仕者；有考试而成进士者；亦或有不率而至于斥退者；有不幸而死，及衰病不能肄业，愿给衣巾以老者。阙至于二人三人，然后合其属之童生，取其通经能文者以补之。然则天下之为生员者少矣。少则人重之，而其人亦知自重。为之师者不烦于教；而向所谓聚徒合党，以横行于国中者，将不禁而自止。若夫温故知新，中年考较，以蕲至于成材，则当参酌乎古今之法，而兹不具论也。或曰：天下之才，日生而无穷也，使之皆壅于童生，则奈何？吾固曰：天下之人，无问其生员与否，皆得举而荐之于朝廷，则取士之方，不恃诸生之一途而已也。夫取士以佐人主理国家，而仅出于一涂，未有不弊者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">不率：</span>不遵守规程。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">肄业：</span>继续修习学业。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">衣巾：</span>生员衣服冠巾，此处指准许保留其身份标志。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">童生：</span>尚未取得生员资格、准备参加选试的人。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">考较：</span>考核比较。蕲（qí），希望。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这些生员中，有经荐举而做官的，有考中进士的，也会有不遵规程而被斥退的；还有不幸去世的，或老病不能继续学业、希望给以生员衣巾让他终老的。等有了二三人空额，再集合所属地区的童生，录取通晓经典、能够作文的人来补。这样天下的生员就少了。人数少，人们便看重他们，他们也懂得自重。教师不用疲于应付教学，从前那种聚徒结党、横行地方的情形，不必禁止也会自己停歇。至于温习旧学而获得新知，中途设置考核比较，期望他们终能成才，则应当参酌古今办法，这里不把它详论。有人说：天下每天都有新人才出来，没有穷尽，如果全把他们堵在童生的身份里，怎么办？我本来说了，天下人无论是不是生员，都可以有人推荐给朝廷，选才的办法并不倚赖诸生一途。选取人才来辅助君主治理国家，如果只能出自一条途径，从没有不出弊病的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《生员论下》。</p><p>组篇导读　从免役、请托和应试训练读起，看顾炎武提出如何在保留学校的同时改变取士路径。</p><p>组篇校读　底本为维基文库《顾亭林文集》卷一，完整收录《生员论》上、中、下三篇。对读识典古籍《亭林诗文集》三篇录文。上篇「如骛」识典录作「如鹜」，前者可按趋驰理解，组篇保留底本并译出纷纷奔走之意。中篇「群起而哄」识典另录「𬮢」，字形有别，按喧扰义译。下篇识典篇末有「亭林文集卷之一终」，属于卷末题记。</p><p>生员人数及请托比例是顾炎武在文中用来论证的估算，不据此推断每县实况。「废生员」所针对的是当时的制度，下篇明说仍保留生儒培养，并用荐举打开相对独立的入仕渠道。 “一县之地有十万顷”两例用来说明差役负担转嫁，并非实地统计。</p><p>分节小标题为编者所拟；各篇原题另行保留。词句注释与今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E9%A1%A7%E4%BA%AD%E6%9E%97%E6%96%87%E9%9B%86/1#%E7%94%9F%E5%93%A1%E8%AB%96%E4%B8%8A">《顾亭林文集》卷一《生员论》（维基文库）</a>：底本，后接中、下两篇。</li><li><a href="https://www.shidianguji.com/book/SBCK269/chapter/SBCK269_337">《亭林诗文集》《生员论上》（识典古籍）</a>：对读上篇。</li><li><a href="https://www.shidianguji.com/book/SBCK269/chapter/SBCK269_338">《亭林诗文集》《生员论中》（识典古籍）</a>：对读中篇。</li><li><a href="https://www.shidianguji.com/book/SBCK269/chapter/SBCK269_339">《亭林诗文集》《生员论下》（识典古籍）</a>：对读下篇。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

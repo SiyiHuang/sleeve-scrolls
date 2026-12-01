@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="皮日休"/>
+<title>原谤 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原谤</h1>
+  <p class="book-meta">唐　皮日休</p>
+  <p class="book-intro">皮日休从人们抱怨天时谈到人们毁谤君主，再把尧、舜同后世君王并置。读到结尾，可回看前面「可不慎欤」所警告的是什么。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>连天也受到怨责</span></a></li><li><a href="#section-002"><span>尧、舜与后世的君主</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">连天也受到怨责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天之利下民，其仁至矣。未有美于味而民不知者，便于用而民不由者，厚于生而民不求者。然而暑雨亦怨之，祁寒亦怨之，己不善而祸及亦怨之，己不俭而贫及亦怨之。是民事天，其不仁至矣。天尚如此，况于君乎？况于鬼神乎？是其怨訾恨讟，蓰倍于天矣。有帝天下、君一国者，可不慎欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">祁寒：</span>严寒。暑雨、祁寒并见《尚书·君牙》。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">民事天：</span>百姓对待上天。「事」在这里指对待、事奉。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">怨訾恨讟：</span>怨愤毁谤。「訾」读 zǐ，「讟」读 dú，都有非议、毁谤之义。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">蓰倍：</span>成倍增加。蓰，xǐ，本指五倍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>上天给予下民好处，它的仁厚可说到了极点。凡是味道好的，百姓没有不知道的；使用方便的，百姓没有不采用的；能使生活丰足的，百姓没有不去寻求的。尽管如此，遇到暑天阴雨，百姓也埋怨上天；遇到严寒，也埋怨上天。自己做了不善的事，招来了祸患，也埋怨上天；自己不俭省，陷入贫困，也埋怨上天。百姓这样对待上天，他们的不仁厚可说到了极点。上天尚且如此，何况君王？何况鬼神？人们对他们的怨恨和毁谤，比对上天的怨恨和毁谤更要多几倍。那些治天下、主一国的人，能不谨慎吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">尧、舜与后世的君主</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故尧有不慈之毁，舜有不孝之谤。殊不知尧慈被天下，而不在子；舜孝及万世，乃不在于父。呜呼！尧、舜大圣也，民且谤之。后之王天下，有不为尧、舜之行者，则民扼其吭，捽其首，辱而逐之，折而族之，不为甚矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">尧有不慈之毁：</span>传说尧未把帝位传给儿子丹朱，而让给舜。此处举例说人们可能以父子私恩指责尧。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">舜有不孝之谤：</span>本文未实指具体传闻。舜孝及万世，按他所立的典范影响后世解释。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">扼其吭，捽其首：</span>扼住喉咙，揪住头发。「吭」读 háng。「捽」读 zuó。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">族之：</span>诛灭他的家族。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以尧蒙受过不慈爱的非议，舜蒙受过不孝的毁谤。这些人很不知道，尧的慈爱遍及天下，并不限于自己的儿子；舜的孝道惠及万世，其作用也不止在自己的父亲身上。唉，尧舜是大圣人，百姓尚且毁谤他们！后来做天下君主的，有不能做到尧舜那样的事的，即使百姓扼住他的喉咙、揪住他的头发，羞辱他、放逐他，挫败他、诛灭他的家族，也算不得过分。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据四部丛刊景湘潭袁氏藏明刊本《皮子文薮》卷三电子录文，补标点。「已不善」「已不俭」据语义读作「己」，录文用今字。与四库本全览对应段对照，本篇议论的关键字句一致，四库本与影明刊本均作「而不在子」。尧舜故事仅据本文的论证功能说明，不能视为可信的远古纪事。作者对百姓责天和责君的判断也须分两段读。</p><p>小标题为编者所加。词句注释与现代汉语译文为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%9A%AE%E5%AD%90%E6%96%87%E8%97%AA_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B8%89">四部丛刊本《皮子文薮》卷三</a>：底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%9A%AE%E5%AD%90%E6%96%87%E8%97%AA_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">四库本《皮子文薮》全览</a>：卷三对校</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>陈蕃 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">陈蕃</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第十八篇</span></p>
+  <p class="book-intro">陈蕃公开指斥宦官，旋即被杀。苏辙从谋事保密的原则入手，衡量这位东汉老臣直谏与行事谨慎之间的取舍。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上章示警</span></a></li><li><a href="#section-002"><span>事败与孔子之戒</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上章示警</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《易》曰：「君不密，则失臣；臣不密，则失身；几事不密，则害成。」是故鸷鸟将击，必匿其形，非以智御物，而事不得不尔。谋未发而使人知之，未有不殆者也。</p><p>陈蕃将与窦武共诛宦官。蕃自谓外从人望，内有德于窦后，事无不克，乃先事露章曰：「臣闻言不直而行不正，则为欺乎天而负乎人。危言极意，则群凶侧目，祸不旋踵。均此二者，臣宁得祸，不忍欺天。今道路讻讻，皆言侯览、曹节、公乘昕、王甫、郑飒等，与赵夫人诸女尚书并乱天下。若不急诛，必生变乱，倾覆社稷。愿出臣章宣示左右，令诸奸知臣疾之。」太后不从，闻者莫不震恐。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">几事：</span>隐微而可能决定成败的事。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">鸷鸟：</span>鹰隼一类的猛禽。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">露章：</span>公开显露奏章，使朝廷上下都能知悉。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">危言极意：</span>直言尽意。危，正直。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">祸不旋踵：</span>灾祸立刻到来，来不及转身。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">公乘昕：</span>公乘是复姓，昕是名。与所列诸人同属其奏章中的指斥对象。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《易经》说：「君主行事不周密，就会失去臣子；臣子行事不周密，就会性命难保；机密要事不周密，就会贻害成功。」所以猛禽将要扑击，必先藏起身形。这并非什么以智术驾驭外界的花样，而是事情本身要求如此。谋略还没有行动就让别人知道，从来没有不危险的。</p><p>陈蕃将同窦武一起诛除宦官。陈蕃自以为在外顺应众人的期望，在宫中又对窦太后有恩，一定事事能成，就先公开上章，说：「臣听说，话讲得不直，行为不正，就会欺骗上天，辜负众人。把话直说，把用意说尽，众恶人就会怒目而视，灾祸转眼即至。衡量这两样，臣宁可遭祸，也不忍欺天。现在道路上传言纷纷，都说侯览、曹节、公乘昕、王甫、郑飒等人，与赵夫人等女尚书一同扰乱天下。倘若不迅速诛除，势必产生变乱，倾覆国家。请将臣的奏章颁示给左右近侍，让众奸人知道臣痛恨他们。」太后不从，听到这消息的人无不震惊恐惧。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">事败与孔子之戒</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>谋未及发，曹节等矫诏杀之。时蕃七十馀矣，闻难，将官属门生八十馀人，拔刃入承明门，攘臂大呼。适遇王甫，甫收杀之。呜呼，天下将亡汉邪！蕃一朝老臣，名重天下，而狷狂寡虑，乃与未尝更事者比，几乎暴虎冯河，死而无悔者，斯岂孔子所谓贤哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">矫诏：</span>假托君主诏令。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">官属门生：</span>属官和师门弟子。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">承明门：</span>宫门名。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">更事：</span>经历世事。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">暴虎冯河：</span>空手搏虎、徒步渡河。冯读凭，借指逞勇冒险，语见《论语·述而》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>计划未及发动，曹节等人就假传诏令要杀陈蕃。陈蕃当时七十多岁，听说祸事来了，领着八十多名属官、门生拔刀闯进承明门，举着胳膊大声呼喊。恰巧遇见王甫，王甫拘捕并杀了他。唉，莫非是天要亡汉吗！陈蕃是一朝老臣，名震天下，却狂狷少虑，竟如同不曾经历世事的人，几乎就是空手搏虎、徒步过河，死了也不悔悟的那一种。这怎么会是孔子所说的贤人呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库标点本《历代论》卷二，参校四库本《栾城后集》卷八，独立传记对照《后汉书·陈王列传》。「狷狂」在四库本作「猖狂」，保留底本以呼应君子「狂」「狷」之辨。《后汉书》载陈蕃时年七十余，与本文相合；苏辙读陈蕃奏章后推定他过于乐观，是史论。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B702#%E9%99%B3%E8%95%83">《历代论》卷2·陳蕃</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B708">《栾城后集》卷8</a>：四库全书本，参校篇目及正文</li><li><a href="https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B766">《后汉书》卷六十六</a>：陈蕃传录其所上奏章</li><li><a href="https://ctext.org/analects/shu-er/zhs">《论语·述而》</a>：孔子答子路何人可与行军</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

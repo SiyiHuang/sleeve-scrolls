@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="严复"/>
+<title>论世变之亟 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论世变之亟</h1>
+  <p class="book-meta">清　严复</p>
+  <p class="book-intro">严复在甲午战争期间以「运会」说明时势如何形成，又把中西政治与学术的运作放到长时段中比较。他讨论自由与互不侵害的关系，并追问当权者为何往往执意拦阻已经发生的变化。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　何以说世变来得急</span></a></li><li><a href="#section-002"><span>二　传统秩序求安，现代学术求进</span></a></li><li><a href="#section-003"><span>三　以往的办法难以应对新的世界</span></a></li><li><a href="#section-004"><span>四　西方治理赖以运作的根本</span></a></li><li><a href="#section-005"><span>五　自由与互不侵害</span></a></li><li><a href="#section-006"><span>六　由自由观念的差别看中西</span></a></li><li><a href="#section-007"><span>七　强行阻挡变化会使后果更重</span></a></li><li><a href="#section-008"><span>八　抵抗侵侮者所面对的处境</span></a></li><li><a href="#section-009"><span>九　权势私利如何阻碍救亡</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　何以说世变来得急</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>呜呼！观今日之世变，盖自秦以来未有若斯之亟也。夫世之变也，莫知其所由然，强而名之曰运会。运会既成，虽圣人无所为力，盖圣人亦运会中之一物。既为其中之一物，谓能取运会而转移之，无是理也。彼圣人者，特知运会之所由趋，而逆睹其流极。唯知其所由趋，故后天而奉天时；唯逆睹其流极，故先天而天不违。于是裁成辅相，而置天下于至安。后之人从而观其成功，遂若圣人真能转移运会也者，而不知圣人之初无有事也。即如今日中倭之构难，究所由来，夫岂一朝一夕之故也哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">亟：</span>这里读 jí，指迅速、急迫。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">运会：</span>严复用来概括许多因素汇合而成的时势。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">逆睹：</span>在事情发生前预见。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">后天而奉天时、先天而天不违：</span>借《周易·乾·文言》的说法，表示因时而动和预先顺着趋势部署。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">裁成辅相：</span>借《周易·泰·象》的辞句，指裁节、辅助天地时势以治民。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">中倭之构难：</span>指1894年爆发的甲午战争。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉！看看今天世道的变化，从秦朝以来，大约还没有发生得这么快的。世道为什么变化，没人能完全弄清，只好给它取一个名字，叫作运会。时势一旦形成，圣人也无力凭空改变，因为圣人本身就是时势中的一部分。既然身处其中，要说能把整个时势移到另一条路上，便没有这个道理。圣人的长处，只在于明白时势从哪里来、向哪里去，又能预见它最后会走到什么地步。他知道发展的方向，便在时势成熟以后顺应它。他能预见事情最后的走向，因而可以早作安排，而不违背其势。由此，他对已有的条件加以调节和辅佐，使天下稳定下来。后来的人只看见他的成功，就好像圣人真能把时势转移一样，却不知道圣人起初并没有勉强动手创造时势。就像今天中国与日本交战，追究事由，岂是一朝一夕形成的？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　传统秩序求安，现代学术求进</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>尝谓中西事理，其最不同而断乎不可合者，莫大于中之人好古而忽今，西之人力今以胜古；中之人以一治一乱、一盛一衰为天行人事之自然，西之人以日进无疆，既盛不可复衰，既治不可复乱，为学术政化之极则。盖我中国圣人之意，以为吾非不知宇宙之为无尽藏，而人心之灵，苟日开瀹焉，其机巧智能，可以驯致于不测也。而吾独置之而不以为务者，盖生民之道，期于相安相养而已。夫天地之物产有限，而生民之嗜欲无穷，孳乳寖多，镌镵日广，此终不足之势也。物不足则必争，而争者人道之大患也。故宁以止足为教，使各安于朴鄙颛蒙，耕凿焉以事其长上，是故春秋大一统。一统者，平争之大局也。秦之销兵焚书，其作用盖亦犹是。降而至于宋以来之制科，其防争尤为深且远。取人人尊信之书，使其反复沈潜，而其道常在若远若近、有用无用之际。悬格为招矣，而上智有不必得之忧，下愚有或可得之庆，于是举天下之圣智豪杰，至凡有思虑之伦，吾顿八纮之网以收之，即或漏吞舟之鱼，而已暴鳃断鳍，颓然老矣，尚何能为推波助澜之事也哉！嗟乎！此真圣人牢笼天下，平争泯乱之至术，而民智因之以日窳，民力因之以日衰。其究也，至不能与外国争一日之命，则圣人计虑之所不及者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">力今以胜古：</span>努力使当世超过前代。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">开瀹：</span>瀹音 yuè，疏通、开导。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">孳乳寖多：</span>不断繁殖而渐渐增多。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">镌镵：</span>镵音 chán，指开凿挖取。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">制科：</span>这里泛述历代以考试取士的传统。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">八纮：</span>指八方极远之地。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">暴鳃断鳍：</span>写鱼受挫困顿，比喻人才耗费大半生后无力再有所作为。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">日窳：</span>一天天衰败，窳读 yǔ。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我曾说过，中西的道理最不一样、难以合在一起的地方，在于中国人好古而忽略现在，西方人努力使今天胜过古代。中国人认为治与乱、盛与衰交替出现，是天道和人事自然的结果。西方人把不断进步、兴盛后不再衰、安定后不再乱，当作学术和政治教化的最高准则。我们中国的圣人，大概是这样想的：宇宙的奥秘取之不尽，人的心智若日日得到疏导，技巧和智慧也能逐渐发展到难以预料的地步，我又何尝不知道？我之所以没有把发展这些能力当作首务，是因为让民众相安相养，就达到了治理的目的。天地生产的东西有限，人们的欲望却没有止境。人口渐多，开掘取用的范围日益扩大，物资终究会不足。物资不够便必相争，争斗是人世的大祸。因此宁愿教人知止知足，让人各自在朴陋无知的生活里安定下来，种田挖井，侍奉尊长。所以《春秋》看重天下一统。一统构成了平息争斗的格局。秦朝销毁兵器和焚书，作用也差不多。到了宋以后实行考试取士，防止争夺的考虑就更加深远。叫人去读大家尊信的典籍，反复沉浸其中。书中的义理忽远忽近，处于似有用又似无用之间。设定标准来招纳天下士人，极聪明的担心未必考得中，资质差的人也庆幸可能考得上。天下才智出众的人，直到凡有一点思考能力的人，都被这张无远弗届的网收进来。就算有一两条能吞舟的大鱼漏网，它们也已鳃露鳍断，衰老颓唐，还能兴起什么波澜！这确实是圣人约束天下、止争弭乱的高明手段。民众的才智却因此一天天败坏，力量也一天天衰落。到头来，在外国面前连一天都争不过，这就是圣人当初的谋划顾及不到的后果。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三　以往的办法难以应对新的世界</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，使至于今，吾为吾治，而跨海之汽舟不来，缩地之飞车不至，则神州之众，老死不与异族相往来。富者常享其富，贫者常安其贫。明天泽之义，则冠履之分严；崇柔让之教，则嚣凌之氛泯。偏灾虽繁，有补苴之术；萑苻虽伙，有剿绝之方。此纵难言郅治乎，亦用相安而已。而孰意患常出于所虑之外，乃有何物泰西其人者，盖自高颡深目之伦，杂处此结衽编发之中，则我四千年文物声明，已涣然有不终日之虑。逮今日而始知其危，何异齐桓公以见痛之日，为受病之始也哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">缩地之飞车：</span>指近代火车。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">天泽、冠履：</span>用天与泽、冠与鞋的位置说明等级上下。「上天下泽」出自《周易·履·象》。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">萑苻：</span>音 huán fú，古泽名，此处借指盗贼。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">文物声明：</span>典章礼乐和文化传统。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">齐桓公：</span>用《韩非子·喻老》扁鹊见蔡桓公的讳疾故事。严复此处称齐桓公，叙事要点在疾病早已积下，显痛时已晚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>尽管如此，假如到了今天我们仍能按自己的方式治理，渡海的汽船没有来，缩短距离的火车也没有到，中国民众便能一辈子不和外族来往。富人可以常享财富，穷人也总是安于贫穷。明白上天下泽的义理，上下贵贱的界线便分得清楚。崇奉柔和谦让的教化，喧嚷欺凌的风气便会消退。即使局部灾害很多，也有弥补补救的办法。即使盗贼很多，也有剿除的办法。即便很难叫作大治，也还能使各方相安。谁想到祸患常在预料之外，竟然出现了那些来自西方的人。自从高额深目的外国人杂处在这些穿中国衣服、编着辫子的人们中间，我们四千年的礼乐典章就出现了难以久存的危险。到了今天才意识到危险，跟齐桓公把感到疼痛的那天当作开始得病的日子，有什么分别？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四　西方治理赖以运作的根本</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫与华人言西治，常苦于难言其真。存彼我之见者，弗察事实，辄言中国为礼义之区，而东西朔南，凡吾王灵所弗届者，举为犬羊夷狄，此一蔽也。明识之士，欲一国晓然于彼此之情实，其议论自不得不存是非善否之公。而浅人怙私，常詈其誉仇而背本，此又一蔽也。而不知徒塞一己之聪明以自欺，而常受他族之侵侮，而莫与谁何。忠爱之道，固如是乎？周孔之教，又如是乎？公等念之，今之夷狄，非犹古之夷狄也。今之称西人者，曰彼善会计而已，又曰彼擅机巧而已。不知吾今兹之所见所闻，如汽机兵械之伦，皆其形下之粗迹，即所谓天算格致之最精，亦其能事之见端，而非命脉之所在。其命脉云何？苟扼要而谈，不外于学术则黜伪而崇真，于刑政则屈私以为公而已。斯二者，与中国理道初无异也。顾彼行之而常通，吾行之而常病者，则自由不自由异耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">王灵：</span>王朝的威势与权力。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">怙私：</span>固守私心私见。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">莫与谁何：</span>无人能够诘难、应付或抗御。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">形下：</span>语出《易》以形而下为器，这里指可见的实物。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">格致：</span>格物致知，晚清亦用来指物理、化学等自然科学相关学问。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">屈私以为公：</span>使私利受约束，以成就公共利益。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>向中国人讲西方怎样治理，常常很难说出实情。心中先有我族他族之分的人，不查事实，就说中国是礼义之地，东西南北凡天子威灵所到不了的地方，全都只是禽兽一般的夷狄。这是一种蒙蔽。有明识的人，要让全国上下都清楚双方的实情，议论时便不得不公正地分辨是非好坏。见识浅薄、执著私见的人，却往往骂他说敌人的好话、背弃自己的根本。这又是一种蒙蔽。他们不知道，堵住自己的耳目只是自欺，还会不断遭受外族侵害而无人能加以应对。忠诚爱国的道理果真如此吗？周公、孔子的教导又果真如此吗？各位想想，今天被称作夷狄的那些人，和古书里所称的夷狄已不是一回事。如今有人称道西人，只说他们会算账，或者说他们擅长制造器械。岂知我们现在看到和听到的汽机、兵器等事物，不过是具体器物上较粗浅的表现。即使精到的天文历算和格致之学，也不过露出他们本领的一端，还没有到赖以运作的根本。根本在哪里？扼要讲来，在学术上是排除虚假、推重真实，在政治和法律上是约束私利、服从公共利益。这两条，原与中国讲的道理相通。他们实践起来常常行得通，我们实践起来常常遇到障碍，其间的差别在有没有自由。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">五　自由与互不侵害</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫自由一言，真中国历古圣贤之所深畏，而从未尝立以为教者也。彼西人之言曰：唯天生民，各具赋畀，得自由者乃为全受。故人人各得自由，国国各得自由，第务令毋相侵损而已。侵人自由者，斯为逆天理，贼人道。其杀人伤人及盗蚀人财物，皆侵人自由之极致也。故侵人自由，虽国君不能，而其刑禁章条，要皆为此设耳。中国理道与西法自由最相似者，曰恕，曰絜矩。然谓之相似则可，谓之真同则大不可也。何则？中国恕与絜矩，专以待人及物而言。而西人自由，则于及物之中，而实寓所以存我者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">赋畀：</span>赋予、给予。此处指人天生具有的东西。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">恕：</span>设身处地，以自己能接受的准则推想怎样待人。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">絜矩：</span>絜读 xié，矩是直角尺。《礼记·大学》以度量推己及人的准则为絜矩之道。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">所以存我：</span>何以保全个人的地位和行动余地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>说到自由，中国历代圣贤确实深为顾忌，未曾把它立作教化原则。西方人说，上天生民，各人各有天赋，只有得到自由，才能把天所赋予的完整地领受下来。所以人人各有自由，国与国也各有自由，只须使彼此互不侵害。侵害他人自由就是违背天理，损害人道。杀人、伤人或盗取侵蚀他人财物，都是对他人自由最严重的侵犯。因此，即便一国的君主也不能侵害他人的自由，刑罚、禁令和成文条款，大体都是为防止这种侵害而设。中国的义理中与西方自由原则最相近的，是恕和絜矩。说相似可以，要说完全相同就不行。为什么？中国讲恕和絜矩，是从如何对待他人与事物来说的。西方讲自由，在约束如何对待外界的同时，也包含个人怎样保全自己的地位与权利。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">六　由自由观念的差别看中西</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自由既异，于是群异丛然以生。粗举一二言之：则如中国最重三纲，而西人首明平等；中国亲亲，而西人尚贤；中国以孝治天下，而西人以公治天下；中国尊主，而西人隆民；中国贵一道而同风，而西人喜党居而州处；中国多忌讳，而西人众讥评。其于财用也，中国重节流，而西人重开源；中国追淳朴，而西人求欢虞。其接物也，中国美谦屈，而西人务发舒；中国尚节文，而西人乐简易。其于为学也，中国夸多识，而西人尊新知。其于祸灾也，中国委天数，而西人恃人力。若斯之伦，举有与中国之理相抗，以并存于两间，而吾实未敢遽分其优绌也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">三纲：</span>以君臣、父子、夫妇三种关系为社会秩序的纲领。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">一道而同风：</span>遵行统一的价值准则和风俗。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">党居而州处：</span>有结社分党和分州自理的做法，严复用来对照他所说的「一道而同风」。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">欢虞：</span>安乐愉悦，虞通娱。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">发舒：</span>将想法才情展开表达。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">两间：</span>天地之间。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>对自由的看法既不同，群体生活中便不断生出别的差别。大略举几个例子，中国最看重三纲，西方人把平等摆在前面。中国人偏重亲近自己的亲族，西方人崇尚贤能。中国主张以孝治理天下，西方人以公共原则治理天下。中国尊重君主，西方人推重民众。中国贵在一道同风，西方人喜欢分党结社、各州自主。中国禁忌多，西方人爱品评批评。论财政用度，中国重视节流，西方重视开源。中国追慕淳朴，西方追求愉悦。论待人接物，中国以谦退为美，西方强调舒展和充分表达。中国崇尚完备的礼节，西方喜欢简便。论治学，中国夸耀记得多，西方重视新知识。遇到灾祸，中国委于天命，西方仰赖人力。类似的分别还有不少。西方的道理常与中国的道理分别相持，却都在天地间并存。我也不敢马上断定哪个优越、哪个低下。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">七　强行阻挡变化会使后果更重</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自胜代末造，西旅已通。迨及国朝，梯航日广。马嘉尼之请不行，东印度之师继至。道咸以降，持驱夷之论者，亦自知其必不可行，群喙稍息，于是不得已而连有廿三口之开。此郭侍郎《罪言》所谓：“大地气机，一发不可复遏。士大夫自怙其私，求抑遏天地已发之机，未有能胜者也。”自蒙观之，夫岂独不能胜之而已，盖未有不反其祸者也，惟其遏之愈深，故其祸之发也愈烈。不见夫激水乎？其抑之不下，则其激也不高。不见夫火药乎？其塞之也不严，则其震也不迅。三十年来，祸患频仍，何莫非此欲遏其机者阶之厉乎？且其祸不止此。究吾党之所为，盖不至于灭四千年之文物，而驯致于瓦解土崩，一涣而不可复收不止也。此真泯泯者智虑所万不及知，而闻斯之言，未有不指为奸人之言，助夷狄恫喝而扇其焰者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">胜代末造：</span>前代末年，语境指明末。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">梯航：</span>经过山路、水路的远方往来。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">马嘉尼：</span>依上下文，为乾隆时要求扩大通商往来的英国使臣马戛尔尼。奉使在先，鸦片战争在后。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">道咸：</span>道光、咸丰两朝。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">郭侍郎：</span>郭嵩焘，曾奉派出使英国，著有《罪言存略》。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">阶之厉：</span>成为招致灾祸的起点。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前朝末年起，西方人便已与我们往来。到了本朝，海陆交通范围越来越大。马戛尔尼的请求没有获准，接着英国军队便从东印度而来。道光、咸丰以来，主张驱除外国的人自己也知道做不到，各种议论略微平息。不得已，接连开放了二十三个口岸。正像郭侍郎《罪言》所说，天地间的大势发动之后，再也遏止不住。士大夫固守私见，想阻拦已经发动的时势，从来没有能成功的。依我看来，还不止是阻挡不住，他们往往反受其害。遏止得越用力，灾祸发作便越厉害。没见过水受阻后反激的情形吗？拦得不深，反激便不高。火药爆发也是如此，所受束缚越严，最后震动越猛烈。三十年来灾难接连发生，哪一件能完全撇开那些想阻挡时势者的作用？而且灾祸还会更严重。照我们这些人的做法推下去，恐怕非得把四千年积下的文明毁坏，使它逐步土崩瓦解、一散就再也收拢不来，才肯罢休。这是昏昧的人无论如何也预料不到的。听见这话，他们往往指为奸人的言论，说是在替外国人的威吓助势。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">八　抵抗侵侮者所面对的处境</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫为中国之人民，谓其有自灭同种之为，所论毋乃太过？虽然，待鄙言之。方西人之初来也，持不义害人之物，而与我构难，此不独有识所同疾，即彼都人士，亦至今引为大诟者也。且中国蒙累朝列圣之庥，幅员之广远，文治之休明，度越前古。游其宇者，自以谓横目冒耏之伦，莫我贵也。乃一旦有数万里外之荒服岛夷，鸟言夔面，飘然戾止，叩关求通，所请不得，遂而突我海疆，虏我官宰，甚而至焚毁宫阙，震惊乘舆。当是之时，所不食其肉而寝其皮者，力不足耳。谓有人焉，伈伈伣伣，低首下心，讲其事而咨其术，此非病狂无耻之民，不为是也。是故道咸之间，斥洋务之汗，求驱夷之策者，智虽囿于不知，术或操其已促，然其人谓非忠孝节义者徒，殆不可也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">不义害人之物：</span>指鸦片。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">庥：</span>音 xiū，庇护。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">横目冒耏：</span>耏音 ér，指胡须，用横长的眼与胡须说人，句中泛指不同地方的人。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">鸟言夔面：</span>以鸟叫和传说异兽比喻异国的语言、面貌，反映文中转述的时代视角。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">戾止：</span>来、到达。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">伈伈伣伣：</span>音 xǐn xǐn xiàn xiàn，形容畏缩而低下头。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">斥洋务之汗：</span>底本这样写，此处依前后文理解为排斥、指摘洋务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>同为中国民众，说他们在做毁灭自己族群的事，难道说得太过了吗？且让我说明。西方人最初带来不义而害人的东西，由此与我们引起争端。这不但为有识之士同声痛恨，连英国人自己也有人至今引为耻辱。中国得到历代君主的庇护，土地广远，文治昌明，超过以往。生活在这里的人觉得，天下有眼有须的人群，没有谁比他们地位尊贵。突然有远隔几万里、住在蛮荒岛屿上的人，说着像鸟鸣一样难懂的话，长着他们觉得怪异的面孔，飘海来到，叫开关门求通商。不获准许，便闯入海疆、掳走官员，甚至焚毁宫阙、惊动皇帝。那时，人们恨不得吃他们的肉、睡他们的皮，只因力量不够，做不到罢了。要有人还低眉顺眼、屈己忍让，研究他们的事情，询问他们的本领，照当时的眼光，谁不是疯了、连羞耻都不顾，才会这么做？所以道光、咸丰年间，那些指斥洋务、想办法驱逐外国侵略者的人，见识虽受不知外情的局限，办法也可能过于迫促，却很难说他们就不讲忠孝节义。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">九　权势私利如何阻碍救亡</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然至于今之时，则大异矣。何以言之？盖谋国之方，莫善于转祸而为福，而人臣之罪，莫大于苟利而自私。夫士生今日，不睹西洋富强之效者，无目者也。谓不讲富强，而中国自可以安；谓不用西洋之术，而富强自可致；谓用西洋之术，无俟于通达时务之真人才，皆非狂易失心之人不为此。然则印累绶若之徒，其必矫尾厉角，而与天地之机为难者，其用心盖可见矣。善夫！姚郎中之言曰：“世固有宁视其国之危亡，不以易其一身一瞬之富贵。”故推鄙夫之心，固若曰：危亡危亡，尚不可知；即或危亡，天下共之。吾奈何令若辈志得，而自退处无权势之地乎？孔子曰：“苟患失之，无所不至。”故其端起于大夫士之怙私，而其祸可至于亡国灭种，四分五裂，而不可收拾。由是观之，仆之前言，过乎否耶？噫！今日倭祸特肇端耳。俄法英德，旁午调集，此何为者？此其事尚待深言也哉？尚忍深言也哉！《诗》曰：“其何能淑，载胥及溺。”又曰：“瞻乌靡止。”心摇意郁，聊复云云，知我罪我，听之阅报诸公。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">狂易：</span>精神失常，不顾事理。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">印累绶若：</span>印绶多，表示官职权势显赫。语本《汉书·佞幸传》。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">矫尾厉角：</span>抬尾磨角，写仗势与大势相争。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">苟患失之：</span>出《论语·阳货》，指一心害怕丢失职位。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">旁午：</span>纵横交错。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">载胥及溺：</span>见《诗经·大雅·桑柔》，写彼此遭祸、一起沉溺。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">瞻乌靡止：</span>同出《桑柔》，引鸟无处落脚，写危乱不安。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">知我罪我：</span>用孟子所述孔子对《春秋》作者身份的说法，谓理解他与责怪他均由后人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>可是到了今天，情况大不一样了。为什么呢？为国谋划，最好的办法是把祸患转为福气。臣下最重的过错，是只顾眼前得利，保全自家的私利。士人生在今天，看不见西洋富强的实效，等于没有眼睛。有人说不求富强，中国自己就能安定；有人说不采用西方的办法，富强自然会来；又有人说，即使用西方的办法，也不必等真正能懂时局的人才来做。这些言论，只有失去理智的人才会相信。既然如此，那些身佩多枚印信、垂着显贵绶带的人，还昂首挺角，要与时代大势作对，他们的心思也就看得出来了。姚郎中说得好，世上确有宁肯看着国家危亡，也不愿换掉自己一身片刻富贵的人。揣想这样的人的心思，大概是说，什么危亡不危亡，现在谁能知道？就算真有危亡，也是天下人一起承担。我怎能让那些人称心如愿，自己却退到没有权势的地位呢？孔子说，一旦只顾害怕失去地位，就没有什么事干不出来。可见，祸端从士大夫顽固维护私利开始，后果却可能达到亡国、族群不保，国家四分五裂，再难收拾。这么看，我前面的话到底过不过分？唉，今天受到的日本威胁还只是个开头。俄、法、英、德交错调集，又是在做什么？这哪里还用往深处说明？哪里又忍心再说下去！《诗》说，怎么能有好的结果，大家终要一同沉溺。又说，遥望飞乌，无处停留。我心中动荡郁结，姑且说了这一番话，理解我也好，责怪我也好，交给各位看报的人评判。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库独立篇全文。与据《国闻报》校补的另一录文对照，参补「镌镵日广」并正「道成」为「道咸」。其他有别处从底本，保留「斥洋务之汗」等疑难字句。报刊原件尚未逐字校读。本文写作时所用的族群称呼与文明判断依历史原文录入，今译说明论述立场。底本录文原有六段，此处为手机阅读分成九节。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AB%96%E4%B8%96%E8%AE%8A%E4%B9%8B%E4%BA%9F">《论世变之亟》</a>：底本录文，核对起讫及原来段界。</li><li><a href="https://sanguok.com/lzh/blog/laung-sie-bieng-ci-gek/">《论世变之亟》校补录文</a>：页面注明据《国闻报》修正若干脱误，仅比较文言原文。</li><li><a href="https://ctext.org/wiki.pl?chapter=275828&amp;if=gb">郭嵩焘《罪言存略》铁香室本</a>：所引郭侍郎著作的旧刻录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%A9%A9%E7%B6%93/%E6%A1%91%E6%9F%94">《诗经·桑柔》</a>：核对篇末两则引诗。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%AB%96%E8%AA%9E/%E9%99%BD%E8%B2%A8">《论语·阳货》</a>：核对「苟患失之，无所不至」。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

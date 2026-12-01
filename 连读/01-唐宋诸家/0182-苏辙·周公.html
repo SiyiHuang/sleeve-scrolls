@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>周公 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUAAA8AAAAACfgAAAStAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYQbGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGG+4IUZQsTo3gx4Hd8FWEMgRVLsS2NcKBRWARBlNO8OskP7L7etUzXtgHw5EZraKDo6v+vrS1ICIVs5i9K65l/m5PXrI3SQ4pGnx6moK6gof/7rU7/8U6WEiCOcEErLbdpQUpzawjt66ZqzW1t3MqClUkjn9ho2yEi8sG9zegALjsETzrxqiSQpWJKqvqTh2Qsl10E/VgwdMCoUxPvfZMIIBpFFMno905uWFbk1fZZIWFxAYrLLmw2ZYrXLERfOQt14IVdAMAQZVowYrfBlAu8hds0hvKjyiaxM1Lqsi8aTWxasdPuyaSpJaY2fGGmNUoFHfuByCzErUAJYrskqZrLlap6tGxMrZ/0oSIt1JPxsn4tf6JMoFkopBJioxWXbn+ysOqzkaOUi0xF7V3H/RPSgBy9l/gx0H8zD9DLvNP55chMIj0wKFzv089fc3P/x7XrO3FK5Ba8DTiaRmD7Dsgqrs6uMGjPumcwmSaq+H/ID1846sc3ldqKq0nGAEkikJg16BrU7DnbV5Y4vD2z8YW0areehjSz+9fn2J8XYcEQSSuBnIz+S/izKiLvfeMeXM2eu7ZEXfHnjf5nut7xJ0u9xsc6fP6YvSUu10+971vuq/IVhGteG6Nj5V8rOjj12S7rElt17HC+za40JUQkW+s6ae5vrTgSn2WK6OJq6Frlyt0/4Jjk3fM4Quc9Jl77OfaJpfri1wHFiRPmdq7aPGiVTPiprX92dw6ac/0bWM3THu6+vmacxsurj+y9dDx85d3srWLP5nrdq49vjbWnaOvu639NAIhiKwQmeyfuUnuCZUpcOLBUOe88P8R+vCbwkBEBi947VrgZ1cEsMWb03YYb+qlAuDLAABuZzN7h1UmZEImZEIm1kuMBbheiQ9pEw3EdfGAoS38FfVFUnNMlDVktIICLXvn+6yUXyC8fAnqZQIMBIBoFmWAZN0IlKNBQO2E62Ab+kEwxmMdIm7e848FCAFE0jcdi8ZgpPVvhvINgNJLG+L6P5HOp+IvDjAoBAAgUC/3laA8qS0X55AMEYKGuaOyTpgAWKboQCULQDesyk7S3diFQLNWK82rVd2uGebNrkv2bw8odqT+YQJVi0NOSxYREhaz7VBEvy0oM5EaBNY4NM2TERT0nCsEcOxHCDCQlqB1AdeaEHqCwDWDRJqaFHCAE64gm6+Jk+4gSXERAUQEhITEZDmIZiA6T0DYpQA8Pywlq4VrQPRMC3qBI1FcpwQYSAiJkpvH8TmdGw6XqH4PsZZhKrFoz2RxfC/y/k0uAxIUZAI+wYQkoDkb8PdDJ8A5DxIzrD0ZCbbm3QoIY377gCCbUK/JXo1P0wTKAB4pF5RdA4edBaBSjQ5snX/v0I0D527d6MqyK1fKzjKHdseg8/g8UHXuzI5DBFZ5Y9jDflMfgWOHWJwjg9xN8myXhzP2pGDlMDXqXa1MkxtxQObDR7i9g8BC3LDq2zG4rB4Z0NwcVEniwMuJ9KAVVcyE1TaGTTVA1FGN027HRp7GAIGjK8Er4pNhnxoyiNES2V0vcAGyUl+zy6M5QDHTFJA1bQsy0HGiQ8ap70QVU6mh7W/vf3NyNRvEUwC5gZoNAAA=) format("woff2");unicode-range:U+2B1ED;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">周公</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第三篇</span></p>
+  <p class="book-intro">从王畿的地形、封国的面积和农田水利三个方面检验《周礼》的制度记载，最后归结到法制须适应人情和地形。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>王畿如何安置</span></a></li><li><a href="#section-002"><span>封国与车赋</span></a></li><li><a href="#section-003"><span>水利应随地形</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">王畿如何安置</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>言周公之所以治周者，莫详于《周礼》。然以吾观之，秦、汉诸儒以意损益之者众矣，非周公之无书也。何以言之？周之西都，今之关中也；其东都，今之洛阳也。二都居北山之阳，南山之阴，其地东西长，南北短。短长相补，不过千里，古今一也。而《周礼》：王畿之大，四方相距千里，如画棋局，近郊远郊，甸地稍地，大都小都，相距皆百里。千里之方，地实无所容之，故其畿内远近诸法，类皆空言耳。此《周礼》之不可信者，一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">王畿：</span>天子直接管辖的疆域。周的西都是镐京一带，东都是成周洛邑。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">甸、稍：</span>《周礼》划分王畿层次所用的区域名称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>谈周公怎样治理周朝，没有比《周礼》记载得更详细的。不过依我看，秦汉学者出于自己的理解增删的地方很多。周公原有关于制度的书。凭什么这么说？周的西都在今天的关中，东都在今天的洛阳。两都都处在北山以南、南山以北，东西长而南北短。拿地形长处补短处，面积也不过相当于方圆千里，古今没有差别。《周礼》所说的王畿却四边相隔千里，像棋盘一样划区，近郊、远郊，甸地、稍地，大都、小都，依次相隔百里。方千里的实际地面根本容不下这种布局，所以书中大半有关王畿远近的制度只是纸上规划。这是《周礼》的第一处可疑之处。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">封国与车赋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《书》称：「武王克商而反商政，列爵惟五，分土惟三。」故孟子曰：「天子之制，地方千里，公侯百里，伯七十里，子男五十里。不能五十里，不达于天子，附于诸侯，曰『附庸』。」郑子产亦云，古之言封建者盖若是。而《周礼》：诸公之地方五百里，诸侯四百里，诸伯三百里，诸子二百里，诸男百里，与古说异。郑氏知其不可，而为之说曰：「商爵三等，武王增以子、男，其地犹因商之故。周公斥大九州，始皆益之如周官之法。于是千乘之赋，自一成十里而出车一乘，千乘而千成，非公侯之国无以受之。」吾窃笑之。武王封之，周公大之，其势必有所并；有所并，必有所徙。一公之封，而子男之国为之徙者，十有六。对数大国，而天下尽扰。此书生之论，而有国者不为也。传有之曰：「方里而井，十井为乘。」故十里之邑而百乘，百里之国而千乘，千里之国而万乘，古之道也。不然，百乘之家，为方百里，万乘之国，为方数圻矣。古无是也。《语》曰：「千乘之国，摄乎大国之间。」千乘虽古之大国，而于衰周为小。然孔子犹曰：「安见方六七十，如五六十，而非邦也？」然则虽衰周列国之强家，犹有不及五十里矣。韩氏、羊舌氏，晋大夫也，其家赋九县，长毂九百，其馀四十县，遗守四千。谓一县而百乘则可，谓一县而百里，则不可。此《周礼》之不可信者，二也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">《书》：</span>苏辙征引《尚书·武成》所述武王封爵。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">摄乎：</span>夹处于。孔子与子路谈列国大小的两段话见《论语·先进》。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">长毂：</span>兵车。毂为车轮中心穿轴的部件。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《尚书》说，武王打败商朝，一改商的政制，排列为五等爵位，分封为三等土地。因此孟子说，天子的领地每边千里，公侯国每边百里，伯国每边七十里，子男国每边五十里。达不到五十里而不能直接通于天子的，就附属诸侯，称为附庸。郑国子产也有类似说法，古来谈封建制度的论述大体如此。《周礼》却说公国方五百里，侯国四百里，伯国三百里，子国二百里，男国一百里，同古说不同。郑玄知道它难以说通，便解释为商代只有三等，武王加上子、男两等，可是面积依旧；直到周公扩展九州疆域，才按《周礼》的方案扩充。征调一千辆兵车，依十里见方的一成出车一辆，就要一千成，只有公侯大国容得下。我私下觉得可笑。武王封好土地，周公又扩大封地，就须吞并别国；吞并别国，就须迁走原来的封国。只扩大一个公国，便要迁走十六个子国或男国。为少数大国这样划拨，天下都要动荡。这是书生的议论，实际治理国家的人不会。《传》里说方一里为井，十井出车一乘。因此方十里的城邑可出百乘，方百里的国家可出千乘，方千里的国家可出万乘，这是古制。若照郑玄推算，出百乘的家邑便要方百里，出万乘的国家要方好几千里，古代没有这种事。《论语》说拥有千乘兵车的国家也能夹在大国之间，千乘虽在上古算大国，在周王朝衰落时却成了小国。孔子还说哪见过方六七十里，或五六十里，却不算一个国家的呢？由此可知，就算衰周的强势卿大夫，领地也有不足五十里。晋国大夫韩氏、羊舌氏的家邑征收九县的车赋，有兵车九百辆，其余四十县留守的兵车有四千辆。说一县出百辆兵车可以，说一县都方百里便说不通。这是《周礼》的第二处可疑之处。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">水利应随地形</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>王畿之内，公邑为井田，乡遂为沟洫。此二者，一夫而受田百亩，五口而一夫为役，百亩而税之十一，举无异也。然而井田自一井而上，至于一同而方百里，其所以通水之利者，沟、洫、浍三。沟、洫之制，至于万夫，方三十二里有半，其所以通水利者，遂、沟、洫、浍、川五，利害同而法制异，为地少而用力博。此亦有国者之所不为也。楚𫇭掩为司马，町原防，井衍沃。盖平川广泽，可以为井者井之，在阜堤防之间，狭不可井，则町之。〈杜预以町为小顷町。〉皆因地以制广狭多少之异。井田、沟洫，盖亦然耳，非公邑必为井田，而乡遂必为沟洫。此《周礼》之不可信者，三也。</p><p>三者既不可信，则凡《周礼》之诡异远于人情者，皆不足信也。古之圣人，因事立法以便人者有矣，未有立法以强人者也。立法以强人，此迂儒之所以乱天下也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">楚𫇭掩：</span>《左传·襄公二十五年》记楚国量地施政时任职司马。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">町：</span>在不能排成规则井田的地方划分较小田块。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>在王畿里，公邑用井田，乡、遂用沟洫。两套制度一样的是每个农夫授田百亩，五口之家出一人服役，百亩的税收取十分之一。然而井田从一井往上到一同，方百里，排水设施分沟、洫、浍三级。沟洫制到了万户所耕，才方三十二里半，水道却分遂、沟、洫、浍、川五级。所要解决的问题一样，制度却不一样，覆盖的田少，用的工多，实际治理国家的人也不会这样做。楚国𫇭掩任司马，把高岗和堤防之间划成小田块，把平展肥沃的土地划成井田。凡平整开阔处适合井田，就划成井田；山冈和堤防之间狭窄不能用井，则划成小田块。杜预解释町是较小的田块。都是顺应地形决定田界的宽窄、长短和数量。井田与沟洫的具体施行也当如此，无须公邑一律用井田，乡、遂一律用沟洫。这是《周礼》的第三处可疑之处。</p><p>三处都难以相信，其余违背常情的怪异记载也就难以置信。古代圣人根据实际情况立法，让人民生活方便，从来没有先设立一套制度再强迫人民照办的。拘泥书本的人正是用这种办法使天下发生混乱。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>《历代论》电子本末段前作“公邑必为进田”，据四库本《栾城后集》卷七校作“井田”。“其馀四十县”四库录文作“九十县”，下文以四千辆兵车相应，仍取“四十”。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B701#%E5%91%A8%E5%85%AC">《历代论》卷1·周公</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B707">《栾城后集》卷7</a>：四库全书本，参校篇目及正文</li><li><a href="https://ctext.org/analects/xian-jin/zh">《论语·先进》</a>：参校篇中所引典籍。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

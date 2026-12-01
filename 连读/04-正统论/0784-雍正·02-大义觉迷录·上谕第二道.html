@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="雍正"/>
+<title>大义觉迷录·上谕第二道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+4109,U+4AEB;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">大义觉迷录·上谕第二道</h1>
+  <p class="book-meta">清　雍正<span class="book-subtitle">《《大义觉迷录》上谕》组篇之 2／2</span></p>
+  <p class="book-intro">本篇属于指南所列《《大义觉迷录》上谕》。从「勤政自陈与曾静投书」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第二道 · 勤政自陈与曾静投书</span></a></li><li><a href="#section-002"><span>第二道 · 回应谋父之说</span></a></li><li><a href="#section-003"><span>第二道 · 回应逼母之说</span></a></li><li><a href="#section-004"><span>第二道 · 回应弑兄之说</span></a></li><li><a href="#section-005"><span>第二道 · 回应屠弟之说：允禩与允禟</span></a></li><li><a href="#section-006"><span>第二道 · 回应屠弟之说：允禵与允䄉</span></a></li><li><a href="#section-007"><span>第二道 · 自陈用法与兄弟之情</span></a></li><li><a href="#section-008"><span>第二道 · 回应贪财：减赋、赈灾与抄没</span></a></li><li><a href="#section-009"><span>第二道 · 回应好杀、酗酒与淫色</span></a></li><li><a href="#section-010"><span>第二道 · 回应诛忠、任佞</span></a></li><li><a href="#section-011"><span>第二道 · 对流言来路的推断</span></a></li><li><a href="#section-012"><span>第二道 · 清朝入关与明亡叙事</span></a></li><li><a href="#section-013"><span>第二道 · 驳华夷人禽之分</span></a></li><li><a href="#section-014"><span>第二道 · 天命、军功与岳钟琪</span></a></li><li><a href="#section-015"><span>第二道 · 承平、疆域与前朝陵寝</span></a></li><li><a href="#section-016"><span>第二道 · 对旱涝说的回应</span></a></li><li><a href="#section-017"><span>第二道 · 庙祠火灾、天文与祥瑞</span></a></li><li><a href="#section-018"><span>第二道 · 灾异、天谴与历代文字</span></a></li><li><a href="#section-019"><span>第二道 · 两朝比较与史书纪功</span></a></li><li><a href="#section-020"><span>第二道 · 公开案情与自辩</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第二道 · 勤政自陈与曾静投书</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>上谕：朕荷上天眷佑，受圣祖仁皇帝付托之重，君临天下。自御极以来，夙夜孜孜，勤求治理，虽不敢比于古之圣君哲后，然爱养百姓之心，无一时不切于寤寐，无一事不竭其周详。抚育诚求，如保赤子，不惜劳一身以安天下之民，不惜殚一心以慰黎庶之愿，务期登之衽席，而无一夫不得其所。宵旰忧勤，不遑寝食，意谓天下之人，庶几知朕之心，念朕之劳，谅朕之苦，各安生业，共敦实行，人心渐底于善良，风俗胥归于醇厚，朕虽至劳至苦，而此心可大慰矣。</p><p>岂意有逆贼曾静，遣其徒张熙投书于总督岳锺琪，劝其谋反，将朕躬肆为诬谤之词，而于我朝极尽悖逆之语。廷臣见者，皆疾首痛心，有不共戴天之恨。似此影响全无之事，朕梦寐中亦无此幻境，实如犬吠狼嗥，何足与辩？既而思之，逆贼所言，朕若有几微愧歉于中，则当回护隐忍，暗中寝息其事。今以全无影响之谈，加之于朕，朕之心可以对上天，可以对皇考，可以共白于天下之亿万臣民。而逆贼之敢于肆行诬谤者，必更有大奸大恶之徒，捏造流言，摇众心而惑众听。若不就其所言，明目张胆宣示播告，则魑魅魍魉，不公然狂肆于光天化日之下乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">荷：</span>承受。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">圣祖仁皇帝：</span>康熙帝，雍正之父。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">御极：</span>即帝位。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">宵旰：</span>夜间仍勤政，形容政务繁忙。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">岳锺琪：</span>陕甘总督岳钟琪；底本用「锺」。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">魑魅魍魉：</span>山川精怪的统称，此处用以贬称散布流言者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我承上天眷顾、康熙帝重托，统治天下。即位以来日夜勤勉，努力求治，虽不敢自比古代圣君明主，但时刻想着爱养百姓，事事力求周全。我用心抚育百姓如保护婴儿，宁可一人劳心劳力，也要使民众安宁、遂其心愿，使人人得到安稳的生活。我勤劳得顾不上睡觉吃饭，以为天下人或能体谅我的辛劳，各安本业，共务实际，逐渐使人心善良、风俗淳厚。这样我虽极辛苦，心里也深受慰藉。不料曾静派弟子张熙给总督岳钟琪写信劝他谋反，痛诋我本人，又对本朝极尽悖逆之辞。廷臣看后痛心疾首，要与他势不两立。这些全无根据、我做梦都未想过的说法，本如狗吠狼嗥，不值得辩论。但想一想，我若有一丝愧疚，尚可遮掩忍耐，暗中平息此事；现在这些全无根据的话被加到我身上，我问得过上天、先帝，也可以和天下人公开讲清楚。曾静敢肆意诬蔑，势必另有居心险恶的人捏造流言来动摇人心、迷惑听闻。若不把他的话公之于众，难道任由这些人公然作乱吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第二道 · 回应谋父之说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>如逆书加朕以谋父之名。朕幼蒙皇考慈爱教育，四十馀年以来，朕养志承欢，至诚至敬，屡蒙皇考恩谕。诸昆弟中，独谓朕诚孝，此朕之兄弟及大小臣工所共知者。</p><p>朕在藩邸时，仰托皇考福庇，安富尊荣，循理守分，不交结一人，不与闻一事，于问安视膳之外，一无沽名妄冀之心。此亦朕之兄弟及大小臣工所共知者。</p><p>至康熙六十一年十一月冬至之前，朕奉皇考之命，代祀南郊，时皇考圣躬不豫，静摄于畅春园，朕请侍奉左右，皇考以南郊大典，应于斋所虔诚斋戒，朕遵旨于斋所致斋。至十三日，皇考召朕于斋所，朕未至畅春园之先，皇考命诚亲王允祉、淳亲王允祐、阿其那、塞思黑、允䄉、公允祹、怡亲王允祥、原任理藩院尚书隆科多至御榻前，谕曰：“皇四子人品贵重，深肖朕躬，必能克承大统，著继朕即皇帝位。”是时惟恒亲王允祺以冬至命往孝东陵行礼，未在京师，庄亲王允禄、果亲王允礼、贝勒允禑、贝子允祎，俱在寝宫外祗候。及朕驰至问安，皇考告以症候日增之故，朕含泪劝慰。其夜戌时，龙驭上宾，朕哀恸号呼，实不欲生。隆科多乃述皇考遗诏，朕闻之惊恸，昏仆于地。诚亲王等向朕叩首，劝朕节哀，朕始强起办理大事。此当日之情形，朕之诸兄弟及宫人内侍与内廷行走之大小臣工，所共知共见者。</p><p>夫以朕兄弟之中，如阿其那、塞思黑等，久蓄邪谋，希冀储位，当兹授受之际，伊等若非亲承皇考付朕鸿基之遗诏，安肯帖无一语，俯首臣伏于朕之前乎？而逆贼忽加朕以谋父之名，此朕梦寐中不意有人诬谤及此者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">皇考：</span>已故的父皇。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">藩邸：</span>亲王府邸。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">阿其那、塞思黑：</span>诏书用以指康熙帝第八子允禩、第九子允禟的改称。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">允䄉：</span>康熙帝第十子，名字也写作允俄。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">隆科多：</span>康熙、雍正年间大臣，诏书称他传述遗命。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">龙驭上宾：</span>皇帝去世的婉辞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>比如那封信给我加上谋害父亲的罪名。我自幼蒙先帝慈爱教养，四十多年顺承他的志意，使他欢悦，极尽诚敬，多次得到先帝嘉奖。在诸兄弟中，他独称我孝顺，这是兄弟和大小臣工知道的。我还是亲王时，仰仗先帝庇佑，享有富贵尊荣，守规矩、安于本分，不私结任何人，不介入任何事，除了向父亲问安、照料饮食，无一丝求名和非分的念头，这也是兄弟和臣工共知的。康熙六十一年十一月冬至前，我奉命代先帝到南郊祭祀；他身体有恙，在畅春园静养，我请侍奉左右，他说南郊大祭需要恭敬斋戒，我就奉命留在斋所。十三日，先帝召我离开斋所。我还没到畅春园，先帝已命诚亲王允祉、淳亲王允祐、阿其那、塞思黑、允䄉、封为公的允祹、怡亲王允祥和原理藩院尚书隆科多到床前，说皇四子品行贵重，很像他，必能继承大统，下令接替他做皇帝。当时恒亲王允祺奉命去孝东陵行冬至礼，不在京城，庄亲王允禄、果亲王允礼、贝勒允禑、贝子允祎在寝宫外恭候。我赶到问安，先帝说病势加重，我含泪安慰。那夜戌时先帝去世，我悲痛号哭，不想活下去。隆科多转述遗诏，我惊痛昏倒；诚亲王等叩首请我节哀，我才勉强起来料理大事。在场的兄弟、宫人、内侍和内廷臣工都知道并亲眼见到当天的情形。阿其那、塞思黑等兄弟早有夺储之意，在交接皇位时，若没有亲耳听先帝命我承继帝业，又怎么肯一声不响地臣服于我？曾静却突然加我以谋父之名，我做梦也没料到会遭到这种诬蔑。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第二道 · 回应逼母之说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又如逆书加朕以逼母之名，伏惟母后圣性仁厚慈祥，阖宫中若老若幼，皆深知者。朕受鞠育深恩，四十年来，备尽孝养，深得母后之慈欢，谓朕实能诚心孝奉。而宫中诸母妃咸美母后，有此孝顺之子，皆为母后称庆，此现在宫内人所共知者。</p><p>及皇考升遐之日，母后哀痛深至，决意从殉，不饮不食。朕稽颡痛哭，奏云：“皇考以大事遗付冲人，今圣母若执意如此，臣更何所瞻依，将何以对天下臣民，亦惟以身相从耳。”再四哀恳，母后始勉进水浆。自是以后，每夜五鼓，必亲诣昭仁殿，详问内监，得知母后安寝，朕始回苫次。</p><p>朕御极后，凡办理朝政，每日必行奏闻，母后谕以不欲与闻政事。朕奏云：“臣于政务素未谙练，今之所以奏闻者，若办理未合，可以仰邀训诲，若办理果当，亦可仰慰慈怀，并非干预政事也。”嗣后朕每奏事，母后辄喜，以皇考付托得人，有不枉生汝，勉之莫怠之慈旨。</p><p>母后素有痰疾，又因皇考大事，悲恸不释于怀，于癸卯五月，旧恙举发。朕侍奉汤药，冀望痊愈。不意遂至大渐。朕向来有畏暑之疾，哀痛擗踊，屡次昏晕，数月之内，两遭大事，五内摧伤，几不能支，此宫廷所共知者。</p><p>朕于皇考、母后大事，素服斋居，三十三月如一日，除祭祀大典，及办理政事外，所居之地，不过屋宇五楹，不听音乐，不事游览，实尽三年谅阴之礼，此亦内外臣工所共知者。</p><p>至于朕于现在宫中诸母妃之前，无不尽礼敬养，今诸母妃亦甚感朕之相待，岂有母后生我，而朕孺慕之心有一刻之稍懈乎？况朕以天下孝养，岂尚缺于甘旨而于慈亲之前，有所吝惜乎？逆贼加朕以逼母之名，此更朕梦寐中不意有人诬谤及此者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">稽颡：</span>叩头触地，古丧礼。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">冲人：</span>帝王谦称，原指年幼之人。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">苫次：</span>守丧时居住的地方。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">癸卯：</span>雍正元年，1723 年。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">大渐：</span>病势沉重，濒临死亡。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">擗踊：</span>捶胸顿足，形容极哀。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">谅阴：</span>居丧。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>信上又说我逼迫母亲。太后仁厚慈祥，宫中无论老幼都深知。我蒙她养育，四十年来尽心奉养，得到她的欢心，她说我确能诚心尽孝。宫中先帝的诸位妃嫔也称道她有个孝顺儿子，为她庆幸，如今宫里人都知道。先帝去世那天，太后极其悲哀，决意殉死，绝食绝饮。我叩首痛哭说，先帝把大位交给我，太后若执意如此，我还有什么依靠，又怎么向天下人交代？只有以身相随罢了。反复恳求，太后才勉强进水。此后每天凌晨五更我都亲到昭仁殿，仔细问太监，听说太后睡安稳了，才回守丧处。我即位后每天奏报朝政。太后说不愿过问。我说我不熟政务，奏报是为了行事有误时求教，办得好时使她安心，并非请她干预。此后每次奏事，太后都高兴，说先帝托付得人，没有白生我，告诫我勤勉。太后原有痰疾，又因先帝去世伤痛难解，在癸卯年五月旧病复发。我奉侍汤药，希望她痊愈，没想到病很快就加重。我本来怕热，哭得捶胸顿足，多次昏厥，几个月内两次遭丧，内心摧伤，几乎支持不住，这是宫中共知的。我为先帝、太后治丧，穿素服斋戒，三十三个月如一日。除重大祭祀和办理政务外，只住五间屋，不听音乐，不出游，尽了三年守丧之礼，内外臣工也都知道。如今我对宫中诸位母妃无不恭敬奉养，她们也很感激；太后生了我，我的眷恋之心怎么会有片刻松懈？我以天下供养双亲，难道还会缺少佳肴、对母亲吝惜吗？加我以逼母之名，更是我做梦也料不到的诬蔑。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">第二道 · 回应弑兄之说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又如逆书加朕以弑兄之名。当日大阿哥残暴横肆，暗行镇魇，冀夺储位，二阿哥昏乱失德。皇考为宗庙社稷计，将二人禁锢。比时曾有朱笔谕旨：“朕若不讳；二人断不可留。”此广集诸王大臣特降之谕旨，现存宗人府。</p><p>朕即位时，念手足之情，心实不忍，祇因诸弟中如阿其那等，心怀叵测，固结党援，往往借端生事，煽惑人心，朕意欲将此辈徐徐化导，消除妄念，安静守法，则将来二阿哥亦可释其禁锢，厚加禄赐，为朕世外兄弟，此朕素志也。所以数年以来，时时遣人赉予服食之类，皆不令称御赐，不欲其行君臣之礼也。二阿哥常问云：“此出自皇上所赐乎？我当谢恩领受。”而内侍遵朕旨，总不言其所自。及雍正二年冬间，二阿哥抱病，朕命护守咸安宫之大臣等，于太医院拣择良医数人，听二阿哥自行选用。二阿哥素知医理，自与医家商订方药。迨至病势渐重，朕遣大臣往视，二阿哥感朕深恩，涕泣称谢云：“我本有罪之人，得终其天年，皆皇上保全之恩也。”又谓其子弘晳云：“我受皇上深恩，今生不能仰报，汝当竭心尽力，以继我未尽之志。”及二阿哥病益危笃，朕令备仪卫移于五龙亭。伊见黄舆，感激朕恩，以手加额，口诵佛号。以上情事，咸安宫宫人、内监百馀人，皆所目睹者。及病故之后，追封亲王，一切礼仪有加，且亲往哭奠，以展悲恸。其丧葬之费，动支库帑，悉从丰厚，命大臣等尽心办理，封其二子以王公之爵，优加赐赉。今逆贼加朕以弑兄之名，此朕梦寐中不意有人诬谤及此者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">大阿哥：</span>康熙长子允禔。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">镇魇：</span>通过符咒等手段诅咒他人的行为。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">二阿哥：</span>康熙第二子允礽，两立两废的皇太子。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">不讳：</span>指皇帝去世。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">宗人府：</span>掌管皇族事务的机构。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">库帑：</span>国库钱财。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>又说我杀害兄长。那时大阿哥残暴横行，暗用巫术诅咒以图夺储；二阿哥昏乱失德。先帝为国家着想，把二人禁锢。当时曾用朱笔写下旨意说，自己一旦去世，不能留这两人。这是召集王公大臣后所颁的旨，现存宗人府。我即位时念及兄弟之情，不忍杀害二人。只是阿其那等弟弟结党生事、煽惑人心，我想先慢慢教导他们，不再妄想、守法安分，然后就能解除二阿哥的拘禁，给他丰厚俸禄，作为超出朝廷君臣关系的兄弟相处，这向来是我的愿望。因此多年来常派人送衣物食物，不让说是皇帝赏赐，不愿让他行君臣的礼。他常问是否皇帝送的，好谢恩领受。内侍奉旨不说是从哪里来的。雍正二年冬他病了，我命看守咸安宫的大臣从太医院选几位好医生，由他自己选用。他素来懂医理，便和医生商量药方。病重时我遣大臣探视，他流泪感激，说他本是有罪的人，能得享天年，是皇帝保全的恩德。又对儿子弘晳说，自己今生报不了皇恩，让儿子尽心接续父亲未尽的志愿。病危时，我命人备仪仗、护卫，把他移到五龙亭；他看见黄色车舆，感恩以手加额，口念佛号。这些事咸安宫一百多宫人、太监亲眼目睹。病故后我追封他为亲王，从优办理礼仪，亲往哭祭。葬费动用国库，十分丰厚；命大臣尽心办事，封他两个儿子为王公，优厚赏赐。这样还说我弑兄，是我做梦也料不到的诬蔑。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">第二道 · 回应屠弟之说：允禩与允禟</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又如逆贼加朕以屠弟之名，当日阿其那以二阿哥获罪废黜，妄希非分，包藏祸心，与塞思黑、允䄉、允禵结为死党，而阿其那之阴险诡谲，实为罪魁，塞思黑之狡诈奸顽，亦与相等。允禵狂悖糊涂，允䄉卑污庸恶，皆受其笼络，遂至胶固而不解，于是结交匪类，蛊惑人心，而行险侥幸之辈，皆乐为之用，私相推戴，竟忘君臣之大义。以致皇考忧愤震怒，圣躬时为不豫，其切责阿其那也，则有“父子之情已绝” 之旨。其他忿激之语，皆为臣子者所不忍听闻。朕以君父高年，忧怀郁结，百计为伊等调停解释，以宽慰圣心，其事不可枚举。及皇考升遐之日，朕在哀痛之时，塞思黑突至朕前，箕踞对坐，傲慢无礼，其意大不可测，若非朕镇定隐忍，必至激成事端。朕即位以后，将伊等罪恶，俱行宽宥，时时教训，望其改悔前愆，又加特恩，将阿其那封为亲王，令其辅政，深加任用。盖伊等平日原以阿其那为趋向，若阿其那果有感悔之心，则群小自然解散。岂料阿其那逆意坚定，以未遂平日之大愿，恚恨益深，且自知从前所为，及获罪于皇考之处万无可赦之理，因而以毒忍之心肆其桀骜之行，扰乱国政，颠倒纪纲，甚至在大廷广众之前诅咒朕躬，及于宗社。此廷臣所共见，人人无不发指者。</p><p>从前朕遣塞思黑往西大同者，原欲离散其党，不令聚于一处，或可望其改过自新。岂知伊怙恶不悛，悖乱如故，在外寄书允䄉，公然有“机会已失，悔之无及”等语。又与伊子巧编格式，别造字样，传递京中信息，缝于骡夫衣袜之内，诡计阴谋，甚于敌国奸细。有奸民令狐士仪，投书伊处，皆反叛之语，而伊为之隐藏。其他不法之处甚多，不可胜数。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">储位：</span>皇太子之位。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">箕踞：</span>伸开两腿坐着。此处表示傲慢失礼。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">前愆：</span>过去的过失。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">大同：</span>今山西大同。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">怙恶不悛：</span>执迷于恶，不肯悔改。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>又说我杀害弟弟。当初阿其那见二阿哥被废，有了非分的图谋，与塞思黑、允䄉、允禵结为死党。阿其那阴险狡诈，是罪魁；塞思黑奸猾顽横，与他相当；允禵狂妄糊涂，允䄉卑劣庸恶，都受其笼络，勾结牢固。他们结交坏人、迷惑人心，想冒险求取侥幸的人乐于效力，私下相互推戴，竟忘了君臣大义。这引得先帝忧愤震怒，常常不适，严责阿其那，说父子之情已绝，其他激愤之语也是臣子不忍听的。我因君父年高、忧思郁结，多方为他们调停解释，以慰先帝，事情多得无法尽数。先帝去世时，我正在悲痛，塞思黑突然到我面前傲慢无礼地伸腿而坐，意图难测。若我不镇定忍耐，必然酿出事端。我即位后宽恕他们的罪恶，时时教戒，希望他们悔过，又特封阿其那为亲王，委以辅政重任。因他们向来以阿其那为首，若他肯感悟悔改，众党羽自然离散。不料阿其那悖逆之心坚定，因夙愿未遂而越加怨恨，又知道自己以往得罪先帝的事不可饶恕，便狠毒地放肆妄行，扰乱国政纲纪，甚至在大庭广众诅咒我，牵连国家社稷。廷臣亲见，无不愤慨。我派塞思黑到西边的大同，原想使其党众分散，不聚在一处，或许能望他改过。他却执迷于恶，依旧悖乱，在外给允䄉写信，公然说时机已经失去，后悔不及，又同儿子编排特别的格式，另造字样，把传递京城消息的书信缝在骡夫衣袜里，诡计超过敌国间谍。令狐士仪送来内容皆属叛逆的信，他替那人藏匿。其余不法的事很多，数也数不尽。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">第二道 · 回应屠弟之说：允禵与允䄉</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>允禵赋性狂愚，与阿其那尤相亲密，听其指使。昔年因阿其那谋夺东宫之案，皇考欲治阿其那之罪，允禵与塞思黑在皇考前袒护强辩，致触圣怒，欲手刃允禵，比时恒亲王允祺抱劝而止。皇考高年，知伊愚逆之性，留京必致妄乱启衅，后因西陲用兵，特遣前往效力，以疏远之。伊在军前，贪婪淫纵，恶迹种种。及朕即位，降旨将伊唤回，伊在朕前放肆傲慢，犯礼犯分，朕悉皆曲宥，仍令奉祀景陵。竟有奸民蔡怀玺，投书伊之院中，造作大逆之言，称允禵为皇帝，而称塞思黑之母为太后。允禵见书，将大逆之语剪裁藏匿，向该管总兵云：“此非大事，可酌量完结。”即此，则其悖乱之心，何尝改悔耶！？</p><p>允䄉无知无耻，昏庸贪劣，因其依附邪党，不便留在京师，故令送泽卜尊丹巴胡土克图出口。伊至张家口外，托病不行，而私自禳祷，连书雍正新君于告文，怨望慢亵，经诸王大臣等以大不敬题参。朕俱曲加宽宥，但思若听其闲散在外，必不安静奉法，是以将伊禁锢以保全之，伊在禁锢之所竟敢为镇魇之事，经伊跟随太监举出，及加审讯，凿凿可据。允䄉亦俯首自认，不能更辩一词。从前诸王大臣胪列阿其那大罪四十款，塞思黑大罪二十八款，允禵大罪十四款，又特参允䄉镇魇之罪，恳请将伊等立正典刑，以彰国宪。朕再四踌躇，心实不忍，暂将阿其那拘禁，降旨询问外省封疆大臣，待其回奏，然后定夺。仍令太监数人供其使令，一切饮食所需，听其索取。不意此际，阿其那遂伏冥诛，塞思黑从西宁移至保定，交与直隶总督李绂看守，亦伏冥诛。夫以皇考至圣至慈之君父，而切齿痛心于阿其那、塞思黑等，则伊等不忠不孝之罪，尚安有得逃于天谴者乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">东宫：</span>指皇太子及其居处。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">景陵：</span>康熙帝陵。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">泽卜尊丹巴胡土克图：</span>藏传佛教在外蒙古的重要转世活佛世系称号，亦译哲布尊丹巴呼图克图。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">题参：</span>向皇帝上奏章弹劾。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">伏冥诛：</span>诏书把未经公开处刑而死归为冥冥中的惩罚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>允禵狂愚，与阿其那尤其亲密，听他指使。过去先帝因阿其那谋夺太子之位要治他的罪，允禵和塞思黑护他强辩，冒犯先帝；先帝要亲手杀允禵，好在恒亲王允祺抱住劝止。先帝年高，知道允禵愚而悖逆，留京必会生事，后来西边用兵，就派他前往效力，让他远离京城。他在军中贪婪纵欲，恶迹很多。我即位后降旨召他回来，他在我面前傲慢放肆，犯礼犯分，我都勉强宽恕，仍让他奉祀景陵。蔡怀玺却投书到他住处，捏造大逆之语，称允禵为皇帝、塞思黑的母亲为太后。允禵见信把那些字句剪下藏起来，对主管总兵说这不是大事，可酌情了结。单看这一点，他何曾悔改？允䄉无知无耻，昏庸贪鄙，依附逆党，不便留京，故派他送泽卜尊丹巴胡土克图出关。他到了张家口外，称病不走，私自设祷，祭告文中一再写「雍正新君」，怨恨轻慢，经王公大臣以大不敬参劾。我曲意宽恕，但想如果任他在外，必然不能安分守法，于是拘禁保全他。他在囚处竟敢行巫术诅咒，被他的随从太监告发，审讯后证据明白，他也低头承认，不能再辩。此前王公大臣列举阿其那四十罪、塞思黑二十八罪、允禵十四罪，又特别参劾允䄉诅咒的罪，恳请依法处置，申明国法。我再三犹豫，不忍处死，暂时禁锢阿其那，问外省督抚的意见，等回奏再定。仍让几个太监供其使唤，饮食用度任他索取。不想此时阿其那已经死去，塞思黑由西宁转至保定，交直隶总督李绂看管，也死去了。先帝那么圣明慈爱，尚且对二人恨之入骨，他们不忠不孝，怎么能逃掉天谴呢？</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">第二道 · 自陈用法与兄弟之情</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>朕在藩邸，光明正大，公直无私，诸兄弟之才识实不及朕，其待朕悉恭敬尽礼，并无一语之争竞，亦无一事之猜嫌，满洲臣工及诸王门下之人，莫不知者。</p><p>今登大位，实无纎毫芥蒂于胸中，而为报怨泄愤之举，但朕缵承列祖皇考基业，负荷甚重，其有关于宗庙社稷之大计，而为人心世道之深忧者，朕若稍避一己之嫌疑，存小不忍之见，则是朕之获罪于列祖皇考者大矣。</p><p>古人大义灭亲，周公所以诛管蔡也，假使二人不死，将来未必不明正典刑。但二人之死，实系冥诛，众所共知共见。朕尚未加以诛戮也。至于朕秉公执法，锄恶除奸，原不以诛戮二人为讳，若朕心以此为讳，则数年之中，或暗赐鸩毒，或遣人伤害，随时随地皆可陨其性命，何必谘询内外诸臣，众意佥同而朕心仍复迟迥不决，俾伊等得保首领以殁乎？至允䄉、允禵将来作何归结，则视乎本人之自取，朕亦不能预定。而目前则二人现在也。</p><p>朕之兄弟多人，当阿其那等结党之时，于秉性聪明，稍有胆识者，则百计笼络，使之入其匪党，而于愚懦无能者，则恐吓引诱，使之依附声势，是以诸兄弟多迷而不悟，堕其术中。即朕即位以后，而怀藏异志者，尚不乏人，朕皆置而不问。朕之素志，本欲化导诸顽，同归于善，俾朝廷之上，共守君臣之义，而宫廷之内，得联兄弟之情，则朕全无缺陷，岂非至愿？无如伊等恶贯满盈，获罪于上天、皇考，以致自速冥诛，不能遂朕之初念。此朕之大不幸，天下臣庶，当共谅朕为国为民之苦心，今逆贼乃加朕以屠弟之名，只此一事，天下后世自有公论，朕不辩亦不受也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">缵承：</span>接续承继。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">管蔡：</span>周初的管叔、蔡叔，因叛乱受周公惩处。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">佥同：</span>意见一致。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">保首领：</span>使头颈不遭刑戮，保全身体。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">速：</span>招致。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我为亲王时心地公开光明、公正无私，兄弟们的才识不及我，都恭敬守礼，没有一句争执、一件猜忌，这是满洲官员和诸王属下所知的。现在登了帝位，心中没有一点积怨要报复，只是继承先祖和先帝的基业，责任深重。关系国家大计、深为人心风俗所忧的事，若为了避开个人嫌疑，抱着小小的不忍，就大大地得罪先祖和先帝了。古人以大义处置犯罪的亲属，周公惩治管、蔡就是如此。假使阿其那、塞思黑不死，将来未必不依法公开处置；但他们确实是死于冥冥中的惩罚，众人所见，我没下令杀他们。至于我秉公执法、去奸除恶，本不避讳诛杀二人；若心里真避讳，几年间随时随地都可暗中毒害，用不着征询内外诸臣；又何必在众人意见一致时依旧迟疑，让他们保全首身死去呢？至于允䄉和允禵，将来如何要看他们自己，我也不能预定；目前两人都还活着。我兄弟众多，阿其那一伙对稍有胆识的千方百计笼络入党，对愚弱无能的就威胁引诱使其依附，因此兄弟多不觉察，中了算计。即位后，怀有异心的也不少，我没去追问。我本愿感化顽固者一起向善，在朝廷上恪守君臣之义，在宫廷里维系兄弟之情，我有这样的圆满，岂不是最大的心愿？无奈他们罪恶到了极点，得罪了天和先帝，自取冥诛，不能成全我的初衷。这是我的大不幸，百姓臣下该体谅我为国为民的苦心。如今把屠弟的罪名加在我身上，单就此事天下后世自有公论，我不争辩，也不接受。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">第二道 · 回应贪财：减赋、赈灾与抄没</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至逆书谓朕为贪财，朕承皇考六十馀年太平基业，富有四海，府库充盈，是以屡年来大沛恩泽，使薄海黎庶，莫不均霑 。如各省旧欠钱粮，则蠲免几及千万两，江南、江西、浙江之浮粮，则每年减免额赋六十余万两。地方旱涝偶闻，即速降谕旨，动帑遣官，多方赈恤，及灾伤勘报之后，或按分数蠲除，或格外全行豁免。今年又降谕旨，将被灾蠲免分数，加至六分七分。至于南北黄运河工堤工，兴修水利，开种稻田，以及各省建造工程，备办军需，恩赐赏赉，所费数百万两，皆令动支帑项，丝毫不使扰民。</p><p>夫以额征赋税，内库帑金减免支给如此之多，毫无吝惜，而谓朕为贪财，有是理乎？祗因从前贪官污吏，蠹国殃民，即置重典，亦不足以蔽其辜。但不教而杀，朕心有所不忍，故曲宥其死，已属浩荡之恩，若又听其以贪婪横取之资财肥身家，以长子孙，则国法何存，人心何以示儆？</p><p>况犯法之人，原有籍没家产之例，是以将奇贪极酷之员，照例抄没，以彰宪典，而惩贪污，并使后来居官者，知赃私之物，不能入已，无益有害，不敢复蹈故辙，勉为廉吏，此朕乂安百姓，整饬吏治之心。今乃被贪财之谤，岂朕不吝惜于数千百万之帑金，而转贪此些微之赃物乎？</p><p>至于属员，亏空钱粮，有责令上司分赔者，盖以上司之于属吏有通同侵蚀之弊，有瞻徇容隐之风，若不重其责成，则上司不肯尽察吏之道，而侵盗之恶习无由而止。是以设此惩创之法，以儆愓之。俟将来上官皆能察吏，下寮群知奉公，朕自有措施之道。若因此而谤为贪财，此井蛙之见，乌知政治之大乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">41　</span><span class="note-term">蠲免：</span>免除赋役或欠缴钱粮。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">浮粮：</span>正额以外多征的田赋。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">帑项：</span>国库拨款。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">籍没：</span>登记并没收财产。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">责成：</span>明确要求其承担责任、完成事务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>那封信又说我贪财。我继承先帝六十多年太平基业，富有四海，府库充实，因此多年来广施恩惠，让普天下人民均沾其利。如各省旧欠钱粮，免除的近一千万两；江南、江西、浙江超出正额的赋粮，每年减免六十多万两。偶听地方旱涝，立刻发谕动用国库、派官多方赈救；勘明灾情上报后，或按受灾成数减免，或额外全免。今年又下令把赈灾免赋所用的成数提高到六成、七成。至于南北的黄河、运河河工堤工，修水利、种稻田，各省造工程、办军需和恩赐奖赏，共耗数百万两，全用库银，不使丝毫扰民。法定税赋、内库金银，减免支给这么多，毫不吝惜，能说我贪财吗？只是往日一些贪官害国害民，即处重刑也不足抵罪；但不加教导就杀，我有所不忍，饶其性命已经是很大的恩典。倘再任他们拿贪取的钱财肥了自己和家门、荫补子孙，那么国法何在，又拿什么警戒人心？况且犯法者本有没收家产的规定，所以对特别贪狠的官员依例查抄，以申明法典、惩治贪污，使后来的官员知道赃物进不了自己的腰包，有害无利，不敢再犯，努力为廉吏。这是我安民、整饬吏治的心意。岂有千百万两的库银我舍得花，倒觊觎这点赃物的道理？属官亏欠公款，有责令上司分摊的，因为上司与下属有时串通侵吞，有时瞻顾包庇。若不严明上司的责任，上司就不愿尽监察之责，盗取公款的恶习也不会停止。因此设立这个惩治办法来警戒。待上司能察吏、下属皆奉公，我自有办法。若因这事而毁谤我贪财，实是井中之蛙的见识，哪里懂得治理的大道！</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">第二道 · 回应好杀、酗酒与淫色</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至逆书谓朕好杀，朕性本最慈，不但不肯妄罚一人，即步履之间，草木蝼蚁，亦不肯践踏伤损。即位以来，时刻以祥刑为念，各省爰书及法司成谳，朕往复披览，至再至三，每遇重犯，若得其一线可生之路，则心为愉快，倘稍有可疑之处，必与大臣等推详讲论，期于平允。六年以来，秋审四经停决，而廷议缓决之中，朕复降旨，察其情罪稍轻者，令行矜释，其正法及勾决之犯，皆大逆大恶之人，万万法无可贷者。夫天地之道，春生秋杀；尧舜之政，弼教明刑。朕治天下，原不肯以妇人之仁，弛三尺之法。但罪疑惟轻，朕心慎之又慎，惟恐一时疏忽，致有纎毫屈枉之情。不但重辟为然，即笞杖之刑，亦不肯加于无罪者。每日诫饬法司，及各省官吏等，以钦恤平允为先务。今逆贼谓朕好杀，何其与朕之存心行政相悖之甚乎？</p><p>又逆书谓朕为酗酒。夫酒醴之设，圣贤不废。古称尧千锺，舜百榼，《论语》称孔子惟酒无量，是饮酒原无损于圣德，不必讳言。但朕之不饮，出自天性，并非强致。而然前年提督路振扬来京陛见，一日忽奏云：“臣在京许久，每日进见，仰瞻天颜，全不似饮酒者，何以臣在外任，有传闻皇上饮酒之说。”朕因路振扬之奏，始知外间有此浮言，为之一笑。今逆贼酗酒之谤，即此类也。</p><p>又逆书谓朕为淫色。朕在藩邸，即清心寡欲，自幼性情不好色欲。即位以后，宫人甚少。朕常自谓天下人不好色，未有如朕者。远色二字，朕实可以自信，而诸王大臣近侍等，亦共知之。今乃谤为好色，不知所好者何色？所宠者何人？在逆贼既造流言，岂无耳目，而乃信口讥评耶！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">46　</span><span class="note-term">祥刑：</span>谨慎公平地用刑。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">爰书：</span>刑狱文书。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">成谳：</span>审定的判案。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">秋审：</span>清代复核外省死刑案件的制度。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">勾决：</span>皇帝以朱笔勾记处决名单。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">锺、榼：</span>锺是酒量单位，也指酒器。榼是盛酒器。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">惟酒无量：</span>见《论语·乡党》，下句为「不及乱」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>信上说我好杀。我生性极慈，非但不肯随意惩罚一个人，走路时连草木蝼蚁也不忍踩伤。即位后我时刻留意审慎用刑。各省案卷、法司判决，我反复阅看，一读再读。重犯若有一线可保全性命，我便欢喜；但凡有疑，就和大臣仔细谈论，力求公允。六年来秋审四次停决；朝议缓决的犯人中，我又查其情罪，稍轻的就下旨酌情释放。依法处死及朱笔勾决的都是罪大恶极、按法万不能宽赦的人。天地之间春天生长、秋天肃杀，尧舜也靠明定刑法辅助教化。我治天下，不会因一时慈软废弛成文法；只是罪行可疑就从轻，我慎之又慎，怕稍一疏忽就造成冤屈。死刑如此，笞刑、杖刑也不施于无罪者。每天告诫法司与各省官员，把审慎恤刑、公平妥当放在第一。说我好杀，何其与我的用心和施政相反！又说我酗酒。备酒是圣贤也不废的事；古称尧饮千锺，舜饮百榼，《论语》说孔子饮酒不限量，可见饮酒本不损圣德，不必讳言。我不饮酒出于天性，不是勉强克制。前年提督路振扬进京觐见，有一天突然上奏说，在京很久，每日见我，全不像喝酒的人，却不知他在外任时为何听说皇帝饮酒。我因他的话才知道外间有这流言，付之一笑。现在的酗酒之谤也是这类。又说我沉迷女色。我在王府时就寡欲，天性不好色，即位后宫人也很少。我常自谓天下不好色的人，未必有像我这样的。说到远离女色我很自信，王公、大臣和近侍都知道。如今说我好色，我所好的是什么美色，所宠的是谁？造流言的人难道没有耳目，怎么就信口议论？</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">第二道 · 回应诛忠、任佞</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又逆书谓朕为怀疑诛忠。朕之待人，无一事不开诚布公，无一处不推心置腹，胸中有所欲言，必尽吐而后快，从无逆诈亿不信之事。其待大臣也，实视为心膂股肱，联络一体，日日以至诚训诲臣工，今诸臣亦咸喻朕心有感孚之意。至于年羹尧、鄂伦岱、阿尔松阿则朕之所诛戮者也。年羹尧受皇考及朕深恩，忍于背负，胸怀不轨，几欲叛逆。其贪酷狂肆之罪，经大臣等参奏九十二条，揆以国法，应置极刑。而朕犹念其西藏、青海之功，从宽令其自尽；其父兄俱未处分，其子之发遣远方者，今已开恩赦回矣。鄂伦岱、阿灵阿实奸党之渠魁。伊等之意，竟将东宫废立之权，俨若可以操之于己。当阿其那恶迹败露之时，皇考审询伊之太监，比将鄂伦岱、阿灵阿同恶共济之处，一一供出，荷蒙皇考宽宥之恩，不加诛灭。而伊等并不感戴悔过，毫无畏惧，愈加亲密，鄂伦岱仍敢强横踞傲，故意触犯皇考之怒。当圣躬高年颐养之时，为此忿懑恚恨，臣工莫不切齿。阿灵阿罪大恶极，早伏冥诛。伊子阿尔松阿，仿效伊父之行，更为狡狯。朕犹念其为勋戚之后，冀其洗心涤虑，以盖前愆，特加任用，并令管理刑部事务。而伊逆心未改，故智复萌，颠倒是非，紊乱法律。一日审理刑名，将两造之人，用三木各夹一足，闻者皆为骇异。又与鄂伦岱同在乾清门，将朕所降谕旨掷之于地，其他狂悖妄乱之处，不可殚述。朕犹不忍加诛，特命发往奉天居住，使之解散其党羽，尚可曲为保全，岂料二人到彼全无悔悟之念，但怀怨望之心，而在京之邪党，仍然固结，牢不可破。朕再四思维，此等巨恶，在天理国典，断不可赦，于是始将二人正法。至于苏努则老奸大蠹，罪恶滔天，实逆党之首恶。隆科多则罔上欺君，款迹昭著。二人皆伏冥诛，未膺显戮。</p><p>逆书之所谓怀疑诛忠者，朕细思朕于年羹尧、鄂伦岱、阿尔松阿三人之外，并未诛戮忠良之大臣。想逆贼即以年羹尧、鄂伦岱、阿尔松阿、苏努、隆科多等为忠良乎？天下自有公论也。又逆书谓朕为好谀任佞。朕在藩邸四十馀年，于人情物理，熟悉周知，谗謟面谀之习，早已洞察其情伪，而厌薄其卑污。不若冲幼之主，未经阅历者也。是以即位以来，一切称功颂德之文，屏弃不用，不过臣工表文，官员履历，沿习旧日体式，作颂圣之句，凑合成章，朕一览即过，不复留意。日日训谕大小臣工，直言朕躬之阙失，详陈政事之乖差，以忠谠为先，以迎合为戒。是以内外诸臣，皆不敢以浮夸颂祷之词见诸言奏，恐为朕心之所轻。今逆贼之所谓好谀任佞者，能举一人一事以实之否耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">53　</span><span class="note-term">逆诈亿不信：</span>预先猜测他人有诈或失信，语本《论语·宪问》。亿，臆测。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">心膂股肱：</span>心、脊骨、腿、臂，比喻倚重的臣子。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">渠魁：</span>首领。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">两造：</span>诉讼双方。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">奉天：</span>今辽宁沈阳一带，曾为清朝关外都城。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">款迹：</span>罪状、事实踪迹。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">忠谠：</span>忠诚正直。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>又说我猜疑而杀忠臣。我待人事事开诚布公，处处推心置腹，心里有话必说尽才痛快，从不预先猜测别人诈伪或失信。我把大臣看作心腹和股肱，连为一体，日日以至诚训诲，他们也明白我的心而有所感应。年羹尧、鄂伦岱、阿尔松阿确实是我所诛杀。年羹尧受先帝与我深恩，却忍心背叛，心怀不轨，几乎谋反。他贪酷狂妄，经大臣列奏九十二条罪，依法当处极刑。我还念西藏、青海之功，从宽命他自尽；他的父亲、兄长都没处分，流放远地的儿子现在也赦回了。鄂伦岱与阿灵阿是奸党的首领，仿佛太子的废立由他们决定。阿其那恶迹败露时，先帝审问他的太监，供出这两人互相勾结的情节，先帝宽恕，没有杀他们。二人不感恩悔过，无所畏惧，反倒更亲密；鄂伦岱还仗势傲慢，故意激怒先帝。先帝年高本该颐养，却为此忿恨，臣工无不切齿。阿灵阿罪大，早已遭冥诛；他儿子阿尔松阿效法其父，更加狡猾。我念其出身功臣贵戚，希望他痛改前非，特加任用，让他掌管刑部。他却故态复萌，颠倒是非，扰乱法律，一日办案把诉讼双方各一只脚上了刑具，令人惊骇；又与鄂伦岱在乾清门把我发的谕旨扔在地上。其余悖逆的事说不完。我仍不忍处死，特命他们到奉天居住，意在拆散党羽，还可设法保全二人。不料他们全无悔意、只怀怨恨，京中党羽仍然牢不可破。我再四考虑，这样的大恶，天理国法决不可宽免，才把二人正法。苏努是逆党的首恶，隆科多欺君，罪状明白，两人都死于冥诛，未受公开处置。那封信说我猜忌而诛忠臣；我想除年羹尧、鄂伦岱、阿尔松阿外，我未曾杀过忠良大臣。莫非曾静以年羹尧等三人及苏努、隆科多为忠良？天下自有公论。信上还说我喜好恭维、任用佞人。我在王府四十多年，熟悉人情物理，早察明谗佞献媚的真伪，厌恶其卑污，有别于缺少阅历的幼主。因此即位后屏弃称功颂德之文，偶有臣工奏表、官员履历依旧式凑入颂圣的语句，也是看一眼就过去。我日日训谕臣工，直言我的不足，详陈政事差失，以忠直为先，戒除迎合。内外臣工无不避免以浮夸颂祝上奏，怕我鄙薄。说我好谀任佞，能说出一个人或一件实实在在的事吗？</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">第二道 · 对流言来路的推断</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>以上诸条，实全无影响，梦想不及之事，而逆贼灭绝彝良，肆行诋毁者，必有与国家为深雠积恨之人捏造此言惑乱众听。如阿其那、塞思黑等之奸党，被朕惩创拘禁，不能肆志，怀恨于心，或贪官污吏，匪类棍徒，怨朕执法无私，故造作大逆之词，泄其私愤。且阿其那、塞思黑当日之结党肆恶，谋夺储位，也于皇考则时怀忤逆背叛之心。于二阿哥则极尽摇乱倾陷之术，因而嫉妒同气，排挤贤良，入其党者，则引为腹心。远其党者，则视为雠敌。又如阿其那，自盗廉洁之名，而令塞思黑、允䄉、允禵贪赃犯法，横取不义之财，以供其市恩沽誉之用。且允禵出兵在外，盗取军需银数十万两，屡次遣人私送与阿其那，听其挥霍。前允禵之子供出，阿其那亦自认不讳者。又如阿其那残忍性成，逐日沉醉。当朕切加训诫之时，尚不知改。伊之护军九十六，以直言触怒，立毙杖下，长史胡什吞，亦以直言得罪，痛加棰楚，且推入冰中，几至殒命。允禵亦素性嗜酒，时与阿其那沉湎轻生。允禵又复渔色宣淫，不知检束，以领兵之重任，尚取青海台吉之女，及蒙古女子多人，恣其淫荡，军前之人谁不知之？</p><p>今逆书之毁谤，皆朕时常训诲伊等之事，伊等既负疚于心，而又衔怨于朕，故即指此以为讪谤之端，此鬼蜮之伎俩也。且伊等之奴隶太监，平日相助为虐者，多发遣黔粤烟瘴地方，故于经过之处，布散流言。而逆贼曾静等，又素怀不臣之心，一经传闻，遂借以为蛊惑人心之具耳。向因储位未定，奸宄共生觊觎之情，是以皇考升遐之后，远方之人皆以为将生乱阶，暗行窥伺。及朕缵承大统，继志述事，数年以来幸无失政。天人协应，上下交孚，而凶恶不轨之徒，不能乘间伺衅，有所举动，逆志迫切，自知无得逞之期，遂铤而走险，甘蹈赤族之罪，欲拼命为疑人耳目之举耳。殊不知实于朕无损也。又逆书云“明君失德，中原陆沉，夷狄乘虚入我中国，窃据神器”等语。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">60　</span><span class="note-term">彝良：</span>常性与良知。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">同气：</span>喻兄弟。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">九十六：</span>人名，文中为阿其那的护军。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">台吉：</span>蒙古贵族称号。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">乱阶：</span>祸乱的开端。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">赤族：</span>灭族。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">神器：</span>帝位、统治权的象征。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>以上都是毫无根据、我做梦也想不到的事。曾静丧了常性善心，敢这样毁谤，背后定有怀着对国家的深仇积怨、造话混淆听闻的人。如阿其那、塞思黑的党徒受我惩戒拘禁，不能遂志而怀恨；也可能是贪官、恶棍恨我执法无私，编造大逆之词泄愤。阿其那、塞思黑当年结党谋夺储位，对先帝常怀忤逆之心，对二阿哥竭力操弄陷害，嫉妒兄弟、排挤贤良，入党的视为心腹，远离党的视为仇敌。阿其那还窃取清廉之名，叫塞思黑、允䄉、允禵违法贪赃、横取资财，自己用来施恩收买、博取声名。允禵带兵在外盗用军需银几十万两，多次遣人私送阿其那挥霍；允禵的儿子供认了，阿其那也承认。阿其那生性残忍，每天喝醉，我严训他也不改。他的护军九十六因直言惹怒他，当即被杖死；长史胡什吞也因直言遭毒打，又被推到冰中，险些死去。允禵也好酒，常与阿其那沉湎而轻视性命，又纵欲无度，在军中担着重任，还取青海台吉之女和许多蒙古女子，肆意淫纵，军中谁不知道？信里诬毁我的事，正是我常训诫他们的事。他们自觉有愧又怨恨我，反拿这些事来讪谤我，是奸人伎俩。那些帮他们作恶的奴仆、太监，多被流放到贵州、广东的湿热地区，便沿途散布流言。曾静等本素怀不臣之心，听到就拿来蛊惑人心。以前储位未定，坏人便生觊觎，先帝一去世，远地的人以为将出乱子，暗中窥候。我继承帝位，继先志、承其事，这几年幸无失政，上有天应，下得人心。他们没能伺机挑衅，急切知道没有机会，只好铤而走险，甘受全族被诛之罪，拼命做出这等眩惑耳目的事，哪知对我其实毫无损害。信上又说，明君失德、中原沦陷，夷狄乘虚进入中国，窃取了皇权。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">第二道 · 清朝入关与明亡叙事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>我朝发祥之始，天生圣人起于长白山，积德累功，至于太祖高皇帝，天锡神武，谋略盖世，法令制度，规模弘远。是以统一诸国，遐迩归诚，开创帝业。迨太宗文皇帝，继位践祚，德望益隆，奄有三韩之地，抚绥蒙古，为诸国之共主。是本朝之于明，论报复之义，则为敌国，论交往之礼，则为与国。本朝之得天下，较之成汤之放桀，周武之伐纣，更为名正而言顺，况本朝并非取天下于明也。崇祯殉国，明祚已终，李自成僭伪号于北京，中原涂炭，咸思得真主，为民除残去虐。太宗文皇帝不忍万姓沉溺于水火之中，命将兴师，以定祸乱。干戈所指，流贼望风而遁。李自成为追兵所杀，馀党解散。世祖章皇帝驾入京师，安辑畿辅，亿万苍生咸获再生之幸，而崇祯帝始得以礼殡葬。此本朝之为明报怨雪耻，大有造于明者也。是以当时明之臣民，达人智士，帖然心服，罔不输诚向化。今之臣民，若果有先世受明高爵厚禄，不忘明德者，正当感戴本朝为明复仇之深恩，不应更有异说也。况自甲申，至今已八十馀年，自祖父以及本身，履大清之土，食大清之粟，而忍生叛逆之心，倡狂悖之论乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">67　</span><span class="note-term">太祖高皇帝：</span>努尔哈赤。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">太宗文皇帝：</span>皇太极。文中置「命将兴师」于太宗名下；皇太极卒于 1643 年，清军入关在次年。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">与国：</span>友好之国、盟国。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">世祖章皇帝：</span>顺治帝福临。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">畿辅：</span>都城周围的地区。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">甲申：</span>明崇祯十七年、清顺治元年，1644 年。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我朝最早发祥，天生圣人兴起于长白山，世积德功，到了太祖高皇帝，天赋神武，谋略超群，法令制度规模宏远。因而一统诸部，远近归诚，创下帝业。太宗文皇帝继位，德望更高，拥有朝鲜之地，安抚蒙古，成了诸国的共主。故我朝之于明，按报复说是敌国，按交往是盟国。我朝取得天下，比成汤放逐夏桀、周武王讨伐商纣更合名义，何况并非取天下于明。崇祯殉国，明朝国运已经结束，李自成冒称帝号于北京，中原受灾，百姓都希望有真正的君主为民除害。太宗不忍百姓陷于水火，命将发兵平乱，大军所向，流寇闻风而逃。李自成被追兵杀死，余众解散。世祖驾入北京，安抚京畿，百姓幸得再生，崇祯帝这才依礼安葬。这是我朝为明复仇雪耻，对明朝有大恩。当时明朝臣民中的贤明通达之士莫不安然服从、诚心归附。如今臣民若真有先辈在明朝享重爵厚禄而不忘其恩的，更该感戴我朝替明复仇的深恩，不该另有异说。何况从甲申年到现在八十多年，从祖父辈到自身都踏着大清的土地、吃着大清的粮食，难道还忍心起叛逆的心思、倡说狂悖的主张吗？</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">第二道 · 驳华夷人禽之分</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>逆书云：“夷狄异类，詈如禽兽。”</p><p>夫人之所以异于禽兽者几希？以其存心也。君子以仁存心，以义存心。若僻处深山旷野之夷狄番苗，不识纲维，不知礼法，蠢然漠然，或可加之以禽兽无异之名。至于今日蒙古四十八旗，喀尔喀等，尊君亲上，慎守法度，盗贼不兴，命案罕见，无奸伪盗诈之习，有熙皥宁静之风，此安得以禽兽目之乎？若夫本朝，自关外创业以来，存仁义之心，行仁义之政，即古昔之贤君令主，亦罕能与我朝伦比。且自入中国，已八十馀年。敷猷布教，礼乐昌明，政事文学之盛，灿然备举，而犹得谓为异类禽兽乎？孔子曰：“夷狄之有君，不如诸夏之亡也。”是夷狄之有君，即为圣贤之流，诸夏之亡君，即为禽兽之类。宁在地之内外哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">73　</span><span class="note-term">几希：</span>几乎没有，很少。此处引《孟子·离娄下》语意。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">喀尔喀：</span>蒙古部众，历史上主要分布于今蒙古国及其附近地区。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">熙皥：</span>和乐。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">敷猷：</span>施行谋略、布陈政道。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">夷狄之有君：</span>出《论语·八佾》。本段后两句写诏书自己的引申。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>信上说：「夷狄是异类，骂他们就像禽兽。」人比禽兽多的又有多少？分别在于存心。君子以仁义存心。若偏居深山旷野的群体，不识纲纪礼法，浑然无知，或可说他们与禽兽无异。至于当今蒙古四十八旗、喀尔喀等，尊君亲上，谨守法度，盗贼不起，命案罕见，没有欺诈偷盗的风习，和睦安静，怎么能把他们当作禽兽？至于我朝，关外创业起就存仁义之心、行仁义之政，古代贤君也少能相比。入主中国已八十多年，广布政教，礼乐昌明，政事文学无不兴盛，难道还可称作异类禽兽？孔子说：「夷狄之有君，不如诸夏之亡也。」夷狄有君，就是圣贤一类；诸夏没有君主，就是禽兽一类，哪在地处内外呢？</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">第二道 · 天命、军功与岳钟琪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《书》云：“皇天无亲，惟德是辅。”本朝之得天下，非徒事兵力也。太祖高皇帝开创之初，甲兵仅十三人，后合九姓之师，败明四路之众。至世祖章皇帝入京师时，兵亦不过十万，夫以十万之众，而服十五省之天下，岂人力所能强哉？实道德感孚，为皇天眷顾，民心率从，天与人归。是以一至京师，而明之臣民，咸为我朝效力驰驱。其时统领士卒者，即明之将弁，披坚执锐者，即明之甲兵也。此皆应天顺时，通达大义，辅佐本朝成一统太平之业。而其人亦标名竹帛，勒勋鼎彝，岂不谓之贤乎？而得以禽兽目之乎？及吴三桂反叛之时，地方督抚提镇，以至县令武弁攻城破敌，转饷挽粮，多半汉人也。且多临阵捐躯，守土殉节者，国史不胜其载，历历可数。又如三次出征朔漠，宣力行间，赞勷荡平之勋者，正复不少。岂不谓之忠且义乎？而得以禽兽目之乎？即如岳锺琪，世受国恩，忠诚义勇，克复西藏，平定青海，屡奏肤功，赤心奉主，岂非国家之栋梁，朝廷之柱石乎？如逆贼曾静者，乃汉人之禽兽也。盖识尊亲之大义，明上下之定分，则谓之人。若沦丧天常，绝灭人纪，则谓之禽兽。此理之显然者也。且夷狄之名，本朝所不讳。孟子云：“舜东夷之人也，文王西夷之人也。” 本其所生而言，犹今人之籍贯耳。况满洲人皆耻附于汉人之列，准噶尔呼满洲为蛮子，满洲闻之，莫不忿恨之，而逆贼以夷狄为诮，诚醉生梦死之禽兽矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">78　</span><span class="note-term">九姓、四路：</span>原文把清创业过程中的军队数字并列，数字为诏书所述。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">鼎彝：</span>古代祭器。器上常铸铭文记功。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">提镇：</span>提督、总兵等地方高级武官。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">赞勷：</span>辅助成事。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">肤功：</span>大功。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">准噶尔：</span>卫拉特蒙古部众及其建立的政权。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《尚书》说，天没有偏私，只辅助有德之人。我朝得到天下，绝非只靠兵力。太祖创业之初，甲兵才十三人，后来合九姓之兵，击败明朝四路军队。世祖进北京时，士兵也不过十万；凭十万人使十五省的天下臣服，岂是人力可以勉强做到的？实是德行感召，上天眷顾，人心归附，天与人同归我朝。所以一到北京，明朝旧臣和民众就为我朝效劳。那时统率部队的是明朝旧将，披甲持兵的是明朝旧军。他们应天顺时，懂得大义，辅助本朝成就统一太平，自己也史册留名、功勋载在鼎彝上，岂不贤明？怎能当成禽兽？吴三桂反叛时，各地督抚、提督总兵，以至县令武官，破敌攻城、转运军粮，多是汉人，且屡有阵亡舍身、殉守封疆的人，国史记载不尽，一件件可以列数。又如三次征伐北方沙漠，在军中竭力效劳、协助平乱立功的人不少。难道不能说忠义？能说是禽兽吗？岳钟琪世受国恩，忠诚勇武，克复西藏、平定青海，屡报大功，赤诚奉君，岂非国家栋梁、朝廷柱石？像曾静那样的人，才是汉人的禽兽。懂得尊君亲亲之义、明白上下名分，就是人；丧失天理、弃绝纲纪，就是禽兽，这是明摆着的道理。我朝不忌讳夷狄的称谓。孟子说舜是东夷人、文王是西夷人，是按出生地说的，就像今日的籍贯。满洲人也耻于被并入汉人之列；准噶尔称满洲人为蛮子，满洲人听了无不愤恨，而曾静却以夷狄相讥，才是浑浑噩噩的禽兽。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">第二道 · 承平、疆域与前朝陵寝</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>本朝定鼎以来，世祖十八年建极开基，圣祖六十一年深仁厚泽。朕即位以后，早夜忧劳，无刻不以闾阎为念，是以上天眷佑，雨旸时若，奸宄不兴，寰宇享昇平之福。在昔汉、唐、宋极治之时，不过承平二三十年，未有久安长治如今日者。百姓自龆龀之年，至于白首，不见兵革，父母妻子家室完聚，此非朝廷清明庶绩咸熙之所致乎？且汉、唐、宋、明之世，幅员未广，西北诸处，皆为劲敌，边警时闻，烽烟不息。中原之民，悉索敝赋，疲于奔命，亦危且苦矣。今本朝幅员弘广，中外臣服，是以日月照临之下，凡有血气，莫不额手称庆，歌咏太平。而逆贼谓乾坤反复，黑暗无光，此又瘈犬鸱鸮之吠鸣，禽兽中之最恶者矣。或逆贼之先世为明代之勋戚，故恋恋于明乎，今昌平诸陵，禁止樵采，设户看守，每岁遣官致祭。圣祖屡次南巡，皆亲谒孝陵奠酹，实自古所未有之盛典，朕又继承圣志，封明后以侯爵，许其致祭明代陵寝，虽夏、商、周之所以处胜国之后，无以加矣。若逆贼果心念前明，更当感切肺腑，梦寐之中，惟本朝崇奉，而犹云：“内中国而外夷狄乎？” 此逆贼也。非惟在本朝为汉人之禽兽，即在明代，亦一禽兽，且其意非仅比本朝为禽兽，其视明代亦一漠不相关之禽兽耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">84　</span><span class="note-term">雨旸时若：</span>雨水和日照合于时节。旸，晴日。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">龆龀：</span>儿童换牙，借指童年。</p>
+      <p class="note"><span class="note-index">86　</span><span class="note-term">悉索敝赋：</span>征发、动用所能动用的军赋。</p>
+      <p class="note"><span class="note-index">87　</span><span class="note-term">昌平诸陵：</span>北京昌平的明十三陵。</p>
+      <p class="note"><span class="note-index">88　</span><span class="note-term">孝陵：</span>明太祖朱元璋在南京的陵墓。</p>
+      <p class="note"><span class="note-index">89　</span><span class="note-term">胜国：</span>被本朝取代的前代王朝。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我朝定鼎以来，世祖十八年开创基业，圣祖六十一年施深仁厚泽。我即位后早晚忧劳，无时不挂念民间，因此蒙上天保佑，雨量、日照合于时令，盗乱不起，天下得享太平。汉、唐、宋最盛时也不过太平二三十年，没有像现在这样久安长治。百姓从幼年到白头不见战争，父母妻儿全家团聚，岂不因朝廷清明、各种事业兴盛？汉唐宋明疆土不广，西北各处有强敌，边境常有警报、战火不息，中原百姓征尽兵赋、疲于奔命，危困不堪。现在本朝疆域广大，内外臣服，所以日月照耀之下，人人合手于额、相庆太平。曾静却说乾坤倒转、天地无光，那是疯狗的吠声、鸱鸮的恶鸣，为最凶的禽兽。也许曾静祖上是明朝功臣贵戚，才恋念明朝？现在昌平的明朝陵墓都禁止砍柴采摘，设守陵户，每年遣官致祭。先帝多次南巡，都亲往明孝陵奠酒，是古所未有的盛礼。我又承其遗志，封明朝后裔为侯，许其祭祀明代各陵。纵是夏商周待前朝后代，也无法超过。若曾静真思念前明，更该衷心感激、梦中都念着我朝的崇奉，还能说尊崇中国而排斥夷狄吗？他不仅在我朝是汉人的禽兽，到了明代也一样；他不但把本朝比作禽兽，也把明朝看作与己全不相干的禽兽罢了。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">第二道 · 对旱涝说的回应</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又云：“五六年内寒暑易序，五谷少成，恒雨恒旸，荆、襄、岳、常等郡，连年洪水滔天，吴、楚、蜀、粤，旱涝时闻，山崩川竭，地暗天昏。”</p><p>夫天时水旱，关乎气数，不能保其全无，所恃人力补救耳。如尧有九年之水，汤有七年之旱，曾无损于一帝一王贤圣之名，但朕自嗣位以来，赖天地祖宗之福庇，阴阳和顺，风雨时调，五谷丰收，农民乐业，各省之内，间有数州县旱涝不齐，即令动帑赈济，民获安全。湖广惟上年江水泛涨，有伤禾稼，即特发帑金，筑堤捍御，此天下臣民所共知者。幸六年之内，各省薄收之处不过数州县耳。倘遇大水大旱，不知又作何幸灾乐祸之说也。方今天下，凡有知识之人，以及草木昆虫，皆居于戴高履厚之内，而云“地暗天昏”，盖逆贼之心昏暗，入于鬼道，固不知有天地矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">90　</span><span class="note-term">恒雨恒旸：</span>久雨或久晴。</p>
+      <p class="note"><span class="note-index">91　</span><span class="note-term">荆、襄、岳、常：</span>荆州、襄阳、岳州、常德。</p>
+      <p class="note"><span class="note-index">92　</span><span class="note-term">湖广：</span>清代总督辖地大致对应今湖北、湖南一带。</p>
+      <p class="note"><span class="note-index">93　</span><span class="note-term">戴高履厚：</span>头顶高天，脚踏厚地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>信上又说，五六年内寒暑失序，五谷少收，久雨久晴，荆、襄、岳、常等地年年大水，吴、楚、蜀、粤时有旱涝，山崩河干，天地晦暗。水旱是天时、气运的事，不能保证全没有，所依靠的是人力补救。尧有九年洪水，汤有七年大旱，丝毫无损两位古代君主的圣贤之名。我继位以来蒙天地祖宗庇佑，阴阳调顺，风雨适时，五谷丰收，农民乐业。各省有几处旱涝，便动用库银赈济，人民得以安稳。湖广只有去年江水漫涨，损伤庄稼，已专发库银筑堤防御，这是天下人所知的。幸而六年内收成薄的只有几州县；要真遇上大水大旱，不知还会怎样幸灾乐祸！如今天下有知觉的人，以至草木昆虫，都还处在天覆地载之间，却说地暗天昏；大约只是曾静自己心中昏暗，入了鬼道，本来就不知有天地了。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">第二道 · 庙祠火灾、天文与祥瑞</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至云：“孔庙既毁，朱祠复灾。” 孔庙之不戒于火，唐宋皆有之。明弘治时，被灾尤甚。弘治非明代之贤君乎？若以此为人君之不德所致，则将来叛逆之徒，必借此煽动人心，至有纵火焚毁，以及各府州县文庙者。逆贼既称东鲁腐儒，附于圣人桑梓，而忍为此言乎？若朱祠之焚，未知果有其事否？但朱子祠宇遍天下，偶一被火，即关君德，则诸儒之祠宇何穷，宁能保其一无回禄之灾乎？</p><p>至云：“五星聚，黄河清；为阴尽阳生，乱极转治之机。” 夫果至乱极之时，有此嘉祥，犹可附会其说，今天下吏治虽不敢曰尽善，然已大法小廉矣，民生虽不敢曰乂安，然已衣食粗足矣。四方无事，百姓康乐，户口蕃庶，田野日辟，正万国咸宁之时，而乃云“乱极”乎？且食草木者何人，积尸者何地，逆贼能确指之乎？昧心丧理，总不举首仰观于天也。昊苍之所以恩眷本朝者，历代未有若斯之厚，而且显也。朕即位之初，孝陵蓍草丛生，六年之秋，景陵芝英产于宝城山上，以至双岐五秀之嘉禾，九穗盈尺之瑞谷，五星聚于奎璧，黄河清于六省，骈实连株之应，卿云甘露之祥，朕虽不言祯符，而自古史册所艶称而罕观者，莫不备臻而毕具。而逆书则云：“山崩川竭。” 试问此数年来，崩者何山，竭者何川，能指出一二否乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">94　</span><span class="note-term">朱祠：</span>供奉朱熹的祠。</p>
+      <p class="note"><span class="note-index">95　</span><span class="note-term">东鲁：</span>孔子故乡一带，文中用作儒学渊源的地名。</p>
+      <p class="note"><span class="note-index">96　</span><span class="note-term">回禄：</span>古代传说中的火神，借指火灾。</p>
+      <p class="note"><span class="note-index">97　</span><span class="note-term">大法小廉：</span>居上位者守法，居下位者廉洁。</p>
+      <p class="note"><span class="note-index">98　</span><span class="note-term">奎璧：</span>二十八宿中的奎宿和壁宿，诏书作「璧」。</p>
+      <p class="note"><span class="note-index">99　</span><span class="note-term">卿云：</span>祥瑞的彩云。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>又说孔庙已经烧毁，朱子祠又遭火。孔庙失火，唐宋皆有，明弘治年间灾情尤其严重。弘治帝不是明代贤君吗？若把这说成人君失德，后来的反叛者一定会借此煽动，甚至放火烧毁地方文庙。曾静自称东鲁儒生，攀附孔子的故乡，还忍心说这种话吗？朱子祠被焚，有没有其事还不知道；朱子祠遍布天下，如果偶然着一次火便关乎君德，儒者的祠庙不知有多少，怎能保全不遭火灾？信又说五星会聚、黄河水清，是阴气到了尽头、阳气萌生，由大乱转为治世的兆头。如果真是乱到极点，有这种祥瑞还可以附会；当今吏治虽不敢说尽善，却已大臣守法、小官廉洁；民生虽不敢说尽安，却也大致衣食够用。四方无事、百姓康乐、户口繁多、田地日益开垦，正当各方安宁之时，哪里是大乱？况且吃草木的是谁，堆满尸体的是哪儿，曾静能确切指出来吗？他昧心丧理，都不抬头看看上天。上天恩眷我朝，历代未曾这样丰厚而显著。我即位初孝陵蓍草丛生，六年之秋景陵宝城山生灵芝，又有双枝五秀的禾苗、九穗高盈一尺的谷子，五星会于奎、璧，黄河六省水清，果实簇生连株、祥云甘露等祥瑞。我虽不宣扬符兆，史书历来盛称而罕见的事样样出现。他的信却说山崩川竭，请问哪山崩、哪河竭，能指出一两处吗？</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">第二道 · 灾异、天谴与历代文字</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫灾异之事，古昔帝王未常讳言。盖此乃上天垂象，以示儆也。遇灾异而能恐惧修省，即可化灾为福矣。遇嘉祥而或侈肆骄矜，必致转福为灾矣。朕于此理见之甚明，信之甚笃，故每逢上天锡福，昭示嘉祥，寤寐之间，倍加干惕。并饬内外臣工，共深敬谨，若涉冰渊，所颁谕旨，已数十次，朕岂敢欺天而为此不由衷之语耶！数十年来，凡与我朝为难者，莫不上干天谴，立时殄灭。如内地之三逆，外藩之察哈尔、噶尔丹、青海、西藏等，偶肆跳梁，即成灰烬。又幺麽丑类，如汪景祺、查嗣庭、蔡怀玺、郭允进等，皆自投宪网，若有鬼神使之者。今逆贼曾静，又复自行首露。设逆贼但闭户著作，肆其狂悖，不令张熙投书于岳锺琪，其大逆不道之罪，何人为之稽察，不几隐没漏网乎？而天地不容，使之自败，朕实感幸之。昔明世嘉靖、万历之时，稗官野史所以诬谤其君者，不一而足。如《忧疑竤议录》、《弹园杂志》、《西山日记》诸书咸讪诽朝廷，诬及宫壸，当时并未发觉，以致流传至今，惑人观听。今日之凶顽匪类，一存悖逆之心，必曲折发露，自速其辜，刻不容缓，岂非上天厚恩我朝之明征欤？又云：“自崇祯甲申，以至今日，与夫德祐以迄洪武，中间两截世界，百度荒塌，万物消藏，无当世事功足论，无当代人物堪述。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">100　</span><span class="note-term">干惕：</span>勤勉警惕。「干」与「乾」字形有关，语涉《周易·乾》的「终日乾乾，夕惕若」。</p>
+      <p class="note"><span class="note-index">101　</span><span class="note-term">三逆：</span>清廷对三藩起事的称呼。</p>
+      <p class="note"><span class="note-index">102　</span><span class="note-term">稗官野史：</span>口传杂闻及私家历史著述。</p>
+      <p class="note"><span class="note-index">103　</span><span class="note-term">宫壸：</span>宫内，尤指后妃所在。壸读 kǔn。</p>
+      <p class="note"><span class="note-index">104　</span><span class="note-term">德祐、洪武：</span>南宋恭帝与明太祖的年号。诏书引曾静以宋亡至明初类比明亡之后。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>昔日帝王向来不避谈灾异。上天显示异象，是为警戒；遇灾而诚惧自省，就能化祸为福；逢祥瑞却奢侈骄纵，就会转福为祸。我看得明白，信得坚定，所以每遇上天降福、显祥，我日夜加倍勤谨，并告诫内外臣工务必存敬戒心，像渡深水、履薄冰，已发布数十道谕旨，怎敢欺天说不由衷的话？几十年来，凡与我朝为难的，无不因触犯上天，很快覆灭。如内地三藩叛乱，外藩察哈尔、噶尔丹、青海、西藏等，稍为嚣张便化为灰烬。又有汪景祺、查嗣庭、蔡怀玺、郭允进等小人，自己落入法网，仿佛鬼神驱使。如今曾静又自行暴露。如果他仅闭门写作，不让张熙投书岳钟琪，他犯的重罪谁来查核，岂不隐没漏网？天地容不得，让他自败，我实在庆幸。明嘉靖、万历时，稗官野史诬蔑君主的很多，如《忧疑竤议录》《弹园杂志》《西山日记》都讪谤朝廷、诬及内宫，当时没有查出，传到今天，惑人视听。如今奸徒只要生异心，必由各种途径败露，很快自取罪责，岂不证明上天厚待我朝？信上还说，自崇祯甲申到如今，和德祐到洪武一样，两截时间制度荒废、万物消藏，没有当代功业值得评论、没有当代人物值得记述。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">第二道 · 两朝比较与史书纪功</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫本朝岂可与元同论哉？元自世祖定统之后，继世之君，不能振兴国家政事，内则决于宫闱，外则委于宰执，纲纪废弛，其后诸帝，或欲创制立法，而天不假以年，所以终元之世，无大有为之君。</p><p>本朝自太祖、太宗、世祖，圣圣相承。圣祖在位六十二年，仁厚恭俭，勤政爱民，乾纲在握，总揽万几，而文德武功，超越三代，历数绵长，亘古未有。朕承嗣鸿基，以敬天法祖为心，用人行政，无一不本于至诚。六年以来，晨夕惕厉之心，实如一日。朕虽凉德，黾勉效法祖宗，不敢少懈，是岂元政之可比哉？且元一代之制作，及忠孝节义之人物，亦史不胜书。《元史》独非明洪武时之所编辑乎？其称太祖则云：“深沉有大略，用兵如神。”称世祖则云：“度量弘广，知人善任，信用儒术，立经陈纪。”是明之于元帝誉美如此，而云“无当世事功足论”乎？且《元史》专传之外，其儒学、循良、忠义、孝友诸传，标列甚众。而云“无当代人物堪述”乎？</p><p>《元史》系明太祖所修，而逆贼云尔，是厚诬明太祖矣。乃称欲为明复仇乎？夫天眷帝德，以为保定，朕惟兢兢业业，夙夜基命，则自蒙上天嘉佑，历世永享太平，为内外一家之主，岂一二禽兽之吠鸣，可以惑人心而淆公论哉！人生天地间最重者莫如伦常，君臣为五伦之首，较父子尤重。天下未有不知有亲者，即未有不知有君者，况朕之俯视万民，实如吾之赤子，朕清夜扪心，自信万无遭谤之理。而逆贼之恣意毁谤，果何自而来乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">105　</span><span class="note-term">宰执：</span>宰相及实际掌理朝政的高级官员。</p>
+      <p class="note"><span class="note-index">106　</span><span class="note-term">天不假以年：</span>天没有让其享有长寿。</p>
+      <p class="note"><span class="note-index">107　</span><span class="note-term">六十二年：</span>底本如此；本谕前段写「六十一年」，康熙年号纪至六十一年。</p>
+      <p class="note"><span class="note-index">108　</span><span class="note-term">历数：</span>王朝应天而有的统治年数。</p>
+      <p class="note"><span class="note-index">109　</span><span class="note-term">凉德：</span>薄德，君主自谦。</p>
+      <p class="note"><span class="note-index">110　</span><span class="note-term">基命：</span>经营根基、求保天命，语涉《诗经·周颂·昊天有成命》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我朝怎么能和元朝同论？元世祖确立统治以后，继位君主不能振作政事，内由宫闱决断，外委宰执，纲纪松弛。后来君主有想创制度、立法度的，上天却不多给他寿命，所以元一代没有大有作为的君主。我朝从太祖、太宗到世祖，圣君相承。圣祖在位六十二年，仁厚恭俭，勤政爱民，独掌朝纲，总理万事，文治武功超过三代，国运绵长，前所未有。我继承大业，敬天法祖，以至诚用人行政；六年来早晚警惕，从未改变。我虽德薄，也努力效法祖宗，不敢稍懈，哪是元朝施政可比？不过元一代创设的制度，以及忠孝节义的人物，也多得记不完。《元史》不就是明朝洪武年间编的吗？它说元太祖深沉有大谋，用兵如神；称元世祖气量宏阔、知人善任、信任儒术、建立纲纪。明朝这样赞美元帝，哪能说没有当代功业可论？《元史》除专传外，儒学、循良、忠义、孝友各类记了许多人，怎么说没有当代人物可述？《元史》是奉明太祖之命编的，曾静这么说也是大大诬蔑明太祖，竟还自称想为明报仇吗？天眷顾帝德以安定天下，我谨慎勤勉、日夜谋求保有天命，自蒙上天嘉佑，代代享太平，成为内外一家之主。岂是一两个禽兽的叫声能迷惑人心、扰乱公论的？人活在天地间最重为伦常，君臣居五伦之首，比父子还重。天下无人不知自己有父母，也无人不知有君，何况我视百姓如自己的孩子，深夜自省本不该遭诽谤。这些毁谤究竟从何而来呢？</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">第二道 · 公开案情与自辩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫造作蜚语捏饰诬词，加之平等之人，尚有应得之罪，今公然加之于君上，有是理乎？何忍为乎？朕思秉彝之良，人所同具，宇宙亿万臣民，无不怀尊君亲上之心，而逆贼独秉乖戾之气，自越于天覆地载之外，自绝于纲常伦纪之中，可恨亦可哀矣。逆贼之所诋毁者，皆禽兽不为之事，而忍心加之于朕，朕实不料吾赤子之内，有此等天良尽丧之人。普天率土之臣民，定不为其所惑于万一，但天壤间，既有此诞幻怪异之事，则天下之人情不可以常理测度，或者百千亿万人之中，尚有一二不识理道之人，闻此流言，而生几微影响之疑者。是以特将逆书播告于外，并将宫廷之事宣示梗概，使众知之。若朕稍有不可自问之处，而为此布告之词，又何颜以对内外臣工，万方黎庶，将以此欺天乎？欺人乎？抑自欺乎？朕见逆贼之书，坦然于中，并不忿怒，且可因其悖逆之语，明白晓谕，俾朕数年来寝食不遑，为宗社苍生忧勤惕厉之心，得白于天下后世，亦朕不幸中之大幸事也。特谕。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">111　</span><span class="note-term">蜚语：</span>流言。</p>
+      <p class="note"><span class="note-index">112　</span><span class="note-term">天覆地载：</span>天覆盖万物，地承载万物。</p>
+      <p class="note"><span class="note-index">113　</span><span class="note-term">宗社：</span>宗庙与社稷，借指国家政权。</p>
+      <p class="note"><span class="note-index">114　</span><span class="note-term">惕厉：</span>警惕戒惧。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>编造流言、捏饰诬词，施加于身份相同的人，尚且有应得的罪，公然拿来攻击君上，哪有这样的道理？怎么忍心这样做？我想人人都有天赋的良知，亿万臣民无不尊君亲上，只有曾静秉性乖戾，自己跳出天地覆载之间，自绝于纲常，可恨也可哀。他所诋毁的事，连禽兽也不做，竟忍心加在我身上。我不料子民中有这样丧尽天良的人。天下臣民定不会被他迷惑一分一毫；但世间既会发生荒诞至此的事，人情就不能照常理揣度。亿万人中也许有一二不明理的，听到流言会生一点疑心。所以我特把这封信公开，又把宫里发生的事约略公布，让众人知道。若有丝毫不能自问的地方而发这样一篇告示，又有何脸面面对内外群臣、四方百姓？是要欺天、欺人，还是自欺？我读曾静的书，心中坦然，并不发怒，且可借这些悖逆之辞把话讲明，使我数年来忘却寝食、为宗庙社稷及百姓忧勤警惕的心意，为天下后世所知，这也是我不幸中的大幸。特此告谕。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《大义觉迷录·上谕第二道》。</p><p>组篇导读　雍正六年（1728），曾静遣弟子张熙投书陕甘总督岳钟琪，劝他反清。清廷将与案件有关的上谕、供词等编成《大义觉迷录》。卷首第一道上谕从天命、民心、疆域与历史书写论证清朝的统治，第二道先回应继位、宗室与施政的指控，再辩华夷、改朝换代和灾异。两道都是雍正本人的公开辩词，宫廷事迹、罪名及祥瑞均须结合其说话立场阅读。</p><p>组篇校读　全录卷一卷首两道上谕，从「自古帝王之有天下」「朕荷上天眷佑」各起，均至「特谕」止。以维基文库《大义觉迷录》卷一点校转录为底本，分节标题与注译为本版新增。首道底本「何也之人」据识典古籍所载陆宗舆校印本改为「何地之人」，又据该本「歡心」「玁狁」及通行简体写作「欢心」「猃狁」；底本「幅员」的「员」、「冥」、「酗酒」的「酗」分别作 U+22119、U+21A0B、U+2882F，本版用通行字形；「无噍䫫」写作「无噍类」。第二道的「允䄉」与中文哲学书电子化计划转录相合，识典所载另一文本首处电子转录作「允娥」；从底本。识典该本另有「熙皞」与底本「熙皥」的字形之异，从底本。第二道「圣祖在位六十二年」与同一道前文「圣祖六十一年」并存，照录。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%A4%A7%E7%BE%A9%E8%A6%BA%E8%BF%B7%E9%8C%84/%E5%8D%B7%E4%B8%80">维基文库《大义觉迷录》卷一</a>：点校转录。卷首连录两道完整上谕，为本篇排印底本。</li><li><a href="https://www.shidianguji.com/zh/book/CADAL02022812/chapter/1l3iu5xocizgz">识典古籍《大义觉迷录》陆宗舆校印本</a>：卷一从第一道上谕起。提供「歡心」「何地之人」「玁狁」等校读依据。</li><li><a href="https://www.shidianguji.com/zh/book/SDZJ0105/chapter/1jqt0lhj43v3a">识典古籍《大义觉迷录》第二道上谕</a>：从「朕荷上天眷佑」起。可核对「熙皞」、名号等文字。</li><li><a href="https://ctext.org/wiki.pl?chapter=657429&amp;if=en&amp;remap=gb">中文哲学书电子化计划《大义觉迷录》第二道上谕</a>：同篇转录，核对第二道「允䄉」等字。</li><li><a href="https://commons.wikimedia.org/wiki/File%3AHarvard_drs_44313391_%E5%A4%A7%E7%BE%A9%E8%A6%BA%E8%BF%B7%E9%8C%84_v.1.pdf">哈佛燕京图书馆藏清刊《大义觉迷录》卷一书影</a>：卷一清刊影像，可回查版面、行款和字形。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

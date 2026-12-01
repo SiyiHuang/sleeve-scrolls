@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>隗嚣 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">隗嚣</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第十五篇</span></p>
+  <p class="book-intro">并论东汉初年的隗嚣与汉末据荆州的刘表，指出他们虽有长者的声誉，在归附、进取或自守的选择上却不能审时。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>隗嚣两次择主</span></a></li><li><a href="#section-002"><span>刘表的中立</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">隗嚣两次择主</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>智者为国，知所去就，大义既定，虽有得失，不为害也。隗嚣初据陇坻，谦恭下士，豪杰归之，刑政修举，兵甲富盛，一时窃据之中，有贤将之风矣。然圣公乘王莽之败，拥众入关，君臣贪暴，不改盗贼之旧，败亡之势，匹夫匹妇皆知之矣。而嚣举大众，束手称臣，违方望之言，陷诸父于死地，仅以身免。及光武自河北入洛，政修民附，贤士满朝，群盗十去六七，而嚣惩既往之祸，方拥兵自固，为六国之计，谋臣去之，义士笑之。而嚣与王元、王捷一二人，以死守之。始从圣公而不吝，终背光武而不悔，去就之计，无一得者，至于杀身亡国，盖不足怪也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">陇坻：</span>陇山、陇坂。隗嚣据其以西的陇右地区。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">圣公：</span>刘玄，更始帝的字。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有见识的人治理国家，懂得何所舍、何所归。一旦大方向定得正确，纵有些得失，也无大害。隗嚣起初占据陇右，谦恭待士，豪杰归附他，政令、刑法有条理，士兵和兵器都充足，在一时割据的人中有贤将的风度。可是刘玄乘王莽失败的机会，拥兵入关，君臣贪暴，仍有盗贼习气，注定败亡，普通男女都看得出来。隗嚣却带众归顺，违背方望的劝告，让几位叔父陷于死地，自己方才脱身。到光武帝从河北入洛阳，政治修明、百姓归附、贤人满朝，各地武装十去六七，隗嚣从过去的祸事接受教训，却走向拥兵自保，筹划效法战国六国同秦抗衡。谋臣离开，义士讥笑。隗嚣跟王元、王捷等极少数人誓死坚持。起初追从刘玄毫不迟疑，最后背离光武帝毫不后悔，两次选择没有一次对的，直至丧身失国，原也不奇怪。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">刘表的中立</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>刘表专制荆州，土广民众，势重于天下。曹公与袁绍相拒于官渡，二人皆求助于表。表方晏然自守，一无所与。韩嵩说表曰：「两雄相持，天下之重，在于将军。果欲有为，起乘其弊可也。如其不然，则将择所宜从。岂可拥甲十万，坐观成败，求援而不能救，见贤而不肯归。此两怨必集于将军，恐不得中立矣。」表犹豫不能用，卒为曹公所并。隗嚣、刘表，雍容风议，皆得长者之誉，然其败也，皆以去就不明失之。不如张鲁之庸，败亡之馀，知所归往，犹能保其后嗣。《兵法》有之：「知彼知己，百战不殆；知彼而不知己，一胜一负；不知彼不知己，每战辄殆。」夫惟知彼知己，而后知所去就哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">韩嵩：</span>刘表属吏，曾劝刘表在曹操、袁绍之间择所归依。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">拥甲：</span>拥有披甲的军队。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刘表独自掌管荆州，地广人多，在天下举足轻重。曹操与袁绍在官渡相持，两人都向刘表求援，他安然自守，两边都不支持。韩嵩劝刘表说，两雄相持，天下的胜负关键在将军。真想有所作为，就乘他们疲弊而起兵。否则就挑一个可以追随的。怎么能握着十万兵坐看他们成败，别人求援时不救，看见贤明的也不归附呢？双方的怨恨都会集中到将军身上，恐怕中立也行不通。刘表犹豫，没能采用，最后荆州被曹操吞并。隗嚣和刘表举止雍容、言语有风度，都得了长者美名，最后却都败在不懂取舍上。甚至不及平庸的张鲁，失败后还懂得归附谁，得以保全后嗣。《兵法》说，知敌知己，百战无危；知敌而不自知，胜负相半；敌我都不知，战战有危险。只有认识对方也认识自己，才知道该往哪里去、该舍弃什么！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>“韩崧”据四库本及《三国志·刘表传》校作“韩嵩”。篇末《兵法》引句作“知彼而不知己，一胜一负”，与传世《孙子·谋攻》作“不知彼而知己”有异，正文从苏辙篇中的底本。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B702#%E9%9A%97%E5%9B%82">《历代论》卷2·隗囂</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B708">《栾城后集》卷8</a>：四库全书本，参校篇目及正文</li><li><a href="https://zh.wikisource.org/wiki/三國志/卷06">《三国志·刘表传》</a>：核对韩嵩姓名和官渡期间的劝说。</li><li><a href="https://ctext.org/art-of-war/attack-by-stratagem/zh">《孙子·谋攻》</a>：比较篇末引语。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

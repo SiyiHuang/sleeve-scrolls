@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·吕蒙 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·吕蒙</h1>
+  <p class="book-meta">南宋　陈亮<span class="book-subtitle">荆州得失与统一之志</span></p>
+  <p class="book-intro">陈亮从刘邦成业谈起，认为孙权任用吕蒙夺取荆州，只谋巩固江东。他把吕蒙的战果放回魏、蜀、吴相互牵制的形势中，最后以鲁肃和周瑜衡量孙权的志向。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>大志、深谋、大功</span></a></li><li><a href="#section-002"><span>孙权为何急取荆州</span></a></li><li><a href="#section-003"><span>推演吴可取的形势</span></a></li><li><a href="#section-004"><span>以鲁肃和周瑜衡其志</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">大志、深谋、大功</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>成天下之大功者，有天下之深谋者也；制天下之深谋者，志天下者也。夫以天下之大，而存乎吾之志，则除天下之患，安天下之民，皆吾之责也。其深谋远虑，必使天下定于一而后已。虽未一之，而其志顾岂一日忘之哉！汉高帝之失职而西也，天下之人将遂以为不振，而高帝欲东之志，嚣乎其未已。故烧绝栈道，使项籍意不复西，而后乘间以定三秦。既又引兵出武关，使籍兵亟南，而复乘间以平诸国。汉日广，籍日蹙，卒能并之而一天下。此其志之大，谋之深，而功亦如之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">失职而西：</span>项羽违背先入关中者为王之约，封刘邦为汉王，使其西就巴、蜀与汉中。职，分位、职分。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">嚣乎：</span>此处形容志向强烈。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">三秦：</span>项羽将关中分封雍、塞、翟三国，合称三秦。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">亟南：</span>急忙向南。亟，jí。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>能成就天下大功，是因为有应付全局的深谋；能制定全局深谋，是因为志在天下。把如此广大的天下放在自己的志向中，除天下之患、使天下之民安定，便都是自己的责任。为此深谋远虑，直到天下归一才肯罢休。即使一时还未能统一，又哪会有一天忘了这个志向呢？汉高帝刘邦得不到应占的地位而向西赴封地，天下人以为他从此不能振作，可是他强烈地希望再向东进，一刻也没有放下。于是烧断栈道，使项羽以为他不会出兵西面的关中，而后乘机平定三秦。随后又引兵出武关，使项羽的军队急向南去，再乘机平定各国。汉地日渐扩大，项羽的地盘日渐萎缩，最终刘邦兼并了他，统一天下。他志向广大，筹划深远，功业也与此相称。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">孙权为何急取荆州</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孙权克仗先烈，雄据江东，举贤任能，厉兵秣马，以伺中国之苦，若将有所为矣。然吾观其命吕蒙之取荆州，未尝不叹其志之不大，谋之不深，而知其无取天下之略也。夫关公好勇而无谋，恃气而骄功，此其势甚易谲也，胡为乎汲汲然而欲取之？使其攻破樊襄阳，然后徐图之，则汉沔以南皆吾地尔。是则羽之破二城者，吴之利也。然而不遂破之者，吴不能为之声援也。方其擒于禁，枭庞德，操意甚难之，议徙都以避其锐，而司马仲达说操劝权蹑其后，其议遂寝。夫徙都之议，至下也。守边之士恃操以为无恐。使操徙都渡河，则士气索然不振，淮泗以南可袭而取矣。是则操之徙都者，吴之利也。然而不遂徙之者，吴许其蹑羽之后也。此岂非其志之不大，谋之不深欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">克仗先烈：</span>能凭借前人的功业，此处指孙坚、孙策所创基业。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">中国之苦：</span>当时中原战乱及政局不安。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">汲汲然：</span>迫不及待的样子。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">樊襄阳：</span>樊城和襄阳，在今湖北襄阳汉水两岸。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">汉沔、淮泗：</span>汉、沔皆关乎汉水，淮、泗是淮河、泗水。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">议徙都：</span>《三国志·关羽传》记曹操因关羽威势考虑从许都迁往别处。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">蹑其后：</span>从后方追蹑、进逼。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孙权能凭借父兄的功业，雄据江东，任用贤能，磨兵器、喂战马，等待中原困苦时的机会，看起来将有所作为。可我看他派吕蒙夺取荆州，却总要感叹他志向不够大，谋划不够深，心里没有夺取天下的方略。关羽崇尚勇力而缺少谋略，恃其气势，矜夸功劳，这种情势很容易用谋略制服，为何迫不及待要拿下他？让他先攻破樊城、襄阳，而后再慢慢谋划，汉沔以南都会是我们的地方。所以关羽打下两城，对东吴有利。他没能打下来，是因为东吴没有给他声援。关羽生擒于禁、斩首庞德时，曹操深感棘手，商议迁都来避其锋芒。司马懿建议曹操劝孙权从后方进逼关羽，迁都之议这才搁下。迁都是很下等的主张。屯守边地的士兵靠曹操在而心里不怕；曹操一旦渡河迁都，守军士气低落，淮水、泗水以南就可突袭拿下。所以曹操迁都，对东吴有利。曹操最终没有迁都，是因为孙权答应袭击关羽的后方。这岂不正说明孙权志向不够大，筹划不够深？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">推演吴可取的形势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故吾尝论之，方操劝权以蹑羽后，权当显告之曰：“关将军以律行师，为汉家除残扫秽。孤以同盟义，当戮力。此言何为至于我哉？”诚如是，则操不知所以为御，而势必至于徙都。羽行行然无东顾之忧，得毕力以攻樊襄阳矣，徐晃岂能遽当之哉？操既徙都，权因自攻皖城，命一将攻广陵，而合吞淮泗之地。羽一破樊襄阳，蒙因率兵以袭三郡，乘其敝而进击之，而尽收汉沔之地。东据淮泗，西据汉沔，土地日辟，形势日张，如此而后可以虎视中原，蚕食青徐也。此则取天下之大略，而权之君臣曾不足以知之。彼其志止于取荆州以固江东，凡蚤夜之所以为谋者，袭关羽而已，何暇为天下虑哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">行师以律：</span>军队按法纪而出；语本《易·师》「师出以律」。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">行行然：</span>此处形容气势强健，行进不阻。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">徐晃：</span>曹操部将，关羽围樊时率军救曹仁。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">皖城、广陵：</span>皖城在今安徽潜山一带；广陵治所在今江苏扬州一带。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">三郡：</span>此处指荆州一带拟袭的郡，正文未逐一列名。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">青徐：</span>青州、徐州，泛指今山东中东部及江苏北部相连的区域。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以我曾这样推论。曹操劝孙权从后方进逼关羽时，孙权应该公开回答：“关将军按军纪出兵，为汉家扫除残暴。我与他有同盟之义，应当共同努力。你为什么对我说这种话？”果真如此，曹操想不出抵御的办法，势必迁都。关羽就能勇往直前，免了东面有变的担忧，放手攻打樊城、襄阳，徐晃岂能立刻挡住他？曹操迁都后，孙权便亲攻皖城，再命一员将领攻广陵，两路合力吞并淮泗地方。关羽一旦攻破樊城、襄阳，吕蒙便带兵袭取三郡，趁关羽军队疲惫而进攻，尽收汉沔之地。东据淮泗，西据汉沔，土地日益开拓，形势日益壮大，这以后才可以注视中原，逐步吞并青州、徐州。这是夺取天下的大计，孙权君臣却全无这等识见。他们志在夺荆州守住江东，从早到晚盘算的只有袭击关羽，哪还有空考虑整个天下？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">以鲁肃和周瑜衡其志</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>鲁肃曰：“帝王之兴必有驱除，羽不足忌。”吾窃以斯言为有志，而权乃笑之，信其不能有所为矣。呜呼，使周公瑾尚在，其智必及乎此矣！吾观其决谋以破曹操，拓荆州，因欲进取巴蜀，结援于马超，以断操之右臂，而还据襄阳以蹙之。此非识大略者不能为也。使斯人不死，当为操之大患。不幸其志未遂，而天夺之矣。孙权之称号也，顾群臣曰：“周公瑾不在，孤不帝矣。”彼亦知吕蒙之徒，止足以保据一方。而天下之奇才，必也公瑾乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">驱除：</span>这里指先有对手开路、扫除障碍，为后兴者创造时势。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">公瑾：</span>周瑜字公瑾。《三国志·周瑜传》载其谋西取蜀、结好马超而据襄阳。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">蹙：</span>cù，逼迫，使其地势窘迫。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">孤不帝矣：</span>即若无周瑜，我便不能成为皇帝。《三国志·周瑜传》记孙权称帝后说「孤非周公瑾，不帝矣」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>鲁肃说：“帝王兴起之前，必定有人先去扫除障碍，关羽不必忌惮。”我以为这话透出志向，孙权竟笑他，可见孙权真不能有更大的作为。唉，要是周瑜还在，他的智谋一定想得到这一层！我看周瑜决计打败曹操后，拓取荆州，又想借此进取巴蜀，与马超结援，斩断曹操的右臂，再回来占据襄阳，加紧逼迫曹操。识不得大谋略的人，做不出这样的筹划。假若周瑜没有死，必成曹操的大患。不幸他的志向尚未达成，老天已夺去他的生命。孙权称帝时，回顾诸臣说：“没有周瑜，我便不能成为皇帝。”他也知道吕蒙这样的人只够守住一方。放眼天下的奇才，恐怕唯有周瑜吧！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>《龙川文集》卷七《酌古论三》独立成篇。据四库本录文、识典古籍与维基文库互校，全文从「成天下之大功者」至「必也公瑾乎」。篇中孙权先助关羽及乘势扩张的安排，为陈亮根据史事所设想。</p><p>小节标题、词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.qiwentop.com/ji-zang/si-ku-bie-ji/long-chuan-ji/7/">《龙川集》卷七《吕蒙》四库本录文</a>：网页导航误作卷六，正文卷题为卷七。</li><li><a href="https://www.shidianguji.com/zh/book/SK2596/chapter/1k0aua99leckz">识典古籍《龙川集·吕蒙》</a>：参校四库录文与断句。</li><li><a href="https://zh.wikisource.org/wiki/酌古論/酌古論三#呂蒙">《酌古论三·吕蒙》</a>：参校全文。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/e/e6/SSID-12915146_%E5%9C%8B%E5%AD%B8%E5%9F%BA%E6%9C%AC%E5%8F%A2%E6%9B%B8_%E9%BE%8D%E5%B7%9D%E6%96%87%E9%9B%86_%E9%99%84%E8%BE%A8%E5%81%BD%E8%80%83%E7%95%B0_%E4%B8%8A.pdf">邓氏本《龙川文集》目录影印</a>：核原题与卷次。</li><li><a href="https://zh.wikisource.org/wiki/三國志/卷54">《三国志》卷五十四《周瑜、鲁肃、吕蒙传》</a>：参照取荆州、周瑜谋蜀及孙权称帝回顾。</li><li><a href="https://zh.wikisource.org/wiki/三國志/卷36">《三国志》卷三十六《关羽传》</a>：参看关羽围襄樊、降于禁、斩庞德及曹操议迁都。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

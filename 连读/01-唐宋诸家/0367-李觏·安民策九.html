@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>安民策第九 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">安民策第九</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">《直讲李先生文集》卷十八 · 十首之九</span></p>
+  <p class="book-intro">李觏区分赋、税和贡，列举各地所贡物产，并分析临急征调与囤积如何推高农民成本，主张平时按地方所宜储物。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第九首 · 赋贡与储备</span></a></li><li><a href="#section-002"><span>第九首 · 续1</span></a></li><li><a href="#section-003"><span>第九首 · 续2</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第九首 · 赋贡与储备</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>先王之道，取于民有制，计口发财曰赋，收其田入曰税。赋共车马、兵甲、士徒之役，充实府库赐予之用。税给郊社、宗庙百神之祀，天子奉养、百官禄食、庶事之费。诸侯亦什一而税，大国贡半于天子，次国三之一，小国四之一。皆市取其州美物，每岁贡之。故太宰以九贡致邦国之用。一曰祀贡，谓荆州包茅之属也。二曰嫔贡，谓青州之丝枲也。三曰器贡，谓梁州之银铁，徐州之磬，荆州之丹，兖州之漆也。四曰币贡，谓雍州之璆琳，梁州之熊罴、狐狸，徐州之纤缟也。五曰财贡，谓荆州之杶干栝柏，扬州之筱簜也。六曰货贡，谓扬州之金贝，荆州之大龟也。七曰服贡，谓豫州之絺纻也。八曰游贡，谓徐州之珠，荆州之玑，雍州之琅玕也。九曰物贡，谓徐州之鱼，青州之盐，扬州之橘柚也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">计口发财：</span>按人口征发钱财。“发”在这里是征发。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">包茅：</span>捆扎的茅草，用于祭礼中滤酒等仪节。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">枲：</span>麻，一说专指雄株，可取其纤维。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">璆琳：</span>美玉。“璆”读 qiú。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">絺纻：</span>絺为细葛布，纻指苎麻或以其织成的布。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">琅玕：</span>色泽如珠的美石，可作装饰。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>先王向百姓征收有定制，按人口征用财物叫赋，按田地收入征收叫税。赋供给车辆、马匹、武器、铠甲和士卒的军役，也用来充实库藏、赏赐财物。税供郊祭、社祭、宗庙和百神之祭，供天子所用、百官俸禄以及各种日常经费。诸侯在自己的封国内也收十分之一的田税，大国把所收的一半贡给天子，次国贡三分之一，小国贡四分之一。他们在市上取得本地所产的好物，每年上贡。太宰用九贡收取列国物产。第一是祭祀用的贡品，例如荆州成束的茅草；第二是妇功材料，例如青州的丝与麻；第三是制器或器用的贡品，例如梁州的银和铁、徐州的石磬、荆州的丹砂和兖州的漆；第四是用作礼物的贡品，例如雍州的美玉、梁州的熊罴及狐狸一类皮货、徐州细白的生绢；第五是制造所用的材料，例如荆州的杶、干、栝、柏等木料、扬州的细竹和大竹；第六是贵重通货，例如扬州的金、贝和荆州的大龟；第七是衣着贡品，例如豫州的细葛布和苎麻；第八是可供赏玩饰用的贡品，例如徐州的珍珠、荆州的不圆珠、雍州的琅玕；第九是其他地方物产，例如徐州的鱼、青州的盐、扬州的橘柚。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第九首 · 续1</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>地之所生，各有其宜；贡之所入，各有其常。地宜则物得其性，靡不可用也；贡常则人知其期，靡不必有也。益于国而亡损于民，兹先王之所以冒天下也。地不以宜，则物不美，物不美而责之可用，非市于他邦，不足以用也。贡不以常，则人无备，人无备而责之必有，非买于蓄家，不能以有也。故取之于非其地，求之于非其常，皆农人之病，而商贾之利也。管子曰：“岁有凶穰，故谷有贵贱；令有缓急，则物有轻重。人君不理，则蓄贾游于市，乘人之不给，百倍其本矣。”谓上令急于求，是物则重，缓于求，是物则轻，贾人务蓄积而须上令之所急求，盖有百倍之息也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">亡损：</span>亡通“无”，没有损失。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">冒天下：</span>覆盖、庇护天下。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">凶穰：</span>凶，歉收；穰，丰收。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">蓄贾：</span>囤积货物待价出售的商贾。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>地方出产各有适宜的种类，上贡纳物各有一定的时节。出产合于地方物性，样样都能用；进贡有常期，百姓知道日期，到了时候总有东西可交。有益于国家，又没有损及百姓，先王才得以覆护天下。地方不适合出产某物，产品就不佳；产品不佳，却要求一定可用，只能到别国市场购买。进贡没有常期，百姓就没有准备；没有准备，却要求一定缴到，只能向囤货人买。向不产某物的地方征取，或不依常期索求，都会成为农人的苦处和商贾的利益。管子说，年有歉收、丰收，所以粮价有贵贱；征令有紧急与宽缓，物价就有高低。君主不予治理，囤货的商人就在市中伺机，趁别人供应不足，获原本百倍的收入。意思是上面急着征取，某物就贵；征得从容，它就便宜。商人专做囤积，等待上头紧急征求，就能取得百倍利润。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第九首 · 续2</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>况乎师兴之际，事出多涂，昨求今备，犹以为晚。市于他邦，则民之常产纳诸商人之橐；买于蓄家，则岁之常用抔诸贾竖之手，饥寒之忧，不远而至矣。窃惟仁人在上，岂欲剿吾民哉？以国无素蓄故也。物无素蓄，则事至而求，事至而求，则不得其常矣。不得其常，则惧乎一方不能给也。故均之列郡。均之列郡，则不以其地矣。古人有言曰：“旱则资舟，水则资车。物理然也。”夫能以不用为用，不急为急，物皆有备，则国不忧而民不劳矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">橐：</span>口袋。商人之橐指财物流入商贾手中。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">剿吾民：</span>剿原有灭绝之意，此处指压榨，断绝百姓生计。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">旱则资舟，水则资车：</span>语见《国语·越语上》。资为备办、购置。船、车要在当下用不着时备好，以待天气变化。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>何况动用军队的时候，事情从多处发生，昨天索求，今天备办，仍被嫌太迟。到他处买，民众日常经营所得都流进商人的口袋；向囤货者买，一年的日常经费都被商贩捧去。饥寒的忧患，不多久就会到来。在上的仁人难道要断绝百姓的生计？是国中平时没有储备。平时没有储备，有事临头才征求；临事才求，就无法依循固定期限。没有固定期限，一处又怕无法供应，于是均摊给各郡。都要分摊给各郡，就不能只在适合出产的地方征取。古人说，干旱时备好船，洪水时备好车，自然运转的道理就是如此。要能把暂时用不到的也当成会用，把眼下不紧急的也当成紧急，各样东西事前都有储备，国家便不忧虑，百姓也免于劳苦。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册完整收录卷十八《安民策》第九首。底本采用《四部丛刊》影江南图书馆藏明刊本《直讲李先生文集》，取识典古籍录文，参照卷十八另一录本及《四库全书》本《旴江集》。统一常用简体与部分异体，标点、分段、今译与注释由本稿编订。</p><p>“旱则资舟，水则资车”从底本，与《国语·越语上》相合，四库本舟车易置。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK196/chapter/SBCK196_137">《安民策》第九首底本</a>：识典古籍所录四部丛刊本单篇。</li><li><a href="https://zh.wikisource.org/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十八">《直讲李先生文集》卷十八</a>：四部丛刊影江南图书馆藏明刊本录文，检核全卷与十首次序。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第3册书影</a>：中国国家图书馆藏明刊本书影，卷十八至十九在此册。</li><li><a href="https://www.shidianguji.com/zh/book/SK2344/chapter/1kfojx1j2h7vf">《旴江集》卷十八</a>：《四库全书》本对校。</li><li><a href="https://zh.wikisource.org/zh-hans/國語/卷20">《国语·越语上》</a>：核对“旱则资舟，水则资车”。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

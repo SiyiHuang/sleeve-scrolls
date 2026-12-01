@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="嵇康"/>
+<title>难自然好学论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">难自然好学论</h1>
+  <p class="book-meta">曹魏　嵇康</p>
+  <p class="book-intro">嵇康反驳《自然好学论》。对方用尝到美味、见到灯光的即时欣喜说明人会自然好学。嵇康把目光转向经典之学的制度地位，追问生计、名利和习惯怎样造就看似天生的爱好。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　好学之名怎样形成</span></a></li><li><a href="#section-002"><span>二　经典的约束和自然的欲求</span></a></li><li><a href="#section-003"><span>三　张氏以食物与光明为喻</span></a></li><li><a href="#section-004"><span>四　天生的感受和习得的偏好</span></a></li><li><a href="#section-005"><span>五　换一种风俗就会换一种爱好</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　好学之名怎样形成</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫民之性，好安而恶危，好逸而恶劳，故不扰而其愿得，不逼则其志从。洪荒之世，大朴未亏。君无文于上，民无竞于下。物全理顺，莫不自得。饱则安寝，饥则求食。怡然鼓腹，不知为至德之世也。若此，则安知仁义之端、礼律之文？</p><p>及至人不存，大道陵迟，乃始作文墨以传其意；区别群物，使有类族；造立仁义，以婴其心；制为名分，以检其外；勤学讲文，以神其教。故六经纷错，百家繁炽，开荣利之途，故奔骛而不觉。是以贪生之禽，食园池之粱菽；求安之士，乃诡志以从俗。操笔执觚，足容苏息；积学明经，以代稼穑。是以困而后学，学以致荣；计而后习，好而习成。有似自然，故令吾子谓之自然耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">大朴：</span>未经人为裁割的朴素状态。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">婴其心：</span>婴为缠绕、牵制。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">粱菽：</span>粱米与豆。底本作「梁」，从食义改「粱」。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">执觚：</span>觚在此为书写用的木质简牍，读 gū。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人的性情，喜欢安稳而厌恶危险，喜欢安逸而厌恶辛劳。因此不搅扰，人便能如愿。不逼迫，人便能顺自己的心志。远古的时候，浑然的朴质还未损害。君主在上不以文饰造作，民众在下没有争竞。事物本性保全，事理自然通顺，无不得其所。吃饱便安睡，肚子饿便找吃的。安乐地拍着饱腹，自己也不知道这是德行最完备的世代。那样生活，哪里知道仁义的端绪、礼法的条文呢？</p><p>到了至人不在、大道衰落的时候，人们才开始制作文章，传达他们的意思。区分群物，使之各有所属。设立仁义，用来束住人的内心。制定名位等级，来约束外在行为。勤于研习、讲说典籍，使教化显得神妙。于是六经错综纷然，百家说法繁盛，开出了取得荣名利禄的途径，人们便不知不觉奔向那里。所以贪生的鸟会到园池啄食粱米豆类，想过得安稳的士人也会变改自己的志向，顺应习俗。拿笔执简作文，足够让自己缓口气。积累学问、通晓经典，可以替代耕作谋生。所以有了困境才去读书，读书是为了求得荣显。盘算过才去研习，渐渐喜欢，习惯就此形成。看上去像是自然，才使您把它说成自然罢了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　经典的约束和自然的欲求</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>推其原也，六经以抑引为主，人性以从容为欢。抑引则违其愿，从欲则得自然。然则自然之得，不由抑引之六经；全性之本，不须犯情之礼律。故知仁义务于理伪，非养真之要术；廉让生于争夺，非自然之所出也。由是言之，则鸟不毁以求驯，兽不弃群而求畜。则人之真性无为，正当自然耽此礼学矣？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">抑引：</span>抑制、引导。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">理伪：</span>理在此为整治，伪兼有人为与矫饰义。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">耽：</span>沉溺、喜好。末句按反诘读。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>追究原因，六经的办法以节制和引导为主，人的性情以从容自在为乐。处处节制引导便会违背人的意愿，顺其本有欲求便得以自然。因此达到自然，无须由规束引导的六经入手。要保全性情，也无须依赖触犯真实情感的礼法。由此知道，仁义致力于整治人为失实之处，并非养护真性情的必要办法。廉洁和礼让是因出现争夺才有的，并非从原初自然状态中直接生出来。这样说来，鸟不会损伤自己以求驯服，野兽不会离开同群以求让人豢养。人的本来性情原无有意造作，难道自然就会迷恋这套礼学吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三　张氏以食物与光明为喻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>论又云：「嘉肴珍膳，虽所未尝，尝必美之，适于口也。处在暗室，睹烝烛之光，不教而悦，得于心。况以长夜之冥，得照太阳，情变郁陶，而发其蒙。虽事以末来，情以本应，则无损于自然好学。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">郁陶：</span>积郁不舒。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">事以末来，情以本应：</span>事物后至，人的情感依原本的能力作出回应。对方用这个区别解释后天接触典籍与自然好学如何相容。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《自然好学论》又说：「可口菜肴和珍贵膳食，虽然原先没有尝过，一尝便觉得味美，因为滋味适于口舌。坐在暗室，见到烛火的光亮，无须人教就觉得欣喜，这是心中直接领受到的。何况在漫漫长夜的黑暗里遇到太阳照耀，积郁的心情发生变化，蒙昧由此开解。虽然给人刺激的事物较晚来到，回应它的感情却本来就有，这不妨碍好学出于自然的说法。」</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四　天生的感受和习得的偏好</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>难曰：夫口之于甘苦，身之于痛痒，感物而动，应事而作，不须学而后能，不待借而后有，此必然之理，吾所不易也。今子以必然之理，喻未必然之好学，则恐似是而非之议。学如一粟之论，于是乎在也。今子立六经以为准，仰仁义以为主，以规矩为轩驾，以讲诲为哺乳。由其途则通，乖其路则滞；游心极视，不睹其外；终年驰骋，思不出位。聚族献议，唯学为贵。执书擿句，俯仰咨嗟；使服膺其言，以为荣华。故吾子谓六经为太阳，不学为长夜耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">轩驾、哺乳：</span>轩驾为车乘。两喻分别说规矩限定行走的途径，讲诲被视为不可少的滋养。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">擿、服膺：</span>擿在此读 tī，摘取。服膺指牢记在心。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">学如一粟：</span>语意难确指，此处和后文「思不出位」联系，译作所认的学习对象局促于一端。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我问难道，口舌对于甜苦，身体对于痛痒，受外物一触发就有反应，事情一来反应便发生。无须先学习才会，也无须凭借外物取得这种能力。这是必然的道理，我并不改易它。如今您拿这种必然的感受去比喻未必会自然发生的好学，恐怕是似是而非的议论。把学习仅仅看成眼前一粒谷子般的对象，这说法的问题正在这里。您现在以六经立标准，尊奉仁义为主，使规矩如乘坐的车，使讲解教训如幼儿所需的乳食。顺这一路便觉得通畅，背离它便处处受阻。尽力放眼游心，也看不到这条路外面。整年纵意驰骋，思虑仍出不了原有的位置。把同道聚起来发表意见，只尊贵这一种学问。手执书卷挑出文句，起伏吟咏而慨叹，心里牢记这些话，并引为荣美。所以您只把六经当作太阳，把不学六经当作长夜罢了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">五　换一种风俗就会换一种爱好</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今若以明堂为丙舍，以诵讽为鬼语，以六经为芜秽，以仁义为臭腐，睹文籍则目瞧，修揖让则变伛，袭章服则转筋，谭礼典则齿龋。于是兼而弃之，与万物为更始，则吾子虽好学不倦，犹将阙焉。则向之不学，未必为长夜，六经未必为太阳也。俗语曰：「乞儿不辱马医。」若遇上古无文之治，可不学而获安，不勤而得志，则何求于六经，何欲于仁义哉？以此言之，则今之学者，岂不先计而后学？苟计而后动，则非自然之应也。子之云云，恐故得菖蒲菹耳！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">明堂、丙舍：</span>明堂是典礼所在。丙舍泛指次等旁舍，也可指墓侧之屋。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">乞儿不辱马医：</span>《列子·说符》载乞儿向马医乞食，不以对象地位低微为辱的故事。此处借其随可能的生计行事。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">菖蒲菹：</span>菹读 zū，腌菜。《吕氏春秋·遇合》载文王喜食菖蒲菹，孔子勉强仿食，经过多年才适应。嵇康以此讥评把习得的嗜好说成天生。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>假如人们反过来把举行典礼的明堂认作旁屋，把诵读当成鬼语，把六经视为杂草污秽，把仁义看作腐臭之物，见到文籍便不肯正视，行揖礼便只剩弯腰曲背，穿上礼服便觉得筋脉抽搐，谈礼典便如同坏牙作痛，于是把这些一同舍弃，和万物重新开始，那么即便您今天好学不倦，到那时恐怕也不会像现在这样学。从前所谓不学，未必就是沉在长夜，六经也未必就是太阳。俗话说：「乞儿不以向马医乞食为羞。」假如遇到上古简朴、不事文饰的治理，不读经典也能过得安稳，不费苦功也能遂心，何苦去求六经，又有什么理由去追逐仁义？由此说来，今天读书的人，岂不是先有盘算才去学？若先盘算后行动，就不是自然发生的反应了。您说的那番道理，恐怕只落得和勉强吃惯菖蒲腌菜一样吧！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>收入嵇康《难自然好学论》全文，包括「论又云」所引的一节；该节是所驳之论，非嵇康自己的主张。鲁迅校本《嵇康集》卷七先附张叔辽《自然好学论》，这里按指南只收随后嵇康的答难。底本为维基文库《嵇康集》分篇录文，参校鲁迅校本卷七第98—100页影印及旧刊《嵇康集》卷七。</p><p>「人性以从容为欢」一处从底本，鲁迅校本作「从欲」。「兽不群」从旧刊线索补作「兽不弃群」。「驰聘」按校本读「驰骋」。句末「正当自然耽此礼学矣」从反诘语气点读，和前文的「非自然之所出」及鸟兽二喻相应。「菖蒲菹」也见于张氏原论，嵇康借其意反转论证。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E9%9B%A3%E8%87%AA%E7%84%B6%E5%A5%BD%E5%AD%B8%E8%AB%96">《嵇康集·难自然好学论》单篇录文</a>：底本</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/1/1c/%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8609_%281948%29.pdf">鲁迅校《嵇康集》卷七影印</a>：第97—100页，张氏论及嵇康答难对校</li><li><a href="https://www.shidianguji.com/zh/book/NGJ8921554205443/chapter/1lnd7py2tireb">旧刊《嵇康集》卷六、七</a>：参校「兽不弃群」</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E7%90%86%E5%AD%B8%E5%BD%99%E7%B7%A8/%E5%AD%B8%E8%A1%8C%E5%85%B8/%E7%AC%AC095%E5%8D%B7">《古今图书集成》理学汇编学行典第九十五卷</a>：所引答难可对读</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

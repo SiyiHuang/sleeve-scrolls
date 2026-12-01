@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="范仲淹"/>
+<title>上执政书 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">上执政书</h1>
+  <p class="book-meta">北宋　范仲淹</p>
+  <p class="book-intro">天圣五年（1027），范仲淹为母亲守丧时写信给执政大臣。他从太平岁月中积累的隐患立论，提出选州县官、厚民财、重名器、备边和纳谏等主张。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>居丧上书｜不以一心之戚忘天下之忧</span></a></li><li><a href="#section-002"><span>由盛衰之变求长久</span></a></li><li><a href="#section-003"><span>六种太平中的隐忧</span></a></li><li><a href="#section-004"><span>休养与进取各有时宜</span></a></li><li><a href="#section-005"><span>当务之急有六</span></a></li><li><a href="#section-006"><span>固邦本｜县令循例授职的弊端</span></a></li><li><a href="#section-007"><span>固邦本｜让不合适的县令体面退任</span></a></li><li><a href="#section-008"><span>固邦本｜重定保举和留任办法</span></a></li><li><a href="#section-009"><span>固邦本｜郡守应以民政为责</span></a></li><li><a href="#section-010"><span>固邦本｜不能等郡守自取其败</span></a></li><li><a href="#section-011"><span>固邦本｜借郊庆派使察官</span></a></li><li><a href="#section-012"><span>固邦本｜以实绩选州官并表彰举主</span></a></li><li><a href="#section-013"><span>厚民力｜粮帛贵与不事生产者多</span></a></li><li><a href="#section-014"><span>厚民力｜查验出家资格，修旧殿而停新造</span></a></li><li><a href="#section-015"><span>厚民力｜准年老士卒自愿归乡</span></a></li><li><a href="#section-016"><span>厚民力｜精简巡检，发展京畿农业</span></a></li><li><a href="#section-017"><span>厚民力｜限奢侈以保财用</span></a></li><li><a href="#section-018"><span>厚民力｜使劝农有实，并据此固本</span></a></li><li><a href="#section-019"><span>重名器｜选人须有长期养成之道</span></a></li><li><a href="#section-020"><span>重名器｜改考法并恢复地方学校</span></a></li><li><a href="#section-021"><span>重名器｜复设制科以选非常之才</span></a></li><li><a href="#section-022"><span>重名器｜聘隐士，疏通流外升进</span></a></li><li><a href="#section-023"><span>备边｜边将与粮储都不能临时筹办</span></a></li><li><a href="#section-024"><span>备边｜长治不能久废武略</span></a></li><li><a href="#section-025"><span>备边｜教授兵略，遴选边官以充军储</span></a></li><li><a href="#section-026"><span>备边｜就地募兵与兴办营田</span></a></li><li><a href="#section-027"><span>杜奸雄｜不留攻讦的口实</span></a></li><li><a href="#section-028"><span>杜奸雄｜约束戚近，守赏罚之公</span></a></li><li><a href="#section-029"><span>杜奸雄｜停耗财的营建，留急用的储备</span></a></li><li><a href="#section-030"><span>杜奸雄｜均官禄，考核三司实绩</span></a></li><li><a href="#section-031"><span>杜奸雄｜从执政做起节制恩荫</span></a></li><li><a href="#section-032"><span>杜奸雄｜今天与开国时的民情不同</span></a></li><li><a href="#section-033"><span>明国听｜良药与切谏宜及早用</span></a></li><li><a href="#section-034"><span>明国听｜由京师灾害反省政事</span></a></li><li><a href="#section-035"><span>明国听｜今日冒哀进言只为忠</span></a></li><li><a href="#section-036"><span>以真宗修刑政的用心推行教化</span></a></li><li><a href="#section-037"><span>执政自有可行之事</span></a></li><li><a href="#section-038"><span>结语｜愿今有补益，莫使后世只有鉴戒</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">居丧上书｜不以一心之戚忘天下之忧</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天圣五年月日，丁忧人范某，谨择日望拜上书于史馆相公、集贤相公、参政侍郎、参政给事：某居亲之丧，上书言事，逾越典礼，取笑天下，岂欲动圣贤之知，为身名之计乎？某谓居丧越礼，有诛无赦，岂足动圣贤之知耶？矧亲安之时，官小禄薄。今亲亡矣，纵使异日授一美衣，对一盛馔，尚当泣感风树，忧思无穷，岂今几筵之下，可为身名之计乎？不然，何急急于言哉？盖闻忠孝者，天下之大本也。其孝不逮矣，忠可忘乎？此所以冒哀上书，言国家事，不以一心之戚，而忘天下之忧，庶乎四海生灵，长见太平。况今圣人当天，四贤同德，此千百年中言事之秋也。然圣贤之朝，岂资下士之补益乎？盖古之圣贤，以刍荛之谈，而成大美者，多矣，岂俟某引而质之？况儒者之学，非道不谈，某敢企仰万一，因拟议以言之，皆今易行之事。其未易行者，某所不言也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">丁忧：</span>遇父母丧而居家守制。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">风树：</span>取「树欲静而风不止，子欲养而亲不待」的故事，写亲丧后欲尽孝而不能。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">几筵：</span>设在丧祭处供亡者凭依的几案筵席。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">刍荛：</span>割草打柴者，借指地位低微、意见仍可采择的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天圣五年某月某日，守丧人范某谨择日遥拜，上书史馆相公、集贤相公、参政侍郎及参政给事。我在为母亲守丧时，上书谈论国家政事，逾越礼制，冒被天下人取笑的风险，难道是想博取圣贤的知遇，为自己的声名打算吗？我以为，居丧越礼，应受惩责，不能赦免，哪能因此博得圣贤赏识？何况母亲在世时，我官小俸薄。如今母亲已去世，即使往后给我美衣，摆上盛宴，我也会想起父母去世的悲哀，流泪不已。我现在还在母亲灵前，哪里会计较自己的名位呢？若非如此，何必急着进言？我听说忠孝是天下的大本。尽孝已来不及，难道忠也可以忘记？因此我冒着失礼之责，在哀痛中上书，陈说国家的事，不因一己的悲伤忘记天下的忧患，希望四海百姓长久享受太平。如今圣君执政，四位贤臣同心协力，正是千载难逢可以言事的时机。可是有圣君贤臣的朝廷，怎么会需要一个下士补益呢？古代圣贤借普通百姓的话成就美政的，事例很多，何必我再引出来证明？况且儒者学的是道，所谈不能离开道。我谨求在万一之中追及他们，所说都是眼下易办的事，不易办的就暂且不说。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">由盛衰之变求长久</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>恭惟相府居百辟之首，享万锺之厚，夙兴夜寐，未始不欲安社稷，跻富寿，答先帝之知，致今上之美。况圣贤存诚，以万灵为心，以万物为体，思与天下同其安乐。然非思之难，致之难矣。某窃览前书，见周汉之兴，圣贤共理，使天下为富为寿数百年，则当时致君者，功可知矣。周汉之衰，奸雄竞起，使天下为血为肉数百年，则当时致君者，罪可知矣。李唐之兴也，如周汉焉；其衰也，亦周汉焉。自我宋之有天下也，经之营之，长之育之，以至于太平。累圣之功，岂不大哉！然否极者“泰”，泰极者“否”，天下之理，如循环焉。惟圣人设卦观象，穷则变，变则通，通则久，非知变者，其能久乎？此圣人作易之大旨，以授于理天下者也，岂徒然哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">万锺：</span>锺是古量名，万锺形容禄位丰厚。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">否、泰：</span>《周易》两卦，否读 pǐ，指阻隔闭塞，泰指通达。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">致君：</span>辅佐君主成就善治。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>恭想执政诸公位居百官之首，享受丰厚的俸禄，早起晚睡，哪有不愿安定社稷、使天下富足长久，报答先帝的知遇、成就今上美名的？况且圣贤心怀诚意，把天下群生的忧乐当成自己的忧乐，以万物和自己为一体，愿意同天下分享安乐。可是难处不在能想到这些，而在使它们成为事实。我私下读历代史书，看到周汉兴盛时，圣君贤臣一同治理，使百姓富足、太平延续数百年，当时辅政大臣的功劳可想而知。周汉衰亡时，奸雄争起，几百年中百姓如同任人宰割的血肉，当时辅政大臣的过失也可想而知。唐朝的兴盛跟周汉一样，衰亡也跟周汉一样。自本朝得天下以后，经营谋划，养育人民，逐渐到了太平的地步。几代君王的功劳难道不大吗？可是闭塞到极点会通畅，通畅到极点就会闭塞，天下的道理循环往复。圣人设卦以察象，到了困塞就求变，求变才通，走通才久。不懂得变通，哪里能长久？这是圣人作《易》的大旨，用来教给治理天下的人，岂有多余？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">六种太平中的隐忧</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今朝廷久无忧矣，天下久太平矣，兵久弗用矣，士曾未教矣，中外方奢侈矣，百姓反困穷矣。朝廷无忧，则苦言难入；天下久平，则倚伏可畏；兵久弗用，则武备不坚；士曾未教，则贤材不充；中外奢侈，则国用无度；百姓困穷，则天下无恩。苦言难入，则国听不聪矣；倚伏可畏，则奸雄或伺其时矣；武备不坚，则戎狄或乘其隙矣；贤材不充，则名器或假于人矣。国用无度，则民力已竭矣；天下无恩，则邦本不固矣。傥相府思变其道，与国家磐固基本，一旦王道复行，使天下为富为寿数百年，由今相府致君之功也。傥不思变其道，而但维持岁月，一旦乱阶复作，使天下为血为肉数百年，亦今相府负天下之过也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">倚伏：</span>祸福相依，此处尤指在安定中潜伏的祸患。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">名器：</span>名位、官爵及相应的制度。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">乱阶：</span>祸乱的起端或条件。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今朝廷久无忧患，天下长久太平，军队久不作战，士人没有得到教养，京城和外地崇尚奢侈，百姓反而困穷。朝廷没有忧患，严厉的直言进不去。天下久平，暗伏的危险可怕。久不用兵，武备不牢。士人未教，贤才不足。朝内外奢侈，国家用度没有节制。百姓困穷，天下没有感受到朝廷恩惠。严厉的直言进不去，国君便听不清真实情形。暗伏的危险可怕，奸雄就可能乘机而动。武备不牢，外敌就可能乘虚而入。贤才不足，官爵便可能给到不合适的人。国家用度没有节制，民力就已用尽。百姓感受不到恩惠，国家根本就不牢。如果执政诸公肯思变，替国家稳固根基，一旦王道再行，百姓富足、安定数百年，那正是诸公辅君的功劳。如果不肯改变办法，只求维持现状，一旦祸乱再起，使百姓几百年间任人宰割，那也是诸公有负天下的过失。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">休养与进取各有时宜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔曹参守萧何之规，以天下久乱，与人息肩而不敢有为者，权也；今天下久平，修理政教，制作礼乐，以防微杜渐者，道也。张华事西晋之危，而正人无徒，故维持纪纲，以延岁月，而终不免祸，以大乱天下。今圣人在上，老成在右，岂取维持之功，而忘磐固之道哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">曹参、萧何：</span>西汉初年相继任相，曹参承用萧何的既定规制。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">张华：</span>西晋大臣，后来在政争中被杀。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前曹参遵守萧何制定的规制，因为天下久经战乱，应让百姓歇息，不敢轻易兴作，这是权宜之计。如今天下太平已久，修明政教，制作礼乐，把祸患消除在细微处，才是应当走的路。张华在危殆时效力西晋，正直的人却没有同道，所以只能维持纲纪、拖延岁月，他终于不能免祸，天下也陷入大乱。如今圣君在上，成熟有为的人在他身边，难道只求维持的功劳，忘记稳固根本的办法？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">当务之急有六</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>某窃谓相府报国致君之功，正在乎固邦本，厚民力，重名器，备戎狄，杜奸雄，明国听也。固邦本者，在乎举县令，择郡守，以救民之弊也。厚民力者，在乎复游散，去冗僭，以阜时之财也。重名器者，在乎慎选举，敦教育，使代不乏材也。备戎狄者，在乎育将材，实边郡，使夷不乱华也。杜奸雄者，在乎朝廷无过，生灵无怨，以绝乱之阶也。明国听者，在乎保直臣，斥佞人，以致君于有道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">国听：</span>君主听闻天下实情、审察上下意见的渠道。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">阜：</span>使充裕、增多。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我以为，执政诸公要报国辅君，眼下的功劳就在稳固国本、充实民力、慎授官爵、提防外敌、阻止奸雄和让君上明察实情。稳固国本，在于举用县令，慎择郡守，以救百姓所受的困苦。充实民力，在于使游散的人回到本业，裁去冗滥和越制的支用，使国家有充足的财力。慎授官爵，在于慎重选人，重视教育，使每一代都有可用之才。防备外敌，在于培养将才，充实边地，使外敌不能扰乱中原。防止奸雄，在于朝廷少犯过失，百姓没有怨恨，以断绝作乱的根由。让君上明察实情，在于保护正直的臣子，斥退巧言献媚的人，以辅佐君主行有道之政。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">固邦本｜县令循例授职的弊端</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫举县令，择郡长，以救民之弊者，何哉？某观今之县令，循例而授，多非清识之士。衰老者为子孙之计，则志在苞苴，动皆徇己；少壮者，耻州县之职，则政多苟且，举必近名。故一邑之间，簿书不精，吏胥不畏，徭役不均，刑罚不中，民利不作，民害不去，鳏寡不恤，游堕不禁，播蓻不增，孝悌不劝。以一邑观之，则四方县政如此者十有七八焉，而望王道之兴，不亦难乎？某恐来代之书论得失者，谓相府有不救其弊之过矣，如之何使斯人之徒，为民父母，以困穷其天下。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">苞苴：</span>包裹馈赠之物，借指私下送礼、行贿。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">播蓻：</span>播种、栽培。蓻同艺。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么要举择县令、郡守，挽救百姓困苦？在我看来，如今的县令按惯例授职，多半不廉明也无识见。年老者替子孙打算，专想收受财物，凡事只为一己之利。年轻者以任职州县为耻，办政事敷衍，做起事来只想沽名。由此，满县用的账簿都不精良，胥吏不害怕约束，徭役不均，刑罚不适当，该兴的利益不办，该除的害处不去，鳏寡不受抚恤，游惰没有禁约，种植庄稼不见增长，也无人劝勉孝悌。从一个县的情形推及各方，县政十有七八如此，期望王道兴行，岂不困难！我恐怕后世写史论得失，会说执政有不救此弊的过失。怎么能让这样的人做百姓的父母官，把天下拖进贫困呢？</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">固邦本｜让不合适的县令体面退任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又朝廷久有择县令郡长之议，而不遂行者，盖思退人以礼，不欲动多士之心，故务因循而重改作也，岂长世之策哉？傥更张之际，不失推恩，又何损于仁乎？今约天下令录，自差京朝官外，不过千数百员。自来郊天之恩，鲜及州县，若天下令录，自大礼以前满十考者，可成资日替与职官，七考以上，可满日循其资俸，除录事参军，则县令中昏迈庸常之流，可去数百人矣。盖职官录事参军，不甚亲民，为害亦细，此谓“退人以礼”，士岂有怨心哉？其间课最可尚，论荐颇多，俟到铨衡，别议畴赏。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">令录：</span>县令、录事参军的合称，也涉及地方官员资序。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">考、成资：</span>考是任职考核的核算单位，资是依任期、历官等累积的选授资格。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">课最：</span>考核成绩优等。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">铨衡：</span>主持审核和选授官员的机构。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>朝廷早有慎择县令、郡守的建议，却未执行，是因为想依礼让有些人卸任，不想惊动众多官员的心，所以守旧例，慎重改动。这难道是长久的办法？如果改制时仍然给人适当的恩惠，又有什么损害于仁政？如今估算天下县令、录事参军，除用京朝官派任的人以外，不过一千几百名。向来郊祭的恩典，很少及于州县。如果普令各地县令和录事参军，在大礼之前满十考的人，到资序年限后，由人接替，另授州府职官。七考以上的人，任满时可照资历俸禄授录事参军。这样一来，县令中昏老平庸的便可以去掉几百人。州府职官、录事参军很少直接治理百姓，害处也小，这就是依礼退人，士人难道还会心怀怨恨？其中考绩特别好、颇多人保举的，可待送到选官部门时另议相应奖赏。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">固邦本｜重定保举和留任办法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>前既善退，后当精选。其判司簿尉，不由荐举，初入令录之人，并可注录事参军。如无员阙，可授大县簿尉，仍赐令录之俸。其曾任令录，有过该恩，合入本资者，可依初入之例。颁此数条，入令者鲜。然后委清望官于幕职判司簿尉中，历三考以上，具理绩举充。其川、广、福建县令，可委转运使等，就近于判司簿尉中举移，庶从人便。若此后诸处县令，特有课最可旌尚者，宜就迁一官，更留三载，庶其宣政者可以成俗，其侥幸者自从朝典。如此行之，三五年中，天下县政可澄清矣。愿相府为天下生灵而行之，为国家盘固基本而思之，不以听刍荛为嫌而罢之，则天下幸甚幸甚！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">判司、簿尉：</span>判司指州府分曹治事的属官，簿尉指县主簿、县尉。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">任满留三载：</span>主张给有实绩的县令足够时间把善政落实到地方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>先使不合适的人适当退任，随后应当精心选人。判司、主簿、县尉里没有由他人保举而初次升到令录资格的人，都可以注授录事参军。如无空缺，可授大县的主簿、县尉，仍给令录的俸禄。曾任县令或录事参军，因有过错又得到宽赦、应进入相应资级的，可照初任之例办。公布这几条，径直做县令的人就少了。然后让有清正声望的官员从幕职、判司、主簿、县尉中，选曾参加三次以上考核的人，列明治绩，保举担任县令。四川、岭南、福建的县令，可由转运使等就近从判司、主簿、县尉中保举调任，让人方便。此后各地县令中特别值得表彰的，宜在原地升一级，并再留三年。能够推行善政的有望使当地形成良好风俗，企图侥幸进身的照朝廷规定办。这样实行三到五年，全国县政就可澄清。希望执政为天下百姓实行这个办法，为国家稳固根基思考这个办法，别因嫌我出身低微而搁下，那真是天下的大幸！</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">固邦本｜郡守应以民政为责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>某又观今之郡长，鲜克尽心。有尚迎送之劳，有贪燕射之逸。或急急于富贵之援，或孜孜于子孙之计。志不在政，功焉及民？以狱讼稍简为政成，以教令不行为坐镇，以移风易俗为虚语，以简贤附势为知几。清素之人，非缘嘱而不荐；贪黩之辈，非寒素而不纠。纵胥徒之奸克，宠风俗之奢僭。况国有职制，禁民越礼，颁行已久，莫能举按。使国家仁不足以及物，义不足以禁非。官实素餐，民则菜色。有恤鳏寡，则指为近名；有抑权豪，则目为掇祸。苟且之弊，积习成风。俾斯人之徒共理天下，王道何从而兴乎？某恐来代之书论得失者，亦谓圣朝有不救其弊之过矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">燕射：</span>宴饮及习射。燕通宴。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">简贤：</span>怠慢贤人。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">菜色：</span>因饥饿、营养不足而面色枯黄。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我再看如今的郡守，少有人能真正尽心。有些看重迎送的辛苦，有些贪图宴饮射礼的安逸。有的急于依附富贵的人，有的只勤于替子孙打算。志向不在政事，怎么能让百姓受到好处？他们把诉讼少当成政事已办好，把政令不用实施说成安镇一方，把改变风俗视为空话，把轻慢贤才、依附权势看成识时务。清廉朴素的人，没有人嘱托便不举荐。贪赃滥权的人，只要不出于寒门便不查纠。纵容胥吏的奸恶侵夺，惯养风俗的奢侈越礼。何况国家有职掌规制，禁止民间越礼，公布很久，却没人能依规检查。于是朝廷的仁爱不能及物，正义不能阻止恶行。官员白吃俸禄，百姓饿得面黄。恤助鳏寡，被指为邀名。压抑豪强，又被看作招祸。敷衍的弊病日积成风，让这样的人共同治理天下，王道何从兴行？我恐怕后世写史论得失，也要说本朝有不救此弊的过失。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">固邦本｜不能等郡守自取其败</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然朝廷以黜陟郡长为难者，官有定制，不欲动摇，惧其招怨谤而速侥幸尔。故知县两任，例升同判，同判两任，例升知州。柰何在下之时，饰身修名，邀其清举；居上之后，志满才乏，愆于素持。止能偷安，未至覆餗。故贤愚同等，清浊一致。此乃朝廷避怨于上，移虐于下，俟其自败，民何以堪？故郑庄公伺共叔之自弊，而春秋罪焉，以其长恶也。易曰：“履霜坚冰至。”由辨之不早辨也。此圣人昭昭之训，岂用于先王而废于今日者哉？近年诸处郡长，以赃致罪者数人，皆贯盈之夫，久为民患。如此之类，至终不败者，岂止数人而已乎？虽转运使、提点刑狱，职在访察，其如位望相亚，怨仇可敌，非致败露，鲜敢发明。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">同判：</span>州郡副贰一类差遣。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">覆餗：</span>《周易·鼎》典故，鼎翻而倾倒食物，比喻任重却不能胜任，导致败事。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">共叔：</span>郑庄公之弟共叔段，相关叙事见《左传》隐公元年。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>朝廷难于罢黜和升用郡守，是因为各官有既定制度，不愿动摇，怕招来毁谤并助长侥幸求进。因此知县任满两任，照例升同判，同判任满两任，照例升知州。无奈有的人在低位时装饰自己的行为和名望，求清正之人保举。到了高位便志得意满，才能又不够，做的事有违他一向所自持的品格。他只能苟且自安，还没犯到足以被罢免的地步。结果贤愚一对待，清官和浊官没有分别。这是朝廷在上躲避怨恨，把虐害转给下边的百姓。等他们自己败露，百姓怎么受得了？郑庄公就曾等共叔自取败亡，《春秋》归罪于郑庄公，因为他放任恶行增长。《易》说，脚踩到了霜，结厚冰便将到来，这是没有及早分辨、警惕的结果。这么明白的圣人训诫，先王用得上，今天怎么可废弃？近年各地有几位郡守因贪赃获罪，都是罪恶已积满、长期为害百姓的人。同类人始终没败露的，岂止几个？转运使、提点刑狱虽负有查访职责，官位声望却同郡守相近，对方有势力与自己作对。若没有败露，就少有人敢揭发。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">固邦本｜借郊庆派使察官</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>宜乎论道之间，激扬天下。古者天子五载一巡，皇上凝命，于今六载矣。以军国重大，未可行远古之道。今郊礼之余，宜宣大庆，可于两制以上，密选贤明，巡行诸道，以兴利除害，黜幽陟明。舒惨四方，岂同常务？可命御史严谕百僚，与出使之官，绝书刺往还之礼，仍翌日首涂，以禁请托。苟利天下，大体何伤？所出使之官，宜以“宣庆”为名，安远听也。其诸道知州、同判，耄者、懦者、贪者、虐者，轻而无法者，堕而无政者，皆可奏降，以激尸素。又四方得以上闻。未举巡守之礼，而遣观风之使，非不典也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">凝命：</span>此处指承受天命，登即帝位。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">两制：</span>起草内制、外制的翰林学士与知制诰等官。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">书刺、首涂：</span>书刺指书函名帖，首涂指登程上路。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>应该在执政议事时筹划，扬善抑恶，推及天下。古时天子五年巡行一次，皇上承受天命登基到现在已有六年。军政事务重大，还不能恢复远古巡行的办法。现在郊祭之后，应向各处宣扬盛典，可以从两制以上官员秘密挑选贤明的人，巡行各道，兴利除害，罢黜昏昧的官员，提拔贤明的官员。让四方悦喜或忧惧，岂同平日的公务？可以命御史严告百官，不准他们同出使官员往来书函和名帖，并令使者次日出发，以禁关说请托。只要有利于天下，又怎会损害治政大体？宜命所派使者以「宣庆」为名，以安定远近听闻者的心。各道知州、同判有年老糊涂、怯弱、贪婪、暴虐、轻率无视法令、懒怠不理政事的，都可以奏请贬黜，警励那些占住职位、白领俸禄的人。各方情形也由此得以上闻。没有举行天子巡行的礼仪，却派使者察访各处风俗，这也符合礼法。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">固邦本｜以实绩选州官并表彰举主</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然后委清望官，于朝臣同判中举诸郡长，于朝臣知县中举诸同判。今后同判之官，非著显效及有殊荐，虽或久次，止可加恩。郡国之符，不当轻授。其知县之人入同判者，宜比此例。如此行之，天下郡政其滥鲜矣。今一司一务，犹或举官，一郡之间，生灵数万，反可轻授于人乎？愿相府为天下生灵而行之，为国家盘固基本而行之，不以听刍荛为嫌而罢之，天下幸甚幸甚！某前所谓“官有定制，不欲动摇，惧其招怨谤而速侥幸”者。两宫圣人临轩命使，激扬善恶，澄清天下，何怨谤之有乎？自兹以降，非举不授。举官之责，厥典非轻，何侥幸之有乎？如所举之人，果成异政，则宜旌尚举主，以劝来者。圣朝未行此典，盖亦阙矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">郡国之符：</span>象征地方长官权责的符信，借指地方长官职位。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">两宫：</span>当时的宋仁宗与摄政的章献刘太后。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">临轩：</span>在殿前接见臣下、下达政令。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>然后委任有清正声望的官员，从任同判的朝官中举荐各州长官，从任知县的朝官中举荐各州同判。以后同判没有显著政绩和特别的举荐，即使按资历等了很久，只能另给恩赏，主管一州的职任不可轻授。知县要升同判，也按这个规则。这样实行，天下郡政的差错就会少了。如今小到主管一司一务还可能保举择人，一郡百姓有数万，反而可以轻易交给别人吗？愿执政诸公为天下生灵行此办法，为稳固国家根基行此办法，不因说话人位卑而把建议搁下，那就是天下的大幸。我先前说有固定官制，不愿改动，怕它招来怨谤、助长侥幸。如今皇帝和皇太后在殿上发令派使，明显区分善恶，使天下得到良好治理，有什么可怨可谤的呢？从此无人举荐就不授职，举官人负有责任，朝廷法度也不宽松，哪里还能侥幸？如果受举者确立了卓异的政绩，应该奖赏举荐者，劝勉后来的人。本朝还未施行这种制度，也可说是个缺失。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">厚民力｜粮帛贵与不事生产者多</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>县令长既得其才，然后复游散，去冗僭，以阜时之财者，何哉？某观天下谷帛，厥价翔起。议者谓「生灵既庶，使之然矣」。某谓生者既庶，则作者复众，岂既众之为累哉？盖古者四民，秦汉之下，兵及缁黄，共六民矣。今又六民之中，浮其业者，不可胜纪，此天下之大蠹也。士有不稽古而禄，农有不竭力而饥，工多奇器以败度，商多奇货以乱禁，兵多冗而不急，缁黄荡而不制。此则六民之浮，不可胜纪，而皆衣食于农者也。如之何物不贵乎？如之何农不困乎？某谓谷帛之贵，由其播蓻不增，而资取者众也。金银之贵，由其制度不严，而器用者众也。或谓资四夷之取，而使之然，则山川之所出，与恩信之所给，自可较之，非某所敢知也。今议更张之制，繁细非一，某敢略而陈之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">四民、六民：</span>四民指士、农、工、商。六民加兵士及僧道。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">缁黄：</span>缁是黑衣，指僧。黄衣指道士。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">浮其业：</span>脱离本业，在此也指虽居其业而无其实用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>县令、郡守选得合适之人后，为什么还要使游散的人返回本业，裁除冗余和僭越的支用，以扩充财用？我看到天下粮食、丝帛价格飞涨。有人说这是百姓众多造成的。我认为，吃用的人口多，从事生产的人也多，人口多又怎会本身便是负担？古代有四民，秦汉以来，加上兵士、僧道，共有六民。眼下六民中游惰不事本业的，数也数不完，这是天下的大害。士中有人不读古人典籍就领俸禄，农中有人没有尽力耕种就挨饿，工匠多制奇器破坏法度，商人多售怪货冲乱禁令，士卒多而冗余，难应急用，僧道漫无节制。六民中这些不务正业的人，数也数不完，却都依赖农民供给衣食。物价怎能不贵，农民怎能不困！我以为谷帛之所以贵，在于耕种没有增进，取用的人却很多。金银之所以贵，是因为制度不严，制造器物用的金银多。也有人说是给了周边政权才这样，只须比较山川的出产和朝廷用以示恩与结信的支出便知，这一点我不敢自以为清楚。至于改革的办法，事项纷繁，请容我略陈大意。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">厚民力｜查验出家资格，修旧殿而停新造</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫释道之书，以真常为性，以清净为宗。神而明之，存乎其人。智者尚难于言，而况于民乎？“君子弗论”者，非今理天下之道也。其徒繁秽，不可不约。今后天下童行，可于本贯陈牒，必诘其乡党。苟有罪戾，或父母在，鲜人供养者，勿从其请。如已受度，而父母在，别无子孙，勿许方游。则民之父母，鲜转死于沟壑矣。斯亦养惸独、助孝悌之风也。其京师寺观，多招四方之人，宜给本贯凭由，乃许收录。斯亦辨奸细、复游散之要也。其天下寺观，每建殿塔，蠹民之费，动逾数万，止可完旧，勿许创新。斯亦与民阜财之端也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">童行：</span>将出家、尚未正式受度的人。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">受度：</span>经行政手续取得出家身份。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">惸独：</span>孤单寡助的人。惸读 qióng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>佛、道两家的典籍把真实不变作为本性，以清净为宗旨。能通晓它的奥妙，在于人的修为。聪明人尚且难以说清，何况一般百姓？说君子一概不谈这种事，并不合于今日治理天下的需要。僧道人数多而混杂，不能不设限制。今后，各处准备出家的童行可以向原籍呈交文书，官府一定要查问其乡人。如果有罪过，或者父母还健在，又少有人供养，就不要批准。已经出家的，父母健在且别无子孙，不要允许他云游四方。那么老年父母就少有人流落死在沟壑，这是赡养孤独者、助成孝悌风气的办法。京师寺院道观多招收各地的人，宜查验原籍发给的文书，才许收录。这也是辨察来历可疑者、使离散的人回复原业的要事。天下寺院道观，每建殿宇宝塔都要耗费民财，动辄以数万计，只可修缮旧有建筑，不许新建。这也是给百姓保全和增益财用的办法。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">厚民力｜准年老士卒自愿归乡</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又古者兵在于民，且耕且战。秦汉之下，官库为常，贵武勇之精，备征伐之急也。今诸军老弱之兵，讵堪征伐？旋降等级，尚费资储。然国家至仁，旨在存活。若诏诸军年五十已上，有资产愿还乡里者，一可听之，稍省军储，复从人欲。无所归者，自依旧典。此去冗之一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">41　</span><span class="note-term">官库为常：</span>后文着眼于军队平时也由公家供给，成为常设支出。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代兵员来自百姓，平时耕种，有事作战。秦汉以来，军队由官府供养成为惯例，目的是得到精锐勇猛的军士，以应征战急需。如今各军年老体弱的士卒，哪里还能征战？陆续降到较低的等级以后，仍然耗费钱粮。不过，国家仁厚，原是要保全他们的生计。如果颁诏让各军年满五十、有家产又愿回乡的人，一概听其归乡，便可稍减军费，又顺从他们本人的心愿。无家可归的自然还照旧制办。这是裁去冗余的一条。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">厚民力｜精简巡检，发展京畿农业</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又诸道巡检所统之卒，皆本城役徒，殊非武士，使之禁暴，十不当一。而诸州常患兵少，日旋招致，谷帛之计，其耗万亿。以某观之，自京四向千里之间，或多寇盗，盖创置巡检，路分颇多，而卒伍至羸，捕掩无效，非要害者，宜悉罢之。所存之处，资以禁军，训练既精，寇盗如取。况千里之内，抽发非难，又使少历星霜，不至骄惰，彼无用之卒，可减万数，庶使诸郡节于招致，此去冗之次也。又京畿三辅五百里内，民田多隙，农功未广，既已开导沟洫，复须举择令长，使询访父老，研求利病，数年之间，力致富庶，不破什一之税，继以百万之籴，则江淮馈运，庶几减半，挽舟之卒，从而省焉，此亦去冗之大也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">巡检：</span>负责巡防、捕盗等事务的地方官。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">禁军：</span>宋代由中央调度的正规军。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">沟洫：</span>田间渠道，洫读 xù。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">籴：</span>购买粮食，这里原文没有写出计量单位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>各道巡检统辖的士卒，都是本城服役的人，同训练有素的士兵差得很远。叫他们禁暴，十人也不抵一人。而各州常担心兵少，天天陆续招募，粮食丝帛的消耗以万亿计。在我看来，京城四面千里之内，有些地方盗贼多，是因为设置巡检的地段虽多，士卒却很孱弱，缉捕没有效力。凡非要地的巡检，宜一概撤销。留下的地方给以禁军。训练精良，捕盗便不难。何况千里以内，调发军兵不难。让士兵经历一些岁月和磨炼，也不至于骄惰。那些无用的士卒可减以万计，各州也可节省招兵，这是除冗的又一项。京畿及近辅五百里之内，民田多有荒闲，种植劳动尚未充分展开。既已开浚水沟，还须举择地方官，让他们向父老访询，研究利弊，几年的时间力求使地方富庶。不超过十分之一的税率，再以所产支应百万的购粮额，江淮漕粮输送差不多可减半，拉船的士卒也能随之减少。这也是去冗的大事。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">厚民力｜限奢侈以保财用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至于工之奇器，败先王之度，商之奇货，乱国家之禁，中外因之侈僭，上下得以骄华，宜乎大变浇漓，申严制度，使珠玉寡用，谷帛为宝，此又去僭丰财之本也。今盛朝之代，何事而不可行乎？曩者国家禁泥金之饰，久未能绝，一旦使命妇不服，工人不作，于今天下无敢衣者。使其余奢僭，皆如泥金之法，亦何患不禁乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">46　</span><span class="note-term">泥金：</span>用金粉调制的装饰颜料，此处指做在衣物上的泥金装饰。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">命妇：</span>受朝廷封号的女子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>至于工匠的奇巧器具，破坏了先王的规度。商人的珍奇货物，搅乱了国家的禁令。朝内外借此奢侈逾制，上下各自夸耀华丽。应该大力改变这种浮薄风气，申明严正的制度，让人们少用珠玉，重视粮食和布帛。这又是去奢僭、足财用的根本。如今国势兴盛，什么事情做不到？先前朝廷禁止泥金装饰，很长时间没能禁绝，直到有一天命有封号的女子不许穿用、工匠不许制作，如今天下再没有人敢穿。如果其他奢僭物品也照禁泥金的办法处理，还忧虑什么禁不了呢？</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">厚民力｜使劝农有实，并据此固本</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又播蓻之家，古皆督责。今国家有劝农之名，无劝农之实。每于春首，则移文于郡，郡移文于县，县移文于乡，乡矫报于县，县矫报于郡，郡矫报于使。利害不察，上下相蒙，岂朝廷之意乎？若县令、郡长，一变其人，乃可诏书丁宁，复游散之流，抑工商之侈，去士卒之冗，劝稼穑之勤。以《周礼》司徒之法，约而行之，使播者、蓻者，以时以度；勤者、惰者，有劝有戒，然后致天下富之、寿之。彼不我富、不我寿者，岂能革之哉？此则厚民力，固邦本之道也。观夫国风之七月，小雅之甫田，皆以农夫之庆，为王化之基，岂圣人不思而述者乎？故周、汉、李唐，虽有祸乱，而能中兴者，人未厌德，作乱者不能革天下之心，是邦本之固也。六朝、五代之乱，鲜克中兴者，人厌其德，吊民者有以革天下之心，是邦本之不固也。然则厚民力，固邦本，非举县令、择郡长，则莫之行焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">48　</span><span class="note-term">矫报：</span>假报，编造巡察或施政结果。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">司徒：</span>《周礼》地官系统的长官，掌教化与民事等。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">《七月》《甫田》：</span>分别见《诗经·豳风》和《诗经·小雅》，两篇均写到农事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>耕种的人家，古时都受督劝。现在国家虽有劝农的名目，实际上没有督劝。每到春初，上面发公文到郡，郡发到县，县发到乡，乡里编一份报告交县，县里也编报告交郡，郡里再编给上级。实际利害无人察究，上下互相蒙骗，难道是朝廷本意？如果县令、郡守换成称职的人，就可以颁诏反复嘱咐，让游散的人回到本业，抑制工商业滋生的奢侈，除去冗余士卒，勉励农人勤于耕种。择取《周礼》里司徒的办法，简化施行，使播种和栽种各有适宜的时节和规矩，勤劳者受奖，懒惰者受戒，然后使天下富足长久。那些不愿我国富足、长久的人，又岂能把局面改变？这就是充实民力、稳固国本的办法。看看《国风》的《七月》和《小雅》的《甫田》，都以农夫的丰收喜乐作为王道教化的基础，哪里是圣人没经过深思就写下的？因此，周、汉、唐虽有祸乱，还能重振，是因为百姓没有厌弃它们先前的德政，作乱者不能改变天下民心。这就是国家根本牢固。六朝和五代的乱世中，很少有王朝能够复兴，因为百姓厌弃它们的德政，以解救百姓为号召的人就能改变天下民心。这就是国本不牢。所以，要充实民力，稳固国本，只有举用县令、慎择郡守才能实行。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">重名器｜选人须有长期养成之道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或谓举择令长，久则乏人，亦何道以嗣之？某谓用而不择，贤孰进焉？择而不教，贤孰继焉？宜乎慎选举之方，则政无虚授；敦教育之道，则代不乏人。今士材之间，患不稽古，委先王之典，宗叔世之文，词多纤秽，士惟偷浅，言不及道，心无存诚，暨于入官，鲜于致化，有出类者，岂易得哉？中人之流，浮沉必矣。至于明经之士，全暗指归，讲议未尝闻，威仪未尝学，官于民上，贻笑不暇，责其能政，百有一焉。诗谓“长育人材”，亦何道也？古者庠序列于郡国，王风云迈，师道不振，斯文销散，由圣朝之弗救乎？当太平之朝，不能教育，俟何时而教育哉？乃于选用之际，患其才难，亦由不务耕而求获矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">51　</span><span class="note-term">叔世：</span>末世，世道衰微之时。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">明经：</span>通过经学考试求取功名的一类士人。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">庠序：</span>古代地方学校。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说，举择县令、郡守，久了便没有人可用，又有什么办法使贤才接续？我说，用人而不甄选，贤者怎么得以进用？选人而不教育，贤人又怎能接续？应当慎重对待选人的方法，职任就不会随便授人。还要重视教育的办法，每代便都有可用之人。如今士人的毛病是不了解古代典籍，丢弃先王的典章，推崇衰世的文章。文字常纤巧污下，士人浅薄苟且，言论不论及道理，心里也没有存着真诚。等到做官，很少能够推行教化。要得到出众的人，哪那么容易？才智中等的一定随大流起落。至于考明经的人，全然不懂经书大旨，没有听过讲论，也没学过礼仪，做官管着百姓时，常常贻人笑柄。期望他们善于行政，百人只得其一。《诗》说培养人才，用什么办法呢？古时各州郡都设有学校。王者教化远去，师道不振，文教衰散，难道由本朝放着不救吗？太平时还不教育人，要等到什么时候？却到用人的时候又担心人才难得，这就像不去耕作却想要收成。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">重名器｜改考法并恢复地方学校</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今春诏下礼闱，凡修词之人，许存策论；明经之士，特与旌别。天下之望，翕然称是。其间所存策论，不闻其谁，激劝未明，人将安信？傥使呈试之日，先策论以观其大要，次诗赋以观其全才，以大要定其去留，以全才升其等级。有讲贯者，别加考试，人必强学，副其精举。复当深思治本，渐隆古道，先于都督之郡，复其学校之制，约周官之法，兴阙里之俗，辟文学掾，以专其事。敦之以诗书礼乐，辨之以文行忠信，必有良器，蔚为邦材，况州县之用乎？夫庠序之兴，由三代之盛王也，岂小道哉！孟子谓“得天下英材而教育之，一乐也”，岂偶言哉！行可数年，士风丕变，斯择材之本，致理之基也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">54　</span><span class="note-term">礼闱：</span>礼部主持科举考试的场所。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">阙里：</span>山东曲阜孔子故里，此处借指孔子讲学形成的风气。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">文学掾：</span>主管地方讲学等事务的辅佐人员。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>今年春天向礼部试场降诏，擅写文章的考生，可以留取其策论。明经士子，则另加区分和奖拔。四方盼望改考试的人一致称赞。可哪些人的策论实际获留，却没有听说，让人奋勉的办法尚不明确，大家怎么相信？如果考试之时先考策论，察看考生对大事的见识，然后考诗赋，察看他的全面才华，按大见识定其取舍，按全才提升等级，能讲解经书道理的人另外加试，人们一定会用力求学，以应朝廷精核的选取。还应深想治本，逐渐恢复旧日教化。先在设都督的郡恢复学校制度，约取《周官》规定，重兴孔子故里的学习风气，设置文学掾，把办学专交给他。用《诗》《书》与礼乐厚养士人，按文章、德行、忠诚、信实来鉴别他们，必有人才脱颖而出，成长为国家的栋梁，何况只安排州县职务呢？学校的兴办，出自夏商周的盛王，哪里会是小道？孟子说，获得天下杰出的才俊，教养他们，是人生的一种快乐，哪是随意说的？实行几年，士人的风气就会大变。这是选才的根本、落实善治的基础。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">重名器｜复设制科以选非常之才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又李唐之盛，常设制科，所得大才，将相非一，使天下奇士，学经纶之盛业，为邦家之大器，亦策之上也。先朝偶属多务，暂停此科。今可每因贡举之时，申其坠典，必有国士，继于唐人，岂非邦家之盛选欤？勿谓未必得人，遂废其道。此皆慎选举、敦教育之道，亦何患乏人哉？傥国家行此数事，若今刑政之用心，则无不成焉。前代乱离，鲸吞虎噬，无卜世卜年之意，故斯道久缺，反为不急之务。既在承平之朝，当为长久之道，岂如西晋之祸，而有“何公”之叹者乎？愿朝廷念祖宗之艰难，相府建风化之基本，一之日图之，二之日行之，不以听刍荛为嫌而罢之，则天下幸甚幸甚！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">57　</span><span class="note-term">制科：</span>由君主下制诏设立，旨在选拔有专长或特殊才干者的考试。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">卜世卜年：</span>推算王朝传多少代、延续多少年，此处指为长远立计。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">何公：</span>西晋何曾，曾忧司马炎未能谋及长远，预言祸患将在后代发生。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐朝兴盛时，常设制科，所得大才中出过多位将相，使天下出众之士学治国的本领，成为国家的重器，这也是上策。先朝当时事务繁多，暂停这一科。如今可以每逢贡举，恢复这项已经中断的制度，必有出色之才继于唐人之后，岂非国家一项重要的选士办法？别因为未必每次都得到合适的人，就废弃了这条途径。这些都是慎选人才、重视教育的办法，还怕缺人吗？要是朝廷办这几件事，像当今料理刑政那样用心，就没有做不成的。前代战乱，豪强像鲸吞虎噬，没有谋求国祚长远的想法，因此这些办法长期缺失，反被当作不紧急的事务。如今既在太平之朝，应该谋求长久之道，怎么能等到类似西晋的灾祸发生，才像何公那样感叹呢？愿朝廷顾念祖宗创业艰难，愿执政诸公建立教化的根基，今天筹划，明天便开始做，不要嫌说话人位卑而不做，那是天下的大幸。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">重名器｜聘隐士，疏通流外升进</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至于嵓穴草泽之士，或节义敦笃，或文学高古，宜崇聘召之礼，以厚浇竞之风。国家近年羔雁弗降，或有考盘之举，不逾助教之命，孝廉之士，适以为辱，何敦劝之有乎？又流外之官，澄清未至，沿之则百姓受弊，革之则诸司乏人。将使群谤不兴，众心知劝，不若敦仍旧之制，加奖善之方。自簿尉两任有举奏者，许入录事参军；录事参军有举奏者，许入职事官，或换三班使臣。既有进身之阶，岂无畏法之志？设使流内之人，无迁进之望，而能尽公者，必亦鲜矣。今后百司新入之人，或采其艺能，或出于仕族，行藏必审，考试必精。避役之人，无图之类，严革其弊，高为之防。既激其流，复澄其源，亦何患流外之冗乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">60　</span><span class="note-term">羔雁：</span>古代聘问或相见所用礼物，文中借指以礼聘贤。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">考盘：</span>《诗经·卫风》篇名，古人借称隐居。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">流外、流内：</span>官吏入流与否的区分。流外多为等级较低的办事人员，可经一定手续进用。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">三班使臣：</span>宋代低阶武官序列。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>至于隐居山林草泽的士人，有人节义深厚，有人文章高雅古朴，应当用郑重的礼请他们出仕，使浮薄奔竞的风气归于敦厚。朝廷这些年不曾备礼聘请贤士，偶尔举荐隐居者，所授官命最高不过助教。有孝行而廉洁的士人反以此为耻，又怎能收到劝勉的作用？另外，流外官员没有经过充分鉴别，照旧用他们，百姓受害。一概裁革，各司又缺办事的人。希望责难不生，又能使众人真正奋勉，不如在原有制度上认真整治，增加奖劝称职者的办法。主簿、县尉做满两任，有人具奏荐举的，许担任录事参军。录事参军有人具奏荐举的，许入职事官，或换任三班使臣。有进身的阶次，怎么会没有守法的心？假使流内官员没有迁升希望，还能尽公的人，恐怕也少。今后新补入各司的人，有的因技艺录取，有的出身仕宦，要审察为人行事，精确考试。逃避徭役、游惰无业一类人，须严格革除，仔细防范。既劝励了在职人员，再清理选人源头，还怕流外官吏冗滥吗？</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">备边｜边将与粮储都不能临时筹办</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>某又谓育将材，实边郡，使夷不乱华者，何哉？盖闻古之善御戎者，将不乏人，则师战而不衄；边不乏廪，则城围而不下。狄疑且畏，罔敢深入，此刘汉所以长也。不善御戎者，将在贵臣，边须远馈，故战之则衄，围之则下，狄无疑畏，乘虚深入，此石晋之所以亡也。今兵久不用，未必为福。在开元之盛，有函谷之败，可龟鉴矣。何哉？昔之战者，耄然已老；今之壮者，嚣而未战。闻名之将，往往衰落。“岂无晚辈，未闻边功。”此必庙堂之所思也。仍闻沿边诸将，不谋方略，不练士卒，结援弭谤，固禄求宠，一旦急用，万无成功。加以边民未丰，边廪未实，下武之际，兵寡食足，如屯大军，必烦远馈，则中原益困，四夷益矫，深入之虞，未可量也。于时庙堂之上，虽有皋陶之谋，伯益之赞，不亦难乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">64　</span><span class="note-term">衄：</span>兵败。衄读 nǜ。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">函谷之败：</span>指唐玄宗末年安史乱军突破关塞的败事。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">皋陶、伯益：</span>相传为尧舜禹时代善于辅政的大臣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么要培养将才、充实边郡，使外敌不能侵扰中原？我听说古来善于防敌的政权，不缺将才，军队交战就不败。不缺边粮，城郭受围就不下。敌人有所忌惮，不敢深入，这是刘氏汉朝能长久的缘故。不善防敌的政权，以身居贵位的臣子为将，边军又等着从很远地方送钱粮，所以一战即败，一围即下，敌人既不疑也不畏，就乘虚深入，这是石氏后晋灭亡的缘故。如今久不用兵，未必是福。唐朝开元盛世之后有函谷的败事，可以作为明鉴。为什么？从前打过仗的人已经衰老，如今壮年一辈轻躁而没有作战经验，有声名的将领往往年老体衰。岂会没有后辈，尚未听说立有边功而已，这一定是朝廷要考虑的。我还听说沿边诸将不谋方略、不练士卒，结党援来堵塞非议，保官禄来求恩宠，一旦急用，断难成功。再加上边地人口还不多，粮库还不充实。平时兵少，粮食够用，如果要屯驻大军，就须劳烦从远处供给，中原更加困乏，外敌更加骄横。敌人深入的危险，难以估量。那时朝廷即使能有皋陶的谋略，得到伯益的辅佐，岂不也为难？</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">备边｜长治不能久废武略</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫天下祸福，如人家道，成于覆篑，败于疾雷。圣朝岂恃其太平，而轻其后计？王衍之鉴，岂曰不明？清谈之间，坐受其弊。盖备之弗预，知之弗为，许下之兵，日血十万，岂不痛心哉！今西北和好，诚为令图，安必虑危，备则无患。昔成周之盛，王道如砥，及观周礼，则大司马阵战之法，粲然具存。乃知礼乐之朝，未尝废武。今孙吴之书，禁而废学，苟有英杰，受亦何疑？且秦之焚书也，将以愚其生人，长保天下。及其败也，陈胜、吴广岂读书之人哉？况前代名将，皆洞达天人，嗣续忠孝，“将门出将”，史有言焉。今将家子弟，蔑闻韬钤，无所用心，骄奢而已。文有武备，此能备乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">67　</span><span class="note-term">覆篑：</span>倾下一筐土，比喻功业一点点积成。篑读 kuì。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">王衍：</span>西晋清谈名士，洛阳倾覆前后为石勒所杀。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">许下：</span>许地附近。本文联系西晋兵败大量死伤作警戒。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">孙吴、韬钤：</span>孙吴指孙武、吴起及其兵书。韬钤泛指兵法军谋。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下的祸福，同人家兴衰一样，成就靠一筐一筐慢慢累积，败坏却像惊雷一样迅疾。朝廷难道能依靠眼下太平，轻忽后来的打算？王衍的教训还不清楚吗？沉迷清谈，就坐着承受后果。因为不预作防备，知道事情也不肯办，许地一带有一日杀伤十万兵士的惨事，岂不痛心！如今与西北邻邦讲和修好，确实是好计策。安定时仍须考虑危急，有备才能免祸。成周盛时，王道平坦如磨刀石。查看《周礼》，大司马布阵作战的办法明白保存着，可知礼乐最盛的朝代也没有废掉武备。现在把孙武、吴起的兵书禁了，不许研习，即使有英杰，有书授给他们，又有什么疑虑？秦国焚书，要使百姓愚昧，以长保天下。及其衰败，陈胜、吴广难道是读书人吗？何况前代名将多能明白天时人事，家传忠孝，将家出将是史书上已有的话。如今将门子弟对兵法一无所知，不肯用心，只知骄纵奢华。文治须有武备，这样的人能担任防备吗？</p></div>
+  </section>
+  <section class="section" id="section-025">
+    <h2 class="section-heading">备边｜教授兵略，遴选边官以充军储</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今可于忠孝之门，搜智勇之器，堪将材者，密授兵略，历试边任，使其识山川之向背，历星霜之艰难，一朝用之，不甚颠沛，十得三四，不云盛乎？至于四海九州，必有壮士，宜设武举，以收其遗。唐郭子仪，武举所得者也，斯可遗乎？又臣僚之中，素有才识，可赐孙吴之书，使知文武之方，异日安边，多可指任，此皆育将才之道也。又沿边知同，精加举择，特授诏命，专谋耕桑，三五年间，丰其军廪，此则实边郡之道也。将材既育，边郡既实，师战而不衄，城围而不下，狄疑且畏，敢深入乎？纵有搔动，朝廷可高枕矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">71　</span><span class="note-term">星霜：</span>指岁月，此处说边任经年。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">武举：</span>为选择有军事才能者另设的科举。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">沿边知同：</span>沿边州郡的知州和同判。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今可以在忠孝之家访求智勇兼备的人。能作将领的，私下传授兵略，派去历练边地职事，熟悉山川走向和利弊，经历经年艰难。一旦任用，不至于仓促为难。十人里可得三四个，还不算人才昌盛吗？四海九州必有壮士，宜设武举，把常规之外遗漏的人才收进来。唐郭子仪就是武举选出的人，这种人岂可漏掉？臣僚中素有才干见识的，可以赐给孙武、吴起的书，使之了解文武两方面的方略，他日安定边地，就可多有可点派任用的人。这些都是培养将才的办法。沿边的知州、同判，也须精心保举选用，特别颁授诏命，专谋农桑，数年间充实军粮，这就是充实边郡的办法。将才培养好了，边郡粮储充实，军队交战不败，城郭被围不下，外敌有所忌惮，敢深入吗？便是有骚扰，朝廷也可高枕无忧。</p></div>
+  </section>
+  <section class="section" id="section-026">
+    <h2 class="section-heading">备边｜就地募兵与兴办营田</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>前代御戎，其策非一。唐陆贽议缘边备守之术，“请置本土之兵，勤营田之利”，与今事宜相近，可约而行也。本土之兵者，若今之北边有云翼招收之军，更可增致，作为奇兵。至于营田之利，宜常兴作而加焉。愿相府为国家安危思之，五代之乱非远也；为河朔生灵思之，景德之前未久也。今相府劳一夕之思，绝百代之耻，无使中原见新羁之马，赤子入无知之俗，则天下幸甚、幸甚！圣人曰：“微管仲，吾其被发左衽。”又曰：“民到于今受其赐。”管仲，霸臣也，而能攘戎狄，保华夏，功高当时，赐及来代，况朝廷之盛德乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">74　</span><span class="note-term">陆贽：</span>唐德宗时大臣，议边防时主张改善驻边供给、发展营田。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">云翼招收之军：</span>宋朝在北方募集的本地兵。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">景德：</span>宋真宗年号，1004至1007年。期间宋辽达成澶渊之盟。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">被发左衽：</span>披发，衣襟往左掩。孔子褒扬管仲的用语，见《论语·宪问》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>前代防御边敌不止一种办法。唐陆贽议论沿边守备的方法，请设置本土的兵，认真经营营田。这个主张与现今形势相近，可以取其要点实行。本土兵如如今北边有云翼招收军，可以再增募，作为出其不意的辅助兵力。营田的好处，应常兴办并加强经营。望诸公为国家安危想一想，五代之乱离现在并不久远。为河朔的百姓想一想，景德以前的困苦并未过去多久。如今诸公花一晚想一想，便可免去后世长久的耻辱。不要让中原看见敌人新套缰笼的战马，让百姓落入他们所不了解的风俗，那是天下的大幸。孔子说，没有管仲，我们大概要披散头发向左掩襟了。又说百姓到今天还受他的好处。管仲是辅佐霸主的臣子，还能抵御外敌、保全华夏，功高当世，恩惠及于后人，何况本朝有这样的盛德！</p></div>
+  </section>
+  <section class="section" id="section-027">
+    <h2 class="section-heading">杜奸雄｜不留攻讦的口实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>某又谓朝廷无过，生灵无怨，以绝乱之阶者，何哉？盖天下奸雄，无代无之。或穷为夜舞，或起为大盗。伺朝廷之过，执以为辞；幸生灵之怨，吊而称义。不然，亦何名而动哉？今明盛之朝，岂有大过？亦宜辨于毫末，杜其坚冰。或戚近挠权，或土木耗国，或禄赏未均，或纲纪未修，或任使未平，斯亦过之渐也。某敢小举其失以言之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">78　</span><span class="note-term">夜舞：</span>可联想《晋书·祖逖传》所载祖逖、刘琨半夜闻鸡起舞，后文借以刻画伺机而动的人。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">杜其坚冰：</span>以《周易》「履霜，坚冰至」比拟小弊积而成大患。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么主张朝廷没有过失、百姓没有怨言，便能断绝作乱的根由？古来每个时代都有野心勃勃的人。有的穷困时夜里起舞，等待机会。有的起来成为势力浩大的盗贼。他们窥伺朝廷的过失，拿来作为发兵的口实，庆幸百姓怨愤，便安抚百姓，自称行义。否则又以何名义兴兵呢？如今政治清明兴盛，哪里会有大过？但仍宜从细微处分辨和纠正，免得小过积成大害。有时近亲近臣干扰职权，有时土木工程耗损国财，有时禄赏不均，有时纲纪不修，有时用人分派不公，都是过失滋生的开端。我敢就其中的小处举几个例子。</p></div>
+  </section>
+  <section class="section" id="section-028">
+    <h2 class="section-heading">杜奸雄｜约束戚近，守赏罚之公</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国家戚近之人，不可不约，除拜之际，宜量其才，非曰惜恩，惧乎致寇。若力小任重，则挠权乱法，增朝廷之过，启奸雄之志。易曰：“小人而乘君子之器，盗思夺之矣。”所谓盗者，其奸雄之谓乎？今道路传闻，或缁黄之流，或术艺之辈，结托戚近，邀求进贡，或受恩赐，或与官爵，此挠权之渐矣，可不畏乎？夫赏罚者，天下之衡鉴也。衡鉴一私，则天下之轻重妍丑从而乱焉。此先王之所慎也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">80　</span><span class="note-term">除拜：</span>任官、授职。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">君子之器：</span>有德有才的人才能胜任或持有的位分和权力。此处借《周易·系辞》劝慎授官。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">衡鉴：</span>衡器和镜子，喻判断轻重美丑的公正标准。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>同君主亲近的亲戚、臣属必须约束。授官的时候，应衡量他们的才能。这是怕招来作乱者，哪里是吝于施恩？如果能力不足而职责太重，就会干扰职权，败坏法度，增加朝廷的过失，助长奸雄的野心。《易》说，小人占据了本该由君子把持的器位，盗贼就想来夺。所谓的盗贼，说的正是奸雄一类人吧？听说现在有些僧道或凭方术、技艺求进的人，托庇于亲戚近臣，谋求进奉物品，有的受了赏赐，有的得了官爵，这是侵夺职权的开端，岂不可怕？赏罚是天下的衡器和镜子。两者一旦为私情所惑，天下的轻重美丑就会随着混淆。这是先王格外慎重的事。</p></div>
+  </section>
+  <section class="section" id="section-029">
+    <h2 class="section-heading">杜奸雄｜停耗财的营建，留急用的储备</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又土木之兴，久为大蠹。或谓土木之费出于内帑，无伤财害民之弊，故为之而弗戒也。某谓内帑之物，出于生灵。太祖皇帝以来，深思远虑，聚之积之，为军国急难之备，非谄神佞佛之资也。国家祈天永命之道，岂在兹乎？如洞真、寿宁之宫，以延燎之灾，一夕逮尽，岂非天意警在帝心，示土木之所崇，非神灵之所据也。安可取民人膏血之利，辍军国急难之备，奉有为之惑，冀无状之福，岂不误哉？一旦有苍卒之忧，须给赏之资，虽欲重困生灵，暴加率敛，其可及乎！此耗国之大也，可不戒哉！傥谓“内藏丰盈，用不可竭”，则日者黄河之役，使数十州之人，极力负资，奔走道路，岂惜府库之余而不用之耶？故土木之妖，宜其悉罢，岂相府之不言乎？两宫之不听乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">83　</span><span class="note-term">内帑：</span>皇室财用的府库。帑读 tǎng。</p>
+      <p class="note"><span class="note-index">84　</span><span class="note-term">延燎：</span>火势蔓延。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">率敛：</span>征收钱财物资。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>兴建土木，早已成为大的弊病。有人以为工程经费出自宫中库藏，不会伤财害民，所以照办而毫不戒惧。我以为，宫中财物也出自百姓。自太祖皇帝以来，深谋远虑地积蓄这些财物，是拿来应付军国的急需，怎能拿去献媚于神佛呢？国家祈求天命绵长的办法，又哪里在这里？像洞真、寿宁的宫殿，遭火蔓延，一夜便尽，岂不正是上天在君主心中示警，表明土木工程所尊崇的所在，并非神灵所寄身之处？怎可拿百姓血汗所得，花掉军国急需的储备，供奉有所营求引起的迷惑，指望无形难见的福佑？这样做岂不误事！一旦有突发的忧患，需要开支和奖赐，就算再给百姓增加困苦，匆忙向他们征敛，哪里来得及？这是耗损国财的重大弊端，岂可不戒？如果说内藏丰盛，财物用不完，那么前些时候治黄河的工程，让数十州的人尽力出资、奔走在路上，难道是朝廷舍不得花府库的结余吗？所以这类不合宜的土木营建，应该全都停止，怎么会是执政诸公不肯言、皇帝和太后不肯听呢？</p></div>
+  </section>
+  <section class="section" id="section-030">
+    <h2 class="section-heading">杜奸雄｜均官禄，考核三司实绩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又文武百官之禄，取兵荒五代之制，或职轻禄重，或职重禄轻。重轻之间，奔竞者至，大亨之世，犹患不均，岂圣朝之意乎！所宜损之益之，以建其极。又今三司之官，差除颇异，禄赐弗轻，何知弊而不言，多养望以自进？天下金谷，决于群胥，掊克无厌，取怨四海。使先帝宽财之命，弗逮于民，和气屡伤，丰年寡遇，曾不谓之过乎！盖由三司之官，不制考限，不责课最，朝受此职，夕求他官，直云假涂，相与匿祸。天下受弊，职此之由，岂圣朝之意乎！宜其别制考课，重议赏罚，激朝端之俊杰，救天下之疲瘵，其庶几乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">86　</span><span class="note-term">三司：</span>宋代中央财政机关，合度支、户部、盐铁为称。</p>
+      <p class="note"><span class="note-index">87　</span><span class="note-term">掊克：</span>搜括钱财。掊读 póu。</p>
+      <p class="note"><span class="note-index">88　</span><span class="note-term">假涂：</span>借道，这里指把当前官职当作升迁的暂借途径。</p>
+      <p class="note"><span class="note-index">89　</span><span class="note-term">疲瘵：</span>困顿困苦。瘵读 zhài。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文武百官的俸禄，沿用五代兵荒时的规定，有的职务轻、俸禄重，有的职务重、俸禄轻。因为待遇有轻重，奔竞的人就聚来。盛世仍有不均之患，难道合乎本朝的意愿？适当增减，才能建立公平的准则。现在三司官员的选派是不同寻常的，受的俸禄赏赐也不少，为什么知道弊病却不说，只顾养望自进？天下的钱粮，交由那些胥吏决处。他们搜刮无厌，引来四方怨恨，使先帝宽缓财征的命令没有惠及百姓，和气屡受损伤，少有丰年，岂不是过失？这是因为三司官员不设考核期限，也不追问考绩，早晨受了这个职务，晚上便求调别处。他们只把它当跳板，互相掩盖祸患。天下因此受害，难道合乎本朝的意愿？应当为三司另定考绩规则，慎重确定赏罚，勉励朝廷的杰出人才，救治困顿如患病的天下，大概就能走向善治了。</p></div>
+  </section>
+  <section class="section" id="section-031">
+    <h2 class="section-heading">杜奸雄｜从执政做起节制恩荫</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又古之勋臣，赏延于世。今则每举大庆，必行此典。自两省以上，奏荐子弟，并为京官，比于庶僚，亦既优矣。而特每岁圣节，各序子孙，谓之“赏延”，黩乱已甚。先王名器，私假于人，曾不谓之过乎？非君危臣僭之朝，何其姑息之如是耶？遂使荫序之人，塞于仕路，曾未稽古，使以司民。国家患之，屡有厘革。然但革其下，而不革其上，节于彼而不节于此，天下岂以为然哉？我相府岂惜一孺之恩，不为百辟之表乎？又远恶之官，多在寒族，权贵之子，鲜离上国。周旋百司之务，懵昧四方之事。况百司者，朝廷之纲纪，风教之户牖。咸在童孺，曾无激扬，使寺省之规，剥床至足，公卿之嗣，怀安败名。未尝试难，何以致远？非独招缙绅之议，实亦玷钧衡之公。此则禄赏未均，任使未平，纲纪未修之类也。斯弊已久，何可极乎？惟我相府能革其弊，能变其极，而天下化成，不为难矣。晋赵王伦、石勒之徒，心窥天子，口责丞相，岂非奸雄之人伺朝廷之过乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">90　</span><span class="note-term">恩荫：</span>按照父祖等亲属的功劳、官阶等而授子弟官职或入仕资格。</p>
+      <p class="note"><span class="note-index">91　</span><span class="note-term">剥床至足：</span>《周易·剥》有「剥床以足」，这里用来比喻弊坏已及根基。</p>
+      <p class="note"><span class="note-index">92　</span><span class="note-term">钧衡：</span>衡器。这里指承担持衡责任的执政大臣。</p>
+      <p class="note"><span class="note-index">93　</span><span class="note-term">赵王伦、石勒：</span>司马伦一度篡位。石勒乘西晋之乱兴起，后建后赵。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代有功的大臣，赏赐可以延及后代。如今每次有大的庆典，必然施行这项制度。从两省以上的官员，奏荐子弟，都可成为京官，同一般官员相比，已极优厚。可是每年皇帝生日，还特别给子孙安排官阶，说是把赏赐延及后代，滥用到如此地步。先王设置的官爵位分，被拿来私自给人，难道还不算过错？当前又不是君主危困、臣下僭越的朝廷，为什么姑息到这一步？结果因恩荫授官的人挤满仕途，连古人的典籍也不读，却让他们主管百姓。朝廷早已担心这件事，多次整治改革。可是只改下面，不改上面，只约束那一部分人，不约束这一部分人，天下会认为合理吗？执政诸公难道因舍不得给家里一个孩子的恩惠，就不做百官的表率？又，偏远艰苦地方的职位，多是寒微之士担任，权贵子弟几乎不离京城。他们在百司里各处辗转，却不明白四方的事务。何况百司是朝廷纲纪所系、教化推行的门户，竟然全交给幼年子弟，又从不考察优劣、进贤退不肖，于是寺、监、尚书诸省的法度腐坏及于根基，公卿子孙贪图安逸，败坏名声。没有经过艰难历练，怎能承担长远重任？这不仅引来官员议论，也损害执政持衡的公正。这些都是禄赏不均、用人不公、纲纪不修的例子。弊端已久，哪里说得尽？只要诸公能革除这些弊端，扭转积弊，天下的教化便不难成就。晋朝的赵王伦、石勒一类人，心里窥伺天子的位置，嘴上指责宰相，难道不正是奸雄窥伺朝廷过失的事例？</p></div>
+  </section>
+  <section class="section" id="section-032">
+    <h2 class="section-heading">杜奸雄｜今天与开国时的民情不同</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又今久安之民，不经涂炭，劳则易怨，扰则易惊，猛将谋臣，威信未著。况边民尚困，边廪尚乏，苟有搔动，馈运所艰，武备未坚，狄志可骋。既挠之以征战，或加之以饥馑，生灵穷而奸雄奋迅，鼓舞群小，血视千里，此五代之鉴昭昭焉，非止方册之有云，抑亦耳目之可接也。我太祖皇帝亦尝有事四方，劳于馈运，而生灵不敢怨，奸雄不敢动者，何哉？一则余民久在涂炭，乍睹明盛，如子得母，纵有劳役，未甚曩昔，此生灵所以不敢怨也。又当乘天开之运，震神武之威，征伐四方，动如山压，况躬擐甲胄，备尝艰难，猛将如云，谋臣如雨，此奸雄所以不敢动也。所谓彼一时，此一时尔。今朝廷岂谓当时之易，而不虑今时之难乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">94　</span><span class="note-term">涂炭：</span>泥沼和炭火，比喻极端困苦。</p>
+      <p class="note"><span class="note-index">95　</span><span class="note-term">血视千里：</span>把千里之地视为可以进占、杀戮的地方。</p>
+      <p class="note"><span class="note-index">96　</span><span class="note-term">擐甲胄：</span>穿戴盔甲。擐读 huàn。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下太平已久的百姓没经历涂炭之苦，劳苦起来容易有怨，受到骚扰容易心惊。猛将谋臣的威信，也还没有显著建立。边民尚且困苦，边储又不足，如果发生骚动，粮草运送艰难，武备又不坚固，敌对势力就可以放手行事。百姓既受征战的扰乱，有时又碰上灾荒，百姓困苦到极处，奸雄便奋起行动，煽动一群坏人，把千里之地看作可以尽情杀伤的地方。五代的教训明明白白，不止书上这样记载，也是一些人曾亲眼见、亲耳闻的。本朝太祖皇帝也曾在四方用兵，为运送粮草劳役百姓，百姓不敢怨，奸雄不敢动，这是为什么？一来，在兵乱中幸存的百姓长久受苦，一下见到政治清明，像孩子找到母亲一样，即使有些劳役，也没有从前那样重，所以百姓不怨。又恰好有上天开辟新局的时运，君王振起武功威势，征伐四方如山压倒。而且他亲身披甲，遍尝艰难，又有猛将如云、谋臣多如雨，这是奸雄不敢动的缘故。这就叫那时是一时，如今又是一时。眼下的朝廷怎么能因当时做起来较容易，就不去考虑今日的难处？</p></div>
+  </section>
+  <section class="section" id="section-033">
+    <h2 class="section-heading">明国听｜良药与切谏宜及早用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又谓“保直臣，斥佞人，以致君于有道”者，何哉？有若人未之病，则苦口之药鲜进焉；国未之危，则逆耳之言鲜用焉。故佞人易进，直臣易退，其致君于有道也难哉！及其既病也，药必错杂而进，故鲜效焉；及其既危也，言必错杂而用，故鲜功焉。盖佞人在矣，直臣远矣，其悔之也难哉！今朝廷久安，苦言而不用者，势使之然矣；天深戒而不变者，祸可畏矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">97　</span><span class="note-term">佞人：</span>以巧言或迎合取悦上位者的人。</p>
+      <p class="note"><span class="note-index">98　</span><span class="note-term">致君于有道：</span>辅佐国君落实合于道义的治理。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么要保护正直的臣子，斥退巧言迎合的人，以辅佐君主行有道之政？比如人没生病时，很少服用苦口的药。国家没有危难时，逆耳的话很少被采用。所以献媚者容易进用，直言者容易退却，辅佐君主实行有道之政就困难了。等到病了，必定把各种药杂在一起服，用药便很少有效。等到国家陷于危险，必定杂乱地采用意见，成效也就少了。谄媚的人已经在身边，忠直者却已远去，想后悔也难。如今朝廷安稳已久，严厉的直言难被采用，是形势使它如此。上天深深告诫仍然不改，祸害就可怕了。</p></div>
+  </section>
+  <section class="section" id="section-034">
+    <h2 class="section-heading">明国听｜由京师灾害反省政事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>伏闻京师去岁大水，今岁大疫，四方闻之，莫不大忧，此天之有以戒也，岂徒然乎？而京师之灾，甚于四方，何哉？盖京师者，政教之所出，君相之所居也。祸未盈而天未绝，故鉴戒形焉。不独恐惧其心，必使修省其政，国家之德尚可隆，天下之道尚可行也。傥弗惧于心，弗修于政，渐盈于祸，渐绝于天，则国家四海，将如何哉？或谓国家之灾，由历数之定，非政教之出。若如所论，则夏禹“九畴”之书，果妖言耶？岂欲弃而焚之乎？苟天下有善，则归诸己，天下有祸，则归诸天，岂圣朝之用心？愿黜术士之言，奉先王之训，必不谬矣，必无过矣。于保直臣，斥佞人，则两宫二省之心如日星焉，孰可蔽其明乎？纵有行伪而坚，言伪而辩，试于行事，人焉廋哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">99　</span><span class="note-term">历数：</span>古人关于天命和王朝兴替的推算。</p>
+      <p class="note"><span class="note-index">100　</span><span class="note-term">九畴：</span>《尚书·洪范》所列的九类治国法则，传统叙事上溯夏禹。</p>
+      <p class="note"><span class="note-index">101　</span><span class="note-term">廋：</span>隐藏，读 sōu。</p>
+      <p class="note"><span class="note-index">102　</span><span class="note-term">灾异之说：</span>范仲淹借当时通行的灾异观劝君臣反省政治。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>听说京城去年发生大水，今年发生大疫，各方听到无不大为忧虑，这是上天有所告诫，难道没有缘故吗？京城的灾害比四方更厉害，为什么？因为京城是政令教化所出、天子宰相所居的地方。祸患没到极处，上天还没有抛弃我们，所以显出可供警戒的征兆。这既要使他们心怀戒惧，也一定要他们反省政事，这样国家之德还可发扬，天下该行的道还可实行。如果心不知惧，政事不知修治，灾祸渐积到极点，就会渐被上天抛弃，那么国家和四方将成什么样子？有人说国家的灾祸是天命历数所定，跟政令教化无关。如果照这说法，夏禹的《九畴》果真只是妖言吗？难道欲丢开把它烧了？如天下有好事便归功自己，有祸害却归罪上天，这岂是本朝应当有的用心？愿斥退方术士人的说法，遵奉先王的训诫，那就一定不谬误、不出过失。在保护正直之臣、斥退谄媚之人这件事上，皇帝、太后和执政大臣心明如日星，谁能遮蔽他们？即使有人的行为虚伪，却装得坚毅，说的话也是假的，却能善辩，只要试以实际事务，他还能在哪里隐藏呢？</p></div>
+  </section>
+  <section class="section" id="section-035">
+    <h2 class="section-heading">明国听｜今日冒哀进言只为忠</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>往日不极言而今极言者，学陋之人，思虑未精。又亲安之时，上惧失禄，不幸亲今亡矣，朝廷或怒之，自顶至踵，惟忠也，又何忧乎？傥相府思变其道，与国家作长久之计，固其基本，一旦王道复行，使天下为富为寿数百年，则福在国家，功在相府，得与天下生灵长见太平，幸甚幸甚！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">103　</span><span class="note-term">自顶至踵：</span>从头顶到脚跟，强调全心全身。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去没有尽力说，现在却把话说到了头，因为我学问浅，先前思虑不精。再说母亲还在世时，怕因冒犯朝廷丢了俸禄。母亲如今不幸去世，朝廷即使为此动怒，我从头到脚只剩一片忠心，还有什么可担忧的？如果执政诸公愿意思变，为国家做长久打算，稳固根本，一旦王道再行，使天下富足、安定数百年，国家得其福，诸公收其功，我也得与天下百姓长享太平，实在幸甚！</p></div>
+  </section>
+  <section class="section" id="section-036">
+    <h2 class="section-heading">以真宗修刑政的用心推行教化</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃以五代以来，诸侯暴酷，视民如芥，生杀由之。皇朝龙兴，典章一宽。真宗皇帝至仁如天，尽心于此，内则举执法之吏，外则创按刑之司，徒流之间，无敢差者。若今于教化之道，复如刑名之用心，亦何患不至乎？今缙绅之间，多议按刑之司，无益于外，亦思之未深耳。如得其人，纠察四方，绝斯民之冤，协先帝之志，岂无益乎？得人而已，不可谓“川之既平，可坏其防”也。今王刑既清，王道可行，此天下士人为相府惜其时也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">104　</span><span class="note-term">龙兴：</span>指王朝奠基、兴起。</p>
+      <p class="note"><span class="note-index">105　</span><span class="note-term">按刑之司：</span>宋代派驻地方的刑狱监察机构。</p>
+      <p class="note"><span class="note-index">106　</span><span class="note-term">徒、流：</span>劳役刑、流放刑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我私想五代以来，割据者残暴苛酷，把百姓看得像草芥，生杀全凭自己。本朝兴起，制度转为宽平。真宗皇帝极仁爱，在这方面尽了心力，在朝廷举用执法官员，在地方设置按刑官署，判徒刑、流刑这样的案件，无人敢办错。倘若如今推行教化，也能像对法律刑政那样用心，还用发愁做不好吗？现在官员中多有人说按刑官署对地方无益，这只是思虑得不深。果真用人得当，令其纠察四方、消除百姓冤屈、承顺先帝的心意，岂会无益？只要得合适的人，不能说河水已平静，就可以毁掉堤防。现在刑法已整饬，王道可以施行，这正是天下士人为诸公珍惜的时机。</p></div>
+  </section>
+  <section class="section" id="section-037">
+    <h2 class="section-heading">执政自有可行之事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：“天下之事，犹指诸掌，岂相府弗克行乎？亦在两宫之意尔。”谓人主在上，或喜怒生杀，或好恶邪正，则谏诤之际，为臣不易也。若乃修四方之政教，正百司之纲纪，澄清风俗，相府之职也，岂必两宫之意乎？傥相府疑某之言，谓欲矫圣贤之知，为身名之计，岂不能终丧之后，为歌为颂，润色盛德，以顺美于时？亦何必居丧上书，逾越典礼，进逆耳之说，求终身之弃，而自置于贫贱之地乎？盖所谓不敢以一心之戚，而忘天下之忧，是不为身名之计明矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">107　</span><span class="note-term">指诸掌：</span>把道理指在手掌上给人看，形容事实容易明白。</p>
+      <p class="note"><span class="note-index">108　</span><span class="note-term">顺美：</span>顺从当世所崇尚的美善而言好话。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说，天下事务明白得如同指给人看掌心，执政诸公哪里不能实行，只是取决于皇帝和太后的心意。若君上因自己的喜怒，决定生杀，因好恶而对待邪正，这样的关节，作臣下的确实不易谏争。至于修治四方的政令教化，端正百司的纲纪，整顿风俗，这都是执政的职责，哪里一定要等皇帝和太后的意思？如果执政疑心我说这些，是想求得圣君贤臣的知遇，为自己的名位经营，难道我不能等守完丧，再写歌颂的文章，为盛德增色，以顺合当世的赞美吗？又何必居丧上书，逾越典礼，进上逆耳的言论，冒着终身不被录用的风险，把自己置于贫贱之地？我所说的是不敢因一己的哀痛忘记天下的忧患，可见并非为自己的名位经营。</p></div>
+  </section>
+  <section class="section" id="section-038">
+    <h2 class="section-heading">结语｜愿今有补益，莫使后世只有鉴戒</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>观前代国家，当其安也，士人上言，论兴亡之道，非圣主贤相，则百不一采；及其往也，则后之史臣收于简策，为来代之鉴。今日之言，愿相府采其一二，为国家天下之益，不愿后之史臣收于简策，为来代之鉴。狂斐之人，诛赦惟命，以庙堂深严，恐不得上，乃敢相门之下，各致此书，庶有一达于聪明。干犯台严，下情无任惶恐激切之至，不次，某死罪惶恐再拜。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">109　</span><span class="note-term">简策：</span>竹简和编联成册的简牍，借指史册。</p>
+      <p class="note"><span class="note-index">110　</span><span class="note-term">不次：</span>旧时书札用于结尾，表示不尽依次一一陈述。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>考察历代国家，在它安定时，士人上书讨论兴亡的道理，如果没有圣主贤相，上百条也难有一条被采纳。等到朝代成为过去，后世的史官便把这些言论记在史册里，给往后的时代作为鉴戒。今天我说的话，愿执政诸公采行一两件，让国家和天下受益，不愿后来的史官把它写入史册，留作后人的鉴戒。我这个狂妄浅陋的人，受惩罚或宽赦，全听诸公的处置。因中枢深严，怕递不到前头，才敢分别送往诸公府上，希望有一份能够送到诸公眼前。冒犯威严，心里惶恐激切到了极点，书不尽意。范某死罪，惶恐再拜。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《四部丛刊》所收《范文正公集》卷八为底本，对校同版录文及四库本《范文正集》卷八。电子底本「疑命」「珠王」「入宫」「在陈平之朝」「謟神侒佛」「可壤其防」依四库本分别作「凝命」「珠玉」「入官」「在承平之朝」「谄神佞佛」「可坏其防」。原文多处「播蘜」据两本作「播蓻」，旧有「使夷不乱华」等涉及边地的词语存四部丛刊本，便于察见作者所用语汇。原书多处通用字、无标点处改用常用字并重新标点。段题为编者所加。此书写时仁宗在位、刘太后摄政，故有「两宫」之称。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK192/chapter/SBCK192_232">四部丛刊本《范文正公集》卷八《上执政书》</a>：正文底本及所附影像</li><li><a href="https://zh.wikisource.org/zh-hant/%E8%8C%83%E6%96%87%E6%AD%A3%E5%85%AC%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%85%AB#%E4%B8%8A%E5%9F%B7%E6%94%BF%E6%9B%B8">四部丛刊本《范文正公集》卷八</a>：同版录文参校</li><li><a href="https://zh.wikisource.org/zh-hant/%E8%8C%83%E6%96%87%E6%AD%A3%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B708#%E4%B8%8A%E5%9F%B7%E6%94%BF%E6%9B%B8">四库全书本《范文正集》卷八</a>：异文参校</li><li><a href="https://www.shidianguji.com/zh/book/SBCK192/chapter/SBCK192_559">《范文正公年谱》</a>：楼钥年谱天圣五年条，记上书缘起</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

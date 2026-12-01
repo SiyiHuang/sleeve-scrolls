@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>祖逖 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">祖逖</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第二十九篇</span></p>
+  <p class="book-intro">对比东晋及南朝诸次北进，说明祖逖怎样在敌强己弱时先稳住根据地，建立足以进取的条件。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>屡次北进，为何多无所得</span></a></li><li><a href="#section-002"><span>祖逖先把守土做实</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">屡次北进，为何多无所得</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>敌国相图，必审于彼己。将强敌弱，则利于进取；将弱敌强，则利于自守。违此二者，而求成功，难矣。东晋渡江，以江淮为境，中原虽屡有变，而南兵不出，出亦无功，皆夷狄自相屠灭而已。石勒之死也，庾亮为北伐之计，石虎之老也，庾翼为徙镇之役，皆无成而死。及苻坚之败，谢安父子乘战胜之威，有席卷之意，终以兵将奔溃，无尺寸之得。其后宋文自谓富强，以兵挑元魏，梁武志于并吞，失信于高氏，陈宣乘高氏之衰，攘取淮南，皆继之以败亡，何者？东南地薄兵脆，将非命世之雄，其势固如此也。方石虎之毙，中原大乱，晋人皆谓北方不足复平，而蔡谟独以为忧，或问其故，谟曰：「夫能顺天奉时，济六合于草昧，若非上哲，必由英豪。度今诸人，皆不办此。必将经营分表，疲人以逞。才不副意，徒使财殚力竭，终将何所至哉！吾见韩卢、东郭，俱毙而已矣。」至哉此言，实当时好事者之病也。自江南建国，惟桓温东讨慕容，西征苻健，兵锋所及，敌人震动。及宋武破广固，陷长安，所至荡定，有吊伐之风。此二人者，诚非常将也。然桓温终以败衄，不能成大功，宋武志在禅代，未能定秦，狼狈而返，而况其下者乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">分表：</span>疆界之外。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">韩卢、东郭：</span>韩卢是狗，东郭是狡兔。借《战国策》狗兔相逐俱死的故事，比喻两方俱疲。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">吊伐：</span>慰问受害民众，讨伐有罪的一方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>对敌国有所图谋，须审察双方。将强敌弱，出兵进取有利；将弱敌强，守境更有利。违背此理求功，难以成功。东晋渡江，以长江、淮河为疆界，中原屡变，南军少出动，出兵也没有功劳，往往是北方各势力自行攻杀覆灭。石勒死后庾亮筹划北伐，石虎年老庾翼计划把军队移往前线，都不成而死。苻坚失败后，谢安父子挟战胜之威，想一举夺取北方，最终兵将奔溃，一寸土地也没得到。后来的宋文帝自恃富强，对北魏动兵；梁武帝志在吞并，不守同高氏的约定；陈宣帝乘高氏衰微夺得淮南。随后都遭败亡。因为东南地力有限，军队脆弱，将领又没有足以成大事的英雄，本来就会这样。石虎死时，中原大乱，晋人都以为北方不难平定，只有蔡谟担忧。有人问原因，他说，顺应天时，在昏乱中拯救天下，需要大贤或英豪。看当今各位都办不到，只会在国界之外经营，疲劳百姓以遂自己的意愿。才能配不上志愿，财力用尽又能到什么地步？我只看见狗追兔，最后两个一同倒下。这话切中当时好事者的弊病。南方建国以来，桓温东讨慕容氏、西征苻健，兵锋所到，敌人震动；宋武帝拿下广固、攻陷长安，所到都平定，有讨逆安民的风范。二人确实不是寻常将领。可是桓温终于遭败，不能成大功；宋武帝志在代晋，没有平定关中，狼狈回去，何况比不上他们的人！</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">祖逖先把守土做实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>惟晋元帝初定江南，未遑北伐，祖逖言于帝曰：「晋室之乱，非上无道而下怨叛也。由藩王争权，自相诛灭，遂使戎狄乘衅，毒流中原耳。今遗黎既被残酷，人有奋击之志，诚能奋威命将，使若逖等为之统主，郡国豪杰，必有应者，沉溺之士，喜于来苏，庶几国耻可雪也。」帝以逖为豫州刺史，使进屯淮阴。逖兵力甚弱，乃铸造兵器，招合离散，稍诛锄叛涣，复进据谯，然未尝为深入计也。石勒遣兵攻逖。逖辄就破其众。每于兵间，勤身节用，礼下贤俊，怀抚初附，专以恩信接人，不尚诈力，故人争为之用。自黄河以南，尽为晋土。虽石勒之强，不敢以兵窥其境。逖母葬成皋，勒使人修其墓，复遣使通好，且求互市。逖不答其使，而许其市，通南北之货，多获其利。方将经略河北，而帝使戴若思拥节直据其上。逖怏怏不得志死。盖敌强将弱，能知自守之为利者，唯逖一人。夫惟知自守之为进取，而后可以言进取也哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">来苏：</span>军队到来使受困的人得以苏息。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">戴若思：</span>戴渊，字若思。晋元帝用他总督若干州，置于祖逖之上。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>晋元帝刚平定江南，无暇北伐。祖逖说，晋室的灾乱不是君上无道、臣民怨叛造成的，而是藩王争权相杀，使北方势力乘隙，祸及中原。遗民受害深重，人人想奋起反击，如果选派将领，让我等统辖军队，各地豪杰一定会响应，遭难的人会欢喜地迎来解救，国耻或可洗雪。元帝任他豫州刺史，派他进屯淮阴。祖逖兵少，便铸造兵器、聚集离散人口，逐步除掉反叛者，再进据谯城，不过从未打算深入敌境。石勒派兵攻来，祖逖就地击破。用兵时他勤勉节用，礼待贤才，照抚新归附的人，以恩惠信用结人，不崇尚欺诈武力，因而人们争相效力。黄河以南都成了晋土，就连强盛的石勒也不敢进犯。祖逖母亲葬在成皋，石勒命人修坟，又派使者修好、请求通商。祖逖没有答复使者，却允许开市，南北货物互通，多有收益。正要经营黄河以北，元帝却派戴若思持节，凌驾于他之上。祖逖郁郁不得志而死。敌强我弱时能懂得自守有利的，只有祖逖。先懂得自守可以成为进取的条件，然后才谈得上进取。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>《历代论》卷四“皆夷狄自相屠灭”在四库本作“皆群雄自相屠灭”；“不办此”四库本作“不辨此”，训能办成，今依底本。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B704#%E7%A5%96%E9%80%96">《历代论》卷4·祖逖</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B710">《栾城后集》卷10</a>：四库全书本，参校篇目及正文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

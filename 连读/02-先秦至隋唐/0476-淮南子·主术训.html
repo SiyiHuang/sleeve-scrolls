@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘安与门客"/>
+<title>淮南子·主术训 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAApkAA8AAAAAD+AAAAoTAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDY9BGyAcSAZgDggAYAE2AiQDDgQGBYhGByAXJBgOG9QOUdRJTgqm+HlgG9MeLAJFbLMtrphZzDAjWxtLT6AlUgSu8U+edzJCklmIbO9vdu9+bahaqkZ1i0LIF+KJx/UiHEGBJR7ZLe+H/eWbnY5S+sTBoVxIUwh1+wM3fagkuaSbZ5cqnYnRmTExSsWo01FqCnXwClWfqr/8ve0T4e7qASCBoLYS8Ldq2exOLVHBuUOmoE5YlEU41F3fp/4hxKBCyh4hMSrarNAgHIUwCO1xICy61WKUfrqHrSEyXGuTmeM9pWFF5TeTd0IAP5tIp/iGR+t9sO/9QoTkWVACJC8mM2BPw5lnsJUfW8mQdI5J3c7PpWX0C4u5KUzcqwNxbynDDJZwHZZfzsrZknptv37hvp4yeag8MCjcigcZLpNa7hdDCXaEAquPi7DHEnm4fOW2oLDZYo8w6dBHNIH/ZabyzryL2sGNdxXybja8yJbn7HCQg23dxD+y/x7buw0STDSVOIhcBQK3Dlp43AneOfR1sR/p0Ae+dhGQIiQ6SqPVNWev8otdxrUledH+JIeORUKxFvcB/R+Ke3IbHBafzoHD3M/zqPvfQYbZjSs5IlfUDC0Mkg6TQ0zo/vj/ltnuux25u0e4ZuizxvYgMrrQUyZ/9v2HhQmsCO2Jjl2Jnq4MQ2m06lK1E4M9CEbw2fb18ter30Z/WyFAzH9yAq8KBKVDcEcO2+yzPdVx19FRNO8HTWPobdNXL1wsSbeoKzVFONOLu/7yCgiH0Ka8srzf5ik0VWKo00PwkaQUbizdcTTNj4bNbJv04MoK36M7uZB6yVFZG/XXFazseLquwfzeAnn96Ek0HIOJrBjuD8Hzy+D8QPx/AQSgHzl2xagVy3x3L+VgJbjYowsZl5Ye14vekqWN6kufaVPrK0QVhvyiVicQk8cm35x311NXaK20GObWzTu+5sKh9tNH9x1c1sz5Sdet3bw90ZRoTjJT4ATxl8fCNbIj/4efzYJ6CKoJSLUD9TBUE8FoYhUz/adL15iSq5SGhLaTrU/KH1EwM5Ntnd82wrTqVCmnOr79pecl6t+jiQNp3sLHssjDEBJ3kYnpGYnutL9Gq9QF5yipvXUanVVUqs8tqnOC3TAUeFxJVr2xh3UX/2rxfwJ7peLKBejkZkmuijDEUbegpw4CYZATHII5ZFpQsm9KEPX3dDGbjDaxOCh2FAUaIha3qSZGRFCJCQkZ0c5RmzQ560X6HfnyrKiD6fvVlVlUTVZxXrG1ttH8wQL5fejBNHSDsSxE98LoYfSxE4aHp53u7p9KA4mdh/6bfuIaRK84+d+oQdAZiAsE+uMyFjofxM4kivA4C4mHppOS5MVbJW4wHxLZIziPyMhIVyemKNWpzomZGoMIcv6uZwvN1UaYdCnVklqTYcVOmzj4nkGWtBS2WXbtwugbuAY6o3AAPf/Y2qfSH/tbTh7cs0dykAv02bhpmxclf6H4FPMtMZPLyrWHke6ufS+RMAWlpHaf9kD+IXEBl7wmaV38BgrlBE65QH4DEbkZx8/BHkiOMcVXhenimmpq66ubKUwnPcOUyiQ3vcoUlKukOjbBQLZw/h3r+8o3lY4p5/sF9w2Zo3Lk816y8pnScdLlhUk1UcaE1rN739Y/omBWOts+98AQ69ILNVzEqfVvtl2n/sn4YWwKCmNxYNxoCuqJWNyqmhgRSSUkxWdCyVyJyBCVH+weSD+QWV+TfZsit97ywfzD9XKdTFjAvhAW60FE4Z2FkE0kYBcV9o8ZQPV21T7RgSD3GQX1uJ9dBBJsIePTe9PSLG2kPjBbQZ1s1RjLRZX6fGurE7SC7DzKwAZ6XMSnYmDRhizkY9hVaN8b7Xp6FMdYIww7Hh9/8Ojs66vD78x/uVRnLSsrsgw5Pu7y/E+WOq6jQEVId+PdHfrlutgv7Mr3dE9f0vUPVpX+zX4/Z243yikQfMTIUDCw8YnKGEDgZJ/2nbjz5JU/6S1jZZr4iUXOyze91CwdlpuQKau3waQVROl9clSMW2ymrBuPc4vP9JZBSqPTtDsTOnn2DgpW+zJzTHmQTsXoi0rLLUaGtSy4XvykvH55jslnh4eNCBfHODKE9qkOhLnPKWYk3fEECIbSBQqjLEfFeLRwSplCpvBGm3ju+PNjYNP6c1Y954uMGFmFn8JXGRadxhAw1u4OqU3RJ+SmUAyRjA6xKIobRDEpKIjDAbGjKWb5ZJphLbMfV4Gw8WeDY/wFtPNDwm+6wpGpg76sefHtkjeVryocU04OCB0YMk/lyLBpRFVLeXvpLopnLuInwlCtr9XVLjZyzeamCfR034nyqZH96YOWI8WHrQl+sX4xARROFoMTwZjjqkL0KmtRSXGJlcKscTRzFczQdSJNMiNoKCNicbtqQiF7VWJ8ptJZIdHkrBXplQXBmqjDGQcvty67JPfvwVgaih763vQ+ErD3BLepcnHtvNrDtfsbW5s9ajlPb4nvysBJdeNqplk3r+Mu7bgRdi2YwW9X4Bu44mIyIT09IT5QrfF200ZpQ7MV1JFGjb5MVK7LLW50glzc/mr+SGYiYQayGJbpoSeF58SQRCRgNxUOUvWlsAOhfaIFYd4ziiFMYG+COVpwpvDUfFANp5EZRDOei7wl0Yog78gQRU+awSnkJn1ii1tepTrfOa83gWf5O6wHyZCNAEGyKR0NGHovsS8sVmZU6vKw4oDCBm3QBm3QBk8KIgkPG/MmuXhAd3UdwJTnW7KCd8wFNOTBzFI8jK1WCdK9JzPXgXXEnRyknTx91JnvHPStWBAhiam0E4IevT3otJOcLr0od5QFBL0tg3YgWjktDxj0+aA8WPTFBUK2wBvF2+OcmYI8TPmjTswHAO/n2YHpXFWbcs2I0WJpOc06/0/Bpl3lwwG83aTMEyQdFYm3BMwDL48F2HaC2ACwDIBCoVi/UImyc9Rwj9pJoYdVh0Iv+f4LI7on9PQozbFy4Kz2cvPwc+zpxWvUMkhTOIqaGWtVuTNRLrvtdcIkA5AISgYtmOgRUaUbDPYMLpJicdmyvO6QdWOCsSZ2zsKQC4ecrTItOlPcq2NYUysEn5u0HjrFT4at2RKMgJIlLT07FA4DYJAZXB33Udu+jC6n+lgcTadoypVKT2jdUgV6KBdsczkEiksm+XIdJBtZ9Kyw8e+oqEtXy0xjG/7xOo7Yd0wJ8cBxcWp6SnqclUUHbp0hySiyYk6vVkaPWoVaaBbEUuwc6fS+spZBAPRmdHVlNLsqCghsnQm1nNYkefABRA5ShBYnwtoMSYTQQ+HSSBdQ184sDrpc6pTncCSkM+irM8bIvQNP3atqtGnO6FKThKu0PHIUaYMSSYwjOWJnItUt86VmmYo1ZCmADFf90dWBjOoGwcjADgbZcx1Uc0gsCEvvM29PctY/XZbeXM7MSp0EKQpiSsZC+g/VnWBW6iZpNFviHP3+O7RRVTcy5jiATAfKFYw4aQQ=) format("woff2");unicode-range:U+2B128,U+2B627,U+2B62A,U+2CAA9,U+2CCFF;font-display:swap;}
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAARgAA0AAAAABuQAAAQTAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYVBHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhv6BQCeB8Zt8qYS7jpCkp6WovekafB86dL3dwUGAAWYqTyndJWSoEuuN6wu8kTz7td2B3s08sWFgmnUZNbOZ/pNEE8aWoCYcd/lGOkEfEdjLt2GtUDqlGJpovriE/OExs78X07v02W9LB0Tc7u5sEFFXXNYZ0eY8Bq2J+ikNKCsQXcDkHzVX7AUIhI/cJYZnXCzZ7u09wv9oiNJJX6x+CVKzaX9PKts8H/XWJldcliHSaXF8K73U23TI9UklXox3Liu6ZeOLeKktOk7/ns36oOmqhFhOyvX7JQcHbC0cOxBDflng7EJyCqtsWjY9o8gqfcUyQvN5wOASQcAKIWgpCrFfDSvsl/Pp1iChpE4jdFoet461DRyRyyDfr67f6tvlI/TaUIC8/L526z0Gt6V3Mod37MDOeFzbQpBlnPDeKaLu+UAS+DEJPWJV2ohZqJP4ahz4tiQ91iHtZimDFXK0tGOYZO76cxL1h2LYj5epWEw9MZcJPI3CTa4QU5d59hhnZYpmRAJHgNmFqWR5ctxuIg/Cg79m8H9bHvDtUI76ia9dJCP6j4Mlk81Y1JvuHen7cMaZUVEY5yNy2H7/rfpLDrz7rg36veGnVFrbGZVAsHqG//HzWinfJeMBeMwaOc+cs5cxE24/hJppOqiLmq8jOCwc/Ls7RVVsN7Zvxd27Yi2kbatm6apqvr9DSqcid9jcPGw9fLWTtSJu0k36+W9sl8N6mHbb176sMY2H7I/z+dIlqYJ7poiSZIgUVRFLCUyLAmwxa/gCOxfb2t1NvE18Vdj4FTTPnvGfMfd8lTx98qg7Q2/2xjrD6z93X1093O6PYNB49kve+QGD0z37C4lZd8dU2gaZ/fMQZ8gjyhnAsg8gExtwqdsrf/mlybVPxUbkfFva5ZfkY0ACdTXkOrb//gazC+cZTjosQDCkGC41n+kKTaow2oigCHpkExnta4GsAiMCi/G7e4UgPAGemWYhV7HHyAAUqViwKMQ0CsHAKxYFk0C5pMwKALEBDXxXIzldxEgzn3+93fL3ozUrlVxWkcBPkX8z3iyNv++D3VjQKMAEJgiJtrCoCdmtQEvw4q1wUj9hsYx3wxixQOjAfIOoa7RDkUK6/W6Tm9Bh81WLw4HLwxKoXc8WmuppQ6asVO30pFnAKXgMHc4iVvk6UVRkNE4iolFthKLYEEKPacWjaF4bFmEYhOB7Y/1iQ00YnqqVELhYHA7DDXC2frRkI6aa6mNlrpYyIpNWCyFtIJs83TjltrrYpkRCbeMEVg+ZrY1BO387bXDv+ykDU9fh24dOnbm3IlDp66nWMtI5mfi0OLsaiEvWDpwxq7oZ6KWLNwEjkWwxd5f1ZQZAAjfaS1IlzSk8n+S/KiO0t9WXwGybYT1So4AAA==) format("woff2");unicode-range:U+25895;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">淮南子·主术训</h1>
+  <p class="book-meta">西汉　刘安与门客<span class="book-subtitle">《淮南子》卷九｜全篇</span></p>
+  <p class="book-intro">本篇讨论如何从君主的德行与政体设置，建立官僚分工、任人责成和是非裁断的秩序。开篇从“无为”释君道，篇中强调听言考实、法籍约束君主，篇末把问题收回到个体如何用仁智自处。可留意“无为”与“任下”如何同时成立。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>无为的君主与神农之治</span></a></li><li><a href="#section-002"><span>以立本代替繁刑</span></a></li><li><a href="#section-003"><span>精诚感化与任法无私</span></a></li><li><a href="#section-004"><span>依制度和众智，按人所长分职</span></a></li><li><a href="#section-005"><span>虚心纳言与君臣分工</span></a></li><li><a href="#section-006"><span>凭事物所能用人，谨慎任命</span></a></li><li><a href="#section-007"><span>考实任功与君臣相报</span></a></li><li><a href="#section-008"><span>自俭安民，择才配职</span></a></li><li><a href="#section-009"><span>听言看实效，立法先自律</span></a></li><li><a href="#section-010"><span>驾车之喻与君主的权势</span></a></li><li><a href="#section-011"><span>量民力取赋，顺物候养民</span></a></li><li><a href="#section-012"><span>小心大志，从仁智作决断</span></a></li><li><a href="#section-013"><span>面向长远，并从自己做起</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">无为的君主与神农之治</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人主之术，处无为之事，而行不言之教。清静而不动，一度而不摇，因循而任下，责成而不劳。是故心知规而师傅谕导，口能言而行人称辞，足能行而相者先导，耳能听而执正进谏。是故虑无失策，谋无过事，言为文章，行为仪表于天下。进退应时，动静循理，不为丑美好憎，不为赏罚喜怒，名各自名，类各自类，事犹自然，莫出于己。故古之王者，冕而前旒所以蔽明也，黈纩塞耳所以掩聪，天子外屏所以自障。故所理者远，则所在者迩；所治者大，则所守者小。</p><p>夫目妄视则淫，耳妄听则惑，口妄言则乱。夫三关者，不可不慎守也。若欲规之，乃是离之；若欲饰之，乃是贼之。天气为魂，地气为魄，反之玄房，各处其宅，守而勿失，上通太一。太一之精，通于天道，天道玄默，无容无则，大不可极，深不可测，尚与人化，知不能得。昔者神农之治天下也，神不驰于胸中，智不出于四域，怀其仁诚之心。甘雨时降，五谷蕃植，春生夏长，秋收冬藏。月省时考，岁终献功，以时尝谷，祀于明堂。明堂之制，有盖而无四方，风雨不能袭，寒暑不能伤，迁延而入之，养民以公。其民朴重端悫，不纷争而财足，不劳形而功成。因天地之资而与之和同，是故威厉而不杀，刑错而不用，法省而不烦。故其化如神。其地南至交阯，北至幽都，东至旸谷，西至三危，莫不听从。当此之时，法宽刑缓，囹圄空虚，而天下一俗，莫怀奸心。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">责成：</span>交付职事，要求属下取得实际成果。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">行人：</span>古代掌外交接待、往来传命的官员。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">黈纩：</span>黈读 tǒu，黄色。纩指丝绵。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">太一：</span>本篇指万物所由生、与天道相通的统一本原。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">明堂：</span>古代施政、祭祀等活动举行之处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君主管理国家的方法，是处于无为的位置，以自身实行无需言说的教化。他清静而不轻动，持守同一尺度不摇，循着事物本来的状况而任用属下，只求他们办成事，自身不劳。所以心能知规，由师傅说明引导；口能言，由掌外交的行人代为陈辞；脚能走，由赞礼官引路；耳能听，由负有纠正职责的官员进谏。因此思虑不失计策，谋划不误事情，言论成为有条理的文章，行动成为天下人的准绳。进退应时，动静循理，不因美丑而生爱憎，不因行赏罚而流露喜怒。各事物各得其名，各按自身类别分辨，事情仿佛自然而成，不从君主的私意而出。古代君主冠冕前垂的珠串用来遮视线，黄色丝绵塞耳用来抑听闻，天子门外的屏障也用来自遮。所以治理的范围要广远，便从身边做起；要办的事越大，自己执守的事项越少。</p><p>眼任意看便放纵，耳任意听便迷惑，口任意说便添乱。这三关必须谨守。若企图刻意求取，反会离开本真；若企图粉饰，反会损害本真。天之气是魂，地之气是魄，让它们回到幽深的内室各居其所，守住不失，向上与太一相通。太一的精粹通于天道。天道幽深静默，没有可视的形貌和可执的尺度，其大无尽、其深难测，仍与人一同化育，智巧无法把握。昔日神农治理天下，精神不在心中奔驰，智虑不奔出自身的范围，只怀仁诚之心。甘霖按时下，五谷繁生，春生夏长，秋收冬藏。每月省察，按季考核，年终献上农作成果，按季尝新谷，祭于明堂。明堂有顶盖而四方无壁，风雨不能侵袭，寒暑不能伤害。神农从容入内，秉公养民。百姓质朴庄重、端正诚恳，不纷争而财富够用，不使身体疲惫而事情办成。和天地同调，利用它所给的条件；所以威严却不杀人，刑罚搁置不用，法令简约不扰。其教化有如神明。南至交阯、北至幽都、东至旸谷、西至三危，无不听从。那时法宽刑缓，监狱空荡，天下风俗一致，无人存奸心。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">以立本代替繁刑</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>末世之政则不然。上好取而无量，下贪狼而无让，民贫苦而仇争，事力劳而无功，智诈萌兴，盗贼滋彰，上下相怨，号令不行。执政有司，不务反道矫拂其本，而事修其末，削薄其德，曾累其刑，而欲以为治，无以异于执弹而来鸟，捭棁而狎犬也，乱乃逾甚。夫水浊则鱼噞，政苛则民乱。故夫养虎豹犀象者，为之圈槛，供其嗜欲，适其饥饱，违其怒恚。然而不能终其天年者，形有所劫也。是以上多故则下多诈，上多事则下多态，上烦扰则下不定，上多求则下交争。不直之于本，而事之于末，璧犹扬堁而弭尘，抱薪以救火也。故圣人事省而易治，求寡而易澹，不施而仁，不言而信，不求而得，不为而成。块然保真，抱德推诚，天下从之，如响之应声，景之像形，其所修者本也。刑罚不足以移风，杀戮不足以禁奸，唯神化为贵。至精为神。</p><p>夫疾呼不过闻百步，志之所在，逾于千里。冬日之阳，夏日之阴，万物归之，而莫使之然。故至精之像，弗招而自来，不麾而自住，窈窈冥冥，不知为之者谁，而功自成。智者弗能诵，辩者弗能形。昔孙叔敖恬卧，而郢人无所害其锋；市南宜辽弄丸，而两家之难无所关其辞。鞅鞈铁铠，瞋目扼腕，其于以御兵刃，县矣；券契束帛，刑罚斧钺，其于以解难，薄矣；待目而照见，待言而使令，其于为治，难矣。蘧伯玉为相，子贡往观之，曰：“何以治国？”曰：“以弗治治之。”简子欲伐卫，使史黯往觌焉，还报曰：“蘧伯玉为相，未可以加兵。”固塞险阻，何足以致之！故皋陶喑而为大理，天下无虐刑，有贵于言者也；师旷瞽而为太宰，晋无乱政，有贵于见者也。故不言之令，不视之见，此伏牺、神农之所以为师也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">捭棁：</span>棁读 zhuō，杖类。此处指用杖比划。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">噞：</span>读 yǎn，鱼浮到水面张口呼吸。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">弭：</span>止息，消除。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">蘧伯玉：</span>卫国大夫蘧瑗，字伯玉。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">大理：</span>主管刑狱的官。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>衰乱之世的政事不同。君主喜欢索取而没有限量，属下贪得无厌而不肯相让。百姓贫苦而争斗成仇，办事尽力疲劳却没有成效，机诈兴起，盗贼愈发显露，上下互怨，号令不能施行。在位官员不求回归正道、纠正根本，却只治理末节，德政日薄，刑罚叠加，以为能达成治理，正如握着弹弓想招来鸟，拿棍子比划却想亲近狗，只会愈乱。水混浊，鱼就浮出张口；政苛刻，民就作乱。养虎豹犀象的人，建好圈栏，满足口腹，调好饥饱，避开暴怒，动物仍活不到本可享有的寿命，因为形体受拘制。在上者主意多，在下者就多伪诈；在上者事越多，在下者变通作态越多；在上者烦扰，在下者不安；在上者索求多，在下者互争。不从根本纠正，只在末端用力，如扬尘止尘、抱柴救火。圣人省事而容易治理，寡求而容易淡然，不刻意施惠却见仁德，不自宣言却诚信，不索求却自然获得，不强为却能成事。他默守本真，怀德推诚，天下人响应，如回声应声、身影随形，因为他修的是根本。刑罚不足以改变风俗，杀戮不足以禁绝奸邪，最可贵的是无形的教化。精诚到了极处，便有神妙的作用。</p><p>大声喊，传声不过百步，志意所能感到的却逾千里。冬日的阳光、夏日的阴凉，万物自然趋向，无人指使。至精的征象也如此，不招而来，不指挥而自在，幽微难测，不知谁安排，功业已经成了，聪明人不能说明，辩士不能描述。孙叔敖安卧，郢人不受侵害；市南宜辽玩弄弹丸，两家的冲突无需他开口化解。身披甲铠、瞪眼握腕，用来御兵仍离真正有效很远；契据礼帛和刑罚斧钺，用于解难仍乏力；事事等眼见才能明，等出口才能使令，治理就难。蘧伯玉任相，子贡去问怎样治国。他答“以不治来治理”。赵简子欲讨卫，派史黯去看，回来报告蘧伯玉任相，不可发兵。城塞险阻又怎比得上这种力量？皋陶不能言，却掌刑狱而天下无酷刑，可贵处在言语之外；师旷目盲却能执政，晋无乱政，可贵处在目见之外。无需言说的号令，不靠眼视的洞见，就是伏羲、神农能够成为师表的原因。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">精诚感化与任法无私</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故民之化也，不从其所言而从所行。故齐庄公好勇，不使斗争，而国家多难，其渐至于崔杼之乱。顷襄好色，不使风议，而民多昏乱，其积至昭奇之难。故至精之所动，若春气之生，秋气之杀也，虽驰传鹜置，不若此其亟。故君人者，共犹射者乎！于此豪末，于彼寻常矣。故慎所以感之也。夫荣启期一弹，而孔子三日乐，感于和；邹忌一徽，而威王终夕悲，感于忧。动诸琴瑟，形诸音声，而能使人为之哀乐，县法设赏而不能移风易俗者，其诚心弗施也。甯戚商歌车下，桓公喟然而寤。至精入人深矣。故曰：乐听其音，则知其俗；见其俗，则知其化。孔子学鼓琴于师襄，而谕文王之志，见微以知明矣。延陵季子听鲁乐，而知殷、夏之风，论近以识远也。作之上古，施及千岁，而文不灭；况于并世化民乎！汤之时，七年旱，以身祷于桑林之际，而四海之云凑，千里之雨至。抱质效诚，感动天地，神谕方外。令行禁止，岂足为哉！古圣王至精形于内，而好憎忘于外，出言以副情，发号以明旨，陈之以礼乐，风之以歌谣，业贯万世而不壅，横扃四方而不穷，禽兽昆虫与之陶化，又况于执法施令乎！</p><p>故太上神化，其次使不得为非，其次赏贤而罚暴。衡之于左右，无私轻重，故可以为平；绳之于内外，无私曲直，故可以为正。人主之于用法，无私好憎，故可以为命。夫权轻重不差蚊首，扶拨枉桡不失针锋，直施矫邪不私辟险。奸不能枉，谗不能乱，德无所立，怨无所藏，是任术而释人心者也。故为治者不与焉。</p><p>夫舟浮于水，车转于陆，此势之自然也。木击折轊，水戾破舟，不怨木石而罪巧拙者，知故不载焉。是故道有智则惑，德有心则险，心有目则眩。兵莫憯于志，而莫邪为下；寇莫大于阴阳，而枹鼓为小。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">寻常：</span>古长度单位，一寻八尺，倍寻为常。这里说靶上相差很多。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">县法：</span>县通“悬”，公布法令。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">甯戚商歌：</span>齐桓公所遇之人。商歌，是商声之歌。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">权：</span>称量轻重，也指秤锤。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">轊：</span>读 wèi，车轴末端。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>百姓受教化，效法的是君主所行，不只是听他说话。齐庄公好勇，虽未教人争斗，国家仍多难，日渐引出崔杼之乱。楚顷襄王好色，未叫人奔走议论，民间仍婚姻昏乱，终于有昭奇之难。至精的感动，如春气催生、秋气肃杀，即使驿马急奔也赶不上。君主像射者，弓弦跟前差毫末，到箭靶便差一寻一常，所以应谨慎对待用什么去感人。荣启期一次弹奏，使孔子欢乐三天，因感其和；邹忌一拨琴弦，使齐威王整夜悲伤，因感其忧。心情发动于琴瑟、表现为声音，已能使人哀乐；公布法律、设立赏格却不能移风易俗，是缺少诚心。宁戚在车下唱商声，齐桓公喟然醒悟，至精入人很深。听音乐的声调，能知其风俗；见风俗，能知受什么教化。孔子随师襄学琴，领悟文王心志，是从微小处知明白的大义；延陵季子听鲁乐而知夏商风气，是从眼前所听推知久远。上古之作流传千年，文采不灭，何况对同世百姓的教化！商汤时七年大旱，自己在桑林祈祷，四海之云都聚拢，千里降雨。怀朴质、致诚心，天地皆被感动，神明远至四方，哪里是行令设禁所及。古圣王的精诚在内心形成，忘了自己外在的爱憎，说话与真情相应，发号使意旨明白，用礼乐陈示、靠歌谣感化。教化贯穿万代不受阻，充塞四方不穷尽，禽兽昆虫也受陶冶，何况法令所及之人。</p><p>最上以神妙教化，其次让人不能为非，再次是赏贤者罚暴者。秤对左右无私定轻重，能作公平标准；墨线对里外无私定曲直，能作正直标准。人主依法也无私爱憎，才可使之成为号令。衡量轻重，不差一蚊头；理顺歪曲，不差一针尖；径用法度纠正邪曲，不为隐僻险恶破例。奸人不能使法枉曲，谗人不能使法混乱，无人可以把依法所得算为谁的私恩，也无人有理由藏私怨。这样凭制度而放下君主的私心，主持治理的人不亲自干涉。</p><p>船浮水上、车行陆地，是形势自然如此。树木击折车轴的销钉，逆水冲坏船，不怨木石，只归咎技巧不佳，因为技巧没有考虑所凭的情况。在道之中强加智巧便迷惑，在德之中强加心计便险诈，在心中只信眼见便眩乱。伤害最大之兵器发于人的志念，莫邪这样的利剑还在其次；更大的祸患起于阴阳失调，战鼓之乱反倒小。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">依制度和众智，按人所长分职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今夫权衡规矩，一定而不易，不为秦、楚变节，不为胡、越改容，常一而不邪，方行而不流，一日刑之，万世传之，而以无为为之，故国有亡主，而世无废道；人有困穷，而理无不通。由此观之，无为者，道之宗。故得道之宗，应物无穷，任人之才，难以至治。汤、武，圣主也，而不能与越人乘干舟而浮于江湖；伊尹，贤相也，而不能与胡人骑𫘪马而服驹𬳿；孔、墨博通，而不能与山居者入榛薄险阻也。由此观之，则人知之于物也浅矣，而欲以遍照海内，存万方，不因道之数，而专己之能，则其穷不达矣。故智不足以治天下也。桀之力，制觡伸钩，索铁歙金，椎移大牺，水杀鼋鼍，陆捕熊罴；然汤革车三百乘，困之鸣条，擒之焦门。由此观之，勇力不足以持天下矣。智不足以为治，勇不足以为强，则人材不足任，明也。而君人者不下庙堂之上，而知四海之外者，因物以识物，因人以知人也。故积力之所举，则无不胜也；众智之所为，则无不成也。陷井之无鼋鼍，隘也；园中之无修木，小也。夫举重鼎者，力少而不能胜也，及至其移徙之，不待其多力者。故千人之群无绝梁，万人之聚无废功。</p><p>夫华骝、绿耳，一日而至千里，然其使之搏兔，不如豺狼，伎能殊也。鸱夜撮蚤蚊，察分秋豪，昼日颠越，不能见丘山，形性诡也。夫螣蛇游雾而动，应龙乘云而举，猿得木而捷，鱼得水而鹜。故古之为车也，漆者不画，凿者不斫，工无二伎，士不兼官，各守其职，不得相奸，人得其宜，物得其安。是以器械不苦，而职事不嫚。夫责少者易偿，职寡者易守，任轻者易权。上操约省之分，下效易为之功，是以君臣弥久而不相厌。君人之道，其犹零星之尸也，俨然玄默，而吉祥受福。是故得道者不为丑饰，不为伪善，一人被之而不袤，万人蒙之而不褊。是故重为惠，若重为暴，则治道通矣。为惠者，尚布施也。无功而厚赏，无劳而高爵，则守职者懈于官，而游居者亟于进矣。为暴者，妄诛也。无罪者而死亡，行直而被刑，则修身者不劝善，而为邪者轻犯上矣。故为惠者生奸，而为暴者生乱。奸乱之俗，亡国之风。是故明主之治，国有诛者而主无怒焉，朝有赏者而君无与焉。诛者不怨君，罪之所当也；赏者不德上，功之所致也。民知诛赏之来，皆在于身也。故务功修业，不受赣于君。是故朝廷芜而无迹，田野辟而无草。故太上，下知有之。桥直植立而不动，俯仰取制焉；人主静漠而不躁，百官得修焉。譬而军之持麾者，妄指则乱矣。慧不足以大宁，智不足以安危，与其誉尧而毁桀也，不如掩聪明而反修其道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">干舟：</span>干可读如刊，削木而成的独木舟。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">华骝、绿耳：</span>古代骏马名。华骝也常写作 “骅骝”。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">零星之尸：</span>祭零星神时端坐受祭的代表者。零星与“灵星”相通。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">赣：</span>此处释为赐给、施予。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">持麾：</span>持指挥军队的旗帜以发号令。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秤衡规矩一旦定好便不改变，不因在秦在楚而变法度，不因在胡在越而换形貌，始终如一不偏邪，通行四方而不流失；一日作为法式，万世都可传，用无为来施行。所以有亡国昏君，而世上大道未废；人有困穷，理无所不通。由此看，无为是道的根本。得此根本，应事无穷；只依一人才能，难到大治。汤、武是圣主，却不能和越人一样坐独木舟泛江湖；伊尹是贤相，却不能和胡人一般骑上烈马、驯服马驹；孔子、墨子博学通达，却不能与山民一样深入密林险阻。由此看，个人对事物所知很浅。想以此察遍海内、保全四境，不循道理而一味依仗自身才干，终将穷困不通。所以独自的智不足治理天下。夏桀能制服犄角、扳直铁钩，牵索铁器、收折金属，推移大牲，水里杀鼋鼍，陆上捕熊罴；商汤用三百乘战车，把他困在鸣条、擒于焦门。仅凭勇力不足维持天下。智不足成治，勇不足持强，显然不能只依个人才能。君主不下朝堂却知四海之外，因借具体事物去了解事物，通过人去认识人。聚力抬举，无所不胜；集合众智，无所不成。浅窄陷阱没有大水族，小小园圃没有高树，因地方窄小。力量少的人举不起重鼎，但许多人一同搬动，不必找一个人力气特别大。聚众上千没有不能渡过的桥，聚万人之力没有白费其功。</p><p>华骝、绿耳一日行千里，叫它们扑兔却不如豺狼，是各有技能。鸱在黑夜抓蚤蚊、看得见秋毫，白日反跌跌撞撞、连丘山也看不见，是禀性特殊。螣蛇借雾而游，应龙乘云飞升，猿得树而敏捷，鱼得水而快游。古人造车，漆工不画图，凿工不砍削。工匠不兼两技，官员不兼两职，各守分工而不相侵。人得合适工作，物得安置，器械不坏，职事不荒。责任少容易完成，职务少容易守好，负担轻容易把握。在上者掌简约的分际，在下者办力所能及的事，君臣久而不相厌。君主的做法像祭零星时代表神祇受祭的尸，庄重沉默，却接受吉祥福佑。得道者不以华饰遮丑，也不做伪善。一人受其道不觉得过宽，万人同受也不觉得狭窄。如果对施惠和施暴同样慎重，治道就通。施惠走偏，是轻率给予：无功厚赏、无劳给高官，尽职的人怠惰，游手者奔走钻营。施暴是妄杀：无罪的人被处死、正直的人挨刑，修身者不受鼓励，作邪者轻易犯上。乱施惠会养奸，暴行会生乱，奸乱是亡国风俗。明君治理，有人被诛而君主无怒，有人受赏而不出自君主私意；受诛者不怨君，因为罪有应得；受赏者不感皇帝私恩，因为这是本人功劳。百姓知道诛赏由自己的行为而来，力求立功务业，不受君主私下给予。于是朝廷少有政事干扰的痕迹，田野开辟没有杂草。最高的统治者，百姓只知道有他。竖立的表杆自己不动，可取作高低准则；君主安静不躁，百官得以办好分内事。譬如军中执旗发令的人，随意指挥便生乱。小聪明不能保长久安宁，机智不能消危。称赞尧、诋毁桀，不如收敛聪明而返求大道。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">虚心纳言与君臣分工</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>清静无为，则天与之时；廉俭守节，则地生之财；处愚称德，则圣人为之谋。是故下者万物归之，虚者天下遗之。夫人主之听治也，清明而不暗，虚心而弱志。是故群臣辐凑并进，无愚智贤不肖，莫不尽其能。于是乃始陈其礼，建以为基。是乘众势以为车，御众智以为马。虽幽野险途，则无由惑矣。</p><p>人主深居隐处以避燥湿，闺门重袭以避奸贼，内不知闾里之情，外不知山泽之形，帷幕之外，目不能见十里之前，耳不能闻百步之外；天下之物，无不通者，其灌输之者大，而斟酌之者众也。是故不出户而知天下，不窥牖而知天道，乘众人之智，则天下之不足有也。专用其心，则独身不能保也。是故人主覆之以德，不行其智，而因万人之所利。夫举踵天下而得所利，故百姓载之上，弗重也，错之前，弗害也，举之而弗高也，推之而弗厌。</p><p>主道员者，运转而无端，化育如神，虚无因循，常后而不先也；臣道员者，运转而无方，论是而处当，为事先倡，守职分明，以立成功也。是故君臣异道则治，同道则乱。各得其宜，处其当，则上下有以相使也。夫人主之听治也，虚心而弱志，清明而不暗。是故群臣辐凑并进，无愚智贤不肖，莫不尽其能者，则君得所以制臣，臣得所以事君，治国之道明矣。文王智而好问，故圣；武王勇而好问，故胜。夫乘众人之智，则无不任也；用众人之力，则无不胜也。千钧之重，乌获不能举也；众人相一，则百人有馀力矣。是故任一人之力者，则乌获不足恃；乘众人之制者，则天下不足有也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">弱志：</span>收敛自己的意愿，以容受别人的意见。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">辐凑：</span>车辐都聚向车毂，比喻群臣汇聚进言。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">牖：</span>读 yǒu，窗。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">乌获：</span>古代著名大力士。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>清静无为，天就给以合宜的时序；廉洁节俭守节，地就生所用之财；自己处于若愚的位置而称许别人的德行，圣贤便出谋。所以居下位，万物来归；能虚心，天下人就有馈赠。君主听理政事，头脑清明不昏暗，虚心使个人意愿不强。群臣于是像辐条向车毂汇聚，一同进献，愚智贤不贤皆尽其所能。这才陈布礼制以立基础。用众人之势为车，以众人之智为马，即使路过荒野险途，也不会迷失。</p><p>君主住在深宫，躲避燥湿，里面门重重，防奸贼，内不了解里巷百姓之情，外不了解山泽形势。隔了帷帐，眼见不了十里之外，耳听不了百步之外，天下事却无不通晓，因为为他输送信息的规模大，替他酌量的人多。所以不出门能知天下，不窥窗能晓天道。利用众人智慧，足以拥有天下；只用自己的心，连自己都不能保全。君主用德覆盖百姓，不擅用自身智巧，而顺着千万人的共同利益。让天下人人都得到利益，人民承载他在上不觉沉重，置他在前不受妨害，推举他不觉高不可近，拥戴他也不厌。</p><p>君主的道圆为流转无端，化育如神，内心虚静，循着情势，经常居后而不先动。臣下的道在运转不拘，讨论什么是正确的并妥善处置，办事带头倡行，清楚坚守职分，用以成就工作。君臣行不同的道就治，同做一事便乱。各得所宜、各处其当，上下才有办法相互为用。君主虚心、收敛个人意志，清明不昏，群臣就如辐条向车毂汇合，都能尽才。君主得到御臣的方法，臣子明白事君之道，治国之理就清楚了。周文王智慧而好问，所以圣明；武王勇敢而好问，所以得胜。利用众智，无事不能负担；用众力，无事不能胜任。千钧之重，乌获不能举；众人一心，百人一起举仍有余力。靠一人之力，连乌获也靠不住；借众人共同的力量，便足以拥有天下。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">凭事物所能用人，谨慎任命</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>禹决江疏河，以为天下兴利，而不能使水西流；稷辟土垦草，以为百姓力农，然不能使禾冬生。岂其人事不至哉？其势不可也。夫推而不可为之势，而不修道理之数，虽神圣人不能以成其功，而况当世之主乎！夫载重而马羸，虽造父不能以致远；车轻马良，虽中工可使追速。是故圣人举事也，岂能拂道理之数，诡自然之性，以曲为直，以屈为伸哉！未尝不因其资而用之也。是以积力之所举，无不胜也，而众智之所为，无不成也。聋者可令嚼筋，而不可使有闻也；喑者可使守圉，而不可使言也。形有所不周，而能有所不容也。是故有一形者处一位，有一能者服一事。力胜其任，则举之者不重也；能称其事，则为之者不难也。毋小大修短，各得其宜，则天下一齐，无以相过也。圣人兼而用之，故无弃才。人主贵正而尚忠，忠正在上位，执正营事，则谗佞奸邪无由进矣。譬犹方员之不相盖，而巨直之不相入。夫鸟兽之不可同群者，其类异也；虎鹿之不同游者，力不敌也。是故圣人得志而在上位，谗佞奸邪而欲犯主者，譬犹雀之见鹯而鼠之遇狸也，亦必无馀命也。</p><p>是故人主之一举也，不可不慎也。所任者得其人，则国家治，上下和，群臣亲，百姓附。所任非其人，则国家危，上下乖，群臣怨，百姓乱。故一举而不当，终身伤。得失之道，权要在主。是绳正于上，木直于下，非有事焉，所缘以修者然也。故人主诚正，则直士任事，而奸人伏匿矣；人主不正，则邪人得志，忠者隐蔽矣。夫人主之所以莫抓玉石而抓瓜瓠者，何也？无得于玉石，弗犯也。使人主执正持平，如从绳准高下，则群臣以邪来者，犹以卵投石，以火投水。故灵王好细要，而民有杀食自饥也；越王好勇，而民皆处危争死。由此观之，权势之柄，其以移风易俗矣。尧为匹夫，不能仁化一里，桀在上位，令行禁止。由此观之，贤不足以为治，而势可以易俗明矣。《书》曰：“一人有庆，万民赖之。”此之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">造父：</span>周代以善驾车著称的人。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">守圉：</span>看守马厩或养马之处。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">鹯：</span>读 zhān，鹞一类猛禽。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">细要：</span>要通“腰”。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">一人有庆：</span>语见《尚书·吕刑》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>禹决通长江、疏浚黄河，为天下兴利，不能让水向西流；后稷开土垦草，帮助百姓务农，不能叫禾苗在冬天长。这不是人为没有尽力，是势不允许。硬推无法实行的形势，又不遵照道的规律，就是神圣之人也不能成其功，何况当世君主？车负载重、马瘦弱，即使造父也走不远；车轻马好，即使中等的车夫也能赶得快。圣人办事何能违背道理、逆自然之性，使曲为直、使屈为伸？总是依着事物本有的条件而使用它。聚众力，没有举不起的；用众智，没有办不成的。聋人可给他揉筋一事，不能叫他听；不能说话的人可令他看守马厩，不能叫他说话。形体可能不完备，有些功能便不能指望。所以各照身体所宜安排一个位置，具备哪种能力就安排哪种事。力量足够胜任，做来不重；能力适合任务，办来不难。不论大小长短都能有合适的位置，天下一齐，没有人非得勉强越出。圣人都用到，所以没有被抛弃的才能。君主贵正尚忠，忠正之人在上、执正办事，谗佞奸邪者便没有进身之路。如方圆不能互盖、曲直不能相入。异类鸟兽不能同群，虎鹿力量不敌，不能同游。圣人得志居上，奸人想来冒犯，如雀逢鹞、鼠遇猫，定不能保命。</p><p>所以君主每次任用人必须慎重。用人得当，国家治，上下和，群臣亲，百姓归附；用错人，国家危，上下离，群臣怨，百姓乱。一举不当，终身受害。得失的关键在君。墨绳正于上，下面木材便直，没有额外用力，因为所据以修整的准绳本来正。君主真正正直，正直的人当政，奸人潜藏；君主不正，邪人得志，忠人隐蔽。君主为什么不去抓挖玉石而去挖瓜瓠？从玉石挖不出东西，便不会动手。君主执正持平，如据绳准辨高下，臣子以邪说来取悦，就如以卵投石、投火进水。楚灵王喜细腰，民间便有人减食自饿；越王喜欢勇武，百姓都愿身处危险、争相赴死。由此见权势之柄足以移风易俗。尧若是平民，仁德不能教化一里；夏桀居上，仍能行令禁人。从此可见，只有贤德不足以成治，权势却可以改变风俗。《书》说“一人有庆，万民赖之”，就是这个道理。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">考实任功与君臣相报</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下多眩于名声，而寡察其实。是故处人以誉尊，而游者以辩显，察其所尊显，无它故焉，人主不明分数利害之地，而贤众口之辩也。治国则不然，言事者必究于法，而为行者必治于官。上操其名以责其实，臣守其业以效其功，言不得过其实，行不得逾其法。群臣辐凑，莫敢专君。事不在法律中，而可以便国佐治，必参五行之，阴考以观其归，并用周听，以察其化。不偏一曲，不党一事。是以中立而遍，运照海内，群臣公正，莫敢为邪，百官述职，务致其公迹也。主精明于上，官劝力于下，奸邪灭迹，庶功日进，是以勇者尽于军。乱国则不然。有众咸誉者无功而赏，守职者无罪而诛。主上暗而不明，群臣党而不忠，说谈者游于辩，修行者竞于住。主上出令，则非之以与；法令所禁，则犯之以邪。为智者务于巧诈，为勇者务于斗争。大臣专权，下吏持势，朋党周比，以弄其上。国虽若存，古之人曰亡矣。且夫不治官职，而被甲兵，不随南亩而有贤圣之声者，非所以教于国也。骐骥、𫘧駬，天下之疾马也，驱之不前，引之不止，虽愚者不加体焉。今治乱之机，辙迹可见也，而世主莫之能察，此治道之所以塞。权势者，人主之车舆；爵禄者，人臣之辔衔也。是故人主处权势之要，而持爵禄之柄，审缓急之度，而适取予之节。是以天下尽力而不倦。</p><p>夫臣主之相与也，非有父子之厚，骨肉之亲也，而竭力殊死，不辞其躯者，何也？势有使之然也。昔者豫让，中行文子之臣。智伯伐中行氏，并吞其地。豫让背其主而臣智伯。智伯与赵襄子战于晋阳之下，身死为戮，国分为三。豫让欲报赵襄子，漆身为厉，吞炭变音，擿齿易貌。夫以一人之心而事两主，或背而去，或欲身徇之，岂其趋舍厚薄之势异哉？人之恩泽使之然也。纣兼天下，朝诸侯，人迹所及，舟楫所通，莫不宾服。然而武王甲卒三千人，禽之于牧野。岂周民死节，而殷民背叛哉？其主之义德厚而号令行也。夫疾风而波兴，木茂而鸟集，相生之气也。是故臣不得其所欲于君者，君亦不能得其所求于臣也。君臣之施者，相报之势也。是故臣尽力死节以与君，君计功垂爵以与臣。是故君不能赏无功之臣，臣亦不能死无德之君。君德不下流于民，而欲用之，如鞭蹄马矣。是犹不待雨而熟稼，必不可之数也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">分数：</span>职分、权限和法度的界定。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">操其名以责其实：</span>从职位与陈述所定名义，检验所做实事是否相符。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">擿齿：</span>擿读 tī，剔去。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">牧野：</span>商周决战之地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下人常为名声眩惑，很少察看实际，于是凭名誉使人居尊位，让游说者凭善辩而显达。追究缘由，无非君主不了解职责分际与利害所在，只以众口善辩为贤。善治的国家不是这样。说事情的人要用法检验，施行的人须由该管的官员办理。君主执其名而责其实，臣下守其职来呈示功绩，言不得过其实，行不得越法。众臣如辐凑，不敢独占君主。法律未列而可使国家方便、助治理的事，先参照五行推考，检视它的走向，又广听意见考察其变化。不偏一方、不阿一事，所以居中而周遍，明察海内。群臣公正不敢为邪，百官各行职责，务求有可见的公绩。君主在上精明，官吏在下努力，奸邪销迹，各项功业日进，所以勇者能在军中尽力。乱国则不然。众人赞扬者无功也赏，守职者无罪也诛；君主昏暗，群臣结党不忠，游说人逞辩，讲修行的人争名位。君主出令，他们凭党援非议；法令所禁，他们用邪术犯禁。智者务巧诈，勇者务斗争；大臣擅权，属吏持势，结党相亲去玩弄君主。国虽表面尚存，古人会说已经亡了。职事不办而披甲拿兵，未务农而享贤圣名声，这不能教国民务实。骐骥、騄駬是最快的马，若驱它不前、牵它不停，连愚人也不会骑。治乱的机端，痕迹可见，世上的君主却不会察，这便堵塞了治道。权势是君主坐的车，爵禄是控制人臣的缰与衔。君主处权势枢要，掌爵禄之柄，察缓急尺度，调合取舍节度，可使天下尽力不倦。</p><p>君臣没有父子之深情、骨肉之亲，臣何以竭力效死、不顾身体？是形势使他如此。豫让原是中行文子的臣。智伯伐中行氏、吞并其地，豫让离开旧主而仕智伯。智伯和赵襄子在晋阳交战，身被杀，土地被三家所分。豫让要向赵襄子报仇，漆身似癞，吞炭变声，弄掉牙齿改貌。同一个人事两个君主，有时背离，有时愿舍身，难道本人取舍有忽厚忽薄吗？是两人待他的恩泽不同。商纣兼有天下、使诸侯朝拜，人迹所至、舟船所通，无不宾服。周武王只用甲卒三千便在牧野捉败他。难道周人天生死节、殷人天生背叛？是周君义德深厚，号令能行。大风兴波、树茂鸟集，事物之气互相生发。臣从君那里得不到想要的，君也不能从臣那里得到所求。君臣相互施予，势必相报。臣尽力效死为君，君计功授爵给臣。君不能奖无功之臣，臣也不能为无德之君而死。德惠不下及百姓，却想驱用他们，如拿鞭打爱踢人的马，也像不等降雨就要庄稼成熟，必然行不通。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">自俭安民，择才配职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君人之道，处静以修身，俭约以率下。静则下不扰矣，俭则民不怨矣；下扰则政乱，民怨则德薄；政乱则贤者不为谋，德薄则勇者不为死。是故人主好鸷鸟猛兽，珍怪奇物，狡躁康荒，不爱民力，驰骋田猎，出入不时，如此，则百官务乱，事勤财匮，万民悉苦，生业不修矣。人主好高台深池，雕琢刻镂，黼黻文章，𫄨绤绮绣，宝玩珠玉；则赋敛无度，而万民力竭矣。尧之有天下也，非贪万民之富而安人主之位也，以为百姓力征，强凌弱，众暴寡，于是尧乃身服节俭之行，而明相爱之仁，以和辑之。是故茅茨不翦，采椽不断，大路不画，越席不缘，大羹不和，粢食不毇。巡狩行教，勤劳天下，周流五岳。岂其奉养不足乐哉！举天下而以为社稷，非有利焉。年衰志悯，举天下而传之舜，犹却行而脱屣也。衰世则不然。一日而有天下之富，处人主之势，则竭百姓之力，以奉耳目之欲，志专在宫室台榭，陂池苑囿，猛兽熊罴，玩好珍怪。是故贫民糟糠不接于口，而虎狼熊罴厌刍豢；百姓短褐不完，而宫室衣锦绣。人主急兹无用之功，百姓黎民，憔悴于天下。是故使天下不安其性。</p><p>人主之居也，如日月之明也。天下之所同侧目而视，侧耳而听，延颈举踵而望也。是故非澹薄无以明德，非宁静无以致远，非宽大无以兼覆，非慈厚无以怀众，非平正无以制断。是故贤主之用人也，犹巧工之制木也，大者以为舟航柱梁，小者以为楫楔，修者以为榈榱，短者以为朱儒枅栌。无小大修短，各得其所宜；规矩方圆，各有所施。天下之物，莫凶于鸡毒，然而良医橐而藏之，有所用也。是故林莽之材，犹无可弃者，而况人乎？今夫朝廷之所不举，乡曲之所不誉，非其人不肖也，其所以官之者非其职也。鹿之上山，獐不能跂也，及其下，牧竖能追之；才有所修短也。是故有大略者，不可责以捷巧；有小智者，不可任以大功。人有其才，物有其形，有任一而太重，或任百而尚轻。是故审豪厘计者，必遗天下之大数；不失小物之选者，惑于大数之举。譬犹狸之不可使搏牛，虎之不可使捕鼠也。今人之才，或欲平九州，并方外，存危国，继绝世，志在直道正邪，决烦理挐，而乃责之以闺阁之礼，奥窔之间；或佞巧小具，谄进愉说，随乡曲之俗，卑下众人之耳目，而乃任之以天下之权，治乱之机。是犹以斧劗毛，以刀抵木也，皆失其宜矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">大路：</span>路通“辂”，古代贵重大车。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">毇：</span>读 huǐ，舂米使精细。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">朱儒：</span>木构较短支柱，也写“侏儒”。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">鸡毒：</span>有毒药物，旧解或以为乌头类。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">奥窔：</span>室内的隐僻之处。窔读 yào。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君主之道，在以静修身，用俭约率领属下。静，下属不受扰；俭，百姓不积怨。下属受扰便政乱，民怨则德薄；政乱则贤人不出谋，德薄则勇者不效死。君主嗜猛禽兽、爱珍奇怪物，狂躁荒乐，不珍惜民力，纵马打猎、出入不按时，百官公务必乱，事多财少，万民皆苦，无法修其生业。若又好高台深池、雕镂纹样、绣饰细布与珠玉玩具，赋敛便无节制，万民力竭。尧有天下，并非贪万民财富而安君位。他看百姓互相恃力争夺，强凌弱、众暴寡，便自己行节俭，彰明相爱之仁以调和众人。因此茅屋顶不剪齐，采木做的椽子不整饰，大车不彩画，蒲席不镶边，肉汤不调味，祭食不舂精。巡行各地推行教化，为天下辛勤，周行五岳，岂因本无丰厚供奉可享？举天下为社稷，自己无取利之意。年衰精疲，把天下传舜，如倒退一步脱去鞋子。衰世之主一得天下财富，居君主之势，便竭百姓力养耳目之欲，专意于宫殿台榭、陂池苑囿、熊罴猛兽、珍异玩好。穷人连糟糠进不了口，虎狼熊罴倒饱吃豢养的食物；百姓短衣不全，宫室装挂锦绣。当君主急做无用之事，天下百姓困苦憔悴，便不能安于其本性。</p><p>君主的地位如日月之明，天下侧目而视、侧耳而听、伸颈举足而望。若不淡泊，便不能表明德；若不宁静，不能达远；不宽大，不能覆盖万方；不慈厚，不能怀来众人；不平正，不能裁断。贤主用人像巧工用木，大材作舟梁，小材作船桨、楔子，长材作屋椽，短材作较低的支柱、斗拱。不论小大长短，均安排在合宜之处，圆规与矩尺各有用法。天下有剧毒如鸡毒，良医还放在袋里收藏，因为有所用。林中之材尚无可弃，何况人？朝廷不举、乡里不称的人，未必无才，也许是授的职位不适合。鹿上山，獐子追不上；鹿下山，牧童都能追上，它的本领本有长短。有大略的不可要求他机巧敏捷；小聪明的不可任以大功。人有不同才，物有各自形状，有的一个任务就过重，有的担百件还不重。只核毫厘计算者会漏掉天下大局，不漏小物选择者可能不懂大处举措。如不能让狸抓牛，也不能派虎捕鼠。有人要平九州、合四方、保存危国、扶续断绝世系，志在守直纠邪、处理纷难，却要求他讲内室细礼；有的会巧辩小事、奉承求进，依乡俗迎合众人的见闻，却授予天下权势、治乱关键。正如用斧修毛、用小刀砍大木，都失了其所宜。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">听言看实效，立法先自律</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人主者，以天下之目视，以天下之耳听，以天下之智虑，以天下之力争。是故号令能下究，而臣情得上闻。百官修同，群君辐凑，喜不以赏赐，怒不以罪诛。是故威立而不废，聪明光而不蔽，法令察而不苛，耳目达而不暗，善否之情，日陈于前而无所逆。是故贤者尽其智，而不肖者竭其力。德泽兼覆而不偏，群臣劝务而不怠，近者安其性，远者怀其德。所以然者，何也？得用人之道，而不任己之才者也。故假舆马者，足不劳而致千里；乘舟楫者，不能游而绝江海。夫人主之情，莫不欲总海内之智，尽众人之力，然而群臣志达效忠者，希不困其身。使言之而是，虽在褐夫刍荛，犹不可弃也；使言之而非也，虽在卿相人君，揄策于庙堂之上，未必可用。是非之所在，不可以贵贱尊卑论也。是明主之听于群臣，其计乃可用，不羞其位；其言可行，而不责其辩。暗主则不然。所爱习亲近者，虽邪枉不正，不能见也；疏远卑贱者，竭力尽忠，不能知也。有言者穷之以辞，有谏者诛之以罪。如此而欲照海内，存万方，是犹塞耳而听清浊，掩目而视青黄也，其离聪明则亦远矣！</p><p>法者，天下之度量，而人主之准绳也。县法者，法不法也；设赏者，赏当赏也。法定之后，中程者赏，缺绳者诛。尊贵者不轻其罚，而卑贱者不重其刑，犯法者虽贤必诛，中度者虽不肖必无罪，是故公道通而私道塞矣。古之置有司也，所以禁民，使不得自恣也；其立君也，所以剬有司，使无专行也；法籍礼仪者，所以禁君，使无擅断也。人莫得自恣，则道胜；道胜而理达矣，故反于无为。无为者，非谓其凝滞而不动也，以其言莫从己出也。夫寸生于𥢕，𥢕生于日，日生于形，形生于景，此度之本也。乐生于音，音生于律，律生于风，此声之宗也。法生于义，义生于众适，众适合于人心，此治之要也。故通于本者不乱于末，睹于要者不惑于详。法者，非天堕，非地生，发于人间，而反以自正。是故有诸己不非诸人，无诸己不求诸人。所立于下者，不废于上；所禁于民者，不行于身。所谓亡国，非无君也，无法也。变法者，非无法也，有法者而不用，与无法等。是故人主之立法，先自为检式仪表，故令行于天下。孔子曰：“其身正，不令而行；其身不正，虽令不从。”故禁胜于身，则令行于民矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">褐夫刍荛：</span>穿粗衣的人和割草打柴的人，借指平民。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">剬：</span>读 duān，裁制、约束。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">𥢕：</span>版本有异。《春在堂全书》据王氏校说释为“標”字之误。译文按竖立标杆测影的大意串讲。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">其身正：</span>引《论语·子路》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君主以天下的眼来视、耳来听、智来虑、力来争，所以号令能贯彻于下，臣情能上达。百官协力治理，群臣如辐凑；不因自己喜悦就赏，不因发怒就杀。于是威严可立且不废，见闻光明不受遮掩，法令明察而不苛，耳目畅通而不暗，好坏实情每天摆在眼前不受阻挠。贤者尽智，不贤者也尽力，德惠普及无偏，群臣勤务不怠，近处百姓安其本性、远方之人怀其德。这是因得了用人之道，不只用自身之才。借车马，不劳双足而行千里；乘舟楫，不会游泳也渡江海。君主无不想尽用海内智慧众力，结果能通达己志而效忠的臣，少有不使自己受困的。若话对，即使由粗衣砍草的平民说出，也不可弃；话不对，即使卿相君主在庙堂举策，也未必可用。分辨是非，不能按地位贵贱尊卑。明君听群臣，好计可用，不以其卑位为耻；言可行，不苛求辞令善辩。昏主恰相反。亲爱惯熟者虽邪曲不正，却看不见；疏远卑贱者虽尽力尽忠，却不知道。有人进言，用辞令为难；有人规谏，拿罪名诛他。这样还想察照海内、保全各地，如堵耳听声音清浊、遮眼看青黄，离聪明太远。</p><p>法律是天下尺度、君主准绳。公布法，是以法约束不法；设赏，是赏其应赏。法一立，合程式赏，犯准绳罚。尊贵者不轻罚，卑贱者不加重；犯法虽贤必罚，合度虽不贤仍无罪，公道通而私道塞。古人设执事官，约束百姓不自恣；立君主管束执事官，使其不能专行；以法籍礼仪限制君主，不许擅断。人不能自恣，大道就胜；道胜理通，于是归于无为。无为不是静止不动，是君主之言不全出自身私心。寸的尺度，由立表测日影而来，从日与物形相应而求得影长，这是尺度的根本。乐生于音，音定于律，律取自风气，这是声音的根源。法出自义，义生于众人所共同适宜之处，众人所宜合于人心，这是治理要点。通根本不为末节所乱，见要点不被细节迷惑。法不是自天地降生，是人间制定，再反过来规范人的行为。所以自己有的过失不责别人，自己没有达到的不求别人。在下设立的准则，在上不能废；禁止百姓做的事，自己不能做。亡国并非没有君主，是没有法律；法有而不用，与没有法一样。君主立法时应自己先作表率，号令才能通行天下。孔子说，自己正，不发令便行；自己不正，虽发令也无人听。所以自己先做得到所禁，政令才能行于民。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">驾车之喻与君主的权势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣主之治也，其犹造父之御。齐辑之于辔衔之际，而急缓之于唇吻之和；正度于胸臆之中，而执节于掌握之间；内得于心中，外合于马志。是故能进退履绳，而旋曲中规；取道致远，而气力有馀。诚得其术也。是故权势者，人主之车舆也；大臣者，人主之驷马也。体离车舆之安，而手失驷马之心，而能不危者，古今未有也。是故舆马不调，王良不足以取道；君臣不和，唐、虞不能以为治。执术而御之，则管、晏之智尽矣；明分以示之，则跖、蹻之奸止矣。夫据除而窥井底，虽达视犹不能见其晴，借明于鉴以照之，则寸分可得而察也。是故明主之耳目不劳，精神不竭，物至而观其象，事来而应其化，近者不乱，远者治也。是故不用适然之数，而行必然之道，故万举而无遗策矣。今夫御者，马体调于车，御心和于马，则历险致远，进退周游，莫不如志。虽有骐骥𫘧駬之良，臧获御之，则马反自恣，而人弗能制矣。故治者不贵其自是，而贵其不得为非也。故曰：勿使可欲，毋曰弗求，勿使可夺，毋曰不争。如此，则人材释而公道行矣。美者正于度，而不足者建于用，故海内可一也。夫释职事而听非誉，弃公劳而用朋党，则奇材佻长而干次，守官者雍遏而不进。如此，则民俗乱于国，而功臣争于朝。故法律度量者，人主之所以执下，释之而不用，是犹无辔衔而驰也，群君百姓反弄其上。是故有术则制人，无术则制于人。吞舟之鱼，荡而失水，则制于蝼蚁，离其居也；猿狖失木，而禽于狐狸，非其处也。君人者释所守而与臣下争，则有司以无为持位，守职者以从君取容。是以人臣藏智而弗用，反以事转任其上矣。夫富贵者之于劳也，达事者之于察也，骄恣者之于恭也，势不及君；君人者不任能而好自为之，则智日困而自负其责也。数穷于下，则不能伸理；行堕于国，则不能专制。智不足以为治，威不足以行诛，则无以与天下交也。喜怒形于心者，欲见于外，则守职者离正而阿上，有司枉法而从风，赏不当功，诛不应罪，上下离心，而君臣相怨也。是以执政阿主，而有过则无以责之。有罪而不诛，则百官烦乱，智弗能解也；毁誉萌生，而明不能照也。不正本而反自然，则人主逾劳，人臣逾逸，是犹代庖宰剥牲，而为大匠斫也。与马竞走，筋绝而弗能及，上车执辔，则马死于衡下。故伯乐相之，王良御之，明主乘之，无御相之劳而致千里者，乘于人资以为羽翼也。是故君人者，无为而有守也，有为而无好也。有为则谗生，有好则谀起。昔者齐桓公好味，而易牙烹其首子而饵之；虞君好宝，而晋献以璧马钓之；胡王好音，而秦穆公以女乐诱之。是皆以利见制于人也。故善建者不拔。夫火热而水灭之，金刚而火销之，木强而斧伐之，水流而土遏之，唯造化者，物莫能胜也。故中欲不出谓之扃，外邪不入谓之塞。中扃外闭，何事之不节！外闭中扃，何事之不成？弗用而后能用之，弗为而后能为之。精神劳则越，耳目淫则竭。故有道之主，灭想去意，清虚以待，不伐之言，不夺之事，循名责实，使有司，任而弗诏，责而弗教，以不知为道，以奈何为宝。如此，则百官之事，各有所守矣。摄权势之柄，其于化民易矣。卫君役子路，权重也；景、桓公臣管晏，位尊也。怯服勇而愚制智，其所托势者胜也。故枝不得大于干，末不强于本，则轻重大小，有以相制也。若五指之属于臂，搏援攫捷，莫不如志。言以小属于大也。是故得势之利者，所持甚小，其存甚大；所守甚约，所制甚广。是故十围之木，持千钧之屋；五寸之键，制开阖之门。岂其材之巨小足哉？所居要也。孔丘、墨翟，修先圣之术，通六艺之论，口道其言，身行其志，慕义从风，而为之服役者不过数十人。使居天子之位，则天下遍为儒、墨矣。楚庄王伤文无畏之死于宋也，奋袂而起，衣冠相连于道，遂成军宋城之下，权重也。楚文王好服獬冠，楚国效之，赵武灵王贝带鵔鸃而朝，赵国化之。使在匹夫布衣，虽冠獬冠，带贝带、鵔鸃而朝，则不免为人笑也。夫民之好善乐正，不待禁诛而自中法度者，万无一也。下必行之令，从之者利，逆之者凶，日阴未移，而海内莫不被绳矣。故握剑锋，以离北宫子，司马蒯蒉不使应敌；操其觚，招其末，则庸人能以制胜。今使乌获、藉蕃从后牵牛尾，尾绝而不从者，逆也；若指之桑条以贯其鼻，则五尺童子，牵而周四海者，顺也。夫七尺之桡而制船之左右者，以水为资；天子发号，令行禁止，以众为势也。夫防民之所害，开民之所利，威行也，若发堿决唐。故循流而下易以至，背风而驰易以远。桓公立政，去食肉之兽，食粟之鸟，系罝之网，三举而百姓说。纣杀王子比干而骨肉怨，斮朝涉者之胫而万民叛，再举而天下失矣。故义者，非能遍利天下之民也，利一人而天下从风；暴者，非尽害海内之众也，害一人而天下离叛。故桓公三举而九合诸侯，纣再举而不得为匹夫。故举错不可不审。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">43　</span><span class="note-term">造父、王良：</span>都以精于驾车著称。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">跖、蹻：</span>盗跖及庄蹻。此处是正文中被用作强横者的典故。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">扃：</span>读 jiōng，闭锁。此处指不让私欲外露。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">獬冠：</span>用能辨曲直的传说动物獬豸为象征的冠。獬读 xiè。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">司马蒯蒉：</span>楚国勇士。蒯蒉读 kuǎi kuì。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">举错：</span>错通措，施行或搁置，引申为施政举措。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣明君主治理国家，好比造父驾车。在缰与衔处整齐协调，从马口的情状调节快慢；心中定好尺度，手里执掌节奏；内得于心，外合马的意向。所以前进后退合直线，掉转弯转合圆规，择路到远方，马力还有余。的确掌握驾驶的方法。权势是君主的车，大臣是君主的四驾马。人脱离车的保护，手上又失去与马的配合，而能不遇险，古今未有。车马不协调，王良也不能赶路；君臣不和，就是尧舜也不能求治。按方法御臣，能尽用管仲、晏婴之智；辨明责分，盗跖、庄蹻的奸邪也会停止。蹲在台阶上看井底，眼睛再明也见不清，借镜的反光照射，连寸分都可察。明君耳目不劳、精神不耗，有物至便观其象，有事来便应其变，近者无扰、远者也治理得好。不凭偶然的运数，循必然的道理，万次举动都没有漏失的计策。驾车的人让马身合车，自己的心与马性相洽，便能越险致远，进退周游，无不如愿。骐骥、騄駬虽好，任仆役驾驭，马却可能自恣，人不能制。治理者不贵自己认定正确，贵在不让有机会为非。不要把引诱人欲求的东西摆出来，却说人不会求；不要让东西可以抢夺，却说人不会争。如此人才能尽展而公道能行。才美者依法度行事，才有所缺者也按所能得到任用，海内可得一统。若离开实际职事，凭毁誉升降，抛弃公共功劳而用朋党，异能之士轻率自高而越次，守官者受堵而不能进。这样风俗就乱，功臣也会在朝争斗。法律度量是君主执掌属下的凭借，弃而不用，好比不用缰衔驾车，群臣百姓反能玩弄君主。有办法便能制人，没办法就会受制。能吞舟的大鱼失水，也会被蝼蚁所制，因为离开所在；猿猴失树而被狐狸擒住，也是失了本来的位置。君主弃所守而与臣下争着办事，官员不做事反能保其位，守职者靠追随君主取悦。臣下藏智不用，反把事情推回君主。富贵人耐不了劳苦，精业务的人往往疏于微察，骄纵者少有恭敬，何况君主居最高之势。君主不任有才者而爱事事自己做，智慧日困，责任自负。属下的办法用尽，不能伸发事理；国中废弛不行，不能专制众端。智不足以治，威不足以执罚，无以应接天下。喜怒见于心，私欲现于外，守职者放弃正道逢迎在上，官员枉法随风。赏不当功，罚不应罪，上下离心，君臣互怨。执政者既迎合君主，有错便无以责问。违法不罚，百官烦乱，机智也不能解；褒贬滋生，明察也不能照。不正根本而返于自然，君主越来越劳，臣下越来越闲，如代厨人剥牲、代木匠砍木。与马赛跑，筋断也赶不上；登车握缰，马能把力尽在车辕之下。所以伯乐相马、王良驾马，明君乘车，没有相马、驾车的劳苦却到千里外，因为借别人的本领取作自己的助力。故君主无为而有所守，有所作为而无私好。凡事亲自施为，谗言便生；表现出偏好，谄媚就起。齐桓公好滋味，易牙把长子烹了来献；虞君好宝物，晋献公以美玉和良马作诱饵；胡王好音乐，秦穆公以歌舞女子诱惑。这些都是因情欲而被他人辖制。善于树立根本的，根本不能被拔。火热可被水灭，金刚可被火销，木强可由斧砍，水流可被土堵，唯造化本身，没有东西能胜过。内心私欲不发叫扃，外部邪意不入叫塞。内扃外闭，何事不能有节？何事不能成？先不急用，随后才真能用；先不亲为，随后才真能为。精神劳则逸散，耳目放纵则枯竭。有道君主去虚想私意，清静空虚以待，就言不夸功，遇事不抢做，依名求实，让官员办职。委任而不亲自传达每一要求，究责而不逐事指导，以不自称全知为道，以“这该怎么办”的发问为宝。这样百官各守其事，君主执掌权势之柄，教化百姓就容易。卫君可驱使子路，是权重；齐桓公任管仲、齐景公任晏婴，是居尊位。怯者能用勇者，愚者能御智者，因为所凭之势较胜。枝不得大过干，末不得强过本，轻重大小才有办法彼此制约。如五指属于手臂，抓举快慢无不如意，讲小者系属于大者。得势利者所执很小、所保很大，所守很简、所制很广。粗大的木柱承载千钧之屋，五寸的门闩决定门的开合，不只凭材的大小，因为位置要紧。孔丘、墨翟修先圣术，通六艺，口宣其言、身行其志，慕义从风且为他们服事的不过几十人。若在天子位，天下便遍是儒墨。楚庄王痛惜文无畏死于宋，挥袖而起，随从衣冠接续于途，军遂到宋城下，是他的权重。楚文王喜戴獬豸冠，楚国模仿；赵武灵王系贝带、戴鵔鸃冠临朝，赵国从化。一个平民这般穿戴临人面前，只会遭笑。不待禁令责罚便自守法度，民间万无一人。发必行之令，遵者利、逆者祸，太阳影子还没移动，海内已莫不受约束。若握剑刃，以之遭遇北宫子、司马蒯蒉这样的勇士，也无从应敌；持剑柄而令锋端向敌，常人也能制胜。令乌获、藉蕃从后拉牛尾，尾断牛不从，因为方向逆；用桑条穿过牛鼻，五尺童子也能牵它走四海，因为顺其势。七尺长的桨能制船左右，是借水之力；天子发号施令、行禁可及，是众人为势。防去百姓所害，打开百姓所利，君威通行，如开闸决堤。循水下行易到，顺风飞驰易远。齐桓公立政，去捕食牲畜的猛兽、啄食粮粟的鸟、捕猎的网，三举而百姓悦。纣杀王子比干，王族生怨；砍早晨涉水之人的胫骨，万民叛离。两举而失天下。合义之事不用利尽天下人，只利一人天下就风从；暴虐之事不用害遍海内，只害一人天下即离叛。桓公三举而屡会诸侯，纣两举而连平民也做不成。故施行举措一定要明察。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">量民力取赋，顺物候养民</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人主租敛于民也。必先计岁收，量民积聚，知饥馑有馀不足之数，然后取车舆衣食供养其欲。高台层榭，接屋连阁，非不丽也，然民有掘穴狭庐所以托身者，明主弗乐也。肥𬪩甘脆，非不美也，然民有糟糠菽粟不接于口者，则明主弗甘也。匡床蒻席，非不宁也，然民有处边城，犯危难，泽死暴骸者，明主弗安也。故古之君人者，其惨怛于民也。国有饥者，食不重味；民有寒者，而冬不被裘。岁登民丰，乃始县钟鼓，陈干戚，君臣上下，同心而乐之，国无哀人。故古之为金石管弦者，所以宣乐也；兵革斧钺者，所以饰怒也；觞酌俎豆，酬酢之礼，所以效善也；衰绖菅屦，辟踊哭泣，所以谕哀也。此皆有充于内而成像于外。及至乱主，取民则不裁其力，求于下则不量其积，男女不得事耕织之业，以供上之求，力勤财匮，君臣相疾也。故民至于焦唇沸肝，有今无储，而乃始撞大锺，击鸣鼓，吹竽笙，弹琴瑟，是犹贯甲胄而入宗庙，被罗纨而从军旅，失乐之所由生矣。夫民之为生也，一人跖耒而耕，不过十亩，中田之获，卒岁之收，不过亩四石，妻子老弱，仰而食之，时有涔旱灾害之患，无以给上之征赋车马兵革之费。由此观之，则人之生，悯矣！夫天地之大，计三年耕而馀一年之食，率九年而有三年之畜，十八年而有六年之积，二十七年而有九年之储，虽涔旱灾害之殃，民莫困穷流亡也。故国无九年之畜，谓之不足；无六年之积，谓之悯急；无三年之畜，谓之穷乏。故有仁君明王，其取下有节，自养有度，则得承受于天地，而不离饥寒之患矣。若贪主暴君，挠于其下，侵渔其民，以适无穷之欲，则百姓无以被天和而履地德矣。</p><p>食者，民之本也；民者，国之本也；国者，君之本也。是故人君者，上因天时，下尽地财，中用人力，是以群生遂长，五谷蕃殖，教民养育六畜，以时种树，务修田畴，滋植桑麻，肥墝高下，各因其宜，丘陵阪险不生五谷者，以树竹木。春伐枯槁，夏取果蓏，秋畜疏食，冬伐薪蒸，以为民资。是故生无乏用，死无转尸。故先王之法，畋不掩群，不取蓏夭。不涸泽而渔，不焚林而猎。豺未祭兽，罝罦不得布于野；獭未祭鱼，网罟不得入于水；鹰隼未挚，罗网不得张于溪谷；草木未落，斤斧不得入山林；昆虫未蛰，不得以火烧田。孕育不得杀，鷇卵不得探，鱼不长尺不得取，彘不期年不得食。是故草木之发若蒸气，禽兽之归若流泉，飞鸟之归若烟云，有所以致之也。故先王之政，四海之云至，而修封疆；虾蟆鸣燕降，而达路除道；阴降百泉，则修桥梁；昏张中，则务种谷；大火中，则种黍菽；虚中，则种宿麦；昴中，则收敛畜积，伐薪木。上告于天，下布之民。先王之所以应时修备，富国利民，实旷来远者，其道备矣。非能目见而足行之也，欲利之也。欲利之也，不忘于心，则官自备矣。心之于九窍四支也，不能一事焉。然而动静听视皆以为主者，不忘于欲利之也。故尧为善而众善至矣，桀为非而众非来矣。善积则功成，非积则祸极。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">衰绖：</span>古代丧服与丧带。衰读 cuī，绖读 dié。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">中田：</span>中等肥力的田。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">不取蓏夭：</span>蓏读 luǒ，瓜果。夭指幼嫩未成。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">豺未祭兽：</span>古代物候说。以某些动物捕获并排列猎物的现象作节候标志。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">张、虚、昴：</span>古星宿名。大火是心宿二。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君主向百姓收租征税，要先算年收，量民间积蓄，预知饥荒时会余多少、缺多少，再取来供养车马衣食。高台重榭、屋宇连阁岂不美丽？百姓还有挖穴住窄屋的，明君就不乐。肥厚酒肉岂不好吃？百姓有糟糠豆粟不能入口的，明君便不甘。方床蒲席岂不安适？百姓有守边城、犯危难、死在沼泽暴尸的，明君便睡不安。古代君主对百姓有这样深的痛惜。国中有人饥饿，一餐不设多味；有人受寒，冬天不披皮衣。年丰民足，才挂起钟鼓、陈列盾斧之舞，君臣上下同心欢乐，国内不再有人哀苦。钟磬管弦用来表达乐，甲兵斧钺用来显明怒，酒杯俎豆与敬酒礼用来传达善意，丧服草鞋、捶胸跳踊与哭泣用来传达哀。都有真实内容充于内，再表现于外。到昏君取于民，不量民力；求于下，不度储蓄。男女不能耕织本业，却得应付上面索取，力尽财乏，君臣互憎。百姓焦唇沸肝，有今日而无明日储粮，君主才撞大钟、击鼓、吹竽笙、弹琴瑟，像披甲进宗庙、穿丝绸去打仗，已经错失产生欢乐的条件。百姓生活，一个人踏耒耕种不过十亩，中等田累年收成一亩不过四石，妻子儿女、老弱均靠它吃饭，又时有水旱灾害，无法供应赋敛以及车马兵甲之费。由此看，百姓生活可忧。天地广大，合计三年耕能剩一年粮，九年积三年，十八年积六年，二十七年积九年。这样即有水旱，百姓也不到困穷流亡。国家无九年之储为不足，无六年为忧急，无三年为穷乏。仁君明王取于下有节，自奉有度，才让人民享用天地所生，免饥寒；贪君暴主扰害属下、侵夺百姓，以满足无尽欲望，百姓就享不到天时与地力所给。</p><p>食是民的本，民是国的本，国是君的本。君主上循天时、下尽地产、中用人力，众生得长、五谷繁殖。教百姓按时养六畜、种树、修田、种桑麻，地肥瘠高低各因其宜。坡险丘陵不生谷，种竹木；春砍枯枝，夏摘瓜果，秋蓄蔬食，冬砍柴薪，供民物资。活着不缺日用，死后不流尸荒野。先王之法，田猎不围捕整群禽兽，不取未成熟瓜果；不把水泽抽干来捕鱼，不烧森林打猎。豺未祭兽不在野张网，水獭未祭鱼不下渔网，鹰隼未扑杀不在谷底布网，草木未衰落不带斧入山林，昆虫未蛰伏不用火烧田。怀孕的禽兽不杀，雏鸟鸟卵不掏，鱼不满一尺不取，猪未满一年不吃。这让草木如蒸气般蓬勃，走兽归来如流泉，飞鸟归来如云烟，因为造成了吸引它们的条件。按先王之政，四海来云时修定疆界，蛤蟆鸣、燕子降时畅通整治道路，阴气降及泉水时修桥梁；黄昏张宿居天中，务种稻谷；大火星居中，种黍与豆；虚宿居中，种宿麦；昴宿居中，收敛积谷、砍伐薪木。上告于天，下告于民。先王应时准备、富国利民，能光大深远，因为办法完备。他自己不能用眼睛看遍、用脚走遍，但愿意给百姓带来利益，有心不忘，官府自然会备办齐全。心对于九窍四肢不能替它们做事，但视听动静都以它为主，因为它不忘利于自身。尧行一善、众善来；桀行一非、众非来。善积而功成，恶积而祸极。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">小心大志，从仁智作决断</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡人之论，心欲小而志欲大，智欲员而行欲方，能欲多而事欲鲜。所以心欲小者，虑患未生，备祸未发，戒过慎微，不敢纵其欲也；志欲大者，兼包万国，一齐殊俗，并覆百姓，若合一族，是非辐凑而为之毂；智欲员者，环复转运，终始无端，旁流四达，渊泉而不竭，万物并兴，莫不回应也；行欲方者，直立而不挠，素白而不污，穷不易操，通不肆志；能欲多者，文武备具，动静中仪，举动废置，曲得其宜，无所击戾，无不毕宜也；事欲鲜者，执柄持术，得要以应众，执约以治广，处静持中，运于璿枢，以一合万，若合符者也。故心小者，禁于微也；志大者，无不怀也；智员者，无不知也；行方者，有不为也；能多者，无不治也；事鲜者，约所持也。</p><p>古者天子听朝，公卿正谏，博士诵诗，瞽箴师诵，庶人传语，史书其过，宰彻其膳。犹以为未足也，故尧置敢谏之鼓，舜立诽谤之木，汤有司直之人，武王立戒慎之鼗。过若豪厘，而既已备之也。夫圣人之于善也，无小而不举；其于过也，无微而不改。尧、舜、禹、汤、文、武，皆坦然天下而南面焉。当此之时，鼛鼓而食，奏《雍》而彻，已饭而祭灶，行不用巫祝，鬼神弗敢祟，山川弗敢祸，可谓至贵矣。然而战战栗栗，日慎一日。由此观之，则圣人之心小矣。《诗》云：“惟此文王，小心翼翼，昭事上帝，聿怀多福。”其斯之谓欤！武王伐纣，发钜桥之粟，散鹿台之钱，封比干之墓，表商容之闾，朝成汤之庙，解箕子之囚。使各处其宅，田其田，无故无新，惟贤是亲，用非其有，使非其人，晏然若故有之。由此观之，则圣人之志大也。文王、周公观得失，遍览是非，尧、舜所以昌，桀、纣所以亡者，皆著于明堂，于是略智博问，以应无方。由此观之，则圣人之智员矣。成、康继文、武之业，守明堂之制，观存亡之迹，见成败之变，非道不言，非义不行，言不苟出，行不苟为，择善而后从事焉。由此观之，则圣人之行方矣。孔子之通，智过于苌弘，勇服于孟贲，足蹑效菟，力招城关，能亦多矣。然而勇力不闻，伎巧不知，专行教道，以成素王，事亦鲜矣。《春秋》二百四十二年，亡国五十二，弑君三十六，采善鉏丑，以成王道，论亦博矣。然而围于匡，颜色不变，弦歌不辍，临死亡之地，犯患难之危，据义行理而志不慑，分亦明矣。然为鲁司寇，听狱必为断，作为《春秋》，不道鬼神，不敢专己。夫圣人之智，固已多矣。其所守者约，故举而必荣。愚人之智，固已少矣，其所事者多，故动而必穷矣。吴起、张仪，智不若孔、墨，而争万乘之君，此其所以车裂支解也。夫以正教化者，易而必成；以邪巧世者，难而必败。凡将设行立趣于天下，舍其易成者，而从事难而必败者，愚惑之所致也。凡此六反者，不可不察也。遍知万物而不知人道，不可谓智；遍爱群生而不爱人类，不可谓仁。仁者爱其类也，智者不可惑也。仁者虽在断割之中，其所不忍之色可见也。智者虽烦难之事，其不暗之效可见也。内恕反情，心之所欲，其不加诸人，由近知远，由己知人，此仁智之所合而行也。小有教而大有存也，小有诛而大有宁也，唯恻隐推而行之，此智者之所独断也。故仁智错，有时合，合者为正，错者为权，其义一也。府吏守法，君制义，法而无义，亦府吏也，不足以为政。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">54　</span><span class="note-term">鼗：</span>读 táo，有柄小鼓。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">《诗》云：</span>引《诗经·大雅·大明》。电子底本原缺起引号。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">素王：</span>有王者之道但无王位者。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">权：</span>权衡变通，使通常的准则与具体情形相合。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">府吏：</span>执掌文书、具体办事的属吏。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>一般说，人当心小而志大，智圆而行方，才能多而亲办事少。心要小，是在祸患未生时思虑、未发时准备，谨戒细微过错，不纵己欲。志要大，是能广纳万国、调齐不同风俗、周遍覆护百姓如同一家，各种是非意见如车辐汇而以你为毂。智要圆，是循环运转，始终无端，四面通达，如深泉不竭，万物并起无不回应。行要方，是正立不屈，素白不污，困穷不改操守，显达不放纵心志。才能要多，是兼备文武、动静合度，举用与废置各处合宜，不相抵触、全都妥当。事要少，是执权柄、守方法，得要处应众事，执简以理繁广，居静持中，如转动星枢，一与万合像符节密合。心小就是防于微，志大就是无不怀抱，智圆就是无不知，行方就是有所不为，才能多就是无事不能治理，亲办事少就是持守简约。</p><p>古代天子临朝，公卿直谏，博士诵诗，盲乐师读箴，庶人传话，史官记君过，宰人撤膳以警戒。仍嫌不足，尧设求谏鼓，舜立听批评的木，汤置司直官，武王立戒慎的鼗鼓。错误即使细如毫厘，也已有所防备。圣人于善事，无小而不举；于过错，无微而不改。尧、舜、禹、汤、文王、武王都临天下而南面。进食有鼓，撤食奏《雍》，食后祭灶；出行不用巫祝，鬼神不敢祟，山川不敢降害，可算尊贵极了。然而仍战战栗栗，日谨一日。于是可见圣人的心何其谨小。《诗》说文王小心翼翼，敬事上帝，得到多福，便是此意。武王伐纣，开钜桥的粮仓，散鹿台存钱，修比干墓，表彰商容的里门，拜谒成汤庙，释放箕子，让各住自己的屋、耕自己的田，无论新人旧人，只亲贤者。能使用原非自己所有的东西和人，从容得像原来就有，可见圣人志大。文王、周公审察得失，遍观是非，把尧舜昌盛、桀纣灭亡的原因记在明堂，减去自己的执见，多方请问，以应无定方的事务，可见圣人智圆。成王、康王继文武事业，守明堂之制，察存亡轨迹、看成败改变，非道不言、非义不行，言不苟出、事不苟做，择善之后才办，可见圣人行方。孔子通达，智过苌弘，勇服孟贲，走能追兔，力扛城门，本领很多。但人不以勇力技巧闻见，他专传教道，成就无位之王，又足见亲办事少。《春秋》记二百四十二年，国灭五十二，君被弑三十六，选取善、扫除丑恶以成王道，论述非常广。但在匡受围，脸色不变，弹弦唱歌不断，面对死境、冒患难之危，持义行理、志不惧，可见辨明分际。他任鲁司寇处理案狱必作决断，编《春秋》不假托鬼神，不敢独专己意。圣人所知多，所守简，因此一举可荣；愚者所知少，办的事情多，一动便困。吴起、张仪智慧不如孔墨，却跟大国诸侯争胜，所以遭车裂肢解。以正道教化，易而必成；以邪术欺世，难而必败。想让行为在天下确立方向，舍容易成功的，走做来困难又必败的路，是愚惑所致。这六种相对情形不可不察。遍知万物而不知人道不可谓智，爱遍有生万物却不爱人类不可谓仁。仁者爱同类，智者不受惑。仁者哪怕执行裁断惩罚时，也让人看见他不忍的神色；智者即使遇繁难事，也让人看见他没有受蒙蔽的效果。内心推己及人、反求实情，自己心欲如何，不强加他人，从近知远、由己知人，是仁智相合而运行。有小教诲以保全大事，有小惩罚换来大的安宁，只以恻隐向外推广，是智者特有的判断。所以仁智有时错开，有时相合，合是正，错是权变，所守义理一样。官吏守法，君主还要从义判断。依法而不知义，君主也只是守府法令的小吏，不足为政。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">面向长远，并从自己做起</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>耕之为事也劳，织之为事也扰，扰劳之事而民不舍者，知其可以衣食也。人之情不能无衣食，衣食之道，必始于耕织，万民之所公见也。物之若耕织者，始初甚劳，终必利也。众愚人之所见者寡，事可权者多，愚之所权者少，此愚者之所多患也。物之可备者，智者尽备之；可权者，尽权之；此智者所以寡患也。故智者先忤而后合，愚者始于乐而终于哀。今日何为而荣乎？旦日何为而义乎？此易言也。今日何为而义，旦日何为而荣，此难知也。问瞽师曰：“白素何如？”曰：“缟然。”曰：“黑何若？”曰：“黮然。”授白黑而示之，则不处焉。人之视白黑以目，言白黑以口，瞽师有以言白黑，无以知白黑，故言白黑与人同，其别白黑与人异。</p><p>入孝于亲，出忠于君，无愚智贤不肖，皆知其为义也，使陈忠孝行而知所出者，鲜矣！凡人思虑，莫不先以为可而后行之，其是或非，此愚智之所以异。凡人之性，莫贵于仁，莫急于智。仁以为质，智以行之，两者为本，而加之以勇力、辩慧、捷疾、劬录、巧敏、迟利、聪明、审察，尽众益也。身材未修，伎艺曲备，而无仁智以为表干，而加之以众美，则益其损。故不仁而有勇力果敢，则狂而操利剑；不智而辩慧怀给，则弃骥而不式。虽有材能，其施之不当，其处之不宜，适足以辅伪饰非，伎艺之众，不如其寡也。故有野心者，不可借便势；有愚质者，不可与利器。鱼得水而游焉则乐，唐决水涸，则为蝼蚁所食。有掌修其堤防，补其缺漏，则鱼得而利之，国有以存，人有以生。国之所以存者，仁义是也；人之所以生者，行善是也。国无义，虽大必亡；人无善志，虽勇必伤。治国上使不得与焉。孝于父母，弟于兄嫂，信于朋友，不得上令而可得为也。释己之所得为，而责于其所不得制，悖矣。士处卑隐，欲上达，必先反诸己。上达有道，名誉不起，而不能上达矣；取誉有道，不信于友，不能得誉；信于友有道，事亲不说，不信于友；说亲有道，修身不诚，不能事亲矣；诚身有道，心不专一，不能专诚。道在易而求之难，验在近而求之远，故弗得也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">59　</span><span class="note-term">黮然：</span>黮读 tǎn，深黑。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">表干：</span>表率和主干，引申为基本准则。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">弟于兄嫂：</span>弟通“悌”，有敬长之义。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">反诸己：</span>返回到自身寻找原因并修正。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>耕种辛劳，织布繁琐，百姓不放弃，因为知道能由此得衣食。人不能没有衣食，求衣食必从耕织做起，这是众人的共识。像耕织这类事，开始劳苦，最后定有利。愚者所见少，需要权衡的事多，实际能权衡的少，所以常有祸患。能准备的，智者尽力准备；能权衡的，尽力权衡，所以少有祸患。智者起初会遇抵触，最后相合；愚者起初欢乐，最终哀伤。今天做什么获荣耀？明天做什么合正义？这样容易说。今天做什么合正义，明天由此获什么荣耀？这个很难知道。问盲乐师“白绢怎样”，他答“白得明亮”；问“黑怎样”，答“黑得很深”；拿白和黑的东西给他，便分辨不了。人靠眼见黑白，再以口说。盲乐师能说白黑却无以辨认，故说黑白与人相同，辨黑白则不同。</p><p>在家孝亲，出门忠君，凡愚智贤否无不知其为义，让他们陈述忠孝的行为并知道怎样发生，做到的很少。人思量都先自觉可做而后去做，所认可的可能正确也可能错误，这是愚智的区别。人的本性没有比仁更贵，也没有比智更急。以仁作本质，以智实行，立这两点为根本，再加勇力、机敏、勤勉、明察等能力，皆能有所增益。若自己尚未修养好，虽各项技艺完备，却无仁智作骨干，再添种种长处，只会使损害增多。不仁却勇敢果决，像狂人拿利剑；不智却伶牙俐齿，像弃掉良马不用。纵有才干，用不当、摆不宜，只够助伪饰非，技艺多反不如少。故有野心者不能借给他方便的权势，愚昧的人不能交给他利器。鱼得水游便快乐，堤决水涸就被蝼蚁吃。有人修堤、补漏，鱼才得益；道理推开，国得存，人得生。国存靠仁义，人立靠行善；国无义，虽大必亡，人无善志，虽勇必伤。治理国家是上层事务，臣民未必能够参与；孝父母，敬兄嫂，信朋友，不必等上面发令都可做。搁置自己能做的，去要求自己无法决定的事，是颠倒的。士人处于卑微隐蔽，要向上通达，先反求自己。上达有途，名誉不起不能上达；求誉有途，不取信朋友不能得誉；信友有途，侍奉父母不使之欢悦，不能取信朋友；悦亲有途，自我修养不诚，不能侍亲；诚身有途，心不能专一，便不能保持真诚。道路在容易处却往艰难处找，验效在近处却求之远处，所以找不到。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册全文据维基文库《淮南子》简体录文卷九。原有 27 个自然段，按论旨归入 13 节，今译逐段对应。保留底本可辨认的异体及旧写，分节题和注译由编者新撰。</p><p>底本“臣道员者”沿录，今译依其后“运转而无方”“守职分明”解释。“𥢕”字保留底本写法，参《春在堂全书》相关校说，按立表测日影之意译读。“璧犹”按“譬犹”译，“巨直”按“曲直”译。第二十一段“蹻”的底本异体为 U+2B3CB，正文用通行字以供手机识读与复制。第二十五段引《诗经》前补开引号。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%B7%AE%E5%8D%97%E5%AD%90/%E4%B8%BB%E8%A1%93%E8%A8%93">维基文库《淮南子·主术训》</a>：卷九全文，本册电子底本。</li><li><a href="https://ctext.org/huainanzi/zhu-shu-xun/zhs">中国哲学书电子化计划《淮南子·主术训》</a>：平行电子录文，列《四部丛刊初编》本为底本。</li><li><a href="https://www.shidianguji.com/zh/book/DZ1184/chapter/1k1t1uwmbffoa">识典古籍《淮南鸿烈解》卷之十四</a>：分上、下的传本。此处可核《主术训》上卷及开篇。</li><li><a href="https://ctext.org/wiki.pl?chapter=5170551&amp;if=en&amp;remap=gb">《春在堂全书·弟一楼丛书》</a>：《主术训》“寸生于……”相关校说。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

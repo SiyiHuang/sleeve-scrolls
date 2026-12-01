@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="梁启超"/>
+<title>新民说·论公德 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">新民说·论公德</h1>
+  <p class="book-meta">清　梁启超</p>
+  <p class="book-intro">《论公德》是梁启超《新民说》第五节。文章从公德、私德的区分出发，用欠债、奉养父母和官吏受托等比喻，讨论个人享用共同体资源时须尽的义务，并以“利群”为出发点讨论道德规范随时代而变。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>公德如何使人结成群体</span></a></li><li><a href="#section-002"><span>公德和私德缺一不可</span></a></li><li><a href="#section-003"><span>个人之间的伦理与个人对团体的伦理</span></a></li><li><a href="#section-004"><span>独善其身何以妨碍公益</span></a></li><li><a href="#section-005"><span>享共同权利，就欠共同责任</span></a></li><li><a href="#section-006"><span>从奉养父母到回报国群</span></a></li><li><a href="#section-007"><span>官员廉洁还须办理公事</span></a></li><li><a href="#section-008"><span>道德形式随群体处境而异</span></a></li><li><a href="#section-009"><span>公利作为准绳，条目可以变</span></a></li><li><a href="#section-010"><span>今日的国民应当寻找新道德</span></a></li><li><a href="#section-011"><span>作者夹注　道德革命</span></a></li><li><a href="#section-012"><span>以利群统摄全篇</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">公德如何使人结成群体</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>我国民所最缺者，公德其一端也。公德者何？人群之所以为群，国家之所以为国，赖此德焉以成立者也。人也者，善群之动物也。（此西儒亚里士多德之言。）人而不群，禽兽奚择？而非徒空言高论曰：「群之！群之！」而遂能有功者也。必有一物焉，贯注而联络之，然后群之实乃举，若此者谓之公德。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">善群：</span>善于结成群体。紧接的作者夹注指向亚里士多德以人天生属于城邦共同体为起点的说法，参见《政治学》卷一。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">奚择：</span>有什么区别。择在这里是分别。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">群之实乃举：</span>结群这件事才真能办起来。后文的“本群”指一个人所属的共同体。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我们国民最欠缺的东西，公德是其中之一。什么是公德？人能够结成共同体，国家能够建立，所依靠的就是公德。人是善于结成群体的动物。（这是西方学者亚里士多德的话。）人要是不能合群，同禽兽有什么分别？可也不是空谈几句高论，喊着“团结起来！团结起来！”就能见效。须有一种力量贯通全体，把人与人联结起来，才能真正结成群体。这种力量，就叫公德。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">公德和私德缺一不可</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>道德之本体一而已。但其发表于外，则公私之名立焉。人人独善其身者，谓之私德；人人相善其群者，谓之公德，二者皆人生所不可缺之具也。无私德则不能立；合无量数卑污、虚伪、残忍、愚懦之人，无以为国也。无公德则不能团；虽有无量数束身自好、廉谨、良愿之人，仍无以为国也。吾中国道德之发达，不可谓不早。虽然，偏于私德，而公德殆阙如。试观论语孟子诸书，吾国民之木铎，而道德所从出者也。其中所教，私德居十之九，而公德不及其一焉。如皋陶谟之九德，洪范之三德。论语所谓温良恭俭让，所谓克己复礼，所谓忠信笃敬，所谓寡尤寡悔，所谓刚毅木讷，所谓知命知言。大学所谓知止慎独，戒欺求慊。中庸所谓好学，力行，知耻，所谓戒慎恐惧，所谓致曲。孟子所谓存心养性，所谓反身强恕。凡此之类，关于私德者，发挥几无余蕴。于养成私人（私人者，对于公人而言，谓一个人不与他人交涉之时也。）之资格，庶乎备矣。虽然，仅有私人之资格，遂足为完全人格乎？是固不能。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">相善其群：</span>各人互相协力，使所在的共同体变好。“善”在这里指使之变好。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">团：</span>团结，凝聚。与上句“立”相对，前者说群体，后者说个人。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">良愿：</span>诚实厚道。“愿”不是愿望。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">木铎：</span>舌为木制的大铃，旧说颁行政教时用于召集听众。这里比喻传播教化的典籍。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">九德、三德：</span>《尚书·皋陶谟》列宽而栗等九项品德。《洪范》列正直、刚克、柔克三种处理政事的德行。此处把二者纳入私德，是梁启超的论述安排。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">求慊：</span>慊读 qiè，满足、安适。《大学》把不自欺与内心自足联系起来。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">致曲：</span>《中庸》的说法，推致一端细微的善，使之充分显发。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">反身强恕：</span>反求诸己，勉力实行恕道。见《孟子·尽心上》“反身而诚”“强恕而行”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>道德的本体只有一个，落实到行为上，才有公德和私德的分别。人人各自把自己的品行修养好，叫私德。人人为自己所在的共同体尽力，使它更好，叫公德。两种德行都是人生所必需的。没有私德，个人就站不住。把无数卑劣、虚伪、残忍、愚弱的人放在一起，无法立国。没有公德，人们就团结不起来。即使有无数洁身自守、廉洁谨慎、诚实厚道的人，仍然无法立国。中国的道德思想发展得不可谓不早，却偏重私德，公德几乎没有得到阐发。看《论语》《孟子》这些书，它们就像教化国民的木铎，是我们道德观念的源头。书中的教诲，十分之九是私德，公德还不到十分之一。比如《皋陶谟》的九德，《洪范》的三德。《论语》讲温和、善良、恭敬、俭朴、谦让，讲约束自己、遵行礼制，讲忠诚守信、笃厚恭敬，讲少招责怪、少有悔恨，讲刚强、坚毅、质朴、谨言，讲知天命、辨人言。《大学》讲明白应当止于何处，独处时也谨慎自持，不欺骗自己，求得内心安适。《中庸》讲好学、力行、知耻，在人所不见、所不闻之处也警戒谨慎，并把细微处的善意推到极致。《孟子》讲存养本心与天性，反省自己并切实践行恕道。凡此种种，涉及私德的内涵，几乎都已说尽。用来培养一个人作为私人应有的品格，大体已经够了。（这里的“私人”与“公人”相对，指个人单独处事、还未与他人发生关系时。）可是，只有私人的品格，就足以成为人格完整的人吗？当然不够。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">个人之间的伦理与个人对团体的伦理</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今试以中国旧伦理，与泰西新伦理相比较，旧伦理之分类，曰君臣，曰父子，曰兄弟，曰夫妇，曰朋友。新伦理之分类，曰家族伦理，曰社会即人群伦理，曰国家伦理。旧伦理所重者，则一私人对于一私人之事也。（一私人之独善其身，固属于私德之范围。即一私人与他私人交涉之道义，仍属于私德之范围也。此可以法律上公法私法之范围证明之。）新伦理所重者，则一私人对于一团体之事也。（以新伦理之分类，归纳旧伦理，则关于家族伦理者三，父子也，兄弟也，夫妇也。关于社会伦理者一，朋友也。关于国家伦理者一，君臣也。然朋友一伦，决不足以尽社会伦理。君臣一伦，尤不足以尽国家伦理。何也？凡人对于社会之义务，决不徒在相知之朋友而已。即绝迹不与人交者，仍于社会上有不可不尽之责任。至国家者，尤非君臣所能专有。若仅言君臣之义，则使以礼，事以忠，全属两个私人感恩效力之事耳，于大体无关也。将所谓逸民不事王侯者，岂不在此伦范围之外乎？夫人必备此三伦理之义务，然后人格乃成。若中国之五伦，则惟于家族伦理稍为完整，至社会国家伦理不备滋多，此缺憾之必当补者也。皆由重私德轻公德所生之结果也。）夫一私人之所以自处，与一私人之对于他私人，其间必贵有道德者存，此奚待言？虽然，此道德之一部分，而非其全体也。全体者，合公私而兼善之者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">泰西：</span>晚清常用的西方概称，多指欧美。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">公法私法：</span>公法一般涉及国家权力及其与个人的关系，私法一般调整平等主体之间的关系。梁启超以两者的区分作类比。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">使以礼，事以忠：</span>化用《论语·八佾》“君使臣以礼，臣事君以忠”。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">逸民不事王侯：</span>逸民指隐居者。“不事王侯”见《周易·蛊》上九爻辞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在试把中国旧伦理同西方新伦理作比较。旧伦理分为君臣、父子、兄弟、夫妇、朋友五类。新伦理分为家庭伦理、社会伦理（也就是人群伦理）和国家伦理。旧伦理看重的是个人与个人之间的关系。（一个人单独修养品行，固然属于私德。即使一个人与其他个人交往时所守的道义，仍属于私德。可以用法律上公法和私法的范围来说明。）新伦理看重的是一个人与整个团体之间的关系。（按新伦理的办法归类，旧伦理中属于家庭的有三类：父子、兄弟、夫妇。属于社会的有一类：朋友。属于国家的有一类：君臣。然而朋友这一伦，绝不能概括社会伦理。君臣这一伦，更不能概括国家伦理。为什么呢？一个人对社会有义务，绝不限于那些和自己相识的朋友。即使是离群独居、从不与人交往的人，也有应尽的社会责任。至于国家，更不是只有君臣才有份。如果只讲君臣间的道义，君主以礼用臣、臣下忠心侍奉君主，只是两个私人之间因受恩而效力的事，同整个国家没有关系。所谓不愿侍奉王侯的隐士，不就被排除在这一伦之外了吗？人须尽到家庭、社会、国家三方面的义务，人格才完整。至于中国的五伦，只有家庭伦理稍完整，社会、国家伦理都有不少欠缺。这些缺憾必须补足，也都是重私德、轻公德的结果。）一个人怎样自处，怎样对待其他个人，当中须有道德原则，这何须多说？但这只是道德的一部分。公德、私德一同顾及，才是完整的道德。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">独善其身何以妨碍公益</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>私德公德，本并行不悖者也。然提倡之者既有所偏，其末流或遂至相妨。若微生亩讥孔子以为佞，公孙丑疑孟子以好辩。此外道浅学之徒，其不知公德，不待言矣。而大圣达哲，亦往往不免。吾今固不欲摭拾古人片言只语有为而发者，擿之以相诟病。要之吾中国数千年来，束身寡过主义，实为德育之中心点。范围既日缩日小，其间有言论行事，出此范围外，欲为本群本国之公利公益有所尽力者。彼曲士贱儒，动辄援不在其位不谋其政等偏义，以非笑之，挤排之。谬种流传，习非胜是，而国民益不复知公德为何物。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">微生亩讥孔子：</span>《论语·宪问》记微生亩讥孔子四处奔走，似为卖弄口才。孔子答说自己厌恶固执。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">公孙丑疑孟子以好辩：</span>《孟子·滕文公下》记公都子以“外人皆称夫子好辩”发问。本篇称公孙丑，仍依原书。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">不在其位不谋其政：</span>见《论语·泰伯》《宪问》。梁启超批评拿这句话压制社会成员关心公共事务。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">习非胜是：</span>积习既深，错误反而压倒了正确的见解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>私德和公德原本可以同时践行，彼此并不冲突。但倡导者既然偏重一面，到了后世，就可能演变成彼此妨碍。比如微生亩讥讽孔子好用口才，公孙丑怀疑孟子喜好辩论。对这些没有深入其中、学识浅薄的人，不懂公德，自然不必再说。就是才德高明、见识通达的人，也往往未能免于这种偏向。我现在并不想拣取古人在特定情境下说的片言只语，拿来相互指摘。总的说来，中国几千年来的道德教育，始终以约束自己、少犯过错为中心。这个范围越缩越小。有人的言行超出这一范围，想为群体和国家的共同利益尽一份力，那些见识狭窄的读书人就动不动搬出“不在其位，不谋其政”等话，只取其一面来讥笑、排斥人家。错误的观念传下来，大家惯于把错的当成对的，国民更加不知道公德是什么了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">享共同权利，就欠共同责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今夫人之生息于一群也，安享其本群之权利，即有当尽于其本群之义务。苟不尔者，则直为群之蠹而已。彼持束身寡过主义者，以为吾虽无益于群，亦无害于群。庸讵知无益之即为害乎？何则？群有以益我，而我无以益群，是我逋群之负而不偿也。夫一私人与他私人交涉，而逋其所应偿之负，于私德必为罪矣。谓其害之将及于他人也；而逋群负者，乃反得冒善人之名，何也？使一群之人，皆相率而逋焉，彼一群之血本，能有几何？而此无穷之债客，日夜蠹蚀之而瓜分之，有消耗，无增补，何可长也？然则其群必为逋负者所拽倒，与私人之受累者同一结果；此理势之所必然矣！今吾中国所以日即衰落者，岂有他哉？束身寡过之善士太多，享权利而不尽义务，人人视其所负于群者如无有焉。人虽多，曾不能为群之利，而反为群之累，夫安得不日蹙也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">逋群之负：</span>拖欠对共同体的责任。逋即逃避、拖欠。负即负债。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">血本：</span>投入的本钱。在这个比喻中指支撑共同生活、同时可被耗损的公共资源。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">日蹙：</span>一天天变得困窘。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>一个人生活在共同体中，安享共同体带来的权利，就有义务为共同体尽力。否则，这人就只是蛀蚀群体的虫子。主张约束自己、少犯过错的人以为，我虽对群体没有益处，至少也没有害处。他们哪里想到，没有益处本身就是害处呢？为何这样说？群体给了我好处，我却不为群体出力，就是欠下了对群体的债而不偿还。个人同个人来往，欠了应偿的债不还，按私德就算有罪，因为那会伤害别人。欠群体债的人，怎么反而可以顶着善人的名头呢？如果一个群体的人都跟着拖欠不还，它一共能有多少本钱？却有无数欠债的人日夜侵蚀、瓜分它，只有消耗、没有补充，怎么能持久呢？这样一来，群体必定被欠债的人拖垮，和私人受欠债的人拖累，结果完全一样。照情理和走势看，这都是必然的。现在中国为什么一天天走向衰落，难道还有别的缘故吗？约束自己、少犯过错的好人太多了。他们享有权利，却不尽义务，人人都把自己对群体所负的债当成没有。人虽多，既不能给群体带来好处，反而成了它的拖累，群体哪能不一天比一天困窘呢？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">从奉养父母到回报国群</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>父母之于子也，生之育之，保之教之。故为子者有报父母恩之义务，人人尽此义务，则子愈多者，父母愈顺，家族愈昌；反是则为家之索矣！故子而逋父母之负者，谓之不孝，此私德上第一大义，尽人能知者也。群之于人也，国家之于国民也，其恩与父母同。盖无群无国，则吾性命财产无所托，智慧能力无所附，而此身将不可以一日立于天地。故报群报国之义务，有血气者所同具也。苟放弃此责任者，无论其私德上为善人为恶人，而皆为群与国之蝥贼！譬诸家有十子，或披剃出家，或博弈饮酒；虽一则求道，一则无赖，其善恶之性质迥殊，要之不顾父母之养，为名教罪人，则一也。明乎此义，则凡独善其身以自足者，实与不孝同科。案公德以审判之，虽谓其对于本群而犯大逆不道之罪，亦不为过。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">家之索：</span>家业走向耗竭。索，尽。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">蝥贼：</span>危害庄稼的虫子。这里比喻享受公共资源而不尽义务的人。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">披剃：</span>剃发披袈裟出家。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">同科：</span>同列一科，这里指按同样的罪论处。下文“大逆不道”沿用判案比喻。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>父母生养子女，保护他们，教育他们。所以，做子女的有报答父母恩情的义务。人人都尽这一义务，子女越多，父母越称心，家族也越兴旺。反过来，家就会耗尽。子女欠父母的债而不还，就叫不孝。这是私德中头一等道理，人人都懂。共同体之于个人、国家之于国民，给人的恩惠同父母一样。没有共同体和国家，我们的生命和财产就无处托付，才智、能力也没有可以依托之处，我们甚至一天都不能在世上立足。所以，回报共同体、回报国家，是每个有血气的人都要尽的义务。如果放弃这种责任，无论私德上是好人还是恶人，都是蛀蚀共同体和国家的害虫。譬如一个家中有十个儿子，有的剃发出家，有的赌博酗酒。一边是求道，一边是无赖行径，善恶性质相去很远，但二者既都不管父母的奉养，按名教看都是一样有罪。懂了这一层，就知道只顾修好自己的品行、便自以为足的人，其实和不孝的人犯了同样的过错。照公德的准则去审判，即使说他对共同体犯了大逆不道的罪，也不为过。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">官员廉洁还须办理公事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>某说部寓言，有官吏死，而冥王案治其罪者，其魂曰：「吾无罪，吾作官甚廉。」冥王曰：「立木偶于庭，并水不饮，不更胜君乎？于廉之外一无所闻，是即君之罪也。」遂炮烙之。欲以束身寡过为独一无二之善德者，不自知其已陷于此律而不容赦也。近世官箴，最脍炙人口者三字，曰：「清、慎、勤。」夫清、慎、勤岂非私德之高尚者耶？虽然，彼官吏者，受一群之委托而治事者也。既有本身对于群之义务，复有对于委托者之义务，曾是清、慎、勤三字，遂足以塞此两重责任乎？此皆由知有私德，不知有公德，故政治之不进，国华之日替，皆此之由。彼官吏之立于公人地位者且然，而民间一私人更无论也。我国民中无一人视国事如己事者，皆公德之大义，未有发明故也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">说部：</span>小说一类的著作。本文并未标明书名。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">炮烙：</span>以烧热的金属灼烫身体的酷刑。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">官箴：</span>劝诫官员的规范或文章。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">塞此两重责任：</span>尽到对群体、对委托者两重责任。塞，sè，满足、尽到。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">国华之日替：</span>国家的光彩和声誉日渐衰减。替，衰退。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有部小说讲了个寓言。有个官员死后，冥王来审问他的罪过。死者说：“我无罪，我做官很廉洁。”冥王说：“立个木头人在公堂上，连一口水都不喝，不比你还强吗？除了廉洁，再没听说你办成过什么事，这就是你的罪。”于是让他受炮烙之刑。想把约束自己、少犯过错当作唯一美德的人，自己还不知道已触犯了这一条准则，不能免罪。近世做官的规戒，以“清、慎、勤”三个字最为人们称道。廉洁、谨慎、勤恳，难道不是高尚的私德吗？但官员是受共同体委托来办事的人。他自己对共同体已有义务，又对委托他的人负有义务，难道清、慎、勤三个字，便足以尽到两重责任吗？这一切都是只知私德、不知公德所致，政治得不到改善、国家的声誉日渐衰退，缘故都在这里。站在公共职位上的官员尚且如此，民间的普通人就更不用说了。我们的国民中没有一个把国事看作自己的事，正因为公德的大道理还没有得到阐发。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">道德形式随群体处境而异</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且论者亦知道德所由起乎？道德之立，所以利群也。故因其群文野之差等，而其所适宜之道德，亦往往不同。而要之以能固其群，善其群，进其群者为归。夫英国宪法，以侵犯君主者为大逆不道；（各君主国皆然）法国宪法，以谋立君主者为大逆不道；美国宪法，乃至以妄立贵爵名号者为大逆不道。（凡违宪者，皆大逆不道者也）其道德之外形相反如此，至其精神则一也。一者何？曰：为一群之公益而已。乃至古代野蛮之人，或以妇女公有为道德，（一群中之妇女，为一群中之男子所公有物，无婚姻之制也。古代斯巴达尚不脱此风。）或以奴隶非人为道德，（视奴隶不以人类，古贤柏拉图，亚里士多德皆不以为非，南北美战争以前，欧美人尚不以此事为恶德也。）而今世哲学家，犹不能谓其非道德。盖以彼当时之情状，所以利群者，惟此为宜也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">英国、法国、美国宪法：</span>几例旨在说明各国制度不同。作者以“大逆不道”概括其差异，并非逐条引述三国相同的罪名。美国宪法第一条第九款禁止联邦授予贵族头衔。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">妇女公有：</span>原文的社会演进举例及作者夹注，使用了晚清进化论的阶段划分。关于斯巴达婚制，宜理解为该论述的材料。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">南北美战争：</span>本段谈废奴，所指为美国南北战争。原文关于战前欧美态度的一概之论，服务于作者的举例。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>议论这件事的人，知道道德究竟从哪里来吗？设立道德，是为了使共同体受益。各个共同体的文明发展程度不同，适宜于它们的道德也常常不同。总的目标是巩固共同体，使它变好，让它进步。英国宪法把侵犯君主看成大逆不道。（立君主的国家都这样。）法国宪法把谋立君主看成大逆不道。美国宪法甚至把擅设贵族爵号看成大逆不道。（凡违反宪法的都属大逆不道。）它们的道德在外在形式上如此相反，至于根本精神，却是相同的。相同的是什么呢？都是为了各自共同体的公共利益。甚至被称为野蛮的古代人，有以妇女公有为道德的。（一群中的女子被同一群的男子共同占有，没有婚姻制度。古代斯巴达还没有脱离这种风俗。）有以不把奴隶当人为道德的。（古代的贤哲柏拉图、亚里士多德，并不认为把奴隶排除在人类之外有什么不对。美洲南北战争以前，欧美人还不认为此事是恶德。）今天的哲学家仍不能说这些根本不是道德。按作者的解释，那是因为对于当时的社会，这些做法被认为最有利于群体。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">公利作为准绳，条目可以变</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则道德之精神，未有不自一群之利益而生者。苟反于此精神，虽至善者，时或变为至恶矣。（如自由之制，在今日为至美，然移之于野蛮未开之群，则为至恶。专制之治，在古代为至美，然移之于文明开化之群，则为至恶。是其例证也。）是故公德者，诸德之源也。有益于群者为善，无益于群者为恶。（无益而有害者为大恶，无害亦无益者为小恶。）此理放诸四海而准，俟诸百世而不惑者也。至其道德之外形，则随其群之进步以为比例差。群之文野不同，则其所以为利益者不同，而其所以为道德者亦自不同。德也者，非一成而不变者也。（吾此言颇骇俗，但所言者，德之条理，非德之本原。其本原固亘万古而无变者也。读者幸勿误会。本原惟何？亦曰利群而已。）非数千年前之古人所能立一定格式以范围天下万世者也。（私德之条目变迁较少，公德之条目变迁尤多。）</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">固其群，善其群，进其群：</span>分别指维持共同体运作、改善共同生活、推动共同体进步。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">放诸四海而准，俟诸百世而不惑：</span>化用《中庸》“放诸四海而皆准”“百世以俟圣人而不惑”。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">比例差：</span>随着群体发展水平不同而相应变化。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">条理、本原：</span>条理是可以变化的具体原则和要求，本原是作者所谓“利群”的根本依据。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这样看来，道德的精神无不产生于共同体的利益。要是背离了这一精神，即使原来是极好的事，有时也会变成极大的恶。（如自由的制度，在今天好极了，若移到尚未开化、被称为野蛮的共同体，就成了极恶之事。专制的统治在古代好极了，若移到文明开化的共同体，就成了极恶之事。这就是例证。）所以，公德是其他各种德行的源头。对共同体有益的是善，对共同体没有益处的是恶。（无益而有害，是大恶；既无害也无益，是小恶。）这条道理用在各处都合适，等到百世之后也不会有疑问。至于道德的外在形式，却随着共同体前进的程度而变化。共同体的发展程度不同，什么对它有益就不同，什么算是道德也自然不同。道德不是定下来就永远不变的。（我这话颇为惊世骇俗。但我说的是道德的具体条理，不是道德的本源。它的本源从古到今不会改变。请读者不要误会。这个本源是什么呢？仍是有利于共同体。）几千年前的人不能订一个固定样式，把全天下和所有后世都管住。（私德条目的变化较少，公德条目的变化尤其多。）</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">今日的国民应当寻找新道德</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则吾辈生于此群，生于此群之今日，宜纵观宇内之大势，静察吾族之所宜，而发明一种新道德，以求所以固吾群、善吾群、进吾群之道。未可以前王先哲所罕言者，遂以自画而不敢进也。知有公德，而新道德出焉矣，而新民出焉矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">发明：</span>阐发、揭明。这里并不限于创造先前从未出现的观念。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">自画：</span>自行划定界限，把行动限制在界内。可参看《论语·雍也》冉求章。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">新民：</span>在旧有习惯的基础上更新自身、能承担公民责任的国民，也是全书的核心概念。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这样，我们既生在这个共同体，又活在它的今天，就应当放眼观察世界大势，静下心考察什么适合我们的民族，阐发一种新道德，寻找巩固它、改善它、推动它进步的办法。不能仅仅因为古代的贤君和哲人很少谈到这些事，就画地自限，不敢向前。一旦知道了公德，新道德就会出现，新国民也会由此而生。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">作者夹注　道德革命</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>（今世士夫谈维新者，诸事皆敢言新，惟不敢言新道德，此由学界之奴性未去，爱群爱国爱真理之心未诚也。盖以为道德者，日月经天，江河行地，自无始以来，不增不减。先圣昔贤，尽揭其奥，以诏后人，安有所谓新焉旧焉者。殊不知道德之为物，由于天然者半，由于人事者亦半。有发达，有进步，一循天演之大例。前哲不生于今日，安能制定悉合今日之道德？使孔、孟复起，其不能不有所损益也亦明矣。今日正当过渡时代，青黄不接，前哲深微之义，或湮没而未彰，而流俗相传简单之道德，势不足以范围今后之人心。且将有厌其陈腐，而一切吐弃之者。吐弃陈腐，犹可言也。若并道德而吐弃，则横流之祸曷其有极，今此祸已见端矣。老师宿儒或忧之，劬劬焉欲持宋元之余论以遏其流。岂知优胜劣败，固无可逃！捧坏土以塞孟津，沃杯水以救薪火，虽竭吾才，岂有当焉？苟不及今急急斟酌古今中外，发明一种新道德者而提倡之，吾恐今后智育愈盛，则德育愈衰，泰西物质文明尽输入中国，而四万万人且相率而为禽兽也。呜呼！道德革命之论，吾知必为举国之所诟病。顾吾特恨吾才之不逮耳！若夫与一世之流俗人挑战决斗，吾所不惧，吾所不辞。世有以热诚之心爱群爱国爱真理者乎？吾愿为之执鞭以研究此问题也。）</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">天演：</span>演化。此处将道德规范的改变放进晚清流行的演进观念中来理解。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">青黄不接：</span>旧粮吃尽、新粮未熟。比喻旧规未废而新规范尚未建立。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">捧坏土以塞孟津：</span>坏，pī，此处指未烧的砖瓦坯、土块。孟津是黄河渡口。以一捧土塞孟津，比喻力量很小而无济于事。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">沃杯水以救薪火：</span>用一杯水扑灭一堆柴火，化用《孟子·告子上》杯水车薪的比喻。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">四万万人：</span>四亿人，晚清常用的中国人口概数。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">执鞭：</span>替人执鞭驾车，引申为甘愿为人效劳。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>（今天谈变法维新的士大夫，样样都敢说要推新，只是不敢说要有新道德。这是因为学界还没有摆脱盲从的习气，爱群、爱国、爱真理的心也还不真切。他们大概以为，道德就像日月行过天空、江河流过大地，自来不增不减，先贤早把它的奥妙全都揭示给后人，哪里还有什么新旧之分？却不明白，道德一半出于自然，一半出于人事。它能发展，能进步，同样遵循演进的规律。古代哲人没有生在今天，怎么能够制定一套完全适用于今天的道德？即使孔子、孟子复生，也显然不能不作增删。现在正逢过渡时代，新旧不相衔接。古代哲人深微的道理，有些已埋没，没有明白地传下来。世俗相传的简单道德，也控制不住今后的人心了。将来还会有人嫌它陈旧，把这一切全部摒弃。扔掉陈旧的东西，尚可说得过去。若连道德也一并抛掉，那么失去约束、放纵横流的祸害哪会有尽头？现在，这种祸害已经露出端倪。年长的学者忧虑这点，劳心费力，想用宋元儒者留下的旧说截住这股潮流。哪里知道，优胜劣败原是无法逃避的！用一捧土堵黄河渡口，用一杯水浇一堆燃烧的柴，哪怕使尽力气，又怎么抵得上？如果不趁现在赶紧斟酌古今中外的观念，阐发新道德并加以提倡，我恐怕以后越重视智育，德育越衰弱。西方的物质文明都传进了中国，四万万中国人却将相继沦为禽兽。唉！我知道，一说要革新道德，必为举国所指斥。我只恨自己才力不足！至于向一世的流俗挑战，与他们决斗，我不畏惧，也不推辞。世间有怀着热诚之心爱群、爱国、爱真理的人吗？我愿为他执鞭效劳，共同研究这个问题。）</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">以利群统摄全篇</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公德之大目的，既在利群，而万千条理，即由是生焉。本论以后各子目，殆皆可以利群二字为纲，以一贯之者也。故本节但论公德之急务，而实行此公德之方法，则别著于下方。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">48　</span><span class="note-term">以后各子目：</span>指《新民说》接续此节的各个分题。旧版下接第六节《论国家思想》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公德的大目标既是使共同体受益，种种具体的原则和要求，就都由此产生。本文以下各项大概都能以“利群”二字作纲领，一以贯之。所以本节只说为什么要急于讲公德，实行公德的方法，另在后面的篇章说明。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>全收第五节，自“我国民所最缺者”至“则别著于下方”。正文据维基文库转录并对读商务印书馆本印刷页19—26，按义理分节，增标题、调整标点并转简体。小字夹注在原文、今译中分别加括号保留；长夹注单列阅读小节。</p><p>旧版开篇“此西儒亚里士多德之言”为双行小字，电子本连入正文。此处依影印本用括号和句号还原层次。文中公孙丑的称名，以及作者对各国法律、斯巴达和奴隶制的叙述，按原文保留，并在相关段落注释说明。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://commons.wikimedia.org/wiki/File:NLC416-06jh007070-1691_%E6%96%B0%E6%B0%91%E8%AA%AA_%E7%AC%AC1%E5%8D%B7.pdf">商务印书馆本《新民说》第一卷影印</a>：民国商务印书馆《饮冰室丛著》第一种，大字本《新民说》，印刷页19—26（PDF第25—32页），载完整第五节正文及双行小字。</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%96%B0%E6%B0%91%E8%AA%AA/%E7%AC%AC%E4%BA%94%E7%AF%80">维基文库《新民说》第五节</a>：电子转录，用于录入及对读正文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

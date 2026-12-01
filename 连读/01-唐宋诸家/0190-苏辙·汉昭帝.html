@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>汉昭帝 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">汉昭帝</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第十一篇</span></p>
+  <p class="book-intro">把汉昭帝识破谗言的早慧，与周成王长久在位的经历相比，讨论辅政大臣引导年少君主学习的责任。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>判断谗言与养成治国能力</span></a></li><li><a href="#section-002"><span>辅臣该把什么带进宫廷</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">判断谗言与养成治国能力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>周成王以管、蔡之言疑周公，及遭风雷之变，发金縢之书，而后释然，知其非也。汉昭帝闻燕王之谮，霍光惧不敢入。帝召见光，谓之曰：「燕王言将军都郎，道上称跸，又擅调益幕府校尉。二事属尔，燕王何自知之。且将军欲为非，不待校尉。」左右闻者皆伏其明，光由是获安，而燕王与上官皆败。故议者以为昭帝之贤于成王。然成王享国四十馀年，治致刑措。及其将崩，命召公、毕公相康王，临死生之变，其言琅然不乱。昭帝享国十三年，年甫及冠，功未有见于天下，其不及成王者亦远矣。天寿虽出于天，然人事常参焉。故吾以为成王之寿考，周公之功也；昭帝之短折，霍光之过也。昔晋平公有蛊疾，医和视之曰：「是谓近女，非鬼非食，惑以丧志。良臣将死，天命不宥。」「国之大臣，受其宠禄，而任其大节，有灾祸兴而无改焉，必受其咎。」以此讥赵孟，赵孟受之不辞，而霍光何逃焉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">金縢：</span>用金属封缄存放文书的器具。此指《尚书·金縢》所记周公愿代武王承受疾厄的事。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">称跸：</span>清道，禁人通行。燕王借此指控霍光僭用皇帝仪仗。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">刑措：</span>刑罚搁置不用，形容治理有成。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周成王因管叔、蔡叔的言论怀疑周公，遭遇风雨雷电的异变，打开金縢所藏的文书，才释然，知道传言不实。汉昭帝听说燕王诬告霍光，霍光害怕，不敢进宫。昭帝召他进见，说燕王所告的两件事，一是将军都郎伍中清道戒严，二是将军擅自给幕府调添校尉，都刚刚发生，燕王从何听说？再说将军真有不轨之意，也用不着靠几个校尉。左右听了都佩服他的明察，霍光由此得安，燕王、上官氏都败亡。因而议论的人认为昭帝超过成王。可是成王在位四十多年，天下治得刑罚几乎不用。将死时嘱召公、毕公辅佐康王，面对生死之变，说话明白，毫无错乱。昭帝在位十三年，年纪刚及成年，还没有显出什么功业，和成王比起来也差得远。寿数虽取决于天，人事也常参与其中。所以我认为成王长寿有周公的功劳，昭帝早逝有霍光的责任。昔日晋平公患蛊疾，医和看了说，这是太亲近女色所致，既不是鬼怪也不是饮食，是沉迷得丧失了意志。贤臣将死，上天也不宽免。大臣得君主优厚的俸禄，承担国君治国的大事，有灾祸发生却无法使君主改正，就得承受责备。这话是针对赵孟说的，赵孟坦然接受，霍光怎么能逃避这一责任？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">辅臣该把什么带进宫廷</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>成王之幼也，周公为师，召公为保，左右前后皆贤臣也。虽以中人之资，而起居饮食，日与之接，逮其壮且老也，志气定矣，其能安富贵易生死，盖无足怪者。今昭帝所亲信，惟一霍光。光虽忠信笃实，而不学无术。其所与国事者，惟一张安世，所与断几事者，惟一田延年。士之通经术、识义理者，光不识也。其后虽闻久阴不雨之言，而贵夏侯胜，感蒯聩之事，而贤隽不疑，然终亦不任也。使昭帝居深宫，近嬖幸，虽天资明断，而无以养之，朝夕害之者众矣，而安能及远乎。人主不幸，未尝更事而履大位，当得笃学深识之士日与之居，示之以邪正，晓之以是非，观之以治乱，使之久而安之，知类通达，强立而不反，然后听其自用而无害。此大臣之职也。不然，小人先之，悦之以声色犬马，纵之以驰骋田猎，侈之以宫室器服。志气已乱，然后入之以谗说，变乱是非，移易白黑，纷然无所不至。小足以害其身，而大足以乱天下。大臣虽欲有言，不可及矣。</p><p>《语》曰：「君子学道则爱人，小人学道则易使。」故人必知道而后知爱身，知爱身而后知爱人，知爱人而后知保天下。故吾论三宗享国长久，皆学道之力。至汉昭帝，惜其有过人之明，而莫能导之以学。故重论之，以为此霍光之过也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">中人：</span>才智寻常的人。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">久阴不雨：</span>夏侯胜以天气久阴无雨劝谏昌邑王，后来受到霍光器重。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">强立而不反：</span>有了能独立守持的志向，无须再回到时时由人扶持的状态。与《礼记·学记》相关。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>成王年幼，周公作师、召公作保，前后左右都是贤臣。即使才质普通，饮食起居天天与他们接触，直到壮年、老年，志气自然安定，能安处富贵、轻看生死也不奇怪。昭帝信赖的只有霍光。霍光虽然忠诚厚道，却没有受过足够的学问训练。他商量政事只有张安世，决定机要只有田延年。通晓经术、明白义理的士人，霍光并不认识。后来虽因久阴不雨的议论器重夏侯胜，因为蒯聩的旧事看重隽不疑，却始终没让他们担负教养昭帝的责任。这使昭帝深居宫中，亲近近幸，虽天生聪慧果断，却得不到涵养，日夜伤害他的因素倒很多，怎能长久呢？君主不幸没有历练便登帝位，应让学问深厚、见识通达的人每天与他相处，指明邪正、讲明是非，用具体事情让他看到治乱。经年累月，君主安于正道，能举一反三，志向强而坚定，然后任他自己决策也不会有害。这是辅国大臣的职分。否则小人抢先，用音乐美色和犬马取悦他，让他纵情驰猎，纵容他奢靡于宫殿、用具和服饰。志向已经混乱，又灌入谗言，颠倒是非、混淆黑白，各种坏事都可能发生。小则伤害君主自身，大则搅乱天下，大臣那时想进言也来不及了。</p><p>《论语》说，居上位的人学习道便会爱护别人，居下位的人学习道便易于共事。人明白了道，就懂得爱护自身；懂得爱护自身，就懂得爱人；懂得爱人，就懂得保住天下。因此我论商代三宗能长久在位，都得力于学习正道。到了汉昭帝，遗憾的是他有过人的明察，却没有人用学问引导他。为此再谈一次，认定这是霍光的过失。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本把篇首“金縢”讹作“金滕”，又将“成王之幼也”前一字转录作拉丁字母“Ｉ”，依四库本改正。下文以“天寿”承接昭帝短寿，四库电子本误作“夭寿”。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B702#%E6%BC%A2%E6%98%AD%E5%B8%9D">《历代论》卷2·漢昭帝</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B708">《栾城后集》卷8</a>：四库全书本，参校篇目及正文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

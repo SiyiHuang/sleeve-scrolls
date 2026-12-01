@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>材论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAQcAA0AAAAABqQAAAPOAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYUBHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhu6BVFUS2KALwtsQ9SC9hchhhnKEInMXO69zRFDfc3GzXEUKA4YC534KTdBPL+/b869nwspgRFiApi2bYNSEELc0DaJne+v3v/N7c8aj0y8OMU0iXizm1sGGXJvOSYK/f/3k+7KPi+OTyBtzY0ZL+onLVJs+I8vgQfWPMtmU91tC3atRikUwX7fZ0R1cQY9l8wdmysRWlwS9wNm8vkLROXqUv2lf6tA3xN8t9Rup7HLplup1khC+AUzoVZBw9EABZBjbo0hTAwGl7ZNZxhB+MpbsChExFnRY7+3mj0Wh2wj3IhY9YgyIsWIUsdttRFiOZ/4TrpciFrRpkd0RF2CR9xXrvdXgUeiS3kkfBX7wojYvLJK2na7JbYzTQ0TeVQzKS/kWvl45qqfaeL/NTgyfFfu2A6qXf2haqE4nqJk/v4AeJYDoBSCkjMvY8gBrqUWtjUH2NJBOw/yuEyqpE4QCvKBFiylRu1QHpnJmAHsSikzcqM0aqt1B38Ix3hKRkTXMbvXJwR8QKcTgimeyUJXutE60FmFJFZUR4Hp4s8wpakWK4YpnY4/5FIMnhFUpP3Kigtna7eh78cOWtLM9VYexV282a/L0CxfD/JRNo4nqF3wkYstajBw+G/h2V+8xVmt1Vz1VW5i39e7touFUUookBEPuEPNLESSjrb6AiwhYo2NA6i6MScFcuJAMZk23eke7u6s1mxRkxigJjnIfKaz2Zxh4Bh5K2qOATfTlAH85fuYeYU/jVOibCBmxCBoM1EoFK58yA7++bNg52MPO9gGCxtYYgG79i8FAcpfDKJnLY2RLNFGUhDstdpebkR7JG27vP2+lwKMN4MA3EjCIkvKNhcoDvfYGpTQAKYJ8Nf6UZJhQK2oDoDqOgXppK5bA7AAvMJG6+47APMFetqMoBfIAQIgH8oFYpAI6OkOwIIBKNySWAA5AqCgjqbPkfYpAjjsu8u1zmWXd86HQ+tXgItEXde3y/m93tGRABoFgEBEqVcLziAis5CVvjAHNPAjDgbTqFicQBNoG0KCk6HwYnFe6+YtZFhZ8jdsxAQ/L4oSQ11VVYfEt67pQuZMGZfqTmPQlCFDJhNyolGoQoH0YgHMF1PwT9mZmcVCkbOvPuv4R3xw4c32pIqIeUX03dK+BdE4vBnSVVbVUDWgcoS+jDGkRqSsltLt3G15M2BLGxmWwlCHVkjSLfxlTwMyMXUztbF3sDW1c4l4luMcmWsoU1dfBYvK3WGTtOMnKiqK5gtjACt7f9ViogDAPJEJ2sUH4v0/Wz6qX2n26gYga6OqpzkDAAA=) format("woff2");unicode-range:U+2B370;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">材论</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">识才、试才与用才</span></p>
+  <p class="book-intro">本文用马与弩箭说明两种制度失灵：没有合适的场合，很难发现人才；即使找到人才，用错地方也看不到成效。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>在位者的三种蒙蔽</span></a></li><li><a href="#section-002"><span>才干要在合适的任务中验证</span></a></li><li><a href="#section-003"><span>不同的人才须放在适当岗位</span></a></li><li><a href="#section-004"><span>当前为何先求才、用才</span></a></li><li><a href="#section-005"><span>有用才之志才有人才可见</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">在位者的三种蒙蔽</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下之患，不患材之不众，患上之人不欲其众；不患士之不欲为，患上之人不使其为也。夫材之用，国之栋梁也，得之则安以荣，失之则亡以辱。然上之人不欲其众、不使其为者，何也？是有三蔽焉。其尤蔽者，以为吾之位可以去辱绝危，终身无天下之患，材之得失，无补于治乱之数，故偃然肆吾之志，而卒入于败乱危辱，此一蔽也。又或以谓吾之爵禄贵富，足以诱天下之士，荣辱忧戚在我，吾可以坐骄天下之士，将无不趋我者，则亦卒入于败乱危辱而已，此亦一蔽也。又或不求所以养育取用之道，而𫍰𫍰然以为天下实无材，则亦卒入于败乱危辱而已，此亦一蔽也。此三蔽者，其为患则同，然而用心非不善而犹可以论其失者，独以天下为无材者耳。盖其心非不欲用天下之材，特未知其故也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">三蔽：</span>下文三种妨碍用才的成见。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">治乱之数：</span>国家治乱的规律与趋势。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">偃然：</span>骄矜自安的样子。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">𫍰𫍰然：</span>相当于「諰諰然」，有所忧惧而议论的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下的忧患，不在于人才不多，而在于居于上位的人不希望人才多；不在于读书人不想做事，而在于上位者不给他们做事的机会。人才的作用如国家的栋梁，得到他们国家就安宁而有荣誉，失去他们国家就灭亡而蒙羞。然而上位者不希望人才多，又不让他们做事，是为什么？有三种蒙蔽。最严重的一种，以为自己的地位可以避开耻辱与危险，这一生不会遇到天下的祸患，得不得人才对天下的治理或动乱也无关紧要，于是安然放纵自己的意志，最终陷于败乱、危险和耻辱，这是第一种。又有的以为我的官爵俸禄富贵，足以引诱天下的士人，荣辱和忧乐都在我手中，可以稳坐着傲视天下的士人，他们都会来投奔我，结果也只落到败乱危险和耻辱。这也是一种。还有的根本不寻求培养、选拔、任用人才的方法，就忧心地认定天下确实没有人才，最终也落到败乱危险耻辱的境地。这也是一种。三种蒙蔽造成的祸患相同，不过本意并不坏、还有余地讨论其过失的，只有以为天下没有人才的一种。他本意并非不想任用天下的人才，只是不懂其中的缘故。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">才干要在合适的任务中验证</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且人之有材能者，其形何以异于人哉？惟其遇事而事治，画策而利害得，治国而国安利，此其所以异于人也。上之人苟不能精察之、审用之，则虽抱皋、夔、稷、契之智，且不能自异于众，况其下者乎？世之蔽者方曰：“人之有异能于其身，犹锥之在囊，其末立见，故未有有其实而不可见者也。”此徒有见于锥之在囊，而固未睹夫马之在厩也。驽骥杂处，饮水食刍，嘶鸣蹄啮，求其所以异者蔑矣。及其引重车，取夷路，不屡策，不烦御，一顿其辔而千里已至矣。当是之时，使驽马并驱，则虽倾轮绝勒，败筋伤骨，不舍昼夜而追之，辽乎其不可以及也，夫然后骐骥騕袅与驽骀别矣。古之人君，知其如此，故不以天下为无材，尽其道以求而试之，试之之道，在当其所能而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">皋、夔、稷、契：</span>传说虞舜时代的贤臣皋陶、夔、后稷、契。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">锥之在囊：</span>锥置于囊中，尖端就会露出。事见《史记·平原君虞卿列传》。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">策、御：</span>鞭策马匹；驾驭。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">騕袅、驽骀：</span>良马名；劣马。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有才能的人，外表与别人有什么区别呢？只是他遇到事情能把事办妥，筹划谋略能把利害考虑得当，治理国家能使国家安定获益，这些地方才与别人不同。上位者如果不能细致考察、审慎任用，即便有皋陶、夔、后稷、契那样的智慧，也不能自己在众人中显出不同，何况比他们差一点的呢？世间有成见的人总说：「人身上有出众的才能，就像锥子装在囊里，尖儿立即就会露出来，从来没有真有本领而无法看见的。」这种人只看到囊中的锥子，却没观察马厩里的马。劣马与千里马混在一起，饮水吃草，嘶叫、踢咬，找不到它们有什么分别。到了拉重车走平坦大道的时候，良马不需一再鞭打，也不费驾驭者力气，只须一勒缰绳，千里就到了。这个时候，让劣马同时出发，就是车轮倾覆、缰绳断裂、筋骨受损，日夜不停追赶，也远远及不上。到这时，良马和劣马才分辨开来。古代君主知道这个道理，所以不说天下没有人才，而尽一切办法找人、试人。试用方法就在于给他适合才能的任务。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">不同的人才须放在适当岗位</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫南越之修簳，簇以百炼之精金，羽以秋鹗之劲翮，加强弩之上而彍之千步之外，虽有犀兕之捍，无不立穿而死者，此天下之利器，而决胜觌武之所宝也，然用以敲扑，则无以异于朽槁之梃。是知虽得天下之瑰材桀智，而用之不得其方，亦若此矣。古之人君，知其如此，于是铢量其能而审处之，使大者小者、长者短者、强者弱者无不适其任者焉。如是则士之愚蒙鄙陋者，皆能奋其所知以效小事，况其贤能智力卓荦者乎！呜呼，后之在位者，盖未尝求其说而试之以实也，而坐曰天下果无材，亦未之思而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">修簳、簇：</span>修，长；簳为箭杆。簇即镞，此处按安装箭头理解。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">羽以秋鹗之劲翮：</span>用秋鹗坚劲的长羽做箭尾。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">彍、觌武：</span>彍读 guō，张开弓弩，引申为发箭；觌武，在武事中展露力量。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">铢量：</span>像用称量极小重量的铢一样，仔细衡量。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>南越出产的长箭杆，装上百炼的精金箭头，配上秋鹗坚劲的羽毛，把这样的箭搭在强弩上，张弩发向千步以外，即使是有坚皮护体的犀牛，也会立刻被箭穿透而死。这是天下的利器，是决胜用武时看重的东西。可把它拿来敲打，与腐朽干枯的木棍并无不同。可见即使得到了天下特别卓异的人才，如果任用不得方法，就和这个情形一样。古时君主知道这一点，就精细衡量各人的本领，慎重安排职责，使能力有大小、长短、强弱之分的人都能得到合适的任用。这样，即使愚昧浅陋的士人，也能尽力拿自己的所知做些小事，何况贤能而智慧出众的人？唉，后世居于上位的人不曾寻求这种道理，依实情试验，就安坐着说天下确实无人可用，只是没好好想过罢了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">当前为何先求才、用才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：“古之人于材有以教育成就之，而子独言其求而用之者，何也？”曰：因天下法度未立之后，必先索天下之材而用之。如能用天下之材，则能复先王之法度，能复先王之法度，则天下之小事无不如先王时矣，况教育成就人材之大者乎？此吾所以独言求而用之之道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">成就：</span>培养使之有成。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">法度未立：</span>这里指作者所设的前提，合于先王原则的制度还没有建立。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说：「古人对人才有一套培养使其有成的办法，您怎么只说寻求和任用人才呢？」我回答：因为天下的制度还没有建立，必须先招求人才、加以任用。如果能任用天下的人才，便能恢复先王的制度。能恢复先王的制度，就连天下小事都能办得像先王时一样了，更何况培养成就人才这种大事呢？这就是我只谈求才和用才之道的原因。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">有用才之志才有人才可见</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>噫！今天下盖尝患无材。吾闻之，六国合从，而辩说之材出；刘、项并世，而筹画战斗之徒起；唐太宗欲治，而谟谋谏诤之佐来。此数辈者，方此数君未出之时，盖未尝有也，人君苟欲之，斯至矣，天下之广，人物之众，而曰果无材可用者，吾不信也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">合从：</span>合纵，六国联合抵抗秦国。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">刘、项：</span>楚汉相争的刘邦、项羽。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">谟谋谏诤：</span>筹谋策划和进言规劝。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉！当今天下大概是真在担忧没有人才吧。可我听说，六国合纵，善辩说的人才就出现了；刘邦、项羽同处一世，能筹划和作战的将士便起来了；唐太宗想要天下治理得好，能谋划和直言规劝的辅臣便来了。这几批人，在那几位君主出来之前，好像不曾有过。君主如果想要，他们就来了。天下如此广大，人物如此众多，却说真没有人才可用，我不相信。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《王临川集》卷六十四录文为底本，对校四库本同卷。底本「广之千步」的「广」据四库本作「彍」，连强弩而言，指张弓发射。「骐骥袅」据四库本补作「骐骥騕袅」，均为良马。篇末六国、刘项与唐太宗是作者所选的例子，马行千里、弩射千步则是论证中的夸示。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7064#%E6%9D%90%E8%AB%96">《王临川集》卷64 · 材论</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7064">《临川文集》（四库全书本）卷64</a>：同卷对校录文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

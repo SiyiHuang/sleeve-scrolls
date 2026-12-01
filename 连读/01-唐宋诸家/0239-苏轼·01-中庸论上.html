@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>中庸论上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">中庸论上</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《中庸论》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《中庸论》。从「道为什么越说越难懂」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇 · 道为什么越说越难懂</span></a></li><li><a href="#section-002"><span>上篇 · 怎样读《中庸》</span></a></li><li><a href="#section-003"><span>上篇 · 从真心乐之或从理解入手</span></a></li><li><a href="#section-004"><span>上篇 · 知善与乐善有什么分别</span></a></li><li><a href="#section-005"><span>上篇 · 在忧患中看出差别</span></a></li><li><a href="#section-006"><span>上篇 · 学道不可少诚</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇 · 道为什么越说越难懂</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>甚矣，道之难明也。论其著者，鄙滞而不通；论其微者，汗漫不可考。其弊始于昔之儒者，求为圣人之道而无所得，于是务为不可知之文，庶几乎后世之以我为深知之也。后之儒者，见其难知，而不知其空虚无有，以为将有所深造乎道者，而自耻其不能，则从而和之曰然。相欺以为高，相习以为深，而圣人之道，日以远矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">著、微：</span>著为显明处，微为幽微处。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">鄙滞、汗漫：</span>浅陋拘滞与茫无边际的两种偏失。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>道实在难以说明啊！只谈显明的地方，便容易浅陋、拘滞而不通；只谈幽微的地方，又容易茫无边际，无法查证。毛病从以往一些儒者开始。他们寻求圣人之道而没有所得，便费力写成令人看不懂的文章，希望后世以为他们深知圣人之道。后来的儒者看见文章难懂，不知道它其实空无所有，以为作者真的对道有深造诣，又羞于承认自己不懂，就跟着说对。彼此蒙骗而称高明，沿袭其说而称深刻，圣人的道就一天天远了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇 · 怎样读《中庸》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自子思作《中庸》，儒者皆祖之以为性命之说。嗟夫，子思者，岂亦斯人之徒欤？盖尝试论之。夫《中庸》者，孔氏之遗书而不完者也。其要有三而已矣。三者是周公、孔子之所从以为圣人，而其虚词蔓延，是儒者之所以为文也。是故去其虚词，而取其三。其始论诚明之所入，其次论圣人之道所从始，推而至于其所终极，而其卒乃始内之于《中庸》。盖以为圣人之道，略见于此矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">子思：</span>孔伋，传统以为《中庸》作者。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">孔氏之遗书：</span>这是苏轼对今见《中庸》成书形态的看法。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">内之：</span>内通“纳”，将前面的论说归入中庸。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>自子思作《中庸》以来，儒者都尊奉它为性命之学的根本。唉，子思也会是这样一类人吗？我曾试着分析它。《中庸》是孔门遗下、没有完成的书，要点不过三个。这三个是周公、孔子从而成为圣人的道理；空泛词句的蔓延，是儒者加上去的文饰。因此要去掉空话，留下三个要点。开头讨论从诚或明怎样入手，其后讨论圣人之道从哪里出发，再推到它的尽头，最后才把这些归入中庸。圣人之道大略可以在这里见到了。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上篇 · 从真心乐之或从理解入手</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《记》曰：“自诚明谓之性，自明诚谓之教。诚则明矣，明则诚矣。”夫诚者，何也？乐之之谓也。乐之则自信，故曰诚。夫明者，何也？知之之谓也。知之则达，故曰明。夫惟圣人，知之者未至，而乐之者先入，先入者为主，而待其余，则是乐之者为主也。若夫贤人，乐之者未至，而知之者先入，先入者为主，而待其余，则是知之者为主也。乐之者为主，是故有所不知，知之未尝不行。知之者为主，是故虽无所不知，而有所不能行。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">自诚明、自明诚：</span>《中庸》把从诚而明称为性，从明而诚称为教。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">乐之：</span>由衷感到乐于行道。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">达：</span>理解贯通。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《礼记》说：“从诚而达到明叫作性，从明而达到诚叫作教。诚就能明，明就能诚。”诚是什么？就是真心乐于它。真心乐于它，就自然相信它，所以叫诚。明是什么？就是理解它。理解就能通达，所以叫明。圣人还没有理解到的时候，爱好、乐于它的心已经先进去。先进去的居于主导，其余随后才来，乐于它的心就是主。贤人则不同，还没有乐于它时，理解已经先进入了。先进入的居于主导，其余随后才来，理解就是主。乐于它的心为主，便可能有些道理起初不懂，可一旦理解，没有不去实行的。以了解为主，即使没有什么不懂，却还有不能实行的事。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">上篇 · 知善与乐善有什么分别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子曰：“知之者，不如好之者，好之者，不如乐之者。”知之者与乐之者，是贤人、圣人之辨也。好之者，是贤人之所由以求诚者也。君子之为学，慎乎其始。何则？其所先入者，重也。知之多而未能乐焉，则是不如不知之愈也。人之好恶，莫如好色而恶臭，是人之性也。好善如好色，恶恶如恶臭，是圣人之诚也。故曰“自诚明谓之性”。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">知、好、乐：</span>孔子所谓三个层次，语见《论语·雍也》。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">好色、恶臭：</span>好见美色、厌恶恶臭。后人常以《大学》“如恶恶臭，如好好色”对读。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：“懂得它，不如喜爱它；喜爱它，不如以之为乐。”只是懂得和真心乐于实行，区别了贤人与圣人；喜爱是贤人由之寻求诚的途径。君子治学，对开始的一步很谨慎。为什么？先进入心中的东西有分量。知道许多而始终不乐于它，还不如少这些见闻。人的爱憎，没有比喜爱美色、厌恶臭气还自然的，这是人的本性。喜爱善如同爱美色，厌恶恶如同嫌恶臭，这是圣人的诚。所以说“从诚而明叫作性”。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">上篇 · 在忧患中看出差别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子盖长而好学，适周观礼，问于老聃、师襄之徒，而后明于礼乐。五十而后读《易》，盖亦有晚而后知者。然其所先得于圣人者，是乐之而已。孔子厄于陈、蔡之间，问于子路、子贡，二子不悦，而子贡又欲少贬焉。是二子者，非不知也，其所以乐之者未至也。且夫子路能死于卫，而不能不愠于陈、蔡，是岂其知之罪耶？故夫弟子之所为从孔子游者，非专以求闻其所未闻，盖将以求乐其所有也。明而不诚，虽挟其所有，伥伥乎不知所以安之，苟不知所以安之，则是可与居安，而未可与居忧患也。夫惟忧患之至，而后诚明之辨，乃可以见。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">老聃、师襄：</span>相传孔子向老聃问礼、随师襄学琴。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">厄于陈、蔡：</span>孔子周游列国，在陈蔡之间困厄绝粮。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">少贬、伥伥：</span>少贬指稍减持守的高标准；伥伥指茫然无所适。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子大约长大才好学，到周地去观礼，请教老聃、师襄等人，才通晓礼乐。五十岁以后研读《易》，可见有些知识他也是晚来才懂。可是他最先使自己成为圣人的，是先乐于它。孔子在陈蔡之间遇困，问子路、子贡，两人都不快乐，子贡还想稍微降低操守求见容。这两人并非不了解道理，而是乐于实践的程度还没到。子路能在卫国为义而死，却不能不在陈蔡间恼怒，这难道是他知识的过错吗？所以弟子跟随孔子学习，不只是听自己没听过的东西，也是求能真心乐于已经懂得的道理。明白道理却并不诚，虽掌握这些东西，仍茫然不知怎样安心。若不知如何安心，就只能同他一起享安乐，不能同他共处忧患。惟有忧患到了眼前，诚与明的差别才看得出来。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">上篇 · 学道不可少诚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>由此观之，君子安可以不诚哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">诚：</span>扣回本篇的“乐之”，一种持守不移的实践意愿。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>由此看来，君子怎么能不求诚呢！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《中庸论上》。</p><p>组篇导读　苏轼把《中庸》里相连的三个问题分作三篇。上篇从诚与明说到真正乐于所学，中篇从普通人也有的感受追溯礼的由来，下篇讨论行动怎样随时势而合宜，并区别实践中的权衡与乡愿的苟且。三篇都用容易体会的处境检验抽象说法。</p><p>组篇校读　三篇据《东坡全集》录文，参宋郎晔注《经进东坡文集事略》卷四。常见的“茍”依通行字形写作“苟”。下篇网络底本“合乎……世”中一字显示为私用区字符，依郎晔本写作“合乎污世”；同据补“贪利”的“利”字，校“善期”为“善斯”。</p><p>引《礼记》《尚书》等文字照苏轼所引。篇中对《中庸》语句的理解有苏轼自己的方向，译注依文解释。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E4%B8%AD%E5%BA%B8%E8%AB%96%E4%B8%8A">维基文库录文｜《中庸论上》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E4%B8%AD%E5%BA%B8%E8%AB%96%E4%B8%AD">维基文库录文｜《中庸论中》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E4%B8%AD%E5%BA%B8%E8%AB%96%E4%B8%8B">维基文库录文｜《中庸论下》</a>：原文底本</li><li><a href="https://zh.wikisource.org/wiki/Page:Sibu_Congkan0954-蘇軾-經進東坡文集事略-10-01.djvu/110">《经进东坡文集事略》卷四原书影印</a>：卷四起页列中庸论三篇，依序可查郎晔注本原字。</li><li><a href="https://ctext.org/wiki.pl?chapter=430857&amp;if=gb">《经进东坡文集事略》卷四录文</a>：对校下篇“污世”“贪利”“善斯”处。</li><li><a href="https://ctext.org/liji/zhong-yong/zh">《礼记·中庸》</a>：苏轼所论原篇。</li><li><a href="https://ctext.org/mengzi/gaozi-i/zh">《孟子·告子上》</a>：中篇所引箪食豆羹。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>风俗 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">风俗</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">消费风气如何从京师扩散</span></p>
+  <p class="book-intro">文章从朝廷希望百姓安足讲起，以争尚新奇、竞相消费解释财政与社会风气的压力，再开出从京师着手的办法。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>风俗为何关系国家盛衰</span></a></li><li><a href="#section-002"><span>升平之世为何仍有贫困</span></a></li><li><a href="#section-003"><span>京师如何带动攀比</span></a></li><li><a href="#section-004"><span>风俗变化的公共后果</span></a></li><li><a href="#section-005"><span>从细微处与京师着手</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">风俗为何关系国家盛衰</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫天之所爱育者，民也；民之所系仰者，君也。圣人上承天之意，下为民之主，其要在安利之；而安利之之要不在于它，在乎正风俗而已。故风俗之变，迁染民志，关之盛衰，不可不慎也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">系仰：</span>心有所系而仰赖。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">安利之：</span>使百姓生活安定，并获得益处。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">迁染：</span>风俗传染并改变人的志趣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>上天所爱护养育的是百姓，百姓所仰赖的是君主。圣人对上承奉天的本意，对下作百姓的君主，关键在使他们安定、获益。要做到这一点，关键不在别处，只在端正风俗。所以风俗一变，人的心志就随之受感染而转变，关系国家盛衰，不能不谨慎。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">升平之世为何仍有贫困</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君子制俗以俭，其弊为奢。奢而不制，弊将若之何？夫如是，则有殚极财力、僭渎拟伦以追时好者矣。且天地之生财也有时，人之为力也有限，而日夜之费无穷。以有时之财、有限之力，以给无穷之费，若不为制，所谓积之涓涓而泄之浩浩，如之何使斯民不贫且滥也！国家奄有诸夏，四圣继统，制度以定矣，纪纲以缉矣，赋敛不伤于民矣，徭役以均矣，升平之运未有盛于今矣，固当家给人足，无一夫不获其所矣。然而窭人之子，短褐未尽完；趋末之民，巧伪未尽抑，其故何也？殆风俗有所未尽淳欤。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">僭渎拟伦：</span>逾越身份等级，攀比仿效。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">奄有诸夏：</span>尽有中原相传之统绪和地域。四圣指太祖、太宗、真宗、仁宗一系四帝。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">窭人、短褐：</span>贫困的人；粗布短衣。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">趋末：</span>趋向工商等被当作末业的行业。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君子治理风俗用节俭，风俗变坏就变成奢侈。奢侈却不节制，坏处会发展成什么样呢？到那时便有人耗尽财力，逾越自己的身份去攀比，以追随世俗的喜好。天地生财受时节限制，人的力气有限，日夜的花费却没有穷尽。拿只能在一定时节产生的财富，加上有限的人力，来供无穷的花费，如果不设规制，就像所说的积蓄涓涓细流、泄漏浩浩洪水，怎能使百姓不穷困、不流于放纵呢！朝廷尽有诸夏，历代先帝接续统绪，制度已定，纪纲有条理，征税不伤民，徭役分派也均平，太平时运没有比现在更兴盛的了。本应家家充足，人人生活富裕，没有谁不能安顿下来。可是贫民的子女，粗布短衣还不能人人有得穿；从事末业的人，投机作伪还没能全部抑止，这是什么缘故？大概是风俗还没有充分淳厚吧。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">京师如何带动攀比</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且圣人之化，自近及远，由内及外。是以京师者，风俗之枢机也，四方之所面内而依仿也。加之士民富庶，财富毕会，难以俭率，易以奢变。至于发一端、作一事，衣冠车马之奇，器物服玩之具，旦更奇制，夕染诸夏。工者矜能于无用，商者通货于难得。岁加一岁，巧眩之性不可穷，好尚之势多所易，故物有未弊而见毁于人，人有循旧而见嗤于俗。富者竞以自胜，贫者耻其不若，且曰：“彼人也，我人也，彼为奉养若此之丽，而我反不及。”由是转相慕效，务尽鲜明，使愚下之人有逞一时之嗜欲，破终身之赀产而不自知也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">枢机：</span>关键的带动所在。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">面内：</span>朝向中央。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">矜能：</span>夸耀才能。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">赀产：</span>资产、财产。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>况且圣人的教化从近到远，从内到外，所以京师是风俗发动的关键，四方都朝向京师，学它的做法。再加上士人百姓富裕，财富都在那里聚集，很难以节俭率领民众，很容易向奢侈转变。一有新办法、新事物，比如冠服车马的奇样、器具和赏玩之物，早晨才出了新样式，晚上就影响遍了中原。工匠在无实际用途的东西上炫耀本领，商人搜罗运售难得的货品。年复一年，弄巧炫耀的性情没有止境，时尚的偏好不断变化，东西还没坏，人就把它毁弃；有人还按旧例生活，就被世俗嘲笑。富人争着比别人强，穷人羞于赶不上，还说：「他是人，我也是人。他供养自己竟如此华丽，我反而赶不上。」于是转相羡慕仿效，一心追求鲜丽。见识浅的人竟有图一时欲望的满足、毁掉一生积蓄还不知道的。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">风俗变化的公共后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且山林不能给野火，江海不能实漏卮。纯朴之风散，则贪饕之行成，贪饕之行成，则上下之力匮。如此则人无完行，士无廉声，尚陵逼者为时宜，守检押者为鄙野；节义之民少，兼并之家多；富者财产满布州域，贫者困穷不免于沟壑。夫人之为性，心充体逸则乐生，心郁体劳则思死。若是之俗，何法令之能避哉？故刑罚所以不措者此也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">实漏卮：</span>把有漏的酒器灌满。实，使之充满。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">贪饕：</span>贪得无厌。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">陵逼、检押：</span>侵凌压逼别人；自我约束。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">措：</span>搁置、停止使用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>况且山林的草木填不满野火的消耗，江海的水灌不满有漏洞的酒器。纯朴的风气没有了，就形成贪得无厌的习惯；这种习惯形成，上上下下的财力人力都会枯竭。这样，人没有完好的德行，士没有廉洁的声望，把欺压他人当作时宜，把守规矩当作粗鄙。讲节操道义的百姓少，吞并财产的豪家多；富人的产业布满各州县，穷人困顿，不免倒毙沟壑。就人的性情来说，心里充足、身体安舒便乐于生活；心情郁结、身体劳苦便想去死。有这样的风俗，哪种法令能够使人免于犯法？所以刑罚不能搁置，原因就在这里。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">从细微处与京师着手</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且坏崖破岩之水，原自涓涓；干云蔽日之木，起于青葱。禁微则易，救末者难。所宜略依古之王制，命市纳贾，以观好恶。有作奇技淫巧以疑众者，纠罚之；下至物器馔具，为之品制以节之；工商逐末者，重租税以困辱之。民见末业之无用，而又为纠罚困辱，不得不趋田亩。田亩辟，则民无饥矣。以此显示众庶，未有辇毂之内治而天下不治矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">干云：</span>冲上云霄。干，触犯、向上冲。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">王制、纳贾：</span>《礼记·王制》有命市场主管申报市价的说法。贾读 jià，价。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">疑众：</span>使众人迷惑。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">辇毂：</span>皇帝乘车之所，代指京师。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>况且冲坏山崖、冲破岩石的水，起初也是涓涓细流；高耸入云、能遮住太阳的树木，也从青葱的幼苗长起。趁还细微时禁止很容易，等到发展到末端再补救就难了。应当大致依照古代的王制，命市场主管申报价格，观察人们的好恶。有人造出奇异技巧、过分精巧之物以迷惑众人，就纠察处罚。至于用具和饮食器具，都规定品级样式加以节制。工商业中追逐末利的人，提高税率使他们困窘、失去体面。百姓看到末业没有用处，还会受处罚、陷入困窘和耻辱，就不得不回到田地上。田地多得到开垦，百姓就没有饥馁。把这种做法公开展示给众人，从来没有京城治理妥当而天下仍治不好的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《王临川集》卷六十九录文为底本，与四库本同卷校对。底本「坏崖崖破岩」两「崖」重叠，取四库本「坏崖破岩」。「短褐」之「短」四库本作「裋」，义近，保留底本。四库本「财物毕会」，底本「财富毕会」，均可解为财货会聚在京师，照录底本。作者从国家秩序推论崇奢源自风俗，重农抑商是他的政策主张；文中对当时民生的描述与结论不宜视为统计记录。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7069#%E9%A2%A8%E4%BF%97">《王临川集》卷69 · 风俗</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7069">《临川文集》（四库全书本）卷69</a>：同卷对校录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%A6%AE%E8%A8%98/%E7%8E%8B%E5%88%B6">《礼记·王制》</a>：命市纳贾与禁奇技异器的原典语境。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

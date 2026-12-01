@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="叶适"/>
+<title>习学记言序目·孟子 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAPwAA0AAAAABkwAAAOhAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYQsHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhtlBRGVnEgAPwrjZudJRCCaCMexLQ6yu4eolnFFWbYCQVHEVcTD0xrt/ZlTTZg08SqizSTi6UI6EqGLW6KSSaq7pwzt7+UNakp06G+rv5ocxLyUluGjtTVYs0rciKlkm3PphEaGl4lz6aIsgfJ8blk83Cy+gX42wiespkrx1wd6MH/bbNhAWSRcOWdJLILYq/GhIomI2sUkPgnG4kM6ZGY5pBx6tGGoHBblUFrvncvBileor9We28qh7vzfMDyMG1D36GJWcwE1jCsvNEwUC1obKiOqmqbNh893syY09V1Ie1i9Ca/kYhFXJWR+qDH/bLCWQI9awBeMwMa/chhBGcWL3W/bwIr5BqQkpNjaWyxf61zVtooHyufqVzxQRKo2qo94sQL0Q54lX7WVzB195jOmTeOG22900DQ0HUOPK7MNbCPgGvhGs9Ou1CXcPmcEeNucsarYsMuJxHS7wm4v8LW1r+RfD29GysHYZvYh97D9ln6Svk/isvEr4G4NJJ9kCZ3abmJq4Gq4CqGA4xVlCAlCjDApq6HdyH7kIHoYOY7EvPakYcOwCfRb+k3DdjhQEhb4Obxwhpfmp3kpXpKb4Lmkaq3Up82Cn7bXfbk1gsfKvkAh7pzu2/S9qlguNnUuWF2fqvqWy7Ht8ApwBbDiHxaBstz5wkoaVFYLUwvXIJQoGVqKFeGEBC6JTbEEq+fli9JF8SJ3lb1KXydv47fRe9D/2jfqLBSIYqX6lSlt0prBd4Pxb9tuHrxCAbs6LCJqyxEN44+Vl21fXR3l704e1Bkvxjt/4eoE4b3bJBai/PD/PwByfhcLAqTuhASWbWlsVvANABWATGQ2LLtuAP6/IQv/O8mHvREQf1MPRvIK8r4TgBVlB5+6Qgdhh4IypOXr9+eCEKipvnj8zuIPIdL6W5PzB3hzo87Rbq3/L3k/zwFZAkFGzocehJqmVXDD65JdYTVIqLGbT1TUYi2wpTDWQUqaHKlnX72CpEpdXlKVkWFSk7lBFOTkVKV59bwaYkrgUjCuWDxWxgP2JwmIAxaNYdBbVkM6pLGgp4wjAZKmLlnKB40cr8WUMzdSZE4zCYXWXPbV6FgyCVGTkVOU08SQGR5e1xI4n2Tkxa1Ir+iGhz1lKMiBYAEsK+qW8Zd1RcTI2MXYytbO2tjGKeMqm5wwDOQUDdmYvju47cpxNC3LsR6w1KFM9FdFAh/w/4apoDNaeP4MNtSP5g8WmuR/xNjIstAEAAAA) format("woff2");unicode-range:U+24C54;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">习学记言序目·孟子</h1>
+  <p class="book-meta">南宋　叶适<span class="book-subtitle">《习学记言序目》卷十四 · 孟子全卷</span></p>
+  <p class="book-intro">叶适逐条读《孟子》，从齐梁问答谈到不动心、仁政和税法，再追问孟子所举的尧舜、伊尹、孔子等事有什么文献依据。他肯定性善说承接先王学说的作用，又防止后人专在心性上做工夫。读到井田与子产渡人，可以看到他怎样用具体时势、史料与政事检验抽象论断。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>齐梁问答与君心之治</span></a></li><li><a href="#section-002"><span>不动心、浩然之气与血气三戒</span></a></li><li><a href="#section-003"><span>不忍人之政与国君职责</span></a></li><li><a href="#section-004"><span>性善为何提出</span></a></li><li><a href="#section-005"><span>田制与赋税须分时地</span></a></li><li><a href="#section-006"><span>许行并耕与神农旧说</span></a></li><li><a href="#section-007"><span>不见诸侯｜孟子何以赴齐梁</span></a></li><li><a href="#section-008"><span>不见诸侯｜尧舜与汤、伊尹</span></a></li><li><a href="#section-009"><span>不见诸侯｜文王、孔子及学说所自</span></a></li><li><a href="#section-010"><span>子产渡人是否失于为政</span></a></li><li><a href="#section-011"><span>仲尼不为已甚与周公兼三王</span></a></li><li><a href="#section-012"><span>《诗》亡之后才有《春秋》吗</span></a></li><li><a href="#section-013"><span>羿与子濯孺子的择人</span></a></li><li><a href="#section-014"><span>禹、稷、颜回的道与职任</span></a></li><li><a href="#section-015"><span>万章问古事与以史证理</span></a></li><li><a href="#section-016"><span>孔子与伯夷、伊尹、柳下惠</span></a></li><li><a href="#section-017"><span>耳目、心思与内外交相成</span></a></li><li><a href="#section-018"><span>王、伯与后世所论五霸</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">齐梁问答与君心之治</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>梁惠王问：何以利吾国？对王何必曰利。问贤者亦乐此乎？对贤者而后乐此。言寡人之民不加多。对王好战，请以战喻。言寡人愿安承教。对杀人以梃刃，与政无异。齐宣王若寡人者可以王。对不忍杀牛之心足以王。又言恩足以及禽兽，而功不至于百姓。又言与百姓同乐则王。又言文王之囿，民犹以为小，又言王请无好小勇；又言雪宫之乐不得而非其上，与为上而不与民同乐者皆非。又言公刘好货，太王好色。孟子出而说齐、梁之君，几得政于齐。具见此十余章。大抵逆来顺往，无问其所从，必得吾之所以言而后止。故孟子自谓：人不足与适，政不足与间，惟大人为能格君心之非。君仁莫不仁，君义莫不义，君正莫不正，一正君而国定。夫指心术之公私于一二语之近，而能判王霸之是非于千百世之远，迷复得路，焕然昭苏，宜若不待尧、舜、禹、汤而可以致唐虞三代之治矣。当是时，去孔子没虽才百余年，然齐、韩、赵、魏皆已改物，鲁、卫旧俗沦坏不反，天下尽变，不啻如夷狄，孟子亦不暇顾，但言以齐王犹反手也。若宣王果因孟子显示，暂得警发，一隙之明，岂能破长夜之幽昏哉？盖舜、禹克艰，伊尹一德，周公无逸，圣贤常道，怵惕兢畏，不若是之易言也。自孟子一新机括，后之儒者无不益加讨论，而格心之功既终不验，反手之治亦不复兴，可为永叹矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">梁惠王：</span>魏惠王，魏迁都大梁后也称梁惠王。本段杂引《孟子·梁惠王》上下两篇，以见孟子随问进言的办法。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">梃刃：</span>梃（tǐng）是木棍，刃是刀刃。孟子以器械杀人与苛政使人死亡相提并论。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">囿：</span>囿（yòu），蓄养禽兽、供游猎的园林。《梁惠王下》说，文王的苑囿与民共享，故人不嫌其大。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">雪宫：</span>齐宣王的离宫。《梁惠王下》论国君与百姓同乐，就从孟子入见于雪宫说起。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">公刘好货，太王好色：</span>周族先祖公刘重积储，太王即古公亶父，重婚姻。孟子借这两例劝齐宣王，使百姓也能得其利。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">格君心之非：</span>见《孟子·离娄上》。格，一般释为纠正。适，责备。间，非议。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">改物：</span>改换旧有政治制度或秩序。齐指田氏代齐，韩、赵、魏指三家分晋。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">反手：</span>翻转手掌，比喻容易。《孟子·公孙丑上》说“以齐王，由反手也”。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">舜、禹克艰：</span>用《尚书·大禹谟》“后克艰厥后，臣克艰厥臣”之意。后文“一德”“无逸”分别关涉《尚书·咸有一德》《无逸》。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">机括：</span>弩机和箭尾凹槽，借指使学说与方法发生作用的关键。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>梁惠王问怎样使国家得利，孟子答说何必谈利。王问贤人也享受园囿之乐吗，孟子说贤人才真正享得这种快乐。王说自己的百姓没有增多，孟子说王喜欢打仗，请用战争作比。王愿意领受教导，孟子说用木棒刀刃杀人，与用苛政杀人没有分别。齐宣王问自己这样的人能推行王道吗，孟子说不忍杀牛的心已足以推行王道。又说王的恩惠已及禽兽，功泽却不到百姓。又说与百姓同乐便能行王道，说周文王的园林百姓仍嫌其小，说王不要喜欢一己的小勇，说得不到雪宫之乐便非议君主，与居上位而不与百姓同乐，两者都有过失。又举公刘爱财、周太王好色为例。孟子出外游说齐、梁两国君主，在齐国几乎得到政权，都可从这十多章看出。大体上，他顺着对方逆理的话回答，不问话题从何而来，总要说到自己想说的意思才止。孟子因此说，责备个人的过失未必有用，指摘施政的缺点也未必有用，只有大人能纠正君心的错误。君主仁，无人不仁。君主义，无人不义。君主正，无人不正。君心一经端正，国家就安定了。用一两句浅近的话指出君心的公私，便能判断千百年来王道与霸道的是非，让迷路的人复得正路，豁然觉醒。照此看来，仿佛不待尧、舜、禹、汤再世，就能达到唐虞三代的治世。那时距孔子去世虽才一百多年，但齐、韩、赵、魏都已改换政治格局，鲁、卫的旧俗败坏而未能恢复，天下都变了，礼俗竟像当时所称的夷狄，孟子也无暇顾及，只说凭齐国行王道易如反掌。假使齐宣王真因孟子明白地开导，一时有了警醒，这一线亮光，难道就能驱散漫漫长夜的幽暗？舜、禹能以国事为艰，伊尹始终专一，周公告诫君主不可安逸，都是圣贤一贯的治道，讲究警惕敬畏，哪有这样容易。自从孟子改变了入手的办法，后世儒者无不更进一层讨论，然而纠正君心的功效终究没有验证，易如反掌的治世也未再出现，值得长久叹息。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">不动心、浩然之气与血气三戒</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>按孔丛子载孟子年尚幼，见子思，子思以其言称尧舜，性乐仁义，甚说其志，命子上侍坐，礼敬甚崇。其见梁惠王，命以叟，而孟子自言四十不动心，于是年过五十矣。盖乐其道而忘人之势，不以壮老易其守。当士人波荡纵横之时，独不见诸侯，然而无环堵隐约之陋，非布衣藜藿之微，宜其豪杰自命，于颜、闵以下曰姑舍是，而虽伯夷、伊尹犹非所愿学也。加齐之卿相，得行道焉，虽由此霸王不异矣。公孙丑特以世俗之意观孟子，故其告以不动心，谓当自反守约；又及于养浩然之气，谓集义所生，非义袭而取之，皆家户所有，日用常行，非如曾子惴惴至死，子路惟恐有闻，冉有限力不足者也。不然，孟子何以从容于进退之间，始终生死，由一道宏益开阐，继尧舜而有余哉？近世之学，以不动心养气为圣贤之难事，孟子之极功，诘论往反，析理精粗，有白首终老而不定者，何敢言四十乎？至其出处得丧，倒行错施，固无以庶几古人之一二矣。按孔子曰：君子有三戒：少之时，血气未定，戒之在色；及其壮也，血气方刚，戒之在斗；及其老也，血气既衰，戒之在得。夫始终专以血气为言，虽曰与中人立法，然义理本要调和一身，使蹶趋者能为浩然，耘锄者不为助长。若孟子化血气从义理，其易如彼，而学者不察，方揠义理就血气，其难如此。盛衰顿异，勇怯不同，乃君子所甚畏也。故必遵孔子之言，致验于一身之血气，始戒之，终戒之，戒于此者切，进于彼者深，则虽不待四十而可以无动矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">孔丛子：</span>相传为孔氏后人所编，记载孔氏学说与事迹，成书和传本有争议。本段孟子年少见子思，属叶适引该书记载。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">子上：</span>孔白，字子上，子思之子。“甚说其志”的说读作悦。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">四十不动心：</span>用《孟子·公孙丑上》。不动心指遇外界变故或压力，仍能稳守所行之义。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">环堵隐约：</span>环堵是四周以短墙围起的简陋住处。隐约，在此形容隐居生活窘迫。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">颜、闵：</span>孔子弟子颜回、闵损。闵损字子骞。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">集义所生：</span>《孟子·公孙丑上》论浩然之气由日积月累的义行所生，“非义袭而取之”指不能靠一次偶然合义的行动立刻获得。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">冉有限力不足：</span>冉有是孔子弟子冉求。《论语·雍也》记冉求以力不足自解，孔子责他先自画限。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">君子有三戒：</span>引《论语·季氏》，以少、壮、老血气状态的不同，分别说戒色、戒斗与戒得。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">蹶趋：</span>蹶（jué），急趋或跌倒。语可参看《孟子·公孙丑上》“蹶者、趋者，是气也，而反动其心”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>据《孔丛子》记载，孟子年纪还小时拜见子思。子思见他言谈称扬尧舜、禀性爱好仁义，很欣赏他的志趣，让儿子子上陪坐，礼遇十分隆重。孟子见梁惠王时，惠王已经称他是老人。孟子自言四十岁心志已不受外物动摇，这时他已过五十。大概他乐于自己所守的道，便忘却别人的权势，并不随壮年老年改变操守。在士人奔竞、纵横游说的时候，他独不主动拜见诸侯，却没有安于狭室隐居的局促，也没有把自己看作穿布衣、吃粗食的微贱之士。无怪他自许豪杰，谈起颜回、闵子骞以下的人说暂且不谈，即使伯夷、伊尹也不是他愿学的人。若把齐国卿相的职务加给他，使他得以实行自己的道，由此成就王业或霸业也不足为怪。公孙丑只是以世俗之见来看孟子，因此孟子告诉他怎样不动心，要向内反省，持守根本。谈到培养浩然之气，又说须日积月累地行义，由此而生，不可凭一件偶合于义的行为一下子取得。这些都是每家已有、日用常行之事，用不着像曾子那样到死都战战兢兢，像子路那样唯恐还听到没有做的善言，或像冉有那样以力量不足为限。否则，孟子怎能从容进退，从始至终、从生到死都由同一条道行去，将它进一步阐发，承继尧舜而有余？近世学者把不动心和养气看作圣贤的难事、孟子功夫的极致，反复辩诘，细分道理的精粗，有的头发白了到老不定，怎敢说四十岁便能做到？等到实际面对仕与隐、得与失时，又处置颠倒，本来连古人的一两分也赶不上。孔子说君子有三戒。年轻时血气未定，要戒色欲。壮年血气刚强，要戒争斗。衰老时血气已衰，要戒贪得。始终专就血气说，虽是为常人立下准则，义理本来就应调和全身，使急于趋走的人也能养成浩然之气，使除草培苗的人不至拔苗助长。孟子化血气而从义理，如此简易。学者不理解，却强拽义理去迁就自己的血气，因此如此困难。血气盛衰忽然不同，人的勇怯也不一样，正是君子深畏的。所以要遵孔子之言，在自己的血气变化上验证。始终戒慎，在血气上戒得切实，在义理上就进得深，不待四十也能不动心。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">不忍人之政与国君职责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人皆有不忍人之心。先王有不忍人之心，斯有不忍人之政矣。孟子以战国之人失其本心，无能不忍人者，故著此论。然先王之政，则不止为不忍人而发。盖以圣人之道言之，既为之君，则有君职，舜、禹未尝不勤心苦力以奉其民，非为民赐也，惧失职耳。孟子虽欲陈善闭邪为可晓之语，然后此亦未有能不忍人而为政者，就其有之，固不能推也。若夫平居讲明，临事背戾，自谓为不忍人之学，而不免于行忍人之政者，不知其所底止矣。以孟子答景丑语详味之，本仁义而同民利，齐王盖已有动悟之益，故为言受教不召之礼，若又加尊信，则君臣之遇自此始矣。然齐王待之以宾，位之以卿，其礼异于他儒生，欲无废议论而已，故孟子终不仕。齐王犹欲授馆赋禄以矜式其国人，孟子以为不行其道而徒赖其廪，是利之也，故终不留。按鲁定公受女乐，三日不朝，孔子释大夫出奔。齐景公曰：吾老矣，不能用也。孔子行。卫灵公忽问陈，仰视飞鸿，孔子行，遂有在陈之厄。孔子之行速者，去国常礼也。齐王非不用孟子，孟子以其非所用，自决去之尔，故其行迟迟，而尹士、淳于髡皆有诟病也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">不忍人之心：</span>《孟子·公孙丑上》以“不忍人之心”与“不忍人之政”相联系。此处叶适强调在位者应尽本职。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">景丑：</span>《孟子·公孙丑下》作“景丑氏”。他问孟子何以不赴齐王之召，孟子由此论“欲有谋焉则就之”。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">矜式：</span>视为敬重、效法的典范。矜在此为敬崇。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">受女乐：</span>事见《论语·微子》。鲁定公因齐国赠送的女乐三日不理朝政，孔子离开鲁国。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">问陈：</span>见《论语·卫灵公》。陈通“阵”，问军队布阵。仰视飞鸿见《史记·孔子世家》另段叙事，叶适在此并举。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">尹士、淳于髡：</span>尹士责孟子去齐不快，见《公孙丑下》。淳于髡多次与孟子辩论，见《离娄上》《告子下》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人人都有不忍伤害别人的心。先王有此心，就有不忍伤害百姓的政治。孟子见战国的人失了本心，没有谁能不忍伤害别人，因此提出这番议论。不过先王的治理也不只出自不忍。从圣人之道来看，做了君主自有君主的职责。舜、禹何尝不劳心苦力去侍奉百姓？他们并不是施恩，而是怕失职。孟子虽然想用人们听得懂的话劝善防邪，此后却仍不见有人真能出于恻隐来治理。即便偶尔有这种心，也不能推展开去。至于平素讲得明白，遇到实事便背道而驰，自称学的是不忍害人的道理，却不免施行害人的政治，真不知道会坏到什么境地。细读孟子答景丑的话，可见他主张以仁义为本、与百姓共享利益，齐王大约已经有所感动和领悟，所以孟子告诉他，君主向贤人受教，应该亲往，不能传召。倘若更能尊敬信任孟子，君臣的遇合可由此开始。然而齐王把孟子当作宾客，给他卿的地位，礼数虽不同于一般儒生，只想保留一个议论的人而已，所以孟子始终没有出任实职。齐王还想给馆舍和俸禄，使国人视他为表率。孟子认为不能行自己的道，徒靠君主供养，那便是贪图利益，终于没有留下。鲁定公接受齐国送来的歌舞女乐，三日不临朝，孔子辞去大夫之位。孔子到齐国，齐景公说自己老了，不能任用他，孔子便离开。卫灵公忽然问军阵，又仰望飞鸿，孔子也离开，随后有困于陈国的事。孔子走得快，是去国的常礼。齐王并非全不任用孟子，是孟子认为齐王用他的方式不合心愿，自己决定走。因而走得迟迟，尹士、淳于髡都对此有指责。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">性善为何提出</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟子道性善，言必称尧、舜。按：子思独演尧、舜之道，颜、曾以下为善有艺极者所不能也，故自孟子少时则固已授之矣。尧、舜，君道也，孔子难言之，其推以与天下共，而以行之疾徐先后喻之，明非不可为者，自孟子始也。周衰而天下之风俗渐坏，齐晋以盟会相统率，及田氏六卿吞灭，非复成周之旧，遂大坏而不可收，戎夷之横猾不是过也。当时往往以为人性自应如此，告子谓性犹杞柳，义犹杯棬，犹是言其可以矫揉而善，尚不为恶性者。而孟子并非之，直言人性无不善，不幸失其所养，使至于此，牧民者之罪，民非有罪也，以此接尧舜禹汤之统，虽论者乖离，或以为有善有不善，或以为无善无不善，或直以为恶，而人性之至善未尝不隐然见于搏噬紾夺之中，此孟子之功所以能使帝王之道几绝复续，不以毫厘杪忽之未备为限断也。余尝疑汤若有恒性，伊尹习与性成，孔子性近习远，乃言性之正，非止善字所能弘通。而后世学者，既不亲履孟子之时，莫得其所以言之要，小则无见善之效，大则无作圣之功，则所谓性者，姑以备论习之一焉而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">田氏六卿：</span>齐国田氏与晋国六卿。后田氏代姜齐，晋国六卿相争，韩、赵、魏三家分晋。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">杞柳：</span>一种柳树，其枝可编造器具。杯棬（quān）为屈木制成的饮器。告子用二者作比，见《孟子·告子上》。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">紾夺：</span>紾（zhěn），扭转、绞拧。这里与搏噬并举，描述侵夺。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">汤若有恒性：</span>化用《尚书·汤诰》“惟皇上帝，降衷于下民，若有恒性”。若，有顺、依循义，也有别读。叶适把它与伊尹的“习与性成”并考。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">孔子性近习远：</span>《论语·阳货》记孔子说“性相近也，习相远也”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子讲人性本善，谈论时必称尧、舜。依我看，子思独能阐述尧、舜之道，这是从颜回、曾子以下那些在德行和所长方面有成就、各至其极的人做不到的。因此从孟子年少时，子思就已把这套学说传给他。尧、舜讲的是为君之道，孔子对此慎于发言。用来和天下人共同讲论，又用行得快慢、行在前后打比方，说明常人也有可能做到，是从孟子开始的。周朝衰落，天下风俗逐渐败坏，齐国、晋国靠盟会统率诸侯。等到田氏和六卿吞并争夺，已非周初旧局，政俗遂大坏不可收拾，就是当时所称的戎夷横暴狡猾，也未必超过这种情况。时人多以为人性本当如此。告子说本性像杞柳，义像杞柳做成的杯棬，尚且认为可以加工矫正而为善，未说性本恶。孟子连这一点也反对，直说人性无不善，只因不幸失去适宜涵养，才到这种境地。这是治理者的罪过，百姓无罪。他从这里接续尧、舜、禹、汤的传统。议论者虽分歧，有人说人性有善有不善，有人说无善无不善，也有人直说本恶，但人性至善的意思，即使在相互搏击侵夺之中，也未尝没有隐约显现。这是孟子使帝王之道将要断绝而能接续的功劳，不应因极细微的欠缺抹煞。我曾想，《汤诰》说人禀有常性，伊尹说习惯与本性相成，孔子说性本相近却因习染变得相远，他们说的是性之正，单用一个善字概括不尽。后世学者没有亲历孟子的时代，不能得到他发出此论的要旨。就小处说，见不到向善的实效。就大处说，不能成就圣人的功夫。这样说性，不过在学说中存备一谈罢了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">田制与赋税须分时地</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>与梁、齐、滕文公论治，最孟子要切处，惜无他书可以参看。大抵民不能皆有田而尽力于农，学校废缺而上无教，乃当时之大患，故谆谆言之。诸侯赋税法，独鲁屡变，已见于春秋，不知他国如何？晏子为叔向言齐为季世，及对景公，皆病其专山泽之利，故孟子举文王治岐，语略相应，而齐王自以为好货，而不能行其言。请野九一，国中什一，惟鲁哀公谓二吾犹不足，不知他国所以敛民者，分数果如何？然戴盈之言：什一，去关市之征，今兹未能，请轻之，以待来年然后已。孟子又言当法而不廛，讥而不征，助而不税。然则是时王政不行，诸侯往往通用什二。〈今之诸侯取之民犹御，恐不止什二。〉而关市、山泽、廛屋皆自征之矣，但轻重各不同耳。其因滕侯问井地，方论经界及治乡治野之法，虽与周官同，此当时传儒道者所共知。然周官所言在建国之初，而滕有国已数百余年之后，孟子乃使之如初建国时耶？然劝其力行以新子之国，则当时所谓因循苟且者，诚欲其尽去不用，而滕侯为善果决，亦足以任此也。至为梁、齐言，则又不然，直欲其五亩之宅树之以桑，百亩之田可以无饥，谨庠序之教，申孝弟之义。岂梁、齐大国也，井田、学校固自有存者，不必尽创为也。如此类，皆无他书参考，不能知孟子欲施置与其时合废省之详，甚可惜也。虽然，经界、井牧，有司之小事，周官固不备载，后世以孟子尝言，故争论不已。又汉法什五税一，甚至三十税一，地大用寡，取之轻，正合事宜。学者以孟子有大貉小貉之论，讳避弗称。至于今世，无所不取，又倍战国，乃茫然无以救此，徒讲经界井地，何益治乱哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">叔向：</span>晋国大夫羊舌肸，字叔向。晏婴对他说齐国权势渐移于陈氏，即田氏，见《左传》昭公三年。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">九一：</span>郊野行助法，常以八家各耕私田而共同耕公田来理解。《孟子·滕文公上》说“请野九一而助，国中什一使自赋”。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">二吾犹不足：</span>见《论语·颜渊》鲁哀公问有若年饥用不足，有若请用十分取一的彻法。二指十分取二。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">戴盈之：</span>宋国大夫，曾询问减税。事见《孟子·滕文公下》。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">当法而不廛：</span>《孟子·公孙丑上》有“法而不廛”。廛（chán），店肆所占地，亦指由此征收的税。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">讥而不征：</span>讥，在关卡查察出入的人与货物。征，收税。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">大貉小貉：</span>《孟子·告子下》记白圭欲二十分取一，孟子以貉地物产和礼用少作譬，并区分过轻过重。此处叶适论汉制要结合土地和经费。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>与梁、齐两国君主和滕文公讨论治理，是孟子最切要的言论。可惜没有其他书可以参看。当时的一大患是百姓不能人人有田以尽力耕种，学校荒废欠缺，在上的人不给教化，所以孟子反复说起。诸侯的赋税法，鲁国屡次改变，已经见于《春秋》，别国如何则不知道。晏子对叔向谈齐国已到衰世，又回答齐景公，都指摘独占山泽之利。孟子说文王治理岐地，意思大体相应，齐王却自说爱财，不能照办。孟子请求郊野行九一之助、国中用十分取一之法。鲁哀公独说取两成尚且不够，别国收取百姓赋税的比例究竟怎样，则不得而知。戴盈之说税率改为十分取一，撤销关卡和市场的征税，今年还做不到，请先减轻，到明年再废止。孟子又说市场依法管理而不征房地税，关卡检查而不征税，农村用助法而不另纳田税。这样看来，当时王道政治已不行，诸侯大多通行十分取二的办法。（小字说，当世诸侯取财于民，犹如拦路夺财，恐怕不止十分取二。）关卡市场、山泽和屋舍也都另行征税，只是轻重各有不同。孟子因滕侯问起井田，才讲田界和治理乡、野的办法。这些虽与《周礼》同，本是当时传习儒家学说的人共有的见识。《周礼》讲的是初建国时的制度，滕国立国已有几百年，孟子难道让它如同开国时一样全部重建吗？不过他劝滕侯努力推行，以更新国家，确是想将当时苟且敷衍的做法全行去掉，而滕侯果决于行善，也足以担此重任。至于对梁、齐之君所说，又不相同，只希望给百姓五亩宅地栽种桑树、百亩田地以免饥，重视学校教育，申明孝敬父母、敬爱兄长的道理。莫非梁、齐都是大国，本来就保留些井田或学校，无须从头设立？像这些事情，都没有其他书参证，不知道孟子所要施行的办法，详细说来哪些顺应当时情形、哪些应废或减，实在可惜。即便如此，划定田界、安排田牧只是主管官吏的细务，《周礼》本未备载，后世因孟子说过便争论不止。汉代法令规定十五收一，有时甚至三十收一，土地多，费用少，取之轻正合时宜。学者因为孟子用大貉、小貉打过比方，便避讳着不肯称许。到如今，无物不征，税负又比战国加倍，却茫然无从救治，徒然讲田界、井田，对纠正乱政有什么帮助？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">许行并耕与神农旧说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟子辟许行、神农之学，其言贤者与民并耕而食，饔飧而治，虽非中道，比于刻薄之政，不犹愈乎？孟子力陈尧、舜、禹、稷所以经营天下，至谓其南蛮鴃舌之人，非先王之道，词气峻截，不可婴拂。使见老子至治之俗，民各甘其食，美其服，邻国相望，鸡犬之音相闻，民至老死不相往来之语，又当如何？余尝疑孔安国称伏羲、神农、黄帝之书谓之三坟，言大道；楚灵王指倚相能读三坟、五典、八索、九丘，〈明他人不能读意。〉汉初尚有遗文，而后世乃无所见。然他书亦未尝援引，惟医药、卜筮、种树皆藉其名。然则许行之言，或者三坟之旧欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">饔飧：</span>饔（yōng）为早饭，飧（sūn）为晚饭。《孟子·滕文公上》载许行说“贤者与民并耕而食，饔飧而治”。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">鴃舌：</span>鴃（jué）为伯劳，古人以其鸟声比喻异地语言。“南蛮鴃舌”是《孟子》所用的贬称。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">婴拂：</span>婴，触犯。拂，违逆。此处指不能触犯或反驳。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">甘其食，美其服：</span>见《老子》第八十章小国寡民一章。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">孔安国：</span>西汉经学家。此处指旧题孔安国《尚书序》称“三坟”言大道，古文《尚书》及序的归属在后世有辨论。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">倚相：</span>楚国左史，楚灵王称他能读《三坟》等古书，见《左传》昭公十二年。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子辟斥许行所传的神农学说。许行说贤者同百姓并肩耕种以维持衣食，自己做饭吃，兼理政务。此说虽不中正，和苛刻残酷的政治相比，岂不更好？孟子极力陈说尧、舜、禹、后稷经营天下的办法，竟把许行说成南方操异语的人，说他实行的不是先王之道。话说得峻厉断然，不容触犯反驳。假使孟子见到老子描写理想治世风俗的话，说百姓以自己的食物为甘美、衣服为漂亮，邻国相望、鸡犬声相闻，老死也不互相来往，他又会如何批评？我曾思量，孔安国称伏羲、神农、黄帝之书为《三坟》，记载大道。楚灵王指着倚相说他能读《三坟》《五典》《八索》《九丘》。（小字说，这话意在表明别人不能读。）大约汉初尚有遗文，后世却已无从看见。然而其他书也不曾援引，只有医药、卜筮、种树的书常借其名。那么许行的学说，或许是《三坟》旧说的遗存吧？</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">不见诸侯｜孟子何以赴齐梁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>不见诸侯，大议论也。或疑孟子因见梁、齐之君，故惠王以为不远千里而来，尹士谓识其不可，然且至，则是干泽。按史载梁败于秦、楚，恐惧，招聘名士，齐亦开稷下馆以延诸儒。孟子以此时往，〈所谓迎之致敬以有礼。〉聘礼之轻重虽不可知，要为非招不至，非徒步干说，甘冒憔悴于先，而逆几荣宠于后也。此诚不足辨。又彭更言后车数十乘，从者数百人，以传食于诸侯。或谓孟子不见其君而厚糜其粟，非所谓饥饿免死而已者。按彭更通论当时，非专指孟子，孟子以通功易事之义并晓之尔。不然，孟子道既不行，非斯人之徒而谁与？转侧于世可也，而犹欲明通功易事之义，则不亦微且劳矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">不见诸侯：</span>此处“见”指士人主动求见，牵涉士与诸侯相见的先后与礼数。本段同时引用《孟子·梁惠王上》《公孙丑下》《滕文公下》。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">干泽：</span>求取恩赏。干，求。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">稷下馆：</span>齐都临淄稷门附近招聚诸侯学士的处所。关于梁惠王好礼招贤，可参《史记·孟子荀卿列传》。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">后车数十乘：</span>见《孟子·滕文公下》彭更所问。乘（shèng），计车的单位。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">通功易事：</span>互相给予各自劳作的成果，使不同人能够交换产品与服务，语见《孟子·滕文公下》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>士人不主动拜见诸侯，是个大问题。有人疑惑孟子怎么反而见了梁、齐两国的君主，所以梁惠王以为他不远千里而来，尹士也说既知道不可，还是来了，那就是奔走求恩赏。查史书，梁国败于秦、楚，心生恐惧，便招聘名士，齐国也开设稷下馆延聘诸儒。孟子是在这时前往的。（小字说，是所谓以正礼恭敬迎接。）聘礼轻重虽不可知，总是未受征聘便不前往，并非自行徒步去求说于人，甘冒眼前奔波困顿，以期日后得宠。这种怀疑确实不值得辩论。彭更又提到后车几十辆，随从几百人，一路向诸侯求食。有人说孟子不见国君，却大量消耗诸侯之粮，可说不只是免于饥饿而死。依我看，彭更是泛论当时情形，并非专指孟子，孟子于是把人们交换劳动成果、互相服务的道理一并告诉他。否则，孟子的道既不实行，不和世间的人交往又能和谁交往？能够在人世辗转周旋也就罢了，却还要申明通功易事的道理，岂不是细微又劳心吗？</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">不见诸侯｜尧舜与汤、伊尹</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然不见诸侯，如孟子所言，自有未精者。按尧时用人皆素定，特招者独舜。四岳同荐，具载于书。尧试以二女，观厥刑，然后大任，无往见舜之文。孟子谓亦飨舜，迭为宾主，未知何所本，未精一也。汤时用人亦素定，特招者独伊尹。书称聿求元圣，与之戮力，又惟尹躬暨汤，咸有一德，克享天心，受天明命。详其君臣交相重如此，则往见伊尹，或不可知。孟子虽言学而后臣，又称其嚣嚣然曰：何以汤之聘币为？至三聘而后幡然就汤，说之以伐夏救民。恐此亦辨士之余说，未可据。未精二也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">四岳：</span>《尚书·尧典》中尧所咨议的官长，四岳共荐舜。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">观厥刑：</span>观察舜在家事中能否以身作法。刑通“型”，典范。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">聿求元圣：</span>此处引旧题《尚书·太甲上》“先王……聿求元圣，与之戮力”及《咸有一德》。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">学而后臣：</span>出《孟子·公孙丑下》。三聘而伊尹幡然就汤，见《万章上》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>然而士人不见诸侯，照孟子的说法也有不够精审之处。据我考察，尧任用的人早已选定，特别征召的只有舜。四岳一同推荐他，有《尚书》明载。尧以两个女儿嫁给舜来试他，看他怎样做出表率，才交付重任，书中没有尧去见舜的记载。孟子却说尧也宴请舜，两人轮流当宾主，不知根据什么，这是第一处不够精审。商汤的用人也早已选定，特别征聘的只有伊尹。《尚书》说寻得大圣伊尹，与他同心协力，又说伊尹与汤都有一贯的德，能合天心，接受天的明命。详考他们君臣彼此看重到这地步，汤也许前往见过伊尹。孟子一面说汤先向他学，再以他为臣，又写伊尹自得地说何必在意商汤聘请的礼物，等三次聘请才幡然前往，劝汤伐夏救民。这恐怕也是善辩者传下的说法，不能作为凭据。这是第二处。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">不见诸侯｜文王、孔子及学说所自</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文王时用人亦素定，特招者独太公。诗称：我有嘉宾，鼓瑟吹笙。吹笙鼓簧，承筐是将。人之好我，示我周行。又曰：德音孔昭，示民不愮，君子是则是效。夫文王之用太公，杂书多异说，而鹿鸣所咏，盖百世君臣相与之法。孟子言伯夷、太公皆辟纣居海滨，闻文王作，兴曰：盍归乎来，是天下之父归之。疑此亦无明据。未精三也。至于孔子，凤鸟不至，河不出图，招聘礼绝，自知不用，未尝有求。然其曲尽君臣之际，为后世伦纪，故曰：事君尽礼，人以为谄。拜下，礼也。今拜乎上，泰也。虽违众，吾从下。君命召，不俟驾行矣。然孟子谓孔子当仕有官职，而以其官召之，未知何官？齐景、鲁哀皆不当仕，而有问答，岂必就见？又若孔子未尝不仕，而孟子焉得独不然？疑亦未精，四也。盖不见诸侯本于子思，子思本曾子。彼以其富，我以吾仁；彼以其爵，我以吾义。以德则子事我者也，奚可以与我友？摽使者出诸大门之外，疑皆执德之偏。而孟子又称孔子以微罪行，不欲为苟去，疑亦杂举，不纯一理也。然则不见诸侯，于当时既未精，而后世又为孤义，恐更当别论。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">53　</span><span class="note-term">周行：</span>引《诗经·小雅·鹿鸣》。周行有大道、正道之义。下文“示民不愮”，通行《诗经》多作“视民不恌”，恌（tiāo），轻薄。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">盍归乎来：</span>引《孟子·离娄上》伯夷、太公闻周文王兴起事。盍（hé），何不。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">拜下：</span>《论语·子罕》记孔子选用在堂下先拜的旧礼，以别于当时直接登堂再拜的做法。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">不俟驾：</span>不等车马驾好，形容接召即行。语见《论语·乡党》。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">摽使者：</span>摽（biào），挥斥、逐出。事见《孟子·万章下》子思受鲁缪公聘馈。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周文王的用人也早有选定，特别征聘的只有太公。《诗经》说，我有嘉宾，奏起瑟和笙，吹得笙簧响，捧上筐里盛的礼物。爱护我的人，指给我光明的正路。又说，美德的声誉十分昭明，示范百姓不可轻薄，君子以此为法、加以效行。文王任用太公，各种杂书说法不同，而《鹿鸣》咏唱的，是可以传之百世的君臣相待之法。孟子说伯夷、太公都躲开纣王，住在海滨，听到文王兴起，便说何不归去，那是天下人都归向的父亲。这也疑无明确依据，是第三处。至于孔子，他慨叹凤鸟不来、黄河不出图，礼聘之事已绝，自知不被任用，从未有所求。然而他处处尽到了君臣之礼，给后世立下伦常准则。所以他说，事君尽礼，别人以为谄媚。先在堂下拜，是合礼的，如今却直接到堂上拜，那是骄慢，即使与众人做法不同，我也按堂下拜的礼。国君传召，他不等车马驾好便动身。可是孟子说孔子当时有官职，君主按他的官职召见，却不知道他做什么官。齐景公、鲁哀公跟孔子有过问答，那时孔子并不当值，难道一定是孔子前去拜见的吗？再说孔子也曾出仕，孟子为何不能如此？这是第四处疑有不够精审。不主动拜见诸侯，原出于子思，子思又本于曾子。对方凭他的富有，我凭我的仁。对方凭他的爵位，我凭我的义。若按德行，他们该侍奉我，怎么能和我平起平坐以友相待？子思甚至将送礼的使者挥斥到大门之外，这都疑是持守德行中的一偏。孟子又说孔子等到有一点小过失才离开，不肯无故轻率离去。看来也是杂举不同的情形，未能贯通一理。这样看来，不主动拜见诸侯的主张，在孟子当时已不够精审，后世又失去具体的情境，成为孤立的说法，恐怕还得重新讨论。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">子产渡人是否失于为政</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子产惠而不知为政。按道之以政，孔子不以为是。自管仲以下，为政者多矣，惟子产在春秋时，政道独异于人，故孔子称其养民惠，使民义，又特谓之惠人，又谓其古之遗爱，又言人谓子产不仁，吾不信也。然末世偏术，视子产之所为，皆谓之无政，而不知其政固已多矣，盖犹存古人之遗而已。犹众人之母，能食不能教，此固俗儒之妄，而孟子何为亦有此言？且以乘舆济人于溱、洧，不知何所因。十一月徒杠成，十二月舆梁成，民未病涉，此为治桥梁常法言之，虽下于子产者，亦知行辟人也。或雨暴至，桥梁骤失，仓猝而执政以己乘舆济人，则当时能如子产者少矣，故为百姓所思，传诵不忘，而反欲举常法以病之，恐此理亦未精也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">58　</span><span class="note-term">子产：</span>公孙侨，春秋郑国大臣。“古之遗爱”见《左传》昭公二十年。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">道之以政：</span>语出《论语·为政》。道通“导”。孔子把政刑与德礼导民的效果并提。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">溱、洧：</span>郑国两条河流。溱（zhēn），洧（wěi）。送百姓过河的事见《孟子·离娄下》。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">徒杠：</span>供步行者的小桥。舆梁是供车马通行的桥梁。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">行辟人：</span>出行时使人给车驾让路。辟通“避”，此处可理解为使百姓回避。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子说子产给人以恩惠，却不懂执政。依我看，以政令导民，孔子不以为是。从管仲以下，执政的人很多，唯独子产在春秋时的治理办法不同于人，所以孔子称赞他养民有惠、使民合义，又专称他为有恩惠的人、承继了古人的仁爱，还说有人说子产不仁，我不相信。可是后世偏执政术的人看子产所为，都说没有政事，不知道他的政绩其实已经很多，只因还保存着古代传下来的办法罢了。把他比作寻常人家的母亲，只会养活孩子，不会教导，这是浅陋儒者的妄论，孟子为何也有这种话？至于子产用自己的车渡送别人过溱水、洧水，不知道当时有什么缘故。十一月人行桥造好，十二月车行桥造好，百姓便不苦于涉水，这是按修桥常例说的。即便不如子产的人，也知道照章办事，出行时让百姓避开车驾。万一暴雨突发，桥忽然冲毁，匆忙之中执政能用自己的车送百姓过河，当时能这样做的人就很少了。所以百姓思念他，传诵不忘。反用平常修桥的办法来责备他，这道理恐怕也未说得精审。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">仲尼不为已甚与周公兼三王</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>仲尼不为已甚者，恐此语未当记。孔子曰：好勇疾贫，乱也；人而不仁，疾之已甚，乱也。此语当记。所言禹汤文武之道，至周公思兼三王，以施四事。按尧曰篇所称，皆当时实语，此语未知何所本？或无所本而以测知者言之，恐所举之要，不能尽所行之详也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">63　</span><span class="note-term">仲尼不为已甚：</span>见《孟子·离娄下》。已甚，过分。孔子关于“疾之已甚”的话见《论语·泰伯》。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">思兼三王，以施四事：</span>见《孟子·离娄下》。三王通常指禹、汤、文王，以文、武为一代。四事是禹、汤、文、武所行之事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>说仲尼行事不会过甚，恐怕这句话不当记。孔子说，好勇而厌恶贫穷，会作乱。一个人不仁，却厌恶他过了头，也会作乱。这才是值得记下的话。孟子又说禹、汤、文王、武王的道，到了周公便思兼三王，用于他所做的四王之事。按《论语·尧曰》篇所举的事，都是当时的实话，孟子此说却不知根据什么。或许没有根据，只凭推测而说，总括的要点恐怕不能尽包当时实行的详情。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">《诗》亡之后才有《春秋》吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>诗亡然后春秋作。按古春秋先于诗，非诗亡而作也。若谓孔子春秋在诗亡后，恐亦当论诗虽未亡，而可无春秋乎？若谓歌咏之泽绝，而后贬损之法行，则是孔子以道之降者治后世，终不能复先王之盛矣。其文则史。孔子曰：其义则丘窃取之矣。按旧史自有义，孔子因之不能废也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">65　</span><span class="note-term">诗亡然后春秋作：</span>《孟子·离娄下》以“王者之迹熄而诗亡”说明孔子修《春秋》的缘由。这一段叶适区分古史与孔子据史修订。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">贬损之法：</span>凭记载和措辞显出褒贬的方式。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子说《诗》亡失以后才作《春秋》。依我看，古代列国的史书《春秋》早于《诗》，并非在《诗》亡后才创作。若说孔子所修的《春秋》在《诗》亡之后，又应追问，即使《诗》未亡，难道就可以没有《春秋》吗？若说歌咏施行教化的效力断绝，才行贬损记事的办法，等于说孔子用已经衰降的治道治理后世，终不能恢复先王的隆盛了。《春秋》的文字来自史书，孔子说它的义理是我私下取定的。按旧史自有记事义例，孔子承袭它，也不能全废。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">羿与子濯孺子的择人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是亦羿有罪焉，子濯孺子可以取友言，羿不可以取友言，公明仪曰：宜若无罪焉，岂古之所谓贤者而不精于论耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">67　</span><span class="note-term">羿：</span>善射的后羿。《孟子·离娄下》记他被弟子逢蒙所杀。子濯孺子故事也见同段，其追击者庾公之斯经传授关系与他相连，故没有杀他。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">公明仪：</span>《孟子》常举其语，古书亦载他向曾子请教。“宜若无罪焉”在通行《孟子》中原是无名问者的话，叶适此卷归为公明仪。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子说这也是后羿有罪。子濯孺子可以从选择朋友谈，后羿却不能从选择朋友谈。公明仪说按理似乎没有罪，难道古人所称的贤者，论事也有不够精审的地方吗？</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">禹、稷、颜回的道与职任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>禹稷颜回同道。按禹稷所忧，以任不以道；孔子所贤，以道不以任。禹稷虽忧，而忧其所乐，孔颜虽乐，而乐其所忧。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">69　</span><span class="note-term">禹稷颜回同道：</span>见《孟子·离娄下》。禹、后稷为救民而忙，颜回安处陋巷，孟子以“易地则皆然”解释三人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子说禹、后稷、颜回的道相同。依我看，禹、后稷因肩负职责而忧虑，不是因道本身而忧虑。孔子看重的是颜回所守的道，不是他有没有职任。禹、后稷虽然忧虑，忧的是他们乐于承担的事。孔子、颜回虽然安乐，乐的是他们心中也忧念的事。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">万章问古事与以史证理</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>以万章所问舜、象、禹、益、伊尹、百里奚事考之，知昔人固多汨于所闻，而不订之理义。岂惟昔人，而后人亦莫不然。然后人之谬妄，则不如昔之甚者，以后之史详而昔之史略也。然订之理义，亦必以史而后不为空言。若孟子之论理义至矣，以其无史而空言，或有史不及见而遽言，故其论虽至，而亦非人之所安也。如孔子事，耳目最近，然苟非载籍，则壤地不殊而见闻各异者多矣。然谓卫卿为有命，疑非孔子语。辨主痈疽瘠环之无义无命，疑此语孟子亦未当发也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">70　</span><span class="note-term">万章：</span>孟子弟子，所问古事多见《孟子·万章上》。象为舜之弟，益是禹臣。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">主痈疽瘠环：</span>《孟子·万章上》载有人传孔子在卫寄居于痈疽者，在齐寄居于宦者瘠环。孟子辨其不实。“主”是以某处为寄居之所。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从万章所问舜与象、禹与益、伊尹、百里奚等事来看，可以知道古人多被听来的说法牵制，不用道理和义去订正。何止古人，后人也无不如此。后人的谬误不像先前那样多，是因为后来的史书详，早期的史书简略。然而按理义订正，也一定要有史料，才不至空谈。孟子对理义的分析极透彻，但因为没有史料而空谈，或有史料来不及看便贸然说出来，所以道理虽高明，仍不能使人安心接受。像孔子的事，就耳闻目睹而言离孟子最近，但不载在典籍里，地方即使相近，各人见闻不同的也很多。说做卫国的卿是有命于天，疑非孔子的话。辨说在患痈疽的人或宦官瘠环家寄寓，既不合义，也不是命所使然，这话孟子恐怕也不当说。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">孔子与伯夷、伊尹、柳下惠</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子但言伯夷求仁而得仁，饿于首阳之下，而孟子乃言其不可与乡人处，则无故而迫切已甚。伊尹果自任以天下之重，而无乱亡之择，则曷为不度其君？〈按《书》，伊尹去亳适夏，既丑有夏，复归于亳。武王观政之比，而传者以为五就而说之。〉柳下惠，孔子之言止于不枉道，不去父母之邦，而孟子遂以为与乡人处不忍去，则无故而诬辱已甚。若夫孔子自言无可无不可而已，孟子乃以为可以速而速，可以久而久，可以处而处，可以仕而仕。然则因人而可耶？自我而可耶？若是者，果谓之集大成耶？又有始终条理之异，智圣功力之殊，亦果然耶？按中庸称仲尼祖述尧舜，宪章文武，其说广大闳深，无所不备，而孟子之言又卓异诡绝如此，学者果何所用力耶？夫孟子之称伊尹不几于所谓狂，伯夷不几于所谓狷，而柳下惠疑若乡原然者。若三人以此成德，而学者必求所以入德之门，疑亦未精也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">72　</span><span class="note-term">首阳：</span>传说伯夷、叔齐不食周粟而饿死之地。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">伊尹去亳适夏：</span>用《尚书》的篇序叙伊尹离汤都亳赴夏、见夏政不好复归亳。孟子在《告子下》称伊尹“五就汤，五就桀”。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">柳下惠：</span>春秋鲁人展获，字季，谥惠。《论语·微子》记他主张直道事人，不必离开父母之邦。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">集大成：</span>见《孟子·万章下》，用奏乐“金声而玉振”譬喻孔子集诸圣之成，区分始终条理、智与圣。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">祖述尧舜，宪章文武：</span>见《礼记·中庸》。祖述是承续阐述。宪章是取法、依循制度。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">乡原：</span>亦作“乡愿”。指外表随和淳厚、迎合世俗而失去道义原则的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子只说伯夷求仁而得仁，又有伯夷饿死在首阳山下的记载，孟子却说他不能同乡里人相处，这是无故把他描写得过分严苛急切。伊尹果真自任天下重责，择世时不计治乱兴亡，又怎会不审度所事奉的君主？（小字说，据《尚书》，伊尹从亳去夏，见到有夏不善，又回到亳，和周武王察看殷政相似。传者却说他五次前往游说。）对于柳下惠，孔子讲到的只是宁可不离父母之邦，也不肯屈道求合。孟子却说因为不忍离乡里人而不走，这是无故把他的德行说低了。孔子自称没有一定要行或一定不行的事。孟子将此说成该快就快、该久留就久留、该隐处就隐处、该出仕就出仕。那么是否可行，是由别人决定，还是由自己决定？这样果真可以称为集大成吗？说开始和终结的条理分别不同，说智者与圣人的功力程度有别，又果真如此吗？《中庸》说仲尼承续发扬尧、舜，依循文王、武王的法度，意思广大深远，无所不备。孟子的言论又如此特异，学的人究竟从哪里用力呢？孟子所称的伊尹近于所谓狂，伯夷近于所谓狷，而柳下惠又疑似所谓乡原。假如三人由此成就德行，而学的人要找进德的门径，这讲法恐怕也不够精审。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">耳目、心思与内外交相成</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>耳目之官不思而蔽于物，物交物，则引之而已矣。心之官则思，思则得之，不思则不得也；此天之所以与我者，先立乎其大者，则小者弗能夺也，此为大人而已矣。按洪范，耳目之官不思而为聪明，自外入以成其内也；思曰睿，自内出以成其外也。故聪入作哲，明入作谋，睿出作圣，貌言亦自内出而成于外。古人未有不内外交相成而至于圣贤，故尧舜皆备诸德，而以聪明为首。孔子告颜渊非礼勿视，非礼勿听，学者事也，然亦不言思，故曰学而不思则罔，思而不学则殆；又曰：吾尝终日不食，终夜不寝以思，无益，不如学也；季文子三思而后行，子闻之曰：再，斯可矣。又物之是非邪正，终未可定。诗云：有物有则，子思称不诚无物，而孟子亦自言万物皆备于我矣。夫古人之耳目，安得不官而蔽于物？而思有是非邪正，心有人道危微，后人安能常官而得之？舍四从一，是谓不知天之所与，而非天之与此而禁彼也。盖以心为官，出孔子之后，以性为善，独自孟子始。然后学者尽废古人入德之条目，而专以心性为宗主，虚意多，实力少，测知广，凝聚狭，而尧舜以来内外交相成之道废矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">78　</span><span class="note-term">先立乎其大者：</span>语见《孟子·告子上》。“大者”指可以思的心，“小者”指耳目。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">洪范：</span>《尚书》篇名。“五事”包括貌、言、视、听、思。通行《洪范》用“明作哲，聪作谋”，本文作“聪入作哲，明入作谋”，两者次序不同。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">非礼勿视，非礼勿听：</span>见《论语·颜渊》孔子告颜渊为仁之目。下文“学而不思”见《为政》，“吾尝终日不食”见《卫灵公》。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">有物有则：</span>《诗经·大雅·烝民》说“有物有则”。后文“不诚无物”见《礼记·中庸》，“万物皆备于我”见《孟子·尽心上》。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">人道危微：</span>化用《尚书·大禹谟》“人心惟危，道心惟微”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子说，耳目这些器官不会思索，容易被外物蒙蔽。外物与同样属于物的耳目接触，只会牵引耳目。心有思索的职能，思索便能有所得，不思索便无法得到。这是天赋予我们的。先确立较大的心这一部分，较小的耳目便不能夺去它的作用，这便能成为大人了。依我看，《洪范》说，耳目不负责思，但能听得清、看得明，这是由外而入以成就内心。思达到睿明，由内而出以成就外在的作为。因此，由听觉通达以成明哲，由视觉明察以成谋虑，由思虑睿明以成圣德，容貌和言语也从内心出来而成于外。古人无不由内外相互成就而达到圣贤境界，所以尧、舜兼备各项德行，把聪明即听得清、看得明列在前面。孔子告诉颜渊，不合礼的不要看，不合礼的不要听，那是学的人要做的事，并未偏重说思索。所以他说，学习而不思索，就会迷惘。思索而不学习，就会陷入疑惑。他又说，我曾整天不吃、整夜不睡来思索，无益，不如学习。季文子什么事都要想三次才做，孔子听说了，认为两次就够。事物的是非、邪正，也不能轻易认定。《诗》说有物就有其法则，子思说无诚便无物，孟子自己也说万物都具备于我的性分。古人的耳目怎可以不尽其职，断定它必为外物蒙蔽？思索也有是非邪正，人心有危，道心又隐微，后人怎能光是用心思索就顿得正理？抛开四项职能，只遵从一项，才是不懂上天所给予的东西。哪里是上天给予这个，便禁止那个呢？把心说成有统摄职能的官，出在孔子之后。以性为善，从孟子独自开始。此后学的人废尽古人入德的条目，专拿心性做根本，虚浮的意念多，实际的力量少，凭推测知道的多，真正凝聚内化的少，尧舜以来内外相互成就的道就废了。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">王、伯与后世所论五霸</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>五霸者，三王之罪人也。按古自有五霸，齐国佐所指是也。孟子言五霸，桓公为盛，疑即春秋以来五霸也。如昆吾为夏伯，大彭、豕韦为商伯。天子衰，不主令，而诸侯之强大者专之，不特周为然，未知其德何如也。汤既改物，固不论，若文王不改物，始终一道而已。故孔子言三分天下有其二，以服事殷，周之德，其可谓至德也已矣。此最论王伯之准的也。学必守统纪，不随世推迁。后学既讹伯而为霸，而其道亦因以离。孟子虽言五霸，三王之罪人，而但谓其搂诸侯以伐诸侯，此犹未足以为罪。至谓久假不归，乌知其非有霸者之民驩虞，则轻进其君于道，而管仲、曾西所不为，又重绝其臣于利，而统纪疏矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">83　</span><span class="note-term">齐国佐：</span>国佐为春秋齐国大夫。《左传》成公二年记他所述五伯始于夏、商，并非全是春秋诸侯。</p>
+      <p class="note"><span class="note-index">84　</span><span class="note-term">久假不归：</span>亦见《孟子·尽心上》。假，借。指长久借行仁义，旁人或难以辨其是假借。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">驩虞：</span>驩虞（huān yú）即欢娱。孟子论“霸者之民驩虞”见《尽心上》。</p>
+      <p class="note"><span class="note-index">86　</span><span class="note-term">管仲、曾西：</span>《孟子·公孙丑上》记曾西不愿与管仲相比，孟子也说曾西所不为、自己亦不会取法。曾西是曾子后人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子说五霸是三王的罪人。按古来本有五位诸侯之长，齐国的国佐所举的就是。孟子说五霸以齐桓公最盛，疑指春秋以来的五霸。比如昆吾是夏代诸侯之长，大彭、豕韦是商代诸侯之长。天子衰弱，不能主持政令，强大的诸侯便专掌它。不只周朝如此，不知道古代那些伯的德行怎样。商汤革夏命，属于改换朝代，姑且不论。周文王没有革商命，由始至终循一道而已。所以孔子说，周已经有天下三分之二，还服事商朝，周的德可说至高了。这是讨论行王道的君主和诸侯之长最重要的准则。学习必须守住一贯的条理，不能随时代推移而任意改变。后世学者既误把伯说成霸，道也就随之背离。孟子虽然说五霸是三王的罪人，但只说他们挟持一部分诸侯去讨伐另一部分诸侯，这尚不足以定罪。至于孟子说，长久借用仁义不归还，谁知那是借来的，还说霸者的百姓欢欣，这就轻率地把霸者的君主抬到了可行道的境地。可是又依据管仲为曾西所不愿学，严厉地把他的臣下斥于逐利一边，于是义理的一贯条理便疏失了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册为《习学记言序目》卷选，收四库本卷十四题为“孟子”的全部论说。识典古籍所录四库本卷十四为底本，依维基文库四库本及另一《习学记言序目》录文参校。书名、卷名和作者署名见扉页，卷首与卷末重复的题署不编入正文。底本文字分十五段，其中长段依论旨再分，版上共十八节。</p><p>识典录文未显示的四处四库小字，据维基文库同卷补入，以〈〉标明，今译用括号对应。分别是税率条“今之诸侯取之民犹御”、许行条“明他人不能读意”、不见诸侯条“所谓迎之致敬以有礼”、论伊尹条“按《书》，伊尹去亳适夏”四处。卷中“𤱔”“巳数”等字从常用写法作“亩”“已数”，“以已乘舆”据上下文读作“以己乘舆”。《诗》引文和说经异文有说明。其余重整少量句读，保留原词句和论旨。</p><p>“搏噬紾夺”“南蛮鴃舌”“霸者之民驩虞”中的“紾”“鴃”“驩”使用传统字形，使 PDF 能正确显示和检索。底本电子录文中的对应字依次为 U+2C61D、U+2B6DE 和 U+2CD10。维基文库四库全书本的“紾”“驩”同本册。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SK1777/chapter/1k014qjn72cqy">识典古籍《习学记言》四库本卷十四</a>：孟子全卷的正文及标点底本</li><li><a href="https://zh.wikisource.org/zh-hans/習學記言_%28四庫全書本%29/卷14">维基文库《习学记言》四库全书本卷十四</a>：校对分段、正文和补录四处小字</li><li><a href="https://www.shidianguji.com/book/NGJ892411999009535116791/chapter/1lnz6iko3ss2i">识典古籍《习学记言序目》卷第十四</a>：对读另本卷首、卷中及末段原句</li><li><a href="https://zh.wikisource.org/zh-hans/孟子">《孟子》通行本文</a>：核对叶适引用所出篇章及通行异文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="黄宗羲"/>
+<title>兵制三 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">兵制三</h1>
+  <p class="book-meta">明末清初　黄宗羲<span class="book-subtitle">《兵制》组篇之 3／3</span></p>
+  <p class="book-intro">本篇属于指南所列《兵制》。从「相互牵制和选人」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>兵制三 · 相互牵制和选人</span></a></li><li><a href="#section-002"><span>兵制三 · 文武通为一途</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">兵制三 · 相互牵制和选人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐、宋以来，文武分为两途。然其职官，内而枢密，外而阃帅州军，犹文武参用。惟有明截然不相出入，文臣之督抚，虽与军事而专任节制，与兵士离而不属。是故莅军者不得计饷，计饷者不得莅军；节制者不得操兵，操兵者不得节制。方自以犬牙交制，使其势不可为叛。</p><p>夫天下有不可叛之人，未尝有不可叛之法。杜牧所谓「圣贤才能多闻博识之士」，此不可叛之人也。豪猪健狗之徒，不识礼义，喜虏掠，轻去就，缓则受吾节制，指顾簿书之间，急则拥兵自重，节制之人自然随之上下。试观崇祯时，督抚曾有不为大帅驱使者乎？此时法未尝不在，未见其不可叛也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">枢密：</span>枢密院等中央军政机构及其职事。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">阃帅：</span>在京外统兵的将帅。阃读 kǔn。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">犬牙交制：</span>职权像犬牙一样交错，用作互相牵制。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">杜牧：</span>唐末诗人、政论作者。此处借杜牧对德才和识见的重视说明择将。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">豪猪健狗：</span>作者用来形容徒恃勇力的武人的贬辞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从唐宋以来，文官与武官分开两条仕途。可是具体到任职，在朝的枢密、在外的统帅和地方州军仍兼用文武。只有明朝将两者分开，不许相互转任。做督抚的文臣虽然参与军事，却只负节制，并不直接统辖士兵。由此，临军指挥的人不能掌管军饷，掌军饷的人不能临军指挥；负责节制的人不能操练兵员，操练兵员的人不能行使节制。朝廷以为权力像犬牙一样交错牵制，构成了无法反叛的形势。</p><p>天下有不肯反叛的人，没有能保证人绝不反叛的制度。杜牧说的「有德行、有才干、见识广博的人」，才是不肯反叛的人。像豪猪健狗一样的凶悍之徒，不懂礼义，喜好抢掠，把去留看得很轻。形势缓和时，受我节制，由文书调度。形势紧急，就拥兵自重，原来节制他的人自然跟着他的意思转。看崇祯的时候，督抚曾有不受大帅摆布的吗？那时法令还在，也没见它能确保没人反叛。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">兵制三 · 文武通为一途</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有明武职之制，内设都督府，锦衣卫，外设二十一都司，四百九十三卫，三百五十九所；平时有左右都督、都指挥使、指挥使，各系以同知、佥事及千户、百户、镇抚之级，行伍有总兵、副将、参将、游击、千把总之名。宜悉罢平时职级，只存行伍。京营之兵，兵部尚书即为总兵，侍郎即为副将，其属郎官即分任参、游。设或征讨，将自中出，侍郎挂印而总兵事，郎官从之者一如京营，或用巡抚为将，巡抚挂印，即以副将属之参政，参将属之郡守，其行间战将勇略冠军者，即参用于其间。苟如近世之沈希仪、万表、俞大猷、戚继光，又未尝不可使之内而兵部，外而巡抚也。</p><p>自儒生久不为将，其视用兵也，一以为尚力之事，当属之豪健之流；一以为阴谋之事，当属之倾危之士。夫称戈、比干、立矛者，士卒之事而非将帅之事也，即一人以力闻，十人而胜之矣。兵兴以来，田野市井之间膂力稍过人者，当事即以奇士待之，究竟不当一卒之用。万历以来之将，掩败饰功，所以欺其君父者何所不至，亦可谓之倾危矣。乃止能施之君父，不能施之寇敌。然则今日之所以取败亡者，非不足力与阴谋可知矣。使文武合为一途，为儒生者知兵书战策非我分外，习之而知其无过高之论，为武夫者知亲上爱民为用武之本，不以粗暴为能，是则皆不可叛之人也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">都司：</span>都指挥使司，明代设于各地，统辖一方卫所。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">千把总：</span>千总、把总的合称，均为带兵的军职。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">挂印：</span>受领将印，任出征统帅。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">行间、冠军：</span>军中行伍之间；才能在全军居首。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">沈希仪、万表、俞大猷、戚继光：</span>作者列举的四位明代武将，为武人可在朝任文职、外任督抚的例证。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">称戈、比干、立矛：</span>举戈、并置盾牌、立矛，是作者列举的军士队列动作。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>明代武官的设置，在京有都督府、锦衣卫，在外有二十一都司、四百九十三卫、三百五十九所。平时的品级有左右都督、都指挥使、指挥使，各有同知、佥事，下面又有千户、百户、镇抚。军队行伍里，则另有总兵、副将、参将、游击、千总、把总等名目。我的主张是废除平时的这套职级，只留军队行伍的职务。对于京营，兵部尚书就任总兵，侍郎任副将，所属郎官分任参将、游击。倘须出兵征讨，由中央派将，可让侍郎挂印统兵，随行郎官分任军职，一如京营；也可用巡抚为主将，巡抚挂印，参政做副将，知府做参将，行伍中勇略出众的战将可以补用。如果像近代的沈希仪、万表、俞大猷、戚继光，也未尝不可让他们在中央任职兵部、外任巡抚。</p><p>儒生久不任将，看用兵，一说这是崇尚力气的事，该交给强壮豪勇的人；一说这是用阴谋的事，该交给阴险狡诈的人。举戈、并盾、立矛，是士卒的工作，一人即便因力气出名，十个人也足以胜他。战事以来，乡野市井间的人，力气稍强，掌事官便当奇才对待，最后连一个士卒的作用也抵不上。万历以后的将领掩饰败仗、粉饰军功，为欺瞒君父什么事都做得出，也确实够阴险狡诈的。可是这样的手段只能用于欺骗君父，在敌人身上却不管用。由此可知，今天为什么败亡，哪里是力气不够、阴谋不多？如果合文武为一条仕途，儒生便知道兵书和军政方略并不超出自己的职分，学习以后，也明白其中没有不可企及的高论。武人则知道敬上爱民是用武的根本，不把粗暴当才能。这样的人都不会反叛。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《兵制三》。</p><p>组篇导读　《兵制》三篇以明代军制的沿革为线索，依次讨论兵员和供饷、将帅的责任、文武职官的分合。</p><p>组篇校读　底本采用维基文库《明夷待访录》录文，转为简体并调整引号与分段；保留有训诂意义的旧字。收录《兵制一》《兵制二》《兵制三》全篇。注释与今译为组篇新编。</p><p>三篇按底本次序合收。对照海山仙馆本录文订「瞻」为「赡」、「治必欲」为「冶必欲」，并据其断为「十有二总，领卫一百四十，旗军……」。「出落钤键」两本相同，保留原字。军员和户口均依作者所记，如金陵人口按五十口一兵折算约为二十一万零五十三人与原文所列「二十一万五百」有出入，保留底本。</p><p>本文关于文武人才、军制成败的论断各有特定时代背景，甄选与征调比例均为黄宗羲的制度设想。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84#%E5%85%B5%E5%88%B6">维基文库《明夷待访录·兵制》</a>：录文底本</li><li><a href="https://simplelits.com/books/classical/classical-03881-%E6%98%8E%E5%A4%B7%E5%BE%85%E8%AE%BF%E5%BD%95/11">SimpleLits《明夷待访录·兵制》</a>：公版原文简体录文，核对篇章及字句</li><li><a href="https://www.shidianguji.com/book/CADAL01020691/chapter/1kzwzeugyox6x">《海山仙馆丛书》本《明夷待访录》</a>：道光丁未镌本，识典古籍影像及录文</li><li><a href="https://zh.wikisource.org/wiki/明史/卷89">《明史·兵志》</a>：卫所、军户和晚明的军事组织</li><li><a href="https://zh.wikisource.org/wiki/後漢書/卷29">《后汉书·鲍永传》</a>：鲍永论不可拥兵侥幸求富贵</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="朱熹"/>
+<title>戊申封事 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">戊申封事</h1>
+  <p class="book-meta">南宋　朱熹<span class="book-subtitle">进呈孝宗的密封奏疏</span></p>
+  <p class="book-intro">淳熙十五年（1188）十一月，朱熹向宋孝宗上奏。朱熹视君心为天下治乱的根本，据此陈列六件急务：辅翼太子、选任大臣、振举纲维、变化风俗、爱养民力、修明军政。文章把正心诚意同内廷与外朝用法、财政公私、选将与屯田等政事相连。末段又讨论恢复中原以及儒学、老佛诸说在治政中的位置。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>奏疏缘起</span></a></li><li><a href="#section-002"><span>宁辞恩宠，直陈所见</span></a></li><li><a href="#section-003"><span>一个根本，六件急务</span></a></li><li><a href="#section-004"><span>君心怎样影响天下</span></a></li><li><a href="#section-005"><span>自注 · 人心、道心与克己</span></a></li><li><a href="#section-006"><span>从家人到天下</span></a></li><li><a href="#section-007"><span>宫闱、近臣与朝廷</span></a></li><li><a href="#section-008"><span>先王以官法约束内廷</span></a></li><li><a href="#section-009"><span>自注 · 《周礼》与正心的制度</span></a></li><li><a href="#section-010"><span>以宫中实效反省君心</span></a></li><li><a href="#section-011"><span>侍从形成门户</span></a></li><li><a href="#section-012"><span>自注 · 论近习何以成为禁忌</span></a></li><li><a href="#section-013"><span>将帅贿通宫中</span></a></li><li><a href="#section-014"><span>自注 · 将帅任免与恐惧举报</span></a></li><li><a href="#section-015"><span>士卒受剥与私用之财</span></a></li><li><a href="#section-016"><span>天子何以无私</span></a></li><li><a href="#section-017"><span>自注 · 宋太祖开宫门</span></a></li><li><a href="#section-018"><span>宫中、府中所用一法</span></a></li><li><a href="#section-019"><span>偏私累及选贤与立政</span></a></li><li><a href="#section-020"><span>自注 · 在一念初起时辨察</span></a></li><li><a href="#section-021"><span>急务一 · 选择太子的近臣</span></a></li><li><a href="#section-022"><span>恢复东宫师傅与职官职责</span></a></li><li><a href="#section-023"><span>皇孙官属与天子的亲授</span></a></li><li><a href="#section-024"><span>自注 · 参政以外还需修德</span></a></li><li><a href="#section-025"><span>急务二 · 为何求贤而不用贤</span></a></li><li><a href="#section-026"><span>轻任大臣的层层后果</span></a></li><li><a href="#section-027"><span>恢复纲纪，先去内廷偏私</span></a></li><li><a href="#section-028"><span>刑赏不分与徇私案例</span></a></li><li><a href="#section-029"><span>言官进退颠倒</span></a></li><li><a href="#section-030"><span>自注 · 公平须辨是非</span></a></li><li><a href="#section-031"><span>侍从与台谏失职</span></a></li><li><a href="#section-032"><span>自注 · 谗言坏选贤</span></a></li><li><a href="#section-033"><span>急务三、四 · 纲纪与风俗</span></a></li><li><a href="#section-034"><span>平时何以要用敢死节的人</span></a></li><li><a href="#section-035"><span>安史之乱留下的鉴戒</span></a></li><li><a href="#section-036"><span>急务五 · 内帑挤占公共财政</span></a></li><li><a href="#section-037"><span>自注 · 保留破分以宽州县</span></a></li><li><a href="#section-038"><span>急务六 · 军中荐举的真实路径</span></a></li><li><a href="#section-039"><span>将帅非人使营田难成</span></a></li><li><a href="#section-040"><span>从民困追到财权与兵权</span></a></li><li><a href="#section-041"><span>选好县令，分设兵屯与民屯</span></a></li><li><a href="#section-042"><span>自注 · 先行民屯的条件</span></a></li><li><a href="#section-043"><span>六事之本与朝中两种论调</span></a></li><li><a href="#section-044"><span>年高和无事都不足以懈怠</span></a></li><li><a href="#section-045"><span>自注 · 眼前的隐患</span></a></li><li><a href="#section-046"><span>回顾前效与后法</span></a></li><li><a href="#section-047"><span>自注 · 给继承人留下规范</span></a></li><li><a href="#section-048"><span>恢复先治东南与自身</span></a></li><li><a href="#section-049"><span>辨老佛与儒学的心性说</span></a></li><li><a href="#section-050"><span>正心修身须看政事实效</span></a></li><li><a href="#section-051"><span>自注 · 周敦颐与二程之学</span></a></li><li><a href="#section-052"><span>辨管商的富强之道</span></a></li><li><a href="#section-053"><span>三次见君，三论近习</span></a></li><li><a href="#section-054"><span>自注 · 辞任与求行所言</span></a></li><li><a href="#section-055"><span>请斟酌采纳</span></a></li><li><a href="#section-056"><span>自注 · 留给后来者</span></a></li><li><a href="#section-057"><span>奏末</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">奏疏缘起</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>十一月一日，朝奉郎、直宝文阁、主管西京嵩山崇福宫臣朱熹，谨斋沐具疏，昧死再拜，献于皇帝陛下。臣猥以庸陋，蒙被圣知，有年于此矣。而两岁以来，受恩稠叠，有加于前，顾视辈流，无与为比，其为感激之深，固有言所不能谕者。然窃惟念狂妄之言，抵触忌讳，虽蒙听纳，不以为罪。而伏俟数月，未见其有略施行者。臣诚不自知，求所以堪陛下非常之恩者，而未知所出也。以是惭惧，久不自安。不意陛下又欲召而见之，臣愚于此，仰窥圣意，尤不识其果何谓也。以为欲听其计策，则言已陈而不可用；以为欲加之恩意，则宠既厚而无以加。二者之间，未有所当，此臣之所以徘徊前却，恳扣辞避而不能已也。然而陛下犹未之许，则臣又重思之，前日进对之时，口陈之说，迫于疾作，而犹有未尽焉者。盖尝请以封事上闻，而久未敢进，岂非陛下偶垂记忆，而欲卒闻之乎？抑其别有以乎？臣不得而知也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">封事：</span>封缄后直接上呈皇帝的奏疏。朝奉郎是文官寄禄阶，直宝文阁是馆阁职名，主管崇福宫是祠禄差遣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>十一月一日，朝奉郎、直宝文阁、主管西京嵩山崇福宫的臣朱熹，斋戒沐浴，写成此疏，冒死再拜，献给皇帝陛下。臣资质平庸，蒙陛下知遇已有多年。近两年所受恩典又比往日更加优厚，同辈无人可比，深切的感动难以言表。臣说过些触犯忌讳的狂言，蒙陛下收听而未获罪。然而等了几个月，没有见到一条略获施行。臣实在不知道怎样才能担得陛下特殊的恩遇，惭愧惶恐，久久不得安宁。没料到陛下又要召见，臣猜不透陛下的意思。若要听计策，臣早已说了，却未能采纳。若要再加恩，恩宠已经够厚，无可再加。两种说法都讲不通，所以臣犹豫进退，一再恳切辞谢而不能自已。陛下还未答应。臣再想，从前面见时病忽发作，有些话还没说尽。臣曾请以封事补陈，却迟迟不敢送上。难道陛下偶然记起，要把余下的话听完？或别有缘故？臣无法得知。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">宁辞恩宠，直陈所见</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然君父之命至于再下，而为臣子者坚卧于家，则臣于此实有所未安者。其所深虑，独恐进见之后，所言终不可用，而又徒窃误宠，如前之为，则臣之辞受，将有所甚难处而终得罪者。是以辄因前请，而悉其所言以献，以为虽使得至陛下之前，所言不过如此。伏惟圣慈，幸赐观省，若以其言为是，而次第行之，则臣之志愿千万满足，退伏岩穴，死无所憾。万一圣意必欲其来，则臣亦不过求一望见清光，而后恳请以归而已。若见其言果无可取，则是臣所学之陋，他无所有，政使冒进，陛下亦将何所用之？不若因其恳请而许其归休，犹足以两有所全也。又况陛下之庭，侍从之列，方有造为飞语，以中害善良，唱为横议以胁持上下，其巧谋阴计，又有甚于前日之不思而妄发者。陛下无为使臣轻犯其锋，而复蹈已覆之辙也。盖臣窃观今日天下之势，如人之有重病，内自心腹，外达四肢，盖无一毛一发不受病者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">02　</span><span class="note-term">冒进、覆辙：</span>前者指冒昧求进或贸然入仕，后者指曾遭挫败的旧路。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>可是君父谕旨已再度颁下，做臣子的仍在家不出，实在心中难安。臣深怕入见后意见依旧不能采用，却和从前一样白受不该得的恩宠，届时受也难、辞也难，终于获罪。因此借先前的请求，把想说的话全写来献上。即使能到陛下面前，所说也不外这些。望陛下开恩细看，若认为说得对而依序施行，臣就心满意足，退居山林到死无憾。万一陛下定要臣来，臣也只求再瞻仰一回天颜，而后恳求归去。若当真无可采纳，那是臣学问浅陋，再无别的可奉上，即使冒昧趋进，陛下又要拿我做什么？允臣归休，两面尚可保全。何况朝廷侍从里正有人捏造流言陷害善人、鼓吹横议要挟上下，暗计诡谋，比从前未经思索的妄言更甚。请陛下不要使臣轻易触其锋芒，重走曾经失败的老路。臣看当下天下的局势，像身染重病之人，里边从心腹，外边到四肢，连一毛一发都在病中。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">一个根本，六件急务</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽于起居饮食未至有妨，然其危迫之证，深于医者，固已望之而走矣。是必得如卢扁、华佗之辈，授以神丹妙剂，为之湔肠涤胃，以去病根，然后可以幸于安全。如其不然，则病日益深，而病者不觉，其可寒心，殆非俗医常药之所能及也。故臣前日之奏，辄引“药不瞑眩，厥疾不瘳”之语，意盖为此，而其言有未尽也。然天下之事，所当言者，不胜其众，顾其序有未及者，臣不暇言，且独以天下之大本与今日之急务，深为陛下言之。盖天下之大本者，陛下之心也。今日之急务，则辅翼太子、选任大臣、振举纲维、变化风俗、爱养民力、修明军政六者是也。臣请昧死而悉陈之，惟陛下之留听焉。臣之辄以陛下之心为天下之大本者，何也？天下之事，千变万化，其端无穷，而无一不本于人主之心者，此自然之理也。故人主之心正，则天下之事无一不出于正；人主之心不正，则天下之事无一得由于正。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">药不瞑眩，厥疾不瘳：</span>语出《尚书·说命上》。药力若不使人头晕目眩，重病难愈。卢扁即扁鹊，也称卢医。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>起居饮食虽还没有受妨碍，病势却十分危急，精通医术的人见了早该远避。须得扁鹊、华佗一类名医，施以神妙药剂，洗涤肠胃，拔除病根，才能望有平安。否则病一天比一天重，病人还没觉察，真叫人寒心，庸医常药怕是对付不了。臣前次引“服药若不头晕目眩，重病便不能好”的话，意思就在这里，当时还没讲透。天下应说的事太多，按次序尚未轮到的，臣暂不细说，只讲天下的根本和眼下最急的事务。天下的根本是陛下的心。当前急务，是辅导太子、选任大臣、提振纲纪、改变风俗、爱惜民力、整顿军政六件，请容臣冒死说尽。为什么把陛下的心作为根本？世事千变万化、头绪无穷，件件都可以追到君主内心，这是自然的道理。君主心术端正，天下事务便出于正道；君主心术偏邪，事务无从走上正道。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">君心怎样影响天下</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖不惟其赏之所劝，刑之所威，各随所向，势有不能已者，而其观感之间，风动神速，又有甚焉。是以人主以眇然之身，居深宫之中，其心之邪正，若不可得而窥者，而其符验之著于外者，常若十目所视，十手所指，而不可掩。此大舜所以有“惟精惟一”之戒，孔子所以有“克己复礼”之云，皆所以正吾此心，而为天下万事之本也。此心既正，则视明听聪，周旋中礼，而身无不正。是以所行无过不及，而能执其中，虽以天下之大，而无一人不归吾之仁者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">十目所视，十手所指：</span>语本《大学》引曾子语，强调隐微处的行为也会显露在人前。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刑赏带来的劝勉和威慑，必随君主的趋向，这是事势使然。此外，人们感受并追随君主风向，转变还要更快。所以君主以一人之身深居宫中，心的邪正似乎无人可窥，但显到外面的征验，仿佛十只眼睛看着、十只手指着，无法遮掩。所以大舜教人精察专守，孔子教人克己复礼，都为端正我们自己的心，用作天下万事的根本。心一正，眼看得明白，耳听得清楚，举止一一合礼，全身行为自然端正，于是凡事无过与不及，能守得中道。天下虽大，也没有人不归向我的仁。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">自注 · 人心、道心与克己</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣谨按《尚书》：舜告禹曰：“人心惟危，道心惟微，惟精惟一，允执厥中。”夫心之虚灵知觉，一而已矣，而以为有人心、道心之别者，何哉？盖以其或生于形气之私，或原于性命之正，而所以为知觉者不同，是以或危殆而不安，或精微而难见耳。然人莫不有是形，故虽上智不能无人心；亦莫不有是性，故虽下愚不能无道心。二者杂于方寸之间，而不知所以治之，则危者愈危，微者愈微，而天理之公，卒无以胜乎人欲之私矣。“精”则察夫二者之间而不杂也，“一”则守其本心之正而不离也。从事于斯，无少间断，必使道心常为一身之主，而人心每听命焉，则危者安微者著，而动静云为，自无过不及之差矣。又按《论语》：颜渊问仁，子曰：“克己复礼为仁。一日克己复礼，天下归仁焉。为仁由己，而由人乎哉？”夫仁者，本心之全德也；己者，一身之私欲也；礼者，天理之节文也。盖人心之全德，莫非天理之所为，然既有是身，则亦不能无人欲之私以害焉。故为仁者，必有以胜其私欲，而复于礼，则事皆天理，而本心之德，复全于我也。心德既全，则虽以天下之大，而无一人不归吾之仁者。然其机则固在我，而不在人也。日日克之，不以为难，则私欲净尽，天理流行，而仁不可胜用矣。此大舜孔子之言，而臣辄妄论其所以用力之方如此。伏乞圣照。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">形气之私、性命之正：</span>朱熹分别用身体气禀与天赋性命，解释知觉的两种来源。节文指以礼落实义理的节度和形式。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣按《尚书》，舜告诫禹：“人心危殆，道心幽微，须精细辨察，专一坚守，切实执持中道。”心能虚灵知觉，本只一颗，何以说有人心、道心？知觉有的生于身体气禀的个别需要，有的源自天赋本性的正理，来源不同，前者危殆不安，后者细微难见。人人有身体，所以极聪明的人也有人心。人人有本性，所以极愚昧的人也有道心。两者搀在一心，若不懂调治，危殆的便越来越危殆，幽微的越来越幽微，天理之公终于胜不过人欲之私。“精”是分辨清楚而不混杂，“一”是守住本心的正理不离失。毫不间断地做下去，必使道心常主宰一身，人心常听它指挥，危殆的就安定，幽微的就显明，行动、静处、言说和作为，自然不会有过或不及。《论语》说，颜渊问仁，孔子答：“克制自己的私欲，回到礼，就是仁。一旦克己复礼，天下便都归向仁。行仁靠自己，难道靠别人吗？”仁是本心的完整德性，“己”指一身私欲，礼是天理的节度和表现。本心德性没有不是天理所成，但有了这身体，就难免受私欲妨害。行仁必须克服私欲、回归礼，件件事合于天理，本心的德性便在自己身上恢复完整。心德完整，天下虽大，也无人不归向我的仁。能否做到本来取决于自己，不在别人。每天克制而不视为困难，私欲就能清除，天理流行，仁也用之不尽。这是大舜和孔子的话，臣冒昧讲出自己的用功方法，敬请明察。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">从家人到天下</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然邪正之验著于外者，莫先于家人，而次及于左右，然后有以达于朝廷，而及于天下焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">验：</span>内心见于行为而可以检验的征象。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>心术正邪显在外面，首先可从家人检验，其次是身边的人，再逐步达到朝廷和天下。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">宫闱、近臣与朝廷</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若宫闱之内，端庄齐肃，后妃有关雎之德，后宫无盛色之讥，贯鱼顺序，而无一人敢恃恩私以乱典常，纳贿赂而行请谒，此则家之正也。退朝之后，从容燕息，贵戚近臣，携仆奄尹，陪侍左右，各恭其职，而上惮不恶之严，下谨戴盆之戒，无一人敢通内外，窃威福，招权市宠，以紊朝政，此则左右之正也。内自禁省，外彻朝廷，二者之间，洞然无有毫发私邪之间，然后发号施令，群听不疑，进贤退奸，众志咸服，纪纲得以振，而无侵挠之患，政事得以修，而无阿私之失，此所以朝廷百官，六军万民，无敢不出于正，而治道毕也。心一不正，则是数者固无从而得其正。是数者一有不正，而曰“心正”，则亦安有是理哉？是以古先圣王，兢兢业业，持守此心，虽在纷华波动之中，幽独得肆之地，而所以精之一之，克之复之，如对神明，如临渊谷，未尝敢有须臾之怠。然犹恐其隐微之间，或有差失而不自知也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">关雎、贯鱼：</span>《诗经·关雎》借指后妃合礼的德行，《周易·剥》六五“贯鱼”用以比喻宫中等次有序。戴盆语出司马迁《报任安书》“戴盆何以望天”，指受职责所限，不敢旁顾干政。不恶语本《周易·遯》，此处指不显憎恶而自有威严。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>若内宫庄重肃整，后妃有《关雎》意中的德行，后宫没有色宠太盛的讥议，位次井然，无人敢仗私恩坏法度、收贿赂替人请托，这便是家正。退朝后安闲休息，贵戚近臣、仆役宦官陪侍两旁，各守职分，上有不因爱憎而动的威严，下守不越本分的告诫，没有一人敢串通内外、盗用赏罚权、招揽权势以换宠幸、扰乱朝政，这便是左右正。从内廷到外朝，没有半点邪私隔在当中，政令发出，听众不疑；进贤退奸，人心服从；纲纪振作，不受侵扰；政事办好，没有偏私。于是朝廷百官、六军万民，无不从正，治道完备。心不正，以上各项便无从端正。以上有一处不正，却说心正，岂有这个道理？所以从前的圣王谨慎持守此心，即使身在华丽繁盛、纷扰动摇之中，到了隐处独居、可以放纵自己的地方，也精察、专守、克己、复礼，如对神明，如临深渊，片刻不敢懈怠。即使做到这样，仍怕细微处有差失而自己不觉。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">先王以官法约束内廷</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是以建师保之官，以自开明，列谏诤之职，以自规正。而凡其饮食、酒浆、衣服、次舍、器用、财贿，与夫宦官、宫妾之政，无一不领于冢宰之官。使其左右前后，一动一静，无不制以有司之法，而无纤芥之隙、瞬息之顷，得以隐其毫发之私。盖虽以一人之尊，深居九重之邃，而懔然常若立乎宗庙之中、朝廷之上，此先王之治，所以由内及外，自微至著，精粹纯白，无少瑕翳，而其遗风余烈，犹可以为后世法程也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">师保、冢宰：</span>师保为辅导、规劝君主的官员。冢宰是《周礼》中天官之长，统辖王室事务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此设置师保使自己明辨，设谏官规正自身。而饮食、酒浆、衣服、居处、器具、财货，以及宦官、宫妾的事务，全由冢宰统管。使君主身边、进退起居、一举一动，都受职官制度约束，片刻也没有一点空隙可以隐匿微小的私意。君主虽位极尊贵，身处九重宫禁，仍时时如站在宗庙和朝堂上一样敬畏。先王的治理就是这样从内到外、由微至显，纯正而无一点瑕疵，留下的风气和业绩还能成为后代的法则。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">自注 · 《周礼》与正心的制度</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣窃见周礼天官冢宰一篇，乃周公辅导成王，垂法后世，用意最深切处。欲知三代人主正心诚意之学，于此考之，可见其实。伏乞圣照。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">天官冢宰：</span>《周礼》开篇，以冢宰及其所辖诸官为主体。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣以为《周礼》的《天官冢宰》一篇，是周公辅导成王、给后世留下制度最用心的地方。要知道夏商周君主正心诚意之学如何落实，考察此篇便可见其实，请陛下明察。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">以宫中实效反省君心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下试以是而思之，吾之所以精一克复而持守其心者，果尝有如此之功乎？所以修身齐家而正其左右者，果尝有如此之效乎？宫省事禁，臣固有不得而知者，然不见其形而视其影，不睹其内而占其外，则爵赏之滥，货赂之流，闾巷窃言，久已不胜其籍籍矣。臣窃以是窥之，则陛下之所以修之家者，恐其未有以及古之圣王也。至于左右便嬖之私，恩遇过当。往者渊、觌、说、拚之徒，势焰熏灼，倾动一时，今已无可言矣。独有前日臣所面奏者，虽蒙圣慈委曲开譬，然臣之愚，终窃以为此辈但当使之守门传命，供扫除之役，不当假借崇长，使得逞邪媚、作淫巧于内，以荡上心；立门庭、招权势于外，以累圣政。而其有才无才，有罪无罪，自不当论。况其有才适所以为奸，有罪而不可复用乎？且如向来主管丧事，钦奉几筵之命，远近传闻，无不窃笑。臣不知国史书之，野史记之，播于夷狄，传于后世，且以陛下为何如主也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">渊、觌、说、拚：</span>指曾觌、龙大渊、张说、王抃等孝宗近幸。几筵是为死者安置几案坐席，此指奉行丧礼。号名原文的“拚”与下文“抃”见同一人名的异写。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>请陛下据此想想，自己精一克复、持守内心，曾有过这样的功夫吗？修身齐家、匡正左右，曾有过这样的成效吗？宫中禁密，臣本无从尽知。然而见不到形体可以看影子，不见内情可以从外面推知。封赏滥施、贿赂流行，巷间私下传言早已纷纷。由此看来，陛下齐家的工夫恐怕还赶不上古代圣王。说到身边受宠的小臣，恩遇过了分。从前龙大渊、曾觌、张说、王抃一类人气焰逼人，闹得朝廷震动一时，如今已无须再说。上次当面讲的那件事，虽蒙陛下委婉开解，臣仍认为这种人只该看门传令、洒扫服役，不该放任助长，使他们在宫中献媚逞巧，动摇君心，在外另立门户，招揽权势，牵累圣政。不该凭他们有无才能、是否已经有罪来决定这种权限。何况他们越有才越能作奸，已有罪更不能再用。且说此前任人主管丧礼、奉事死者几筵之命，远近传闻都暗中讥笑。正史野史都记下来了，传给外国人，再传给后世，他们会把陛下看作怎样的君主？</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">侍从形成门户</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>纵有曲折，如前日所以谕臣者，陛下亦安能家置一喙而人晓之耶？刑余小丑，不比人类，顾乃荧惑圣心，亏损圣德，以至此极。而公卿大臣，拱手熟视，无一言以救其失。臣之痛心，始者惟在于此。比至都城，则又知此曹之用事者，非独此人，而侍从之臣，盖已有出其门者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">家置一喙：</span>挨家安一个口舌向人解释，极言隐衷无法逐人澄清。刑余为古人称受过宫刑者的贬辞，这里指宦官。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>即使真有您前日告诉臣的隐情，难道能挨家安一张嘴，逐一说给人人听吗？受宫刑的那些人，臣视作卑劣之辈，却竟能迷惑君心、损坏君德到这种地步。公卿大臣袖手坐视，没一句话纠救。从前臣最痛心的只是这事，到了都城才知道，此辈当权的还不止一人，连侍从之臣都有从他们门下出来的。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">自注 · 论近习何以成为禁忌</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣伏见陛下即位以来，臣下稍有知识，无不以此事为言者。既皆不蒙聴纳，甚者至或抵罪。故自近年以来，无复有言此者。盖知其根株牢固，不可动摇，言之无益，徒取乖牾，以致所言他事亦不见用，故置此事于度外，而姑论其次耳。不唯如此，亦以过失之萌，人所创见，故以为异而争言之。及其既久，则习熟见闻，以为常事而不足言。正如近年冬雷秋雪时，时有之，人遂不以为异，然此岂可常之理哉？惟臣愚暗，不识时宜，故今日犹复论此人所讳言而厌道之事，虽幸未蒙诛斥，而亦未见有所施行也。臣窃思之，必使陛下聴疏远之言，而逐其平日深所爱幸之人，诚有所难能者。然此事利害既陈于前，而臣所深忧，又恐其不可为后圣法也。伏惟陛下深为宗社子孙万世之虑，忍而行之，天下幸甚。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">近习：</span>君主身边因宠信而用事的人。乖牾指抵牾、触犯。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>自陛下即位，臣下略有见识的无不说起此事，可都没获采纳，有的甚至获罪。近几年便再无人说了。他们知道根子牢固，摇动不了，说了既无用，徒然触犯，还会使别的建议也不被采用，只好把这件事放开，姑且论其次。还有一层，过失初发，众人没见过，以为异常，竞相指出。日子久了耳熟目惯，就当平常，不值得说了。好比近年冬有雷、秋有雪，屡见以后竟无人诧异，但这难道合于常理？臣愚昧，不懂识时务，所以今天仍说人们忌讳、厌听的事。虽幸未被诛斥，也未见有任何施行。臣想，让陛下听关系疏远之人的话，赶走一向深爱宠幸的人，确实不容易。但此事利害已说在前，臣尤其怕把坏样子留给后世君主。望陛下深为社稷和万世子孙考虑，忍痛实行，天下幸甚。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">将帅贿通宫中</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至其纳财之涂，则又不于士大夫，而专于将帅。臣于前日亦尝辄以面奏，而陛下谕臣，以为诚当深察而痛惩之矣。退而始闻陛下比于环列之尹，已尝有所易置，乃知陛下固已深察其弊，而无所待于人言，然犹未能明正其罪，而反宠以崇资巨镇，使即便安。此曹无知，何所忌惮？况中外将帅，其不为此者无几，陛下亦未能推其类而悉去之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">环列之尹、崇资巨镇：</span>前者指统领宿卫的长官，后者指优厚官阶和重要军镇。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这些内宠接纳财贿的道路，不在士大夫而专从将帅来。臣前些天已当面提过，陛下也说应当严查痛惩。退下才听说陛下最近已调换宿卫长官，可见早就看清弊端，无待别人提醒。但还没有明定其罪，反而加给他高阶和大镇，让他安稳就任。此辈目无法纪，还会畏惧什么？何况京内外将帅中不做这种事的没几人，陛下也没有按同类情形把他们都去掉。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">自注 · 将帅任免与恐惧举报</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣窃闻之道路，自王抃既逐之后，诸将差除，多出此人之手。盖抃与此人专为诸将交通内侍，纳赂买官，得其指意，风喻军中，等第论荐，以欺陛下，实将帅之牙侩也。今虽去之，而未正其罪。又闻向者鄂帅克剥之事，亦是此人内外营救，遂致罪人漏网，言者被罪，中外至今为之不平。既而又有匿名揭榜，暴其过恶者，亦被决配。此不惟行遣太偏，足为圣政之累，而自此之后，遂无复有人敢言诸将之罪者。以小人握重兵，或在周庐肘腋之间，或在江湖千里之外，而中外无一人敢白其奸，此于国计，深恐未便。前代之监，盖亦非远，伏乞陛下少留圣虑。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">差除、牙侩、决配：</span>差除指任命官员，牙侩即居中撮合的经纪人，决配指判处杖责或刺字后发配等刑处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣听传闻，自王抃被逐后，多数将领的任命出于此人之手。王抃与此人专替将领交通内侍，纳贿买官，听内侍意旨在军中暗示，分等保荐，蒙骗陛下，实际是将领买官的中间人。如今虽调走此人，却没治罪。又闻从前鄂州主帅克扣士卒，也是他内外营救，结果罪人逃脱，告发的人受罚，朝野至今不平。后来有人匿名揭榜公开他的过恶，也遭判刑流配。如此处置太失偏颇，累及圣政，此后再无人敢说诸将的罪。小人掌着重兵，有在宫卫肘腋之间的，也有在千里以外江湖间的，朝野无一人敢报告他们的奸行，从国家前途考虑实在不妥。前代的教训就在眼前，还望陛下费心。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">士卒受剥与私用之财</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下竭生灵之膏血，以奉军旅之费，本非得已，而为军士者，顾乃未尝得一温饱，甚者采薪织屦，掇拾粪壤，以度朝夕，其又甚者，至使妻女盛涂泽，倚市门以求食也。怨詈谤讟，悖逆绝理，至有不可闻者。一有缓急，不知陛下何所倚仗？是皆为将帅者巧为名色，头会箕敛，阴夺取其粮赐，以自封殖，而行货赂于近习，以图进用。彼此既厌足矣，然后时以薄少号为羡余，阴奉燕私之费，以嫁士卒怨怒之毒于陛下。且幸陛下一受其献，则后日虽知其罪，而不得复有所问也。出入禁闼，腹心之臣，外交将帅，共为欺蔽，以至于此，岂有一毫爱戴陛下之心哉！而陛下不悟，反宠昵之，以是为我之私人，至使宰相不得议其制置之得失，给谏不得论其除授之是非。以此而观，则陛下所以正其左右，未能及古之圣王又明矣。且私之得名，何为也哉？据己分之所独有，而不得以通乎其外之称也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">头会箕敛、羡余：</span>前者形容按人头苛征聚敛，后者名义上是地方或军中经费余剩，在此实由克扣而来。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陛下耗尽百姓的脂膏血汗供军费，本来不得已，但士兵连一顿饱暖也没得到。有的砍柴、编鞋、捡粪土勉强度日，更甚者让妻女打扮起来靠在市门揽客求食。怨恨谤骂、冒犯悖逆的话，有的无法说出口。一有急变，陛下靠谁？这些都是将领巧立名目苛征，暗夺粮饷，肥了自己，又拿钱财贿赂近习以求升迁。两边都喂饱后，才偶尔拿一点说是节下的余钱，私下供应陛下的宴乐，把士兵的怨恨转嫁给陛下。他们还巴望一旦陛下收了这些礼，后来即使知道其罪，也不好再追问。出入宫禁的心腹在外勾结将帅，共同蒙骗陛下到了这地步，哪里有半点爱戴之心？陛下却没有觉悟，反而亲近他们，把他们当自己人，使宰相不能议他们处分的得失，给事中、谏官不能论他们任命的是非。由此可见，陛下整饬左右的工夫也未及古圣王。什么叫“私”？就是据属于自己分内、唯己所有、不能与外人通用的东西而立的名称。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">天子何以无私</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故自匹夫而言，则以一家为私，而不得以通乎其乡；自乡人而言，则以一乡为私，而不得以通乎其国；自诸侯而言，则以一国为私，而不得以通乎天下。至于天子，则际天之所覆，极地之所载，莫非己分之所有，而无外之不通矣，又何以私为哉？今以不能胜其一念之邪，而至于有私心；以不能正其家人近习之故，而至于有私人。以私心用私人，则不能无私费，于是内损经费之入，外纳羡余之献，而至于有私财。陛下上为皇天之所子，全付所覆，使其无有私而不公之处，其所以与我者，亦不细矣。乃不能充其大，而自为割裂以狭小之，使天下万事之弊，莫不由此而出，是岂不可惜也哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">己分：</span>分内所有。公与私在此指君主职责覆盖的范围。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>对一个平民来说，一家是私，不能与一乡通。对一乡人来说，一乡是私，不能与一国通。对诸侯来说，一国是私，不能与天下通。至于天子，凡天地覆盖承载之处都是职责所及，已没有一个外部可以隔绝，又怎么立“私”呢？如今胜不了一念的不正，以至有私心；匡正不了家人近习，以至有私人；以私心用私人，免不了私人花费，于是内则减少国家经费的归入，外则收取所谓羡余，积成私财。上天视陛下如子，把覆盖范围里的全交过来，不给陛下留下以私害公的狭小领域，授予岂不大？陛下却不能充实这份大业，反而亲自把它割裂缩小，天下一切弊病从而发生，岂不可惜！</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">自注 · 宋太祖开宫门</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣窃闻太祖皇帝改营大内既成，躬御正殿，洞开重门，顾谓侍臣曰：“此如我心，少有邪曲，人皆见之。”臣窃谓太祖皇帝不为文字言语之学，而其方寸之地，正大光明，直与尧舜之心如合符节，此其所以肇造区夏而垂裕无强也。伏惟陛下远稽前圣，而近以皇祖之训为法，则一心克正，而远近莫敢不一于正矣。伏乞圣照。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">肇造区夏、垂裕：</span>创建国家，把福泽留给后代。符节为分持核合的凭信。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣听说太祖改建内宫完工，亲登正殿，把重重宫门全敞开，回头对侍臣说：“这就像我的心，稍有一点不正，人都看得到。”臣认为太祖并不钻研文字语言之学，内心的正大光明却与尧舜如符节相合。这是他能创建本朝、垂恩无穷的缘故。望陛下远考古圣，近以本朝太祖的训示为法。一心能端正，远近便都不敢不归于正。敬请明察。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">宫中、府中所用一法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若以时势之利害言之，则天下之势，合则强，分则弱。故诸葛亮之告其君曰：“宫中府中，俱为一体，陟罚臧否，不宜异同。”若有作奸犯科及为忠善者，宜付有司论其刑赏，以昭陛下平明之理，不宜偏私，使内外异法也。当是之时，昭烈父子以区区之蜀，抗衡天下十分之九，规取中原，以兴汉室。以亮忠智，为之深谋，而其策不过如此，可谓深知时务之要，而暗合乎先王之法矣。夫以蜀之小，而于其中又以公私自分彼此，如两国然，则是将以梁、益之半，图吴、魏之全。又且内小人而外君子，废法令而保奸回，使内之所出者日有以贼乎外，公之所立者常不足以胜乎私，则是此两国者又自相攻，而其内之私者常胜，外之公者常负也。外有邻敌之虞，内有阴邪之寇，日夜夹攻而不置，为国家者亦已危矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">陟罚臧否、梁益：</span>陟罚臧否指出自诸葛亮《出师表》的升赏刑罚、褒善贬恶。梁、益指蜀汉所据的梁州、益州一带。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从时势利害说，天下的力量合则强、分则弱。诸葛亮告诫国君，内宫和外朝本是一体，升赏刑罚、褒善贬恶，标准不应不同。犯科作恶与尽忠行善的人，都交主管官员议论赏罚，显示陛下治理公明，不可偏私，使内外法令两样。当时刘备父子凭小小的蜀地，对抗占天下十分之九的对手，还想夺取中原，复兴汉朝。诸葛亮既忠且智，为其深谋远虑，所献的计策也不过如此，可见正切当时的要务，暗合先王法度。蜀已经很小，若再划出公私内外，宛如两国，等于拿梁益的一半谋图整个吴、魏。若又亲小人、远君子，废法保护奸邪，使内廷天天侵害外朝，使外朝公道时时敌不过内廷偏私，就变成这两个小国彼此攻伐，而且内廷的私常胜，外朝的公常败。外有邻敌可忧，内有暗生恶念之寇，昼夜夹攻不停，国家已十分危险。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">偏私累及选贤与立政</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫以义理言之既如彼，以利害言之又如此，则今日之事如不蚤正，臣恐陛下之心虽劳于求贤，而一有所妨乎此，则贤人必不得用，而所用者皆庸缪谄巧之人；虽勤于立政，而一有所碍乎此，则善政必不得立，而所行者皆阿私苟且之政。日往月来，养成祸本，而贻燕之谋未远，辅相之职不修，纪纲坏于上，风俗坏于下，民愁兵怨，国势日卑，一旦猝有不虞，臣窃寒心，不知陛下何以善其后也！然则臣之所谓天下大本，惟在陛下之一心者，可不汲汲皇皇而求有以正之哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">贻燕、辅相：</span>贻燕本《诗经·文王有声》，指替子孙谋长久安宁。辅相此处指大臣辅佐君主的职责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从义理说已是这样，从利害说又是这样，眼下若不及早改正，只怕陛下虽费心访求贤者，一受这种偏私妨碍，贤人便用不上，用的尽是庸昧奸巧之人；虽勤于兴办政事，一受偏私阻挠，善政就无法成立，所推行的都是徇私苟且的办法。日月推移，渐渐养成祸根。为后代谋划不远，辅政之职无人尽责，纲纪在上面败坏，风俗在下面败坏，百姓忧愁、将士怨怼、国势一天天衰弱，一旦突有意外，臣不寒而栗，不知陛下如何收拾。既然天下根本就在陛下的一颗心，怎么能不急切求其端正！</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">自注 · 在一念初起时辨察</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣昨来面奏劄子内一节云：“伏愿陛下自今以往，一念之萌，则必谨而察之，此为天理耶？为人欲耶？果天理也，则敬以扩之，而不使其少有壅阏；果人欲也，则敬以克之，而不使其少有凝滞。推而至于言语动作之间，用人处事之际，无不以是裁之。知其为是而行之，则行之惟恐其不力，而不当忧其力之过也；知其为非而去之，则去之惟恐其不果，而不当忧其果之甚也；知其为贤而用之，则任之惟恐其不专，聚之惟恐其不众，而不当忧其为党也；知其为不肖而退之，则退之惟恐其不速，去之惟恐其不尽，而不当忧其有偏也。如此，则圣心洞然，中外融彻，无一毫之私欲得以介乎其间，而天下之事，将惟陛下之所为，无不如志矣。”今恐日久，元本不存，再此具奏，伏乞圣照。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">敬、壅阏：</span>敬指专注警惕，以严肃态度持守正理。壅阏是壅塞、阻截。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣前日面奏的札子有一段说：“望陛下从今以后，每一念初起，都谨慎辨察，这是天理还是人欲？确是天理，就认真扩充，不许略受阻塞；确是人欲，就认真克制，不许稍有留滞。推到言语行动、用人处事，都拿这个标准裁断。知道正确便行动，只怕不够力，不必怕用力过度；知道错误便除去，只怕不够果断，不必怕果断得太厉害；知道是贤者便任用，只怕授权不专、汇聚不多，不必怕他们结党；知道是不肖者便斥退，只怕退得不快、去得不尽，不必怕处置偏颇。如此，君心就彻底通明、内外贯通，没有丝毫私欲阻在当中，陛下要做的天下事也都能遂意。”恐时日已久，原稿不存，所以再写在这里，请陛下明察。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">急务一 · 选择太子的近臣</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至于辅翼太子之说，则臣前日所谓“数世之仁”者，盖已微发其端，而未敢索言之也。夫太子天下之本，其辅翼之不可不谨，见于《保傅传》者详矣。陛下圣学高明，洞贯今古，宜不待臣言而喻。然臣尝窃怪陛下所以调护东宫者，何其疏略之甚也。由前所论而观之，岂非所以自治者犹未免于疏略，因是亦以是为当然而不之虑耶？夫自王十朋、陈良翰之后，宫寮之选，号为得人，而能称其职者，盖已鲜矣。而又时使邪佞儇薄、阘冗庸妄之辈，或得参错于其间，所谓讲读，闻亦姑以应文备数，而未闻其有箴规之效。至于从容朝夕、陪侍游燕者，又不过使臣宦者数辈而已。皇太子睿性夙成，阅理久熟，虽若无待于辅导，然人心难保，气习易污，习于正则正，习于邪则邪，此古之圣王教世子者，所以必选端方正直、道术博闻之士与之居处，而又使之逐去邪人，不使见恶行，盖常谨之于微，不待其有过而后规也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">数世之仁、《保傅传》：</span>数世之仁指由辅养储君惠及数世。《保傅传》即贾谊关于太子教育的论述，《大戴礼记·保傅》载有同类文字。宫寮即东宫职官。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>辅导太子，臣从前说“积下几代的仁恩”，略启了头，还不敢深说。太子是天下根本，辅养之事必须谨慎，《保傅》写得很详。陛下圣学高明，贯通今古，自不待臣说才明白。然而臣常奇怪，陛下何以把东宫的保护教导做得这样疏略？照前文看来，莫不是修治自身尚不免疏略，就也当作理所当然而未细虑？自王十朋、陈良翰以后，东宫人选虽称得人，实能称职的已很少，还时时掺入邪媚轻薄、低劣庸妄之人。所谓讲读，听说也只是照文字规定凑数，未见能作规劝。朝夕谈处、游宴在旁的，又只有几个低阶武臣、宦官。太子聪敏早成，见识道理已很纯熟，似乎无待辅导；但人心难永保，气质习惯容易被污染，习正则正，习邪则邪。古圣王教世子必选端方正直、精通道理、阅历广的人同他相处，又逐去邪人，不让他见恶行。平时在不显眼处就常常谨慎，不能等犯了过才劝。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">恢复东宫师傅与职官职责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今三代之制，虽不可考，且以唐之六典论之，东宫之官，师傅、宾客既职辅导，而詹事府、两春坊，实拟天子之三省，故以詹事、庶子领之，其选甚重。今则师傅、宾客既不复置，而詹事、庶子有名无实，其左右春坊遂直以使臣掌之，何其轻且亵之甚耶？夫立太子而不置师傅、宾客，则无以发其隆师亲友、尊德乐义之心，独使春坊使臣得侍左右，则无以防其戏慢媟狎、奇邪杂进之害，此已非细事矣。至于皇孙德性未定，闻见未广，又非皇太子之比，则其保养之具，尤不可以不严。而今日之官属尤不备，责任尤不专，岂任事者亦有所未之思耶？谓宜深诏大臣，讨论前代典故，东宫除今已置官外，别置师傅、宾客之官，使与朝夕游处，罢去春坊使臣，而使詹事、庶子各复其职。宫中之事，一言之入，一令之出，必由于此而后通焉。又置赞善大夫，拟谏官以箴阙失。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">《六典》、两春坊：</span>《唐六典》记唐代职官制度。詹事府、左春坊与右春坊为东宫办事机构。赞善大夫是东宫规讽职官。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>三代制度如今虽不可细考，单论《唐六典》，东宫的师傅、宾客负责辅导，詹事府和左右春坊仿天子三省，由詹事、庶子主持，选任十分慎重。现在师傅、宾客不设，詹事、庶子有名无实，左右春坊竟径直交小武臣管着，何以这样轻率而失敬？立太子却不设师傅、宾客，没有办法启发他敬师亲友、尊德乐义的心；只让春坊使臣常随左右，不能防止恣戏狎昵、巧邪杂进之害。这已经不是小事。皇孙德性还没有定，耳闻目见也不够广，和太子又不同，养护措施尤其须严。而今他的官属更不齐备，职责更不专一，难道负责的人也没想过？臣认为应严令大臣研究旧制。东宫除现设职官以外，另置师傅、宾客朝夕相处，撤掉春坊的使臣，让詹事、庶子复职。宫中事务一句话传入、一项命令发出，都须经过他们。再设赞善大夫，比照谏官规劝缺失。</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">皇孙官属与天子的亲授</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>王府则宜稍放六典亲王之制，置傅、友、咨议以司训导，置长史、司马以总众职，妙选耆德，不杂他材，皆置正员，不为兼职，明其职掌，以责功效，则其官属已略备矣。陛下又当以时召之，使侍燕游，从容启迪，凡古先圣王正心修身、平治天下之要，陛下之所服行而已有效，与其勉慕而未能及，愧悔而未能免者，倾倒罗列，悉以告之，则圣子神孙皆将有以得乎陛下心传之妙，而宗社之安，统业之固，可以垂于永久而无穷矣。此今日急务之一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">傅、友、长史：</span>傅和友辅导并陪伴亲王。长史、司马总管王府众职。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王府应略仿《六典》的亲王制度，设傅、友和咨议管训导，设长史、司马总管众职。精选年高有德的人，不夹杂其他人材，各任正式员额而不兼任，明定职掌、追问成效，官属就差不多齐备。陛下还应常召他们陪着游宴，在从容中启迪。古圣王正心修身、平治天下的要领，陛下亲行已见效的、努力企慕却尚未达到的、惭悔却尚未免除的，都一一如实教给他们。圣子神孙便都能领会陛下亲授之妙，社稷安定、基业稳固，也能长久传下去。这是眼下第一项急务。</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">自注 · 参政以外还需修德</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣伏见，比者圣诏令皇太子参决庶务，此见圣虑之深，将使皇太子以时习知国家政事之得失也。然臣之愚见，则以为使之习事，不若勉其脩德。况今皇太子育德春宫几二十年，其于天下之事，盖不待习而无不熟矣。独恐正心脩德之学未至，而于物欲之私未免有所系累，则虽习于其事，而或不能自决于取舍之间。故臣窃论辅养之未至者，非有他也，但欲陛下更留圣意于此而已。伏乞圣照。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">春宫：</span>即太子居处，借指东宫。参决庶务即参与裁决各种朝政。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>近日诏令太子参与裁决诸事，可见陛下所虑深远，要太子逐步熟习国家政事的得失。臣愚见，使太子熟习事务，尚不及勉其修德。太子在东宫养德近二十年，天下事务大抵早熟悉，不待练习。只恐正心修德尚未到家，仍受私欲牵累，即使熟悉事务，遇到取舍时却不能自己决断。臣议辅养尚有未到之处，没有别的用意，只望陛下多留心这个地方，敬请明察。</p></div>
+  </section>
+  <section class="section" id="section-025">
+    <h2 class="section-heading">急务二 · 为何求贤而不用贤</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至于选任大臣之说，则臣前所谓“劳于求贤而贤人不得用”者，盖已发其端矣。夫以陛下之聪明，岂不知天下之事，必得刚明公正之人而后可任也哉？其所以常不得如此之人，而反容鄙夫之窃位者，非有他也，直以一念之间未能撤其私邪之蔽，而燕私之好，便嬖之流，不能尽由于法度。若用刚明公正之人以为辅相，则恐其有以妨吾之事，害吾之人，而不得肆。是以选抡之际，常先排摈此等，置之度外，而后取凡疲懦软熟、平日不敢直言正色之人而揣摩之，又于其中得其至庸极陋、决可保其不至于有所妨者，然后举而加之于位。是以除书未出，而其物色先定，姓名未显，而中外已逆知其决非天下之第一流矣。故以陛下之英明刚断，略不世出，而所取以自辅者，未尝有如汲黯、魏征之比，顾常反得如秦桧晚年之执政台谏者而用之。彼以人臣窃国柄，而畏忠言之悟主以发其奸也，故专取此流以塞贤路，蔽主心，乃其势之不得已者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">选抡、汲黯、魏征：</span>选抡即选拔人才。汲黯和魏征分别以敢向汉武帝和唐太宗直言著称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>论选任大臣，臣先前说“辛苦求贤而贤人不能用”，已开了头。以陛下的聪明，岂不知天下事须交刚毅明达、公正的人才能担负？其所以总不能得这种人，反容庸鄙者偷据职位，只因一念间没有撤除私邪遮蔽，私宴的嗜好、近幸的行径不能全符合法度。若由刚明公正的人辅相，就怕妨我的事，损我的人，使我不能放开手做。故挑选时，先把这些人排除，再从懦弱圆滑、平日不敢正色直言的人里去揣摩，挑出最庸最陋、能够确保不妨事的，然后举荐登位。所以任命书还没出，人选早定；姓名还未公布，朝野已料定绝非第一流。陛下英明决断之才世所少有，择来辅己的却从没有汲黯、魏征之类，倒常用秦桧晚年那类执政和台谏。秦桧以臣下盗据国政，怕忠言使君主警悟、揭发他的奸情，所以不得不专取此辈堵塞贤路、蒙蔽君心。</p></div>
+  </section>
+  <section class="section" id="section-026">
+    <h2 class="section-heading">轻任大臣的层层后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下尊居宸极，威福自己，亦何赖于此辈，而乃与之共天下之政，以自蔽其聪明，自坏其纲纪，而使天下受其弊哉！夫其所以取之者如此，故其选之不得而精；选之不精，故任之不得而重；任之不重，则彼之所以自任者亦轻。夫以至庸之材，当至轻之任，则虽名为大臣，而其实不过供给唯诺，奉行文书，以求不失其窠坐资级，如吏卒之为而已。求其有以辅圣德，修朝政而振纪纲，不待智者而知其必不能也。下此一等，则惟有作奸欺，植党与，纳货赂，以浊乱陛下之朝廷耳。其尤甚者，乃至十有余年而后败露以去。然其列布于后，以希次补者，又已不过此等人矣。盖自其为台谏，为侍从，而其选已如此，其后又择其碌碌者而登用之，则亦无怪乎陛下常不得天下之贤材而属任之也。然方用之之初，亦曰“姑欲其无所害于吾之私”而已，夫岂知其所以害夫天下之公者，乃至于此哉！陛下试反是心以求之，则庶几乎得之矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">宸极、窠坐资级：</span>宸极指皇位。窠坐资级指官职员额与资历等级。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陛下居帝位，赏罚由己，有什么必须依靠这些人？为何与之共享国政，自蔽聪明、自坏纲纪，让天下受害？因为按这种标准取人，选不能精；选不精，便不能委以重任；任用不重，他们也就不把自己所担的责任当回事。让最庸常的才质担最轻的责任，名为大臣，实际上只会唯唯诺诺、照办文书，以保住员缺资级，同差役小吏无异。想他们能辅圣德、修朝政、振纲纪，不用聪明人也知道做不到。更差的则作奸欺骗、树党纳贿，浊乱朝廷，有的十多年才败露去职；那些在后面排着队等缺的又无非同一路人。从台谏、侍从时选拔就如此，之后再择庸碌者登用，也难怪陛下总得不到天下贤人托付重任。任用之初不过说“姑取不妨我私的人罢了”，岂知他们害天下之公到了这个地步！陛下试以相反的心思求贤，或就能得到。</p></div>
+  </section>
+  <section class="section" id="section-027">
+    <h2 class="section-heading">恢复纲纪，先去内廷偏私</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖不求其可喜，而求其可畏；不求其能适吾意，而求其能辅吾德；不忧其自任之不重，而常恐吾所以任之者之未重；不为燕私近习一时之计，而为宗社生灵万世无穷之计。陛下诚以此取之，以此任之，而犹曰不得其人，则臣不信也。此今日急务之二也。至于“振肃纪纲，变化风俗”之说，则臣前所谓“勤于立政，而善政卒不得立”者，亦已发其端矣。夫以陛下之心，忧勤愿治，不为不至，岂不欲夫纲维之振、风俗之美哉？但以一念之间，未能去其私邪之蔽，是以朝廷之上，忠邪杂进，刑赏不分，士夫之间，志趣卑污，廉耻废坏，顾犹以为事理之当然，而不思有以振厉矫革之也。盖明于内然后有以齐乎外，无诸己而后可以非诸人。今宫省之间，禁密之地，而天下不公之道，不正之人，顾乃得以窟穴盘据于其间，而陛下目见耳闻，无非不公不正之事，则其所以熏蒸销铄，使陛下好善之心不著，疾恶之意不深，其害已有不可胜言者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">无诸己而后可以非诸人：</span>语出《大学》。自己没有这种过失，才可以批评他人有过。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>不求令人喜欢的，要找令人敬惮的；不求顺我心意的，要找能辅我德行的；不只怕他们不肯自负重任，更要怕自己授任不够重；不替近幸私宴谋一时方便，要为社稷和万民谋万世。诚能如此选人、用人，却还说找不到合适的人，臣不信。这是第二项急务。至于振肃纲纪、改变风俗，臣先前说“勤力立政而好政终不能立”，也已开了头。陛下忧勤求治不为不至，岂不希望纲纪振、风俗美？只因一念间私邪遮蔽未除，朝廷忠邪杂进，赏罚不明，士大夫志趣卑下，廉耻败坏，却视为理所当然，不想振作纠改。自身清明才能整饬外面，自己没有这种过失才能责别人。如今宫禁密地，天下不公的行径、不正的人反而能在那里盘踞，陛下亲见亲闻的无非不公不正。耳濡目染，磨蚀好善之心，淡化嫉恶之意，为害实在说不尽。</p></div>
+  </section>
+  <section class="section" id="section-028">
+    <h2 class="section-heading">刑赏不分与徇私案例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及其作奸犯法，则陛下又未能深割私爱，而付诸外廷之议，论以有司之法，是以纪纲不能无所挠败，而所以施诸外者，亦因是而不欲深究切之。且如顷年方伯连帅，尝以有赃污不法闻者矣，鞠治未竟，而已有与郡之命，及台臣有言，则遂与之祠禄，而理为自陈。至于其所藏匿作过之人，则又不复逮捕付狱，名为降官，而实以解散其事。此虽宰相曲庇乡党以欺陛下，然臣窃意陛下非全然不悟其欺者，意必以为人情各有所私，我既欲遂我之私，则彼亦欲遂彼之私，君臣之间，颜情稔熟，则其势不得不少容之。且以为虽或如此，亦未至甚害于事，而不知其败坏纲纪，使中外闻之，腹非巷议，皆有轻侮朝廷之心，奸赃之吏，则皆鼓舞相贺，不复畏陛下之法令，则亦非细故也。又如廷臣争议配享，其间邪正曲直，固有所在，则两无所问而并去之。监司挟私以诬郡守，则不问其曲直，而两皆罢免。监司使酒以凌郡守，亦不问其曲直，而两皆与祠。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">方伯连帅、祠禄：</span>方伯连帅泛指地方负责一路军民的大吏。祠禄是管理宫观等有俸无实职的差遣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>及至他们作奸犯法，陛下又不能割舍私爱，把案件交外朝评议，按有关官署的法令处理。于是纲纪不能不受损，朝廷对外也就不愿深究。近年统领州路的长官曾被揭发贪赃犯法，审治还没结，就已命他再掌一郡；台官出来说话，才改授宫观虚职，还算成他主动请辞。至于他窝藏的违法之人，又不复逮捕下狱，名义上降官，实际把整个案子解散。这虽是宰相曲庇乡党欺瞒陛下，臣以为陛下并非全没看出，不过想人情各有其私，自己要遂自己的私，他也要遂他的私，君臣情面已熟，只好稍加容让；又以为即使如此也不大碍事。但这败坏纲纪，朝野知道后腹诽和巷议，都轻侮朝廷，贪官也拍手庆贺，再不畏法令，岂是小事。朝臣争议功臣能否配享，有明确正邪曲直，却不问两边，一并罢去。监司挟私诬告郡守，不问曲直，两个都罢免。监司借醉欺凌郡守，也不问曲直，两人都给祠禄。</p></div>
+  </section>
+  <section class="section" id="section-029">
+    <h2 class="section-heading">言官进退颠倒</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>宰相植党营私，孤负任使，则曲加保全而使之去。台谏怀其私恩，阴拱不言，而陛下亦不之问也。其有初自小官擢为台谏，三四年间，趋和承意，不能建明一事，则年除岁迁，至极其选。一日论及一二武臣罪恶，则便斥为郡守，而不与职名。从臣近典东畿，远帅西蜀，一遭飞语，则体究具析，无所不至。及究析来上，而所闻不实，则言之者晏然，一无所诃。山陵诸使，鬻卖辟阙，烦扰吏民，御史有言，亦无行遣，而或反得超迁。御史言及畿漕，则名补卿列，而实夺之权。其所言者，则虽量加绌削，而继以进用。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">台谏、山陵使、畿漕：</span>台谏指御史和谏官。山陵使主持帝后陵寝事务。畿漕指京畿一带掌财赋漕运的官员。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>宰相结党营私、辜负任命，反而被曲意保全离去。台谏记着他的私恩，袖手不言，陛下也不过问。有从小官升来任台谏的，三四年迎合奉承，不能建议一事，却年年迁官，升到最高；有一天论及一两个武臣的罪，就被斥为地方守官，连职名也不给。侍从近掌东畿，远帅西蜀，一有流言便查遍详情，等调查结果上来，证实传闻不实，说话的人却安安稳稳，没有半分责罚。山陵使公开出卖可辟用的职缺，烦扰吏民，御史虽有话，朝廷也不处罚，有的还超格升职。御史论到京师的漕运官，御史名列卿班，实际被夺了职权。他揭发的人虽稍加贬降，却随后获起用。</p></div>
+  </section>
+  <section class="section" id="section-030">
+    <h2 class="section-heading">自注 · 公平须辨是非</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣伏见近年惟有主张近习一事，赏信罚必，无所假借，自余百事，多务含容，曲直是非，两无所问。似闻圣意以谓如此处置，方得均平，此诚尧舜之用心也。然臣于此，窃有疑焉。若推其本，则臣固已妄论于前，只据“平”之一字而言，则臣于易象“称物平施”之言，窃有感也。盖古之欲为平者，必称其物之大小高下，而为其施之多寡厚薄，然后乃得其平。若不问其是非曲直，而待之如一，则是善者常不得伸，而恶者反幸而免。以此为平，是乃所以为大不平也。故虽尧舜之治，既举元恺，必放共兜，此又易象所谓“遏恶扬善，顺天休命”者也。盖善者，天理之本然；恶者，人欲之邪妄。是以天之为道，既福善而祸淫，又以赏罚之权寄之司牧，使之有以补助其祸福之所不及。然则为人君者，可不谨执其柄，而务有以奉承之哉？伏惟陛下深留圣意。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">称物平施、元恺与共兜：</span>《周易·谦》象辞以度量事物、按其大小厚薄施给说明公平。元恺是古代贤才，共兜指被舜流放的共工、驩兜。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣见近年只有护持近习这一事，赏有信用、罚必兑现，毫不宽假；其他一切事却一味包容，是非曲直两不过问。听说圣意以为这样处置才公平，这确是尧舜的本意。臣却有疑惑。根本已在前说过，只说“平”字，臣读《易》象辞所谓“衡量事物来公平施予”，有所感触。古人想求公平，一定权衡对象的大小高下，再决定所施的多少厚薄，然后得平。若不问是非曲直，一律同等对待，善者总不能伸，恶者反侥幸免祸。把这当公平，恰成为大不公。所以即便尧舜之治，既举用元恺贤才，也必放逐共工、驩兜。这就是《易》所谓“遏止恶行、表扬善行，顺从上天美善之命”。善是天理本然，恶是私欲的邪妄。天道赐福给善者，降祸给过恶者，又把赏罚权交给治理百姓的君主，用来补足它自身未及之处。做君主的怎能不谨握这项权力，务求奉行天道？还望陛下细加斟酌。</p></div>
+  </section>
+  <section class="section" id="section-031">
+    <h2 class="section-heading">侍从与台谏失职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>从班之中，贤否尤杂，至有终岁缄默，不闻一言以裨圣听者，顾亦随群逐队，排连攒补。其桀黠者，乃敢造飞语、立横议，如臣前所陈者，而宰相畏其凶焰，反挠公议而从之，台谏亦不敢以闻于陛下而请其罪。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">从班、排连攒补：</span>从班为侍从官班列。排连攒补指挨班排列、等候递补官缺。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>侍从中贤与不肖特别混杂。有人一年闭口，没一句话助益君主，却也跟在众人后面逐一递补。最凶狡的还造谣、倡邪说，如前所陈，而宰相怕他们的凶焰，反压下公论随从他们，台谏又不敢奏请陛下治罪。</p></div>
+  </section>
+  <section class="section" id="section-032">
+    <h2 class="section-heading">自注 · 谗言坏选贤</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻古先圣王敷求哲人，俾辅后嗣。然则今日正是博求贤能，置之列位之时，而此人趣操不谨，惧为身害，乃敢隂为谗慝，公肆劫持，遂其奸谋，不为国计。欲望圣慈密赐宣问。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">敷求、谗慝：</span>敷求指广求，谗慝指以邪恶流言中伤人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣听说古圣王广求贤哲来辅佐后嗣。如今正是应当遍求贤能、置诸要职的时候，这人行止不谨，怕别人威胁到他，竟暗中造谗、公开要挟，以成奸谋，全不顾国家。望陛下私下详加垂询。</p></div>
+  </section>
+  <section class="section" id="section-033">
+    <h2 class="section-heading">急务三、四 · 纲纪与风俗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下视此纲纪为如何？可不反求诸身，而亟有以振肃之耶？纲纪不振于上，是以风俗颓弊于下，盖其为患之日久矣，而浙中为尤甚。大率习为软美之态、依阿之言，而以不分是非、不辨曲直为得计。下之事上，固不敢少忤其意；上之御下，亦不敢稍咈其情。惟其私意之所在，则千涂万辙，经营计较，必得而后已。甚者以金珠为脯醢，以契劵为诗文，宰相可啖则啖宰相，近习可通则通近习，惟得之求，无复廉耻。父诏其子，兄勉其弟，一用此术，而不复知有忠义名节之可贵。其俗已成之后，则虽贤人君子，亦不免习于其说。一有刚毅正直、守道循理之士出乎其间，则群讥众排，指为“道学”之人，而加以矫激之罪，上惑圣聪，下鼓流俗。盖自朝廷之上，以及闾里之间，十数年来，以此二字禁锢天下之贤人君子，复如崇、宣之间所谓元祐学术者，排摈诋辱，必使无所容措其身而后已。呜呼！此岂治世之事，而尚复忍言之哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">33　</span><span class="note-term">崇、宣与元祐学术：</span>指徽宗崇宁、宣和年间打击被视为元祐党人的士大夫及其学术，此处用来比况“道学”受排斥。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>请问陛下看这是怎样的纲纪？岂能不反省自身、赶紧振肃？上面纲纪不振，下面风俗颓坏，成患已久，以浙中最严重。大概人人惯作柔顺悦人的样子、说依附讨好的话，把不分是非曲直当成妙策。下属不敢略违上司的心意，上级不敢稍触下属的情面。只要一己私利在内，就使出千百种办法，营谋计较，直到得手。甚者以金珠当常往来的礼物，以地券当诗文奉上；宰相可贿就贿，近习可通就通，唯求得利，毫无廉耻。父教子、兄劝弟，都用这一套，不再知忠义名节可贵。风气既成，就连贤人君子也不免习其言说。一有刚毅正直、持道循理的人，群起讥排，指为“道学”而加以矫激的罪名，上迷圣听，下助流俗。自朝廷到闾巷，十多年借这两字禁锢天下贤人君子，像崇宁、宣和间打击所谓“元祐学术”一样，排挤诋辱，直弄到他们无处容身。唉，这哪是治世的事，还忍心说下去吗？</p></div>
+  </section>
+  <section class="section" id="section-034">
+    <h2 class="section-heading">平时何以要用敢死节的人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又其甚者，乃敢诵言于众，以为陛下尝谓“今日天下幸无变故，虽有伏节死义之士，亦何所用”。此言一播，大为识者之忧，而臣有以知其必非陛下之言也。夫伏节死义之士，当平居无事之时，诚若无所用者，然古之人君所以必汲汲以求之者，盖以如此之人，临患难而能外死生，则其在平世必能轻爵禄；临患难而能尽忠节，则其在平世必能不诡随。平日无事之时得而用之，则君心正于上，风俗美于下，足以逆折奸萌，潜消祸本，自然不至真有伏节死义之事，非谓必知后日当有变故，而预蓄此人以拟之也。惟其平日自恃安宁，便谓此等人材必无所用，而专取一种无道理、无学识、重爵禄、轻名义之人，以为不务矫激而尊宠之，是以纲纪日坏，风俗日偷，非常之祸伏于冥冥之中，而一旦发于意虑之所不及，平日所用之人，交臂降叛，而无一人可同患难，然后前日摈弃留落之人，始复不幸而著其忠义之节。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">伏节死义、诡随：</span>前者指坚持节义至死，后者指不顾原则地迎合人意。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>更甚者公开宣扬说，陛下曾言“幸当今天下没有变故，即使有为节义舍身的人，又哪里用得着？”此话传开，识者深忧，臣知道这必非陛下所说。守节死义之士在平时似乎派不上用场，古君主却一定急着求取，是因这种人遇祸患能把生死置于度外，平时必能看轻爵禄；遇危难能尽忠到底，平时也必不苟且迎合。无事时任用这些人，君心在上端正，风俗在下端美，能预先抑制奸邪苗头、暗中消去祸根，自然不至真有殉节之事。无需预料日后必有变故才先储人应付。倘若平时倚仗安宁，觉得此等人才必无所用，专取没有道理学识、重禄轻义的人，夸作不矫激而尊宠，纲纪风俗就一天比一天坏，意外祸事潜伏暗处，忽爆发在预料之外。平日所用的人转眼降叛，无一可共患难，先前排弃流落的人此时才迫不得已显出忠义的气节。</p></div>
+  </section>
+  <section class="section" id="section-035">
+    <h2 class="section-heading">安史之乱留下的鉴戒</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>以天宝之乱观之，其将相、贵戚、近幸之臣，皆已顿颡贼庭，而起兵讨贼，卒至于杀身湛族而不悔，如巡、远、杲卿之流，则远方下邑，人主不识其面目之人也。使明皇早得巡等而用之，岂不能销患于未萌？巡等早见用于明皇，又何至真为伏节死义之举哉？商鉴不远，在夏后之世，此识者所以深忧于或者之言也。虽以臣知陛下圣学高明，识虑深远，决然不至有此议论，然每念小人敢托圣训以盖其奸，而其为害至于足以深沮天下忠臣义士之气，则亦未尝不痛心疾首，而不敢以识者之虑为过计之忧也。陛下视此风俗为如何？可不反求诸身，而亟有以变革之耶？此今日急务之三、四也。至于爱养民力、修明军政之说，则民力之未裕，生于私心之未克，而宰相台谏失职也；军政之未修，生于私心之未克，而近习得以谋帅也。是数说者，臣皆已极陈于前矣，今请即民力之未裕而推言之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">巡、远、杲卿：</span>指张巡、许远、颜杲卿等守义死节的人。湛族指牵连族人被杀。“商鉴不远”语本《诗经·荡》的“殷鉴不远，在夏后之世”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>看天宝年间的安史之乱，玄宗的将相、贵戚、近幸，已有在叛军庭下叩首的；起兵讨贼、宁可丧身连累全族而不悔的，如张巡、许远、颜杲卿之类，却是身居边远小邑、君主从不识面的人。玄宗早能得到并任用张巡等人，难道不能消祸患于萌芽？张巡等早蒙任用，又何至真正以身殉节？商朝的鉴戒就在夏桀的时代，所以明白人对那种议论深感忧虑。臣知道陛下学问高明、虑事深远，必无此议，但每想小人敢假托圣训遮掩奸心，竟能深挫天下忠臣义士的志气，便痛心疾首，不敢把有识之忧当成多虑。请看如今的风俗如何？岂可不反省自身，赶快改革？这是第三、第四项急务。至于爱惜民力、整饬军政，民力困乏，由于私心未克、宰相台谏失职；军政不修，由于私心未克、近幸掌握将帅选任。上文已经说尽了这些，现在请从民力为什么不充足推论。</p></div>
+  </section>
+  <section class="section" id="section-036">
+    <h2 class="section-heading">急务五 · 内帑挤占公共财政</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻虞允文之为相也，尽取版曹岁入窠名之必可指拟者，号为岁终羡余之数，而输之内帑。顾以其有名无实、积累挂欠，空载簿籍、不可催理者，拨还版曹。其为说曰：“内帑之积，将以备他日用兵进取不时之须，而版曹目今经费，已自不失岁入之数。”听其言，诚甘且美矣，然自是以来二十余年，内帑岁入不知几何，而认为私贮，典以私人，宰相不得以式贡均节其出入，版曹不得以簿书勾考其在亡，其日销月耗以奉燕私之费者，盖不知其几何矣，而曷尝闻其能用此钱以易胡人之首，如太祖皇帝之言哉？徒使版曹经费阙乏日甚，督趣日峻，以至废去祖宗以来破分良法，而必以十分登足为限。以为未足，则又造为比较监司郡守殿最之法，以诱胁之，不复问其政教设施之得失，而一以其能剥民奉上者为贤。于是中外承风，竞为苛急，监司明谕州郡，郡守明谕属邑，不必留心民事，惟务催督财赋，此民力之所以重困之本。而税外无名之赋，如和买、折帛、科罚、月桩之属，尚未论也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">版曹、内帑、殿最：</span>版曹指主管财赋簿籍的户部，内帑指宫中库藏。殿最为考课官吏的优劣等次。和买、折帛等是以征购或折纳名义取得财物的负担。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>听说虞允文做宰相，把户部年入中有确定税名、可望实际收到的款项全部拿来，称作年底羡余，送入宫库；反把有名无实、积年挂欠、只在账上而催不来的款额拨还户部。他说：“积内库是为了日后出兵进取有临时急需；户部现有经费，名义上的年收入也没少。”话听来甘美，可是二十多年内库每年进了不知多少，却认作私藏，交给亲信管理，宰相不能按贡赋制度调节出入，户部不能照账核查存亡，日销月耗供宴乐的费用不可胜算，哪曾听过能如太祖所说，用此钱换取敌人的首级？徒使户部经费越来越缺，督催越来越严，废掉祖宗的破分好办法，必须十足收齐；犹嫌不足，又比较监司郡守赋税征收量来考课，用升贬诱迫他们，不问政教措施的得失，单把搜刮百姓以奉上者当贤人。于是内外竞相趋附，苛急催科，监司公开令州郡、郡守公开令诸县：无须专心民事，只当催督财赋。这是民力更加穷困的根由。赋税之外的名目，如和买、折帛、科罚、月桩，尚且没算在内。</p></div>
+  </section>
+  <section class="section" id="section-037">
+    <h2 class="section-heading">自注 · 保留破分以宽州县</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣伏见祖宗旧法，凡州县催理官物已及九分以上，谓之“破分”，诸司即行住催，版曹亦置不问。由是州县得其嬴余，以相补助，贫民些少拖欠，亦得迁延以待蠲放。恩自朝廷，惠及闾里，君民两足，公私俱便，此诚不刊之令典也。昨自曾怀用事，始除此法，尽刷州县旧欠，以为隐漏，悉行拘催，于是民间税物，毫分铢两尽要登足。曾怀以此进身，遂取宰相，而生灵受害，冤痛日深。得财失民，犹为不可，况今政烦赋重，民卒流亡，所谓财者，又将无有可得之理，若不蚤救，必为深害。臣每读《大学》卒章，见其所论“小人之使为国家，菑害并至，虽有善者，亦无如之何”者，其言丁宁痛切，未尝不为寒心。惟陛下少留圣意，亟发德音，以幸天下。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">37　</span><span class="note-term">破分、住催、蠲放：</span>征到规定比例后停催称“破分”，住催即停止催征，蠲放即减免欠赋。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>祖宗旧法，州县催征官物到了九成以上，就叫“破分”。各衙门即停催，户部也搁下不问。州县用所余互相补助，贫民少量拖欠也得延期，等待豁免。朝廷施恩，百姓受惠，君民都充足，公私都便利，这本是一项不应改的好法。此前曾怀掌权才废除，用州县所有旧欠核作隐漏，一律拘限催征，弄得百姓所缴每分每两必须征足。曾怀靠这个进身，取得宰相之位，百姓却受害，怨痛日深。取得钱财却失了百姓，已不可以，何况政务苛繁、赋税沉重，人民最终流亡，所谓钱财也再不能取得。不赶早救治，必成深害。臣每读《大学》末章“小人主持国家，灾害一齐到来，即便还有善者，也没法挽救”的话，语意恳切沉痛，未尝不寒心。望陛下留意，赶紧发善政以泽天下。</p></div>
+  </section>
+  <section class="section" id="section-038">
+    <h2 class="section-heading">急务六 · 军中荐举的真实路径</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其次，则陛下所用之宰相，不能择中外大吏，而惟徇私情之厚薄；所用之台谏，不能公行纠劾，而惟快己意之爱憎。是以监司郡守多不得人，而其贤者或反以举职业、忤台谏而遭斥逐也。至于监司太多，而事权不归于一，铨法虽密而县令未尝择人，则又其法之有未善者。然其本正，则此等不难区处；其本未正，则虽或举此，臣恐未见其益而反有害也。又尝即夫军政之不修而推之，则臣闻日者诸将之求进也，必先掊克士卒以殖私财，然后以此自结于陛下之私人，而祈以姓名达于陛下之贵将。贵将得其姓名，即以付之军中，使自什伍以上节次保明，称其材武堪任将帅，然后具为奏牍而言之陛下之前。陛下但见其等级推先，案牍具备，则诚以为公荐而可得人矣，而岂知其谐价输钱，已若晚唐之债帅哉？只此一事，有耳者无不闻，有口者无不道，然以其门户幽深，踪迹诡秘，故无路得以窥其交通之实状，是以虽或言之，而陛下终不信也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">铨法、什伍、债帅：</span>铨法是官员选调考核的成法。什伍是军中小单位。债帅指以资财借贷买得军帅职位的人，见晚唐故事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>其次，所用宰相不能为京内外选大吏，只看私情厚薄；所用台谏不能公正纠举，只图遂自己的爱憎。故监司郡守多不得人，贤者有的反因尽职而触忤台谏，被斥逐。监司太多、事权不统一，铨法虽繁密却不为县令认真选人，也是制度未善。根本若端正，这些不难处置；根本未正，即使办这些，恐怕无益反害。臣再由军政不修推求根由。听说近来诸将求升，先克扣士卒积私财，再拿来勾结陛下的私人，请他们把名字递给陛下的亲贵将领。亲贵拿到姓名，就交给军中，使基层以上逐级出具保举文书，说这人有武才、堪任将帅，再写成奏牍呈到陛下面前。陛下只见逐级推举、文件完备，便真当作公荐，以为得人，哪知讲定价钱、交过钱，已像晚唐的债帅。这事有耳无不闻、有口无不讲，只因门户深、行迹秘，没人能窥得彼此勾结的真相，虽有人说，陛下终不信。</p></div>
+  </section>
+  <section class="section" id="section-039">
+    <h2 class="section-heading">将帅非人使营田难成</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫将者，三军之司命，而其选置之方，乖刺如此，则彼智勇材略之人，其孰肯抑心下首于宦官宫妾之门？而陛下之所得以为将帅者，皆庸夫走卒，固不知兵谋师律之为何事，而惟“克剥”之是先，“交结”之是图矣。陛下不知其然，而犹望其修明军政，激劝士卒，以强国势，岂不误哉！然将帅之不得人，非独士卒之受其弊也，推其为害之极，则又有以及乎民者。盖将帅得人，则尺籍严而储蓄羡，屯田立而漕运省。今为将帅者如此，则固无望其肯核军实而丰储蓄矣。至于屯田，则彼自营者，尤所不愿，故朝廷不免为之别置使者，以典治之，而兵屯之众，资其拨遣，则又不免使参其务。然闻其占护军人，不肯募其愿耕者以行，而强其不能者以往，至屯则偃蹇不耕，而反为民田之害。使者文吏，其力盖有所不能制者，是以陛下欲为之切，而久不得成也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">尺籍、兵屯：</span>尺籍为军士名册。兵屯指由军队组织的屯田。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>将领掌三军生死，选置办法乖错到这地步，有智勇谋略的人谁肯忍心低头，上宦官宫妾之门？所得将帅尽是庸人走卒，根本不懂兵谋军法，只知先盘剥、务交结。陛下不知这种情形，还望他们整饬军务、鼓励士兵、强大国势，不是错了吗？将帅不得人，受害不只是士兵，推至极处还殃及百姓。用将得人，就能严管军籍，增加储备，开展屯田，减省漕运。今将帅如此，已不能期望核实兵额、增厚储粮。他们尤其不愿自行屯田，所以朝廷不得不另设使者主管。屯田兵众又靠他们调拨，不能不让他们参与。听说他们把持护军，不肯募愿种的人去，却强派不会种的。到了屯所，那些人傲慢不肯耕种，反来侵害民田。使者是文官，恐怕管不住他们。所以陛下办屯田十分急切，却久久不成。</p></div>
+  </section>
+  <section class="section" id="section-040">
+    <h2 class="section-heading">从民困追到财权与兵权</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>屯田不立，漕运烦费，诸州苗米至或尽数起发，而无以供州兵之食，则加耗斛面之弊纷纷而起，而民益困矣。又凡和买、折帛、科罚、月桩之类，往往亦为供军之故，而不可除。若屯田立而所资于诸路者减，则此属庶乎其皆可禁矣。今乃不然，则是置将之不善，而害足以及民也。凡此数者，根株深固，枝条广阔，若不可以朝变而夕除者，然究其本，则亦在夫陛下之反诸身耳。圣心诚无不正，则必能出私帑以归版曹矣。版曹不至甚阙，必能复破分之法，除殿最之科，以宽州县矣。圣心诚无不正，则必能择宰相以选牧守矣，择台谏以公刺举矣。圣心诚无不正，则必能严宦官兵将交通之禁，而以选将属宰相矣。宰相诚得其人，则必能为陛下择将帅，以作士气，讨军实，广屯田，以省漕运矣。上自朝廷，下达州县，治民典军之官既皆得人，然后明诏宰相，议省监司之员，而精其选，重其责。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">苗米、加耗斛面：</span>苗米指按田纳缴的谷物，原额外再以运输耗损或在斛面额外堆量取粮，都加重缴纳负担。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>屯田不能办成，漕运费用繁重，有的州把苗米尽数起运，连本州驻军的粮都无从供应，于是借损耗和多斛多收的弊端纷起，百姓更加困顿。和买、折帛、科罚、月桩等往往也因为供军而不能除。若屯田建成，从各路须转输的量少了，这类额外征敛大约可以禁止。今未能如此，可见任将不善为害及民。这些问题根深枝繁，看来不能朝变夕除；究其根本，在陛下反省自身。君心真无不正，就能把私库财物归入户部。户部不甚缺乏，就能恢复破分法、废掉按钱赋考课的办法，以宽州县。君心真无不正，就能择宰相为郡县选长官，择台谏公正纠举；能严禁宦官、兵将私相交结，以选将交宰相。宰相当真得人，便能择取将帅，振士气、查实兵额、扩屯田以省漕运。从朝廷到州县，治民和统兵的官都得人，再明令宰相商议裁减监司名额，慎重挑选、加重责任。</p></div>
+  </section>
+  <section class="section" id="section-041">
+    <h2 class="section-heading">选好县令，分设兵屯与民屯</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又诏铨曹，使以县之剧易分为等差，而常切询访天下之官吏能为县者，不拘荐举之有无，不限资格之高下，而籍其姓名，使以次补最剧之县。果有治绩，则优而进之，不胜其任，则绌而退之。凡州县之间，无名非理之供，横敛巧取之政，其泰甚而可去者，可以渐去，而民力庶乎其可宽矣。至于屯田之利，则以臣愚见，当使大将募军士，使者招游民，各自为屯，不相牵制。其给授课督、赏罚政令，各从本司，自为区处。军中自有将校可使，不须别置官吏。使者则听其辟置官属三五人，指使一二十人，以备使令。又择从官通知兵农之务，兼得军民之情者一员为屯田使，总治两司之政，而通其奏请，趣其应副。又以岁时按行，察其勤堕之实，以行诛赏。如此，则两屯心竞，各务其功，田事可成，漕运可省，而诸路无名非理之供，横敛巧取之政，前日有所不获已而未可尽去者，今亦可以悉禁，民力庶乎其益裕矣。此今日急务之五、六也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">41　</span><span class="note-term">铨曹、剧易、应副：</span>铨曹为主管官员任授的机关。剧易指政务繁简。应副指按需求供给或调拨。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再诏主管选官的部门把各县依繁简分级，长久认真访察能做县令的人，不拘是否经推荐、资历高下，都记名按次补入事务最繁的县。果真有政绩，优待晋升；不能胜任，贬黜退去。州县间无名非法的供输、横征巧取之政，过甚而可除的便渐除，民力可望宽缓。至于屯田，臣愚见，应让大将招士兵、使者招流动无业的百姓，各自组屯，互不牵掣。土地或物资的给授、耕作的考核督促以及赏罚政令，均回本司分别处理。军队已有将校可用，不须另设官吏；使者可辟三五属官及一二十差役。再选一位贯通军农事务、了解军民情形的侍从官做屯田使，总管两司，转呈他们的奏请，督促供应。按时巡查，查实勤怠，按此罚赏。两屯各自争先、各务其功，田事可成，漕运可省，各路无名供输、横敛巧取，当年迫于不得已不能全除的，现在都可禁止，民力便可更宽裕。这是第五、第六项急务。</p></div>
+  </section>
+  <section class="section" id="section-042">
+    <h2 class="section-heading">自注 · 先行民屯的条件</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>屯田一事，如臣之策，亦是将来将帅得人之后方可施行。若将帅止如今日，却恐徒壊漕司已成之功，无补将帅兵屯之实。且乞指挥趂此水灾之后，广招流冗，并行“民屯”之策，以俟见効。仍诏漕臣更切询访利病之末尽者，条具以闻，然后随事商量，及时措置，庻几已成之绪不至动摇，轻有废壊。伏乞圣照。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">漕司、流冗：</span>漕司为掌漕运财赋的转运司。流冗指流离失业、无固定生计的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>按臣的办法，须等日后将帅得人才能全面实行屯田。如果将帅同今天一样，怕会白坏转运司已有成绩，对军屯又并无补益。请先下令趁这次水灾之后，广招流离失业的人，试行民屯等待成效；再命漕臣深入查访其余利弊，一条条上报，按事商量、及时处置，尽可能不动摇已有的开端，不轻易废坏。敬请明察。</p></div>
+  </section>
+  <section class="section" id="section-043">
+    <h2 class="section-heading">六事之本与朝中两种论调</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡此六事，皆不可缓，而其本在于陛下之一心。一心正则六事无不正，一有人心私欲以介乎其间，则虽欲惫精劳力以求正夫六事者，亦将徒为文具，而天下之事愈至于不可为矣。故所谓天下之大本者，又急务之最急而不可以少缓者，惟陛下深留圣意而亟图之。使大本诚正，急务诚修，而治效不进，国势不强，中原不复，仇虏不灭，则臣请伏斧钺之诛以谢陛下。陛下虽欲赦之，臣亦不敢承也。然又窃闻之，今日士夫之论，其与臣不同者非一，及究其实，则皆所谓似是而非者也。盖其乐因循之无事者，则曰陛下之年浸高，而天下亦幸无事。年浸高则血气不能不衰，天下无事，则不宜更为庸人所扰。其欲奋厉而有为者，则又曰：“祖宗之积愤不可以不摅，中原之故疆不可以不复。”以此为务，则圣心不待劝勉而自强；舍此不图，则虽欲策厉以有为，而无所向望以为标准，亦卒归于委靡而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">43　</span><span class="note-term">文具、斧钺：</span>文具指徒具文字形式而无实效。斧钺是古代象征刑杀权的器物。这两个词都在朱熹陈说的语境中理解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>六件事都不能耽搁，根本在陛下的一颗心。心正则六事全正；只要有人心私欲在中间横隔，即使耗精力求六事之正，也将徒成文饰，天下事更不可为。所以天下大本是急务中最急的，一刻也不应缓，望陛下留意赶快做。倘根本真已端正、急务真已修举，而治理毫无进效、国势不强、中原不能复、仇敌未灭，臣甘受死刑向陛下谢罪，即使赦免也不敢领受。又听说今日士大夫与臣论见不同的不止一处，追其实际，多是似是而非。乐于因循求无事的，说陛下年渐高，天下幸无事，年高气血必衰，天下无事就不宜再被庸人烦扰。想要振作有为的却说，祖宗多年积愤不可不抒，中原失地不可不复。把恢复当要务，君心不用劝就会振强；不谋及此，纵想奋发，没有归向作为准绳，终归衰惰。</p></div>
+  </section>
+  <section class="section" id="section-044">
+    <h2 class="section-heading">年高和无事都不足以懈怠</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡此二说，亦皆有理，而臣辄皆以为非者，盖乐因循者，知圣人之血气有时而衰，而不知圣人之志气无时而衰也；知天下有事之不可以苟安，而不知天下无事之尤不可以少怠也。况今日之天下，又未得为无事乎？且以卫武公言之，其年九十有五矣，犹箴儆于国，以求规谏，而作“抑戒”之诗以自警，使人朝夕诵之，不离于其侧。此其年岂不甚高，而其戒谨恐惧之心，岂以是而少衰乎？况陛下视武公之年，三分未及其二，而责任之重，地位之高，又有十百千万于武公者。臣虽不肖，又安敢先处陛下于武公之下，而直谓其不能乎？且天下之事，非艰难多事之可忧，而宴安酖毒之可畏。政使功成治定，无一事之可为，尚当朝兢夕愓，居安虑危而不可以少怠。况今天下虽若未有目前之急，然民贫财匮，兵惰将骄，外有强暴之夷虏，内有愁怨之军民，其他难言之患，隐于耳目之所不加，思虑之所不接者，近在堂奥之间，而远在数千里之外，何可胜数！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">卫武公、《抑戒》：</span>卫武公晚年仍求臣下规谏。诗见《诗经·大雅·抑》。宴安酖毒比喻贪图安逸足以致祸。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这两种说法都有些道理，臣却都说不对。喜因循的人知道圣人的气血随年龄衰弱，却不知圣人的志气没有一刻应当衰弱；知道天下有事不可苟安，却不知无事时尤其不可略有懈怠。何况今日也还不能叫天下无事。卫武公九十五岁，仍告诫国人求规谏，作《抑》诗自警，让人朝夕在身边诵读。他难道不高龄，戒慎恐惧之心可曾因此衰减？陛下的年岁不到他的三分之二，责任更重、地位更高，超出他十百千万倍。臣虽不肖，怎敢先把陛下放在武公以下，径说他能而陛下不能？天下事可怕的不是艰难多事，是贪安如服毒。就算大功已成、天下已治，无事可做，仍该早晚敬惧、居安虑危而不懈。何况天下虽似没有迫在眼前的大祸，民贫财穷、兵惰将骄，外有强暴之敌，内有愁怨军民，其他难以说清的祸患，隐在耳目难及、心思不到处，近到宫室之内，远在千里之外，怎能数得尽！</p></div>
+  </section>
+  <section class="section" id="section-045">
+    <h2 class="section-heading">自注 · 眼前的隐患</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>“堂奥”之说已陈于前，此句更乞陛下少留圣虑。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">45　</span><span class="note-term">堂奥：</span>堂屋内深处，此指宫中近处，承接前文对内廷的议论。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>宫中隐患已经在前说过，这一句还请陛下再稍加留心。</p></div>
+  </section>
+  <section class="section" id="section-046">
+    <h2 class="section-heading">回顾前效与后法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>追计其前，既未有可见之效，却顾于后，又未有可守之规，</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">46　</span><span class="note-term">规：</span>可遵循、可传给后人的规范。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>回看从前，还没有显明可见的成效；想想后世，也没有留下可以遵守的规矩。</p></div>
+  </section>
+  <section class="section" id="section-047">
+    <h2 class="section-heading">自注 · 给继承人留下规范</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣窃见寻常之人，将欲属人以一至微至细之事，犹必先为规摸，使其尽善，然后所属之人有所持循，而不失吾之所以属之之意。况有天下者，将以天下至大之事属之于人，而不先为尽善可守之规以授之乎？然臣于此事，不敢尽言。若蒙圣明少加圣虑，则当此之时，诚亦一新德业，重整纲维，不可失之机会也。臣狂妄僭率，罪当万死，伏惟陛下裁赦。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">47　</span><span class="note-term">属人、规模：</span>属是嘱托。规模指所定的制度和做事准则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>寻常人想委托别人一件极微极小的事，还一定先定规矩办法，务使完善，受托人才有东西依据，不致丢掉委托的本意。何况有天下者将把天下的大事托给别人，怎能不先给他一套完善可守的准则？臣对此不敢说尽。如果陛下稍加考虑，此刻确是更新德业、重整纲纪不可错失的机会。臣狂妄僭越，罪当万死，望陛下裁断宽赦。</p></div>
+  </section>
+  <section class="section" id="section-048">
+    <h2 class="section-heading">恢复先治东南与自身</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>亦安得遽谓无事而遂以逸豫处之乎？其思奋厉者，又徒知恢复之不可忘，颓堕之不可久，然不知不世之大功易立，而至微之本心难保，中原之戎虏易逐，而一己之私意难除也。诚能先其所难，则其易者将不言而自办；不先其难而徒欲侥幸于其易，则虽朝夕谈之不绝于口，是亦徒为虚言以快一时之意而已。又况此事之失，已在隆兴之初，不合遽然罢兵讲和，遂使宴安酖毒之害日滋日长，而坐薪尝胆之志日远日忘。是以数年以来，纲维解弛，衅孽萌生，区区东南事犹有不胜虑者，何恢复之可图乎？故臣不敢随例迎合，苟为大言以欺陛下，而所望者，则惟欲陛下先以东南之未治为忧，而正心克己，以正朝廷、修政事，庶几真实功效可以驯致，而不至于别生患害，以妨远图。盖所谓善易者不言易，而真有志于恢复者，果不在于抚剑抵掌之间也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">48　</span><span class="note-term">隆兴、善易者不言易：</span>隆兴为孝宗年号，隆兴初北伐以后宋金议和。末句借深明《易》道者不空谈《易》，说明真志恢复者着力于准备。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>怎么能骤说天下无事，以逸乐对待？希望振作的人，也只知恢复不可忘、颓惰不可久，却不知不世之功易立，细微的本心难保，中原的敌人容易驱逐，自己的私心难除。真能先做困难处，容易的事不言自会办；不先做难处、光想在容易处侥幸，朝夕不离口，也只是说虚话图一时快意。况错误早在隆兴之初，本不应骤然收兵讲和，致使宴安自害日益增长，卧薪尝胆的志向一天比一天远而忘。几年来纲纪松弛、祸端萌发，单东南就已问题多得忧虑不尽，又怎能图恢复？臣不敢照例迎合、制造大话欺陛下。希望陛下先为东南还未治理好忧心，端正内心、克制私欲，借以正朝廷、理政事，真实效验才可慢慢得到，也不致另生祸患妨碍远计。真懂《易》的人不空谈《易》，真想恢复的人也不只按剑击掌、说得激昂。</p></div>
+  </section>
+  <section class="section" id="section-049">
+    <h2 class="section-heading">辨老佛与儒学的心性说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>论者又或以为陛下深于老、佛之学，而得其识心见性之妙，于古先圣王之道，盖有不约而自合者，是以不悦于世儒之常谈死法，而于当世之务，则宁以管、商一切功利之说为可取。今乃以其所厌饫鄙薄者陈于其前，亦见其言愈多而愈不合也。臣以为此亦似是而非之论，非所以进盛德于日新也。彼老子、浮屠之说，固有疑于圣贤者矣，然其实不同者，则此以性命为真实，而彼以性命为空虚也。此以为实，故所谓“寂然不动”者，万理粲然于其中，而民彝物则无一之不具；所谓“感而遂通天下之故”，则必顺其事，必循其法，而无一事之或差。彼以为空，则徒知寂灭为乐，而不知其为实理之原；徒知应物见形，而不知其有真妄之别也。是以自吾之说而修之，则体用一原，显微无间，而治心、修身、齐家、治国，无一事之非理。由彼之说，则其本末横分，中外断绝，虽有所谓朗澈灵通、虚静明妙者，而无所救于灭理乱伦之罪、颠倒运用之失也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">民彝物则、体用一原：</span>民彝物则指常伦与事物的法则。体用一原则强调所据的义理与其在事上发挥的作用同出一源。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人又以为陛下深通老、佛，得到识心见性的奥妙，与古圣王之道不约而合，所以不爱当世儒生的老话死法，现实事务宁取管仲、商鞅的功利主张。如今把陛下听腻看轻的东西再陈面前，说得越多只会越不合意。臣以为这也是似是而非，无益于德业日日更新。老子、佛家言说确有近似圣贤之处，实际不同的地方，是儒学视性命之理为真实，而他们视为空虚。因视为真实，所谓“寂然不动”，万理明明备于其中，人的常伦、事物的法则无所不备；所谓“感而遂通天下之故”，必顺事情自身和应有法则，件件没有偏差。他们视为虚空，就只知以清寂消灭欲念为乐，不知静是实理之源；只知随物显形，不知尚有真妄之分。按我们的道理修治，体用同源，显微无隔，正心、修身、齐家、治国无一事不合理。顺他们的说法，本末割裂、内外隔绝，纵有所谓明澈灵通、虚静明妙，也救不了损毁天理、扰乱人伦的罪和运用颠倒的错。</p></div>
+  </section>
+  <section class="section" id="section-050">
+    <h2 class="section-heading">正心修身须看政事实效</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故自古为其学者，其初无不似有可喜，考其终，则诐淫邪遁之见，鲜有不作而害于政事者。是以程颢常辟之曰：“自谓穷神知化，而不足以开物成务；言为无不周遍，而实外於伦理；穷深极微，而不可以入尧、舜之道。天下之学，自非浅陋固滞，则必入于此，是谓正路之榛芜，圣门之蔽塞，辟之而后可与入道。”呜呼！此真可谓理到之言，惜乎其未有以闻于陛下者，使陛下过听髡徒诳妄之说，而以为真有合于圣人之道，至分治心、治身、治人以为三术，而以儒者之学为最下，则臣窃为陛下忧此心之害于政事，而惜此说之布于来今也。如或未以臣言为然，则圣质不为不高，学之不为不及，而所以正心修身以及天下者，其效果安在也？是岂可不思其所以然者而亟反之哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">开物成务、髡徒：</span>“开物成务”出《周易·系辞上》，指通晓事物以成就事业。“髡徒”是朱熹在此对僧人的贬称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此古来为此学者，初看无不有可喜之处，考其结果，偏颇、过度、邪曲、逃避应答的看法很少不出现而妨害政治。程颢常批评说：“自称穷尽神妙、察知变化，却不足以通物理、成事务；所言所行似乎无所不及，其实置身伦理之外；深研细究，不能入尧舜之道。天下学者若非浅陋固滞，往往陷入这一路。这是正路上的杂草荆棘，蔽塞了圣学的门，须辟除才可以进入正道。”唉，这是真把理说到家的话，可惜没人使陛下听到，致使误听僧徒不实之言，以为真合圣人之道，甚至把治心、治身、治人分为三种办法，把儒学放在最低。臣担心这心思损及政事，也痛惜这说法传播于现在和将来。若不以臣言为然，陛下的资质不算不高，学问不算不及，而正心修身、推广到天下的实际成效在哪里？这岂能不究原因，赶快回转？</p></div>
+  </section>
+  <section class="section" id="section-051">
+    <h2 class="section-heading">自注 · 周敦颐与二程之学</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻仁宗时有程颢者，与其弟颐同受学于周敦颐，实得孔孟以来不传之绪。同时又有邵雍、张载相与博约，遂使圣道暗而复明，其功甚大。俗儒浅学既不足以窥其蕴奥，奸人鄙夫又以其言居必识敬，动由礼义，有害于己之所为，以故相与怨疾，指为道学而加诋讪焉。臣已略论于前矣。夫世俗无知，既以道学为不美，则是必欲举世之人俱无道、俱不学，悉如己之所为，而后适于其意耳。邪说肆行，人心颇僻，无所忌惮，乃至于此，此正闵马父之所深忧也。今敦颐等所著之书，颇藏册府，陛下试取而观之，圣学高明，必将有默相契合而见诸行事者。若遂于此赐一言以表章之，则正心之效，不惟自得，而所以正人心亦在是矣。伏惟陛下深留圣意。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">51　</span><span class="note-term">博约、闵马父：</span>博约指广求学问而以礼义约束。闵马父是春秋鲁国人，《国语·鲁语下》记其忧无所忌惮之言。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣听说仁宗时程颢和弟弟程颐同向周敦颐受学，实得孔孟以来未传的端绪。同一时期又有邵雍、张载，相与广学而以礼自约，使晦暗的圣道重新显明，功劳很大。浅陋的俗儒窥不到其深意；奸人鄙夫又以他们主张平居须持敬、行动须循礼义，碍到自己的行为，因此群起怨恨，称作“道学”而诋毁。前面已略说了。世俗无知，以道学为不美，是要全天下都无道、都不学、都照自己办，才合他的意而已。邪说恣行、人心偏邪，无所忌惮到了这种地步，正是闵马父深忧的事。周敦颐等的著作不少藏在馆阁，陛下试读，以圣学高明，必有默契于心而见于行事之处。再颁一言加以表彰，则正心的功效不只自己有所得，也能端正别人的心。请陛下深加留意。</p></div>
+  </section>
+  <section class="section" id="section-052">
+    <h2 class="section-heading">辨管商的富强之道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若夫管、商功利之说，则又陋矣。陛下所以取之者，则以既斥儒者之道为常谈死法，而天下之务日至于前，彼浮屠之学又不足以应之，是以有味乎彼之言，而冀其富国强兵，或有近效耳。然自行其说，至今几年，而国日益贫，兵日益弱，所谓近效者亦未之见。而圣贤所传生财之道、理财之义、文武之怒、道德之威，则固所以为富强之大，而反未有讲之者也，岂不误哉！今议者徒见老、佛之高，管、商之便，而圣贤所传明善、诚身、齐家、治国、平天下者，初无新奇可喜之说，遂以为常谈死法而不足学。夫岂知其常谈之中自有妙理，死法之中自有活法，固非老、佛、管、商之陋所能仿佛其万分也哉！伏惟陛下察臣之言，以究四说之同异而明辨之，则知臣之所言，非臣所为之说，乃古先圣贤之说；非圣贤所为之说，乃天经地义自然之理。虽以尧、舜、禹、汤、文、武、周、孔之圣，颜、曾、伋、轲之贤，而有所不能违也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">52　</span><span class="note-term">管、商与颜、曾、伋、轲：</span>管、商即管仲、商鞅。颜、曾、伋、轲分别指颜回、曾参、孔伋（子思）、孟轲。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>管仲、商鞅讲即时功利，又显得浅陋。陛下取它，是因为既斥儒道为老话死法，天下事务仍每日临前，而佛家之学不足以应付，因此觉得他们的主张有味道，指望富国强兵有近期成效。行了这些主张已经几年，国更贫、兵更弱，没见所谓近期成效。圣贤所传生财的路、理财的义、文王武王因义而怒的力量和道德的威信，原是富强的大根本，反而没有讲求，难道不误？议者只见老佛高妙、管商方便，见圣贤所教明善、诚身、齐家、治国、平天下并无新奇可喜的说词，就当老生常谈、死板办法，不值得学。哪里知道常谈里自有妙理，定法里自有活法，老佛管商的浅处万分之一也模仿不来。望陛下察臣所言，细辨这四家议论的异同，就知道臣讲的并非本人自创，而传自古圣贤；也并非圣贤自创，而是天地间自然的道理。即使尧、舜、禹、汤、文王、武王、周公、孔子那样的圣人，颜回、曾参、子思、孟轲那样的贤人，也不能违背。</p></div>
+  </section>
+  <section class="section" id="section-053">
+    <h2 class="section-heading">三次见君，三论近习</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>则于臣之言与夫论者之说，其为取舍从违，不终日而决矣。抑臣于此，又窃有感而自悲焉。盖臣之得事陛下，于今二十有七年矣，而于其间得见陛下，数不过三。自其始见于隆兴之初，固尝辄以近习为言矣；辛丑再见，又尝论之；今岁三见，而其所言又不过此。臣遐方下土，田野之人，岂有积怨深怒于此曹，而固欲攻之以快己私也哉！其所以至于屡进不合而不敢悔者，区区之意，独为国家之计，而不敢自为身谋，其愚亦可见矣。然自顷以来，岁月逾迈，如川之流，一往而不复反，不惟臣之苍颜白发已迫迟暮，而窃仰天颜，亦觉非昔时矣。臣之鄙滞，固不能别有忠言奇谋以裨圣听，而陛下日新之盛德，亦未能有以使臣释然而忘其夙昔之忧也。则臣于此，安得不深有感而重自悲乎！身伏衡茅，心驰魏阙，窃不胜其爱君忧国之诚，敢冒万死，刳沥肺肝，以效野人食芹炙背之献，且以自乞其不肖之身焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">53　</span><span class="note-term">衡茅、魏阙、食芹炙背：</span>衡茅是简陋居处，魏阙借指朝廷。食芹炙背是以百姓愿献芹菜、晒背取暖等寻常所得自谦，典故见《列子·杨朱》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>至于臣的话与论者的话，该取该舍、该从该违，当天就能决定。在这里臣又感慨自悲。臣有幸事奉陛下，到如今二十七年了，期间得见陛下不过三次。隆兴初第一次见面，曾言及近习；辛丑年第二次，又论此事；今年第三次，所说仍不外此。臣是偏远卑微地方的乡野人，岂会对他们积怨深怒，非攻击他们来快自己的私意？屡进言而不合却不敢后悔，只为国家打算，不敢谋自身，臣的愚也可见。近来年月飞逝，如河水一去不回。不只臣容颜苍老、白发催人暮年，仰看天颜，也觉不似往日。臣浅陋，不能另献忠言奇谋以益圣听；陛下的盛德也没能日新到使臣释怀、忘掉旧日的忧虑。臣何能不深有感触、再为自己悲伤？身在茅屋，心奔朝廷，怀着不胜爱君忧国的诚意，冒万死剖心尽言，像乡人献芹、愿把晒背所得进上，也为自己这个不肖的人乞求退归。</p></div>
+  </section>
+  <section class="section" id="section-054">
+    <h2 class="section-heading">自注 · 辞任与求行所言</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣区区私计，辄冒威颜，并此陈述。臣赋性拙直，不能随世俯仰，故自早年即自揣度，决是不堪从宦，所以一向窃食祠禄，前后九任，岂不知有致身之义，亦非恬无济物之心，宁为退藏，盖以避祸。中间稍蒙任使，果然自速颠隮，十年之间，措身无所。今者一出，又致纷纭。幸赖圣明保全终始，增其禄秩，使足以免于饥寒；进其官资，使足以延于嗣息。此皆已非臣平生意望所及，天地之恩，不啻厚矣。今者奏疏，止为感激陛下虚心屈己，容受狂言，故竭平日忧国之诚，以毕前日愿忠之意。所冀上有补于圣明，下无负于所学而已，非敢变其初心而复有进为之望也。若蒙圣慈详赐观览，循其本末，次第施行，使臣之言卓然实有可见之效，则臣不待违心犯患以污周行，而其荣遇已不在诸臣之后矣。如其谬妄无可施行，则投闲置散，乃分之宜，虽欲借之恩私，适足增其惭惧，决非臣之所敢当也。窃恐陛下见其所论恳切，误谓尚堪使令，故复具奏，伏乞圣察。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">54　</span><span class="note-term">致身、颠隮、周行：</span>致身指以身事君尽责。颠隮指失败倾覆。周行在此借指朝廷官列。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>关于臣的一点个人打算，也冒犯天威一并陈上。臣天性笨拙耿直，不能随世俗俯仰，早年便自知实不堪执政从宦，所以一直领闲职俸禄，前后九任。岂不明白献身尽责的道理，岂无帮助人的愿望，只是宁愿隐退以免祸。其间略蒙任用，果然自招跌落，十年无法安身。今天一出来又惹起纷扰。幸陛下始终保全，提高禄秩，使臣免于饥寒，提升官资，使恩泽可延子孙，已超出臣一生期望，恩实深厚。今上奏疏，只感陛下虚心屈己、容受狂言，因而尽平生忧国的诚意，完成往日忠告的心愿，希望上有助于圣明，下不负所学而已，不敢改变初心，再求进用。若蒙陛下详看，依本末次序施行，使臣的话有切实可见的效果，臣不用违心冒祸混进朝官之列，所受荣遇也已不在诸臣之后。若臣的建议荒谬，无可施行，置之于闲散才合本分；再借恩宠，只会增惭惧，决不敢承受。恐陛下看臣议论恳切，误以为尚可驱使，特又陈奏，请明察。</p></div>
+  </section>
+  <section class="section" id="section-055">
+    <h2 class="section-heading">请斟酌采纳</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>伏惟陛下哀怜财赦而择其中，则非独愚臣之幸，实宗社生灵之幸！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">55　</span><span class="note-term">财赦：</span>“财”通“裁”，酌情宽赦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>恳请陛下哀怜宽赦，从臣所言中选择适当的施行。这不仅是愚臣的幸事，也是社稷与百姓的幸事。</p></div>
+  </section>
+  <section class="section" id="section-056">
+    <h2 class="section-heading">自注 · 留给后来者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣之所论，虽为一时之弊，然其规划实皆治体之要，可以传之久远而无穷。盖前圣后圣，其时虽异，而其为道未尝不同，此臣之言所以非徒有望于今日，而又将有望于后来也。疏远贱微，言不敢尽，伏惟圣慈怜臣愚忠，赦其万死，或因皇太子参决之际，特赐宣示，千万幸甚！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">56　</span><span class="note-term">宣示、参决：</span>宣示指公开谕示，参决指参与裁决政务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣所论虽为救一时弊病，所作规划实在都是治理的要领，可以传得久远而无穷。前圣后圣遭际不同，遵行的道未尝不同。所以臣的话有望于今天，也寄望于后世。臣疏远卑微，不敢尽言。望陛下怜臣愚忠、赦臣当死之罪，或在太子参与决断之时特别赐予宣示，实为幸甚。</p></div>
+  </section>
+  <section class="section" id="section-057">
+    <h2 class="section-heading">奏末</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣熹诚惶诚恐，昧死再拜，谨言。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">57　</span><span class="note-term">谨言：</span>奏疏结束时的敬语。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣朱熹诚惶诚恐，冒死拜了又拜，谨上此言。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《四部丛刊》影印明刊《晦庵先生朱文公文集》卷十一为底本，取识典古籍的标点录文，核对并补录其小字夹注；参校维基文库卷十一所录原书及国家图书馆明刊影像。从“十一月一日”至“臣熹诚惶诚恐，昧死再拜，谨言”，十六处朱熹自注按其原有位置保留并翻译。每处自注单独标明。卷后“考异”为校书附记，本册在校读说明中择录。</p><p>正文和自注用简字，并处理少量录入和标点问题。《保傅传》据曾国藩参校本与贾谊篇名订识典录文“保传传”；“仇虏”“斧钺”依维基文库卷十一补足；“巡、远、杲卿”据史实名合标。“拚”是底本文字，与自注“抃”所指相同。卷后“考异”载“然犹未能”一作“未尝”，“是皆为将帅”一本无“为”字，本册保留正文所见。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK218/chapter/SBCK218_790">《晦庵先生朱文公文集》卷十一 · 识典古籍</a>：四部丛刊本明刊影像、原文录文，另可在影像中查看小字自注</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%99%A6%E5%BA%B5%E5%85%88%E7%94%9F%E6%9C%B1%E6%96%87%E5%85%AC%E6%96%87%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%8D%81%E4%B8%80">《晦庵先生朱文公文集》卷十一 · 维基文库</a>：参校原文、自注与卷末考异</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/d/de/NCL-10496_02_%E6%99%A6%E5%BA%B5%E5%85%88%E7%94%9F%E6%9C%B1%E6%96%87%E5%85%AC%E6%96%87%E9%9B%86.pdf">《晦庵先生朱文公文集》卷十一 · 国家图书馆藏明刊影像</a>：对照奏末格式、夹注及原书考异</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/9/9e/NLC416-09jh004105-36445_%E6%9B%BE%E6%96%87%E6%AD%A3%E5%85%AC%E5%85%A8%E9%9B%86_%E7%AC%AC3%E5%8D%B7.pdf">《曾文正公全集》 · 所见《保傅传》</a>：对校“见于《保傅传》”一处</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%AE%8B%E5%8F%B2/%E5%8D%B7035">《宋史》孝宗本纪 · 淳熙十五年</a>：查奏疏年次、太子参与政务及当年政局</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

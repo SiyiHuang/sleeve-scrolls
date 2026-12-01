@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="荀悦"/>
+<title>申鉴·政体 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">申鉴·政体</h1>
+  <p class="book-meta">东汉　荀悦</p>
+  <p class="book-intro">《申鉴》五篇作于汉献帝时。全书以本篇开端，由仁义、法教与君臣职责论政体，继论治国须去的四患、须举的五政，以及用贤、慎狱、调节民情等事。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>申鉴的由来</span></a></li><li><a href="#section-002"><span>三才之道与法教</span></a></li><li><a href="#section-003"><span>六项政体</span></a></li><li><a href="#section-004"><span>四患与五政</span></a></li><li><a href="#section-005"><span>养生</span></a></li><li><a href="#section-006"><span>正俗</span></a></li><li><a href="#section-007"><span>章化</span></a></li><li><a href="#section-008"><span>秉威</span></a></li><li><a href="#section-009"><span>统法与行诚</span></a></li><li><a href="#section-010"><span>六则与用贤十难</span></a></li><li><a href="#section-011"><span>鉴别九种国风</span></a></li><li><a href="#section-012"><span>慎狱与五赦</span></a></li><li><a href="#section-013"><span>勤政、近治与恕正</span></a></li><li><a href="#section-014"><span>民寒伤国与上下相报</span></a></li><li><a href="#section-015"><span>公政与私意</span></a></li><li><a href="#section-016"><span>因势立教与立法</span></a></li><li><a href="#section-017"><span>导水与驱鸡</span></a></li><li><a href="#section-018"><span>君民相与、忧乐相报</span></a></li><li><a href="#section-019"><span>位与顺</span></a></li><li><a href="#section-020"><span>名实相应</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">申鉴的由来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫道之本，仁义而已矣。五典以经之，群籍以纬之，咏之歌之，弦之舞之。前鉴既明，后复申之。故古之圣王，其于仁义也，申重而已。笃序无疆，谓之《申鉴》。
+圣汉统天，惟宗时亮，其功格宇宙。粤有虎臣乱政，时亦惟荒圮湮，兹洪轨仪。鉴于三代之典，王允迪厥德，功业有尚。天道在尔，惟帝茂止，陟降肤止，万国康止。允出兹，斯行远矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">五典：</span>此处泛指传述常道的典籍，借经纬比喻根本与补充。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">申重：</span>反复申明。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">虎臣乱政：</span>勇武大臣治理国政。乱，此处训治。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">迪厥德：</span>履行其德，厥，其。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">陟降肤止：</span>陟降低升上下，肤训美善。止为句末语气词。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>道的根本是仁义而已。用五典作为经线，用其他典籍作为纬线，再吟咏、歌唱、奏弦、舞蹈来表达。前代的鉴戒已经讲明，后代还要再加申说。所以古代的圣王对待仁义，常反复申明。敦厚地传承这一秩序，永无穷尽，这便是《申鉴》的意思。
+大汉承接天统，先祖明德昭著，功效遍及天地。有虎臣帮助治理国政，收拾荒废、崩坏与湮没的秩序，从此恢弘典章法式。参照夏、商、周三代的典籍，君主诚心践履其德，功业便值得推重。天道在你身上，帝王要努力，上下行止合于善道，万国便安康。确能从这里出发，事业就行得长远。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">三才之道与法教</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>立天之道，曰阴与阳；立地之道，曰柔与刚；立人之道，曰仁与义。阴阳以统其精气，刚柔以品其群形，仁义以经其事业，是为道也。故凡政之大经，法、教而已。教者，阳之化也；法者，阴之符也。仁也者，慈此者也；义也者，宜此者也；礼也者，履此者也；信也者，守此者也；智也者，知此者也。是故好恶以章之，喜怒以莅之，哀乐以恤之。若乃二端不愆，五德不离，六节不悖，则三才允序，五事交备，百工惟釐，庶绩咸熙。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">三才：</span>天、地、人。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">五事：</span>《尚书·洪范》所列貌、言、视、听、思。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">百工惟釐：</span>百官各尽其职。釐，治理。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>立天之道称阴阳，立地之道称柔刚，立人之道称仁义。阴阳统摄精气，刚柔分别众物的形态，仁义为事业确立大纲，这就是道。所以政治的大纲是法和教。教化属于阳的发展作用，法制体现阴的裁制作用。用慈爱行此道叫仁，取合宜叫义，实际履行叫礼，坚持守住叫信，理解明白叫智。因此，用喜好和厌恶彰明它，用欢喜与愤怒施行它，用哀伤与快乐体察它。法、教两端没有过失，五德没有背离，六种情感的分寸相宜，天地人便各得其序，人的五种行事能力相济俱备，百官尽职，众多事业都兴盛。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">六项政体</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天作道，皇作极，臣作辅，民作基，制度以纲之，事业以纪之。惟先哲王之政，一曰承天，二曰正身，三曰任贤，四曰恤民，五曰明制，六曰立业。承天惟允，正身惟常，任贤惟固，恤民惟勤，明制惟典，立业惟敦，是谓政体也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">皇作极：</span>天子确立最高准则，《尚书·洪范》有“惟皇作极”。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">承天惟允：</span>承顺天道务求诚信。允，信实。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">立业惟敦：</span>建立事业务求敦厚稳固。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天确立应循的道路，君主树立中正的标准，臣下承担辅佐，人民构成基础，制度加以统摄，事业使它落实。先代明王的政务有六项：顺承天道、端正自身、任用贤人、关怀百姓、明确制度和建立事业。顺承天道在于诚信，端正自身在于持久，任用贤人在于信任稳固，关怀百姓在于勤勉，明确制度在于典章可循，建立事业在于敦厚扎实。这就叫政体。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四患与五政</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>致治之术，先屏四患，乃崇五政。一曰伪，二曰私，三曰放，四曰奢。伪乱俗，私坏法，放越轨，奢败制。四者不除，则政末由行矣。俗乱则道荒，虽天地不得保其性矣；法坏则世倾，虽人主不得守其度矣；轨越则礼亡，虽圣人不得全其道矣；制败则欲肆，虽四表不能充其求矣。是谓四患。兴农桑以养其生，审好恶以正其俗，宣文教以章其化，立武备以秉其威，明赏罚以统其法，是谓五政。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">屏四患：</span>去除伪诈、徇私、放纵、奢侈四项祸患。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">四表：</span>四方极远之地。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">秉其威：</span>掌握威慑力量。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>达到治理的办法，要先摒除四种祸患，再推行五项政务。四患是伪诈、徇私、放纵和奢侈。伪诈使风俗败乱，徇私破坏法律，放纵越过规矩，奢侈毁坏制度。不除这四样，政务无法推行。风俗败乱则大道荒废，就连天地也保不住人的天性。法律破坏则世道倾覆，就连君主也守不住自己的法度。规矩被逾越则礼制消亡，就连圣人也无法保全大道。制度毁坏则欲望放纵，就连四方所产也满足不了人的求取。这叫四患。发展农耕桑蚕，供养人民生计；明确所赞成和反对的事，端正风俗；施行文治教化，彰明教化的成效；设置军事准备，掌握威慑力量；明确奖惩，使法令有统一的执行。这叫五政。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">养生</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>民不畏死，不可惧以罪；民不乐生，不可劝以善。虽使卨布五教，咎繇作士，政不行焉。故在上者，先丰民财以定其志，帝耕籍田，后桑蚕宫，国无游民，野无荒业，财不虚用，力不妄加，以周民事，是谓养生。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">卨布五教：</span>卨即契，传说中舜命其敷行伦常之教。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">咎繇作士：</span>咎繇即皋陶。士为负责刑狱的官职。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">籍田：</span>天子举行亲耕仪式的田地。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">周民事：</span>使民生事务得到周遍照顾。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>民众不怕死，就不能用罪刑使他们害怕。民众觉得活着没有乐趣，就不能用善行激励他们。即使派契推行五教、让皋陶主管刑狱，政令也不能施行。因此当政的人先让百姓财用充裕，以安定他们的意志。皇帝亲耕籍田，皇后在蚕宫亲自从事桑蚕。国中没人无业游荡，田野没有荒废的产业。财物不白白耗费，民力不无故役使，使生计得到周全照顾，这叫养生。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">正俗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君子所以动天地，应神明，正万物，而成王治者，必本乎真实而已。故在上者审则仪道，以定好恶。善恶要于功罪，毁誉效于准验，听言责事，举名察实，无或诈伪以荡众心。故事无不核，物无不切，善无不显，恶无不彰，俗无奸怪，民无淫风。百姓上下睹利害之存乎己也，故肃恭其心，慎修其行，内不忒惑，外无异望，有罪恶者无徼幸，无罪过者不忧惧，请谒无所听，财赂无所用，则民志平矣。是谓正俗。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">审则仪道：</span>审明准则，并以道为衡量标准。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">要于功罪：</span>归结到实际功过。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">听言责事：</span>听其所言，再核求相应的办事结果。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">请谒：</span>因私情请托。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君子能够感动天地、应合神明、端正万物、成就王道之治，在于以真实为根本。当政者审察准则、依循正道，确立好恶。评价善恶要看实际功过，毁誉要经过查验。听了言辞要查办事结果，举出名目要核对实情，不让诈伪搅乱人心。这样，每件事都经核查，每件物都符合实用，良善和邪恶都得到揭示。风俗中没有奸邪怪诞，民众中没有过分淫靡的风气。上下百姓看清利害取决于自身，于是端正内心、谨慎行为，内心没有错乱疑惑，对外也不抱非分的期望。有罪的不能侥幸逃脱，无罪的不用忧虑恐惧。请托没人受理，钱财无法行贿，民心便平稳了。这叫正俗。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">章化</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君子以情用，小人以刑用。荣辱者，赏罚之精华也。故礼教荣辱以加君子，化其情也；桎梏鞭扑以加小人，治其形也。君子不犯辱，况于刑乎？小人不忌刑，况于辱乎？若夫中人之伦，则刑礼兼焉。教化之废，推中人而坠于小人之域；教化之行，引中人而纳于君子之涂。是谓章化。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">情：</span>趋荣避辱的心理。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">桎梏鞭扑：</span>脚镣、手铐和鞭笞等刑具和刑罚。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">中人之伦：</span>平常人这一类。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>对君子，凭荣辱之心来引导；对小人，凭刑罚来约束。荣辱是赏罚的要义。以礼教和荣辱对待君子，转化他的情志；以镣铐和鞭笞对待小人，管束他的身体。君子连受辱的事也不肯做，更何况犯罪受刑？小人连受刑都不在乎，更何况受辱？普通人需要兼用刑罚和礼教。教化废弃，就会把普通人推向小人一边；教化行得通，就会把普通人引上君子的道路。这叫彰明教化。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">秉威</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>小人之情，缓则骄，骄则恣，恣则急，急则怨，怨则畔，危则谋乱，安则思欲，非威强无以惩之。故在上者必有武备以戒不虞，以遏寇虐，安居则寄之内政，有事则用之军旅。是谓秉威。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">不虞：</span>事前没有料到的情况。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">寄之内政：</span>将军事组织与准备寓于平时的内政之中。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>小人的情性，一宽松便骄横，骄横便放纵，放纵就招来严急的约束，严急又使人怨恨，怨恨便可能叛离。面临危急便图谋作乱，安逸时又滋长欲望，缺少强有力的威慑就无法约束。因此当政者一定要有武备，用以防备意外、遏止侵扰暴行。平时把武备纳入国内治理，遇有变故就用于军旅。这叫掌握威权。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">统法与行诚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>赏罚，政之柄也。明赏必罚，审信慎令，赏以劝善，罚以惩恶。人主不妄赏，非徒爱其财也，赏妄行则善不劝矣；不妄罚，非徒慎其刑也，罚妄行则恶不惩矣。赏不劝，谓之止善；罚不惩，谓之纵恶。在上者能不止下为善，不纵下为恶，则国治矣。是谓统法。
+四患既蠲，五政既立，行之以诚，守之以固，简而不怠，疏而不失。无为为之，使自施之；无事事之，使自交之。不肃而治，垂拱揖逊，而海内平矣。是谓为政之方也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">柄：</span>权力的要具。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">蠲：</span>免去、清除。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">垂拱揖逊：</span>垂衣拱手，揖让谦逊，形容不劳烦而有秩序。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>赏罚是治理的权柄。奖赏要分明，惩罚要落实，信用须审慎守住，政令须谨慎发布。奖是为了勉励行善，罚是为了制止作恶。君主不随意奖赏，除了珍惜财物，也为了防止滥赏使善行得不到勉励。君主不随意定罪，除了慎用刑罚，也为了防止滥罚使真正作恶的人得不到惩戒。奖不能劝善，等于制止行善。罚不能惩恶，等于纵容作恶。上位者既不压下臣民的善行，又不放纵恶行，国家便治理得好。这叫统摄法令。
+四患既已清除，五政既已建立，要诚心推行，坚定持守，政务简约而不懈怠，施行宽缓而不放任失序。以自然无为的方法做，让政务自行施行；以不生事的方式处事，让各方自行往来配合。不严厉便能治理，君臣从容揖让，海内便太平了。这叫为政之道。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">六则与用贤十难</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>惟修六则，以立道经。一曰中，二曰和，三曰正，四曰公，五曰诚，六曰通。以天道作中，以地道作和，以仁德作正，以事物作公，以身极作诚，以变数作通。是谓道实。
+惟恤十难，以任贤能。一曰不知，二曰不进，三曰不任，四曰不终，五曰以小怨弃大德，六曰以小过黜大功，七曰以小失掩大美，八曰以奸讦伤忠正，九曰以邪说乱正度，十曰以谗嫉废贤能。是谓十难。十难不除，则贤臣不用；用臣不贤，则国非其国也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">作中：</span>确立中正。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">身极：</span>自身应行的最高标准。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">变数：</span>形势变化中的规律和相应调整。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">奸讦：</span>奸邪的攻讦、揭私。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>修明六项法则，确立大道的纲领，即中、和、正、公、诚、通。取法天道确立中正，取法地道达成和谐，以仁德确立正直，依具体事物公正处理，以自身的最高标准践行诚信，依变化的规律通达变通。这叫大道的实质。
+任用贤能要防止十种障碍：没有识别、没有推荐、没有任用、任用不能坚持到底、因一点怨恨抛弃大德、因一点过错抹去大功、因小缺失掩盖大优点、用恶意攻讦伤害忠正、用邪说扰乱正当法度、因谗毁妒忌不用贤能。这是十难。十难不除，贤臣就无从得到任用；任用的臣子不贤，国家也就失去应有的样子。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">鉴别九种国风</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>惟察九风，以定国常。一曰治，二曰衰，三曰弱，四曰乖，五曰乱，六曰荒，七曰叛，八曰危，九曰亡。君臣亲而有礼，百僚和而不同，让而不争，勤而不怨，无事惟职是司，此治国之风也。礼俗不一，位职不重，小臣谗嫉，庶人作议，此衰国之风也。君好让，臣好逸，士好游，民好流，此弱国之风也。君臣争明，朝廷争功，士大夫争名，庶人争利，此乖国之风也。上多欲，下多端，法不定，政多门，此乱国之风也。以侈为博，以伉为高，以滥为通，遵礼谓之劬，守法谓之固，此荒国之风也。以苛为密，以利为公，以割下为能，以附上为忠，此叛国之风也。上下相疏，内外相蒙，小臣争宠，大臣争权，此危国之风也。上不访，下不谏，妇言用，私政行，此亡国之风也。故上必察乎国风也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">庶人作议：</span>百姓自行议论政事，这里指朝廷失信而私议兴起。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">伉：</span>高傲、强亢。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">劬：</span>劳苦，用来贬抑遵礼。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">割下：</span>侵夺民众。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>考察九种风气，可以辨明国家的常态。君臣亲近又有礼，百官融洽而各有见解，相互谦让而不争，勤勉任事而不怨，平时各尽职掌，这是治国。礼仪风俗没有共同标准，职位职守受到轻视，小臣谗毁妒忌，百姓私下议论，这是衰国。君主喜欢退让责任，臣子贪图安逸，士人好四处交游，民众好流荡，这是弱国。君臣争谁更明察，朝廷官员争功劳，士大夫争名声，百姓争利益，这是乖国。上有许多欲求，下生许多手段，法制不定，政令出自多门，这是乱国。把奢侈当宽博、把傲慢当天性高卓、把滥行当通达，又把守礼说成劳苦，把遵法说成固执，这是荒国。把苛刻当细密，把逐利当公道，把侵夺百姓当本领，把攀附上位者当忠诚，这是叛国。上下疏远，内外相欺，小臣争宠，大臣争权，这是危国。居上的不访求意见，居下的不进谏，宫中妇人左右决策，政令发自一己私意，这是亡国。因此上位者务必察看国家的风气。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">慎狱与五赦</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>惟慎庶狱，以昭人情。天地之大德曰生，万物之大极曰死。死者不可以生，刑者不可以复。故先王之刑也，官师以成之，棘槐以断之，情讯以宽之，朝、市以共之，矜哀以恤之，刑斯断，乐不举，慎之至也。刑哉刑哉，其慎矣夫！
+惟稽五赦，以绥民中。一曰原心，二曰明德，三曰劝功，四曰褒化，五曰权计。凡先王之攸赦，必是族也。非是族焉，刑兹无赦。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">官师：</span>审理案件的官吏。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">棘槐：</span>借审狱时官员所居槐棘之位指会审。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">朝、市以共之：</span>在朝廷和闹市等公开场合按制度实行刑罚。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">原心：</span>推原动机和本心。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">攸赦：</span>所赦免的对象。攸，所。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>审理各类案件要慎重，使实情显明。天地的大德是生，万物的终极是死。人死不能复生，受了肉刑不能恢复。先王断狱，由司法官着手审成，通过官员会审定断，查问实情，合于条件则宽减，并由朝廷和市众见证施刑，怀着同情对待囚犯。刑狱定断之日不奏乐，这是极尽审慎。刑罚啊刑罚，怎能不慎重！
+审察五类赦免，安定人心，使其守中：顾及本来用心，彰明素有之德，鼓励已有功劳，褒奖改过向善，衡量特殊情势。先王赦免只限于这些类别。不属于这些类别，就依法用刑而不赦。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">勤政、近治与恕正</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天子有四时，朝以听政，昼以访问，夕以修令，夜以安身。上有师、傅，下有宴臣，大有则讲业，小则咨询，不拒直辞，不耻下问，公私不愆，外内不二。是谓有交。
+问：“明于治者其统近。”“万物之本在身，天下之本在家，治乱之本在左右，内正立而四表定矣。”
+问：“通于道者其守约。”“有一言而可常行者，恕也；有一行而可常履者，正也。恕者，仁之术也；正者，义之要也。至哉！此谓道根，万化存焉尔。是谓不思而得，不为而成，执之胸心之间，而功覆天下也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">宴臣：</span>从侍燕居、参与随时问答的臣下。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">四表：</span>四方极远的地方。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">恕：</span>以己度人，体察对方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天子在一天内有四个时段：早晨听政，白昼访求意见，傍晚整修命令，入夜安顿休息。上有师傅，下有在日常燕居时随侍的臣子。大事讲习应遵循的政业，小事咨询，也不拒绝直言，不以向低位者询问为耻。公私无过失，内外不相背离，这叫保有沟通。
+有人问，明白治理的人从哪里把握纲领？万物以自身为本，天下以一家为本，治乱以左右近臣为本。内部确立正道，远方也就能安定。
+问：通晓道的人怎样做到所守简约？有一句话可常行，就是恕；有一种品行可常践，就是正。恕是施行仁的方法，正是履行义的要旨。做到极致，这就是道的根。各种教化都从这里产生。这叫不用费力思索就能领会，不用强作就能成事，将它存于心中，功效遍及天下。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">民寒伤国与上下相报</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自天子达于庶人，好恶哀乐，其修一也；丰约劳佚，各有其制。上足以备礼，下足以备乐，夫是谓大道。天下国家一体也，君为元首，臣为股肱，民为手足。下有忧民，则上不尽乐；下有饥民，上则不备膳；下有寒民，则上不具服。徒跣而垂旒，非礼也。故足寒伤心，民寒伤国。
+问：“君以至美之道道民，民以至美之物养君。”“君降其惠，民升其功，此无往不复，相报之义也。故太平备物，非极欲也；物损礼阙，非谦约也，其数云耳。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">47　</span><span class="note-term">佚：</span>安逸。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">徒跣而垂旒：</span>作为身体一部分的脚光着，却在头上戴帝王冠冕。跣，赤足。旒，冠冕垂珠。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">道民：</span>引导民众。前一个道是遵循的道理，后一个道用作引导。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从天子到平民，好恶哀乐的修养准则是一样的；生活丰俭、劳逸，各有合适的制度。上有财力完备礼仪，下有条件享有欢乐，这叫大道。天下与国家是一身，君主是头，臣下是股臂，人民是手脚。下面有人忧苦，上面就不能尽情享乐；下面有人挨饿，上面就不应膳食齐备；下面有人受冻，上面就不应衣服齐备。脚光着，头戴帝王冠冕，不合礼。所以脚冷会损伤心，百姓受寒会损伤国家。
+问：君主用最美好的道引导百姓，百姓以最美好的物品供养君主，这是什么关系？君主自上降下恩惠，百姓自下报以劳绩，有来有往，相互报答。所以天下太平时礼物齐备，属于适当的供给；物力不足时礼仪有缺，也是按财用的实际数量安排。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">公政与私意</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问人主。“有公赋无私求，有公用无私费，有公役无私使，有公赐无私惠，有公怒无私怨。私求则下烦而无度，是谓伤清；私费则官耗而无限，是谓伤制；私使则民挠扰而无节，是谓伤义；私惠则下虚望而无准，是谓伤正；私怨则下疑惧而不安，是谓伤德。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">公赋：</span>依公定制度征收的赋税。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">私使：</span>为个人事务役使百姓。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">下虚望：</span>下面的人徒然指望或竞求额外恩惠。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问到君主应如何行事，有公定赋税，就没有私下索取；有公家开支，就没有私下的花费；有公共徭役，就没有为私事役使百姓；有公定赏赐，就没有私下施惠；有出于公义的谴责，就没有个人怨恨。私下索取使下民烦扰而没有限度，损害清正。私下用费使官府资财无限耗损，损害制度。私下役使使人民受干扰而毫无节制，损害义。私下施恩使下面的人徒抱希望、无从把握标准，损害公正。私下泄怨使臣民猜疑恐惧、不得安宁，损害德。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">因势立教与立法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问：“善治民者，治其性也。或曰：冶金而流，去火则刚；激水而升，舍之则降。恶乎治？”曰：“不去其火则常流，激而不止则常升。故大冶之炉可使无刚，踊水之机可使无降。善立教者若兹，则终身治矣，故凡器可使与颜、冉同趋。投百金于前，白刃加其身，虽巨跖弗敢掇也。善立法者若兹，则终身不掇矣，故跖可使与伯夷同功。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">53　</span><span class="note-term">踊水之机：</span>使水流持续向上涌的器械。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">颜、冉：</span>孔门弟子颜回、冉雍，传统以德行著称。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">巨跖：</span>盗跖，古代叙事中著名的大盗。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">掇：</span>拾取。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：善治百姓，须治理他们的天性。有人说，熔金时是流体，离火就会硬；举水时能升高，放开便落下。天性怎么治理得好？答：不撤去火，就总会保持流动；不停推举水，水就能一直升高。所以，大熔炉可以使金属不变硬，举水的器械可以使水不落下。善立教化的人能做到这样，就能使一辈子都有良好的行为，所以普通资质的人可以像颜回与冉雍一样趋向善行。把许多金子丢在跟前，以利刃抵着人的身体，即使大盗跖也不敢拿。善于建立法令能做到这样，人便会一直不拿不当拿的东西。所以盗跖在不贪取这一点也能有与伯夷相同的结果。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">导水与驱鸡</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问：“民由水也？”“济大川者，太上乘舟，其次泅。泅者劳而危，乘舟者逸而安。虚入水，则必溺矣。以知能治民者，泅也；以道德治民者，舟也。纵民之情谓之乱，绝民之情谓之荒。”曰：“然则如之何？”曰：“为之限，使勿越也；为之地，亦勿越。故水可使不滥，不可使无流。善禁者，先禁其身而后人；不善禁者，先禁人而后身。善禁之至于不禁，令亦如之。若乃肆情于身而绳欲于众，行诈于官而矜实于民，求己之所有馀，夺下之所不足，舍己之所易，责人之所难，怨之本也。
+谓理之源斯绝矣。自上御下，犹夫钓者焉，隐于手，应于钩，则可以得鱼；自近御远，犹夫御马焉，和于手而调于衔，则可以使马。故至道之要，不于身非道也。睹孺子之驱鸡也，而见御民之方。孺子驱鸡者，急则惊，缓则滞。方其北也，遽要之，则折而过南；方其南也，遽要之，则折而过北。迫则飞，疏则放。志闲则比之，流缓而不安则食之。不驱之驱，驱之至者也。志安则循路而入门。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">57　</span><span class="note-term">民由水也：</span>人民好比水。由，这里读为犹。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">为之地：</span>为其情欲设置可活动的范围。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">绳欲于众：</span>用准绳管束众人的欲望。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">遽要之：</span>急忙在路上拦截。要，截拦。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">志闲则比之：</span>鸡安静下来便靠近它。比，接近。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">食之：</span>喂它吃食。食读 sì。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：民众像水一样吗？过大河，最好是乘船，其次是游水。游水费力危险，驾船省力安全。毫无办法就贸然下水，一定淹没。凭个人智力和本领治民像游水，用道德治民像驾船。放任民情称为乱，把民众的正当情欲完全断绝称为荒。问：既然如此，怎么办？答：设置限制，使其不超越，再给出可以活动的范围，依然不让它越界。水可以做到不泛滥，不能使它完全不流动。善于设禁，先约束自身再约束别人；不善设禁，先约束人家再约束自己。善设禁令最高明时，百姓能自守到仿佛没有禁令，政令也是如此。如果自己恣意却严管大家的欲望，官员行骗却要求百姓诚实，自己已有余还要搜求，百姓本来不足还去夺取，自己明明容易办到却不办，反让别人做艰难的事，这些都是生怨恨的根子。
+如此一来，治理的源头就断绝了。上位者治理下面的人，像钓鱼一样，手上的动作隐微而钩上线随之响应，就可以钓到鱼；从近处驾驭远处，像驾车一样，手上的动作调和，马口中的衔才能调顺，就能驾驭马匹。极高的治道，功夫必下在自身。看小孩赶鸡，可以看见管理百姓的办法。赶急了，鸡害怕；赶松了，鸡停住。正要往北时猛地拦住，就转而跑到南边；正要往南时猛地拦住，就转而跑到北边。逼近便飞走，离远便放跑。鸡安静下来时就靠近它，徘徊而又不安就喂它。不显出驱赶的样子却能赶好，这是最高的办法。它安心了，就会沿着路自己进门。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">君民相与、忧乐相报</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太上不空市，其次不偷窃，其次不掠夺。上以功、惠绥民，下以财、力奉上，是以上下相与。空市则民不与，民不与，则为巧诈而取之，谓之偷窃。偷窃则民备之，备之而不得，则暴迫而取之，谓之掠夺。民必交争，则祸乱矣。
+或曰：“圣王以天下为乐。”曰：“否。圣王以天下为忧，天下以圣王为乐。凡主以天下为乐，天下以凡主为忧。圣王屈己以申天下之乐，凡主申己以屈天下之忧。申天下之乐，故乐亦报之；屈天下之忧，故忧亦及之：天下之道也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">63　</span><span class="note-term">空市：</span>居上者只取不予，致使下民无以与上相报。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">相与：</span>互相给予、乐于往来。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">申：</span>舒展、使充分实现。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>最好的办法是不空竭民财，其次是不暗中窃取，再次是不公开掠夺。上以功绩恩惠安抚下民，下以财物、劳力奉事上位者，因此上下相互扶持。只向百姓索取，百姓便不再乐于奉事。下民不愿奉事，上面就以诡计取来，这叫窃取。窃取使民众有所防备，设防后再无法暗取，就用暴力强夺，这叫掠夺。百姓一定相互争抢，祸乱便来了。
+有人说：“圣王把拥有天下看作乐事。”答道：“圣王为天下的忧患操心，天下的人则因圣王而快乐。普通君主因拥有天下而得乐，天下的人却为这样的君主担忧。圣王克制自己，使天下人的快乐得到舒展。普通君主舒展自己的欲望，把天下人的忧患压下去。让天下快乐，大家就回报给他快乐；压下天下的忧患，忧患也就回到他自身。这就是天下的常道。”</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">位与顺</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>治世所贵乎位者三，一曰达道于天下，二曰达惠于民，三曰达德于身。衰世所贵乎位者三，一曰以贵高人，二曰以富奉身，三曰以报肆心。治世之位，真位也；衰世之位，则生灾矣。苟高人则必损之，灾也；苟奉身则必遗之，灾也；苟肆心则必否之，灾也。
+治世之臣所贵乎顺者三，一曰心顺，二曰职顺，三曰道顺。治世之顺，真顺也；衰世之顺，生逆也。体苟顺则逆节，乱苟顺则逆忠，事苟顺则逆道。高下失序则位轻，班级不固则位轻，禄薄卑宠则位轻，官职屡改则位轻，迁转烦渎则位轻，黜陟不明则位轻，待臣不以礼则位轻。夫位轻而政重者，未之有也。圣人之大宝曰位，轻则丧吾宝也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">66　</span><span class="note-term">达惠于民：</span>使恩惠实际到达人民。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">以报肆心：</span>借地位报复，放纵自己的私意。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">逆节：</span>违背该守的节操。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">黜陟：</span>罢退和升迁。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>治世看重掌握职位所能做到的三件事：让大道通行于天下，让恩惠达到人民，在自己身上践行德。衰世看重拥有职位也有三件事：凭尊贵高过别人，拿财富奉养自身，借报复放纵私意。治世的职位实有其作用，衰世的职位产生灾害。仗势高过人，别人必使他受损；只顾奉养自己，别人必抛弃他；恣意报复，别人必抵拒他。这都是灾害。
+治世的臣子看重三种顺：心诚意顺、忠于自己的职守、顺从正道。这才是真顺。衰世的顺从反会生出违逆。为保自身而苟且顺从，便违背节操；见到乱政而苟且顺从，便违背忠诚；办事凡事苟且顺从，便违背大道。尊卑失序、班次不固定、俸禄过少和礼遇过低、官职屡次变更、调动过于频繁、升降规则不明、以无礼对待臣子，都会使职位失去分量。职位轻而政治能有分量，从来没有。圣人有一种最贵重的东西叫位。轻慢职位，就是丢掉自己的宝贝。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">名实相应</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>好恶之不行，其俗尚矣。嘉守节而轻狭陋，疾威福而尊权右，贱求欲而崇克济，贵求己而荣华誉，万物类是已。夫心与言，言与事，参相应也。好恶、毁誉、赏罚，参相福也。六者有失，则实乱矣。守实者益荣，求己者益达，处幽者益明，然后民知本矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">70　</span><span class="note-term">权右：</span>权势强盛的人。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">克济：</span>有能力把事情办成。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">参相福：</span>三者应彼此相配。福依诸本保留，此处据上下文训为相助相应。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">处幽：</span>处于地位幽微或不受人注意的地方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>口头的好恶得不到落实，成了由来已久的风俗。称赞坚守节操，却轻视地位狭促卑微的人；厌恶擅权作威作福，却又尊崇权势强盛的人；鄙视追求欲望，却推崇善于达成目标的人；说看重反求诸己，却使获得华美名誉的人显荣。其他事多半也是如此。内心与言辞、言辞与行为，三者要相互应合。好恶、毁誉、赏罚，也该相互配合。这六方面有任何脱节，实情便会被搅乱。坚守真实的人更受尊重，求诸自身的人更能通达，处于幽微的人更受辨明，百姓这才懂得什么是根本。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>通收《申鉴》卷一《政体第一》正文，自“夫道之本”至“然后民知本矣”。正文据维基文库通行黄省曾注本，别去旧注。参校《四部丛刊》本、《古今图书集成》辑录与《后汉书》荀悦本传节文。“四曰奔”改“奢”，“禄薄牢宠”改“卑宠”，“不可观以善”从本传作“劝”，个别异体字归为通行写法。“君臣争明”保留底本，本传未引，丛刊本作“争名”。黄省曾疑“衰世之顺”一段有脱文，照录传本文字，未补写。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E7%94%B3%E9%91%92/1">荀悦《申鉴》卷一</a>：黄省曾注本的电子录文，作为全文的底本。</li><li><a href="https://www.shidianguji.com/zh/book/SBCK060/chapter/SBCK060_5">四部丛刊本《申鉴·政体第一》</a>：核篇次、章末与“四曰奢”“禄薄卑宠”等读法。</li><li><a href="https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B762">《后汉书》卷六十二·荀悦传</a>：核对传中节引的四患五政及“不可劝以善”等读法。</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E6%98%8E%E5%80%AB%E5%BD%99%E7%B7%A8/%E5%AE%98%E5%B8%B8%E5%85%B8/%E7%AC%AC006%E5%8D%B7">《古今图书集成》明伦汇编官常典卷六</a>：辑引《政体》的臣位段，支持“禄薄卑宠”。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

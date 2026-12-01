@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="黄宗羲"/>
+<title>原臣 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原臣</h1>
+  <p class="book-meta">明末清初　黄宗羲<span class="book-subtitle">《明夷待访录》</span></p>
+  <p class="book-intro">黄宗羲用两次问答检验忠臣的标准，再以众人合力拖木为喻，说明君与臣为什么应当共同承担天下之责。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>出仕为天下万民</span></a></li><li><a href="#section-002"><span>君主家业与百姓疾苦</span></a></li><li><a href="#section-003"><span>君臣如共同曳木</span></a></li><li><a href="#section-004"><span>拿师傅的职责审视张居正</span></a></li><li><a href="#section-005"><span>何以不可比作父子</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">出仕为天下万民</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有人焉，视于无形，听于无声，以事其君，可谓之臣乎？曰：否！杀其身以事其君，可谓之臣乎？曰：否！夫视于无形，听于无声，资于事父也；杀其身者，无私之极则也。而犹不足以当之，则臣道如何而后可？曰：缘夫天下之大，非一人之所能治，而分治之以群工。故我之出而仕也，为天下，非为君也；为万民，非为一姓也。吾以天下万民起见，非其道，即君以形声强我，未之敢从也，况于无形无声乎！非其道，即立身于其朝，未之敢许也，况于杀其身乎！不然，而以君之一身一姓起见，君有无形无声之嗜欲，吾从而视之听之，此宦官宫妾之心也；君为己死而为己亡，吾从而死之亡之，此其私昵者之事也。是乃臣不臣之辨也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">视于无形，听于无声：</span>语本《礼记·曲礼上》的「听于无声，视于无形」，原指侍奉父母，本文借以发问。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">群工：</span>众官，分担公共事务的人。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">起见：</span>以某方面为着眼点或出发点。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">强：</span>迫使。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">私昵：</span>私人亲信。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有这么一个人，在君主尚未露出形色时就看见他的欲望，没出声时就听出他的心思，来侍奉君主，可以称他为臣吗？答：不能。牺牲性命来侍奉君主，可以称他为臣吗？答：也不能。在未见形色时便看出、未发声时便听出，本是侍奉父亲的一种办法；献出性命则是毫无自私的最高表现。这些尚且不足以称为臣，那么怎样才合乎为臣的道理呢？答：天下如此广大，一个人无法治理，所以要由众多官员分担。因此，我做官是为了天下、为了万民，并非为了君主或某一姓的王朝。我以天下万民为出发点，如果不合正道，就算君主以言语形色逼迫，我也不敢顺从，更何况那些未见形声的意欲！不合正道，我即使在他的朝廷任职也不敢答应，更何况为他舍命！反过来，从君主一人一姓出发，君主尚未流露的嗜欲，我就去揣摩察听，这是宦官和宫妾的用心；君主为自己的私事丧身、逃亡，我也跟着去死、去逃，这只是亲昵私臣的做法。这就是臣和徒有臣名之人的区别。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">君主家业与百姓疾苦</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>世之为臣者昧于此义，以谓臣为君而设者也。君分吾以天下而后治之，君授吾以人民而后牧之，视天下人民为人君橐中之私物。今以四方之劳扰，民生之憔悴，足以危吾君也，不得不讲治之牧之之术。苟无系于社稷之存亡，则四方之劳扰，民生之憔悴，虽有诚臣，亦以为纤芥之疾也。夫古之为臣者，于此乎，于彼乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">牧之：</span>治理百姓。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">橐：</span>囊袋。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">社稷：</span>原指土神和谷神，文中指王朝政权。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">纤芥：</span>纤微如芥末，比喻极小。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>世上的臣子不懂这个道理，以为臣位是专为君主设置的：君主把自己天下的一部分分给我，我才去治理，君主把他的人民交给我，我才去管理。他们这样想，便把天下人民视为君主口袋里的私产。如今各处纷扰不宁，百姓困苦衰弱，足以危及我的君主，才不得不讲求如何治理他们、管理他们。假如这些苦难关系不到王朝存亡，四方再纷扰，百姓再憔悴，就算有忠诚的臣子也只觉得是一点小病。古代做臣的人，采取的是这一种立场，还是另一种呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">君臣如共同曳木</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖天下之治乱，不在一姓之兴亡，而在万民之忧乐。是故桀、纣之亡，乃所以为治也；秦政、蒙古之兴，乃所以为乱也；晋、宋、齐、梁之兴亡，无与于治乱者也。为臣者轻视斯民之水火，即能辅君而兴，从君而亡，其于臣道固未尝不背也。夫治天下犹曳大木然，前者唱邪，后者唱许。君与臣，共曳木之人也，若手不执绋，足不履地，曳木者唯娱笑于曳木者之前，从曳木者以为良，而曳木之职荒矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">秦政：</span>秦始皇嬴政。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">宋、齐、梁：</span>晋之后南朝的刘宋、南齐、梁。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">曳大木：</span>拖大木。唱「邪许」比喻同心出力，《淮南子·道应训》有这一譬喻。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">绋：</span>粗索。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下的治乱，衡量在于百姓是忧是乐，一姓王朝的兴亡无从决定它。所以夏桀、商纣灭亡，是天下转向治理的契机；秦始皇和蒙古政权的兴起，是天下陷入乱局的缘由；晋、宋、齐、梁的兴替，对天下的治理好坏则无关紧要。做臣的人如果轻看百姓的水火之苦，即使能辅佐君主兴盛、追随君主覆亡，也无疑背离了臣道。治理天下好比众人拖一根大木头，前面的人唱「邪」，后面的人应「许」。君与臣都应参与拖木。倘若手不拿绳，脚不用力着地，只在拖木人面前逗笑，把讨好拖木人当作本事，拖木这件正事便荒废了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">拿师傅的职责审视张居正</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>嗟乎！后世骄君自恣，不以天下万民为事。其所求乎草野者，不过欲得奔走服役之人。乃使草野之应于上者，亦不出夫奔走服役。一时免于寒饿，遂感在上之知遇，不复计其礼之备与不备，跻之仆妾之间而以为当然。万历初，神宗之待张居正，其礼稍优，此于古之师傅未能百一。当时论者骇然居正之受无人臣礼。夫居正之罪，正坐不能以师傅自待，听指使于仆妾，而责之反是，何也？是则耳目浸淫于流俗之所谓臣者以为鹄矣！又岂知臣之与君，名异而实同耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">草野：</span>与朝廷相对，指在野民间。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">知遇：</span>上位者赏识并任用。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">无人臣礼：</span>所受礼遇超出一般臣子的等级。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">听指使于仆妾：</span>原文用「仆妾」概指近侍一类人，其史事背景可联系张居正与司礼监冯保的政治关系。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">鹄：</span>箭靶，引申为准则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，后世骄横的君主恣意任性，不肯把天下万民当作自己的事务。他想从民间找到的，不过是奔走服役的人。这就使民间应召而出的人，也只会奔走服役。一时免于挨饿受冻，便感激上位者的赏识，不再计较对方的礼数周不周全，即使被放到仆役、侍妾的地位上也当成理所当然。万历初年，明神宗对张居正稍加优礼，这种礼遇尚不及古代君主对师傅的百分之一。当时的议论者却惊骇张居正受到远逾臣子名分的礼遇。居正真正的问题，正在于不能以师傅自持，反而听命于如仆妾一类的人。反过来责备他受到优礼，是为什么呢？那是耳目浸染在流俗的臣道观里，把它当成了准则！这样的人又怎能理解君臣名分有异、共同任事的实质却相同呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">何以不可比作父子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：臣不与子并称乎？曰：非也。父子一气，子分父之身以为身。故孝子虽异身，而能日近其气，久之无不通矣；不孝之子，分身而后，日远日疏，久之而气不相似矣。君臣之名，从天下而有之者也。吾无天下之责，则吾在君为路人。出而仕于君也，不以天下为事，则君之仆妾也；以天下为事，则君之师友也。夫然，谓之臣，其名累变，夫父子固不可变者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">一气：</span>以气解释父子生命的相承。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">日远日疏：</span>日渐疏远。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">师友：</span>此处指在共同治国中能够辅导和规劝君主的角色。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">累变：</span>屡次或依次变化。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：臣不是常和子并提吗？答：不。父子的气脉本来一体，儿子由父亲分出形体，才有自己的身体。因此，孝子即使已有各自的形体，与父亲的气却能一天比一天相近，久了便无处不相通。不孝之子从父亲分出形体之后，一天天疏离，久而久之气质便不再相像了。君臣的名分则源自共同承担天下的事务。如果没有治理天下的责任，我对君主而言不过是个路人。即使出来在朝廷任职，不以天下为职事，也只是君主的仆妾；若以天下为职事，便是君主的老师和朋友。这样一来，称作「臣」的身份会有种种变化，父子关系本来却不可更改。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《明夷待访录》录文，转为简体并调整引号与分段；保留有训诂意义的旧字。收录《原臣》全篇。注释与今译为本册新编。</p><p>对校简体录文中形近误识的「冶」「末尝」等，据底本作「治」「未尝」。末节底本「日远日疑」，简体录文「日远日疏」，从后者，与上文「日近」形成疏近对举；首句「以为身」仍据底本，不取「而为身」。</p><p>「秦政、蒙古之兴」与所举朝代的治乱关系，以及对张居正的评断，均属黄宗羲的判断。张居正早年以帝师身份辅佐明神宗，其施政与内廷的相互依赖可参《明史·张居正传》。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84#%E5%8E%9F%E8%87%A3">维基文库《明夷待访录·原臣》</a>：录文底本</li><li><a href="https://simplelits.com/books/classical/classical-03881-%E6%98%8E%E5%A4%B7%E5%BE%85%E8%AE%BF%E5%BD%95/4">SimpleLits《明夷待访录·原臣》</a>：公版原文简体录文，核对篇章及字句</li><li><a href="https://zh.wikisource.org/wiki/曲禮">《礼记·曲礼上》</a>：「视于无形，听于无声」出处</li><li><a href="https://ctext.org/huainanzi/dao-ying-xun/zhs">《淮南子·道应训》</a>：曳木的「邪许」歌</li><li><a href="https://zh.wikisource.org/wiki/明史/卷213">《明史》卷二百一十三《张居正传》</a>：万历初年张居正辅政史事</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

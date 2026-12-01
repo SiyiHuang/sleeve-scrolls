@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="张居正"/>
+<title>议处史职疏 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUwAA0AAAAAB9gAAATkAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYc4HCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhvxBlGUS04G8EWBbUwOHcarPo2HRg7tZRn7lB+iRlP6tTTdsMYM+7+e4oFvv353Zr6JJcQ9mUQ8/ZCWRCWSObQf8QadSHJ7u8hezO1nbUcmqlieO5Cxak61E1kVLQsMB09FPn7dl+Z+SJvDMXQACz5opRNwtabBPRtgRS6xhB51XNj9RBIXmGR1+7ooDKFwndknn/97p41lk8KxNORE3m/fpq5Bc1tZhInOdXxtDDSxLDDqsN2QcKPSq9lBSRRCqNxyQqeOkj7fJyzIurOe6zV9WW/I+uJy2ZR1lDzdXdiaf4K+XCqS/T2nRM3Q75X1v9fUjBaW1oz8Xt+ICKGsbv6G19du5s+ZmpzRF1VbsUFOrtWvKT6mMf3XYL3zRT9DNyI7cz/hutb7x13UngDQ9Z0jFaPwPp/q8mf9Xo6PV7W63jQ32pvdrf7OaHexDb5IUhSwRPr9wcn2rLGorcrrIuck7ZLhEr61z+1je7t5vXmxdbpzvLNj6t+/tZkC/qL/cNOAZh9JvEVo+j+LCv+3vBicLpzSOZ3LpVzrtbl19+7adw9AwHy91vp6rbCZiUQxJX/j3X1icp2bzKM6dynjVMIimVhxUzNbL7Skalk+RRA4qqjzOquSKinjIipUTgjwNuEFKQrMKbkZAu0wO0MYQTsbX6WZ8n5vrq8ZY6wasWQ3VgNwnndo/Z7n60yPwTjBBHwjRBFDAkkEmIGTf3kMfUsZkiVdljz4OrShM+O4l0ZoRU7ipkGGUuDNk/FecubKxWULLikt9wpYMHpgmuCGyRmYhIl5JPtsRBD1IkQCHtKQKxFKGapEpiLnJa0jQhcYEUbiC4w2bWMa3a/pYKauNf/vxw6WJFZivAY6axq/w9KunMIurMxKjdSI9WhdWbRYksVDK/Dlq9j7u+FatYvM0IwMHXXPKHdzP/OwRuqmTmIjXjaWs+vr5XGdgmd/0x5fOzrHW4ZlrlZdQCSm+y6wCBckvYlNurM4LSCPUxqj860E4Bg+aU9NyfOPk+t7gCaYnSWUIEiE+NjtDgbm2XoXJ0CAkq7DY1CcsUb+LDq4OByFSqDcnQG7XAhassdoH//u4G4av/nzseOOT66M7cidvlsbW81m2zbgonVTNWWbN3EJ6IxqfzLQaK5oyTYAYzA3pxKVyFhGIgaN6grpr2X9NWM3CpuaCrMt2fdWCKqMyUA3bDo8IHT+hC5BGA7FIrw4pRdhBkHMxSPAdn40HFVT6wBKEH6k5eD29wmg+IB0oeiTrvoBAcLPmMcAVCBdsIBekmqBqaJCEnEPSAXx4SSrFx8SUFF+Z/NLmThWv+JnRUpv4Nld85wMX1P8SXNpEZBEe5x8ZH2jg6eu31sBgiqMUtgDorfCWeoNJZU4uA+IlcGImzKqc609qbWXYGWpWX9lmYGgsc66MKCmAv1txW2zqo6INdWXSfQmUfYGJRFTKvFG3OQgqPtdzgaOn+DY/AGsbtwHcFAvh8gARt1umNebSW1QdJNegScPSof9ZQfBXokxNEZ0lFTUWW+fKO93MarwKbNKKKojWnpKNRQFpxM83/vBYXqN3kRrI+SbXXURC0svSwdnF0dLJw8ftw6mwStyodTUU3YLscMNYJgTCspSCYPTx4m9ZLpEo8IAncU58+SHBsiP/zXzR9MbywzSbYS8EUsX9AA=) format("woff2");unicode-range:U+2C129;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">议处史职疏</h1>
+  <p class="book-meta">明　张居正</p>
+  <p class="book-intro">张居正（1525—1582），字叔大，号太岳，湖广江陵人，万历初任内阁首辅。这道奏疏承接翰林编修张位恢复史职的建议，指出事后纂修实录仅依公文，往往无法补录重要但未见于章奏的言行，遂列出从随班记注、文件归档到补记旧事的八条办法。文末附万历三年（1575）批准施行的旨意。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>起居记注为何需要恢复</span></a></li><li><a href="#section-002"><span>现存材料的缺口</span></a></li><li><a href="#section-003"><span>分工记录并明确责任</span></a></li><li><a href="#section-004"><span>史官在哪里和值什么班</span></a></li><li><a href="#section-005"><span>定期收集各司文书</span></a></li><li><a href="#section-006"><span>记录的体例和取舍标准</span></a></li><li><a href="#section-007"><span>史局在哪办公</span></a></li><li><a href="#section-008"><span>按月成册，按年收存</span></a></li><li><a href="#section-009"><span>抄写和保管由谁负责</span></a></li><li><a href="#section-010"><span>补记登基之初的史事</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">起居记注为何需要恢复</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>准礼部手本，该本部题覆：翰林院编修张位奏，为恳乞圣明申饬史职，以光新政事。议照裁定史职，系阁臣题请，合照本官奏内事理，将一应事宜详行议拟上请。奉钦依到阁。</p><p>臣等谨钦遵，议得国初设起居注官，日侍左右，纪录言动，实古者左史记事，右史记言之制。迨后详定官制，乃设翰林院修撰、编修、检讨等官。盖以纪载事重，故设官加详，原非有所罢废。但自职名更定之后，遂失朝夕记注之规，以致累朝以来，史文阙略。昔世宗皇帝尝谕大学士张璁曰：“每有左史、右史之官，历代因之。我圣祖创翰林之制，亦有编修、修撰之名，但未见居此职者尽乃事。”云是纪录之职，本自备官，旷废之由，实在臣下。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">手本、题覆：</span>手本是官署间行用的公文；题覆是就已奏事项具题答复。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">起居注：</span>记载皇帝言行与朝廷政事的史料。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">世宗、张璁：</span>明世宗即嘉靖帝朱厚熜；张璁（后赐名孚敬）是其在位时的大学士。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">圣祖：</span>这里指明太祖朱元璋。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">尽乃事：</span>尽其职责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>接到礼部公文。礼部就翰林院编修张位恳请皇上整饬史官职责、使新政昭著于世的奏疏作了回复。礼部认为裁定史官职责该由内阁大臣奏请，应当根据张位疏中的道理，把相关事项逐一议定、拟出方案，请皇上裁决。奉旨照办，交到了内阁。</p><p>臣等恭奉旨意，议得国初曾设起居注官，每天在皇帝左右记录言语行动，沿用古来左史记事、右史记言的制度。后来仔细厘定官制，设置了翰林院的修撰、编修、检讨等官。这样详细设置官职，是因为记载史事重要，原来并没有罢除记注的打算。但官职名称改定以后，朝夕记注的做法失去了，导致历朝以来史料屡有缺略。世宗皇帝曾对大学士张璁说：“古来每有左史、右史的设置，历代都沿用。我朝圣祖创建翰林制度，也有编修、修撰等职位。可是没见担任这些官职的人尽到职责。”这就是说，负责记录的官本来配齐了，职责荒废的原因就在臣下。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">现存材料的缺口</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>即如迩者纂修世宗皇考实录，臣等祗事总裁，凡所编辑，不过总集诸司章奏，稍加删润，𬄩括成编。至于仗前柱下之语，章疏所不及者，即有见闻，无凭增入。与夫稗官野史之书，海内所流传者，欲事采录，又恐失真。是以两朝之大经大法，虽罔敢或遗，而二圣之嘉谟嘉猷，实多所未备。凡此皆由史臣之职废而不讲之所致也。矧我皇上聪明天启，渊哲性成，践祚以来，善政鸿猷，班班可述，类非章疏所能尽见。若不及时纪录，奚以章阐盛美，垂法无极？所据申明史职，光复祖制，以备一代令典，在于今日，委不可缺。臣等祗奉明命，仰稽成宪，参酌时宜，谨将一应合行事宜，逐条详列于后，伏乞圣明裁定施行。计开：</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">世宗皇考实录：</span>兼指所称世宗及万历帝的皇考穆宗两朝的实录，下文以“两朝”“二圣”承接。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">总裁：</span>统管纂修工作的人。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">𬄩括：</span>整饬归拢。𬄩，读yǐn。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">仗前柱下：</span>仪仗之前、殿柱之下，指直接在御前发生的言语和活动。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">矧、践祚、班班：</span>矧，况且；践祚，登基；班班，清楚可见。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>譬如不久前纂修世宗和先帝的实录，臣等恭任总裁，编辑工作不过是收齐各官署上报的公文，略加删节润饰，汇成一编。皇帝当殿说过什么，章奏未记，即使有人亲眼看见、亲耳听到，编史也没有凭据把它补上。至于天下流传的私家野史，想采用，又怕失实。所以两朝的根本制度，臣等虽不敢遗漏，两位皇帝的好办法、好谋划，却确有许多未能收入。这都是记录史事的职责荒废、无人认真办理造成的。况且皇上天资聪慧，性情深明，登基以来，善政良谋，历历可以叙述，大多无法仅从章奏尽数看出。若不及时记录，怎样显扬这些好处，给后人留下长久可循的办法？因此申明史官职责，恢复祖制，以完备本朝的典章，在当今确是不可少的。臣等恭奉明命，查考旧章，斟酌当前情形，把应当办理的各项逐条开列如下，伏请皇上裁定施行。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">分工记录并明确责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>一、议分管责成。照得史臣之职，以纪录起居为重，顾宫禁邃严，流传少实，堂廉远隔，听睹非真，则何以据事直书，传信垂后？看得日讲官密迩天颜，见闻真的，又每从阁臣之后，出入便殿，即有密勿谋议，非禁秘不可宣露者，阁臣皆得告语之。合令日讲官日轮一员，专记注起居，兼录圣谕、诏敕、册文等项及内阁题稿。其朝廷政事，见于诸司章奏者，另选年深文学素优史官六员，专管编纂。事分六曹，以吏、户、礼、兵、刑、工为次，每人专管一曹，俱常川在馆供事，不许别求差遣及托故告假等项，致妨公务。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">堂廉：</span>殿堂和堂边，借指朝廷内外的位置与等级隔阂。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">日讲官：</span>每日在皇帝面前讲解经史的官员。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">密勿谋议：</span>机要的谋划和商议。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">六曹：</span>这里指吏、户、礼、兵、刑、工六部对应的分类。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">常川：</span>经常，持续。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第一项，议定分工并落实责任。史臣的职责，以记录皇帝日常言行为重。可是宫禁森严，对外流传的消息少有真情实况。离殿堂又远，外人难以直接听见看见，怎么据实直写，使可信的记录留给后世？日讲官靠近皇帝，所见所闻真切确定，又经常随内阁大臣出入便殿。遇到机要讨论，除严格保密、不许外传的内容外，内阁大臣都可以告诉他们。应让日讲官每天轮值一人，专门记录起居，兼抄圣谕、诏敕、册文和内阁题稿。见于各官署章奏的朝政，另选任职已久、素长文史的史官六人专门编纂，按吏、户、礼、兵、刑、工六部分类，每人负责一部。他们须常驻馆中办事，不许另求差遣或者托故告假，妨碍公务。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">史官在哪里和值什么班</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>一、议史臣侍直。谨按《礼仪定式》，凡遇常朝，记事官居文武第一班之后，近上便于观听，即古螭头载笔之意。洪武二十四年，定召见臣下仪，以修撰、编修充侍班官，即古随仗入直纪事之意。今宜遵照祖制，除升殿例用史官侍班外，凡常朝御皇极门，即轮该日记注起居并史官共四员，列于东班各科给事中之上。午朝御会极门，列于御座西稍南，专一记注言动。凡郊祀、耕藉、幸学、大阅诸典礼，亦令侍班随从纪录。至于不时宣召及大臣秘殿独对者，恐有机密，不必用史官侍班，但令入对大臣自纪圣谕及奏对始末，封送史馆诠次。其经筵日讲，则讲官即记注起居，亦不必另用侍班。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">螭头载笔：</span>螭（chī）头是殿阶的装饰。旧制史官近殿阶执笔侍立，以便记录。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">洪武二十四年：</span>1391年。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">给事中：</span>六科官员，掌封驳、稽察等事。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">耕藉、幸学、大阅：</span>分别是皇帝象征性亲耕藉田、到学校参礼、检阅军队。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">诠次：</span>整理编次。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第二项，议定史臣侍从值班。查《礼仪定式》，举行常朝时，记事官站在文武第一班后面，靠近上方，便于观察和听闻。这就是古时史官在螭头旁带笔侍立的用意。洪武二十四年，制定召见臣下的礼仪，以修撰、编修充任侍班官，也就是循着旧例，让记事官随仪仗入内值班。如今宜遵从祖制。除皇帝升殿照例用史官侍班之外，常朝在皇极门举行时，当天轮值的起居记注人员和史官共四人，站在东班各科给事中之前。午朝在会极门举行，站在御座以西、略偏南，专门记录言语行动。郊祭、亲耕、临学、阅兵等大典，也让侍班史官随从记录。临时召见或大臣在内殿单独奏对，或有机密，无须史官侍班。只令入对大臣亲自记下圣谕及奏对的始末，密封送史馆编次。经筵日讲时，讲官直接记录起居，也不用另外派官侍班。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">定期收集各司文书</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>一、议纂辑章奏。照得时政所寄，全在各衙门章奏。今除内阁题稿并所藏圣谕、诏敕等项，该阁臣令两房官录送史馆外，其各衙门章奏，该科奉有旨意，发抄到部，即全抄一通送阁，转发史馆。至于钦天监天文祥异，太常寺祭祀日期，各令按月开报。其抄本不必如题奏、揭帖格式，但用常行白纸，密行楷书，不论本数多寡，并作一封送入。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">两房官：</span>内阁中书所属两房的办事官。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">祥异：</span>观察到的天象及异象。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">开报：</span>列明上报。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">揭帖：</span>往来或上报用的短式公文。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第三项，议定怎样收集编订奏章。眼下朝政所办的事，全载在各官署的章奏里。内阁的题稿及收藏的圣谕、诏敕等，由内阁大臣让两房官员抄送史馆。各官署的章奏，有关的六科接到旨意并发抄交部时，立即全文另抄一份送内阁，转发史馆。钦天监记录的天象与异象、太常寺的祭祀日期，都要按月列明上报。抄件无需沿用题奏和揭帖的排式，用普通白纸，密排楷书。无论件数多少，一并封装送交。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">记录的体例和取舍标准</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>一、议纪录体例。照得今次纪录，祇以备异日之考求，俟后人之删述。所贵详核，不尚文词。宜定著体式。凡有宣谕，直书天语；圣谕、诏敕等项，备录本文。若诸司奏报一应事体，除琐屑无用、文义难通者稍加删削润色外，其余事有关系，不妨尽载原本；语涉文移，不必改易他字。至于事由颠末，日月先后，务使明白，无致混淆。其间事迹可垂劝戒者，但据事直书，美恶自见，不得别以己意及轻信传闻，妄为褒贬。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">详核：</span>详细且经核实。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">天语：</span>皇帝当面说的话。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">文移：</span>官署往来和传达用的公文。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">颠末：</span>事情的缘由和整个经过。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第四项，议定记录的体例。现在记录这些，是为了方便日后考查，留待后人删订撰写。所看重的是详实可靠，不讲求辞藻。应当定出成式。凡皇帝当面发话，照实写下原话；圣谕、诏敕等，完整抄录原文。各司所奏报的事情，除琐碎无用或文字难通的部分可略加删削润饰外，其余凡有关系的，都不妨照录原本。涉及往来公文的文字，不必换字重写。事情的来龙去脉和日期先后，务须写清，不能混淆。若有值得留给后世作勉励、警戒的事，照实直书，好坏自然看得出来，不许凭个人意见或轻信传闻任意给人褒贬。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">史局在哪办公</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>一、议开设馆局。照得东西十馆，原系史臣编校之所，密迩朝堂，纪述为便。今合用东馆近上四所，令史臣分直其中，一起居，二吏户，三礼兵，四刑工。除典守、誊录人役随同供事外，一应闲杂人等，不许擅入。其合用纸札、笔墨、酒饭等项，俱照纂修例给。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">东西十馆：</span>旧有史臣编书校勘之所，设在朝堂附近。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">典守、誊录：</span>负责看管档案和抄写文书的人员。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">纂修例给：</span>按照原有纂修实录等工作的标准供给。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第五项，议定开设史馆。东西十馆原是史臣编修校勘场所，离朝堂近，便于记述。现在应当用东馆靠前的四处，由史臣分别在其中值班。第一处办理起居，第二处办理吏、户，第三处办理礼、兵，第四处办理刑、工。除看管、抄写人员随同办公以外，不许闲杂人等擅自进入。需要的纸札、笔墨和酒饭等，都照纂修的旧例供给。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">按月成册，按年收存</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>一、议收藏处所。照得国史古称为金匮石室之书，盖欲收藏谨严，流传永久。今宜稍仿此意，月置一小柜，岁置一大柜，俱安放东阁左右房内。每月史官编完草稿，装为七册，一册为起居，六册为六曹事迹。仍于册面各记年月、史官姓名，送内阁验讫，即投入小柜，用文渊阁印封锁。岁终，内阁同各史官开取各月草稿，收入大柜，用印封锁如前，永不开视。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">金匮石室：</span>用金属匮、石室收藏史书，代指谨慎保护要籍和档案。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">文渊阁印：</span>封存时使用的内阁印信。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第六项，议定收藏地点。古人说国史应收在金匮、石室中，为的是收藏严密、长久流传。现在宜略仿这个意思，每月设一小柜，每年设一大柜，都放在东阁两旁的房内。史官每月编完草稿，装成七册，一册写起居，另外六册写六部的事迹。各册封面注明年月和经手史官姓名，送内阁检查完毕，放进小柜，用文渊阁印封锁。年终，内阁会同史官开柜取出各月草稿，收入大柜，照前法盖印封锁，从此不再打开检看。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">抄写和保管由谁负责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>一、议誊录掌管。照得史馆纪录，所用誊录、典守官吏，见今纂修实录，即可通融选用。合将各馆誊录官选取勤谨善书者二员，专誊秘密文字；行吏部选拨善书贴写、办事吏十二名，专写各衙门章牍；拨当该吏四名，专管文册及朝夕启闭馆门，常川供事。满日，各照常送部拨补，不给恩典。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">通融选用：</span>从已有的纂修实录的人员中调选。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">贴写：</span>负责抄写的办事人员。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">满日、拨补：</span>任期届满，按例送有关部办理人员调补。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第七项，议定抄写和保管的人选。史馆记录所需的誊抄、守藏官吏，可以从正在纂修实录的人员中酌情挑选。应从各馆誊录官中选勤谨又善写的两人，专抄机密文书。发文吏部抽调擅长书写的抄手、办事吏十二名，专抄各司公文。另拨应役吏员四名，常驻史馆，专管文册和早晚开关馆门。任期届满，各按惯例送部调补，不另加恩赏。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">补记登基之初的史事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>一、议补修记注。伏睹圣明践祚之始，即召见辅臣于平台；二年之春，召见计吏廉能卓异者，面赐奖谕；迩者以吏、兵二部奏除文武职官，又亲临铨选。皆古帝王之盛节。三年之间，鸿猷善政，不可缕数。兹者旷典修复，亦合将二年以前事迹追书谨录，用传万世。拟令各官除每日照前供事外，兼将二年以前起居、初政，亦照月分曹，以次纂录。其诏敕等项，内阁查付；各衙门章奏，行六科照月类抄一册，送内阁转发。</p><p>万历三年二月二十日，奉圣旨：“史臣纪录时政，我祖宗成宪具存。但近年任此职者，因循旷废，遂成阙典。今宜及时修举。卿等既议处停当，都依拟行。礼部知道。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">37　</span><span class="note-term">平台：</span>宫中召见臣僚处。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">计吏：</span>入朝报告政务或接受考察的官员。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">奏除、铨选：</span>上奏授官、考察择定人选。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">旷典：</span>长期荒废的典章，此处指朝夕记注。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第八项，议定补写旧日的记注。臣等伏见陛下刚登基便在平台召见辅臣。万历二年春，召见廉洁能干、表现突出而入朝报告的地方官，当面嘉奖。不久前，吏部和兵部奏报授任文武职官，陛下又亲自到场参加考察选拔。这些都是古代帝王所看重的大事。三年间好谋划、好政事很多，难以一一列举。现在恢复久已废弛的制度，应把万历二年及以前的事迹追记下来，认真抄录，传给后世。拟令史官每天按前述办法照常办事，同时把二年及以前的起居和初政按月分部，依次编录。诏敕等由内阁查出交付，各司章奏由六科逐月分门抄成一册，送内阁转发。</p><p>万历三年二月二十日，奉到圣旨：“史臣记载朝政，我朝祖宗制定的典章都还在。只是近年任此职的人因循荒废，才缺了这一典章。如今应当及时恢复。你们既已议得妥当，尽依拟议办理。礼部知悉。”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为明刊《新刻张太岳先生诗文集》奏疏《议处史职疏》，含奏疏正文八条及附录批答。对校维基文库据《明张文忠公全集》所录本及《明神宗实录》所载当日议论。底本数字转录有少量阙字和错断，按对校本补“螭头载笔”“专誊秘密文字”“专写各衙门章牍”，另依上下文断开“之上。午朝御会极门”，并以“验讫”“永不开视”校“验说”“永不开”。篇首的“𬄩括”保留底本字形。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/HY0716/chapter/1mb8gh5raxusy">《新刻张太岳先生诗文集·议处史职疏》，识典古籍</a>：明刊文集录文，核对题名、八条条款与文末奉旨。</li><li><a href="https://zh.wikisource.org/zh-hans/議處史職疏">《明张文忠公全集·议处史职疏》，维基文库</a>：另一通行文本，补明刊数字转录阙字。</li><li><a href="https://www.shidianguji.com/mid-page/7395681289388654601">《明神宗实录》，识典古籍</a>：查同一事项在实录中的记载及其与张位进言的关系。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

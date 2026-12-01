@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="仲长统"/>
+<title>昌言·损益 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">昌言·损益</h1>
+  <p class="book-meta">东汉　仲长统</p>
+  <p class="book-intro">仲长统主张凭实效判断制度的去留。他赞成削减诸侯世袭权力，主张恢复井田与刑罚等级，又讨论重划县界、选用人才、保障官俸和准备国家储粮。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>法制的去留要看实际功效</span></a></li><li><a href="#section-002"><span>削减世袭权力，善者进、否者退</span></a></li><li><a href="#section-003"><span>土地兼并，井田当复</span></a></li><li><a href="#section-004"><span>区别罪刑，减少死刑</span></a></li><li><a href="#section-005"><span>划分辖境，兼顾人口和田地</span></a></li><li><a href="#section-006"><span>十六项政务，平时有常、遇事有备</span></a></li><li><a href="#section-007"><span>分层取才，天下自有余储</span></a></li><li><a href="#section-008"><span>用法在于用人，俸禄须可供养</span></a></li><li><a href="#section-009"><span>粮储与常税，使灾乱有财力可支</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">法制的去留要看实际功效</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>作有利于时，制有便于物者，可为也。事有乖于数，法有玩于时者，可改也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">便于物：</span>便利百姓或适合实际事务。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">乖于数：</span>违背客观情势或事理。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">玩于时：</span>行政法令受到时人轻慢。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>创制规章有利于当时，制定制度方便民众，就可以推行。办事违反情理，法令已被时人轻忽，就可以改革。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">削减世袭权力，善者进、否者退</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故行于古有其迹，用于今无其功者，不可不变。变而不如前，易有多所败者，亦不可不复也。汉之初兴，分王子弟，委之以士民之命，假之以杀生之权。于是骄逸自恣，志意无厌。鱼肉百姓，以盈其欲；报蒸骨血，以快其情。上有篡叛不轨之奸，下有暴乱残贼之害。虽藉亲属之恩，盖源流形势使之然也。降爵削土，稍稍割夺，卒至于坐食奉禄而已。然其洿秽之行，淫昏之罪，犹尚多焉。故浅其根本，轻其恩义，犹尚假一日之尊，收士民之用。况专之于国，擅之于嗣，岂可鞭笞叱咤，而使唯我所为者乎？时政雕敝，风俗移易，纯朴已去，智惠已来。出于礼制之防，放于嗜欲之域久矣，固不可授之以柄，假之以资者也。是故收其奕世之权，校其从横之势，善者早登，否者早去，故下土无壅滞之士，国朝无专贵之人。此变之善，可遂行者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">有其迹：</span>曾有实际成效。据《全后汉文》，“有其多”通行本异文。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">分王子弟：</span>分封宗族子弟为诸侯王。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">鱼肉百姓：</span>任意宰割百姓。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">报蒸骨血：</span>同家族中的尊亲发生不合礼法的男女关系。与下文“淫昏”呼应。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">坐食奉禄：</span>保留俸禄而没有实际治权。奉，同“俸”。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">收士民之用：</span>使士民为己效力。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">奕世：</span>世代相续。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">校其从横之势：</span>审察、裁制诸侯互相勾连形成的权势。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">壅滞：</span>受到阻塞，无法任用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以一项制度在古代曾有实效，到今天却不起作用，就不能不改。改后比从前更差，造成的弊病很多，也不能不恢复从前的办法。汉初分封子弟为王，把士民的性命交给他们，授予他们杀生之权。诸侯因此骄纵恣意，欲望无止境，任意宰割百姓以满足自己，又与亲族乱伦以纵欲。在上有图谋篡乱之徒，在下有百姓受暴虐侵害。虽然有宗亲情义可凭，权力安排的来路和形势却把事情推到这一步。于是朝廷降低爵位、削减封土，一点点收回权力，最后只许诸侯坐领俸禄。即便如此，他们污秽的行径和淫乱的罪事仍然很多。权力根基已经削弱，宗族的恩义已经减轻，他们仍能借短暂的尊位使士民为己效力。倘若让他们独掌一国、世世相继，朝廷哪里能几句斥责、几下鞭打，就让他们照自己的意旨行事？政事已经衰败，风俗已经改变，纯朴过去、智巧兴起，人们逾越礼制的约束、放纵欲望由来已久，不能再给他们权柄和凭借。因此应收回世袭的权力，裁制他们的势力，贤能者及早任用，不称职者及早罢免。这样地方没有被埋没的人才，朝廷也没有独占富贵的人。这项改革推行得好，可以继续。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">土地兼并，井田当复</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>井田之变，豪人货殖，馆舍布于州郡，田亩连于方国。身无半通青纶之命，而窃三辰龙章之服；不为编户一伍之长，而有千室名邑之役。荣乐过于封君，势力侔于守令。财赂自营，犯法不坐。刺客死士，为之投命。至使弱力少智之子，被穿帷败，寄死不敛，冤枉穷困，不敢自理。虽亦由网禁疏阔，盖分田无限使之然也。今欲张太平之纪纲，立至化之基趾，齐民财之丰寡，正风俗之奢俭，非井田实莫由也。此变有所败，而宜复者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">井田：</span>古代按井形区划、分配土地的制度。仲长统用来约束兼并。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">货殖：</span>经营财货以增殖财富。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">方国：</span>一方地域。此指豪强田产横跨各地。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">半通青纶之命：</span>指低级乡官的委任和印绶。半通是小印，青纶是青色丝绶。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">三辰龙章之服：</span>绘有日、月、星及山、龙等纹章的尊贵礼服。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">不坐：</span>不被定罪。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">被穿帷败：</span>被褥穿破，帷幕破败，形容穷困。被，名词。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">寄死不敛：</span>死在寄居之处，无从收殓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>井田废除之后，豪强经营财货，居所散布州郡，田地跨连各处。他们没有领过低级乡官的印绶，却擅穿绘有日月星辰、山龙纹章的礼服；没有当过编户中一伍的首领，却能役使有千户之多的大邑。享乐超过分封的君主，势力堪比郡守县令。他们用财货为自己谋划，犯了法也不受罚；刺客和敢死之士为他们卖命。势弱少智的人却被褥穿破、帷幕残败，有的死在寄居地也无人收殓，受冤屈、陷困顿，还不敢为自己申诉。这虽也因为禁止违法的法网疏漏，根由还在于取得田地没有限制。如今想建立太平的纲纪、奠定最好的教化基础，均衡百姓财产的多寡，端正风俗的奢俭，实在要从井田制度入手。这项旧制废除后出现弊病，应该恢复。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">区别罪刑，减少死刑</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>肉刑之废，轻重无品，下死则得髡钳，下髡钳则得鞭笞。死者不可复生，而髡者无伤于人。髡笞不足以惩中罪，安得不至于死哉！夫鸡狗之攘窃，男女之淫奔，酒醴之赂遗，谬误之伤害，皆非值于死者也。杀之则甚重，髡之则甚轻。不制中刑以称其罪，则法令安得不参差，杀生安得不过谬乎？今患刑轻之不足以惩恶，则假臧货以成罪，托疾病以讳杀。科条无所准，名实不相应，恐非帝王之通法，圣人之良制也。或曰：过刑恶人，可也；过刑善人，岂可复哉？曰：若前政以来，未曾枉害善人者，则有罪不死也，是为忍于杀人也，而不忍于刑人也。今令五刑有品，轻重有数，科条有序，名实有正，非杀人逆乱鸟兽之行甚重者，皆勿杀。嗣周氏之秘典，续吕侯之祥刑，此又宜复之善者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">轻重无品：</span>刑罚的轻重没有合宜的等级。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">髡钳：</span>剃去头发，并以铁圈束颈，是一种刑罚。髡，音 kūn。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">淫奔：</span>男女不依礼法私下结合。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">赂遗：</span>赠送财物以行贿。遗，音 wèi。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">臧货：</span>赃物、赃款。臧，通“赃”。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">五刑：</span>指依轻重划分的传统刑罚等级。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">吕侯之祥刑：</span>周穆王命吕侯整理刑法，《尚书·吕刑》有“祥刑”之说。祥刑指审慎、公正地用刑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>肉刑废除以后，刑罚的轻重没有合宜的层级。死刑减轻一等是髡钳，髡钳减轻一等是鞭笞。死了不能复生，而髡刑不严重伤害人身。髡笞不足以惩罚中等罪行，处理这类案件便容易上升到死刑。偷鸡偷狗、男女私奔、拿酒食行贿、因过错伤人，都不该判死。杀了过重，只处髡刑又过轻。如果不制定与罪行相称的中等刑罚，法令怎么会不参差，决定生死怎么会没有谬误？眼下担心轻刑不能惩恶，就有人借赃物罗织罪名，托称病死来掩饰杀人。法条无准，名实不符，恐怕不能成为常行的帝王之法和圣人良制。有人说，刑罚用在恶人身上重了一点还可，误罚了善人又怎么补救？我说，自从过去施行这些政令以来，如果确实没有冤害过善人，那么罪人也可以不杀。如今竟忍心杀人，却不忍心用死刑以下的有伤刑罚。现在应制定分等的五刑，轻重有度，条文有序，罪名与实情相符。除了杀人、作乱或兽行极其严重的，都不用死刑。这样续接周朝的典制、沿用吕侯的祥刑，又是该恢复的一项好制度。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">划分辖境，兼顾人口和田地</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《易》曰：“阳一君二臣，君子之道也；阴二君一臣，小人之道也。”然则寡者，为人上者也；众者，为人下者也。一伍之长，才足以长一伍者也；一国之君，才足以君一国者也；天下之王，才足以王天下者也。愚役于智，犹枝之附干，此理天下之常法也。制国以分人，立政以分事，人远则难绥，事总则难了。今远州之县界，或相去数百千里，虽多山陵洿泽，犹有可居人种谷者焉。而诸夏有十亩共桑之迫，远州有旷野不发之田，代俗安土，有死无去。君长不使，谁能自往缘边之地？亦可因罪徙人，便于守御。当更制其境界，使远者不过二百里。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">阳一君二臣：</span>《周易·系辞下》语。阳卦一阳二阴，阴卦一阴二阳，借阳作君、阴作臣。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">一伍：</span>五户编为一伍。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">绥：</span>安抚、治理。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">洿泽：</span>低洼积水的地带。洿，音 wū。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">十亩共桑：</span>种桑的地也要多人共占十亩，写中原土地紧张。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">代俗安土：</span>世世相沿，民众安居故土。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">缘边：</span>沿边境一带。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">因罪徙人：</span>以迁徙安置罪人，充实边境防守。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《周易》说，阳卦是一君二臣，合于君子之道；阴卦是二君一臣，出于小人之道。那么掌权的是少数，在下的是多数。伍长有管理一伍的能力，国君有治理一国的才能，天下之王有治理天下的才干。才智稍弱的人受才智强者指挥，犹如枝条依附主干，是治理天下的常法。划分辖区是为了分治民众，设置官职是为了分理事务。管辖太远便难以安抚，事情悉归一处就难以办完。有些远州的县境相距几百上千里，虽多山岭和低洼的水泽，仍有适于居住种粮的地方。反观中原，有人挤在十亩地共种桑树；远州却有未开垦的大片土地。人们世代安于故土，宁死不迁；长官如果不组织迁移，谁会主动前往边境？也可以将有罪者迁往那里，便于防守。应当重划县的辖境，让最远的地方不超过二百里。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">十六项政务，平时有常、遇事有备</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>明版籍以相数阅，审什伍以相连持，限夫田以断并兼，定五刑以救死亡，益君长以兴政理，急农桑以丰委积，去末作以一本业，敦教学以移情性，表德行以厉风俗，核才艺以叙官宜，简精悍以习师田，修武器以存守战，严禁令以防僭差，信赏罚以验惩劝，纠游戏以杜奸邪，察苛刻以绝烦暴。审此十六者以为政务，操之有常，课之有限，安宁勿懈墯，有事不迫遽，圣人复起，不能易也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">版籍：</span>户籍。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">数阅：</span>点数、查验。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">什伍：</span>五户为伍、两伍为什的编组。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">夫田：</span>一夫能耕种或按制可受领的田地。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">委积：</span>粮食物资的储备。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">叙官宜：</span>按才能安排合适的官职。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">师田：</span>军事操练与田猎活动。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">僭差：</span>逾越身份应守的等级和制度。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">课之有限：</span>考核有明确期限或标准。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>户籍要明晰以备点查；什伍编组要核实，使民户互相维系；限制所占田地以遏止兼并；定立五刑以减少杀戮；增加基层君长以兴办政事；加紧农桑以充实储备；减少末业以专力于农业；重视教化以改变性情；表彰德行以勉励良好风俗；核实才艺以安排合适的官职；挑选精壮勇健的人练兵田猎；修缮武器以备攻守；严明禁令以防等级僭越；赏罚确实以收惩戒、奖劝之效；纠治嬉戏游荡以杜绝奸邪；察治苛刻以去除烦扰暴虐。把这十六项审定为政务，办理有常规，考核有期限，平安时不懈怠，有事时不仓促。即使圣人再生，也不会加以更改。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">分层取才，天下自有余储</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>向者，天下户过千万，除其老弱，但户一丁壮，则千万人也。遗漏既多，又蛮夷戎狄居汉地者尚不在焉。丁壮十人之中，必有堪为其什伍之长，推什长已上，则百万人也。又十取之，则佐史之才已上十万人也。又十取之，则可使在政理之位者万人也。以筋力用者谓之人，人求丁壮；以才智用者谓之士，士贵耆老。</p><p>充此制以用天下之人，犹将有储，何嫌乎不足也？故物有不求，未有无物之岁也；士有不用，未有少士之世也。夫如此，然后可以用天性，究人理，兴顿废，属断绝，网罗遗漏，拱柙天人矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">45　</span><span class="note-term">向者：</span>过去，先前。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">丁壮：</span>成年的壮年男子。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">佐史：</span>辅佐长官、办理文书的小吏。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">耆老：</span>年高有阅历的人。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">兴顿废：</span>重新兴办衰败废弃的事。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">属断绝：</span>接续已经断绝的事。属，音 zhǔ。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">拱柙天人：</span>总摄自然条件和人事诸端。柙，音 xiá。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前天下超过一千万户，除去年老年幼的，每户只算一名壮丁，也有一千万人。这里还遗漏了许多人，连居住在汉地的边地族群也没算进去。每十名壮丁中，总有一人可以做什伍的领头人，由此推算，能做什长及更高事务的便有一百万人。再每十人取一人，能做佐史以上的有十万人。再十取其一，可以居于治政职位的有一万人。靠体力任用的称为“人”，这要选壮丁；靠才智任用的称为“士”，这看重年长有阅历的人。</p><p>推开这套制度来任用天下的人，尚有可储备的人才，何必担心不足？物资可以因无人寻求而被忽略，从来没有全无物资的年份；人才可以因不被任用而被埋没，从来没有缺少人才的时代。这样，才能充分利用天生的资质，穷究人事的道理，兴办废弃的事务，接续断绝的事业，收集遗漏的资源和人才，统摄自然与人事。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">用法在于用人，俸禄须可供养</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：善为政者，欲除烦去苛，并官省职，为之以无为，事之以无事，何子言之云云也？曰：若是，三代不足摹，圣人未可师也。君子用法制而至于化，小人用法制而至于乱。均是一法制也，或以之化，或以之乱，行之不同也。苟使豺狼牧羊豚，盗跖主征税，国家昏乱，吏人放肆，则恶复论损益之闲哉！</p><p>夫人待君子然后化理，国待蓄积乃无忧患。君子非自农桑以求衣食者也，蓄积非横赋敛以取优饶者也。奉禄诚厚，则割剥贸易之罪乃可绝也；蓄积诚多，则兵寇水旱之灾不足苦也。故由其道而得之，民不以为奢；由其道而取之，民不以为劳。天灾流行，开仓库以禀贷，不亦仁乎？衣食有馀，损靡丽以散施，不亦义乎？彼君子居位为士民之长，固宜重肉累帛，朱轮四马。今反谓薄屋者为高，藿食者为清，既失天地之性，又开虚伪之名，使小智居大位，庶绩不咸熙，未必不由此也。得拘絜而失才能，非立功之实也。以廉举而以贪去，非士君子之志也。夫选用必取善士。善士富者少而贫者多，禄不足以供养，安能不少营私门乎？从而罪之，是设机置阱以待天下之君子也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">52　</span><span class="note-term">为之以无为：</span>化用《老子》“为无为，事无事”。主张减少人为的繁苛干预。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">盗跖：</span>传说中的大盗。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">割剥贸易：</span>盘剥百姓并以职权进行私下交易。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">禀贷：</span>发放或借贷仓粮。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">重肉累帛：</span>肉食丰厚，衣帛充足。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">朱轮四马：</span>乘朱漆轮、四匹马拉的车，显示官位待遇。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">藿食：</span>吃豆叶一类的粗食。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">庶绩不咸熙：</span>各项政绩未能普遍兴盛。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">营私门：</span>经营自己的家产。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">设机置阱：</span>设置机关陷阱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，善于治理的人要删除繁文和苛政，合并官署、减少职任，以少干预的方式办事，您何必提出这么多制度呢？我说，当真如此，夏商周便没有值得仿效的事，圣人也没有值得学习的地方了。君子使用法制能达到教化，小人使用法制则导致祸乱。同一套法制，能致治也能致乱，差别在执行它的人。要是让豺狼管羊和猪，让盗跖主持征税，国家昏乱，吏人放纵，又谈得上什么制度的增减呢？</p><p>百姓有了贤能者治理才能得到教化，国家有了储备才能免于忧患。任官的人不能亲自耕田养蚕去求衣食，国家的储备也不能靠横征暴敛来求丰足。俸禄确实丰厚，盘剥和私下交易的罪行才可能断绝；储备确实充足，军事、盗寇、水旱之灾才不至于使人困苦。官员从正当途径得到待遇，百姓不以为奢侈；国家从正当途径征收，百姓不以为负担。发生天灾，开仓发放或借给百姓粮食，是仁；衣食有余，节省华丽用度、分施给人，是义。君子居官做士民的长官，本可以享有肉食、绢帛，乘朱轮四马之车。如今反把住简陋屋子当作高尚，把吃粗食当作清廉，这既违背人的正常需要，又助长虚假的名声，使小有智识的人坐上高位，种种政事办不起来，未必不是这个缘故。得到了谨慎清洁的人却失去有才能的人，不能成就实绩；凭清名选人却因他贪财将他罢免，也不合君子最初的志愿。选用人应找善士，善士中富的少、贫的多。俸禄不够供养家人，怎么可能不稍作私下经营？随后又因此判他们有罪，等于为天下的君子布下陷阱。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">粮储与常税，使灾乱有财力可支</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盗贼凶荒，九州代作，饥馑暴至，军旅卒发，横税弱人，割夺吏禄，所恃者寡，所取者猥，万里悬乏，首尾不救，徭役并起，农桑失业，兆民呼嗟于昊天，贫穷转死于沟壑矣。今通肥饶之率，计稼穑之入，令亩收三斛，斛取一斗，未为甚多。一岁之闲，则有数年之储，虽兴非法之役，恣奢侈之欲，广爱幸之赐，犹未能尽也。不循古法，规为轻税，及至一方有警，一面被灾，未逮三年，校计骞短，坐视战士之蔬食，立望饿殍之满道，如之何为君行此政也？二十税一，名之曰貊，况三十税一乎？</p><p>夫薄吏禄以丰军用，缘于秦征诸侯，续以四夷，汉承其业，遂不改更，危国乱家，此之由也。今田无常主，民无常居，吏食日禀，禄班未定。可为法制，画一定科，租税十一，更赋如旧。今者土广民稀，中地未垦；虽然，犹当限以大家，勿令过制。</p><p>其地有草者，尽曰官田，力堪农事，乃听受之。若听其自取，后必为奸也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">62　</span><span class="note-term">代作：</span>各处交替发生。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">卒发：</span>猝然兴起。卒，同“猝”。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">斛：</span>古容量单位，汉代一斛为十斗。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">校计骞短：</span>核算用度，发现储备亏缺。骞，在这里是亏损。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">貊：</span>孟子把二十税一视为貊地的税制，认为中原诸夏无法以此维持其政事。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">租税十一：</span>按十取一的标准收租税。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">更赋：</span>与轮番服役有关的征发或代役钱。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">限以大家：</span>给一家能够占有的田地设定上限，防止大户多占。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">其地有草者：</span>长了草、有待开垦的土地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>盗贼与灾荒在九州各处相继发生，饥馑骤至，军事突然发动。国家又向穷弱的百姓横征、削减官吏俸禄，原可以依赖的资源很少，临时索取的却很多，于是各地遥隔缺乏，彼此无法救济，徭役一起征发，耕田植桑的人失业，百姓向上天呼号，有人因穷困横死沟壑。综合丰产土地的比率，估算庄稼的收入，假定一亩收三斛，每斛取一斗，并不算过多。一年之中便可以备下几年的储积，即使发动法外的徭役、满足奢侈的欲望、遍赐受宠的人，还用不完。倘若不遵从旧法，只打算轻征，一旦一方有警、另一方遇灾，未到三年，算算就发现亏缺，眼看战士只能吃菜、路上饿死者遍地。君主怎么能实行这种政令？二十取一，孟子已称之为貊地的办法，何况三十取一呢？</p><p>降低官吏俸禄、拿去补充军费，开始于秦攻打诸侯，随后延续到对四边用兵。汉承接这一做法而不改变，国家和家户陷入危乱，缘故就在这里。现今田地没有固定主人，百姓居无定所，官吏按日领取粮食，俸禄等级没有确定。可以定为法律，明定一定之科，租税十取一，更赋仍照旧。现时地广人少，不少地方的中等土地还没有开垦。即使如此，仍要按用地最多的一家定出上限，不准超过规定。</p><p>那些长着荒草的土地，一律划作官田。有能力耕种的人，才准许向官府承领。如果任凭自行占有，以后一定会发生作弊。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>《昌言》原书三十四篇，今不完整。本篇收足《后汉书·仲长统传》所存《损益》节录，略去李贤注等。从严可均《全后汉文》辑本据《通典》在“远州之县”增“界”字，补“而诸夏”至“便于守御”四十九字。“有其多”“叱宛”“信实罚”“捽发”“置稨”“觿者”从严本作“有其迹”“叱咤”“信赏罚”“卒发”“置阱”“众者”；“埶”写作“势”。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B749">《后汉书》卷四十九《仲长统传》</a>：主要底本，明确列题《损益篇》，收录自章首主张至官田句。</li><li><a href="https://zh.wikisource.org/wiki/%E5%85%A8%E5%BE%8C%E6%BC%A2%E6%96%87/%E5%8D%B7%E5%85%AB%E5%8D%81%E5%85%AB">《全后汉文》卷八十八《损益篇》</a>：严可均校辑本，复核异文与《通典》补入位置。</li><li><a href="https://zh.wikisource.org/wiki/%E9%80%9A%E5%85%B8/%E5%8D%B7001">《通典》卷一《食货一·田制上》</a>：保存仲长统有关远州、土地未开和迁徙戍边的直接引文。</li><li><a href="https://zh.wikisource.org/wiki/%E5%AD%9F%E5%AD%90/%E5%91%8A%E5%AD%90%E4%B8%8B">《孟子·告子下》</a>：核查“二十而取一，是貊道也”的出处。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

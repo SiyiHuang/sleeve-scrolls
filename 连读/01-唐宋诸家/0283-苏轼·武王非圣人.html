@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>武王非圣人 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">武王非圣人</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《东坡志林》卷五 · 论古</span></p>
+  <p class="book-intro">苏轼以《论语》对周文王、周武王的不同评价质疑武王伐纣，再以武庚受封而叛检验武王处置殷遗民的办法。本文直面以武力结束暴政与守住君臣名分之间的冲突。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>克殷后的封国与叛乱</span></a></li><li><a href="#section-002"><span>孔孟异议与周文王之道</span></a></li><li><a href="#section-003"><span>荀彧的进退</span></a></li><li><a href="#section-004"><span>武庚受封为何必叛</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">克殷后的封国与叛乱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>武王克殷，以殷遗民封纣子武庚禄父，使其弟管叔鲜、蔡叔度相禄父治殷。武王崩，禄父与管、蔡作乱，成王命周公诛之，而立微子于宋。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">武庚禄父：</span>商纣之子，武庚与禄父是同一人的称谓。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">管叔鲜、蔡叔度：</span>周武王之弟，鲜、度分别为名。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">微子：</span>纣的庶兄，周封于宋，使奉殷祀。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周武王攻克殷，用殷的遗民封给纣的儿子武庚禄父，派弟弟管叔鲜、蔡叔度辅佐禄父治理殷地。武王去世，禄父与管、蔡作乱，成王命周公诛灭他们，并封微子在宋国。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">孔孟异议与周文王之道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>苏子曰：武王非圣人也。昔孔子盖罪汤、武，顾自以为殷之子孙而周人也，故不敢，然数致意焉，曰：大哉，巍巍乎，尧、舜也！“禹，吾无间然”。其不足于汤、武也亦明矣，曰：“武尽美矣，未尽善也。”又曰：“三分天下有其二，以服事殷，周之德，其可谓至德也已矣。”伯夷、叔齐之于武王也，盖谓之弑君，至耻之不食其粟，而孔子予之，其罪武王也甚矣。此孔氏之家法也，世之君子苟自孔氏，必守此法。国之存亡，民之死生，将于是乎在，其孰敢不严？而孟轲始乱之，曰：“吾闻武王诛独夫纣，未闻弑君也。”自是学者以汤、武为圣人之正若当然者，皆孔氏之罪人也。使当时有良史如董狐者，南巢之事必以叛书，牧野之事必以弑书。而汤、武仁人也，必将为法受恶。周公作《无逸》曰：“殷王中宗，及高宗，及祖甲，及我周文王，兹四人迪哲。”上不及汤，下不及武王，亦以是哉？文王之时，诸侯不求而自至，是以受命称王，行天子之事，周之王不王，不计纣之存亡也。使文王在，必不伐纣，纣不见伐而以考终，或死于乱，殷人立君以事周，命为二王后以祀殷，君臣之道，岂不两全也哉！武王观兵于孟津而归，纣若改过，否则殷人改立君，武王之待殷亦若是而已矣。天下无王，有圣人者出而天下归之，圣人所以不得辞也。而以兵取之，而放之，而杀之，可乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">武尽美矣，未尽善也：</span>《论语·八佾》评论周代《武》乐，也涉及武王以武力取得政权。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">董狐：</span>春秋晋国史官，曾依史法书“赵盾弑其君”。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">南巢、牧野：</span>前者是商汤放逐夏桀之地，后者是武王与纣决战之地。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">二王后：</span>前两代王朝的后裔，得以在封国延续祭祀。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>苏子说：武王不是圣人。孔子从前大概非议商汤和武王，只因自认是殷的后代，又身为周朝人，才不敢明说，不过多次透露这个意思。他赞叹尧舜伟大崇高，又说对夏禹无可指摘，可见他对汤、武有所保留。他说《武》乐的形式已极美，内容还没有达到尽善。又说，文王已有天下三分之二的支持，却仍服事殷，周人的德可说到了极致。伯夷、叔齐认为武王弑君，耻于吃周的粮食，孔子称许他们，说明他对武王的指责相当深。这是孔氏一门的准则。世上的君子如果遵从孔子的学说，就一定守这个准则。国家的存亡、百姓的死生，都可能系于此，谁敢不严肃对待？孟轲却率先破坏了它，说只听说武王诛杀众叛亲离的纣，没有听说他弑君。此后，学者把汤、武之举当然视为圣人的正道，都是有负于孔氏的人。如果当时有董狐那样的良史，商汤把桀放逐到南巢会被记作叛，武王在牧野讨伐纣会被记作弑。汤、武是仁人，想必也会为保存法度承受这样的坏名声。周公作《无逸》，称殷的中宗、高宗、祖甲和周文王都是循智慧行事的君主，向上不提汤，向下不提武王，也是这个缘故吧？文王时，无须求诸侯归附，他们就自己来了，因此文王受命称王，行使天子职权。周能不能成为王者，并不取决于纣是否还在世。如果文王还在，必定不会讨伐纣。纣既不被攻伐而终其天年，或者死于内乱，殷人再立一位君主臣事周，周封他为前两代王朝的后裔之一以奉殷的祭祀，君臣双方的道义不就都能保全了吗？武王在孟津阅兵后退回，纣若能改过便罢，不能改，由殷人另立君主。武王对殷也做到这样就够了。天下没有真正的王，有圣人出来，天下归附他，这样圣人便不能推辞。可是用武力取得天下，放逐或者杀掉自己的君主，可以吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">荀彧的进退</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉末大乱，豪杰并起。荀文若，圣人之徒也，以为非曹操莫与定海内，故起而佐之。所以与操谋者，皆王者之事也，文若岂教操反者哉？以仁义救天下，天下既平，神器自至，将不得已而受之，不至不取也，此文王之道，文若之心也。及操谋九锡，则文若死之，故吾尝以文若为圣人之徒者，以其才似张子房而道似伯夷也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">荀文若：</span>荀彧，字文若，曹操重要谋臣。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">神器：</span>比喻帝王之位或国家统治权。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">九锡：</span>以九类礼物表彰大功臣，曹操求九锡在当时已有走向权力更迭的意味。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉末大乱，豪杰并起。荀文若是圣人一类的人。他认为只有曹操能同他一起安定天下，所以起而辅佐曹操。他为曹操筹划的，都是行王道之人才会做的事，岂会教曹操造反？应当凭仁义拯救天下，天下安定以后，帝位自然而来，到了不得已才接受，没有来就不夺取。这是文王的道路，也是文若的心意。等曹操谋求九锡，文若便因此而死。我曾把他看作圣人一类，是因为他的才能像张良，而道义像伯夷。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">武庚受封为何必叛</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>杀其父，封其子，其子非人也则可，使其子而果人也，则必死之。楚人将杀令尹子南，子南之子弃疾为王驭士，王泣而告之。既杀子南，其徒曰：“行乎？”曰：“吾与杀吾父，行将焉入？”“然则臣王乎？”曰：“弃父事雠，吾弗忍也！”遂缢而死。武王亲以黄钺诛纣，使武庚受封而不叛，岂复人也哉？故武庚之必叛，不待智者而后知也。武王之封，盖亦有不得已焉耳。殷有天下六百年，贤圣之君六七作，纣虽无道，其故家遗民未尽灭也。三分天下有其二，殷不伐周，而周伐之，诛其君，夷其社稷，诸侯必有不悦者，故封武庚以慰之，此岂武之意哉？故曰：武王非圣人也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">令尹子南：</span>楚国令尹公子追舒，子南是其字。弃疾为其子，与后来即位的楚平王弃疾是两人。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">黄钺：</span>以黄金装饰的斧钺，用作军权象征。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">故家遗民：</span>旧朝有世系的家族和遗留下的民众。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>杀了人家的父亲，又给儿子封国。除非儿子没有人情，否则他就必定为此拼命。楚人将杀令尹子南，子南的儿子弃疾是为国君驾车的人。国君流着泪把这件事告诉他。杀了子南以后，他的随从问：“逃走吗？”他说：“我参与杀害父亲，逃走又有哪里可以容身？”随从又问：“那就继续臣事国君吗？”他说：“抛开父亲，侍奉仇人，我不忍心。”他就上吊死了。武王亲用黄钺诛纣，要叫武庚接受分封而不反抗，那他还算有人情吗？所以武庚一定反叛，无须智者指出才明白。武王封他，大概也有不得已之处。殷治天下六百年，出现过六七位贤圣君主。纣虽无道，旧家族和殷的遗民还没有完全消失。周已拥有天下三分之二的支持，殷没有攻打周，周反而攻打殷，杀了国君、灭了社稷，诸侯中必有不满的人，所以封武庚去安慰他们，这哪里是武王本心？所以我说，武王不是圣人。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《东坡志林》卷五录文，参校明焦竑评本。本篇引孔子、孟子和《尚书》，引语按苏文保留。焦评本此叶的在线识读混入评语，参校时未将其混入正文。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%9D%B1%E5%9D%A1%E5%BF%97%E6%9E%97/%E5%8D%B7%E4%BA%94#%E6%AD%A6%E7%8E%8B%E9%9D%9E%E8%81%96%E4%BA%BA">维基文库录文｜《东坡志林·武王非圣人》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902079142293/chapter/1ln2dzvvaemnm">明焦竑评本｜《东坡先生志林》卷五</a>：异本核校，在线识读中的评语及错行未入正文</li><li><a href="https://zh.wikisource.org/wiki/論語">《论语·八佾》《泰伯》</a>：孔子论《武》乐、文王之德和对尧舜禹的评价</li><li><a href="https://zh.wikisource.org/wiki/孟子/梁惠王下">《孟子·梁惠王下》</a>：“闻诛一夫纣矣，未闻弑君也”的出处，苏文作“独夫”</li><li><a href="https://zh.wikisource.org/wiki/尚書/無逸">《尚书·无逸》</a>：苏轼举周公所举四位君王作为旁证</li><li><a href="https://zh.wikisource.org/wiki/春秋左氏傳/襄公">《左传·襄公二十二年》</a>：楚令尹子南和弃疾事</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>伊尹论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">伊尹论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">伊尹以臣下身份放逐太甲，又迎还太甲。苏轼从公私之辨解释，为什么这种非常之举仍能取信于人。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>办大事须立大节</span></a></li><li><a href="#section-002"><span>从一箪饭到治理天下</span></a></li><li><a href="#section-003"><span>不为利害拘束才能全</span></a></li><li><a href="#section-004"><span>放逐与复立何以取信</span></a></li><li><a href="#section-005"><span>非常之事取决于平日操守</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">办大事须立大节</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>办天下之大事者，有天下之大节者也。立天下之大节者，狭天下者也。夫以天下之大而不足以动其心，则天下之大节有不足立，而大事有不足办者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">大节：</span>在重大事情上可依凭的操守。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">狭天下：</span>视天下的权位、利禄也不足以动心。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>能够办天下大事的人，是有天下大节的人。能够立天下大节的人，是把天下看得不那么重大的人。以天下之大尚不足以动摇他的心，哪里还会有立不起的天下大节、办不了的天下大事呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">从一箪饭到治理天下</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今夫匹夫匹妇皆知洁廉忠信之为美也，使其果洁廉而忠信，则其智虑，未始不如王公大人之能也。唯其所争者，止于箪食豆羹，而箪食豆羹足以动其心，则宜其智虑之不出乎此也。箪食豆羹，非其道不取，则一乡之人，莫敢以不正犯之矣。一乡之人，莫敢以不正犯之，而不能办一乡之事者，未之有也。推此而上，其不取者愈大，则其所办者愈远矣。让天下与让箪食豆羹，无以异也。治天下与治一乡，亦无以异也。然而不能者，有所蔽也。天下之富，是箪食豆羹之积也。天下之大，是一乡之推也。非千金之子，不能运千金之资。贩夫贩妇得一金而不知所措，非智不若，所居之卑也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">箪食豆羹：</span>一竹筐饭、一高脚器羹，比喻少量饮食。「豆」是器皿。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">犯：</span>触犯，意谓拿不正当的好处试探、侵犯操守。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">千金之子：</span>富家子弟，已习于处置大量资产者。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">所措：</span>怎样措置、使用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>普通男女都知道廉洁、忠诚、守信是好的。假使果真清廉忠信，他们的智谋见识，未必不及王公大人。只是他们争的不过一筐饭、一器羹，而这一点饭羹就足以动摇他们的心，那么智谋见识出不了这个范围，也属自然。若即使一筐饭、一器羹，不合正道也不拿，全乡人就没人敢拿不正当的事情来冒犯他。全乡人不敢这样冒犯他，他却还不能办一乡的事，是从来没有的。循此往上推，他不肯拿的利益越大，能办的事就越广。让天下和让一筐饭、一器羹，本来没有道理上的差别；治天下和治一乡，也是如此。做不到，是有所蒙蔽。天下的财富，是一筐饭、一器羹的积累；天下之广大，是一乡的推广。若非见过千金家财的人，不能运用千金的资财。小贩得到一金却不知道如何处置，不是他天生不聪明，而是平日所居的位置低，见过的钱财少。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">不为利害拘束才能全</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟子曰：“伊尹耕于有莘之野，非其道也，非其义也，虽禄之天下，弗受也。”夫天下不能动其心，是故其才全。以其全才而制天下，是故临大事而不乱。古之君子，必有高世之行，非苟求为异而已。卿相之位，千金之富，有所不屑，将以自广其心，使穷达利害不能为之芥蒂，以全其才，而欲有所为耳。后之君子，盖亦尝有其志矣，得失乱其中，而荣辱夺其外，是以役役至于老死而不暇，亦足悲矣。孔子叙书至于舜、禹、皋陶相让之际，盖未尝不太息也。夫以朝廷之尊，而行匹夫之让，孔子安取哉？取其不汲汲于富贵，有以大服天下之心焉耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">有莘：</span>古国名。引文见《孟子·万章上》。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">禄之天下：</span>把天下当作俸禄给他。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">穷达：</span>困厄与显达。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">芥蒂：</span>细小的隔阂或牵绊。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">役役：</span>一直劳顿，不得解脱。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">叙书：</span>整理《尚书》，传统说法将其归于孔子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子说：「伊尹耕种在有莘的田野里，不合乎道，不合乎义，即便把天下当作俸禄给他，他也不接受。」天下不能动摇他的心，所以能够保有完整的才能。用这完整的才干来治理天下，所以面对大事也不乱。古代君子总有卓异于世的行为，非仅仅为了故意与众不同。卿相地位、千金财富，有些他不屑要，是为了使自己的心胸开阔，让困厄显达、利益损害无法形成牵制，从而保全才能，进而有所作为。后来的君子本来也曾有此志愿，但得失扰乱内心，荣耀与羞辱从外面牵制，于是一辈子劳碌到老死都没有空闲，也足够悲哀了。孔子编排《尚书》，读到舜、禹、皋陶相互推让，没有不叹息的。朝廷地位尊贵，却做普通人也能做到的谦让，孔子有什么特别赞赏的呢？他赞赏的是他们不急切地追求富贵，有办法使天下人由衷地信服。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">放逐与复立何以取信</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫太甲之废，天下未尝有是，而伊尹始行之，天下不以为惊。以臣放君，天下不以为僭。既放而复立，太甲不以为专。何则？其素所不屑者，足以取信于天下也。彼其视天下眇然不足以动其心，而岂忍以废放其君求利也哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">太甲：</span>商汤后继君主。传说伊尹放太甲于桐，后又迎还。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">僭：</span>越过臣子名分。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">专：</span>专权擅断。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">素：</span>平日一贯的行事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>废黜太甲，是天下从未发生过的事，伊尹开始这样做，天下却不以为惊。以臣下的身份放逐君主，天下不认为他僭越。已经放逐了，又恢复他的君位，太甲不认为他擅权。为什么呢？伊尹素来不屑于图取的东西，足以使天下信任他。他把天下看得十分轻，不能动摇他的心，又怎忍心凭借废黜放逐君主来求私利呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">非常之事取决于平日操守</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后之君子，蹈常而习故，惴惴焉惧不免于天下，一为希阔之行，则天下群起而诮之。不知求其素，而以为古今之变时有所不可者，亦已过矣夫。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">蹈常而习故：</span>循常守旧。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">惴惴：</span>忧惧不安的样子。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">希阔之行：</span>罕见而非同寻常的行动。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">诮：</span>责备、讥诮。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后来的君子循行常规、习用旧例，忧惧自己会招致天下非议。一有非同寻常的举动，天下果然群起责备他。人们不知道要看实行者平素的操守，却说这是古今变了，有些事到这个时代就做不得。这种说法也错得很了！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《东坡全集·伊尹论》，对校识典古籍《东坡全集》单篇。对校录文「其知虑」在底本作「其智虑」，本册保留底本文字，意为智谋思虑。底本「非茍求」依通行字作「非苟求」。</p><p>伊尹放还太甲传说参《尚书·太甲》及《孟子·万章上》。苏轼从伊尹长期的公心推论举动获信任，这是史论的判断。分节标题和注译本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E4%BC%8A%E5%B0%B9%E8%AB%96">维基文库录文｜《伊尹论》</a>：原文底本</li><li><a href="https://www.shidianguji.com/book/HY0641/chapter/1knvkdq59ukhi">识典古籍《东坡全集·伊尹论》</a>：对校录文</li><li><a href="https://ctext.org/mengzi/wan-zhang-i/zhs">《孟子·万章上》</a>：伊尹传说与引文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

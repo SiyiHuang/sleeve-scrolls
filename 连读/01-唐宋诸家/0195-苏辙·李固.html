@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>李固 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">李固</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第十七篇</span></p>
+  <p class="book-intro">李固希望立贤以保存汉室，却先后两次受制于权臣梁冀。苏辙用孔子「用行舍藏」的话，检视刚正之臣何时应当退去。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>行与藏</span></a></li><li><a href="#section-002"><span>争立清河与进退时机</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">行与藏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子谓颜子：「用之则行，舍之则藏，惟我与尔有是夫。」用而不行，则何以利人？舍而不藏，则何以保身？圣人之于天下，理极于是而已。陈灵公与其大夫孔宁、仪行父宣淫于朝，泄冶强谏以死。《春秋》书之曰：「陈杀其大夫泄冶。」君虽无道，而泄冶亦名。以为无益于事而害其身，君子不为也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">用行舍藏：</span>得任用就推行自己的主张，不得任用就敛藏自守。语出《论语·述而》。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">陈灵公：</span>春秋陈国国君。孔宁、仪行父为陈国大夫。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">宣淫：</span>公开放纵淫乱。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">泄冶亦名：</span>《春秋》称泄冶姓名，古人有以直书其名为贬的解法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子对颜渊说：「有人任用，就推行自己的主张；不用，就退处自守。只有我和你能做到吧！」被任用却不推行自己的主张，怎么让别人得益？不被任用却不知退藏，怎么保全自身？圣人处身于天下，道理不过尽于这两端。陈灵公与大夫孔宁、仪行父在朝中公然淫乱，泄冶极力劝谏而死。《春秋》写道：「陈杀了大夫泄冶。」君主虽然无道，泄冶也被直书其名。君子认为无益于事却伤害自身的事，不值得做。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">争立清河与进退时机</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>李固立于顺、桓之间，内无愧于其心，外无负于其人，东汉名臣，如固一二人耳。然事有可恨者。冲帝之亡也，固欲立清河王蒜，梁冀不从而立质帝。质帝之亡也，固复以清河为请，与胡广、赵戒同谋。广、戒惧而中变，固独与杜乔争之。冀积怒愤发，策免固而立桓帝。其后岁馀，刘文、刘鲔谋立清河，冀遂诬固与文、鲔通谋，杀之。</p><p>吾窃怪固为三公，再欲立蒜而不克。冀如豺狼，疾之如仇雠。独一梁太后知其贤，欲宥之而不能。固虽贪立贤君，存汉社稷，势必无成矣。一举不中，奉身而去，得免于祸，斯已幸矣。再更大变，固守前议，迟迟不去，以陷于大戮。则固之死，仅自取也。不然，如固之贤，吾何间然哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">顺、桓：</span>汉顺帝、汉桓帝。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">清河王蒜：</span>刘蒜。汉冲帝、汉质帝先后去世，李固两次主张立刘蒜，均为外戚梁冀所阻。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">策免：</span>用策书正式免职。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">三公：</span>汉代太尉、司徒、司空等最高官职的合称。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">仅：</span>这里是只、说到底之意。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">间然：</span>非议，挑出毛病。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李固在顺帝到桓帝之间立身于朝，内心无愧，外在行事不负于人。东汉名臣中，像李固这样的不过一两人。然而事情有可惋惜的地方。冲帝去世，李固想立清河王刘蒜，梁冀不从，立了质帝。质帝去世，李固又提出立清河王的请求，跟胡广、赵戒一同谋划。胡广、赵戒害怕，中途改了主意，只有李固和杜乔为此力争。梁冀积怒发作，免了李固的官，立了桓帝。一年有余后，刘文、刘鲔谋立清河王，梁冀便诬陷李固同二刘合谋，杀了李固。</p><p>我暗自诧异，李固居三公之位，两次想立刘蒜都未成功。梁冀像豺狼一样，憎恨李固如同憎恨仇敌。只有一位梁太后知道他贤能，想宽免他，却又做不到。李固纵然急切想立一位贤君、存续汉朝社稷，从形势看必定不能成功了。第一次举事失利，抽身离去，能够免祸便已是侥幸。两次经历如此大的变故，李固还固守原议，迟迟不肯离开，终于陷入杀身之祸。那么，李固的死说到底是自己招致的。如果没有这一点，以李固的贤德，我还能对他有什么非议呢！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库标点本《历代论》卷二，参校四库本《栾城后集》卷八，关键段落一致。读「泄冶亦名」可参《左传·宣公九年》春秋书法与孔子引《诗》之评。李固被害的过程参《后汉书·李杜列传》；苏辙认为李固应当见机辞位，属于道德及政治判断。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B702#%E6%9D%8E%E5%9B%BA">《历代论》卷2·李固</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B708">《栾城后集》卷8</a>：四库全书本，参校篇目及正文</li><li><a href="https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B763">《后汉书》卷六十三</a>：李固传</li><li><a href="https://ctext.org/chun-qiu-zuo-zhuan/xuan-gong-jiu-nian/zhs">《春秋左传·宣公九年》</a>：陈杀其大夫泄冶</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

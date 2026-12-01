@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>富国策第七 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">富国策第七</h1>
+  <p class="book-meta">北宋　李觏</p>
+  <p class="book-intro">水旱不可避免，救灾却可以预作准备。李觏建议各县设义仓，秋收时分户等寄存粮食，荒年依财力和饥困程度发还或转给。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>古制怎样储粮备荒</span></a></li><li><a href="#section-002"><span>国家和农户都偏于眼前</span></a></li><li><a href="#section-003"><span>凶年乏食使社会失去安定</span></a></li><li><a href="#section-004"><span>饥荒发生后很难临时筹粮</span></a></li><li><a href="#section-005"><span>隋社仓与唐义仓的启发</span></a></li><li><a href="#section-006"><span>唐制征粮与发放不相称</span></a></li><li><a href="#section-007"><span>分户寄留与灾年发还、转给</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">古制怎样储粮备荒</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>水旱之忧，圣王所不免；尧汤之事，贤愚尝共闻也。故君人者，务多蓄积，以为之备。王制曰：“三年耕必有一年之食；九年耕必有三年之食。以三十年之通，虽有凶旱水溢，民无菜色。”周礼：“遗人掌邦之委积，以待施惠。乡里之委积，以恤民之艰阨；门关之委积，以养老孤；郊里之委积，以待宾客；野鄙之委积，以待羁旅；县都之委积，以待凶荒。”此皆计国用之余，随便蓄积，以须乏困。故时可灾，物可夭，苗可槁，地可赤，而人不可饥也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">菜色：</span>饥荒时多以野菜充饥而呈现的面色。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">遗人：</span>《周礼·地官》所载掌调度储备、施惠的官。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">委积：</span>储存在各处以备动用的财粮。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>水旱的忧患，连圣王也难以避免。尧、汤遇灾的往事，明智的人和普通人都听说过。所以治理民众的君主要广储财粮，以防灾害。《王制》说，耕种三年，必留存可食用一年的余粮，耕种九年，必留存可食用三年的余粮。按三十年通盘计算，纵然遭遇凶旱、洪涝，民众也不会饿得面呈菜色。《周礼》说，遗人掌管国家各处储备，以待施行救济。乡里的储备用来救民于艰难，城门与关隘的用来帮助老人和孤弱者，城郊的用来接待宾客，远乡的用来接济羁旅之人，大县、都邑的用来应付荒年。这些都是算出国家用度所余，随各处所便收储，等有困乏之时动用。所以时令可能不顺而成灾，万物可能夭折，禾苗可能枯槁，大地可能赤裸无覆，却不能让人挨饿。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">国家和农户都偏于眼前</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自井田法坏，军国务烦，政取一切，或未犹远。兵有储，边有备，则国之幸矣，吏之能矣，元元之民自为之而已矣。夫民之无知，靡衣偷食，丰岁粒米狼戾有不爱也。食之亡节，用之亡度，或委于粪土，或腐于甑甗，或以饫狗马，或以肥鸡鹜，计口论费，几何而不倍蓰也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">元元：</span>百姓。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">狼戾：</span>此处指多而散乱。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">甑甗：</span>甑（zèng）、甗（yǎn）都是蒸煮炊器。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">倍蓰：</span>成倍增长，蓰（xǐ）为五倍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从井田法破坏以来，军政事务日益烦重，为政只顾应付眼前，有的没能及早作远虑。军队有储粮，边境有守备，就算国家侥幸、官员有本领了，至于百姓，只能靠自己想办法。百姓缺少见识，贪穿华服、贪图吃食，丰年里粮米遍地、累累堆积，却不知道爱惜。吃没有节制，用没有限度，有的扔入粪土，有的烂在甑釜里，有的喂饱狗马，有的把鸡鸭养肥。按人口来核算开支，浪费到原数几倍的情况还少吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">凶年乏食使社会失去安定</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及其凶年，则家不素蓄，人不豫备，室如罄矣，突不黔矣，草木之根实不足以饱矣。于是强者为盗贼，弱者转而死沟壑，父母妻子不能相保。此祸乱之阶，善为国者所宜留意也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">室如罄：</span>房屋里贫乏无物。罄，尽。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">突不黔：</span>烟囱没有烧黑。黔，黑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>等到凶年，各家平日没有蓄粮，人人没有预备，屋里空了，灶膛不再烧火，树根、草根和果实也不够填饱肚子。于是有力的人去做盗贼，弱的人辗转而死在沟壑里，父母、妻儿都不能互相保全。这是通向祸乱的台阶，善于治国的人应当留意。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">饥荒发生后很难临时筹粮</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>向者天地尝有灾矣，百姓尝有饥矣，使以安抚为号者，拥节而宵征；吏以劝诱为辞者，弗绝于耳。或出御府之金，或下鬻爵之令，君心勤止，不翅慈母。然而谷生有时，不可以坐而待也；储峙有数，不可以从天降也。求之甚至，得之几希，以此振民，不亦难矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">拥节：</span>手持朝廷授予的符节。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">振民：</span>振通「赈」，救济百姓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去确曾发生天灾，百姓也曾挨饿。肩负安抚使命的使者持节连夜赶路，官吏用来劝导募集粮食的话不绝于耳。有时拿出内府的钱，有时下令售卖爵位。君主费尽心力，像慈母一般。然而谷物要到时才能长成，不能坐着等它生出来，存粮数额也有限，无法从天而降。费尽办法筹求，所得却极少。靠这样救济百姓，不是很难吗？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">隋社仓与唐义仓的启发</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>愚窃迹古制之宜于时者，莫若义仓之为愈也。盖丰年损其有余，俭年救其不足，事至纤悉，功垂无穷。故隋开皇中，始立社仓，终于文皇，得无饥馑。唐太宗曰：“既为百姓先作储贮，官为举掌，以备凶年。非朕所须，横生赋敛，利人之事，深足可嘉。”今宜于天下县治，各建仓廪，踵唐之制，以义为名。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">开皇、文皇：</span>开皇是隋文帝杨坚的年号，文皇在这里即隋文帝。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">举掌：</span>掌管其事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我考察合于时宜的古代措施，觉得没有比义仓更好的。丰年收取人们有余的一部分，荒年拿来救济不足，办法虽细小而周密，长远功效却无穷无尽。所以隋开皇年间开始设立社仓，直到隋文帝在位末年，没有发生饥荒。唐太宗说，既然是为百姓预先储粮，由官吏掌管，用以应付灾年，又不是皇帝为自用另加赋敛，这种有利于民众的事很值得嘉许。今天应当在各县治所建仓储粮，沿用唐代规制，给它义仓之名。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">唐制征粮与发放不相称</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然唐之用心固善矣，敛散之法，则未尽得宜。彼计民稼种，以亩税之，及无田者，亦各有差，则能入粟之人，非穷民也。至凶年，则入粟之家，或自有贮备，不当赒救，于是穷民享之矣。出此而入彼，有丧而无得，奚以异于厚敛乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">赒救：</span>周济救助。赒读 zhōu。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐人设仓的本意原是好的，征收和发放的办法却不尽妥当。他们估计百姓的种植，按亩征收，连没有田的人也按等差缴纳。能交粮的人不会是穷民，灾年到了，交粮之家或许自己已经储备，不在应受救济之列，于是只有穷人享受储粮。从这边出，给那边用，因缴纳而有所损失，却没获得补偿，这和重征有什么不同呢？</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">分户寄留与灾年发还、转给</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今莫若以农末之民，各分户等，每于秋成，以次入粟，谓之寄留。至凶年，则下户之乏食者，准数给还，其上户则转以给穷民。书其转给之数，积以岁年，数登若干者，拜以爵级，以宠异之，则富人乐输，穷民受赐矣。与夫临事而鬻爵，无粟而虚求，不可同日而语也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">户等：</span>按财产等条件划分的民户等第。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">寄留：</span>把各户输粮按户计作寄存，为发还或转给保存依据。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今不如让从事农业和末业的人分别按财力分户等，每到秋收，依次交粮，称为寄留。灾年时，缺食的下户按照寄存数额得到发还，上户寄存的粮则转给贫民。登记转给的数量，逐年累积，达到规定数额的人授予相应爵位来优待，这样富户乐于交粮，穷人也能得到救助。比起灾情已到才卖爵、手头没粮才白白求取，这办法有高下之分，不能放在一起谈论。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册收《富国策》十篇中的第七篇全篇。以《四部丛刊》所收明成化刊本《直讲李先生文集》卷十六为底本，并以《四库全书》本《旴江集》卷十六校读，转简并整理分段、标点。分节标题为编者所加。</p><p>「苗可槁」依句意整理底本「稿」；「隋开皇」据四库本改底本误字「惰」。李觏引古制和唐太宗之语，为新设义仓立论；具体制度及饥馑实况仍可分别稽考。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK196/chapter/SBCK196_113">《直讲李先生文集》卷十六·富国策第七</a>：底本文字及影像</li><li><a href="https://zh.wikisource.org/zh-hant/%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%8D%81%E5%85%AD">《直讲李先生文集》卷十六</a>：同版录文，复核分篇和字词</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%97%B4%E6%B1%9F%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716">《旴江集》卷十六</a>：四库本，供核对异文</li><li><a href="https://commons.wikimedia.org/wiki/File:NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第三册</a>：中国国家图书馆藏本扫描，含卷十六</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>魏梁解 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">魏梁解</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">《正统论及诸篇辩论》组篇之 5／14</span></p>
+  <p class="book-intro">本篇属于指南所列《正统论及诸篇辩论》。从「书写真实才能留下戒惧」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>魏梁解｜书写真实才能留下戒惧</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">魏梁解｜书写真实才能留下戒惧</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>予论正统，辨魏、梁不为伪。议者或非予大失《春秋》之旨，以谓魏、梁皆负篡弑之恶，当加诛绝，而反进之，是奖篡也，非《春秋》之志也。予应之曰：「是《春秋》之志耳。鲁桓公弑隐公而自立者，宣公弑子赤而自立者，郑厉公逐世子忽而自立者，卫公孙剽逐其君衎而自立者，圣人于《春秋》皆不绝其为君。此予所以不黜魏、梁者，用《春秋》之法也。魏、梁之恶，三尺童子皆知可恶，予不得圣人之法为据依，其敢进而不疑乎？」</p><p>然则《春秋》亦奖篡乎？曰：「惟不绝四者之为君，于此见《春秋》之意也。圣人之于《春秋》，用意深，故能劝戒切，为言信，然后善恶明。夫欲著其罪于后世，在乎不没其实。其实尝为君矣，书其为君；其实篡也，书其篡。各传其实，而使后世信之，则四君之罪，不可得而掩耳。使为君者，不得掩其恶，则人之为恶者，庶乎其息矣。是谓用意深而劝戒切，为言信而善恶明也。</p><p>凡恶之为名，非徒君子嫉之，虽为小人者，亦知其可恶也。而小人常至于为恶者，盖以人为可欺，与夫幸人不知而可掩耳。夫位莫贵乎国君，而不能逃大恶之名，所以示人不可欺而恶不可掩也。就使四君因圣人诛绝而其恶彰焉，则后世之为恶者，将曰：『彼不幸遭逢圣人黜绝而不得为君，遂彰其恶耳。我无孔子，世莫我黜。』则冀人为可欺而恶可掩也。如此则侥幸之心启矣。惟与其为君，使不得掩其恶者，《春秋》之深意也。桀、纣不待贬其为王，而万世所共恶者也。今匹夫之士，比之颜、闵则喜，方之桀、纣则怒，是大恶之君不及一善之士也。</p><p>《春秋》之于大恶之君不诛绝之者，不害其褒善贬恶之旨也。惟不没其实以著其罪，而信乎后世，与其为君而不得掩其恶，以息人之为恶。能知《春秋》之此旨，然后知予不黜魏、梁之是也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">子赤：</span>鲁文公之子，为鲁宣公夺位时被杀。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">世子忽：</span>郑昭公，曾为郑厉公所逐。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">衎：</span>卫献公，名衎，后复位。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">不黜魏、梁：</span>结合《或问》可区分国君身份与正统资格。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">颜、闵：</span>孔门弟子颜回、闵损，后者字子骞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我论正统，辨明曹魏、后梁不是伪朝。有人非议我，认为我严重偏离《春秋》的宗旨，说曹魏和后梁都有篡弑的恶行，应当谴责并排除，我反而认可他们，这等于奖励篡夺，有违《春秋》的用心。我回答：「这正是《春秋》的用心。鲁桓公弑隐公而自立，鲁宣公弑子赤而自立，郑厉公放逐太子忽而自立，卫国公孙剽驱逐他的君主衎而自立，圣人在《春秋》中都没有抹去他们做过国君这一事实。我所以没有把魏、梁当作伪君之朝排除，用的便是《春秋》的方法。魏、梁的恶，连年幼孩童都知道该厌恶，我倘不能以圣人的方法为依据，怎么敢毫无疑虑地认可它们？」</p><p>那么《春秋》也鼓励篡夺吗？回答：「就在它不删除这四人作为君主的记载，看得出它的用意。圣人在《春秋》上用意深，才能做到劝善警恶恳切，写的话令人取信，善恶才能昭明。想使其罪行显明于后世，要点在于不掩盖事实。他们确曾作国君，就记他们作了国君；他们确曾篡夺，就记载他们篡夺。分别传下实情，使后世相信，四君的罪就无法掩盖。身为国君也不得掩藏自己的恶行，人作恶的事也就有望止息。这就是用意深，所以劝善警恶诚切，所写的话可信，所以善恶明白。</p><p>恶的名声，不仅君子憎恶，就连作恶的小人也知道它不光彩。可是小人常做出恶事，因为以为人可欺，幸好人家不知道，事情可以掩盖罢了。地位没有比一国之君更尊贵的，却不能逃过大恶之名，这可以向人表明：别人不可欺骗，恶行不能掩盖。假使这四君是因为圣人把他们排除出国君的行列，恶行才因此明白显露，那后世作恶的人会说：『那几个人不走运，碰到圣人排斥，不得列为君主，恶行这才暴露。我们没有孔子，世上没人能剥夺我们的名位。』这样他们便指望人可欺骗，恶行可掩盖，于是侥幸之心被打开了。唯有如实承认他们当过君主，又不让他们掩盖恶行，才是《春秋》的深意。桀、纣不必剥夺其王位名号，也为万世共同厌恶。如今平民，如果把他比作颜回、闵子骞便高兴，把他比作桀、纣就恼怒，可见犯大恶的君主及不上一个行善的士人。</p><p>《春秋》不删除极恶君主在位的事实，无妨于褒善贬恶的宗旨。只有不掩盖实情，显明其罪，取信于后世，使曾经做君主的人也不能掩盖自身恶行，才可以渐止人们作恶。知道《春秋》的这个道理之后，便会明白我不抹去魏、梁为一国之君的记载，是正确的。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《魏梁解》。</p><p>组篇导读　欧阳修区分政治名位的正当性与天下统一，从宋代官修史书和历法的抵牾入手，以秦、东晋、北魏和五代检验这一尺度。《或问》和《魏梁解》继续追问史书怎样承认一国之君而如实记其罪。附录收入七篇初稿与《正统辨》上下，可对照曹魏、五代等政权在各稿中的不同位置。</p><p>组篇校读　《正统论》序、上、下、或问以维基文库《欧阳修集》卷十六为底本，校以识典所载《欧阳文忠公文集》。「假穷」「居正」「安予奋」分别据识典校作「假窃」「居上」「安予夺」。《魏梁解》以识典古籍《居士集》卷十七为底本，「不待贬其为王」从所据底本，维基卷十七作「不得贬其为王」。</p><p>在欧阳修后来修订的《正统论》中，秦、西晋、隋列入正统，曹魏与五代被排除。《或问》《魏梁解》又从实际当过国君的意义出发，拒绝称梁为伪，不抹去篡弑违法的事实。</p><p>附录依次收录正统论七篇初稿及《正统辨》上下。《原正统论》《明正统论》的校记见组篇对应词注及独立阅读册。其余五篇以维基文库《欧阳修集》卷十六为底本，与识典古籍《居士外集》卷九对校。《秦论》采用「五十三年」，《梁论》据别本补入「昇」字，详见对应词注。《正统辨》据维基文库《居士外集》卷十，保留录文小注。两篇撰年未定，论断也与七篇初稿、定稿有别。</p><p>《居士集》卷末编者曾另提及《正统后论》二篇，所查通行内外集未见同名单篇。关于这一题名，何泽恒提出可能与《正统辨》相涉。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7016">《欧阳修集》卷十六</a>：序、上下篇、或问的底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_564">《欧阳文忠公文集·正统论三首》</a>：定稿参校，正「假窃」「居上」「安予夺」</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_567">《欧阳文忠公文集·或问》</a>：参看卷尾识语，记录早稿与增删</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6f8bt6at">《欧阳文忠公文集·魏梁解》</a>：《魏梁解》底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7017">《欧阳修集》卷十七</a>：参校《魏梁解》</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_1214">《欧阳文忠公文集·正统论七首》</a>：四部丛刊本《居士外集》卷九，校初稿</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7060">《欧阳修集》卷六十《正统辨》上下</a>：《居士外集》卷十，两篇底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_1216">《欧阳文忠公文集·正统辨下》</a>：对照下篇正文，识典录本无三条小注</li><li><a href="https://tdr.lib.ntu.edu.tw/retrieve/043696d5-0355-4a71-918e-f9525d1e41bf/ntu-113-2.pdf">〈欧阳修的正统论〉</a>：页95、144—145，参看定稿与初稿及《正统辨》的分别和撰年争议</li><li><a href="https://ctext.org/shiji/qin-ben-ji/zh">《史记·秦本纪》</a>：对照《秦论》涉及周归秦的纪年</li><li><a href="https://nccur.lib.nccu.edu.tw/retrieve/79333/102401.pdf">《正统后论》题名考辨</a>：页33注157引何泽恒关于存佚的判断</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7016">《欧阳修集》卷十六附论七首</a>：整理底本，卷内有前后两稿</li><li><a href="https://zh.wikisource.org/wiki/%E6%96%87%E5%BF%A0%E9%9B%86_%28%E6%AD%90%E9%99%BD%E4%BF%AE%2C_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7059">四库全书本《文忠集》卷五十九</a>：初稿七篇并见，参校小注</li><li><a href="https://www.shidianguji.com/zh/book/HY1103/chapter/1kp3uaz8fssv9">《欧阳文忠公全集·正统论七首》</a>：参校初稿七篇</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

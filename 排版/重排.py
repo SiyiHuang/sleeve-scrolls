@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""用 Markdown 源稿和用户的古文模板重排手机 PDF。"""
+"""用 Markdown 源稿重排手机分页 PDF 或连续阅读 HTML。"""
 from __future__ import annotations
 
 import argparse
+from base64 import b64encode
+from functools import lru_cache
 import importlib.util
+from io import BytesIO
 import json
 import re
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, select_autoescape
-from weasyprint import CSS, HTML
-from weasyprint.text.fonts import FontConfiguration
 
 DEFAULT_TEMPLATE = Path(__file__).resolve().parents[2] / "古文iPhone阅读版模板"
 LABELS = {
@@ -100,7 +101,7 @@ def read_markdown(source: str) -> dict:
     return data
 
 
-def render(data: dict, output: Path, template: Path, fonts: Path | None) -> None:
+def render_markup(data: dict, template: Path, **options: str) -> str:
     spec = importlib.util.spec_from_file_location("template_renderer", template / "render_mobile_pdf.py")
     renderer = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(renderer)
@@ -111,7 +112,74 @@ def render(data: dict, output: Path, template: Path, fonts: Path | None) -> None
     if data.get("is_excerpt"):
         # 残文册的校读已说明范围，使用模板中指向校读说明的页脚。
         content["is_excerpt"] = False
-    html = latin_font_spans(env.get_template("mobile_template.html").render(**content))
+    return env.get_template("mobile_template.html").render(**content, **options)
+
+
+@lru_cache(maxsize=8)
+def font_codepoints(path: Path) -> frozenset[int]:
+    from fontTools.ttLib import TTFont
+
+    with TTFont(path, lazy=True) as font:
+        return frozenset(font.getBestCmap())
+
+
+@lru_cache(maxsize=256)
+def font_subset(path: Path, glyphs: tuple[int, ...]) -> str:
+    from fontTools import subset
+    from fontTools.ttLib import TTFont
+
+    options = subset.Options()
+    options.name_IDs = [0, 1, 2, 3, 4, 5, 6, 13, 14]
+    options.hinting = False
+    with TTFont(path, recalcTimestamp=False) as font:
+        subsetter = subset.Subsetter(options=options)
+        subsetter.populate(unicodes=glyphs)
+        subsetter.subset(font)
+        # 子集使用独立名称，并保留字体原有署名和许可字段。
+        for name_id in (1, 3, 4, 6):
+            font['name'].setName('Sleeve Scrolls Han' if name_id != 6 else 'SleeveScrollsHan', name_id, 3, 1, 0x409)
+        font.flavor = 'woff2'
+        buffer = BytesIO()
+        font.save(buffer)
+    encoded = b64encode(buffer.getvalue()).decode('ascii')
+    ranges = ','.join(f'U+{glyph:X}' for glyph in glyphs)
+    return (f'@font-face {{font-family:"Reading Han";src:url(data:font/woff2;base64,{encoded}) format("woff2");'
+            f'unicode-range:{ranges};font-display:swap;}}')
+
+
+def embedded_han(html: str, fonts: Path) -> str:
+    remaining = {ord(char) for char in html if '\u3400' <= char <= '\u4dbf' or '\U00020000' <= char <= '\U000323af'}
+    styles = []
+    for filename in ('NotoSansCJKsc-Regular.otf', 'HanaMinB.otf', 'HanaMinC.otf'):
+        path = (fonts / filename).resolve()
+        if not remaining or not path.is_file():
+            continue
+        selected = remaining & font_codepoints(path)
+        if selected:
+            styles.append(font_subset(path, tuple(sorted(selected))))
+            remaining -= selected
+    if remaining:
+        raise ValueError(f'字形目录缺少这些扩展区汉字：{"".join(map(chr, sorted(remaining)))}')
+    return '\n'.join(styles)
+
+
+def render_browser(data: dict, output: Path, template: Path, fonts: Path | None,
+                   *, catalog_href: str = '') -> None:
+    css = Path(__file__).with_name('连读.css').read_text(encoding='utf-8')
+    html = render_markup(data, template, scroll_css=css, catalog_href=catalog_href)
+    if '<nav class="reading-nav"' not in html:
+        raise ValueError('请使用支持连续阅读的双版模板')
+    if fonts:
+        html = html.replace('</style>', '\n' + embedded_han(html, fonts) + '\n</style>', 1)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(html, encoding='utf-8')
+
+
+def render(data: dict, output: Path, template: Path, fonts: Path | None) -> None:
+    from weasyprint import CSS, HTML
+    from weasyprint.text.fonts import FontConfiguration
+
+    html = latin_font_spans(render_markup(data, template))
     font_config = FontConfiguration()
     styles = []
     fallback = ('"Reading Han B", "Hanazono Mincho B", "Reading Han C", "Hanazono Mincho C"')
@@ -153,9 +221,15 @@ def main() -> None:
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--template", type=Path, default=DEFAULT_TEMPLATE)
     parser.add_argument("--fonts", type=Path)
+    parser.add_argument("--catalog-link", default='', help='HTML 中返回总目的相对路径')
     args = parser.parse_args()
-    render(read_markdown(args.markdown.read_text(encoding="utf-8")),
-           args.out, args.template.resolve(), args.fonts)
+    content = read_markdown(args.markdown.read_text(encoding="utf-8"))
+    if args.out.suffix.lower() == '.pdf':
+        render(content, args.out, args.template.resolve(), args.fonts)
+    elif args.out.suffix.lower() == '.html':
+        render_browser(content, args.out, args.template.resolve(), args.fonts, catalog_href=args.catalog_link)
+    else:
+        parser.error('输出扩展名须为 .pdf 或 .html')
 
 
 if __name__ == "__main__":

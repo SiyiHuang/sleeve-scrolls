@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵（传统题署）"/>
+<title>辨奸论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">辨奸论</h1>
+  <p class="book-meta">北宋　苏洵（传统题署）</p>
+  <p class="book-intro">文章从月晕、屋基返潮等征兆起笔，论说怎样预判政治人物会造成的祸害。作者归属有争议，列作传统苏洵题名篇阅读。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>两次识人预言可有根据</span></a></li><li><a href="#section-002"><span>当世危险怎样尚未显现</span></a></li><li><a href="#section-003"><span>先见与应验的两难</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">两次识人预言可有根据</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>事有必至，理有固然，惟天下之静者乃能见微而知著。月晕而风，疏润而雨，人人知之。人事之推移，理势之相因，其疏阔而难知，变化而不可测者，孰与天地阴阳之事，而贤者有不知，其故何也？好恶乱其中而利害夺其外也。昔者羊叔子见王衍曰：“误天下苍生者，必此人也。”郭汾阳见卢杞曰：“此人得志，吾子孙无遗类矣。”自今而言之，其理固有可见者。以吾观之，王衍之为人，容貌言语固有以欺世而盗名者，然不忮不求，与物浮沉，使晋无惠帝，仅得中主，虽衍百千，何从而乱天下乎？卢杞之奸，固足以败国，然而不学无文，容貌不足以动人，言语不足以眩世，非德宗之鄙暗，亦何从而用之。由是言之，二公之料二子，亦容有未必然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">月晕：</span>月亮周围的光圈。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">疏润：</span>这里指柱础返潮，通行选本亦直接写作「础润」。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">羊叔子：</span>西晋羊祜，字叔子。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">郭汾阳：</span>唐代郭子仪，封汾阳郡王。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">不忮不求：</span>不嫉恨，不贪求。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>事情有必然会到来的，事理有本来如此的。只有心境平静的人，才能从细微之处预知显著的后果。见月晕就知要起风，见柱础返潮就知要下雨，人人都懂。人事演变，事理和形势彼此推移，虽然脉络疏远难知、变化不易测量，难道比天地阴阳的变化还难？连贤者有时也不知道，为什么？好恶在心里扰乱他，利害在外面牵制他。从前羊祜见到王衍说，贻误天下百姓的一定是这个人。郭子仪见到卢杞说，这个人得志，我的子孙将一个也剩不下。今天回过头说，其中有些道理确能看出。依我看，王衍的仪貌谈吐，确有办法用来欺世盗名。不过他不争忌、不贪求，随世俗沉浮。晋朝要是没有惠帝，哪怕只有一个中等君主，就是有一百一千个王衍，又怎么能搅乱天下呢？卢杞的奸恶确实足以误国，可他没有学问才华，容貌不能打动人，言语不能迷惑世人，若非唐德宗鄙暗，又怎么会任用他呢？这样说来，两位前辈的预测也有未必应验的可能。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">当世危险怎样尚未显现</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今有人口诵孔、老之言，身履夷、齐之行，收召好名之士、不得志之人，相与造作言语，私立名字，以为颜渊、孟轲复出，而阴贼险狠与人异趣，是王衍、卢杞合而为一人也，其祸岂可胜言哉。夫面垢不忘洗，衣垢不忘浣，此人之至情也。今也不然，衣巨虏之衣，食犬彘之食，囚首丧面而谈《诗》、《书》，此岂其情也哉？凡事之不近人情者，鲜不为大奸慝，竖刁、易牙、开方是也。以盖世之名而济其未形之患，虽有愿治之主、好贤之相，犹将举而用之，则其为天下患必然而无疑者，非特二子之比也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">夷、齐：</span>伯夷、叔齐，传统上是廉洁自守的典范。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">囚首丧面：</span>头发如囚徒蓬乱，面容如居丧者不修饰。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">奸慝：</span>奸邪。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">盖世之名：</span>盛过当世的名声。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在有个人，口里吟诵孔子、老子的言论，身上实行伯夷、叔齐那样的操行，聚集好名声的士人和仕途失意的人，合伙编造说法，私下安立名目，把自己当作颜渊、孟子重新出世，内里却阴毒险狠，志趣与常人不同。这是把王衍、卢杞合在一个人身上，祸患哪里说得尽！脸上脏了不忘洗，衣服脏了不忘清洗，这是人最自然的情感。现在这人却不这样，穿着粗劣的衣服，吃猪狗一般的食物，头发像囚犯一样蓬乱，脸像居丧的人，却谈《诗经》《尚书》。这难道是他的实情？凡过分违背常情的行为，很少不伴随着重大的奸邪，竖刁、易牙、开方就是这样的例子。凭满天下的名声去助成尚未显形的祸患，就算有想把国治理好的君主、喜爱贤能的宰相，仍会举荐和任用他。那么，他成为天下祸患是必然无疑的，远不是王衍、卢杞所能比的。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">先见与应验的两难</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孙子曰：“善用兵者无赫赫之功。”使斯人而不用也，则吾言为过，而斯人有不遇之叹，孰知祸之至于此哉？不然，天下将被其祸，而吾获知言之名，悲夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">无赫赫之功：</span>见《孙子·形篇》，善战者往往在险情尚未形成时取得优势。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">不遇：</span>才能或主张未被采用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《孙子》说，善用兵的人没有格外显赫的功劳。假使这个人始终没被任用，我的话就会被认为太过，这人也会被人叹惜没有获得机会。谁会知道祸患原本能严重到这种地步呢？如果他反而被重用，天下便会遭受他的祸害，我倒可以获得善于识人的名声，真可悲啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷九，传统题署苏洵。四库本提要记录一系旧本未收此篇，四库本收入。原作是否出自苏洵、是否针对王安石，须分别看待作者归属与后代接受。本文「疏润」从底本并释为柱础潮润，通行选本作「础润」。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%B9%9D%C2%B7%E5%8F%B2%E8%AB%96">维基文库《嘉祐集》卷九·史论</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

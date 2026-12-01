@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘向"/>
+<title>战国策书录 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">战国策书录</h1>
+  <p class="book-meta">西汉　刘向</p>
+  <p class="book-intro">刘向先报告整理《战国策》的经过，再追溯从周代礼治到战国权谋、秦朝速亡的变化。他批评诈谋的政治后果，同时承认策士在危局中有时能提出切合实际的方案。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>校书始末与命名</span></a></li><li><a href="#section-002"><span>周室教化的延续</span></a></li><li><a href="#section-003"><span>礼义衰退之后的孔子</span></a></li><li><a href="#section-004"><span>兼并与欺诈成为风气</span></a></li><li><a href="#section-005"><span>战国局势与纵横之术</span></a></li><li><a href="#section-006"><span>从六国结盟到各自事秦</span></a></li><li><a href="#section-007"><span>倚仗权谋取天下的后果</span></a></li><li><a href="#section-008"><span>礼教使人知耻</span></a></li><li><a href="#section-009"><span>危局中的权宜计策</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">校书始末与命名</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>护左都水使者光禄大夫臣向言：所校中《战国策》书，中书馀卷，错乱相糅舛。又有国别者八篇，少不足。臣向因国别者，略以时次之，分别不以序者以相补，除复重，得三十三篇。本字多误脱为半字，以“赵”为“肖”，以“齐”为“立”，如此字者多。中书本号，或曰《国策》，或曰《国事》，或曰《短长》，或曰《事语》，或曰《长书》，或曰《修书》。臣向以为战国时，游士辅所用之国，为之策谋，宜为《战国策》。其事继春秋以后，讫楚、汉之起，二百四十五年间之事，皆定以杀青，书可缮写。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">护左都水使者：</span>刘向自署的职衔。“护”有代领、监领之意。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">中书：</span>宫中藏书。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">相糅舛：</span>彼此混杂而次序错乱。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">除复重：</span>删去重复的材料。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">杀青：</span>原指烘烤处理竹简，此处用来指校书定稿。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">缮写：</span>誊写成正式副本。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>代理左都水使者、光禄大夫臣刘向奏报。臣所校订的宫藏战国文献，原有若干卷，互相混杂，次序也错乱。另有按国别排列的八篇，却篇数太少，内容不足。臣沿用按国别编排的办法，大致按年代排序，再检出原来没有依序排列的材料来补足各篇，删去重复处，整理为三十三篇。原书多有缺损、误抄到只剩半边的字，比如“赵”抄成“肖”，“齐”抄成“立”，此类很多。宫中藏本原先有多种名称，或叫《国策》，或叫《国事》《短长》《事语》《长书》《修书》。臣以为，这些是战国时期游说之士辅佐任用他们的国家、替这些国家筹划的计策，应定名为《战国策》。其中的事继《春秋》之后，到楚、汉兴起为止，共二百四十五年，都已校定，可以誊写。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">周室教化的延续</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>叙曰：周室自文、武始兴，崇道德，隆礼义，设辟雍泮宫庠序之教，陈礼乐弦歌移风之化。叙人伦，正夫妇，天下莫不晓然。论孝悌之义，惇笃之行，故行义之道满乎天下，卒致之刑错四十馀年。远方慕义，莫不宾服，雅颂歌咏，以思其德。下及康、昭之后，虽有衰德，其纲纪尚明。及春秋时，已四五百载矣，然其馀业遗烈，流而未灭。五伯之起，尊事周室。五伯之后，时君虽无德，人臣辅其君者，若郑之子产，晋之叔向，齐之晏婴，挟君辅政，以并立于中国，犹以义相支持，歌说以相感，聘觐以相交，期会以相一，盟誓以相救。天子之命，犹有所行。会享之国，犹有所耻。小国得有所依，百姓得有所息。故孔子曰：“能以礼让为国乎何有？”周之流化，岂不大哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">辟雍泮宫庠序：</span>古代不同层级的教育处所。辟雍多指天子之学，泮宫多指诸侯之学，庠序亦为学校名称。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">惇笃：</span>敦厚诚笃。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">刑错：</span>搁置刑罚。错通“措”。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">五伯：</span>春秋五霸。伯通“霸”。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">中国：</span>这里指春秋时期中原的诸侯国。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">聘觐：</span>派使者通问或以礼相见。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">会享：</span>会合并以礼举行宴飨。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>序中说，周室从文王、武王兴起时就尊崇道德、推重礼义，设立辟雍、泮宫、庠序来施教，陈设礼乐，以弦歌移易风俗。它理顺人伦，端正夫妇关系，天下人无不明白；讲求孝顺父母、敬爱兄长的义理，倡导敦厚诚实的行为。因此，合乎义的风气遍及天下，终于做到四十多年可以搁置刑罚。远方的人仰慕这种义，也都归服。人们歌唱《雅》《颂》，追念他们的德行。到了周康王、周昭王以后，德政虽已衰落，规制纲纪仍然清楚。到春秋时代，已经过去四五百年，它留下的功业与风气依然流传。五霸兴起时仍尊奉周室。五霸之后，当时的国君虽无德行，辅佐他们的大臣，如郑国子产、晋国叔向、齐国晏婴，扶持国君、治理政务，一同立足于中原诸国，仍以义互相扶持，以歌诗相感，以通聘朝见来交往，以约期会盟保持一致，以誓约互相救援。天子的命令还能在一些地方推行，会盟和宴享中的各国仍知道何事可耻。小国多少有些依靠，百姓也还能得到一点休息。所以孔子说，若能用礼让来治理国家，又有什么困难？周代传下的教化，影响多么深远啊！</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">礼义衰退之后的孔子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及春秋之后，众贤辅国者既没，而礼义衰矣。孔子虽论《诗》、《书》，定《礼》、《乐》，王道粲然分明，以匹夫无势，化之者七十二人而已，皆天下之俊也，时君莫尚之。是以王道遂用不兴。故曰：“非威不立，非势不行。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">论《诗》、《书》：</span>讲论《诗经》《尚书》。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">粲然：</span>清楚分明。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">匹夫：</span>无官爵、无政治权势的普通人。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">七十二人：</span>对孔门贤者人数的传统说法。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">尚：</span>推崇，尊重并采用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到春秋以后，辅佐诸国的贤臣已经去世，礼义便衰落了。孔子虽然讲论《诗》《书》，整理《礼》《乐》，阐明了王道，但他只是没有权势的平民，受他教化的只有七十二人。这些人都是天下的俊杰，当时的国君却没有尊尚他们。所以，王道终于不能由施行而复兴。才有这种说法，没有威望便立不起来，没有政治力量便推行不了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">兼并与欺诈成为风气</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>仲尼既没之后，田氏取齐，六卿分晋，道德大废，上下失序。至秦孝公，捐礼让而贵战争，弃仁义而用诈谲，苟以取强而已矣。夫篡盗之人，列为侯王；诈谲之国，兴立为强。是以传相放效，后生师之，遂相吞灭，并大兼小，暴师经岁，流血满野，父子不相亲，兄弟不相安，夫妇离散，莫保其命，湣然道德绝矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">田氏取齐：</span>齐国田氏逐步取得政权，取代原有的姜姓君主。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">六卿分晋：</span>晋国六卿长期争权，经过兼并，最终由韩、赵、魏三家分晋。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">诈谲：</span>欺诈诡变。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">放效：</span>模仿效法。放通“仿”。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">暴师经岁：</span>军队在外作战、风餐露宿，整年不归。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">湣然：</span>衰败而令人哀伤的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子死后，田氏夺取齐国，晋国六卿相争而分裂晋国。道德严重败坏，上下失去秩序。到了秦孝公，秦国丢开礼让，推重战争，抛弃仁义，采用欺诈，只求取得强势。篡夺的人得以位列侯王，诡诈的国家也能强盛起来。于是各国彼此仿效，后来的人把这些做法当成榜样，终于彼此吞灭，大国兼并小国。军队常年在外，鲜血流满原野。父子不能相亲，兄弟不能安处，夫妻离散，谁也保不住自己的性命。道德就这样衰败到了断绝的地步。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">战国局势与纵横之术</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>晚世益甚，万乘之国七，千乘之国五，敌侔争权，盖为战国。贪饕无耻，竞进无厌；国异政教，各自制断；上无天子，下无方伯；力功争强，胜者为右；兵革不休，诈伪并起。当此之时，虽有道德，不得施设；有谋而强，负阻而恃固；连与交质，重约结誓，以守其国。故孟子、孙卿儒术之士，弃捐于世，而游说权谋之徒，见贵于俗。是以苏秦、张仪、公孙衍、陈轸、代、厉之属，生从横短长之说，左右倾侧。苏秦为从，张仪为横；横则秦帝，从则楚王；所在国重，所去国轻。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">万乘之国七：</span>可出万乘兵车的七个大国。万乘在这里是表示诸侯国实力的传统称谓。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">敌侔：</span>上下相当，力量相近。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">方伯：</span>主持一方诸侯的领袖。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">负阻：</span>凭借地势险阻作为屏障。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">连与交质：</span>联合盟国，交换人质。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">孙卿：</span>荀况，即荀子。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">代、厉：</span>苏代、苏厉。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">从横短长：</span>结盟、拆解联盟和权衡利害的各式谋说。“从”通“纵”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>战国后期，这种情况更加严重。号称万乘的大国有七个，号称千乘的国家有五个，彼此力量相当，争夺权柄，成为相互征战的国家。他们贪婪不知廉耻，竞相扩张，永不满足。各国施行政令、教化各不相同，各自决断政务。在上的天子失去实际权力，在下也没有各方公认的诸侯领袖。各国凭实力与战功争强，以取胜者为上。战争不断，欺诈一同兴起。在这个时候，有道德的办法也无法施行。有计谋的强国凭借地势险要来巩固自身，还联合盟国、互送人质，一再订立盟约，保住自己的国家。所以，孟子、荀子这一类研习儒术的人被世道抛开，善于游说、筹划权谋的人却受到时俗重视。苏秦、张仪、公孙衍、陈轸、苏代、苏厉等人因此提出合纵、连横和权衡利弊的各种谋略，左右局势。苏秦主张合纵，张仪主张连横。连横成功，秦就能称帝；合纵成功，楚便能称王。策士到了哪一国，那一国分量就加重；离开哪一国，那一国的分量就减轻。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">从六国结盟到各自事秦</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然当此之时，秦国最雄，诸侯方弱，苏秦结之，合六国为一，以傧背秦。秦人恐惧，不敢窥兵于关中，天下不交兵者，二十有九年。然秦国势便形利，权谋之士，咸先驰之。苏秦初欲横，秦弗用，故东合从。及苏秦死后，张仪连横，诸侯听之，西向事秦。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">33　</span><span class="note-term">六国：</span>齐、楚、燕、韩、赵、魏六国。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">傧背秦：</span>排斥、抗拒秦国。傧可读作“摈”。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">二十有九年：</span>刘向叙录中的说法。“有”同“又”。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">势便形利：</span>局势有利，地理形势也有利。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">东合从：</span>转向秦以东各国推行合纵。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这个时候，秦国最强，东方各诸侯国正趋于弱势。苏秦将它们联合起来，使六国结为一体，抵拒秦国。秦人因此惧怕，留在关中而不敢萌生出兵之念，天下二十九年没有交战。但秦国政治处境有利、地势优越，善于权谋的游说者都先奔向秦国。苏秦起初也想推行连横，秦国没有用他，所以他转向东方建立合纵。苏秦去世后，张仪推行连横，诸侯听从了他，转而向西事奉秦国。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">倚仗权谋取天下的后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故始皇因四塞之固，据崤、函之阻，跨陇、蜀之饶，听众人之策，乘六世之烈，以蚕食六国，兼诸侯，并有天下。杖于谋诈之弊，终无信笃之诚，无道德之教，仁义之化，以缀天下之心。任刑罚以为治，信小术以为道。遂燔烧诗书，坑杀儒士，上小尧、舜，下邈三王。二世愈甚，惠不下施，情不上达；君臣相疑，骨肉相疏；化道浅薄，纲纪坏败；民不见义，而悬于不宁。抚天下十四岁，天下大溃，诈伪之弊也。其比王德，岂不远哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">四塞：</span>四方都有可作屏障的险要地势。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">崤、函：</span>崤山与函谷关。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">乘六世之烈：</span>凭借秦国先前六代君主的功业。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">缀天下之心：</span>收拢并维系天下人的人心。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">邈三王：</span>认为夏、商、周三代的圣王与当下相隔太远，无须取法。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">十四岁：</span>刘向对秦统一天下至秦亡年数的说法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>于是秦始皇凭借四面险固的地势，以崤山、函谷关为屏障，占有陇地、蜀地的丰饶资源，听用众多谋士的计策，继承秦国六代君主的功业，逐步蚕食六国，兼并诸侯，占有天下。但秦政倚仗的是弊病深重的欺诈权谋，始终没有笃实的诚意，也没有道德的训导和仁义的感化来收拢天下人的心。它用刑罚来治理，信任狭小的手段，把它们当作治国的准则。结果焚烧《诗》《书》，坑杀儒士。对上看不起尧、舜，对后世的三代王者也弃置不顾。到了秦二世，情况更加严重。君主的恩惠下施不到百姓，百姓的实情也上达不到君主。君臣互相猜疑，骨肉彼此疏远。教化浅薄，纲纪败坏。百姓见不到义，悬心不安。统治天下十四年，天下便整个崩溃。这是欺诈造成的弊病，和王道的德政相比，相去岂不遥远？</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">礼教使人知耻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子曰：“道之以政，齐之以刑，民免而无耻；道之以德，齐之以礼，有耻且格。”夫使天下有所耻，故化可致也。苟以诈伪偷活取容，自上为之，何以率下？秦之败也，不亦宜乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">道：</span>引导，通“导”。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">齐：</span>约束，使其行为合乎一定规范。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">格：</span>旧解或为归向正道，或为有所改正。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">偷活取容：</span>苟且求生，以迎合别人来取得容身之地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说，用政令引导，用刑罚约束，百姓可以设法免罪，却不会感到羞耻；用德行引导，用礼来约束，百姓便知羞耻，也能归向正道。让天下人有自己的羞耻之心，教化才能达到目的。如果靠欺诈苟且求生，以迎合来求容，而在上者自己就这么做，又如何率领在下的人？秦朝的失败，不也是势所应当的吗？</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">危局中的权宜计策</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>战国之时，君德浅薄，为之谋策者，不得不因势而为资，据时而为谋。故其谋，扶急持倾，为一切之权，虽不可以临国教化，兵革救急之势也。皆高才秀士，度时君之所能行，出奇策异智，转危为安，运亡为存，亦可喜。皆可观。护左都水使者光禄大夫臣向所校《战国策》书录。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">48　</span><span class="note-term">因势而为资：</span>以当时的局势为凭借。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">持倾：</span>扶持将要倾覆的局势。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">一切之权：</span>应一时急变而采取的权宜办法。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">度：</span>揣度，衡量，读 duó。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>战国时期，君主的德行浅薄，为他们献计的人，不得不凭借手头的形势，依据当时的情势来筹划。所以，他们的谋略能挽救危急局面，扶住将要倾覆的国家，是应一时之变的权宜办法。虽然不能拿来日常治理国家、教化人民，却可以作为战事紧急时的应对手段。这些人都是才智杰出的士人，他们估量各国君主能够做什么，提出奇策和异乎寻常的见解，让危局转为安定，让将要灭亡的国家得以保存，也值得欣赏，都有值得一看的地方。以上是代理左都水使者、光禄大夫臣刘向所校《战国策》的书录。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>采用维基文库《战国策》（士礼居丛书本）所录《刘向书录》全篇，取连续正文，校记以异文方式处理。《经济类编》引文作“相糅舛”“不得施设；有谋而强”“合六国为一”“据时而为谋”，均据改。士礼居本所记鲍本异文及《经济类编》均作“终无信笃之诚”，同样据改。书录对合纵事迹与苏秦、张仪先后次序的叙述照录，阅读时可与其他先秦、秦汉史料比勘。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%88%B0%E5%9C%8B%E7%AD%96_%28%E5%A3%AB%E7%A6%AE%E5%B1%85%E5%8F%A2%E6%9B%B8%E6%9C%AC%29/%E5%8A%89%E5%90%91%E6%9B%B8%E9%8C%84">《战国策》（士礼居丛书本）《刘向书录》</a>：正文及鲍本等异文。</li><li><a href="https://www.shidianguji.com/zh/mid-page/7426111725042221093">《经济类编》所引《刘向战国策序》</a>：比对错简表述、纵横局势和结尾异文。</li><li><a href="https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD">《论语》全览</a>：核对《里仁》论礼让及《为政》论德礼、政刑。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

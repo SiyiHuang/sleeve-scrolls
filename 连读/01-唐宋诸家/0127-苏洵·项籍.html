@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>项籍 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">项籍</h1>
+  <p class="book-meta">北宋　苏洵</p>
+  <p class="book-intro">苏洵把钜鹿之胜和垓下之败连起来看，讨论项羽为何在战术胜利中错过更大的局势。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>取天下所需的才、虑、量</span></a></li><li><a href="#section-002"><span>钜鹿何以埋下败亡征兆</span></a></li><li><a href="#section-003"><span>核对能否攻入秦关</span></a></li><li><a href="#section-004"><span>赴秦和救赵能否兼得</span></a></li><li><a href="#section-005"><span>险地能保全自己，也能争天下吗</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">取天下所需的才、虑、量</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾尝论项籍有取天下之才，而无取天下之虑；曹操有取天下之虑，而无取天下之量；玄德有取天下之量，而无取天下之才。故三人者，终其身无成焉。且夫不有所弃，不可以得天下之势；不有所忍，不可以尽天下之利。是故地有所不取，城有所不攻，胜有所不就，败有所不避。其来不喜，其去不怒，肆天下之所为而徐制其后，乃克有济。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">才、虑、量：</span>分别指行动才干、长远谋略和器量。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">徐制其后：</span>从容地在后掌控局势。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我曾评论，项籍有夺取天下的才干，却缺少夺取天下的远虑。曹操有夺取天下的远虑，却缺少夺取天下的器量。刘备有夺取天下的器量，却缺少夺取天下的才干。所以三人终其一生都未能成就此事。没有所舍弃，就无法取得驾驭天下的形势。没有所忍耐，就不能尽得天下之利。所以有些地方不去占取，有些城池不去攻打，有些胜势不去追求，有些败局不必回避。得到它不欢喜，失去它不恼怒，放手让天下人各做各的事，从容在后控制局面，这才办得成。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">钜鹿何以埋下败亡征兆</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>呜呼！项籍有百战百胜之才，而死于垓下，无惑也。吾观其战于钜鹿也，见其虑之不长、量之不大，未尝不怪其死于垓下之晚也。方籍之渡河，沛公始整兵向关，籍于此时若急引军趋秦，及其锋而用之，可以据咸阳，制天下。不知出此，而区区与秦将争一旦之命，既全钜鹿而犹徘徊河南、新安间，至函谷，则沛公入咸阳数月矣。夫秦人既已安沛公而仇籍，则其势不得强而臣。故籍虽迁沛公汉中，而卒都彭城，使沛公得还定三秦，则天下之势在汉不在楚。楚虽百战百胜，尚何益哉！故曰：兆垓下之死者，钜鹿之战也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">钜鹿：</span>秦末楚、赵等与秦军决战之处。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">河南、新安：</span>此处「河南」和新安都是项军西行途中的地名。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">三秦：</span>项羽分封在关中的秦降将章邯、司马欣、董翳所辖三地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，项籍有百战百胜的才干，却死在垓下，并不奇怪。我看他在钜鹿作战，就看出了他的谋虑不长远、器量不大，反倒总奇怪他怎么到垓下才死。项籍渡河的时候，沛公才整顿兵马向关中走。项籍这时若迅速领兵直趋秦都，乘锐气而用，可以据咸阳控制天下。他没想到这一招，偏同秦将争一时的生死。救下钜鹿后还在河南、新安一带停留，等到了函谷关，沛公已入咸阳几个月了。秦人已安心接受沛公而仇视项籍，这形势已不可能强使秦人臣服。所以项籍虽然把沛公迁到汉中，最终却自己定都彭城，使沛公得以回师平定三秦。于是天下之势便在汉而不在楚了。楚即使百战百胜，还有什么用？所以说，垓下之死的征兆，就是钜鹿之战。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">核对能否攻入秦关</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：虽然，籍必能入秦乎？曰：项梁死，章邯谓楚不足虑，故移兵伐赵，有轻楚心，而良将劲兵尽于钜鹿。籍诚能以必死之士，击其轻敌寡弱之师，入之易耳。且亡秦之守关，与沛公之守，善否可知也。沛公之攻关，与籍之攻，善否又可知也。以秦之守而沛公攻入之，沛公之守而籍攻入之，然则亡秦之守，籍不能入哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">章邯：</span>秦末主要将领，项梁死后移兵攻赵。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">亡秦之守：</span>眼看将亡的秦朝在关隘布防的力量。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，尽管如此，项籍一定能打进秦国吗？回答说，项梁死后，章邯以为楚军不值得顾虑，调兵去攻赵，有了轻视楚军的心，以致精锐和良将都聚在钜鹿。项籍果真能用拼死的士兵去打轻敌而孤弱的秦兵，打进去很容易。况且将亡的秦所设关防和沛公所设关防，哪个好、哪个差，可以想见。沛公进攻关隘与项籍进攻关隘，哪个强、哪个弱，也可以想见。秦守关，沛公能攻进去。沛公守关，项籍也能攻进去。那么将亡的秦守关，项籍会进不去吗？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">赴秦和救赵能否兼得</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：秦可入矣，如救赵何？曰：虎方捕鹿，罴据其穴，搏其子，虎安得不置鹿而返。返则碎于罴明矣。军志所谓攻其必救也。使籍入关，王离、涉间必释赵自救。籍据关逆击其前，赵与诸侯救者十馀壁蹑其后，覆之必矣。是籍一举解赵之围，而收功于秦也。战国时，魏伐赵，齐救之。田忌引兵疾走大梁，因存赵而破魏。彼宋义号知兵，殊不达此，屯安阳不进，而曰待秦敝。吾恐秦未敝，而沛公先据关矣。籍与义俱失焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">王离、涉间：</span>在钜鹿围攻赵军的秦将。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">壁：</span>营垒。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">田忌：</span>战国齐将，攻魏都大梁以救赵是围魏救赵故事。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">宋义：</span>楚军上将军。项籍反对其驻兵安阳等待秦军疲困的判断。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，能进秦了，怎么救赵呢？回答说，老虎正在捉鹿，大熊占了它的洞穴，还去捉虎崽，老虎岂能不丢下鹿回来？它一回来，被大熊打碎身子就很明白了。兵书记载攻打对手必然要救的地方，就是这个道理。假使项籍进入秦关，王离、涉间必丢下赵来自救。项籍占住关口迎击其前，赵和前来救援赵的诸侯十多座营垒的兵从后追击，必使他们覆没。这样项籍一举解救赵的围困，又在秦立功。战国时魏攻赵、齐救赵，田忌领兵迅速直奔大梁，由此保全赵国，打败魏国。宋义号称懂用兵，偏不明白这一点，驻在安阳不前，还说要等秦疲敝。我恐怕秦还没疲敝，沛公先占了关口。项籍同宋义都失了策。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">险地能保全自己，也能争天下吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故古之取天下者，常先图所守。诸葛孔明弃荆州而就西蜀，吾知其无能为也。且彼未尝见大险也，彼以为剑门者可以不亡也。吾尝观蜀之险，其守不可出，其出不可继，兢兢而自完犹且不给，而何足以制中原哉。若夫秦、汉之故都，沃土千里，洪河大山，真可以控天下，又乌事夫不可以措足如剑门者而后曰险哉！今夫富人必居四通五达之都，使其财布出于天下，然后可以收天下之利。有小丈夫者，得一金，椟而藏诸家，拒户而守之，呜呼！是求不失也，非求富也。大盗至，劫而取之，又焉知其果不失也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">图所守：</span>先计划可据为根本的战略地域。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">剑门：</span>蜀地关隘，苏洵以此评说诸葛亮经营重心。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">椟：</span>木匣，此处指用匣子装。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此，古来夺取天下的人，总要先谋划可以据守的根本。诸葛孔明弃荆州而趋西蜀，我知道他无法有大成就。况且他没见过真正的大险，以为占住剑门便可以不灭亡。我察看过蜀地的险形，守在里面不能出，出去又无力接续，谨慎自保还供给不足，怎么控制中原？至于秦、汉的旧都，周围有千里沃土、黄河大山，才真能控制天下，又何必非要狭窄到难以落脚的剑门才叫险？富人一定住在四通八达的都市，让自己的财货流通到四方，才可以收取天下之利。有一种气量小的人，得了一块金子，用匣子装着藏在家里，关起门来把守。唉，这是求不丢失，哪里是求富呢？大盗来到，抢走它，又怎么知道他一定不会丢呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷三《权书下》，与《四库全书》本卷三对看，据此将「馀制其后」订作「徐制其后」。项籍在垓下败退，最终死于乌江，《史记·项羽本纪》有不同地点的叙述。文中「死于垓下」以决定性败局统称终局。关于项羽若先入关、田忌攻大梁可以同例的论证，皆属苏洵在既有史事上提出的反事实推断。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%B8%89%C2%B7%E6%AC%8A%E6%9B%B8%E4%B8%8B">维基文库《嘉祐集》卷三·权书下</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

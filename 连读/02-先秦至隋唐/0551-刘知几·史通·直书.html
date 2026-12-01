@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘知几"/>
+<title>史通·直书 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">史通·直书</h1>
+  <p class="book-meta">唐　刘知几</p>
+  <p class="book-intro">《直书》先说明史笔为何触犯权势，再列出直笔遇祸、保存别本和冒险写史的例子。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>曲直之辨与直书之险</span></a></li><li><a href="#section-002"><span>直笔能否行，视乎时势</span></a></li><li><a href="#section-003"><span>检取异本，辨明旧史之诬</span></a></li><li><a href="#section-004"><span>史笔的节操</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">曲直之辨与直书之险</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫人禀五常，士兼百行，邪正有别，曲直不同。若邪曲者，人之所贱，而小人之道也；正直者，人之所贵，而君子之德也。然世多趋邪而弃正，不践君子之迹，而行由小人者，何哉？语曰：「直如弦，死道边；曲如钩，反封侯。」故宁顺从以保吉，不违忤以受害也。况史之为务，申以劝诫，树之风声。其有贼臣逆子，淫君乱主，苟直书其事，不掩其瑕，则秽迹彰于一朝，恶名被于千载。言之若是，吁可畏乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">五常：</span>传统指仁、义、礼、智、信。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">践迹：</span>踏着足迹走，指效法。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">风声：</span>流传于社会的教化和声誉。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人有五常之性，士人有多种行为，邪和正有区别，曲和直不一样。邪曲为人所鄙薄，是小人的行径；正直为人所尊重，是君子的德行。可是世人多趋从邪曲而抛开正道，不沿君子的足迹行事，却走上小人的道路，为什么呢？俗话说：「正直如弓弦，死在路边；弯曲如钩子，反而封侯。」于是人宁愿顺从保住平安，不肯违逆招来祸害。更何况史家的职责，是用记事申明劝勉和警诫，树立风教舆论。遇到奸贼之臣、悖逆之子、荒淫之君、昏乱之主，如果照实记录，不掩盖他们的过失，就会使丑行在当世暴露，恶名流传千年。这样落笔，唉，多么可畏啊！</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">直笔能否行，视乎时势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫为于可为之时则从，为于不可为之时则凶。如董狐之书法不隐，赵盾之为法受屈。彼我无忤，行之不疑，然后能成其良直，擅名今古。至若齐史之书崔弑，马迁之述汉非，韦昭仗正于吴朝，崔浩犯讳于魏国，或身膏斧钺，取笑当时；或书填坑窖，无闻后代。夫世事如此，而责史臣不能申其强项之风，励其匪躬之节，盖亦难矣。是以张俨发愤，私存《嘿记》之文；孙盛不平，窃撰辽东之本。以兹避祸，幸获两全。足以验世途之多隘，知实录之难遇耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">董狐、赵盾：</span>《左传·宣公二年》载晋太史董狐书「赵盾弑其君」。盾未亲手参与，但董狐按正卿未越境、返国未讨贼的原则归责。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">齐史之书崔弑：</span>《左传·襄公二十五年》载齐太史书崔杼弑齐庄公，遭杀后其弟继续书写。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">韦昭、崔浩：</span>韦昭因史事等触怒孙皓而被杀；北魏崔浩因国史案被诛。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">强项：</span>不屈服。项，颈项。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">匪躬：</span>不顾自身，《周易·蹇》有「王臣蹇蹇，匪躬之故」。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">嘿记：</span>嘿同默，张俨私撰史论。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">辽东之本：</span>《晋书·孙盛传》载孙盛家人迫于桓温更改其史，他另存原本于慕容氏。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>在允许这样做的时候去做，可以行得通；在不容许的时候照做，便会招祸。譬如董狐用史法直书毫不隐讳，赵盾按这一史法背上恶名而觉得受屈。双方终未抵触到无法相容，董狐秉笔没有疑惧，因此能够成就自己的良史直名，扬名古今。至于齐国史官记崔杼弑君，司马迁记汉朝过失，韦昭在吴廷坚持正直，崔浩在北魏触犯忌讳，有的本人死在刑斧之下，当时反遭嘲笑，有的书被埋毁，无法为后世所知。处境到了这样，还责备史官不能伸张不屈的作风、砥砺舍己尽职的气节，恐怕也难。于是张俨有愤懑，私下留下《嘿记》；孙盛心有不平，暗中另撰送往辽东的本子。他们用这种办法躲开祸害，幸而人和实录得以两全。这足以证明世路多有阻碍，可靠的实录难以遇到。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">检取异本，辨明旧史之诬</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则历考前史，征诸直词，虽古人糟粕，真伪相乱，而披沙拣金，有时获宝。案金行在历，史氏尤多。当宣、景开基之始，曹、马构纷之际，或列营渭曲，见屈武侯，或发仗云台，取伤成济。陈寿、王隐咸杜口而无言，陆机、虞预各栖毫而靡述。至习凿齿，乃申以死葛走达之说，抽戈犯跸之言。历代厚诬，一朝如雪。考斯人之书事，盖近古之遗直欤？次有宋孝王《风俗传》、王劭《齐志》，其叙述当时，亦务在审实。案于时河朔王公，箕裘未陨；邺城将相，薪构仍存。而二子书其所讳，曾无惮色。刚亦不吐，其斯人欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">金行在历：</span>以五行之金配晋朝国运。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">宣、景：</span>晋宣帝司马懿、景帝司马师，皆为晋建立后追尊。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">死葛走达：</span>诸葛亮死后蜀军退兵，司马懿却退让，达为司马懿字仲达。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">抽戈犯跸：</span>指魏帝曹髦率人讨司马昭，被成济持兵所杀。跸喻帝王车驾。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">箕裘、薪构：</span>喻子弟承继父祖事业。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">刚亦不吐：</span>《诗经·大雅·烝民》写仲山甫「柔亦不茹，刚亦不吐」，指不欺弱畏强。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此逐一考察前代史籍，求证于秉笔直书的文字，虽说古人留下的资料真伪混杂，披沙拣金有时候也能找到宝物。考看晋朝当国之时，修史的人特别多。在司马懿、司马师开始奠基，曹氏、司马氏发生冲突之际，有在渭水转弯处布营而被诸葛武侯压制的事，也有从云台发兵、曹髦被成济所伤的事。陈寿、王隐都闭口不谈，陆机、虞预也搁笔不写。直到习凿齿，才申明死去的诸葛亮吓退司马懿的说法，以及拔戈冒犯皇帝车驾的说法。历代深重的歪曲，一时仿佛洗去。考察这样的人如何记史，大约还有近古留下的正直遗风吧？其次有宋孝王《风俗传》、王劭《齐志》，叙述当时事情，也以审察事实为要务。当时北魏王公的子弟仍继承家业，北齐将相的后人还在延续父祖事业。这两人记下那些人所忌讳的事，竟毫无畏惧之色。遇到强硬的也不吐出来，说的大概就是这样的人吧？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">史笔的节操</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖烈士徇名，壮夫重气，宁为兰摧玉折，不作瓦砾长存。若南、董之仗气直书，不避强御；韦、崔之肆情奋笔，无所阿容。虽周身之防有所不足，而遗芳余烈，人到于今称之。与夫王沈《魏书》，假回邪以窃位，董统《燕史》，持谄媚以偷荣，贯三光而洞九泉，曾未足喻其高下也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">徇名：</span>为名节献身。徇，舍身追求。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">南、董：</span>春秋齐国的南史氏、晋国的董狐。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">强御：</span>权强势盛的人。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">阿容：</span>阿谀迁就。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">王沈：</span>曹魏、西晋之际的史家，参与撰《魏书》。与陈寿《三国志》中的《魏书》要区分。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">三光：</span>日、月、星。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有节操的人把名节看得很重，有志气的人看重骨气，宁可像兰花一样被摧毁、美玉一样被折损，也不愿像瓦片石块那样苟存。譬如南史氏、董狐凭着骨气秉笔直书，不回避权势；韦昭、崔浩毫无顾忌地奋笔记录，不曲意包容过失。他们的周身自保虽有不足，留下的美名功烈却至今为人称道。拿他们和凭歪曲史笔窃取官位的《魏书》作者王沈，靠谄媚苟得荣耀的《燕史》作者董统相比，即便以高贯日、月、星和深抵九泉来形容，也不足以说明品格相差有多大。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《史通》内篇卷七「直书第二十四」，去夹注。以识典古籍《史通削繁》卷二对读。「烈士询名」之「询」从对读本作「徇」。「瑕」为过失，依文义校维基文库「暇」。本册保留底本「死葛走达」，不增底本记录为旧有的「生」字。</p><p>董狐、齐太史等事用于说明不同权力环境下的史笔风险。「死葛走达」「抽戈犯跸」是刘知几援用的晋史材料，对相关史事的真伪尚须结合各史传核查。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E9%80%9A/%E5%8D%B7%E4%B8%83">《史通》卷七〈直书第二十四〉</a>：底本</li><li><a href="https://www.shidianguji.com/zh/book/NA05304/chapter/1kcjri4lvtx6b">《史通削繁》卷二</a>：对读节录及「徇名」异文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

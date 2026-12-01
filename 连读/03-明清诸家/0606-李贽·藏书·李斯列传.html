@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李贽"/>
+<title>藏书·李斯列传 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">藏书·李斯列传</h1>
+  <p class="book-meta">明　李贽<span class="book-subtitle">《藏书》才力名臣部｜附传中所录《谏逐客书》</span></p>
+  <p class="book-intro">《藏书》把李斯列在“才力名臣”之首。可沿着李斯被逐、上书、复职三步，观察一位秦国外客怎样用历史功业和现实得失分说逐客之害。再与司马迁所记的焚书、沙丘之谋、李斯之死对读，思考不同史家的取舍。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>入秦游说，因时取势</span></a></li><li><a href="#section-002"><span>逐客令废，终并天下</span></a></li><li><a href="#section-003"><span>《谏逐客书》｜客卿有功于秦</span></a></li><li><a href="#section-004"><span>《谏逐客书》｜取物与取人</span></a></li><li><a href="#section-005"><span>《谏逐客书》｜逐客适足资敌</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">入秦游说，因时取势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>李斯者，楚上蔡人也。从荀卿学帝王之术。学已成，度楚王不足事，而六国皆弱，无可为建功者。至秦，会庄襄王卒，李斯乃求为秦相文信侯吕不韦舍人，不韦贤之，任以为郎。李斯因以得说，说秦王曰：“胥人者，去其几也。成大功者，在因瑕衅而遂忍之。昔者秦穆公之霸，终不东并六国者，何也？诸侯尚众，周德未衰，故五霸迭兴，更尊周室。自秦孝公以来，周室卑微，诸侯相兼，关东为六国。秦之乘胜役诸侯，盖六世矣。今诸侯服秦，譬若郡县。夫以秦之强，大王之贤，由灶上骚除，足以灭诸侯，成帝业，为天下一统，此万世之一时也。今怠而不急就，诸侯复强，相聚约从，虽有黄帝之贤，不能并也。”秦王乃拜斯为长史，听其计，阴遣谋士持金玉以游说诸侯。诸侯名士可下以财者，厚遗结之；不肯者，利剑刺之，离其君臣之计。秦王乃使其良将随其后。秦王拜斯为客卿。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">舍人：</span>权贵家中的门客或近侍。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">胥人：</span>守候时机的人。此句据《藏书》底本，常见《史记》本作“胥人者，去其几也”。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">几：</span>机会、机微，这里指可决断行动的时机。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">由灶上骚除：</span>犹如扫去灶台上的尘垢，喻事情容易。由通犹。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">约从：</span>订立合纵盟约，共同抗秦。从，zòng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李斯是楚国上蔡人，向荀卿学习治理天下的学问。学成后，他揣度楚王不值得侍奉，其余诸侯又弱，无处可建立功业，便来到秦国。正赶上秦庄襄王去世，他便投在秦相文信侯吕不韦门下。吕不韦觉得他有才，把他任为郎官。李斯因此有机会游说秦王：“等待时机的人，要抓住机微而行动。成就大事，就在于利用对方的弱点和破绽，并能狠下心把事做完。过去秦穆公称霸，终究未能向东并吞诸侯，为什么？当时诸侯尚多，周室的威望未衰，所以五霸相继而起，仍然轮流尊奉周室。从秦孝公以来，周室卑微，诸侯相互兼并，关以东还剩六国。秦国乘胜役使诸侯，已有六代。现在诸侯臣服于秦，如同秦的郡县。凭秦的强大、大王的才德，要灭诸侯、成帝业、统一天下，就像扫除灶上的尘垢。这是万世一遇的时机。现在懈怠着不赶紧办成，一旦诸侯再强起来，聚到一起合纵结盟，即使有黄帝那样的贤能，也不能兼并他们。”秦王便任李斯做长史，听取其计策，暗中派谋士带着金玉游说诸侯。列国名士可以用财物收买的，就厚赠财物笼络，不肯归附的，就派人执利剑刺杀，借此离间列国君臣的谋划。秦王随后遣良将跟进，又任李斯为客卿。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">逐客令废，终并天下</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>会韩人郑国来间秦，以作注溉渠，而已觉。秦王宗室大臣皆言秦王曰：“诸侯人来事秦者，大抵为其主游间于秦耳，请一切逐客。”李斯议亦在逐中。斯乃上书。秦王见书，乃除逐客之令，复李斯官，卒用其计谋。二十余年，竟并天下，尊王为皇帝，以斯为丞相，夷郡县城，销其兵刃，示不复用，使秦无尺土之封，不立子弟为王、功臣为诸侯者，使后无战攻之患。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">郑国：</span>韩国水工，入秦修渠以耗秦力。工程完工后使关中良田受益。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">游间：</span>借游说诸国之机从事间谍、离间。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">尺土之封：</span>把领土封给王子及功臣，使其世有封国。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>恰好韩国人郑国来秦从事间谍活动，以开凿灌溉渠道为名，后来用意暴露。秦王的宗室和大臣们都对秦王说：“从诸侯国来侍奉秦国的人，大多只是替各自的君主来秦做间谍。请一律驱逐外客。”议论中，李斯也在驱逐之列。于是李斯上书。秦王看了他的书，便取消逐客令，恢复李斯的官职，最终采用了他的计谋。二十多年后，秦终于并吞天下，秦王尊号皇帝，以李斯为丞相。秦削平郡县城防，销毁兵刃，表示不再用兵。秦没有封出一尺土地，不立王室子弟为王，也不立功臣为诸侯，意在使后世免于彼此攻战。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">《谏逐客书》｜客卿有功于秦</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>李斯之谏逐客曰：“臣闻吏议逐客，窃以为过矣。昔缪公求士，西取由余于戎，东得百里奚于宛，迎蹇叔于宋，求丕豹、公孙支于晋。此五子者，不产于秦，而缪公用之，并国二十，遂霸西戎。孝公用商鞅之法，移风易俗，民以殷盛，国以富强，百姓乐用，诸侯亲服，获楚、魏之师，举地千里，至今治强。惠王用张仪之计，拔三川之地，西并巴、蜀，北收上郡，南取汉中，包九夷，制鄢郢，东据成皋之险，割膏腴之壤，遂散六国之从，使之西面事秦，功施到今。昭王得范睢，废穰侯，逐华阳，强公室，杜私门，蚕食诸侯，使秦成帝业。此四君者，皆以客之功。由此观之，客何负于秦哉？向使四君却客而不内，疏士而不用，是使国无富利之实，而秦无强大之名也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">缪公：</span>即秦穆公，“缪”读 mù。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">三川：</span>黄河、洛水、伊水流经一带。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">鄢郢：</span>楚国重地鄢和郢。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">范睢：</span>即范雎，秦昭王任为相，建议加强君权、削弱外戚。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">不内：</span>不接纳。内通纳。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李斯申说不应逐客：“听说官员们商议驱逐外客，我私下认为这是错的。从前穆公求贤，向西从戎人那里得了由余，向东从宛得了百里奚，从宋迎来蹇叔，又从晋求得丕豹和公孙支。这五人都不生在秦国，穆公用了他们，兼并二十国，遂在西戎称霸。孝公推行商鞅的法令，改换风俗，民众殷实兴旺，国家富强，百姓乐为国效力，诸侯亲近归服，战胜楚、魏的军队，夺得千里土地，至今仍治理得好而国势强盛。惠王采用张仪的计谋，攻得三川之地，向西并巴、蜀，向北收上郡，向南取汉中，包举九夷，控制鄢、郢，向东占有成皋的险要，割取肥沃的土地，于是使六国的合纵解体，让他们面向西方事奉秦国，功绩延及今日。昭王得到范睢，罢黜穰侯，驱逐华阳君，增强王室的力量，堵住私门扩权的途径，一步一步吞并诸侯，使秦成就帝业。这四位君主，都是倚靠外客而获成功。照此看来，外客有什么对不起秦国？倘若四位君主拒绝外客、疏远贤士而不肯用，秦国就既无富裕的实际，也无强大的声名。”</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">《谏逐客书》｜取物与取人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>“今陛下致昆山之玉，有随和之宝，垂明月之珠，服太阿之剑，乘纤离之马，建翠凤之旗，树灵鼍之鼓。此数宝者，秦不生一焉，而陛下说之，何也？必秦国之所生然后可，则是夜光之璧，不饬朝廷，犀象之器不为玩好；郑魏之女不充后宫，而骏良駃騠不实外厩。江南金锡不为用，西蜀丹青不为采。所以饬后宫，充下陈，娱心意，说耳目者，必出于秦然后可，则是宛珠之簪，傅玑之珥，阿缟之衣，锦绣之饰，不进于前，而随俗雅化，佳冶窈窕，赵女不立于侧也。夫击瓮叩缶，弹筝搏髀，而歌呼呜呜，快耳目者，真秦之声也；郑卫、桑间、昭虞武象者，异国之乐也。今弃击瓮叩缶而就郑卫，退弹筝而取昭虞，若是者何也？快意当前，适观而已矣。</p><p>“今取人则不然，不问可否，不论曲直，非秦者去，为客者逐。然则是所重者在乎色乐、珠玉，而所轻者在乎人民也。此非所以跨海内、制诸侯之术也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">随和之宝：</span>随侯珠、和氏璧。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">纤离：</span>骏马名。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">鼍：</span>tuó，扬子鳄，其皮可制鼓。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">駃騠：</span>jué tí，良马名。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">采：</span>色彩，这里指颜料。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">阿缟：</span>一种洁白细薄的丝织品。阿，ē。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">搏髀：</span>拍大腿打节拍。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">昭虞武象：</span>古乐名，有传本作《韶虞》《武象》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>“今日陛下招致昆山的玉，拥有随侯珠、和氏璧，把明月珠作垂饰，佩太阿剑，乘纤离马，立翠羽凤旗，架灵鼍皮鼓。这些宝物没有一样产在秦国，陛下却喜欢，为什么？如果非得秦国出产的才可用，那么夜光璧不能装点朝廷，犀角和象牙制成的器物不能赏玩，郑、魏女子不得充实后宫，駃騠等良马不能养在外厩，江南的金锡不能用，西蜀的丹青不能作颜料。若用来装饰后宫、陈列在堂下、怡悦心意和耳目的东西，一定要秦国出产才可用，那么宛地产珠做的簪子、镶不圆小珠的耳饰、细丝织成的衣裳及锦绣之饰，都不能进献到您面前，随时俗妆扮得优雅、美丽娴静的赵地女子也不能侍立在您身边。敲瓦瓮，叩瓦缶，弹筝、拍大腿，呜呜呼唱，让耳目快意，这才是秦国的乐声；郑、卫的曲调、桑间的歌和《昭虞》《武象》，却是别国音乐。现在陛下舍弃击瓮叩缶而听郑、卫之曲，屏去秦筝而用《昭虞》，为什么这样？只是眼前觉得称意，值得观赏罢了。</p><p>“如今选取人材却不是如此，不问能否胜任，不论是非曲直，只要不是秦人就遣走，身为客卿就驱逐。这样一来，陛下看重的是美色、音乐、珍珠、美玉，轻视的是人。这不是统御天下、制辖诸侯的方法。”</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">《谏逐客书》｜逐客适足资敌</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>“臣闻地广者粟多，国大者人众，兵强则士勇。是以泰山不让土壤，故能成其大；河海不择细流，故能就其深；王者不却众庶，故能明其德。是以地无四方，民无异国，四时充美，鬼神降福，此五帝、三王所以无敌也。今乃弃黔首以资敌国，却宾客以业诸侯，使天下之士退而不敢西向，裹足不入秦，此所谓藉寇兵而赍盗粮者也。夫物不产于秦，可宝者多；士不产于秦，而愿忠者众。今逐客以资敌国，损民以益雠，内自虚而外树怨于诸侯，求国无危，不可得也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">让：</span>辞让，拒绝。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">黔首：</span>平民百姓。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">业诸侯：</span>使诸侯成就其事业。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">藉寇兵而赍盗粮：</span>把兵器借给敌寇，给盗贼送粮。藉，通借。赍，jī，给予。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">雠：</span>chóu，仇敌。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>“我听说，土地辽阔，粮食就多；国家广大，人口就众；军队强盛，士卒就勇武。所以泰山不辞一捧土，能够成就它的广大；江河大海不拒涓涓细流，能够达到它的深度；施行王道的人不拒百姓，能够彰明他的德行。所以土地不因方位而有别，百姓不因国别而见外，四季均充实美好，鬼神也降下福佑，这就是五帝三王能够无敌于天下的缘故。今日却舍弃百姓去资助敌国，排斥宾客让诸侯凭借他们成就事业，使天下之士退却，不敢面向西方，停步而不来秦，这就叫把兵器借给敌寇、送粮给盗贼。物品不产在秦国，值得当作宝物的却很多；士人不生在秦国，愿向秦尽忠的也有很多。现在驱逐外客以资助敌国，损减己国人力以壮大仇敌，内里自行削弱，外边又同各国结怨，还求国家没有危险，办不到。”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据识典古籍《藏书》“才力名臣”下“李斯”一传。此传以《谏逐客书》结尾，下一传为赵广汉。以明刻本为底，参校另一《藏书》刻本与《史记》卷八十七，补正识别漏字和误字，如“卑微”“大王”“良将”“蚕食”“赍盗粮”；保留本书传文的取舍及“昭虞”等有异写的词。谏书分段和标题为本稿所加。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/NA03860/chapter/1ktcb21x5em1m">识典古籍《藏书》大臣传卷十二</a>：才力名臣部李斯传为底本，止于赵广汉标题前</li><li><a href="https://www.shidianguji.com/zh/book/CADAL02078436/chapter/1mh4i2wwh0302">识典古籍《藏书》名臣传上（二）</a>：另一《藏书》刻本，核对谏书篇幅与字句</li><li><a href="https://zh.wikisource.org/zh-hans/史記/卷087">维基文库《史记》卷八十七</a>：校参《李斯列传》及所引谏书共同字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

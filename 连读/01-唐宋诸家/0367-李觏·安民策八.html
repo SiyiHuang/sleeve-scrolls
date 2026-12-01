@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>安民策第八 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">安民策第八</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">《直讲李先生文集》卷十八 · 十首之八</span></p>
+  <p class="book-intro">李觏陈说赦令和赎刑的原初用意，接着考察定期颁赦和以资财代刑怎样损害普通民众，并以古代公族审刑为例。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第八首 · 论赦与赎</span></a></li><li><a href="#section-002"><span>第八首 · 续1</span></a></li><li><a href="#section-003"><span>第八首 · 续2</span></a></li><li><a href="#section-004"><span>第八首 · 续3</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第八首 · 论赦与赎</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>赦者，所以恤其民也；赎者，所以优其臣也。民之无状，自陷罪辜，或衔刀于市，或刻其肌肤，蚤刑暮犯，缠绵弗绝，绕以丛棘，被以五木，托身狱吏，毕命蝼蚁。圣人伤焉，此赦之所以作也。群公卿士，尽瘁尔职，以身从君，以家徇国，而子侄有过，或丽于法，挞之戮之，同夫甿隶，则耻及其门，忧及其亲。圣人伤焉，此赎之所以起也。是则恻隐之至，念功之著，而儒先之论，未有言其可者，何也？所利寡而所害众也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">无状：</span>行为不端，没有合于法度的行状。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">五木：</span>加于犯人颈、手、足等处的木制刑具的总称。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">丽于法：</span>触法而成为有罪之人。丽，附着、涉及。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>赦免，是为了怜恤百姓；准许赎刑，是为了优待臣子。百姓中有行为不端、自身陷入罪案的人，有的在市上含刀行凶，有的在身上刺字，早上受刑、晚上犯事，牵连相续不绝。被围在丛棘里，戴着种种刑具，性命掌握在狱吏手中，像蝼蚁那样死去。圣人为此痛心，赦令由此产生。卿士百官为履行职责费尽心力，以自己的身命事奉君主，牺牲家业为国做事。如果他们的子侄犯事、触犯法律，与乡民、役隶一样遭杖责杀戮，羞耻会牵及门庭，忧伤也会牵及亲族。圣人为此痛心，赎刑由此产生。这两项措施极见同情、也显出对功劳的体恤。然而前代儒者立论，没有人说可行，为什么？得到好处的人少，受害的人多。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第八首 · 续1</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃迹古先哲王之制刑法，非嗜杀人，乃以生人也；非欲作威，乃以作福也。夫物生有类，类则有群，群则相争，争则相害。是以强者胁弱，众者暴寡，智者诈愚，勇者苦怯，或则以杀，或则以伤。不有王者作，人之相食且尽矣。故先王立礼，则天之明，因地之性。刑罚威狱，以类天之震曜杀戮也；温慈惠和，以效天之生殖长育也。大刑用甲兵，其次用斧钺，中刑用刀锯，其次用钻凿。薄刑用鞭朴。大者陈诸原野，小者致之市朝。杀人者死，然后人莫敢杀；伤人者刑，然后人莫敢伤。弱寡愚怯之民，有所赖矣。故曰：鞭朴不可弛于家，刑罚不可废于国，征伐不可偃于天下也。若曰有赦焉，有赎焉，是皆仁者之过也。昔王符有言曰：“贼良民之甚者，莫大于数赦赎。赦赎数，则恶人昌而善人伤矣。”其论甚详，前哲称之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">则天之明：</span>则在此作动词，意为效法。整句有《左传·昭公二十五年》“则天之明，因地之性”的用语。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">鞭朴：</span>鞭子和扑杖，借指小刑。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">王符：</span>东汉思想家。下引主张见其《潜夫论·述赦》，本文引语有撮要。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我从制度遗迹追考古代贤王制定刑法的用意，在于保全人命、造福百姓。物有种类，同类就会成群，成群难免彼此争夺，争起来就互相伤害。强的胁迫弱的，人多的凌暴人少的，聪明的欺诈愚钝的，勇猛的欺压怯弱的，有的杀人，有的伤人。没有王者兴起，人与人争到最后就像吞食殆尽一样。所以先王立礼，效法上天显明的法则，顺应大地的习性。刑罚、威禁和狱讼取法天空的雷震电耀和肃杀，温慈恩惠的措施取法上天的生养长育。最重的刑用兵戎，其次用斧钺；中等的刑用刀锯，其次用钻凿；轻刑用鞭和木条。大刑在旷野施行，小刑在街市朝廷办理。杀人的要处死，人们才不敢杀人；伤人的要受刑，人们才不敢伤人。弱小、寡少、愚钝和怯弱的人就有所凭赖了。所以说家里不能放松鞭杖，国内不能废除刑罚，天下不能停止征讨。提出赦免和赎罪，都是仁慈的人做过了头。王符说，祸害良民最厉害的事，莫过于频繁赦罪和赎刑；频频赦赎，恶人就猖獗，善人就受伤害。他论得非常详尽，前代贤者称许他。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第八首 · 续2</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然今日之事，又甚于古。且国之大祀，皆有期日，天下所与知也。必以是时而赦，是启人以恶也。挟其奸邪，以逞其欲，脱身而行，避吏幽远，天波一洒，复为编户者，所至而见也。何百神受职之年，有椎埋为奸之弊？商旅或不敢越疆，孤嫠或不敢出户，此冥冥之民无告之甚也。又衣冠子孙，负势驰骋，禽虏下户，贪暴无厌。己之赎金无穷，而人之肌肉有尽，孰能以敲朴之苦，易铢两之罚哉？此又冥冥之民无告之甚也。与其赦之，曷若使畏而不犯？与其赎之，曷若使耻而不为？幸赦而奸，卒以不悛，人鬼以怒，死亡以亟，非所以恤之也。幸赎而恶，终以不悔，辱其祖考，堕其门阀，非所以优之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">天波：</span>朝廷自上而下施予的恩泽，此处指颁行赦令。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">椎埋：</span>用椎击杀而埋尸，泛指杀人劫掠。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">孤嫠：</span>失去丈夫而孤身的妇人。嫠，寡妇。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">敲朴：</span>木杖、鞭杖，借指击打和刑责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>然而今天的弊害比古代还深。国家大祭都有日期，世上人都知道。如果肯定在那时颁赦，就等于诱人作恶。有人怀着奸邪图快其欲，脱身逃去，躲开追捕到了远僻之地，朝廷一施恩赦，他们又重新做编户民，所到之处都能遇见。为什么百神承受大祭的年份，反倒有杀人掩埋等恶事？有的商旅不敢跨越边界，有的孤寡妇人不敢出门，可见广大百姓无处诉冤到了何等地步！又有官宦人家的子孙倚势横行，像擒获俘虏一样欺压下等户，贪暴无厌。他们可缴的赎金没有穷尽，别人的血肉却有止境，谁能用几铢几两的罚金抵偿他人遭敲打的痛苦？这又是默默受害的民众无处诉冤到了何等地步！赦了罪，何如让人从开始就畏惧而不犯？准赎刑，何如让人知耻而不做？仗着会被赦就犯罪，始终不肯改过，人和鬼神都发怒，死亡就会很快到来，无法达到怜恤的用意。仗着可以赎刑而作恶，始终不肯悔改，辱没祖先，败坏家门，也无法达到优待的用意。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">第八首 · 续3</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文中子曰：“无赦之国，其刑必平。”兹诸葛亮所以治蜀也。古者公族，其有死罪，则磬于甸人。其刑罪则纤剸，亦告于甸人。狱成，有司谳于公，公三宥之，不对，走出，致刑于甸人。故曰：公族之罪，虽亲不以犯有司，正术也，所以体百姓也。公族尚然，况其下者乎？傥留神明，以义割恩，示天下以大公，则万世永赖矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">文中子：</span>隋代王通的私谥。其言收入传世《中说》。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">磬于甸人：</span>引《礼记·文王世子》。磬指悬缢；甸人为管理郊野的官，掌处置宗族罪犯。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">纤剸：</span>纤剸读 jiān tuán，此处为身体之刑，诸家训释有别。承上句，施刑由甸人办理。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">谳于公：</span>将审结的案情、判决上报国君。谳，审刑或报请定案。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文中子说，不颁赦免的国家，定罪处刑一定公允。这就是诸葛亮治理蜀国所用的原则。古时君主的同族，有死罪就在甸人的管辖地处死；犯应施身体之刑的罪，也告知甸人，由甸人处置。案件审结后，主管官向国君报告。国君三次表示要宽宥，主管官不回答，快步退出，交由甸人执行刑罚。所以说同族的人犯了罪，君主即使与他亲近，也不为私情妨碍主管官。这是公正的治法，用以体恤百姓。对同族的人尚且这样，何况是地位更低的人？希望圣上留下心思，依公义割舍私恩，向天下显示最广大的公平，万代都可以依赖它。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册完整收录卷十八《安民策》第八首。底本采用《四部丛刊》影江南图书馆藏明刊本《直讲李先生文集》，取识典古籍录文，参照卷十八另一录本及《四库全书》本《旴江集》。统一常用简体与部分异体，标点、分段、今译与注释由本稿编订。</p><p>“非耆杀人”的“耆”按通假义排作“嗜”；“挟其奸邪”据四库本，四部丛刊转录有“狭”。公族罪段据《礼记·文王世子》调整断句。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK196/chapter/SBCK196_136">《安民策》第八首底本</a>：识典古籍所录四部丛刊本单篇。</li><li><a href="https://zh.wikisource.org/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十八">《直讲李先生文集》卷十八</a>：四部丛刊影江南图书馆藏明刊本录文，检核全卷与十首次序。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第3册书影</a>：中国国家图书馆藏明刊本书影，卷十八至十九在此册。</li><li><a href="https://www.shidianguji.com/zh/book/SK2344/chapter/1kfojx1j2h7vf">《旴江集》卷十八</a>：《四库全书》本对校。</li><li><a href="https://zh.wikisource.org/zh-hans/禮記/文王世子">《礼记·文王世子》</a>：核对甸人处置公族的引文、断句。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>三不欺 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">三不欺</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">德化、明察与刑政</span></p>
+  <p class="book-intro">王安石分别指出德、察、刑的限度，再说明三者怎样配合。读到西门豹治渠时，可以回看他为何仍把西门豹归入「任刑」一类。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>三种不欺与各自的限度</span></a></li><li><a href="#section-002"><span>德、察、刑怎样配合</span></a></li><li><a href="#section-003"><span>西门豹并非专任刑</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">三种不欺与各自的限度</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔论者曰：“君任德，则下不忍欺；君任察，则下不能欺；君任刑，则下不敢欺。”而遂以德、察、刑为次。盖未之尽也。此三人者之为政，皆足以有取于圣人矣，然未闻圣人为政之道也。夫未闻圣人为政之道而足以有取于圣人者，盖人得圣人之一端耳。且子贱之政使人不忍欺，古者任德之君，宜莫如尧也，然则驩兜犹或以类举于前，则德之使人不欺，岂可独任也哉？子产之政使人不能欺，夫君子可欺以其方，故使畜鱼而校人烹之，然则察之使人不欺，岂可独任也哉？西门豹之政使人不敢欺，夫不及于德而任刑以治，是孔子所谓“民免而无耻”者也，然则刑之使人不欺，岂可独任也哉？故曰：此三人者，未闻圣人为政之道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">任德、任察、任刑：</span>分别依靠德行感化、明察识奸和刑法威慑。任，倚重。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">子贱：</span>孔门弟子宓不齐，字子贱，曾治理鲁邑单父。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">驩兜：</span>尧舜传说中的人物。《尚书·尧典》记其荐共工。以类举，按同类而荐举，含以私党相引之意。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">子产：</span>春秋郑国执政，公孙侨，字子产。校人是池沼管理者。《孟子·万章上》载他烹掉本应放养的鱼，谎称已将鱼放生。可欺以其方，可以用合乎情理的说辞骗过。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">民免而无耻：</span>《论语·为政》语。百姓只求避开惩罚，内心没有羞耻感。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前论者说：「君主依靠德行，臣民不忍心欺骗；君主依靠明察，臣民无法欺骗；君主依靠刑法，臣民不敢欺骗。」于是把德、察、刑排出了高下。这番议论恐怕没有把道理说尽。这三人的治理各有可取于圣人的地方，却还没有掌握圣人为政的方法。没有掌握完整方法，却仍有从圣人那里可取的地方，是因为他们各自只得到圣人之道的一端。子贱的治理使人不忍欺骗。古代凭德行治理的君主，大概谁也比不上尧了，可驩兜有时仍在尧面前荐举自己一类的人。可见德行虽能使人不欺，怎么可以只靠德行呢？子产的治理使人无法欺骗。然而君子也会被貌似合乎情理的话骗过，所以子产叫人养鱼，管理池沼的人却把鱼煮了。可见明察虽能使人不欺，怎么可以只靠明察呢？西门豹的治理使人不敢欺骗。顾不到德行，只倚赖刑法来治理，正是孔子所说的「百姓只求免罚，却没有羞耻心」。可见刑法虽能使人不欺，怎么可以只靠刑法呢？所以说，这三个人还没有掌握圣人为政的方法。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">德、察、刑怎样配合</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然圣人之道，有出此三者乎？亦兼用之而已。昔者尧、舜之时，比屋之民，皆足以封，则民可谓不忍欺矣。放齐以丹朱称于前，曰：“嚚讼，可乎？”则民可谓不能欺矣。四罪而天下咸服，则民可谓不敢欺矣。故任德则有不可化者，任察则有不可周者，任刑则有不可服者。然则子贱之政无以正暴恶，子产之政无以周隐微，西门豹之政无以渐柔良，然而三人者能以治者，盖足以治小具而高乱世耳，使当尧、舜之时所大治者，则岂足用哉？盖圣人之政，仁足以使民不忍欺，智足以使民不能欺，政足以使民不敢欺，然后天下无或欺之者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">比屋：</span>家家相邻，指家家户户。足以封，德行够得上受封。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">放齐、丹朱：</span>按《尚书·尧典》，放齐向尧推荐他的儿子丹朱。嚚讼，愚顽而好争。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">四罪：</span>《尚书·舜典》所载流共工、放驩兜、窜三苗、殛鲧。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">渐柔良：</span>渐读 jiān，本指浸润。这里说以德浸润本来温顺善良的人。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">小具：</span>小规模、有限的治理事务，与下文「大治」相对。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>然而，圣人的方法还另有超出这三种的手段吗？也只是把它们一同运用罢了。从前尧、舜治世，家家户户都有足以受封的人，就可以说百姓不忍心欺骗。放齐在尧面前称荐丹朱，尧指出丹朱顽愚好讼，这岂可用呢？这可以说百姓骗不了尧。惩处了四个有罪的人，天下都信服，就可以说百姓不敢欺骗了。所以，依靠德行就有人不能被感化，依靠明察就有看不周全的地方，依靠刑罚就有人不能真心服从。这样看，子贱的办法无力纠正暴虐邪恶，子产的办法无从查遍隐蔽细微的事，西门豹的办法不能浸润温顺善良的人。然而三人之所以能把地方治好，大抵是他们的方法足以料理小规模事务，胜过乱世的治理罢了。若让他们担负尧、舜那样的全面治理，哪里够用呢？圣人为政，以仁德使百姓不忍欺骗，以明智使百姓不能欺骗，以严明政令使百姓不敢欺骗。这样，天下才不会有人欺骗他。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">西门豹并非专任刑</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：“刑亦足任以治乎？”曰：所任者，盖亦非专用之而足以治也。豹治十二渠以利民，至乎汉吏不能废，民以为西门君所为，不从吏以废也，则豹之德亦足以感于民心矣。然则尚刑，故曰任刑焉耳。使无以怀之，而惟刑之见，则民岂得或不能欺之哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">西门豹、十二渠：</span>战国魏国邺令。十二渠为引漳水灌溉的工程，事见《史记·滑稽列传》褚少孙补记。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">怀之：</span>使百姓感念、归附。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">惟刑之见：</span>只让民众见到刑罚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：「刑法也足以凭借它来治理吗？」我说：所说的倚重，并不等于只用它就足以治理。西门豹开治十二条水渠，给百姓带来好处，到汉代官吏也不能废掉这些水渠。百姓认为是西门君建的，不听从官吏把它们废掉。可见西门豹的德行也足以打动民心。只因他特别重视刑法，所以说他倚重刑法罢了。假如他没有什么能让百姓感念，只让他们看见刑罚，那么百姓难道就没有能骗过他的人了吗？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《王临川集》卷六十七的标点录文为底本，对校四库本及《四部丛刊》影印本的识典录文。底本作「驩兜犹式以类举」，两对校录文作「驩兜犹或以类举」，本册取「或」。丹朱一事，两对校本均写「驩兜」，底本作「放齐」，与《尚书·尧典》所记举荐丹朱者相合，故保留。「嚚讼」在《尧典》中是尧用来驳回举荐的话，此文将问答压缩，不能按一个人的整句原话理解。</p><p>《史记》附载三位地方官的不欺之说，也记西门豹兴修水渠及百姓反对废渠。本篇借尧、舜及三位地方官说明治理原则，理想化的尧舜治世属于本文的论证设定。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7067#%E4%B8%89%E4%B8%8D%E6%AC%BA">《王临川集》卷67 · 三不欺</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7067">《临川文集》（四库全书本）卷67</a>：同卷对校录文。</li><li><a href="https://www.shidianguji.com/zh/book/SBCK203/chapter/SBCK203_2629">识典古籍 · 《临川先生文集》卷六十七《三不欺》</a>：四部丛刊本图文对照。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8">《尚书·尧典、舜典》</a>：荐丹朱、共工及四罪的原典定位。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%AD%9F%E5%AD%90/%E8%90%AC%E7%AB%A0%E4%B8%8A">《孟子·万章上》</a>：子产受欺故事。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7126">《史记·滑稽列传》</a>：三不欺说及西门豹兴水利。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

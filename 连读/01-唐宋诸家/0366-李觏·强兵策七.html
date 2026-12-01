@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>强兵策第七 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">强兵策第七</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">养士与临敌易将</span></p>
+  <p class="book-intro">李觏把将帅和士卒的互信视作长久积累的结果。他用即墨、长平和崤之战说明，临敌换将的得失不能只按一战胜负判断。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>将帅怎样得士卒之心</span></a></li><li><a href="#section-002"><span>临阵更换的代价</span></a></li><li><a href="#section-003"><span>先看人，再看胜败</span></a></li><li><a href="#section-004"><span>败将有再用的先例</span></a></li><li><a href="#section-005"><span>持久责成与赏罚</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">将帅怎样得士卒之心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国之所以为国，能择将也；将之所以为将，能养士也。人莫不爱身，而以身当矢石，莫不爱死，而以死卫社稷者，厚无所往也。故曰：视卒如婴儿，故可与之赴溪；视卒如爱子，故可与之俱死。吴起吮疽而战不旋踵，李广与士卒共饮食，而爱乐为用。亲非父母也，伦非兄弟也，然而所以抚循尽得其欢心者，非一朝一夕之事也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">厚无所往：</span>厚恩积累深厚而遍及众人。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">赴溪：</span>奔赴溪谷险处，语见《孙子·地形》。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">吮疽：</span>用口吸脓疮，典见《史记·孙子吴起列传》。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">抚循：</span>安抚、慰劳。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家能立，是因会选择将领；将领能成事，是因会养护士卒。人人爱惜身体，却肯拿身体挡箭矢飞石；人人不愿死，却肯为保卫国家赴死，是因为将领给他们的厚恩深而无所不到。所以说，把士卒看作婴儿，便可同他们一道奔赴险地；把士卒看作爱子，便可同他们一起赴死。吴起为士卒吮吸疮脓，士卒战时便不退缩。李广和士卒一同饮食，深得爱戴，士卒乐为效力。亲密并非由于是父母，情分也并非由于是兄弟。将领能抚慰安定士卒，把他们的心都赢得，是日积月累的结果。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">临阵更换的代价</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故临敌易将，兵家所忌。彼其推恩信，分甘苦，旷日持久，上下亲矣，犹不能以有功，一旦而易之，则虽贤矣，虽仁矣，上恩不可一言而洽也，下情不可一顾而通也，卒然用之，则安能以有为哉？马之驰矣，而断其蹄，虽代以骥足，弗能行也。子之孩矣，而逐其乳，虽继以毛嫱，弗能育也。昔燕以骑劫代乐毅，遂有即墨之败，七十余城尽反于齐；赵以马服子代廉颇，遂有长平之降，四十万众皆坑于秦。功或不可早建，事或不可速成，亦明主所宜察也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">毛嫱：</span>古代传说中的美女。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">马服子：</span>赵奢受封马服君。马服子即其子赵括。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以兵家忌讳面对敌人时更换将帅。将领推行恩惠和信用，同士卒分甘共苦，经历长久，上下亲睦，尚且未能立功。一天之内将他换掉，新将纵然贤明仁厚，上面的恩意也不能靠一句话遍及下面，下面的情实也不能看一眼便明白。仓促用他，哪里能做出成绩？奔跑中的马被截断蹄足，即使换上千里马的脚，也走不了。小孩刚在幼年，逐掉乳母，换美人毛嫱来也养不了。从前燕用骑劫换掉乐毅，就有即墨之败，七十多城都回到齐国；赵用马服君的儿子赵括替掉廉颇，便有长平投降，四十万军士被秦坑杀。军事功绩有时立不了那么早，事情有时成不了那么快，正是明主应当察明的。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">先看人，再看胜败</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃观今之易将，诚以败衄不称故也。夫任人当审其贤不贤，未可责其胜不胜也。不贤而胜，非国之福也，适所以召敌也；贤而不胜，非国之患也，适所以儆之也。使彼胜而骄，我败而怒，以无功之将，用无功之士，竭智尽力，以求洒耻，则不知山之有高，石之有坚，水之有溺，火之有焚，死之可畏，生之可怀矣，孰能当其锋哉？吴子谓魏武侯曰：人有短长，气有盛衰，君试发无功者三万人，臣率以尝之，其可乎？今使一死贼于旷野，千人追之，莫不枭视狼顾，何者？恐其暴起而害已也。是则一人投命，足惧千夫，故其以三万人而破秦十万众也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">不称：</span>不能胜任职责。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">洒耻：</span>洗雪耻辱。洒在此读 xǐ。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">枭视狼顾：</span>像枭鸟警视、像狼回顾，形容提防对方暴起。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我看今天更换将帅，确是因为他们兵败，不能胜任。但任用一个人应先看他是否贤能，不能先按他一仗打赢打输来定。无能而得胜，并非国家的福气，反而会招来敌人；贤能而没有取胜，未必是国家的祸患，正可使人知所警惕。让对方获胜而骄傲，我们因兵败而奋激，用未立过功的将领和士卒，竭智尽力洗掉耻辱，他们就不觉得山高、石硬、水能淹人、火能烧人、死亡可怕、生命可恋，谁抵挡得住他们的锋锐？吴起对魏武侯说，人有长短，士气有盛衰，请试拨三万没有功劳的人，由我带领试试，可以吗？让一个决心拼死的贼人在旷野上，一千人追他，人人回头张望、警惕戒备，怕他突然奋起伤及自己。一个不惜命的人能使千人心惊，所以吴起能用三万人打破秦军十万人。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">败将有再用的先例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今以败而易之，是古名将无败者乎？孟明视败于崤，而秦伯复其位，方有焚舟之报；荀林父败于邲，而晋侯赦其罪，卒致曲梁之功。弃瑕录用，古之道也。若贤而易之，是虽有过人之畧，无所复用，斯足以快盗心而已矣。不贤而易之，是去剧就闲，如释负担，斯足以遂其私而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">崤：</span>读 xiáo。秦将孟明视在崤地败于晋军。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">邲：</span>读 bì。邲之战荀林父统晋军败于楚。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">弃瑕录用：</span>不拘过去的过失，仍收用有才之人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在打了败仗就把将换掉，难道古代名将都没打过败仗？孟明视在崤战败，秦伯给他复职，后来才有渡河焚舟、报复晋国之事。荀林父在邲战败，晋侯赦免他的罪，终于有曲梁的功绩。丢开过失而取用人才，是古人的办法。如果将领贤能却被换掉，那么他虽有超过常人的谋略，再无地方施展，不过使敌贼快意罢了。如果将领不贤而被换掉，从繁难的职务转到闲散职位，如同卸去负担，不过遂了他个人的心愿。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">持久责成与赏罚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后之人将曰：苟胜焉，何恤乎富贵？苟负焉，不过一左迁而已。任之不甚久，责之不甚重，人或苟且，将焉用之？幸而天威在上，盗不敢前。如使易将之际，群情未安，约束未定，谋未及周，备未及设，而犬羊乘之，祸亦不可测也。诚能注意贤才，期之远大，一胜勿遽赏，贼平之后，则茅土存焉；一败勿遽罚，事终不济，则鈇钺存焉。困兽犹斗，况大将乎？是则耻不足洒，而贼不足平也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">左迁：</span>降职，古代以右为尊，故称。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">茅土：</span>古代封爵授土以茅包土，用以代指封爵赐土。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">鈇钺：</span>刑斧，此处代指军法惩处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后任会说，赢了何愁没有富贵，输了也不过被降一级。任职时间不长，担的责任不重，人可能敷衍，这样的将领哪里用得上？幸好天子的威势镇得住，贼人不敢上前。但若在换将时人心未安，号令未定，谋划还没周全，防备还没布置，敌人就趁隙而来，灾祸不可预料。果真重用贤才，对他有长远期待，胜了一次不要匆忙奖赏，敌人平定之后自有封赏；败了一次不要急着处罚，事情最终办不成也还有军法。困兽尚且搏斗，何况大将？如此，耻辱不难洗雪，贼寇不难平定。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文取《旴江集》四库本卷十七，参校四部丛刊明刊录文和识典所列标点。按文意分节，字形以简体通行字为主。「呉」归作「吴」。「鈇钺」保留本字，指刑具。「厚无所往」依本句与下文所引吴起、李广事理解为厚恩深入，无处不在。今译和随文注为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/旴江集_%28四庫全書本%29/卷17">《旴江集》四库全书本卷十七</a>：底本，四库本录文</li><li><a href="https://wk.100ke.info/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十七">四部丛刊景明刊《直讲李先生文集》卷十七</a>：参校旧本录文</li><li><a href="https://www.shidianguji.com/book/NA13087/chapter/1m8pdxfuon6di">明刊《直讲李先生文集》卷十七</a>：识典古籍所收原版及标点录文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

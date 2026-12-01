@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="契嵩"/>
+<title>非韩·第十七篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">非韩·第十七篇</h1>
+  <p class="book-meta">北宋　契嵩<span class="book-subtitle">《非韩》组篇之 17／30</span></p>
+  <p class="book-intro">本篇属于指南所列《非韩》。从「与孟简书和大颠问道」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下卷 · 第十七 · 与孟简书和大颠问道</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下卷 · 第十七 · 与孟简书和大颠问道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩子与孟简尚书书曰：来示云有人传愈近少奉释氏者，传者之妄也。潮州时，有一老僧号大颠，颇聪明，识道理，实能外形骸，以理自胜，不为事物侵乱。要自以为难得，因与往来。及祭神至海上，遂造其庐。及来袁州，留衣与之别，乃人之情，非崇信其法，求福田利益也。噫！韩子虽强为之言，务欲自掩，岂觉其言愈多而其迹愈见？韩子谓大颠实能外形骸而以理自胜，不为事物侵乱也者，韩子虽谓人情且尔，亦何免己信其法也矣。夫佛教至论乎福田利益者，正以顺理为福，得性如法，不为外物所惑，为最利益也。韩子与大颠游。其预谈理论性，已厕其福田利益矣。韩子何不思以为感，乃复云云。吾少时读大颠禅师书，见其谓韩子尝问大颠曰：云何为道？大颠即默然良久。韩子未及谕旨。其弟子三平者遂击其床。大颠顾谓三平：何为？三平曰：先以定动，后以智拔。韩子即曰：愈虽问道于师，乃在此上人处得入。遂拜之。以斯验韩子所谓以理自胜者是也。韩子虽巧说多端欲护其儒名，亦何以逃识者之所见笑耶。大凡事不知即已，不信即休，乌有知其道之如此，信其徒之如是，而反排其师，忍毁其法？君子处心岂当然乎？大颠者，佛之弟子也。佛者，大颠之师也。夫弟子之道，固从其师之所得也。韩子善其弟子之道，而必斥其师，犹重人子孙之义方，而轻其祖祢，孰谓韩子知礼乎？</p><p>又曰：积善积恶，殃庆各自以其类至，何有去圣人之道，舍先王之法，而从夷狄之教，以求福利也？此韩子未之思也。夫圣人之道，善而已矣。先王之法，治而已矣。佛以五戒劝世，岂欲其乱耶？佛以十善导人，岂欲其恶乎？书曰：为善不同，同归于治。是岂不然哉？若其教人解情妄，捐身世，修洁乎神明，此乃吾佛大圣人之大观，治其大患，以神道设教者也。其为善抑又至矣，深矣，广大悉备矣，不可以世道辄较也。孔子曰：君子之于天下也，无适也，无莫也，义之与比。义也者，理也。谓君子理当即与，不专此，不蔑彼。韩子徒见佛教之迹，不睹乎佛教圣人之所以为教之理，宜其苟排佛老也。文中子曰：观极谠议，知佛教可以一矣。此固韩子之不知也。</p><p>又曰：且彼佛者，果何人哉？其行事类君子耶？小人耶？若君子也，必不妄加祸于守道之人。如小人也，其身已死，其鬼不灵云云。此乃韩子疑之之甚也。既未决其类君子小人，乌可辄便毁佛耶？其闾巷凡庸之人，最为无识，欲相诟辱也，犹知先探彼所短，果可骂者，乃始骂而扬之。今韩子疑佛，未辨其类君子之长，小人之短，便酷诋之，不亦暴而妄乎哉。几不若彼闾巷之人为意之审也。谓佛为大圣人，犹不足以尽佛，况君子小人耶？虽古今愚鄙之人，皆知佛非可类夫君子小人，而韩子独以君子小人类佛，又况疑之而自不决乎？诚可笑也。又曰：天地神祇，昭布森列，非可诬也，又肯令其鬼行胸臆，作威福于其间哉？夫天地神祇，诚不可诬，固如韩子之言。但其欲赖天地神祇，不令鬼作威福，此又韩子识理不至也。苟自知其所知诣理，理当斥，斥之。理不当斥，则不斥。知明则不待外助。理当则天地自顺。吾辈于事，是非抑扬，特资此矣。不类韩子外引神祇，以为呪矢而赖之也。易曰：先天而天弗违，后天而奉天时。天且弗违，况于人乎？况于鬼神乎？韩子之徒，何尝仿佛见乎圣人之心耶？刘昀：唐书谓韩辈抵排佛、老，于道未弘，诚不私也。史臣之是非，不谬也矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">福田利益：</span>佛教以可由德行等积功的所缘称为福田。契嵩在此强调顺理、得性，是最高的益处。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">三平：</span>指大颠的弟子三平义忠。问道故事是契嵩所引禅门记述。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">刘昀：</span>底本作“昀”，指《旧唐书》署名主持者刘昫。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈写信给尚书孟简说，来信说有人传我近来有点信奉佛教，传话人妄说了。我在潮州时有个老僧，号大颠，相当聪明，通晓道理，真能超乎形体，以道理克服自己，不被外界事物侵扰。他自己觉得这种境界难得，我就和他交往。去海边祭神时，我便拜访他的居所。后来到袁州，留件衣服给他作别，这是人之常情，并非崇信他的法来求福田利益。唉，韩愈勉强这么说，力图掩饰自己，岂不知越说越多，事迹反而越分明？他说大颠能超乎形体，以理自胜，不为外物扰乱，即使说是人情，也是自己信他的法。佛教论最大的福田利益，恰是把顺理当作福，以领会本性、合乎法则、不受外物迷惑为最大利益。韩愈和大颠交游，参与谈理、讨论性，已经涉入佛教所谓福田利益。韩愈为什么不仔细思考，自己受了什么感动，却再这样说？我年轻时读大颠禅师的书，记载韩愈曾向大颠问什么是道。大颠沉默了很久，韩愈还没领会，弟子三平便敲了大颠的坐榻。大颠转身问他为什么这么做，三平说先用定发动他，再用智慧提拔他。韩愈说我虽向大师问道，却是从这位上人那里得到的门径，于是向他行礼。这可印证韩愈所谓以理自胜。韩愈再怎么说花样繁多的话，要维护儒者名声，怎么能逃过明白人的讥笑？不知就罢了，不信也罢了，既知其道如此，又信奉行这道的弟子，怎会反而排斥他的老师、忍心毁谤他的教法？君子该存这样的心吗？大颠是佛的弟子，佛是大颠的老师，弟子的道，是从老师那学来的。韩愈赞成弟子的道而一定要排斥他的老师，犹如尊重别人子孙所守的正道却轻视他们的祖先，谁说韩愈懂礼？</p><p>他又说，积善积恶，祸福各依其类别到来，哪里需要弃圣人之道、舍先王之法，跟随异域的教派来求福利？这话欠思考。圣人之道不过在善，先王之法不过在治。佛以五戒劝导世人，岂是想叫他们作乱？以十善引导人，岂是想叫他们行恶？《书》说，行善做法不同，结果却同归于治理。这不就是吗？佛教导人解脱执妄，放下身世，修得精神清净，是佛这位大圣人的深远眼光，用神道施教以治人最大祸患。这样的善尤其深至，广博齐备，不能拿世间的道轻易相比。孔子说君子对天下之事没有固定赞成或反对的，只以义为准。义就是理，合乎道理就赞成，不偏执此而轻蔑彼。韩愈只看见佛教外在的表现，没看见佛这位圣人施教背后的道理，难怪随便排斥佛老。文中子说，读《极讜议》知道佛教和其他的教化可以统一。韩愈不懂这一点。</p><p>他又说，佛究竟是怎样的人？所作所为像君子还是小人？若是君子，必不会妄降祸给守道的人。若是小人，早已死了，死后之鬼也不会显灵。这是怀疑到极点。既没确定佛到底像君子或小人，怎能随便毁谤？街巷的庸人最无见识，想辱骂别人还知道先探查他的短处，一定有可骂的才骂。韩愈怀疑佛，还没辨明佛是有君子的长处还是有小人的短处，便狠骂他，不是暴烈而妄为吗？还不及街巷的人想得仔细。即使说佛是大圣人，也不足以说尽，何况用君子小人一决高下？古今愚鄙人都知道佛不能和君子小人归为一类，唯独韩愈用君子小人来比佛，又犹疑不决，着实可笑。他还说，天地的神明众多，昭明排列，不能欺骗，又岂肯放任佛的鬼魂随心所欲在其间作威降福？天地神明的确如韩愈所说不可欺骗。但他想依靠天地神明制鬼，见识又没有通达道理。假如自己是真有了认识，合乎道理，该斥就斥，不该斥就不斥。认识清楚，不需外援，道理适当，天地自然顺应。我们判断、贬抑或表扬事物，只凭这一点。韩愈却外引神明发誓、依赖他们。《易》说，行动在天意之前，天也不违背他，在天意之后，便奉行合于天道的时序。天尚且不违背他，何况人乃至鬼神呢？韩愈一派，什么时候能略见圣人的心意？刘昫《唐书》说韩愈等人抵斥佛老，对道的理解不广大。这确是公论，史臣的判断并没错。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《非韩·第十七篇》。</p><p>组篇导读　北宋僧人契嵩以经史为据，逐篇评议韩愈《原道》《原性》《原人》等论说，也评到书信、表奏、碑志及仕宦行事。第一篇专辩《原道》，涉及道德与仁义的次序、道的传授及儒释道对人伦和治理的作用。全书为上、中、下三卷，本册收自序和三十篇全篇。</p><p>组篇校读　以 CBETA《大正藏》T52 no. 2115《镡津文集》卷十四至十六为文字底本，与《钦定四库全书》本《镡津集》卷十七至十九逐篇核定范围、对齐正文和参照标点。上卷包含自序及第一篇，中卷第二至第十三篇，下卷第十四至第三十篇。</p><p>古籍原以数字编号。组篇按议题为各篇补题，第一篇另分小节。原文繁转简，个别底本夹注加〔〕，移除电子版脚注回指标记。保留底本用字及分歧。如第一篇《说卦》前有“昧或作衰”夹注，第六篇“杀或救字”，第十四篇“马遂”，第十五篇“汉孝景”，第二十五篇“晋泰熙之五载”，相关疑义见各篇注释。引文按契嵩书录。今译按组篇原文编写，书中宗教论述和史例均依作者论证语境理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2115/14">CBETA《大正藏》T52 no. 2115 卷十四</a>：《非韩上》，含自序及第一篇。</li><li><a href="https://deerpark.app/cbeta/T2115/15">CBETA《大正藏》T52 no. 2115 卷十五</a>：《非韩中》，第二至第十三篇。</li><li><a href="https://deerpark.app/cbeta/T2115/16">CBETA《大正藏》T52 no. 2115 卷十六</a>：《非韩下》，第十四至第三十篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1k05yw3cdzeau">《钦定四库全书》本《镡津集》卷十七</a>：异本对照，自序及第一篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m1ff2j685j5a">《钦定四库全书》本《镡津集》卷十八</a>：异本对照，第二至第十三篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m12r1dei30oe">《钦定四库全书》本《镡津集》卷十九</a>：异本对照，第十四至第三十篇。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

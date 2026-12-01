@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王充"/>
+<title>实知 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">实知</h1>
+  <p class="book-meta">东汉　王充</p>
+  <p class="book-intro">孔子真的预知秦始皇和董仲舒吗？圣人能隔着一堵墙辨认陌生人吗？王充在《论衡》卷二十六《实知篇》中查访古事、辨析传闻，并从经验、推论与求学出发，说明在什么条件下能知道一件事。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>先知之说与谶书</span></a></li><li><a href="#section-002"><span>核查始皇行程和预言出处</span></a></li><li><a href="#section-003"><span>从眼前的征兆推断后来</span></a></li><li><a href="#section-004"><span>早慧算不算生而知之</span></a></li><li><a href="#section-005"><span>听见声音也有辨识的限度</span></a></li><li><a href="#section-006"><span>听牛鸣、识鸟兽与隐而不显的见闻</span></a></li><li><a href="#section-007"><span>神童传说经得起核查吗</span></a></li><li><a href="#section-008"><span>贤人与圣人的知觉同有凭借</span></a></li><li><a href="#section-009"><span>难知可以求，绝无凭据便无从知道</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">先知之说与谶书</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>儒者论圣人，以为前知千岁，后知万世，有独见之明，独听之聪，事来则名，不学自知，不问自晓。故称圣则神矣，若蓍龟之知吉凶，蓍草称神，龟称灵矣。贤者才下不能及，智劣不能料，故谓之贤。夫名异则实殊，质同则称钧。以圣名论之，知圣人卓绝，与贤殊也。</p><p>孔子将死，遗谶书曰：“不知何一男子，自谓秦始皇，上我之堂，踞我之床，颠倒我衣裳，至沙丘而亡。”其后秦王兼吞天下，号始皇，巡狩至鲁，观孔子宅，乃至沙丘，道病而崩。又曰：“董仲舒乱我书。”其后江都相董仲舒，论思《春秋》，造著传记。又书曰：“亡秦者胡也。”其后二世胡亥竟亡天下。用三者论之，圣人后知万世之效也。孔子生不知其父，若母匿之，吹律自知殷宋大夫子氏之世也。不案图书，不闻人言，吹律精思，自知其世，圣人前知千岁之验也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">独见、独听：</span>指传说中只有圣人具有的特殊感知能力。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">蓍龟：</span>蓍草和龟甲，古人用来占卜。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">谶书：</span>记载预言、暗语及其所谓应验的文书。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">吹律：</span>吹奏用来定音的律管。王充下文据此指出，故事本身也借助了某种手段。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">子氏：</span>商王室为子姓，宋国君主及相应贵族出于商王室。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>儒生谈论圣人，认为圣人向前知道一千年的事，向后知道万世的事，能独自看见别人看不见的东西、听见别人听不见的声音。事物一出现便能叫出它的名字，无须学习、请问便能明白。因此一说到“圣”，也就说到“神”，仿佛用蓍草和龟甲就可以知道吉凶，所以蓍称神，龟称灵。贤人才能和智力都低一等，不能和圣人相比，也不能预料这些事，因此只称作贤人。名号有别，实际也应有别。资质相同，名号就应相同。照“圣”这个称号推论，圣人高出众人，和贤人有不同的才能。</p><p>相传孔子临死留下预言：“不知会有一个什么男子，自称秦始皇，登上我的厅堂，盘坐在我床上，搅乱我的衣裳，走到沙丘便死。”后来秦王兼并天下，号称始皇。他巡行至鲁地，观看孔子旧宅，到了沙丘，在半路生病去世。又有预言说：“董仲舒会搅乱我的书。”后来江都国相董仲舒研究《春秋》，写成了传注。另有文书记载：“灭掉秦朝的是胡。”后来秦二世胡亥果然丧失了天下。从这三件事看，仿佛证明圣人能预知万世。孔子出生后不知道自己的父亲是谁，像是母亲把此事瞒了起来。他吹律管，自行推知自己是殷商后裔、宋国子姓大夫一族的人。他没有翻查文书，也没听人告诉过他，全凭吹律管和深思便知道世系，这又仿佛证明圣人能追知千年前的事。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">核查始皇行程和预言出处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：此皆虚也。案神怪之言，皆在谶记，所表皆效图书。“亡秦者胡”，《河图》之文也。孔子条畅增益以表神怪，或后人诈记以明效验。高皇帝封吴王，送之，拊其背曰：“汉后五十年，东南有反者，岂汝邪？”</p><p>到景帝时，濞与七国通谋反汉。建此言者，或时观气见象，处其有反，不知主名。高祖见濞之勇，则谓之是。原此以论，孔子见始皇、仲舒，或时但言“将有观我之宅”、“乱我之书”者，后人见始皇入其宅，仲舒读其书，则增益其辞，著其主名。如孔子神而空见始皇、仲舒，则其自为殷后子氏之世，亦当默而知之，无为吹律以自定也。孔子不吹律，不能立其姓，及其见始皇，睹仲舒，亦复以吹律之类矣。案始皇本事，始皇不至鲁，安得上孔子之堂，踞孔子之床，颠倒孔子之衣裳乎？始皇三十七年十月癸丑出游，至云梦，望祀虞舜于九嶷。浮江下，观藉柯，度梅渚，过丹阳。至钱唐，临浙江，涛恶，乃西百二十里，从陕中度，上会稽，祭大禹，立石刊颂，望于南海。还过吴，从江乘渡，并海上，北至琅邪。自琅邪北至劳、成山，因至之罘，遂并海西，至平原津而病，崩于沙丘平台。既不至鲁，谶记何见而云始皇至鲁？至鲁未可知，其言孔子曰“不知何一男子”之言，亦未可用。“不知何一男子”之言不可用，则言“董仲舒乱我书”亦复不可信也。行事，文记谲常人言耳，非天地之书，则皆缘前因古，有所据状。如无闻见，则无所状。凡圣人见祸福也，亦揆端推类，原始见终，从闾巷论朝堂，由昭昭察冥冥。谶书秘文，远见未然，空虚暗昧，豫睹未有，达闻暂见，卓谲怪神，若非庸口所能言。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">吴王濞：</span>刘濞，汉高祖刘邦的侄子，汉景帝时七国之乱的主要发起者。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">《河图》：</span>古代托名河图的预言、符瑞文献。这里指引有“亡秦者胡”的传说。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">望祀：</span>向着祭祀对象所在的方位遥祭。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">陕中：</span>江面狭窄的地方。陕，在此通“狭”。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">劳、成山：</span>劳山和成山，在今山东沿海；《四部丛刊》本及《史记·秦始皇本纪》作“劳成山”。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">揆端推类：</span>估量已经显现的端倪，比较同类事件以作推断。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我说：这些都不可靠。查考这类神异说法，可见它们都出自谶记，所列的应验都用来印证预言文书。“灭掉秦朝的是胡”原是《河图》里的话。或许是孔子整理、增补这些话来显明神异，也可能是后人伪造记载，来说明预言果然应验。汉高祖封刘濞为吴王，送他出发时拍着他的背说：“汉朝立国五十年后，东南会有人造反，难道就是你吗？”</p><p>到汉景帝时，刘濞联合七国诸侯谋反。说出这个预言的人，或许是看见某种云气和征象，判断那里会有叛乱，却不知道领头的人是谁。高祖见刘濞勇武，便猜是他。从这里推想，孔子说到始皇、仲舒，或许也只说将有人来看他的住宅、搅乱他的书。后人见始皇进了他的住宅，仲舒读了他的书，便增添措辞，把当事人的名字写了进去。如果孔子有神通，凭空看见了始皇和仲舒，也该悄然明白自己出于殷后子氏，又何必吹律管来确定呢？孔子须吹律管才能确定姓族，那么他预见始皇、仲舒，想来也凭借了类似吹律管的手段。查始皇本人的事迹，他并没有到鲁地，怎么能上孔子的堂，盘坐在他的床上，搅乱他的衣服？始皇三十七年十月癸丑出巡，到云梦，遥祭九嶷山的虞舜。沿江而下，看了藉柯，渡过梅渚，经过丹阳。到了钱唐面对浙江，江上波涛险恶，便向西百二十里，从窄处渡过，登会稽山祭祀大禹，刻石颂功，向南海遥祭。回来经过吴地，从江乘渡江，沿海向北到了琅邪。又从琅邪北行至劳山、成山，接着到之罘，再沿海西行，到平原津时病倒，在沙丘平台去世。既未到鲁地，谶记者凭什么说始皇到过呢？到鲁地这件事都无从证实，孔子说“不知会有一个什么男子”的话也就不足据。既然这句话不足据，“董仲舒会搅乱我的书”自然同样不可信。所传的行事和文书记载，只是普通人说的惊异之言。这些话并非天地降下的文书，都是缘于早先的事情，因袭旧事而有些根据。没有见闻，也便没有可叙述的情状。圣人判断祸福，也从端倪衡量同类的事，由开头推断结果，从里巷所见推论朝堂之事，由明白的线索察觉隐情。谶书记载的秘密话语，却仿佛远见尚未发生的事，凭空在幽暗中预见还没有的事，骤然便能听见、看见，奇异得好像一般人说不出来。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">从眼前的征兆推断后来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>放象事类以见祸，推原往验以处来事，贤者亦能，非独圣也。周公治鲁，太公知其后世当有削弱之患，太公治齐，周公睹其后世当有劫弑之祸：见法术之极，睹祸乱之前矣。纣作象箸而箕子讥，鲁以偶人葬而孔子叹，缘象箸见龙干之患，偶人睹殉葬之祸也。太公、周公俱见未然，箕子、孔子并睹未有，所由见方来者，贤圣同也。鲁侯老，太子弱，漆室之女倚柱而啸，由老弱之征，见败乱之兆也。妇人之知，尚能推类以见方来，况圣人君子，才高智明者乎！秦始皇十年，庄襄王母夏太后薨，孝文王后曰华阳后，与文王葬寿陵；夏太后子庄襄王葬于芷阳，故夏太后别葬杜陵，曰：“东望吾子，西望吾夫，后百年，旁当有万家邑。”</p><p>其后皆如其言。必以推类见方来为圣，漆室、夏太后圣也。秦昭王十年，樗里子卒，葬于渭南章台之东，曰：“后百年，当有天子宫挟我墓。”</p><p>至汉兴，长乐宫在其东，未央宫在其西，武库正值其墓，竟如其言。先知之效，见方来之验也。如以此效圣，樗里子圣人也。如非圣人，先知见方来不足以明圣，然则樗里子见天子宫挟其墓也，亦犹辛有知伊川之当戎。昔辛有过伊川，见被发而祭者，曰：“不及百年，此其戎乎！”</p><p>其后百年，晋迁陆浑之戎于伊川焉，竟如其言。辛有之知当戎，见被发之兆也。樗里子之见天子宫挟其墓，亦见博平之基也。韩信葬其母，亦行营高敞地，令其旁可置万家，其后竟有万家处其墓旁。故樗里子之见博平土有宫台之兆，犹韩信之睹高敞万家之台也。先知之见，方来之事，无达视洞听之聪明，皆案兆察迹，推原事类。春秋之时，卿大夫相与会遇，见动作之变，听言谈之诡，善则明吉祥之福，恶则处凶妖之祸。明福处祸，远图未然，无神怪之知，皆由兆类。以今论之，故夫可知之事者，思虑所能见也；不可知之事，不学不问不能知也。不学自知，不问自晓，古今行事，未之有也。夫可知之事，惟精思之，虽大无难；不可知之事，历心学问，虽小无易。故智能之士，不学不成，不问不知。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">象箸：</span>象牙筷子。箕子认为使用珍贵器具会引来更大的奢靡。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">龙干：</span>约指关龙逢与比干。两人分别因进谏夏桀、商纣被杀。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">漆室女：</span>春秋时鲁国漆室的女子，因预见国事有变而忧叹，事见刘向《列女传》。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">樗里子：</span>秦国宗室嬴疾，善谋，有关其墓葬的记载见《史记·樗里子甘茂列传》。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">被发：</span>披散头发。辛有按当时华夏礼俗判断，此举近于戎俗。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>按事物的样子和类别来预见祸患，推究以往的应验来判断将来的事，贤人也能做到。周公治理鲁国，姜太公知道鲁国后来会逐渐削弱；太公治理齐国，周公看出齐国后来会有君主遭劫持和杀害的祸患。他们看清治国办法走到尽头会怎样，在祸乱发生前就有所察觉。纣王做象牙筷子，箕子便提出批评；鲁国用人形偶像随葬，孔子便发出感叹。箕子从象牙筷子看见关龙逢、比干那样的祸患，孔子从偶像看出将有人被用来殉葬。太公、周公都看到了还没发生的事，箕子、孔子也都看到了还没有的事，贤人和圣人所凭借的道理相同。鲁侯衰老，太子年幼懦弱，漆室的一位女子倚柱长啸，她由国君和太子的情况看到了败乱的征兆。按当时人给妇女的评价，妇女尚能推比事例预见后来，何况才高智明的圣人君子？秦始皇十年，庄襄王的母亲夏太后去世。孝文王的王后华阳后与孝文王合葬寿陵，夏太后的儿子庄襄王葬在芷阳，因此夏太后另葬于杜陵。她说：“向东望见我儿子，向西望见我丈夫，百年以后，我墓旁会有一个上万户的城邑。”</p><p>后来的事都应了她的话。倘若能根据同类的事情推断未来便可称圣，漆室女和夏太后也是圣人。秦昭王十年，樗里子去世，葬在渭水以南章台以东。他说：“一百年后，会有天子的宫殿夹着我的墓。”</p><p>到了汉朝兴起，长乐宫在墓东，未央宫在墓西，武库正好处在墓的位置，竟如他所说。这像是先知和看见未来的证据。如果由此证明某人是圣人，樗里子就成了圣人。如果他不算圣人，预先看出事情的走向便不足以证明他是圣人。樗里子看出皇宫会夹着墓地，和辛有看出伊川会成为戎人的居地一样。以前辛有经过伊川，见有人披散头发祭祀，便说：“用不了百年，这里大概就要变成戎人的居地了。”</p><p>百年后，晋国把陆浑之戎迁居伊川，果然如辛有所说。他看出当地将成为戎人的居地，是见到了披发这个征兆。樗里子料到天子宫殿会夹着他的墓，也是看到了平坦宽阔的地基。韩信安葬母亲，也特意找高而宽广的地方，让墓旁足够安置上万户人家，后来果然有上万户人家住在墓旁。樗里子觉得广阔平坦之地适合建宫殿，犹如韩信看出又高又宽的地方容得下许多人家。所谓先知，也没有能看穿、听透的耳目，只是查验征兆和痕迹，考察同类事情的由来。春秋时卿大夫相会，见举止有变，听言谈反常，就据其好坏，判断将有吉庆或灾祸。他们判断吉凶、考虑尚未发生的事，都根据已有的征兆和事例。这样看来，可以推知的事，思虑就能知道；不能直接推知的事，不学习、不请问就不知道。不学自知、不问自明，古今的事例中都没有。可以推知的，仔细想想，事情再大也能想通；不能直接推知的，要费心学习和求问，事情再小也不容易明白。所以有才智的人，不学不能成，不问便不知。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">早慧算不算生而知之</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>难曰：夫项托年七岁教孔子，案七岁未入小学而教孔子，性自知也。孔子曰：“生而知之，上也。学而知之，其次也。”</p><p>夫言生而知之，不言学问，谓若项托之类也。王莽之时，勃海尹方年二十一，无所师友，性智开敏，明达六艺。魏都牧淳于仓奏：“方不学，得文能读诵，论义引《五经》文，文说议事厌合人之心。”</p><p>帝征方，使射蜚虫，策射无弗知者，天下谓之圣人。夫无所师友，明达六艺，本不学书，得文能读，此圣人也。不学自能，无师自达，非神如何？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">项托：</span>也作项橐，古代传说中的早慧孩童。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">小学：</span>古代幼童开始受教育的阶段，据礼书通常自八岁起。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">六艺：</span>此处指六经一类典籍及其义理。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">魏都牧：</span>王莽时主管魏都一方民政的官员。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">策射：</span>以策设题，考验应试者能否猜中所藏或未明说的事物。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：项托七岁就教孔子。照年龄说，七岁还未入小学，却能教孔子，这便是秉性使他自然知道。孔子说：“生来就知道，是上等；学习了才知道，在其次。”</p><p>说生下来便知道，没有说要学习请问，指的就是项托这样的人。王莽时，勃海郡有个尹方，二十一岁，没有老师或一起学习的朋友，却天资开明敏捷，能通晓六艺。魏都牧淳于仓上奏说：“尹方不曾学习，拿到文章就能诵读；讨论义理，可以引述《五经》原文；解说经文、议论事情，都正合人心。”</p><p>皇帝召来尹方，让他猜测飞虫；用策测验，他没有不知道的。天下人都说他是圣人。没有师友却通晓六艺，本来没学过文字，有文章便能读，这便是圣人。不学习便会，没有师傅便能通达，怎么能说这不是神呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">听见声音也有辨识的限度</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：虽无师友，亦已有所问受矣；不学书，已弄笔墨矣。儿始生产，耳目始开，虽有圣性，安能有知？项托七岁，其三四岁时，而受纳人言矣。尹方年二十一，其十四五时，多闻见矣。性敏才茂，独思无所据，不睹兆象，不见类验，却念百世之后，有马生牛，牛生驴，桃生李，李生梅，圣人能知之乎？臣弑君，子弑父，仁如颜渊，孝如曾参，勇如贲、育，辩如赐、予，圣人能见之乎？孔子曰：“其或继周者，虽百世可知也。”</p><p>又曰：“后生可畏，焉知来者之不如今也？”</p><p>论损益，言“可知”，称后生，言“焉知”。后生难处，损益易明也。此尚为远，非所听察也。使一人立于墙东，令之出声，使圣人听之墙西，能知其黑白、短长、乡里、姓字所自从出乎？沟有流澌，泽有枯骨，发首陋亡，肌肉腐绝，使圣人询之，能知其农商、老少、若所犯而坐死乎？</p><p>非圣人无知，其知无以知也。知无以知，非问不能知也。不能知，则贤圣所共病也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">贲、育：</span>孟贲和夏育，古代有名的勇士。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">赐、予：</span>端木赐与宰予，分别称子贡与宰我，均为孔门弟子。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">损益：</span>减省和增添。此处说旧礼在改朝换代时，有沿用处也有变动处。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">坐死：</span>因触犯罪名被判死罪。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我说：没有师友，也已经问过人、得到过教导；没有正式读过书，也已经碰过笔墨。孩子刚出生，耳目才开始接触外界，即使有成为圣人的资质，哪能已经知道这些事？项托到了七岁，三四岁时已经听进过别人的话。尹方到了二十一岁，十四五岁时早有许多见闻。人再敏捷有才，如果独自思索却没依据，既看不到征象，也找不到同类的事例，那么想象百世之后马生牛、牛生驴、桃树生李、李树生梅，圣人能知道这些事吗？至于臣子是否会杀君主、儿子是否会杀父亲，谁会像颜渊一样仁德、像曾参一样孝顺，像孟贲和夏育一样勇敢，像端木赐和宰予一样善辩，圣人能预见吗？孔子说：“若有接续周朝的，就是过一百代，也可以推知它的礼制。”</p><p>孔子又说：“年轻人值得敬畏，怎能知道后来的人赶不上今天的人呢？”</p><p>论礼制的增减，他说“可以知道”；讲年轻人，他说“怎能知道”。年轻人将来的表现难以判断，礼制的沿革容易推明。此事说得还远，并非紧靠耳听目察就能解决。让一个人站在墙东出声，请圣人在墙西听，能知道他肤色深浅、身材高矮、家乡和姓名来历吗？沟里有漂流的尸体，野泽中有枯骨，头发、面貌已难辨，皮肉腐烂，试请圣人查问，他能知道死者务农还是经商，年老还是年少，或犯过什么罪而被处死吗？</p><p>这是圣人没有可据以查知的线索，单靠已有才智便无从知道。没有线索，得问了才能知道。遇到无从推知的事，贤人、圣人都会感到为难。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">听牛鸣、识鸟兽与隐而不显的见闻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>难曰：詹何坐，弟子侍，有牛鸣于门外。弟子曰：“是黑牛也而白蹄。”詹何曰：“然。是黑牛也而白其蹄。”使人视之，果黑牛而以布裹其蹄。詹何贤者也，尚能听声而知其色。以圣人之智，反不能知乎？</p><p>曰：能知黑牛白其蹄，能知此牛谁之牛乎？白其蹄者以何事乎？夫术数直见一端，不能尽其实。虽审一事，曲辩问之，辄不能尽知。何则？不目见口问，不能尽知也。</p><p>鲁僖公二十九年，介葛卢来朝，舍于昌衍之上，闻牛鸣，曰：“是牛生三牺，皆已用矣。”或问：“何以知之？”曰：“其音云。”人问牛主，竟如其言。此复用术数，非知所能见也。广汉杨翁仲能听鸟兽之音，乘蹇马之野，田间有放眇马者，相去数里，鸣声相闻。翁仲谓其御曰：“彼放马目眇。”其御曰：“何以知之？”曰：“骂此辕中马蹇，此马亦骂之眇。”其御不信，往视之，目竟眇焉。翁仲之知马声，犹詹何、介葛卢之听牛鸣也。据术任数，相合其意，不达视听，遥见流目以察之也。夫听声有术，则察色有数矣。推用术数，若先闻见，众人不知，则谓神圣。若孔子之见兽，名之曰狌狌；太史公之见张良，似妇人之形矣。案孔子未尝见狌狌，至辄能名之，太史公与张良异世，而目见其形。使众人闻此言，则谓神而先知。然而孔子名狌狌，闻《昭人之歌》；太史公之见张良，观宣室之画也。</p><p>阴见默识，用思深秘。众人阔略，寡所意识，见贤圣之名物，则谓之神。推此以论，詹何见黑牛白蹄，犹此类也。彼不以术数，则先时闻见于外矣。方今占射事之工，据正术数，术数不中，集以人事，人事于术数而用之者，与神无异。詹何之徒，方今占射事者之类也。如以詹何之徒，性能知之，不用术数，是则巢居者先知风，穴处者先知雨，智明早成，项托、尹方其是也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">詹何：</span>古代传说中善于凭细微线索判断事物的人。此处的故事也见《吕氏春秋·精通》。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">术数：</span>此处兼指经验技巧与依征象、数理作推断的方法。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">介葛卢：</span>春秋时介国君主。来朝、听牛鸣的事见《左传》鲁僖公二十九年。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">三牺：</span>三头祭祀用的牲畜。牺，本指供祭祀用的纯色牲畜。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">狌狌：</span>狌读 xīng，同“猩”。先秦两汉典籍中传说的一种兽。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">太史公：</span>司马迁；说张良有妇人形貌，见《史记·留侯世家》篇末。宣室为汉代宫殿内室。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：詹何坐着，弟子陪在旁边，听到门外有牛叫。弟子说：“这是黑牛，但它的蹄子是白的。”詹何说：“对，是黑牛，蹄子发白。”让人出去看，果然是一头黑牛，蹄子用布裹着。詹何是贤人，尚能听声音知道牛的颜色。凭圣人的才智，反倒不能知道吗？</p><p>我说：能知道黑牛蹄白，又能知道是谁家的牛吗？蹄子为什么会发白？凭一种方法只能看出一点，不能弄清全部实情。即使一处判断准确，再从方方面面细问，他便不能都回答上来了。为什么？不亲眼察看、亲口请问，就无从弄清所有细节。</p><p>鲁僖公二十九年，介葛卢来朝见，住在昌衍，听见牛叫，说：“这头牛生过三头祭牲，都已被用来祭祀了。”有人问：“怎么知道的？”他说：“听它叫的声音就知道了。”人们问牛的主人，果然如此。这也是借助某种方法，凭空想是想不出来的。广汉人杨翁仲能辨鸟兽的叫声。他乘一匹跛马拉的车到野外，田里有人放一匹眼睛有残疾的马；两匹马相去数里，彼此听见叫声。翁仲对赶车人说：“放牧的那匹马眼睛有残疾。”车夫问：“怎么知道？”翁仲说：“它骂我们驾车的马跛脚，我们的马也骂它眼瞎。”车夫不信，过去看，马的眼睛果然有残疾。翁仲能分辨马的声音，和詹何、介葛卢能分辨牛鸣一样，都凭经验和方法去会意，无须有超常视听、隔远便可一眼洞察。听声音有办法，观察神色也有办法。用方法推知，仿佛事前见过、听过，众人不知道其中凭借，便称为神圣。例如孔子看到一种兽，叫出它是狌狌；太史公说张良的外貌像妇女。查实情，孔子从未见过狌狌，却一见便叫出名字；太史公与张良不在一世，却亲眼见到了他的形貌。一般人听来，会说他们靠的是神奇的先知。原来孔子能叫出狌狌，是因为听过《昭人之歌》；太史公见到张良，是因为看过宣室里的画像。</p><p>暗地里见过，默默记在心里，思量又深，别人不知道他的依据。普通人观察粗疏，本来辨认的东西就少，见贤人圣人能指认这些事物，便称其为神。由此推知，詹何看出黑牛的蹄子白，也是这么回事。他若没有什么方法，便是此前在外边听见或看见了。当今擅长占测或猜射的人，要用一定的术数；术数不能断定时，再汇集人事方面的线索。把人的事情和术数合在一起运用，效果如同神明。詹何与当今善于占测推断的人是一类。若说詹何等凭本性自然知道，不借助方法，那么也像住在巢上的生物先察觉风、住在洞里的先察觉雨。才智早早显露，项托和尹方正是这样的人。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">神童传说经得起核查吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>难曰：黄帝生而神灵，弱而能言。帝喾生而自言其名。未有闻见于外，生辄能言，称其名，非神灵之效，生知之验乎？</p><p>曰：黄帝生而言，然而母怀之二十月生，计其月数，亦已二岁在母身中矣。帝喾能自言其名，然不能言他人之名，虽有一能，未能遍通。所谓神而生知者，岂谓生而能言其名乎？乃谓不受而能知之，未得能见之也。黄帝、帝喾虽有神灵之验，亦皆早成之才也。人才早成，亦有晚就，虽未就师，家问室学。人见其幼成早就，称之过度。云项托七岁，是必十岁，云教孔子，是必孔子问之。云黄帝、帝喾生而能言，是亦数月。云尹方年二十一，是亦且三十。云无所师友，有不学书，是亦游学家习。世俗褒称过实，毁败愈恶。世俗传颜渊年十八岁升太山，望见吴昌门外有系白马。定考实，颜渊年三十，不升太山，不望吴昌门。项托之称，尹方之誉，颜渊之类也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">帝喾：</span>喾读 kù，传说中的上古帝王，号高辛氏。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">家问室学：</span>在家中问人、学习，指拜师之外一样能获得知识。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">吴昌门：</span>春秋时吴都城门。关于颜渊从泰山望见该门的另一版本，见本书《书虚》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：黄帝生来就有神异的禀赋，很小便会说话。帝喾出生就能说出自己的名字。还没在外界见过任何事物，一出生就会说话并说出名字，难道不是神异的效果、生来就知道的证据吗？</p><p>我说：黄帝出生虽能说话，可传说母亲怀他二十个月才生。按那个月数算，该也在母体里待过两岁了。帝喾能说出自己的名字，却说不出别人的名字；有这一种本领，还不能事事通晓。所谓出于神异、天生有知，难道只指一出生会说自己的名字吗？应当说没人教过就能知道，我还没见过有这样的人。黄帝、帝喾虽有这些神异的传闻，也都只是才智成熟得早。人的才智有早成和晚成。即使还没有拜师，也能在家里请教和学习。人们看见某个孩子很早就成才，称赞得太过了。传说项托七岁，其实怕是十岁；传说他教孔子，想来是孔子向他问过什么。说黄帝、帝喾一出生就能说话，实情或是出生数月后。说尹方二十一岁，或许他已经将近三十。说他没有师友，也不曾学过文字，实际上可能曾外出游学，在家练习。世俗称赞人会夸大实情，诋毁败落之人又说得更坏。世上传说颜渊十八岁登泰山，竟望见吴国昌门外拴着一匹白马。细加核实，当时颜渊已经三十，没有登泰山，也没有望过昌门。项托和尹方被这么称颂，也是颜渊这一类的故事。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">贤人与圣人的知觉同有凭借</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人才有高下，知物由学，学之乃知，不问不识。子贡曰：“夫子焉不学，而亦何常师之有？”孔子曰：“吾十有五而志乎学。”五帝、三王，皆有所师。曰：是欲为人法也。曰：精思亦可为人法。何必以学者，事难空知，贤圣之才能立也。所谓神者，不学而知。所谓圣者，须学以圣。以圣人学，知其非圣。天地之间，含血之类，无性知者。</p><p>狌狌知往，鳱鹊知来，禀天之性，自然者也。如以圣人为若狌狌乎？则夫狌狌之类，鸟兽也。僮谣不学而知，可谓神而先知矣。如以圣人为若僮谣乎？则夫僮谣者，妖也。世间圣神，以为巫与？</p><p>鬼神用巫之口告人。如以圣人为若巫乎？则夫为巫者亦妖也。与妖同气，则与圣异类矣。巫与圣异，则圣不能神矣。不能神，则贤之党也。同党，则所知者无以异也。及其有异，以入道也。圣人疾，贤者迟；贤者才多，圣人智多。所知同业，多少异量；所道一途，步驺相过。</p><p>事有难知易晓，贤圣所共关思也。若夫文质之复，三教之重，正朔相缘，损益相因，贤圣所共知也。古之水火，今之水火也。今之声色，后世之声色也。鸟兽草木，人民好恶，以今而见古，以此而知来。千岁之前，万世之后，无以异也。追观上古，探察来世，文质之类，水火之辈，贤圣共之。见兆闻象，图画祸福，贤圣共之。见怪名物，无所疑惑，贤圣共之。事可知者，贤圣所共知也；不可知者，圣人亦不能知也。何以明之？使圣空坐先知雨也，性能一事知远道，孔窍不普，未足以论也。所论先知性达者，尽知万物之性，毕睹千道之要也。如知一不通二，达左不见右，偏驳不纯，踦校不具，非所谓圣也。如必谓之圣，是明圣人无以奇也。詹何之徒圣，孔子之党亦称圣，是圣无以异于贤，贤无以乏于圣也。贤圣皆能，何以称圣奇于贤乎？如俱任用术数，贤何以不及圣？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">三王：</span>一般指夏、商、周三代开国之王。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">知其非圣：</span>此处的“圣”指儒者所称能够不学自知的神圣之人。上文区分从学习而成的圣人与不学而知的神。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">鳱鹊：</span>古人传说能预兆来事的鹊。鳱与“干”“鵲”相连，多按鹊名理解。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">僮谣：</span>同童谣。古人有时把小儿歌谣解释为对吉凶、政事的预言。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">文质之复、三教之重：</span>指礼俗的文饰和质朴相继，历代教化体制反复更替。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">步驺：</span>走与快步行的区别，比喻学习进程的快慢。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">正朔：</span>王朝规定的一年和每月的起始，古人用它标志一朝的历法与制度。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人才有高下，认识事物得靠学习，学了才知道，不问便不能识别。子贡说：“老师哪里不学习呢？又何曾只有一位固定的老师呢？”孔子说：“我十五岁立下学习的志向。”五帝和三王都有自己的老师。有人说，这是为了给旁人作榜样。我说：认真思考也可以作榜样，又何必偏要学习？道理在于许多事情难以凭空知道，贤人、圣人的才能要靠学习才得以建立。所谓神，是不学便知；所谓圣，是经学习才成其为圣。由圣人也学习，便知他并无这种神通。天地之间，有血气的生物，没有生来便能通晓事理的。</p><p>狌狌知道过去，鳱鹊知道未来，这是它们天生所禀赋的性情。会把圣人比作狌狌吗？狌狌那一类毕竟是禽兽。儿童歌谣没有学过却像能说来事，可以说是神而先知了。会把圣人比作童谣吗？童谣在这种说法里属于妖异。世间所谓神圣的先知，难道是靠巫术吗？</p><p>相传鬼神借巫者的口告诉人事情。会把圣人比作巫者吗？在这种说法中，巫者也属妖异。和妖异同类，便与圣人不属一类。巫者既与圣有别，圣人便不靠所谓神通。圣人的认识凭借因此和贤人同属一类，所能知道的事情没有两样。有差别的地方，在于进入这条道路的进程：圣人快些，贤人慢些；贤人才能多，圣人智慧多。走的是同一门学问，所得有多少之分；走的是同一条路，步行快慢可以相互超过。</p><p>事情有难了解和容易明白的，贤人和圣人都要思索。至于文饰与质朴交替、三代教化循环、一年开端的制度彼此相承、制度增减前后相因，贤人和圣人都可以了解。古今的水火都相同。今天的声音颜色和后代的也相同。鸟兽、草木、人的好恶，可以由现在想见古代，从当前推知后来。无论千年之前还是万世之后，这些都没有两样。凭文质、水火这类事物追观上古、推察来世，贤人和圣人都能做到。见到征兆现象，就推度祸福，贤人和圣人都能做到。见了怪异的东西也能叫出名字，毫不疑惑，贤人和圣人都能做到。事情能够推知，贤人和圣人都能知道；事情根本无从知道，圣人也不知道。怎样说明？即使说圣人空坐在那里就能预先知道下雨，天生会这一件事、看得远些，从耳目到整体认识都还不能遍及，仍不足以凭这一项作判断。所谓天生通达、真能先知，应当知道万物的性质，看见千种事理的要点。知一不知二，懂得左边看不见右边，见识偏杂、零碎而不齐全，和所谓圣还有距离。假如一定要把这种能力叫圣，圣人也没什么特别的了。詹何这类人是圣人，孔子这类人也叫圣人，可见圣人并无贤人没有的本领，贤人也并不欠缺圣人的本领。贤人与圣人都可以做到，为什么将圣人说得比贤人神奇？都根据术数推测，凭什么贤人就赶不上圣人？</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">难知可以求，绝无凭据便无从知道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>实者，圣贤不能性知，须任耳目以定情实。其任耳目也，可知之事，思之辄决；不可知之事，待问乃解。天下之事，世间之物，可思而知，愚夫能开精；不可思而知，上圣不能省。孔子曰：“吾尝终日不食，终夜不寝以思，无益，不如学也。”</p><p>天下事有不可知，犹结有不可解也。儿说善解结，结无有不可解。结有不可解，儿说不能解也。</p><p>非儿说不能解也，结有不可解。及其解之，用不能也。圣人知事，事无不可知。事有不可知，圣人不能知，非圣人不能知，事有不可知。及其知之，用不知也。故夫难知之事，学问所能及也；不可知之事，问之学之，不能晓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">性知：</span>凭与生俱来的本性获得知识。与借助耳目、学习请问的知觉相对。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">开精：</span>开动心思，用心通晓。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">儿说：</span>先秦辩者，儿通“倪”，说通常读 yuè。这里以他擅长解结为例。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>实情是，圣人贤人都不能生来就知道，需要借助耳目去确定事情的真相。凭耳目所得，可以推知的事，想一想便能判断；难凭自己推知的事，要去打听才能明白。天下的事情、人世的物件，能靠思考得知的，愚笨的人用心也能弄清；不能靠思考得知的，最高明的圣人也看不明白。孔子说：“我曾终日不吃东西、彻夜不睡来思考，没有好处，还是学习为好。”</p><p>天下有无从知道的事，正如结有解不开的。儿说擅长解结，一般的结没有解不开的。若绳结构成了不可解的样子，儿说也无从解开。</p><p>这由结本身决定，儿说并不缺解结的本领。一定让他去解不可解之结，他也无能为力。圣人认识事物，凡有办法弄明白的都能了解。遇到无从知道的事，圣人也不知道。这由事情本身决定，圣人并不缺认识事物的才智。一定让他去认识无从知道的事情，他也无从认识。因此，难知道的事还可以靠学习和请问弄清；无从知道的事，问了、学了也不能明白。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本篇收入《论衡》卷二十六《实知篇》全文，止于“不可知之事，问之学之，不能晓也”。正文参考维基文库《论衡／78》的原典录文，以《四部丛刊》影明通津草堂刊本及中国国家图书馆藏明新安程灿校本核查篇章。分段、小标题、译文和词注为本版整理。</p><p>据通津草堂本补正“后知万世”“劳、成山”“漆室”“虽无师友”“子弑父”“目竟眇焉”，补出该录文遗漏的数处“狌狌”与“鳱”。对于“严襄王母夏太后梦”“范陵”，参考《史记·秦始皇本纪》及《吕不韦列传》，取“庄襄王母夏太后薨”“芷阳”。“还过吴，从江乘渡，并海上”从《四库全书》本补正。“沟有流澌”从录文校字，通津草堂本与《四库全书》本作“流壍”，译文按查验无名尸骨的语境处理。“知其非圣”两部旧刻及四库本同，保留原字，注释说明本段“圣”字的具体所指。文中保留上古人物传说、谶纬和礼俗的原有叙述。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%A1%A1/78&amp;oldid=2325853">维基文库《论衡》卷二十六《实知篇》录文</a>：全文分段和原典正文参照；校补处另述。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%AB%96%E8%A1%A1_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%85%AD">《四部丛刊》影明通津草堂刊本《论衡》卷二十六</a>：对校《实知篇》首尾、异文及录文遗漏。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/f/f2/NLC892-GBZX0301010375-248754_%E8%AB%96%E8%A1%A1_%E4%B8%89%E5%8D%81%E5%8D%B7_%E7%AC%AC9%E5%86%8A.pdf#page=23">国家图书馆藏明新安程灿校本《论衡》第九册</a>：扫描第23—33页。第23页有《实知篇》标题及正文，第33页右侧为篇末，后接《知实篇》。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%AB%96%E8%A1%A1_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B726">《四库全书》本《论衡》卷二十六</a>：参校秦始皇返程及“流壍”“知其非圣”等异文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006">《史记·秦始皇本纪》</a>：校核秦始皇南巡路线及夏太后去世的纪年。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7085">《史记·吕不韦列传》</a>：校核夏太后、华阳后及庄襄王所葬。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

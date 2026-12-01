@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>富国策第六 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">富国策第六</h1>
+  <p class="book-meta">北宋　李觏</p>
+  <p class="book-intro">李觏从农户收获后被迫卖粮、播种前又需买粮的处境出发，说明低价、高价为何都能伤农，继而讨论如何改进按平价收买和售出粮食的制度。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>农户既卖粮也买粮</span></a></li><li><a href="#section-002"><span>收获时为何贱粜</span></a></li><li><a href="#section-003"><span>播种时为何贵籴</span></a></li><li><a href="#section-004"><span>平籴的先例及效果</span></a></li><li><a href="#section-005"><span>三项弊端：粮量、路程与吏治</span></a></li><li><a href="#section-006"><span>增加籴本、仓下至县、选用廉吏</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">农户既卖粮也买粮</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古人有言曰：“谷甚贱则伤农，贵则伤末。”谓农常粜而末常籴也。此一切之论也。愚以为贱则伤农，贵亦伤农；贱则利末，贵亦利末。盖农不常粜，有时而籴也；末不常籴，有时而粜也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">粜、籴：</span>粜（tiào）为出售粮食，籴（dí）为买入粮食。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">一切：</span>一概而论，未照顾情况的变化。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古人有句话，粮价太低就伤害农民，过高就伤害从事末业的人。那是说农民总是卖粮，从事末业的人总是买粮。这种说法只概括了一个方面。我以为粮价低会伤农，粮价高也会伤农。粮价低有利于商人，粮价高也有利于商人。农民并不总卖粮，有时也要买。商人并不总买粮，有时也会卖。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">收获时为何贱粜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>以一岁之中论之，大抵敛时多贱，而种时多贵矣。夫农劳于作，剧于病也；爱其谷，甚于生也。不得已而粜者，则有由焉。小则具服器，大则营昏丧，公有赋役之令，私有称贷之责。故一谷始熟，腰镰未解，而日输于市焉。粜者既多，其价不得不贱。贱则贾人乘势而罔之，轻其币而大其量，不然则不售矣。故曰：敛时多贱，贱则伤农而利末也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">称贷：</span>借贷。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">轻其币而大其量：</span>付钱少而使用较大的量器取粮。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>就一年之内来看，大抵收割时粮价低，下种时粮价高。农民耕作十分劳苦，甚至比生病更难受，爱惜粮食甚于性命，有缘故才不得不卖粮。小的开销是筹办衣服用具，大的是置办婚事丧事。官家催纳赋税、征发徭役，私下又有举债要还。于是刚有一季粮食成熟，腰里的镰刀还没解下来，就天天把粮运往市场。卖的人多，价格不能不低。粮一便宜，商贾便趁势欺蒙，少给钱却大斗取粮。若不答应，粮也卖不出去。所以说，收获时多价低，价低伤害农民而有利于商人。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">播种时为何贵籴</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>农人仓廪既不盈，窦窖既不实，多或数月，少或旬时，而用度竭矣。土将生而或无种也，耒将执而或无食也，于是乎日取于市焉。籴者既多，其价不得不贵。贵则贾人乘势而闭之，重其币而小其量。不然则不予矣。故曰：种时多贵，贵亦伤农而利末也。农之粜也，或阖顷而收，连车而出，不能以足用。及其籴也，或倍称贱卖，毁室伐树，不能以足食。而坐贾常规人之余，幸人之不足，所为甚逸，而所得甚饶，此农所以困穷，而末所以兼恣也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">窦窖：</span>贮粮的地穴。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">耒：</span>古代耕具。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">倍称：</span>利息很重的借贷。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>农家的粮仓盛不满，地窖也贮不实，长则几个月，短则十来天或一小段时间，日用就耗尽了。土地将要种作，却可能没有种子，准备拿起农具，却可能没有口粮，只好天天向市场买。买的人多，粮价不得不上涨。价一涨，商人便乘势囤粮，抬高售价又小斗给粮。不接受这条件，就不给卖。所以说，下种时多价高，价高也伤害农民而有利于商人。农民卖粮时，有的收尽整顷的庄稼，接连几车送出去，还不能筹足开销。到要买粮的时候，有的借高利贷，有的贱卖家产，拆屋砍树，仍不能让家人吃饱。坐店商贾却常盯着别人有余时的财物，等着别人不足时获利，做事情十分安逸，所得十分丰厚。农民所以困穷、末业所以能恣意获利，原因就在这里。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">平籴的先例及效果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>易系辞曰：“何以聚人？曰财。理财正辞，禁民为非曰义。”财者，君之所理也。君不理，则蓄贾专行而制民命矣。上之泽于是不下流，而人无聊矣。此平籴之法有为而作也。管仲行于齐，李悝行于魏，耿寿昌行于汉，国不失实，人获其利。自晋迄隋，时或兴废，厥闻未昭。唐天宝中，天下平籴，殆五百万斛，兹全盛之事也。大宋受命将百年矣，谷入之藏，所在山积，平籴之法，行之久矣。盖平籴之法行，则农人秋粜不甚贱，春籴不甚贵，大贾蓄家不得豪夺之矣。而官之出息，常什一二，民既不困，国且有利，兹古圣贤之用心也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">平籴：</span>官府在粮多价低时收购、粮少价高时出售，以平抑价格。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">大贾蓄家：</span>有资本囤积货物的大商人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《周易·系辞》说，凭什么聚集民众？凭财物。调理财用、使号令端正、制止民众为非，便是义。财用是君主应当管理的。君主不管理，囤积货物的商人就能独行其是，掌握民众的命脉。上面的恩惠无法下达，民众便无以为生。这就是平籴制度当初设立的原因。管仲在齐、李悝在魏、耿寿昌在汉推行类似制度，国家不失积蓄，百姓也得到实惠。从晋到隋，时兴时废，所知的记载并不详明。唐朝天宝年间，全天下平籴的粮食近五百万斛，这是全盛时的规模。大宋受天命将近百年，收粮所置的库藏到处堆积，平籴法也推行很久了。制度施行以后，农民秋天卖粮不太便宜，春天买粮不太昂贵，富商和囤积者没法豪夺其利。官府所得的收益，通常有一到两成。百姓既不困乏，国家也有收益，这是古代圣贤存心用力的地方。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">三项弊端：粮量、路程与吏治</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然其所未至，则有三焉：数少也，道远也，吏奸也。一郡之籴，不数千万，其余毕入于贾人。至春当粜，寡出之则不足于饥也，多出之则可计日而尽也。于是贾人深藏而待其尽，尽则权归于贾人矣，是数少之弊也。仓储之建，皆在郡治，县之远者，或数百里，其贫民多籴则无资，少籴则非可，朝行而暮归也，故终弗得而食之矣，是道远之弊也。举掌之人，政或以贿，概量不均，行滥时有。及其出也，或减焉，或杂焉，名曰裁价，实则贵矣，是吏奸之弊也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">概量：</span>用刮平量器的概和其他量具来量粮。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">行滥：</span>粗劣、以次充好的粮货。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>仍有三处做得不到位。第一是数量太少。一个郡收买的粮食不到几千万，剩下的大都进了商人手里。春天该出售时，少卖一点不足以解饥，多卖一点又用不了几天就告罄。商人于是把粮深藏起来，等官粮卖完，决价的权力又归商人。第二是路途远。仓库都设在州郡治所，偏远县份离州治有数百里。穷人想多买没本钱，少买又无法一天来回，终究吃不到官仓的粮。第三是办事吏员作奸。选出的主管人有时以行贿得任，量斗不公平，有时收了劣货。出粮时或少给数量，或夹杂劣粮，号称减价，实际更贵了。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">增加籴本、仓下至县、选用廉吏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今若广置本泉，增其籴数，则蓄贾无所专利矣。仓储之建，各于其县，则远民可以得食矣。申命州部，必使廉能，则奸吏无以侵刻矣。如此，利国便人，事可经久，是谓通轻重之权，不可不察。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">本泉：</span>籴粮本金。「泉」代指钱。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">轻重：</span>这里指市场价格、粮食丰歉及购买力变化所需的调节。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在若广设用于籴粮的本钱，增加收买数量，囤货的商人就没有专占其利的余地。各县分别建仓，偏远地方的民众也能买到粮。重申州级主管机关的命令，一定选用廉洁能干的人，奸吏也就不能克扣侵削了。这样办对国家有利，给人民以便利，办法也可长久实行。这便是通晓调节物价供需的权衡，不能不认真考虑。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册收《富国策》十篇中的第六篇全篇。以《四部丛刊》所收明成化刊本《直讲李先生文集》卷十六为底本，并以《四库全书》本《旴江集》卷十六校读，转简并整理分段、标点。分节标题为编者所加。</p><p>起首引语断在「贵则伤末」，使「谓农常粜而末常籴也」成为下文解释。底本「一郡之籴，不数千万」保留，四库本作「一郡之籴，不过数千万」，所举数量的度量单位未写明。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK196/chapter/SBCK196_112">《直讲李先生文集》卷十六·富国策第六</a>：底本文字及影像</li><li><a href="https://zh.wikisource.org/zh-hant/%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%8D%81%E5%85%AD">《直讲李先生文集》卷十六</a>：同版录文，复核分篇和字词</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%97%B4%E6%B1%9F%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716">《旴江集》卷十六</a>：四库本，供核对异文</li><li><a href="https://commons.wikimedia.org/wiki/File:NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第三册</a>：中国国家图书馆藏本扫描，含卷十六</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

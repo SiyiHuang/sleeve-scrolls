@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="曾巩"/>
+<title>战国策目录序 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">战国策目录序</h1>
+  <p class="book-meta">北宋　曾巩<span class="book-subtitle">《元丰类稿》卷十一</span></p>
+  <p class="book-intro">曾巩交代如何访求旧本、补足《战国策》，又辨析战国谋士的权变与孔孟因时立法的区别。他主张明辨其说并保留所载史事。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>访求散失的篇章</span></a></li><li><a href="#section-002"><span>法可随时，道用来立本</span></a></li><li><a href="#section-003"><span>谋士的短计如何致败</span></a></li><li><a href="#section-004"><span>禁绝邪说何须毁书</span></a></li><li><a href="#section-005"><span>高诱注的存佚</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">访求散失的篇章</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>刘向所定《战国策》三十三篇，《崇文总目》称十一篇者阙，臣访之士大夫家，始尽得其书，正其误谬而疑其不可考者，然后《战国策》三十三篇复完。叙曰：</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">《崇文总目》：</span>北宋官修书目。“十一篇者阙”有仅见十一篇、缺十一篇等读法，现存辑本所引相关数字也有出入。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">疑其不可考：</span>没有足够证据作出判断的地方存疑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刘向校定的《战国策》有三十三篇。按《崇文总目》的记载，原书已有散佚。我向士大夫家的藏书中寻访，才得到完整的书，把错处订正，考不清楚的留下疑问，于是《战国策》三十三篇得以恢复。这篇序说的是：</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">法可随时，道用来立本</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>向叙此书，言“周之先，明教化，修法度，所以大治。及其后，谋诈用，而仁义之路塞，所以大乱”。其说既美矣。卒以谓“此书战国之谋士度时君之所能行，不得不然”。则可谓惑于流俗，而不笃于自信者也。夫孔孟之时，去周之初已数百岁，其旧法已亡，旧俗已熄久矣。二子乃独明先王之道，以谓不可改者，岂将强天下之主以后世之所不可为哉？亦将因其所遇之时、所遭之变而为当世之法，使不失乎先王之意而已。二帝三王之治，其变固殊，其法固异，而其为国家天下之意，本末先后未尝不同也，二子之道如是而已。盖法者所以适变也，不必尽同；道者所以立本也，不可不一，此理之不易者也。故二子者守此，岂好为异论哉？能勿苟而已矣，可谓不惑乎流俗而笃于自信者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">刘向叙此书：</span>指刘向校理诸本、定名《战国策》时所作叙文。本文依曾巩概括。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">度：</span>读 duó，揣度。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">强：</span>读 qiǎng，勉强。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">二帝三王：</span>通常指尧、舜及夏禹、商汤、周代开国之王。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刘向为此书写序，说周代早期彰明教化、修整法度，所以天下大治。后来用计谋和欺诈，堵了仁义的道路，所以天下大乱。他的话本来很明白，到最后却说，这部书记的是战国谋士揣度当时君主能够采行什么，出于不得已。这就可以说是被流俗所迷惑，对自己的判断信得不笃实了。孔孟的时代，离周初已经几百年。旧制度早已不存在，旧风俗也早已消失。两位仍独自阐明先王的道，认为那是不可改变的，难道是要拿后世无法实现的制度，硬逼君主实行吗？他们也只是要依照当时所遇的时代和变化，为当世制定法度，使它合乎先王的用意罢了。尧舜和三王治天下，遇到的情况不同，所立的法也不同。但治理国家天下的用心，以及根本末节、先后轻重的安排，一向相通。孔孟的道就是如此。制度是为了适应变化，可以各不一样。道是用来确立根本的，必须有一致的原则。这是不会改变的道理。两人坚守这一点，难道是爱说和别人不同的话吗？只是做事不肯苟且。所以可说他们没有为流俗所迷惑，对所信的道坚持得笃实。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">谋士的短计如何致败</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>战国之游士则不然，不知道之可信，而乐于说之易合，其设心注意，偷为一切之计而已。故论诈之便而讳其败，言战之善而蔽其患，其相率而为之者，莫不有利焉，而不胜其害也；有得焉，而不胜其失也。卒至苏秦、商鞅、孙膑、吴起、李斯之徒以亡其身，而诸侯及秦用之者亦灭其国，其为世之大祸明矣，而俗犹莫之寤也。惟先王之道，因时适变，为法不同，而考之无疵，用之无弊，故古之圣贤未有以此而易彼也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">说之易合：</span>说读 shuì，以说辞游说。易合是容易迎合当权者。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">偷为一切之计：</span>偷是苟且。一切在这里指权宜应付，临事处置。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">孙膑：</span>同列诸人遭遇各不相同。孙膑曾遭膑刑，“亡其身”是曾巩在论辩中的总说。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">以此而易彼：</span>此指游士的权诈，彼指先王的道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>战国的游说之士做法不同。他们不知道正道值得相信，只喜欢能轻易投合君主心意的说辞，立心用意都在苟且应付眼前。所以讲欺诈的便利，却隐讳它的失败。说战争的好处，却遮掩它的祸害。相互效仿这样做的人，个个得过好处，可好处抵不上祸害。有过所得，可所得抵不上所失。到最后，苏秦、商鞅、孙膑、吴起、李斯这类人因此丧身或身败，采用他们办法的诸侯国和秦国也灭亡了。这些做法给天下造成的祸害很明显，流俗却还没有醒悟。只有先王的道，能因时适应变化，制定的法度各不一样，考察没有缺点，实行没有弊病，所以古代的圣贤从没有把先王的道换成谋士的那套办法。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">禁绝邪说何须毁书</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：邪说之害正也，宜放而绝之，则此书之不泯其可乎？对曰：君子之禁邪说也，固将明其说于天下，使当世之人皆知其说之不可从，然后以禁，则齐；使后世之人皆知其说之不可为，然后以戒，则明，岂必灭其籍哉？放而绝之，莫善于是。是以孟子之书，有为神农之言者，有为墨子之言者，皆著而非之。至于此书之作，则上继春秋，下至楚汉之起，二百四五十年之间，载其行事，固不可得而废也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">不泯：</span>继续流传，没有泯灭。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">神农之言：</span>参《孟子·滕文公上》许行主张君民并耕一事。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">为墨子之言：</span>参《孟子·滕文公上》与墨家夷之讨论丧葬和兼爱。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">楚汉之起：</span>秦末项羽、刘邦等势力兴起的时期。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说：“邪说损伤正道，应该摈除禁绝，怎么能留下这本书？”回答说：“君子禁绝邪说，本来应该先向天下人把那些说法讲明白，使当世人都知道不可依从，再加以禁止，才可以使大家共同遵守。使后世人都知道不可实行，再据此劝戒，道理才会明白，哪里一定要销毁书籍？要摈绝这些说法，没有比这更好的方法。所以《孟子》记载了主张神农之说的人和宣扬墨子之说的人，把他们的说法记录下来然后加以驳斥。至于这部书，上接《春秋》的年代，下到楚汉兴起，记载二百四五十年间发生的事，本来也不可废弃。”</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">高诱注的存佚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>此书有高诱注者二十一篇，或曰三十二篇，《崇文总目》存者八篇，今存者十篇云。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">高诱：</span>东汉末年注家。此处篇数指附有高诱注的篇章数。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这部书有高诱注释的二十一篇，另有说法是三十二篇。《崇文总目》著录其中尚存八篇，我如今所见还有十篇。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《元丰类稿》卷十一为底本，取四库本及《崇文总目》清人辑本所引“称十一篇者阙”，删底本“第”。“二百四五十年”四库本录作“二百四十五年”。篇末高诱注本另说底本作“三十二篇”，合《四库全书总目》所引，识典四库本《元丰类稿》录作“二十二篇”。两处均保留底本。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%85%83%E8%B1%90%E9%A1%9E%E7%A8%BF/%E5%8D%B7%E5%8D%81%E4%B8%80#%E6%88%98%E5%9B%BD%E7%AD%96%E7%9B%AE%E5%BD%95%E5%BA%8F">维基文库《元丰类稿》卷十一</a>：本篇全文底本及前后篇章边界。</li><li><a href="https://www.shidianguji.com/book/SK2356/chapter/1k06l6irsqal6">识典古籍四库本《元丰类稿》卷十一</a>：参校同篇正文及句读。</li><li><a href="https://www.shidianguji.com/book/CADAL08025239/chapter/1l3d1t53k7abk">识典古籍《崇文总目》卷二辑本</a>：所引此序作“十一篇者阙”“或曰三十二篇”。</li><li><a href="https://www.shidianguji.com/book/SK0000A/chapter/1kgsnl3mra61v">识典古籍《四库全书总目》战国策提要</a>：核对高诱注篇数及《崇文总目》所著录的不同说法。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

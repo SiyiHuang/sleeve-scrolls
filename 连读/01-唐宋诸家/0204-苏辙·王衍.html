@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>王衍 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">王衍</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第二十七篇</span></p>
+  <p class="book-intro">前半区分道、礼、刑三种应对方式，后半以魏晋清谈风气与苏辙当世取道的主张相对照。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>道、礼、刑的层次</span></a></li><li><a href="#section-002"><span>从魏晋清谈到当世议论</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">道、礼、刑的层次</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣人之所以御物者三，道一也，礼二也，刑三也。《易》曰：「形而上者谓之道，形而下者谓之器。」礼与刑，皆器也。孔子生于周末，内与门弟子言，外与诸侯大夫言，言及于道者，盖寡也。非不能言，谓道之不可以轻授人也。盖尝言之矣，曰：「参乎，吾道一以贯之。」夫道以无为体，而入于群有，在仁而非仁，在义而非义，在礼而非礼，在智而非智。惟其非形器也，故目不可以视而见，耳不可以听而知。惟君子得之于心，以之御物，应变无方，而不失其正，则所谓时中也。小人不知，而窃其名，与物相遇，辄捐理而徇欲，则所谓无忌惮也。故孔子不以道语人，其所以语人者必以礼。礼者，器也。而孔子必以教人，非吝之也。盖曰：「君子上达，小人下达。」君子由礼以达其道，而小人由礼以达其器。由礼以达道，则自得而不眩；由礼以达器，则有守而不狂，此孔子之所以寡言道而言礼也。若其下者视之，以礼而不格，然后待之以刑辟。三者俱，而圣人之所以御物者尽矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">御物：</span>应对人和事。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">时中：</span>随时势调整而合乎恰当的分寸。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">刑辟：</span>刑律及刑罚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人用来应对世间人事的有三样：第一道，第二礼，第三刑。《易》说，超出具体形状的叫道，可成具体形状的叫器。礼和刑都是器。孔子生在周朝末年，对里与弟子交谈，对外与诸侯大夫交谈，很少谈及道。他觉得道不可以轻率地传给人，并非不能谈。他也说过，曾参，我用一个道理贯通自己的学问。道以无形为本体，贯入万事万物，存在于仁中却不限于仁，存在于义、礼、智中却也不限于任何一种。正因为它没有具体形状，不能用眼睛看见、用耳朵听得。君子从心中体认它，凭它处理事情，应变没有定式而不失正当，就是所谓随时得中。小人不明白它，借用它的名声，遇事便舍弃道理、顺从私欲，就是所谓无所顾忌。因此孔子不轻易与人讲道，总是用礼教人。礼是有具体形式的规范，孔子用它教人并非吝于传道。他说，君子向上通达，小人向下通达。君子经由礼而通达道，小人经由礼而通达形式。经由礼通达道，就能自己领会而不迷惑；经由礼通达规范，便有操守而不放纵。因此孔子少谈道而多谈礼。更下一等的人，给他看礼也不能纠正他，然后才以刑罚对待。三者俱备，圣人应对人事的办法也就全了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">从魏晋清谈到当世议论</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>三代已远，汉之儒者，虽不闻道，而犹能守礼，故在朝廷则危言，在乡党则危行，皆不失其正。至魏武始好法术，而天下贵刑名；魏文始慕通达，而天下贱守节。相承不已，而虚无放荡之论盈于朝野。何晏、邓飏导其源，阮籍父子涨其流，而王衍兄弟卒以乱天下。要其终皆以济邪佞、成淫欲，恶礼法之绳其奸也。故蔑弃礼法，而以道自命。天下小人便之，君臣奢纵于上，男女淫佚于下，风俗大坏，至于中原为墟而不悟。王导、谢安，江东之贤臣也。王导无礼于成帝而不知惧，谢安作乐于期丧而不受教，则废礼慕道之俗然矣。东晋以来，天下学者，分而为南北。南方简约，得其精华；北方深芜，穷其枝叶。至唐始以义疏通南北之异，虽未闻圣人之大道，而形器之说备矣。上自郊庙朝廷之仪，下至冠婚丧祭之法，何所不取于此？然以其不言道也，故学者小之，于是舍之而求道，冥冥而不可得也，则至于礼乐度数之间，字书形声之际，无不指以为道之极。然反而察其所以施于世者，内则谗谀以求进，外则聚敛以求售，废端良，聚苟合，杜忠言之门，辟邪说之路，而皆以诗书文饰其伪，要之与王衍无异。呜呼，世无孔、孟，使杨、墨塞路而莫之辟，吾则罪人尔矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">危言、危行：</span>说正直的话，做端正的事。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">期丧：</span>需要服一年之丧的礼制。期读 jī。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">义疏：</span>解释经传含义的注疏。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>三代已远。汉代儒者虽无缘听到道，还能守礼，在朝廷直言，在乡里行为端正，不失正道。魏武帝喜欢法术，天下开始尊崇刑名，魏文帝钦慕不受礼法拘束的人，天下开始鄙视谨守操节的人。沿袭不止，虚无放纵的言论充斥朝野，何晏、邓飏开其源，阮籍父子扩大其流，王衍兄弟终于由此搅乱天下。究其结果，目的在于成就奸邪谄媚，满足纵欲，厌恶礼法约束奸行。所以他们丢弃礼法，以体道自命。天下的小人觉得方便，君臣在上奢靡放纵，男女在下淫乱放荡，风俗大坏，中原成了废墟仍不醒悟。王导、谢安都是江东的贤臣，王导对晋成帝失礼而不知敬畏，谢安服期丧而奏乐、不肯听从规劝，是废礼慕道的风气使然。自东晋以来，学者分南北两派。南方简约，得经学精要，北方广而繁杂，追究末节。到唐代才以义疏沟通南北差异，虽未听闻圣人的大道，各式有形规范却具备了。从郊祀、宗庙、朝廷的仪节，到冠礼、婚丧和祭祀的规程，哪项不能从这里取材？因为它少说大道，学者轻看它，舍了它另求道。道幽微难寻，便到礼乐制度细目与字书形声的分辨里，处处指称是道的极致。回头看他们在世上的作为，对内谗毁、奉承来求进身，对外聚敛来推销自己的主张；排斥端正者、招聚只求迎合者，堵塞忠言的门、打开邪说的路，却都用诗书来装饰虚伪，同王衍又有什么区别！唉，世上没有孔孟，倘放任杨朱、墨翟之说壅塞道路而无人驳斥，我便是罪人了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>“圣人之所气以御物者”据四库本删除衍字“气”。“不眩”四库电子本脱“眩”；“文饰其伪”该本作“文饰其为”，两处保留底本。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B703#%E7%8E%8B%E8%A1%8D">《历代论》卷3·王衍</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B709">《栾城后集》卷9</a>：四库全书本，参校篇目及正文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

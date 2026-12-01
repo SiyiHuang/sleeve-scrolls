@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>新唐书·兵志 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+408E,U+4986;font-display:swap;}
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAPEAA0AAAAABmAAAAN1AAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYQ/HCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBht4BRFVlHiAnwe2rWK9YHEgz6I4YX4+TPJKG4ZltI0Pg0FTNvHwtd/v3F3Uosl0QnSrJtE0JFJmaD9VQmSYbvL+z7+374n0Xih0YCeyE0rIRaNOWN/ZTPbs/83tzxqPTLyIqdXJzaUTGhaco7PXuW4iVUHWB5fTxqQJNCYGmGlAP9b1rWnD6tr2T2UPHFCCj63JYxoElDXobgCSrxaHssSIYPL7xKfFByamudkZVlgeKzQLKWFFJlZiqUezsQznPPjT/u8eV6mJ/Z+UFRmMkhupgbMouAlp4m0hDfAUZ3CDyRMx93h/78Z90DQyImpnjRueklveemFGwoMa9s8GUxMwVJSelq4SuP0TyZTbFKUNm9+XwS1hICVGSJEtcgWN1FEqF2je9Ngfk5XPJWEoOJW7QeiEtCrMzDGD0P2MSBQvjVF3RLykKneLOppPdbnXnCPipsBE88sXi3wSZQCaaGMDR+HcfPTPEJIpQhMnoHnwA9byNXEDECfFwGeCXxNgQfWV1qBB0EWY/qgVtduxmILR7vsOQRm1ndqrI7chDlFd7hqO6ehWKC8rrg/wh7exMQXZr8suKg+oc6A527PZkaVer1HN5Vy0aOKRVDWqsQ+N/fEYTdEYTsEcTO7UNqMkoWVw3L3dW+2ixox5pTSnzThASm6p4VvJdl8YAs1nKr0g4w4dVa6O7iIIWGgCqNkvcq8mnCKiyLbyb1hZSKsTX0h8lkjhn9QsAjUGZZGj48cnpA+3TAUyaCgKweqcn8MAQ7onv8BMuh7r6nVTQJnAlkRYm/mcAYoPZLtoIJ/7IyDe0he6kYJ8NABtGbah1GBHClc7wJBu++NLQQhUVT62D44/nOjwrSrnF3i6iqrwvFmxnyepCpAlEEyR8NLCYjYBQgBRq3E2WAQJVfZRoqwayyDvD/3u/qTBhTIbZRn0l7vz81foDssaDAdSV1XVUWKPrulCNnQJm+xDoVGUITM6HXKnkMh8npViHswVwnBB2YMuYgsIIc9l9af64BbL7NmUBHTscL3BbVFVWOw4pKusqqFqQGbx8QxCqK9Vy2oY2lxmYGmwlijC4jFDHWpb1bZW+MueBmRp5W3l6OLqZOXsOcXjjGVVmY/dtr5KWlo65gisfg5Jxa3gYfRg5d5fNegooCgZEvRHE+L1nyS9bcQ6zA9ANHKGGQAAAA==) format("woff2");unicode-range:U+27B24;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">新唐书·兵志</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">卷五十 · 志第四十</span></p>
+  <p class="book-intro">《兵志》从府兵、彍骑、方镇三次变局说起，续记南北衙、神策军与马政。对读杜牧《原十六卫》时，可先看府兵如何耕作、训练、出征，兵将如何分归，再看边镇与京师之间的兵权怎样重新分配。末尾所录牧地、给养和马匹数目，补足制度赖以运转的物资条件。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>总论唐代兵制三变</span></a></li><li><a href="#section-002"><span>隋制与唐初十二军</span></a></li><li><a href="#section-003"><span>折冲府的兵额、装备和役龄</span></a></li><li><a href="#section-004"><span>冬季操练、发兵和轮值</span></a></li><li><a href="#section-005"><span>长从宿卫、彍骑和弩手考核</span></a></li><li><a href="#section-006"><span>府兵废弛与方镇坐大</span></a></li><li><a href="#section-007"><span>各道屯防的布置</span></a></li><li><a href="#section-008"><span>节度使得名与内地方镇林立</span></a></li><li><a href="#section-009"><span>唐末诸镇分裂及其后果</span></a></li><li><a href="#section-010"><span>南北衙与唐初宿卫</span></a></li><li><a href="#section-011"><span>羽林、龙武、神武和英武</span></a></li><li><a href="#section-012"><span>神策军从边地进入禁中</span></a></li><li><a href="#section-013"><span>泾原兵变前后重组神策军</span></a></li><li><a href="#section-014"><span>十军编制、冒籍与宦官掌军</span></a></li><li><a href="#section-015"><span>收夺兵权未成与神策新军</span></a></li><li><a href="#section-016"><span>昭宗以宗室统禁军及殿后四军罢废</span></a></li><li><a href="#section-017"><span>神策废止、朱全忠掌握宿卫</span></a></li><li><a href="#section-018"><span>太仆监牧与天子厩马</span></a></li><li><a href="#section-019"><span>张万岁领群牧与诸使分管</span></a></li><li><a href="#section-020"><span>征调牧马和开元恢复马政</span></a></li><li><a href="#section-021"><span>民牧盛况、安史战事和牧地更易</span></a></li><li><a href="#section-022"><span>银川监及记载止处</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">总论唐代兵制三变</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之有天下国家者，其兴亡治乱，未始不以德，而自战国、秦、汉以来，鲜不以兵。夫兵岂非重事哉！然其因时制变，以苟利趋便，至于无所不为，而考其法制，虽可用于一时，而不足施于后世者多矣，惟唐立府兵之制，颇有足称焉。</p><p>盖古者兵法起于井田，自周衰，王制坏而不复；至于府兵，始一寓之于农，其居处、教养、畜材、待事、动作、休息，皆有节目，虽不能尽合古法，盖得其大意焉，此高祖、太宗之所以盛也。至其后世，子孙骄弱，不能谨守，屡变其制。夫置兵所以止乱，及其弊也，适足为乱，又其甚也，至困天下以养乱，而遂至于亡焉。</p><p>盖唐有天下二百馀年，而兵之大势三变，其始盛时有府兵，府兵后废而为彍骑，彍骑又废，而方镇之兵盛矣。及其末也，彊臣悍将兵布天下，而天子亦自置兵于京师，曰禁军。其后天子弱，方镇彊，而唐遂以亡灭者，措置之势使然也。若乃将卒、营阵、车旗、器械、征防、守卫，凡兵之事不可以悉记，记其废置、得失、终始、治乱、兴灭之迹，以为后世戒云。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">井田：</span>相传周代按田划区，依土地和户口组织赋役与军伍。这里追述古代兵农相寓的制度理想。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">彍骑：</span>玄宗时从募集的长从宿卫改编而来的卫士，分隶十二卫。彍读如郭，指张满弓。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">方镇：</span>据守一方的军镇，多由节度使统辖。下文另述地域与职权的变化。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">措置之势：</span>军政设置本身造成并积累起来的力量格局。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代拥有天下和诸侯国的人，国家的兴亡治乱向来与德政有关。自战国、秦、汉以来，兴亡治乱又很少与用兵无关。治兵岂不是大事？可是随形势变换制度、图取眼前便宜，往往什么办法都用上了。考察这些制度，许多虽然一时能用，却难以为后世施行。唐朝设立的府兵制度，颇有值得称述之处。</p><p>古代的军制产生于井田。周王室衰微，先王的制度崩坏，未能复兴。直到府兵出现，才又把军伍寓于农业。士卒住在哪里，如何训练供养，怎样备蓄军需、等待调遣，何时出勤、何时休息，各有成规。虽然不能完全符合古制，大体上得到了它的本意。高祖、太宗之所以兴盛，有这个缘故。后代子孙骄纵软弱，不能慎重守成，多次改动。设置军队本来为了制止动乱，弊病发作时，军队反而足以造成动乱，更严重时使整个天下疲困，用来供养乱源，直到亡国。</p><p>唐朝统有天下二百多年，军制大势有三次变化。初年兴盛时有府兵，府兵后来废弛，改成彍骑，彍骑又废弛，方镇军队兴盛。到末年，强臣悍将在全国各地布兵，天子也在京师自己设置军队，称为禁军。后来天子弱，方镇强，唐便灭亡，这是制度的安排造成的力量格局使然。至于将官士卒、军营阵法、车马旌旗、器械装备、出征设防和守卫，军事诸事无法全部记下。这里记制度的存废、得失和始末，以及治乱、兴亡演变的踪迹，用来告诫后世。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">隋制与唐初十二军</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>府兵之制，起自西魏、后周，而备于隋，唐兴因之。隋制十二卫，曰翊卫，曰骁骑卫，曰武卫，曰屯卫，曰御卫，曰候卫，为左右，皆有将军以分统诸府之兵。府有郎将、副郎将、坊主、团主，以相统治。又有骠骑、车骑二府，皆有将军。后更骠骑曰鹰扬郎将，车骑曰副郎将。别置折冲、果毅。</p><p>自高祖初起，开大将军府，以建成为左领大都督，领左三军，炖煌公为右领大都督，领右三军，元吉统中军。发自太原，有兵三万人。及诸起义以相属与降群盗，得兵二十万。武德初，始置军府，以骠骑、车骑两将军府领之。析关中为十二道，曰：万年道、长安道、富平道、醴泉道、同州道、华州道、宁州道、岐州道、豳州道、西麟州道、泾州道、宜州道，皆置府。三年，更以万年道为参旗军，长安道为鼓旗军，富平道为玄戈军，醴泉道为井钺军，同州道为羽林军，华州道为骑官军，宁州道为折威军，岐州道为平道军，豳州道为招摇军，西麟州道为苑游军，泾州道为天纪军，宜州道为天节军；军置将、副各一人，以督耕战，以车骑府统之。六年，以天下既定，遂废十二军，改骠骑曰统军，车骑曰别将。居岁馀，十二军复，而军置将军一人，军有坊，置主一人，以检察户口，劝课农桑。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">十二卫：</span>所列六卫各分左、右，合为十二卫。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">坊主：</span>军府下坊的主管。文末记其检察户口、督劝农桑的职责。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">建成：</span>李建成，李渊长子。此处炖煌公为李世民，另有弟李元吉。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">参旗军：</span>参旗是星官名。唐初关中各军多以星官或星宿命名，如玄戈、羽林、招摇。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">课农桑：</span>督促耕种与植桑养蚕。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>府兵制度起于西魏、北周，到隋朝完备，唐兴后沿用。隋设十二卫，翊卫、骁骑卫、武卫、屯卫、御卫、候卫各分左、右，每卫有将军，分统各府士兵。府设郎将、副郎将、坊主、团主，层层统辖。另有骠骑和车骑两府，都有将军。后来改骠骑为鹰扬郎将，车骑为副郎将，另外还设置折冲、果毅。</p><p>唐高祖起兵时设大将军府，以李建成为左领大都督，领左三军，炖煌公李世民为右领大都督，领右三军，李元吉统中军。自太原发兵时有三万人。等到各地起义力量接连归附，高祖又招降群盗，兵力达到二十万。武德初设军府，由骠骑、车骑两将军府管领。关中划为万年、长安、富平、醴泉、同州、华州、宁州、岐州、豳州、西麟州、泾州、宜州十二道，各设军府。武德三年，依上述顺序分别改名为参旗军、鼓旗军、玄戈军、井钺军、羽林军、骑官军、折威军、平道军、招摇军、苑游军、天纪军、天节军。每军置军将、副将各一人，督促耕作和作战，由车骑府统辖。六年因天下已经平定，废除十二军，骠骑改为统军，车骑改为别将。一年多以后，又恢复十二军，每军置将军一人。军下设坊，每坊设坊主一人，查核户口，督促农耕蚕桑。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">折冲府的兵额、装备和役龄</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太宗贞观十年，更号统军为折冲都尉，别将为果毅都尉，诸府总曰折冲府。凡天下十道，置府六百三十四，皆有名号，而关内二百六十有一，皆以隶诸卫。凡府三等：兵千二百人为上，千人为中，八百人为下。府置折冲都尉一人，左右果毅都尉各一人，长史、兵曹、别将各一人，校尉六人。士以三百人为团，团有校尉；五十人为队，队有正；十人为火，火有长。火备六驮马。凡火具乌布幕、铁马盂、布槽、锸、䦆、凿、碓、筐、斧、钳、锯皆一，甲床二，镰二。队具火钻一，胸马绳一，首羁、足绊皆三。人具弓一，矢三十，胡禄、横刀、砺石、大觿、毡帽、毡装、行縢皆一，麦饭九斗，米二斗，皆自备，并其介胄、戎具藏于库。有所征行，则视其入而出给之。其番上宿卫者，惟给弓矢、横刀而已。</p><p>凡民年二十为兵，六十而免。其能骑而射者为越骑，其馀为步兵、武骑、排䂎手、步射。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">折冲府：</span>唐代府兵的基本单位。贞观十年定名，主官为折冲都尉。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">火：</span>府兵十人为火，为基层编队，有火长并共享驮马和军用器具。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">胡禄：</span>盛箭的袋子，也写作胡簶。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">大觿：</span>大号尖锥，可用来解绳结。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">行縢：</span>行军时裹束小腿的绑带。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">视其入：</span>按入库时登记交纳的军需装备等发给本人。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">排䂎手：</span>军中兵种。䂎为矛类兵器，排通常释为防护用的盾牌。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太宗贞观十年，改统军为折冲都尉，别将为果毅都尉，各府一概称为折冲府。全国十道设六百三十四府，各有名号，关内一地有二百六十一府，都分隶各卫。军府分三等，有兵一千二百人的是上府，一千人的是中府，八百人的是下府。每府设折冲都尉一人，左、右果毅都尉各一人，长史、兵曹、别将各一人，校尉六人。府兵三百人编为一团，有校尉。五十人编为一队，有队正。十人编为一火，有火长。每火备驮马六匹、黑布帐幕、铁制马盂、布制马槽、铁锹、大锄、凿子、舂捣器、筐、斧、钳、锯各一，甲床和镰刀各二。每队备取火钻和马胸绳各一，马笼头和绊脚绳各三。每人备一张弓、三十支箭，箭袋、横刀、磨刀石、大解结锥、毡帽、毡制行装、裹腿各一，麦饭九斗，米二斗，都由本人备齐，连同自己的甲胄和军用器具存入库内。征调出行时，按照入库的数目和种类领出。轮值宫廷警卫，只发弓箭和横刀。</p><p>民户男子二十岁当兵，六十岁免役。会骑马射箭的编作越骑，其余编作步兵、武骑、排䂎手和步射。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">冬季操练、发兵和轮值</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>每岁季冬，折冲都尉率五校兵马之在府者，置左右二校尉，位相距百步。每校为步队十，骑队一，皆卷矟幡，展刃旗，散立以俟。角手吹大角一通，诸校皆敛人骑为队；二通，偃旗矟，解幡；三通，旗矟举。左右校击鼓，二校之人合噪而进。右校击钲，队少却，左校进逐至右校立所；左校击钲，少却，右校进逐至左校立所；右校复击钲，队还，左校复薄战；皆击钲，队各还。大角复鸣一通，皆卷幡、摄矢、弛弓、匣刃；二通，旗矟举，队皆进；三通，左右校皆引还。是日也，因纵猎，获各入其人。</p><p>其隶于卫也，左、右卫皆领六十府，诸卫领五十至四十，其馀以隶东宫六率。</p><p>凡发府兵，皆下符契，州刺史与折冲勘契乃发。若全府发，则折冲都尉以下皆行；不尽，则果毅行；少则别将行。当给马者，官予其直市之，每匹予钱二万五千。刺史、折冲、果毅岁阅不任战事者鬻之，以其钱更市，不足则一府共足之。</p><p>凡当宿卫者番上，兵部以远近给番，五百里为五番，千里七番，一千五百里八番，二千里十番，外为十二番，皆一月上。若简留直卫者，五百里为七番，千里八番，二千里十番，外为十二番，亦月上。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">季冬：</span>冬季最后一个月，夏历十二月。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">矟幡：</span>矟是长矛，幡是系在其上的旗。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">钲：</span>军中击鸣的金属器具，本文所记演练用于指挥队伍后撤和归队。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">六率：</span>太子属下分统东宫警卫的六率府。率在这里读 shuài。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">符契：</span>用以证明调兵命令的符信，由州和军府核验。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">番上：</span>轮番赴京到岗。番指轮换的班次或组别。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">简留直卫：</span>选拔后留任警卫。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>每年冬季末月，折冲都尉率五校在府的兵马操练，置左、右二校尉，相距一百步。每校编十队步兵、一队骑兵，都把长矛上的幡卷起，展开刃旗，分散站立听候号令。号手第一次吹响大角，各校收拢人马成队。第二次吹响，放倒旌旗、长矛，解开幡。第三次吹响，举起旌旗、长矛。左右校击鼓，两校士卒齐声呐喊向前。右校击钲，稍稍后退，左校追到右校原来的位置。左校击钲，稍稍后退，右校追到左校原来的位置。右校再次击钲，队伍后退，左校又迫近交锋。随后双方都击钲，各回本位。大角重新吹第一次，队伍都卷起幡、收起箭、松开弓弦、把利刃收入套内。第二次吹响，举起旌旗、长矛，各队前进。第三次吹响，左右校各自带队归回。这一天还放兵打猎，各人的猎获归本人。</p><p>各府分隶诸卫，左卫、右卫各领六十府，其他各卫领四十到五十府，其余分隶东宫六率。</p><p>凡调发府兵，须颁下符契，由州刺史与折冲都尉核对后才发兵。调一整府，折冲都尉以下一同出行。没有调满一府，由果毅都尉带队。调发人数少，由别将带队。应当配马的，由官府给买马钱，每匹给钱二万五千。州刺史、折冲都尉、果毅都尉每年检阅，把不能上阵的马卖掉，用卖马的钱另购。钱不够，由全府共同补足。</p><p>应负宿卫之责的士兵轮番入京。兵部按离京远近排班，五百里分五番，一千里分七番，一千五百里分八番，二千里分十番，再远分十二番，每番上岗一个月。经挑选留下担任警卫的，五百里分七番，一千里分八番，二千里分十番，再远分十二番，每番同样一个月。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">长从宿卫、彍骑和弩手考核</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>先天二年诰曰：“往者分建府卫，计户充兵，裁足周事，二十一入募，六十一出军，多惮劳以规避匿。今宜取年二十五以上，五十而免。屡征镇者，十年免之。”虽有其言，而事不克行。玄宗开元六年，始诏折冲府兵每六岁一简。自高宗、武后时，天下久不用兵，府兵之法寖坏，番役更代多不以时，卫士稍稍亡匿，至是益耗散，宿卫不能给。宰相张说乃请一切募士宿卫。十一年，取京兆、蒲、同、岐、华府兵及白丁，而益以潞州长从兵，共十二万，号“长从宿卫”，岁二番，命尚书左丞萧嵩与州吏共选之。明年，更号曰“彍骑”。又诏：“诸州府马阙，官私共补之。今兵贫难致，乃给以监牧马。”然自是诸府士益多不补，折冲将又积岁不得迁，士人皆耻为之。</p><p>十三年，始以彍骑分隶十二卫，总十二万，为六番，每卫万人。京兆彍骑六万六千，华州六千，同州九千，蒲州万二千三百，绛州三千六百，晋州千五百，岐州六千，河南府三千，陕、虢、汝、郑、怀、汴六州各六百，内弩手六千。其制：皆择下户白丁、宗丁、品子彊壮五尺七寸以上，不足则兼以户八等五尺以上，皆免征镇、赋役。为四籍，兵部及州、县、卫分掌之。十人为火，五火为团，皆有首长。又择材勇者为番头，颇习弩射。又有羽林军飞骑，亦习弩。凡伏远弩自能施张，纵矢三百步，四发而二中；擘张弩二百三十步，四发而二中；角弓弩二百步，四发而三中；单弓弩百六十步，四发而二中：皆为及第。诸军皆近营为堋，士有便习者，教试之，及第者有赏。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">二十一入募：</span>诰令追述原来的实际入募与出军年龄。上文另载制度通则为二十岁为兵、六十岁免役。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">一简：</span>进行一次选阅。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">白丁：</span>没有官职或品秩的一般成年男子。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">宗丁：</span>宗室中计入丁籍的人。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">品子：</span>有品秩官员的子弟，唐制另有籍贯和选补安排。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">户八等：</span>唐代依资产分户为九等，此处指八等户。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">伏远弩：</span>军中强弩名，与擘张弩、角弓弩、单弓弩同列，各有射程和命中合格标准。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">堋：</span>射箭所用的靶或靶处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>先天二年颁诰说：过去分设军府和诸卫，按户数征充士兵，刚够担负军务。二十一岁入军，六十一岁出军，人多怕辛苦，设法隐匿规避。以后应取年满二十五岁的人，五十岁免军役。多次出征、戍守的人，服役满十年免役。话虽说了，事情没有办成。玄宗开元六年，才诏令折冲府兵每六年选阅一次。从高宗、武后时起，天下长期少用兵，府兵制度渐坏，轮班服役往往不按时交替，卫士陆续逃亡藏匿，到此时愈加减耗，不能供应宿卫。宰相张说于是请朝廷全用招募的人宿卫。开元十一年，从京兆、蒲州、同州、岐州、华州选府兵和白丁，加上潞州已从军的长从兵，合十二万人，号称长从宿卫，每年轮值两班，令尚书左丞萧嵩和州官共同选拔。第二年改称彍骑。又下诏说，各州府的马不足，本由官府和私人共同补齐，如今士兵贫穷，无力备马，应由官营牧监拨给。不过从这时起，各府兵员愈发得不到补充，折冲府将领也多年不得升迁，士人都以充任这些军职为耻。</p><p>开元十三年，把彍骑分隶十二卫，合十二万人，分作六番，每卫一万人。京兆六万六千人，华州六千人，同州九千人，蒲州一万二千三百人，绛州三千六百人，晋州一千五百人，岐州六千人，河南府三千人，陕、虢、汝、郑、怀、汴六州各六百人，其中有弩手六千人。按规定，从低等户的白丁、宗丁及品官子弟中选健壮且身高超过五尺七寸的人，不足时再选八等户中高五尺以上的人，都免除征戍和赋役。造四份名籍，兵部、州、县、卫各掌一份。十人编为一火，五火编为一团，都设首领。又选有才力和勇气的人为番头，多教以弩射。羽林军飞骑也练弩。伏远弩要能独自上弦，在三百步射四发中二。擘张弩二百三十步，四发中二。角弓弩二百步，四发中三。单弓弩一百六十步，四发中二。做到这些，就算合格。各军在营地附近设置射靶，士卒有擅长射弩的，训练后考核，合格的给赏。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">府兵废弛与方镇坐大</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自天宝以后，彍骑之法又稍变废，士皆失拊循。八载，折冲诸府至无兵可交，李林甫遂请停上下鱼书。其后徒有兵额、官吏，而戎器、驮马、锅幕、糗粮并废矣。故时府人目番上宿卫者曰侍官，言侍卫天子；至是，卫佐悉以假人为童奴，京师人耻之，至相骂辱必曰侍官。而六军宿卫皆市人，富者贩缯彩、食粱肉，壮者为角抵、拔河、翘木、扛铁之戏，及禄山反，皆不能受甲矣。</p><p>初，府兵之置，居无事时耕于野，其番上者，宿卫京师而已。若四方有事，则命将以出，事解辄罢，兵散于府，将归于朝。故士不失业，而将帅无握兵之重，所以防微渐、绝祸乱之萌也。及府兵法坏而方镇盛，武夫悍将虽无事时，据要险，专方面，既有其土地，又有其人民，又有其甲兵，又有其财赋，以布列天下。然则方镇不得不彊，京师不得不弱，故曰措置之势使然者，以此也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">拊循：</span>安抚、照料。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">上下鱼书：</span>本指凭鱼符通行的上下调发文书。折冲府已无可发之兵，李林甫奏请停办。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">锅幕：</span>做饭用的锅与行军用的帐幕。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">侍官：</span>原为军府中对轮值宫廷护卫者的称呼；此时成了京师辱骂人的话。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">角抵：</span>角力、摔跤一类的娱乐竞技。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">专方面：</span>独揽一个地区的军政权力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天宝以后，彍骑制度又渐渐变化、废弛，士兵失去抚恤。天宝八载，各折冲府竟没有兵可供核验调发，李林甫便请停行上下调兵的鱼书。其后只剩兵员定额和官吏，武器、驮马、锅、帐幕、干粮全都废置。原先军府中称轮到宿卫的为侍官，意思是侍卫天子。此时各卫属员把这名额借给别人充作童仆，京师人为这个身份感到羞耻，骂人时一定骂他是侍官。六军宿卫又都是市井中人，有钱的贩卖彩帛，吃精米和肉食，强壮的玩角力、拔河、翘木和扛铁等游戏。安禄山造反时，这些人都不能披甲上阵。</p><p>当初设置府兵，平时士兵在乡间耕作，轮值的人赴京担任宿卫。四方有战事，就任命将帅带兵出征。事毕马上罢军，士兵散归军府，将领回朝。所以士卒保有生计，将帅也没有长期掌握军队形成的重权，借此防止隐患扩展，把祸乱消除于萌芽。府兵制度破坏、方镇兴起之后，强横的军人和悍将即使在没有战事时，也据守险要之地，独揽一方权力。土地、人民、军队、赋税都由他们控制，各个军镇遍布全国。如此，方镇势必强大，京师势必削弱。所以说这是制度的安排造成的力量格局使然，缘故就在此。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">各道屯防的布置</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫所谓方镇者，节度使之兵也。原其始，起于边将之屯防者。唐初，兵之戍边者，大曰军，小曰守捉，曰城，曰镇，而总之者曰道。若卢龙军一，东军等守捉十一，曰平卢道。</p><p>横海、北平、高阳、经略、安塞、纳降、唐兴、渤海、怀柔、威武、镇远、静塞、雄武、镇安、怀远、保定军十六，曰范阳道。天兵、大同、天安、横野军四，岢岚等守捉五，曰河东道。朔方经略、丰安、定远、新昌、天柱、宥州经略、横塞、天德、天安军九，三受降、丰宁、保宁、乌延等六城，新泉守捉一，曰关内道。</p><p>赤水、大斗、白亭、豆卢、墨离、建康、宁寇、玉门、伊吾、天山军十，乌城等守捉十四，曰河西道。瀚海、清海、静塞军三，沙钵等守捉十，曰北庭道。保大军一，鹰娑都督一，兰城等守捉八，曰安西道。镇西、天成、振威、安人、绥戎、河源、白水、天威、榆林、临洮、莫门、神策、宁边、威胜、金天、武宁、曜武、积石军十八，平夷、绥和、合川守捉三，曰陇右道。</p><p>威戎、安夷、昆明、宁远、洪源、通化、松当、平戎、天保、威远军十，羊灌田等守捉十五，新安等城三十二，犍为等镇三十八，曰剑南道。岭南、安南、桂管、邕管、容管经略、清海军六，曰岭南道。福州经略军一，曰江南道。平海军一，东牟、东莱守捉二，蓬莱镇一，曰河南道。此自武德至天宝以前边防之制。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">屯防：</span>驻兵防守，文中从唐初边地屯防追述方镇的起源。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">守捉：</span>边防驻屯单位，规模小于军，设守捉使。本文还列城和镇。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">道：</span>本文所列方镇前身的分区名，统括本区军、城、镇、守捉，与唐初析关中的十二道用法不同。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">三受降：</span>东、中、西三受降城，为唐朝与突厥接境处的防御据点。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">鹰娑都督：</span>安西道所属的一个都督辖区。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">桂管：</span>以桂州为经略治所的辖区，与邕州、容州所领诸管同列。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓方镇，指的是节度使所统的军队。追溯开端，是边将屯兵防守的建置。唐初戍边驻地，大的称军，小的有守捉、城、镇，统辖这些据点的称道。</p><p>平卢道有卢龙军一，东军等守捉十一。范阳道有横海、北平、高阳、经略、安塞、纳降、唐兴、渤海、怀柔、威武、镇远、静塞、雄武、镇安、怀远、保定十六军。河东道有天兵、大同、天安、横野四军，以及岢岚等五处守捉。关内道有朔方经略、丰安、定远、新昌、天柱、宥州经略、横塞、天德、天安九军，三受降城和丰宁、保宁、乌延等六城，新泉守捉一。</p><p>河西道有赤水、大斗、白亭、豆卢、墨离、建康、宁寇、玉门、伊吾、天山十军，以及乌城等十四处守捉。北庭道有瀚海、清海、静塞三军，以及沙钵等十处守捉。安西道有保大军一、鹰娑都督辖区一，兰城等八处守捉。陇右道有镇西、天成、振威、安人、绥戎、河源、白水、天威、榆林、临洮、莫门、神策、宁边、威胜、金天、武宁、曜武、积石十八军，平夷、绥和、合川三处守捉。</p><p>剑南道有威戎、安夷、昆明、宁远、洪源、通化、松当、平戎、天保、威远十军，羊灌田等十五处守捉、新安等三十二城、犍为等三十八镇。岭南道有岭南、安南、桂管、邕管、容管经略、清海六军。江南道有福州经略军。河南道有平海军，东牟、东莱两处守捉，蓬莱一镇。这些是自武德到天宝以前的边防制度。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">节度使得名与内地方镇林立</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其军、城、镇、守捉皆有使，而道有大将一人，曰大总管，已而更曰大都督。至太宗时，行军征讨曰大总管，在其本道曰大都督。自高宗永徽以后，都督带使持节者，始谓之节度使，然犹未以名官。景云二年，以贺拔延嗣为凉州都督、河西节度使。自此而后，接乎开元，朔方、陇右、河东、河西诸镇，皆置节度使。</p><p>及范阳节度使安禄山反，犯京师，天子之兵弱不能抗，遂陷两京。肃宗起灵武，而诸镇之兵共起诛贼。其后禄山子庆绪及史思明父子继起，中国大乱，肃宗命李光弼等讨之，号“九节度之师”。久之，大盗既灭，而武夫战卒以功起行阵，列为侯王者，皆除节度使。由是方镇相望于内地，大者连州十馀，小者犹兼三四。故兵骄则逐帅，帅彊则叛上。或父死子握其兵而不肯代；或取舍由于士卒，往往自择将吏，号为“留后”，以邀命于朝。天子顾力不能制，则忍耻含垢，因而抚之，谓之姑息之政。盖姑息起于兵骄，兵骄由于方镇，姑息愈甚，而兵将愈俱骄。由是号令自出，以相侵击，虏其将帅，并其土地，天子熟视不知所为，反为和解之，莫肯听命。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">使持节：</span>朝廷授予持节的名号。持节是携带代表皇命的符节。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">两京：</span>西京长安和东京洛阳。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">灵武：</span>安史之乱初，唐肃宗即位之地，在今宁夏境内。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">九节度之师：</span>肃宗调集九位节度使的军队讨伐安史叛军。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">行阵：</span>军队的行列与阵伍，文中指从军作战的经历。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">留后：</span>代理军镇事务的称号。有的军镇自行拥立主帅称留后，再向朝廷请正式任命。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">姑息：</span>此处指朝廷无力制止骄兵悍将，只得迁就安抚的指挥方式。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>军、城、镇和守捉各有使主管。每道有一员大将，称大总管，后来改称大都督。到太宗时，率军征讨的称大总管，在自己所在本道坐镇的称大都督。高宗永徽以后，带有使持节名号的都督开始称节度使，当时还没有正式用作官名。景云二年，任贺拔延嗣为凉州都督、河西节度使。自此到开元年间，朔方、陇右、河东、河西各镇都设置节度使。</p><p>范阳节度使安禄山反叛，攻打京师。天子军弱，无法抵挡，长安、洛阳相继陷落。肃宗在灵武聚兵，各镇的军队纷纷出兵讨贼。后来安禄山之子安庆绪及史思明父子相继发难，中原大乱，肃宗命李光弼等讨伐，号称九节度之师。很久以后，叛乱终于消灭，而从军阵中积功起家、跻身诸侯王列的将士，都被任命为节度使。于是内地方镇相望，大的连辖十余州，小的也兼三四州。士卒骄纵起来，就驱逐主将；主将强大，就背叛朝廷。有的父亲死后由儿子掌兵，不肯接受朝廷另派的人。有的由士卒决定废立，往往自行择定将吏，称为留后，借此迫使朝廷承认。天子顾念自己的力量无法控制，只得忍受屈辱，顺着他们加以安抚，这就叫姑息之政。姑息出于骄兵，兵骄来自方镇的设置。姑息越甚，将士都越发骄纵。从此各镇自行发号施令，彼此侵攻，俘虏对方将帅，兼并土地。天子眼睁睁看着，无计可施，反而替他们调停，也没有谁肯听从。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">唐末诸镇分裂及其后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>始时为朝廷患者，号“河朔三镇”。及其末，朱全忠以梁兵、李克用以晋兵更犯京师，而李茂贞、韩建近据岐、华，妄一喜怒，兵已至于国门，天子为杀大臣、罪己悔过，然后去。及昭宗用崔胤召梁兵以诛宦官，劫天子奔岐，梁兵围之逾年。当此之时，天下之兵无复勤王者。向之所谓三镇者，徒能始祸而已。其他大镇，南则吴、浙、荆、湖、闽、广，西则岐、蜀，北则燕、晋，而梁盗据其中，自国门以外，皆分裂于方镇矣。</p><p>故兵之始重于外也，土地、民赋非天子有；既其盛也，号令、征伐非其有；又其甚也，至无尺土，而不能庇其妻子宗族，遂以亡灭。语曰：“兵犹火也，弗戢将自焚。”夫恶危乱而欲安全者，庸君常主之能知，至于措置之失，则所谓困天下以养乱也。唐之置兵，既外柄以授人，而末大本小，方区区自为捍卫之计，可不哀哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">51　</span><span class="note-term">河朔三镇：</span>安史乱后长期自行控制河朔的魏博、成德、卢龙三镇。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">梁兵：</span>朱全忠的宣武军，主要以汴州为据点。朱全忠后来建后梁。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">晋兵：</span>李克用据河东，封晋王。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">岐、华：</span>李茂贞所据凤翔和韩建所据华州。下文奔岐指昭宗被劫往凤翔。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">勤王：</span>王室受难时出兵救援。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">弗戢将自焚：</span>大意见《左传·隐公四年》，说用兵如火，若不收敛，将使自己受害。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">末大本小：</span>本喻中央，末喻外各镇，指地方强而中央弱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>起初使朝廷忧患的，是号称河朔三镇的几个军镇。到唐末，朱全忠率梁兵，李克用率晋兵，交替进犯京师。李茂贞、韩建分别近据岐、华，一任喜怒动兵，军队就抵达国门。天子替他们杀大臣，还要责备自己、承认过错，他们方才退去。后来昭宗采纳崔胤的主意，召梁兵来诛宦官，宦官便劫持天子逃往凤翔，梁兵包围那里一年多。当此之时，天下再没有出兵救援朝廷的军队。先前所说的河朔三镇，也只能算开启了祸端。其余大镇，南有吴、浙、荆、湖、闽、广，西有岐、蜀，北有燕、晋，朱梁在中原据地。国门以外已被各方镇分割。</p><p>军权开始偏重于外镇时，土地和百姓的赋税就不归天子掌握了。外镇强盛之后，发布号令、发兵征讨的权力也不属于天子了。进一步发展下去，天子连一点土地都没有，无法庇护妻儿和宗族，终于亡国。俗语说，用兵像用火，不加收敛，将把自己烧毁。厌恶危乱，想要安稳，普通君主也懂得。但制度安排失当，就会走到让天下疲困、供养祸乱的地步。唐朝设置军队，已经把外军军权交给别人，结果地方强盛、中央弱小，这才勉强想办法保卫自己，怎能不令人悲哀！</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">南北衙与唐初宿卫</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫所谓天子禁军者，南、北衙兵也。南衙，诸卫兵是也；北衙者，禁军也。</p><p>初，高祖以义兵起太原，已定天下，悉罢遣归，其愿留宿卫者三万人。高祖以渭北白渠旁民弃腴田分给之，号“元从禁军”。后老不任事，以其子弟代，谓之“父子军”。及贞观初，太宗择善射者百人，为二番于北门长上，曰“百骑”，以从田猎。又置北衙七营，选材力骁壮，月以一营番上。十二年，始置左右屯营于玄武门，领以诸卫将军，号“飞骑”。其法：取户二等以上、长六尺阔壮者，试弓马四次上、翘关举五、负米五斛行三十步者。复择马射为百骑，衣五色袍，乘六闲驳马，虎皮鞯，为游幸翊卫。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">58　</span><span class="note-term">南、北衙：</span>南衙指诸卫的军队，北衙是天子直辖的宿卫部队。首句合称两者为天子禁军，末句用禁军专指北衙。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">元从禁军：</span>高祖起兵的旧部中自愿留下宿卫的人。其后以子弟接替，又称父子军。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">北门长上：</span>长期在北门值勤。玄武门是唐宫禁的北门。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">四次上：</span>射御考核所用等级语。今译按四项弓马试成绩在上等理解。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">翘关举五：</span>举起门闩一类的重物五次，以检验臂力。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">虎皮鞯：</span>用虎皮制的马鞍垫。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓天子禁军，分南衙、北衙。南衙是诸卫军，北衙是天子直接辖领的禁军。</p><p>起初，高祖从太原举义兵，天下平定以后把军队全部遣归，愿意留下担任宿卫的有三万人。高祖把渭水以北白渠旁边百姓弃置的肥田分给他们，称元从禁军。后来有人年老不能任事，让他的子弟接替，称父子军。贞观初年，太宗选擅长射箭的人一百名，分两班长驻北门，称百骑，随皇帝出猎。又设北衙七营，选勇猛壮健的人，每月一营轮值。贞观十二年，在玄武门设左、右屯营，由诸卫将军统领，称飞骑。按规定，从户等在二等以上、身高六尺且身材宽壮的人中，选取弓马考试四项居上、能五次举闩、能背五斛米走三十步的人。从中再选善于骑射的人为百骑，穿五色袍，骑六闲选出的杂色马，用虎皮垫鞍，护卫皇帝出游。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">羽林、龙武、神武和英武</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>高宗龙朔二年，始取府兵越骑、步射置左右羽林军，大朝会则执仗以卫阶陛，行幸则夹驰道为内仗。武后改百骑曰“千骑”。中宗又改千骑曰“万骑”，分左、右营。及玄宗以万骑平韦氏，改为左右龙武军，皆用唐元功臣子弟，制若宿卫兵。是时，良家子避征戍者，亦皆纳资隶军，分日更上如羽林。开元十二年，诏左右羽林军、飞骑阙，取京旁州府士，以户部印印其臂，为二籍，羽林、兵部分掌之。末年，禁兵寖耗，及禄山反，天子西驾，禁军从者裁千人，肃宗赴灵武，士不满百，及即位，稍复调补北军。至德二载，置左右神武军，补元从、扈从官子弟，不足则取它色，带品者同四军，亦曰“神武天骑”，制如羽林。总曰“北衙六军”。又择便骑射者置衙前射生手千人，亦曰“供奉射生官”，又曰“殿前射生”，分左、右厢，总号曰“左右英武军”。乾元元年，李辅国用事，请选羽林骑士五百人徼巡。李揆曰：“汉以南、北军相制，故周勃以北军安刘氏。朝廷置南、北衙，文武区列，以相察伺。今用羽林代金吾警，忽有非常，何以制之？”遂罢。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">64　</span><span class="note-term">内仗：</span>在皇帝出行路线两侧负责近身护卫的仪仗和卫士。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">中宗又改千骑：</span>维基文库底本据诸纪校为中宗，四库本、识典录文作睿宗。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">平韦氏：</span>中宗死后，李隆基借万骑之力举兵，铲除韦后势力。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">它色：</span>其他门类、身份。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">北衙六军：</span>此时指左、右羽林，左、右龙武和左、右神武。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">射生：</span>本指擅长骑射、发矢猎取禽兽。这里是选入禁军的射手和由此组成的部队。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">徼巡：</span>巡逻警戒。金吾指负责京师巡警的金吾卫。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">周勃以北军安刘氏：</span>西汉吕后死后，周勃控制北军，挫败吕氏势力，扶立汉文帝。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>高宗龙朔二年，才从府兵中选越骑和步射组成左、右羽林军。举行大朝会，就持仪仗护卫殿阶。皇帝出行，则列在驰道两旁担任近卫。武后把百骑改称千骑，中宗把千骑改称万骑，分左、右营。玄宗用万骑铲除韦氏势力后，改为左、右龙武军，士兵都选自唐初有功之人的子弟，制度和宿卫兵一样。这时，有想躲避征戍的良家子，也都缴钱入军籍，分日换班，如羽林军一样。开元十二年诏令，左、右羽林军和飞骑缺员，从京城周围州府挑选士卒，用户部的印盖在手臂上，造两份名籍，羽林军和兵部各掌一份。开元末年，禁兵逐渐减少。安禄山反叛时，玄宗西行，随行禁军只有一千人，肃宗赴灵武时，士卒还不到一百。肃宗即位以后，才逐步调集兵员补足北军。至德二载设左、右神武军，以元从、扈从官的子弟补入，不够便选其他身份的人，有品秩的待遇与先前四军相同，又称神武天骑，制度如羽林军。以上合称北衙六军。另选善骑射的人一千名，为衙前射生手，又称供奉射生官、殿前射生，分为左、右厢，总称左、右英武军。乾元元年，李辅国掌权，请选羽林骑士五百名巡逻。李揆说，汉朝靠南、北军相制，周勃才能用北军安定刘氏。朝廷设置南、北衙，分别配置文武官员，是为了相互察看、防备。现在让羽林代替金吾卫巡警，如果猝然发生意外，凭什么制约它？这项请求便撤销了。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">神策军从边地进入禁中</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>上元中，以北衙军使卫伯玉为神策军节度使，镇陕州，中使鱼朝恩为观军容使，监其军。初，哥舒翰破吐蕃临洮西之磨环川，即其地置神策军，以成如璆为军使。及禄山反，如璆以伯玉将兵千人赴难，伯玉与朝恩皆屯于陕。时边土陷蹙，神策故地沦没，即诏伯玉所部兵，号“神策军”，以伯玉为节度使，与陕州节度使郭英乂皆镇陕。其后伯玉罢，以英乂兼神策军节度。英乂入为仆射，军遂统于观军容使。</p><p>代宗即位，以射生军入禁中清难，皆赐名“宝应功臣”，故射生军又号“宝应军”。广德元年，代宗避吐蕃幸陕，朝恩举在陕兵与神策军迎扈，悉号“神策军”。天子幸其营。及京师平，朝恩遂以军归禁中，自将之，然尚未与北军齿也。永泰元年，吐蕃复入寇，朝恩又以神策军屯苑中，自是寖盛，分为左、右厢，势居北军右，遂为天子禁军，非它军比。朝恩乃以观军容宣慰处置使知神策军兵马使。大历四年，请以京兆之好畤，凤翔之麟游、普润，皆隶神策军。明年，复以兴平、武功、扶风、天兴隶之，朝廷不能遏。又用爱将刘希暹为神策虞候，主不法，遂置北军狱，募坊市不逞，诬捕大姓，没产为赏，至有选举旅寓而挟厚赀多横死者。朝恩得罪死，以希暹代为神策军使。是岁，希暹复得罪，以朝恩旧校王驾鹤代将。十数岁，德宗即位，以白志贞代之。是时，神策兵虽处内，而多以裨将将兵征伐，往往有功。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">72　</span><span class="note-term">神策军：</span>原为哥舒翰在临洮以西设立的边军。安史之乱后在陕州另组，后入京成为最强的禁军。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">中使：</span>由宫中派出的使者，唐代多为宦官。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">观军容使：</span>朝廷派出监视、督察军事的使职。鱼朝恩以此职渐掌神策军。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">与北军齿：</span>同原有北军并列，取得相当的地位。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">居北军右：</span>列于其他北军之上。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">虞候：</span>军中设官，职掌包括纠察纪律。主不法指主管军中犯法之事。</p>
+      <p class="note"><span class="note-index">78　</span><span class="note-term">选举旅寓：</span>因应选、应试等寄住京城的人。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">裨将：</span>副将、偏将。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>上元年间，朝廷以北衙军使卫伯玉为神策军节度使，驻陕州，派宦官鱼朝恩为观军容使，监视军队。先前，哥舒翰在临洮以西的磨环川击败吐蕃，就在那里设神策军，以成如璆为军使。安禄山反叛时，成如璆让卫伯玉领兵一千人去救援，卫伯玉与鱼朝恩都驻军陕州。当时边地受侵，神策军原地失陷。朝廷就下诏将卫伯玉统辖的军队定名为神策军，任他为节度使，同陕州节度使郭英乂都驻在陕州。后来撤去卫伯玉，让郭英乂兼领神策军。郭英乂入朝任仆射，军便由观军容使统领。</p><p>代宗即位，凭借射生军入宫平定祸乱，给军中将士都赐名宝应功臣，因此射生军又叫宝应军。广德元年，代宗为避吐蕃到陕州，鱼朝恩带着在陕州的部队和神策军前往迎护，一律称为神策军。天子驾临军营。京城平定后，鱼朝恩便带军进入宫禁，自己统领，不过这支军队一时还未能与原有的北军并列。永泰元年，吐蕃重新入侵，鱼朝恩又率神策军屯驻宫苑。此后神策军逐渐强盛，分为左、右厢，权势超越原有的北军，成为天子禁军，其他军队无法相比。鱼朝恩以观军容宣慰处置使兼领神策军兵马使。大历四年，他请把京兆的好畤、凤翔的麟游和普润都划归神策军，次年又把兴平、武功、扶风、天兴划入，朝廷无法阻止。他还把爱将刘希暹用为神策虞候，负责处置违犯法纪之事。随即设北军监狱，招得京城里巷店市中不得志之徒，诬陷拘捕豪门大户，没收家产作赏赐。甚至有到京城参加选举、暂时寄居且带着大笔钱财的人，无辜死去的很多。鱼朝恩获罪而死，由刘希暹接任神策军使。这一年刘希暹又获罪，由鱼朝恩过去的部将王驾鹤接任。十多年里经历了德宗即位，后来以白志贞接替王驾鹤。当时神策军虽驻禁中，常派偏将领兵在外征战，往往立功。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">泾原兵变前后重组神策军</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及李希烈反，河北盗且起，数出禁军征伐，神策之士多斗死者。建中四年下诏募兵，以志贞为使，蒐补峻切。郭子仪之婿端王傅吴仲孺殖赀累巨万，以国家有急不自安，请以子率奴马从军。德宗喜甚，为官其子五品。志贞乃请节度、都团练、观察使与世尝任者家，皆出子弟马奴装铠助征，授官如仲孺子。于是豪富者缘为幸，而贫者苦之。神策兵既发殆尽，志贞阴以市人补之，名隶籍而身居市肆。及泾卒溃变，皆戢伏不出，帝遂出奔。初，段秀实见禁兵寡弱，不足备非常，上疏曰：“天子万乘，诸侯千，大夫百，盖以大制小，十制一也，尊君卑臣彊干弱支之道。今外有不廷之虏，内有梗命之臣，而禁兵不精，其数削少，后有猝故，何以待之？猛虎所以百兽畏者，爪牙也，爪牙废，则孤豚特犬悉能为敌。愿少留意。”至是方以秀实言为然。</p><p>及志贞等流贬，神策都虞候李晟与其军之它将，皆自飞狐道西兵赴难，遂为神策行营节度，屯渭北，军遂振。贞元二年，改神策左右厢为左右神策军，特置监句当左右神策军，以宠中官，而益置大将军以下。又改殿前射生左右厢曰殿前左右射生军，亦置大将军以下。三年，诏射生、神策、六军将士，府县以事办治，先奏乃移军，勿辄逮捕。京兆尹郑叔则建言：“京剧轻猾所聚，慝作不常，俟奏报，将失罪人，请非昏田，皆以时捕。”乃可之。俄改殿前左右射生军曰左右神策威军，置监左右神威军使。左右神策军皆加将军二员，左右龙武军加将军一员，以待诸道大将有功者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">80　</span><span class="note-term">蒐补：</span>搜求、选募以补缺额。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">端王傅：</span>端王的师傅兼辅导官。吴仲孺是郭子仪之婿，任此职。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">泾卒溃变：</span>建中四年，奉调出征的泾原军士在长安兵变，唐德宗逃往奉天。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">彊干弱支：</span>加强树干、削弱枝条，文中比喻中央重于地方。</p>
+      <p class="note"><span class="note-index">84　</span><span class="note-term">不廷：</span>不来朝见，指不臣服。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">特犬：</span>公犬，和小猪并列以形容本来弱小的对手。</p>
+      <p class="note"><span class="note-index">86　</span><span class="note-term">监句当：</span>监督、主管。句当即勾当，掌管。</p>
+      <p class="note"><span class="note-index">87　</span><span class="note-term">昏田：</span>婚姻、田土纠纷。按此文，郑叔则所请的及时捕人不包括这两类案件。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李希烈反叛时，河北的叛军眼看也要发动，朝廷多次调禁军出征，神策军将士战死的很多。建中四年下诏募兵，任白志贞为使，急切地搜求兵员补缺。郭子仪的女婿、端王傅吴仲孺积累了数以巨万计的财富，因为国家危急，觉得自己不能安心，请让儿子率奴仆并带马从军。德宗大喜，授其子五品官。白志贞于是请求，让现任节度使、都团练使、观察使和曾世代担任这些官职的人家，都出子弟、马匹、仆役和军装铠甲助战，所授官职照吴仲孺儿子的例子。于是豪富之家借此得到好处，穷人却为此受苦。神策军几乎全部派了出去，白志贞暗中招募市井中人补缺，只有姓名列入军籍，人还留在店铺里。泾原军兵变时，他们都躲着不出，德宗因此出逃。先前，段秀实见禁军少而弱，无法防备意外，上疏说，天子有兵车万辆，诸侯有千辆，大夫有百辆，这是用强大者控制弱小者、以十制一，是尊君抑臣、强干弱枝的办法。如今外有不臣服的敌人，内有阻挠号令的臣子，禁兵不精，数目又少，今后猝然有变，用什么对付？猛虎让百兽畏惧的缘故，在于有爪牙。一旦爪牙无用，连小猪、公狗都能和它为敌。希望陛下稍加留意。到兵变时，德宗才觉得段秀实的话说得对。</p><p>白志贞等被贬、流放后，神策都虞候李晟和本军其他将领，从飞狐道向西率兵救援。李晟随后任神策行营节度使，屯兵渭北，神策军由此振作。贞元二年，改神策左、右厢为左、右神策军，特设分别监理左、右神策军的职位，以优宠宦官，并增置大将军以下的军职。又把殿前射生左、右厢改为殿前左、右射生军，也设置大将军以下的军职。贞元三年下诏，射生军、神策军和六军的将士若有事须由府县查办，先上奏，再移文各军，不得擅自逮捕。京兆尹郑叔则提议，京城事务繁多，又是轻浮狡猾之人聚集之处，坏事随时可能发生。等奏报下来，恐怕已经捉不到罪人。请除婚姻和田土案件外，都许及时捕人。朝廷同意了。不久，改殿前左、右射生军为左、右神策威军，置监左、右神威军使。左、右神策军各加将军二员，左、右龙武军各加将军一员，留待任用各道立功的大将。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">十军编制、冒籍与宦官掌军</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自肃宗以后，北军增置威武、长兴等军，名类颇多，而废置不一。惟羽林、龙武、神武、神策、神威最盛，总曰左右十军矣。其后京畿之西，多以神策军镇之，皆有屯营。军司之人，散处甸内，皆恃势凌暴，民间苦之。自德宗幸梁还，以神策兵有劳，皆号“兴元元从奉天定难功臣”，恕死罪。中书、御史府、兵部乃不能岁比其籍，京兆又不敢总举名实。三辅人假比于军，一牒至十数。长安奸人多寓占两军，身不宿卫，以钱代行，谓之纳课户。益肆为暴，吏稍禁之，辄先得罪，故当时京尹、赤令皆为之敛屈。十年，京兆尹杨于陵请置挟名敕，五丁许二丁居军，馀差以条限，繇是豪彊少畏。</p><p>十二年，以监句当左神策军、左监门卫大将军、知内侍省事窦文场为左神策军护军中尉，监句当右神策军、右监门卫将军、知内侍省事霍仙鸣为右神策军护军中尉，监右神威军使、内侍兼内谒者监张尚进为右神威军中护军，监左神威军使、内侍兼内谒者监焦希望为左神威军中护军。护军中尉、中护军皆古官，帝既以禁卫假宦官，又以此宠之。十四年，又诏左右神策置统军，以崇亲卫，如六军。时边兵衣饟多不赡，而戍卒屯防，药茗蔬酱之给最厚。诸将务为诡辞，请遥隶神策军，禀赐遂赢旧三倍，繇是塞上往往称神策行营，皆内统于中人矣，其军乃至十五万。故事，京城诸司、诸使、府、县，皆季以御史巡囚。后以北军地密，未尝至。十九年，监察御史崔薳不知近事，遂入右神策，中尉奏之，帝怒，杖薳四十，流崖州。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">88　</span><span class="note-term">左右十军：</span>左、右羽林，左、右龙武，左、右神武，左、右神策，左、右神威合称。</p>
+      <p class="note"><span class="note-index">89　</span><span class="note-term">幸梁：</span>德宗在奉天、梁州之间转移，梁指梁州。下文所称梁兵则是朱全忠军，所指不同。</p>
+      <p class="note"><span class="note-index">90　</span><span class="note-term">岁比其籍：</span>每年核对军籍。比在此指校比、核验。</p>
+      <p class="note"><span class="note-index">91　</span><span class="note-term">纳课户：</span>寄名禁军军籍而以交钱代替出勤的户。</p>
+      <p class="note"><span class="note-index">92　</span><span class="note-term">赤令：</span>京师所置赤县的县令，长安京城中的长安、万年二县为赤县。</p>
+      <p class="note"><span class="note-index">93　</span><span class="note-term">挟名敕：</span>约束冒名附籍的敕令。五丁容许二丁入军，其他按条令限制。</p>
+      <p class="note"><span class="note-index">94　</span><span class="note-term">护军中尉：</span>德宗以古官名置左、右神策军护军中尉，授予宦官。</p>
+      <p class="note"><span class="note-index">95　</span><span class="note-term">衣饟：</span>士兵的衣物、粮食或给养。</p>
+      <p class="note"><span class="note-index">96　</span><span class="note-term">遥隶：</span>人在边地，名籍却挂在京师神策军，从而享受禁军的待遇。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>肃宗以后，北军增设威武、长兴等部，种类和名称很多，存废不一。羽林、龙武、神武、神策、神威最为强盛，合称左、右十军。后来京畿以西，多由神策军驻守，各处都有屯营。军司的人散处京畿各地，倚仗权势欺凌众人，百姓深受其害。德宗从梁州还京以后，因为神策军有功劳，给士兵都授名兴元元从奉天定难功臣，赦免其所犯死罪。中书省、御史台、兵部因而无法每年核对军籍，京兆府也不敢通查名籍和实际人数。京畿的人借名附籍于军，一张牒文上的人多到十几个。长安许多违法之徒在两支神策军寄登军籍，本人不去宿卫，交钱代服，称为纳课户。他们更加肆意行凶，官吏稍加制止，自己便先获罪。所以当时京兆尹和京县县令都为他们处处退让。贞元十年，京兆尹杨于陵请颁限制冒名附籍的敕令，每五名男丁准二丁入军，其余按条令限制。豪强因此稍有畏惧。</p><p>贞元十二年，任监句当左神策军、左监门卫大将军、知内侍省事窦文场为左神策军护军中尉。任监句当右神策军、右监门卫将军、知内侍省事霍仙鸣为右神策军护军中尉。任监右神威军使、内侍兼内谒者监张尚进为右神威军中护军。任监左神威军使、内侍兼内谒者监焦希望为左神威军中护军。护军中尉、军中护军都是古官名。皇帝把禁卫交给宦官，随后又用这些官名增宠。贞元十四年又诏令左右神策军设置统军，像六军一样，以抬高亲卫地位。当时边军的衣粮往往不足，而禁军士卒屯驻防守时，药物、茶、蔬菜和酱料供给最丰厚。诸将争相编造说辞，请把部队遥挂在神策军名下，禀俸赏赐一下就达到原来的三倍。此后边塞常有称为神策行营的部队，都归宫中宦官统辖。神策军竟达到十五万人。依旧例，京城各官署、各使司、府、县，御史每季巡视狱囚。后来由于北军驻地隐秘，御史从不到那里。贞元十九年，监察御史崔薳不知近期的情形，进入右神策军。中尉报告朝廷，皇帝发怒，杖责崔薳四十，流放崖州。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">收夺兵权未成与神策新军</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>顺宗即位，王叔文用事，欲取神策兵柄，乃用故将范希朝为左右神策、京西诸城镇行营兵马节度使，以夺宦者权而不克。元和二年，省神武军。明年，又废左右神威军，合为一，曰“天威军”。八年，废天威军，以其兵骑分隶左右神策军。及僖宗幸蜀，田令孜募神策新军为五十四都，离为十军，令孜自为左右神策十军兼十二卫观军容使，以左右神策大将军为左右神策诸都指挥使，诸都又领以都将，亦曰“都头”。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">97　</span><span class="note-term">范希朝：</span>曾任神策军将领，顺宗时被起用统领神策及京西诸军。</p>
+      <p class="note"><span class="note-index">98　</span><span class="note-term">省神武军：</span>维基文库所录校勘记转引《唐书兵志笺正》，疑神武应作英武。四库本也作神武，今仍保留。</p>
+      <p class="note"><span class="note-index">99　</span><span class="note-term">五十四都：</span>僖宗时田令孜新募神策军的基层建置，合为十军。都的首领称都将或都头。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>顺宗即位，王叔文掌权，想取得神策军兵权，于是任用旧将范希朝为左、右神策军和京西诸城镇行营兵马节度使，想借此夺回宦官权力，没有成功。元和二年裁减神武军。次年撤销左右神威军的分设，把两军合为一支，叫作天威军。元和八年废天威军，把士兵和骑兵分隶左、右神策军。僖宗前往蜀地时，田令孜募集神策新军五十四都，分成十军。田令孜自己任左、右神策十军兼十二卫观军容使，左、右神策大将军任左、右神策诸都指挥使，各都由都将统领，也叫都头。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">昭宗以宗室统禁军及殿后四军罢废</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>景福二年，昭宗以藩臣跋扈、天子孤弱，议以宗室典禁兵。及伐李茂贞，乃用嗣覃王允为京西招讨使，神策诸都指挥使李鐬副之，悉发五十四军屯兴平，已而兵自溃，茂贞逼京师，昭宗为斩神策中尉西门重遂、李周𧬤，乃引去。</p><p>乾宁元年，王行瑜、韩建及茂贞连兵犯阙，天子又杀宰相韦昭度、李磎，乃去。太原李克用以其兵伐行瑜等，同州节度使王行实入迫神策中尉骆全瓘、刘景宣请天子幸邠州，全瓘、景宣及子继晟与行实纵火东市，帝御承天门，敕诸王率禁军捍之。捧日都头李筠以其军卫楼下，茂贞将阎圭攻筠，矢及楼扉，帝乃与亲王、公主幸筠军，扈跸都头李君实亦以兵至，侍帝出幸莎城、石门。诏嗣薛王知柔入长安收禁军、清宫室，月馀乃还。又诏诸王阅亲军，收拾神策亡散，得数万。益置安圣、捧宸、保宁、安化军，曰“殿后四军”，嗣覃王允与嗣延王戒丕将之。</p><p>三年，茂贞再犯阙，嗣覃王战败，昭宗幸华州。明年，韩建畏诸王有兵，请皆归十六宅，留殿后兵三十人，为控鹤排马官，隶飞龙坊，馀悉散之，且列甲围行宫，于是四军二万馀人皆罢。又请诛都头李筠，帝恐，为斩于大云桥。俄遂杀十一王。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">100　</span><span class="note-term">典禁兵：</span>主管禁军。下文以嗣覃王、嗣延王领亲军，是让宗室掌兵的尝试。</p>
+      <p class="note"><span class="note-index">101　</span><span class="note-term">嗣覃王允：</span>承袭覃王封号的宗室李允。嗣指承袭封爵。</p>
+      <p class="note"><span class="note-index">102　</span><span class="note-term">李周𧬤：</span>神策中尉。末字左边为言，右边为童，读 tóng。中研院《新唐书》造字转码说明亦辨识为从言从童，今按底本字形。</p>
+      <p class="note"><span class="note-index">103　</span><span class="note-term">乾宁元年：</span>《兵志》如此系年。《新唐书·昭宗纪》及《旧唐书·昭宗纪》把王行瑜等犯京师和杀韦昭度、李磎记在乾宁二年五月。</p>
+      <p class="note"><span class="note-index">104　</span><span class="note-term">扈跸：</span>护从皇帝车驾。这里是军职名称的一部分。</p>
+      <p class="note"><span class="note-index">105　</span><span class="note-term">安化军：</span>底本及四库本作安化，维基文库所录校勘记称《旧唐书·昭宗纪》《资治通鉴》作宣化。</p>
+      <p class="note"><span class="note-index">106　</span><span class="note-term">十六宅：</span>唐代集中安置诸王的官邸。</p>
+      <p class="note"><span class="note-index">107　</span><span class="note-term">飞龙坊：</span>唐宫禁中领养、驯调御马的机构。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>景福二年，昭宗见藩镇臣子专横，天子孤立势弱，商议让宗室掌管禁军。出兵讨伐李茂贞时，任嗣覃王李允为京西招讨使，神策诸都指挥使李鐬当副使，尽调五十四军屯驻兴平。不久军队自行溃散，李茂贞逼近京师。昭宗因此斩神策中尉西门重遂、李周𧬤，李茂贞才退兵。</p><p>《兵志》系此事于乾宁元年，王行瑜、韩建、李茂贞合兵侵犯朝廷，天子又杀宰相韦昭度、李磎，他们才退去。太原李克用带兵讨伐王行瑜等。同州节度使王行实入朝，迫使神策中尉骆全瓘、刘景宣请求天子到邠州去。骆全瓘、刘景宣和刘景宣的儿子刘继晟，伙同王行实在东市放火。皇帝登临承天门，令诸王率禁军抵御。捧日都头李筠率部守卫门楼下，李茂贞的将领阎圭攻打李筠，箭射到门楼的门扇上。皇帝便与亲王、公主到李筠军中，扈跸都头李君实也率兵赶来，随皇帝出往莎城、石门。皇帝诏命嗣薛王李知柔入长安收合禁军，清理宫室，一个多月后才返回。皇帝又诏令诸王检阅亲军，收拢逃散的神策军士，得到数万人。增置安圣、捧宸、保宁、安化，称殿后四军，由嗣覃王李允、嗣延王李戒丕带领。</p><p>乾宁三年，李茂贞再次进犯朝廷，嗣覃王战败，昭宗前往华州。次年，韩建忌惮诸王手中有兵，请让他们都归居十六宅，只留三十名殿后军士，任控鹤排马官，隶属飞龙坊，其余全部遣散。韩建还陈兵包围临时行宫，于是殿后四军二万余人都被裁撤。韩建又请杀都头李筠，皇帝害怕，就在大云桥把李筠斩了。不久韩建竟杀害十一位亲王。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">神策废止、朱全忠掌握宿卫</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及还长安，左右神策军复稍置之，以六千人为定。是岁，左右神策中尉刘季述、王仲先以其兵千人废帝，幽之。季述等诛。已而昭宗召朱全忠兵入诛宦官，宦官觉，劫天子幸凤翔。全忠围之岁馀，天子乃诛中尉韩全诲、张弘彦等二十馀人，以解梁兵，乃还长安。于是悉诛宦官，而神策左右军繇此废矣。诸司悉归尚书省郎官，两军兵皆隶六军，而以崔胤判六军十二卫事。六军者，左右龙武、神武、羽林，其名存而已。自是军司以宰相领。</p><p>及全忠归，留步骑万人屯故两军，以子友伦为左右军宿卫都指挥使，禁卫皆汴卒。崔胤乃奏：“六军名存而兵亡，非所以壮京师。军皆置步军四将，骑军一将。步将皆兵二百五十人，骑将皆百人，总六千六百人。番上如故事。”乃令六军诸卫副使京兆尹郑元规立格募兵于市，而全忠阴以汴人应之。胤死，以宰相裴枢判左三军，独孤损判右三军，向所募士悉散去。全忠亦兼判左右六军十二卫。及东迁，唯小黄门打球供奉十数人、内园小儿五百人从。至穀水，又尽屠之，易以汴人，于是天子无一人之卫。昭宗遇弑，唐乃亡。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">108　</span><span class="note-term">幸凤翔：</span>昭宗被宦官挟持离京，前往李茂贞的治所凤翔。</p>
+      <p class="note"><span class="note-index">109　</span><span class="note-term">判六军十二卫事：</span>领掌六军和十二卫事务，判是总理、主管。</p>
+      <p class="note"><span class="note-index">110　</span><span class="note-term">汴卒：</span>朱全忠所统的汴州军士。</p>
+      <p class="note"><span class="note-index">111　</span><span class="note-term">立格：</span>订立招募标准。</p>
+      <p class="note"><span class="note-index">112　</span><span class="note-term">东迁：</span>朱全忠迫唐昭宗由长安迁都洛阳。</p>
+      <p class="note"><span class="note-index">113　</span><span class="note-term">昭宗遇弑，唐乃亡：</span>史家把皇帝失去宿卫、昭宗被杀与唐亡相连。昭宗于 904 年遇弑，哀帝于 907 年禅位给朱全忠。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>昭宗返回长安后，左、右神策军又逐步恢复，定额六千人。这一年，左、右神策中尉刘季述、王仲先用部下千人废黜并囚禁皇帝。刘季述等后来被杀。不久昭宗召朱全忠领兵入京诛宦官。宦官察觉后，劫持皇帝前往凤翔。朱全忠包围凤翔一年多，皇帝诛杀中尉韩全诲、张弘彦等二十多人，才解掉梁兵的包围，返回长安。朝廷于是尽诛宦官，从此废弃左、右神策军。宦官所辖各司都归尚书省郎官接管，两军的兵都分隶六军，由崔胤主管六军十二卫事务。六军指左、右龙武，左、右神武和左、右羽林，实际上只剩名目。自此军司由宰相管领。</p><p>朱全忠回去时，留步骑一万人屯驻原来两支神策军的军营，任其子朱友伦为左右军宿卫都指挥使，宿卫的都是汴州士卒。崔胤于是上奏，六军有名无兵，无法强固京师。每军应设步军四将、骑军一将，每支步军二百五十人，每支骑军一百人，总计六千六百人，像旧例那样轮值。于是令六军诸卫副使、京兆尹郑元规订立标准，在市井募兵。朱全忠暗中让汴州人去应募。崔胤死后，由宰相裴枢管领左三军，独孤损管领右三军，先前招募的士卒都散了。朱全忠也兼领左、右六军十二卫。迁都洛阳时，只有十几个小黄门打球供奉和五百名内园小儿随行。到了穀水，这些人又都遭杀害，换成了汴州人，天子从此没有一个可以护卫自己的人。后来昭宗遇弑，唐朝也就灭亡了。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">太仆监牧与天子厩马</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>马者，兵之用也；监牧，所以蕃马也，其制起于近世。唐之初起，得突厥马二千匹，又得隋马三千于赤岸泽，徙之陇右，监牧之制始于此。其官领以太仆；其属有牧监、副监；监有丞，有主簿、直司、团官、牧尉、排马、牧长、群头，有正，有副；凡群置长一人，十五长置尉一人，岁课功，进排马。又有掌闲，调马习上。</p><p>又以尚乘掌天子之御。左右六闲：一曰飞黄，二曰吉良，三曰龙媒，四曰騊駼，五曰駃騠，六曰天苑。总十有二闲为二厩，一曰祥麟，二曰凤苑，以系饲之。其后禁中又增置飞龙厩。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">114　</span><span class="note-term">监牧：</span>官营马场及其管理制度，通过繁殖和饲养供应马匹。</p>
+      <p class="note"><span class="note-index">115　</span><span class="note-term">赤岸泽：</span>材料所记唐初接收隋马的地点。</p>
+      <p class="note"><span class="note-index">116　</span><span class="note-term">太仆：</span>唐太仆寺掌国家厩牧，长官为太仆卿。牧监等为下属职官。</p>
+      <p class="note"><span class="note-index">117　</span><span class="note-term">排马：</span>牧监属官。岁终按功劳考核，表现好的可升任排马。</p>
+      <p class="note"><span class="note-index">118　</span><span class="note-term">闲：</span>养马处所，也用作分群、编管御马的单位。左右各六闲，合十二。</p>
+      <p class="note"><span class="note-index">119　</span><span class="note-term">尚乘：</span>本文指专掌天子乘用马匹的尚乘机构。</p>
+      <p class="note"><span class="note-index">120　</span><span class="note-term">騊駼：</span>古书所记马名，在这里用为御马之一闲的名称。駃騠同样是马名。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>军队要用马，监牧是为了繁殖马匹，制度兴起于离唐不远的时代。唐起兵时，得到突厥马二千匹，又在赤岸泽得到隋朝的马三千匹，把马移到陇右，监牧制度从这里开始。主管官署是太仆寺。下设牧监、副监，监内有丞、主簿、直司、团官、牧尉、排马、牧长、群头，设有正职和副职。每群设长一人，每十五长设尉一人。年终按功劳考核，把合格者升为排马。又有掌闲，负责把马驯练到可以供皇帝乘用。</p><p>又让尚乘主管天子的乘马。左右各有六闲，依次名为飞黄、吉良、龙媒、騊駼、駃騠、天苑。共十二闲，归入祥麟和凤苑两处马厩，拴养并喂饲。后来宫禁中又增设飞龙厩。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">张万岁领群牧与诸使分管</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>初，用太仆少卿张万岁领群牧。自贞观至麟德四十年间，马七十万六千，置八坊岐、豳、泾、宁间，地广千里，一曰保乐，二曰甘露，三曰南普闰，四曰北普闰，五曰岐阳，六曰太平，七曰宜禄，八曰安定。八坊之田，千二百三十顷，募民耕之，以给刍秣。八坊之马为四十八监，而马多地狭不能容，又析八监列布河西丰旷之野。凡马五千为上监，三千为中监，馀为下监。监皆有左、右，因地为之名。方其时，天下以一缣易一马。万岁掌马久，恩信行于陇右。</p><p>后以太仆少卿鲜于匡俗检校陇右牧监。仪凤中，以太仆少卿李思文检校陇右诸牧监使，监牧有使自是始。后又有群牧都使，有闲厩使，使皆置副，有判官。又立四使：南使十五，西使十六，北使七，东使九。诸坊若泾川、亭川、阙水、洛、赤城，南使统之；清泉、温泉，西使统之；乌氏，北使统之；木硖、万福，东使统之。它皆失传。其后益置八监于盐州，三监于岚州。盐州使八，统白马等坊；岚州使三，统楼烦、玄池、天池之监。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">121　</span><span class="note-term">贞观至麟德：</span>分别是唐太宗、高宗的年号。这里概称前后约四十年。</p>
+      <p class="note"><span class="note-index">122　</span><span class="note-term">八坊：</span>在岐、豳、泾、宁一带设立的八处官营牧马机构，名号均列在正文。</p>
+      <p class="note"><span class="note-index">123　</span><span class="note-term">刍秣：</span>喂牲畜的草和料。</p>
+      <p class="note"><span class="note-index">124　</span><span class="note-term">列布河西：</span>底本及四库本作河西。《唐会要》卷七十二所引张说颂，以及《通典》，写作河曲。</p>
+      <p class="note"><span class="note-index">125　</span><span class="note-term">缣：</span>双丝织成的细绢。此处一缣指一匹这类丝织物。</p>
+      <p class="note"><span class="note-index">126　</span><span class="note-term">检校：</span>此处指以本官检核并主管相关事务。</p>
+      <p class="note"><span class="note-index">127　</span><span class="note-term">四使：</span>分南、西、北、东而设的牧使。各方向下另有数使，并分掌诸坊。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>起初，让太仆少卿张万岁掌管各地官牧。从贞观到麟德的四十年间，马增至七十万六千匹。在岐、豳、泾、宁之间设八坊，地域宽达千里，分别名为保乐、甘露、南普闰、北普闰、岐阳、太平、宜禄、安定。八坊有田一千二百三十顷，招人耕作，供给马料。八坊的马分设四十八监，由于马多、地方狭小不能容纳，又分出八监，在河西丰饶空旷的原野上分布开来。马满五千为上监，三千为中监，其余为下监。各监都分左右，依地名命名。当时天下一匹细绢就能换一匹马。张万岁长年掌管马政，在陇右施惠守信。</p><p>后来任太仆少卿鲜于匡俗检校陇右牧监。高宗仪凤年间，任太仆少卿李思文为检校陇右诸牧监使。监牧设使由此开始。后来又有群牧都使、闲厩使，两种使都置副职，有判官。又立南、西、北、东四使，南使十五，西使十六，北使七，东使九。诸坊中的泾川、亭川、阙水、洛、赤城归南使，清泉、温泉归西使，乌氏归北使，木硖、万福归东使。其余都没有传下来。后来又在盐州增设八监，在岚州增设三监。盐州八使统辖白马等坊，岚州三使统辖楼烦、玄池、天池诸监。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">征调牧马和开元恢复马政</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡征伐而发牧马，先尽彊壮，不足则取其次。录色、岁、肤第、印记、主名送军，以帐驮之，数上于省。</p><p>自万岁失职，马政颇废，永隆中，夏州牧马之死失者十八万四千九百九十。景云二年，诏群牧岁出高品，御史按察之。开元初，国马益耗，太常少卿姜晦乃请以空名告身市马于六胡州，率三十匹仇一游击将军。命王毛仲领内外闲厩。九年又诏：“天下之有马者，州县皆先以邮递军旅之役，定户复缘以升之。百姓畏苦，乃多不畜马，故骑射之士减曩时。自今诸州民勿限有无荫，能家畜十马以上，免帖驿邮递征行，定户无以马为赀。”毛仲既领闲厩，马稍稍复，始二十四万，至十三年乃四十三万。其后突厥款塞，玄宗厚抚之，岁许朔方军西受降城为互市，以金帛市马，于河东、朔方、陇右牧之。既杂胡种，马乃益壮。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">128　</span><span class="note-term">肤第：</span>马匹体貌的等级。参照四库本句读，将色、岁、肤第、印记、主名作为登记项目理解。</p>
+      <p class="note"><span class="note-index">129　</span><span class="note-term">以帐驮之：</span>涉及按簿交发、运送的手续。文句简略，今译暂取按簿随马移交之意。</p>
+      <p class="note"><span class="note-index">130　</span><span class="note-term">永隆：</span>唐高宗年号。</p>
+      <p class="note"><span class="note-index">131　</span><span class="note-term">空名告身：</span>预备填写受授者姓名的授官凭证。此处用来换马。</p>
+      <p class="note"><span class="note-index">132　</span><span class="note-term">六胡州：</span>安置降附突厥部众而设置的一组州，位于河曲一带。</p>
+      <p class="note"><span class="note-index">133　</span><span class="note-term">仇一游击将军：</span>仇在此读 qiú，意为匹配、抵偿。识典录文作讎，《唐会要》卷七十二记此事用酬。交三十匹马换授游击将军名号。</p>
+      <p class="note"><span class="note-index">134　</span><span class="note-term">十马以上：</span>据底本所取《册府元龟》《全唐文》相关詔令校文。四库本及其他旧本作十马以下，两读直接影响免役条件。</p>
+      <p class="note"><span class="note-index">135　</span><span class="note-term">帖驿：</span>派令充当驿递差役。</p>
+      <p class="note"><span class="note-index">136　</span><span class="note-term">款塞：</span>来到边塞求通好或归附。互市是官府允许的边地贸易。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>凡出征而征调牧马，先把强壮的选出，不够再选次一等的。把毛色、年岁、体貌等级、烙印标记以及主人的姓名登记下来，发往军中，依簿随马交接，把数量报到中央。</p><p>张万岁离职后，马政颇为废弛。永隆年间，夏州牧马死亡或丢失的有十八万四千九百九十匹。景云二年，下诏让各牧场每年提供上等马，由御史查核。开元初，官马更加缺乏。太常少卿姜晦于是请用留空姓名的任官文书，到六胡州换马，大约以三十匹马换授一人的游击将军名号。朝廷命王毛仲总掌内外闲厩。开元九年又下诏说，过去凡天下有马的人家，州县都先派递送公文和供军的差役，评定户等又因此升等。百姓怕受累，多不养马，因此会骑射的人比以往少了。往后各州民户，无论有无门荫，家中能养十匹马以上，就免除派充驿递、邮传及随军出征的差役。评定户等时不要把马算作资产。王毛仲主管闲厩以后，官马渐渐恢复，起初二十四万匹，到开元十三年已增至四十三万匹。后来突厥到了边塞请求通好，玄宗优厚抚纳，每年允许在朔方军的西受降城交易，用金帛买马，放牧在河东、朔方、陇右。与胡地马种混合繁育后，马更加健壮。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">民牧盛况、安史战事和牧地更易</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天宝后，诸军战马动以万计。王侯、将相、外戚牛驼羊马之牧布诸道，百倍于县官，皆以封邑号名为印自别；将校亦备私马。议谓秦、汉以来，唐马最盛，天子又锐志武事，遂弱西北蕃。十一载，诏二京旁五百里勿置私牧。十三载，陇右群牧都使奏：马牛驼羊总六十万五千六百，而马三十二万五千七百。</p><p>安禄山以内外闲厩都使兼知楼烦监，阴选胜甲马归范阳，故其兵力倾天下而卒反。肃宗收兵至彭原，率官吏马抵平凉，蒐监牧及私群，得马数万，军遂振。至凤翔，又诏公卿百寮以后乘助军。其后边无重兵，吐蕃乘隙陷陇右，苑牧畜马皆没矣。乾元后，回纥恃功，岁入马取缯，马皆病弱不可用。永泰元年，代宗欲亲击虏，鱼朝恩乃请大搜城中百官、士庶马输官，曰“团练马”。下制禁马出城者，已而复罢。德宗建中元年，市关辅马三万实内厩。贞元三年，吐蕃、羌、浑犯塞，诏禁大马出潼、蒲、武关者。元和十一年伐蔡，命中使以绢二万市马河曲。</p><p>其始置四十八监也，据陇西、金城、平凉、天水，员广千里，繇京度陇，置八坊为会计都领，其间善水草腴田皆隶之。后监牧使与坊皆废，故地存者一归闲厩，旋以给贫民及军吏，间又赐佛寺、道馆几千顷。十二年，闲厩使张茂宗举故事，尽收岐阳坊地，民失业者甚众。十三年，以蔡州牧地为龙陂监。十四年，置临汉监于襄州，牧马三千二百，费田四百顷。穆宗即位，岐人叩阙讼茂宗所夺田，事下御史按治，悉予民。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">137　</span><span class="note-term">县官：</span>指朝廷、官家。</p>
+      <p class="note"><span class="note-index">138　</span><span class="note-term">封邑号名：</span>受封的邑名和称号，用于给自家牲畜烙印，方便识别。</p>
+      <p class="note"><span class="note-index">139　</span><span class="note-term">后乘：</span>随从、备用的乘马。</p>
+      <p class="note"><span class="note-index">140　</span><span class="note-term">回纥：</span>唐代北方政权，在安史之乱期间对唐出兵相助。</p>
+      <p class="note"><span class="note-index">141　</span><span class="note-term">团练马：</span>代宗时从京城官员和百姓搜征入官的马匹。</p>
+      <p class="note"><span class="note-index">142　</span><span class="note-term">伐蔡：</span>宪宗用兵蔡州，讨吴元济。</p>
+      <p class="note"><span class="note-index">143　</span><span class="note-term">会计都领：</span>在此指总领牧马诸处的账计和事务。</p>
+      <p class="note"><span class="note-index">144　</span><span class="note-term">叩阙：</span>到皇宫门前申诉。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天宝以后，各军战马动辄上万。王侯、将相和外戚的牛、骆驼、羊、马牧场遍布各道，数量百倍于官家，各用自己的封邑号名烙印以区别，将校也各自准备私马。当时议论认为，自秦、汉以来，唐朝的马匹最为兴盛，天子又一心致力于军务，遂使西北诸蕃势力削弱。天宝十一载下诏，不许在两京周围五百里以内设置私人牧场。十三载，陇右群牧都使奏报，马、牛、骆驼、羊共六十万五千六百，其中马三十二万五千七百。</p><p>安禄山以内外闲厩都使兼管楼烦监，暗中挑选上好的甲具、马匹运回范阳。因此他的军事力量压倒天下，最终反叛。肃宗收拢部队到彭原，带着官吏的马到平凉，搜调官牧以及民间马群，得数万匹，军势由此振作。到凤翔，又下诏让公卿百官拿备用乘马助军。后来边地没有重兵，吐蕃乘隙攻占陇右，官苑和牧地养的马都失陷了。乾元以后，回纥凭借有功，每年送马来换取丝帛，送来的都是生病弱小、不能用的马。永泰元年，代宗准备亲征敌军，鱼朝恩便请大搜京城百官、士人和平民家里的马，交给官府，称团练马。朝廷下令禁止马匹出城，不久又取消禁令。德宗建中元年，买关中京畿的三万匹马充实宫禁马厩。贞元三年，吐蕃、羌、浑侵犯边境，下诏禁止大马出潼关、蒲关、武关。元和十一年讨蔡州，命宫使以绢二万到河曲买马。</p><p>起初设置四十八监，占据陇西、金城、平凉、天水一带，方圆千里。从京城越过陇山而往，在那里置八坊总管核算和牧养，把区域内水草好的地方和肥沃的田地都划入其中。后来监牧使和八坊都废掉，留下的旧牧地全部归闲厩，不久给了贫民和军吏，陆续又有数千顷赐给佛寺和道观。元和十二年，闲厩使张茂宗援引旧例，把岐阳坊旧地全部收回，许多百姓失去了生计。十三年，设蔡州牧地为龙陂监。十四年，在襄州设临汉监，养马三千二百匹，用地四百顷。穆宗即位，岐地百姓到宫门上告张茂宗夺田。案件交御史查办，土地全部发还百姓。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">银川监及记载止处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>大和七年，度支盐铁使言：“银州水甘草丰，请诏刺史刘源市马三千，河西置银川监，以源为使。”襄阳节度使裴度奏停临汉监。开成二年，刘源奏：“银川马已七千，若水草乏，则徙牧绥州境。今绥南二百里，四隅险绝，寇路不能通，以数十人守要，畜牧无它患。”乃以隶银川监。</p><p>其后阙，不复可纪。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">145　</span><span class="note-term">度支盐铁使：</span>负责计度国用及盐铁等财政事务的使职。</p>
+      <p class="note"><span class="note-index">146　</span><span class="note-term">银州：</span>唐州名。此处与河西的银川监、邻近的绥州牧地相联系。</p>
+      <p class="note"><span class="note-index">147　</span><span class="note-term">其后阙：</span>史家说明自这一事例以后缺乏可续记的材料，亦为本卷收束。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文宗大和七年，度支盐铁使奏说，银州的水甘、草多，请下诏命刺史刘源购买三千匹马，在河西设银川监并任命刘源为使。襄阳节度使裴度奏请停办临汉监。开成二年，刘源奏说，银川的马已有七千匹，如果水草不够，就迁到绥州境内放牧。绥州以南两百里，四面险要隔绝，敌人无路可通，只需几十人守住要地，牧养就没有其他隐患。于是把这片地方划归银川监。</p><p>再往后的资料缺失，无法继续记载。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本篇完整收录《新唐书》卷五十《兵志》，始于「古之有天下国家者」，终于「其后阙，不复可纪」。欧阳修为本卷奉敕署名撰者。原文采用维基文库简体录文，核看识典《新唐书》录文及四库全书本相应段落，复核卷首卷尾、关涉释义的异文与难字。录文所附现代校勘记择要转述在本版注释。正文参照四库本保留马名「騊駼」「駃騠」的传统字形，并将厩名写作「祥麟」。边镇清单的重复逗号订正，长段为手机阅读另分自然段。</p><p>标题是编者所加。注释和逐段今译为本次编写。「方镇」「禁军」「北衙」「军」等称呼的范围随所在段落而变，译文据当时所指释读。篇中具体兵额、时序和史家议论均据原文保留。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7050">维基文库《新唐书》卷五十《兵志》</a>：录文底本及所附校记</li><li><a href="https://www.shidianguji.com/zh/book/LS0017/chapter/LS0017_57">识典古籍《新唐书》卷五十《兵志》</a>：卷首署名与异文参校</li><li><a href="https://www.shidianguji.com/zh/book/SK0724/chapter/1l9yz7g1opb0z">识典古籍四库全书本《新唐书》卷五十</a>：异文、专名及断句参校</li><li><a href="https://www.chinese-classics.org/read/history/xin-tang-shu/xin-tang-shu-010">《新唐书》卷十《昭宗纪》</a>：王行瑜等犯京师系年参校</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B720%E4%B8%8A">《旧唐书》卷二十上《昭宗纪》</a>：纪年和军名参校</li><li><a href="https://zh.wikisource.org/wiki/%E5%94%90%E6%9C%83%E8%A6%81_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7072">四库全书本《唐会要》卷七十二</a>：监牧与姜晦换马条对读</li><li><a href="https://cdp.sinica.edu.tw/service/documents/transfer/trans20070919.pdf">中央研究院《新唐书》旧版造字转码说明</a>：李周𧬤姓名用字参校</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

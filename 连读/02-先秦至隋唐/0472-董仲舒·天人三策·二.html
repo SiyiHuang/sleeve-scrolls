@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="董仲舒"/>
+<title>天人三策·二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">天人三策·二</h1>
+  <p class="book-meta">西汉　董仲舒<span class="book-subtitle">帝王劳逸与养士选官</span></p>
+  <p class="book-intro">汉武帝比较舜的无为与文王的勤劳、俭约与礼制、刑罚与治乱。董仲舒以时代境况解释劳逸之别，主张兴太学、按实绩取士，并令诸侯及地方官岁举贤才。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>策题 · 劳逸、文饰与刑德</span></a></li><li><a href="#section-002"><span>对策 · 舜逸与文王劳</span></a></li><li><a href="#section-003"><span>礼制、文饰与学习</span></a></li><li><a href="#section-004"><span>成康教化与秦刑之败</span></a></li><li><a href="#section-005"><span>行其所知才有功</span></a></li><li><a href="#section-006"><span>太学养士与地方教化</span></a></li><li><a href="#section-007"><span>岁举贤良与以实试才</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">策题 · 劳逸、文饰与刑德</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>制曰：盖闻虞舜之时，游于岩廊之上，垂拱无为，而天下太平。周文王至于日昃不暇食，而宇内亦治。夫帝王之道，岂不同条共贯与？何逸劳之殊也？</p><p>盖俭者不造玄黄旌旗之饰。及至周室，设两观，乘大路，朱干玉戚，八佾陈于庭，而颂声兴。夫帝王之道岂异指哉？或曰良玉不瑑，又云非文亡以辅德，二端异焉。</p><p>殷人执五刑以督奸，伤肌肤以惩恶。成，康不式，四十馀年天下不犯，囹圄空虚。秦国用之，死者甚众，刑者相望，秏矣哀哉！</p><p>乌乎！朕夙寤晨兴，惟前帝王之宪，永思所以奉至尊，章洪业，皆在力本任贤。今朕亲耕藉田以为农先，劝孝弟，崇有德，使者冠盖相望，问勤劳，恤孤独，尽思极神，功烈休德未始云获也。今阴阳错缪，氛气充塞，群生寡遂，黎民未济，廉耻贸乱，贤不肖浑殽，未得其真，故详延特起之士，意庶几乎！今子大夫待诏百有馀人，或道世务而未济，稽诸上古之不同，考之于今而难行，毋乃牵于文系而不得骋与？将所繇异术，所闻殊方与？各悉对，著于篇，毋讳有司。明其指略，切磋究之，以称朕意。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">岩廊：</span>高敞的殿堂，借指朝廷。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">日昃：</span>日已偏西。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">两观：</span>宫门两侧的楼台。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">大路：</span>帝王礼车。这里路通辂。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">朱干玉戚：</span>舞具，朱红的盾和玉饰的斧。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">八佾：</span>八行八列的舞队，是天子礼乐。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">藉田：</span>帝王借民力耕作并参加典礼的田，出产供祭祀。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">牵于文系：</span>受成文规则拘束。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉武帝问：虞舜时，他在朝堂从容游息，垂衣拱手，似乎没有亲自做事，天下已经太平。周文王忙到太阳偏西还顾不上吃饭，天下也得到了治理。帝王的治道不是一贯相通吗？何以一个安逸，一个劳苦？</p><p>崇尚节俭者连有彩饰的旌旗也不造。到了周室，设立宫门的双阙，乘坐礼制的大车，使用朱盾玉斧，庭中列八行八列的舞队，而颂美之声兴起。帝王的治道难道有不同归旨？有人说好玉不用雕琢，又有人说没有文饰便不能辅成德行。这两种说法也不同。</p><p>殷人用五刑责治奸邪，伤及身体以惩恶。周成王、康王四十多年刑罚几不用，天下没有人犯禁，监狱空虚。秦用这套刑罚，处死的人很多，受刑者接连不断。国力消耗到这种地步，令人悲哀。</p><p>我早醒即起，思考前代帝王的规范，深思奉持至尊之位、昌明大业的方法，觉得在于致力根本、任用贤能。如今我亲自耕藉田，为农人作表率，劝孝亲敬兄、尊崇有德者。载着使臣的车辆接连不断，他们去慰问辛劳的人，周济无依的孤老。这样费尽心力，仍谈不上取得前代帝王的卓著功业和美德。如今阴阳失调，凶气充满，生物少有长成，民众尚未得到济助，廉耻混乱，贤与不贤混在一起，还辨不出实情。因此广招卓异之士，希望有所获得。</p><p>你们待诏的有一百多人，有的谈当今要务却没说出怎样处理，考稽上古发现各行其是，拿到今天又很难行。是受到成文规则束缚，不能放开论说，还是用的方法不一、所学来自不同流派？请各自充分作答，写成文章，别避忌主管官吏。说清意见和要领，反复研讨，以符合我的心意。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">对策 · 舜逸与文王劳</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>仲舒对曰：臣闻尧受命，以天下为忧，而未以位为乐也，故诛逐乱臣，务求贤圣，是以得舜，禹，稷，卨，咎繇。众圣辅德，贤能佐职，教化大行，天下和洽，万民皆安仁乐谊，各得其宜，动作应礼，从容中道。故孔子曰如有王者，必世而后仁，此之谓也。尧在位七十载，乃逊于位以禅虞舜。尧崩，天下不归尧子丹朱而归舜。舜知不可辟，乃即天子之位，以禹为相，因尧之辅佐，继其统业，是以垂拱无为而天下治。孔子曰《韶》尽美矣，又尽善也，此之谓也。至于殷纣，逆天暴物，杀戮贤知，残贼百姓。伯夷，太公皆当世贤者，隐处而不为臣。守职之人皆奔走逃亡，入于河海。天下秏乱，万民不安，故天下去殷而从周。文王顺天理物，师用贤圣，是以闳夭，大颠，散宜生等亦聚于朝廷。爱施兆民，天下归之，故太公起海滨而即三公也。当此之时，纣尚在上，尊卑昏乱，百姓散亡，故文王悼痛而欲安之，是以日昃而不暇食也。孔子作《春秋》，先正王而系万事，见素王之文焉。繇此观之，帝王之条贯同，然而劳逸异者，所遇之时异也。孔子曰《武》尽美矣，未尽善也，此之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">卨：</span>契，传说中商族始祖、尧舜臣。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">咎繇：</span>皋陶，古传舜的大臣。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">太公：</span>姜尚，又称吕尚。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">素王：</span>无王位却以言行立王法者，此处指孔子。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">条贯：</span>一贯的原则、条理。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我听说，尧接受天命，把天下当作忧虑，并不以帝位为乐，因此诛逐乱臣，尽心寻求贤圣，得到舜、禹、稷、契、皋陶。众圣辅助其治，贤能之人各任其事，教化流行，天下和洽，万民安于仁、乐于义，各得合适的位置，举动合礼，从容合道。孔子说，有王者兴起，也要一代之后仁政才遍行。说的就是这样。</p><p>尧在位七十年，退位禅让给虞舜。尧去世后，天下人不归附尧之子丹朱而归舜。舜知道不能避，便即天子位，以禹为相，沿用尧留下的辅臣，继承尧的功业。因此他能垂衣拱手，天下俨然已治。孔子说《韶》尽美，又尽善，说的就是这个道理。</p><p>商纣违天虐物，杀戮有才智的人，残害百姓。伯夷和太公虽是当世贤者，也隐居而不出仕。任职之人纷纷逃亡，来到河边海滨。天下耗敝混乱，万民不安，所以离开商而归周。文王顺应上天，治理事物，以贤圣为师而任用他们，闳夭、太颠、散宜生等都聚在朝廷。文王施爱于众民，天下归附，太公也从海滨入朝担任三公。当时纣还在位，尊卑颠倒，人民离散。文王悲痛，想安顿他们，所以直到太阳偏西也没空吃饭。孔子作《春秋》，先正王政，再以它统系万事，在文字中表现素王的法度。由此看，帝王的原则相同，劳逸不同是所遇的时代不同。孔子说《武》尽美，还未尽善，说的就是这个道理。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">礼制、文饰与学习</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻制度文采玄黄之饰，所以明尊卑，异贵贱，而劝有德也。故《春秋》受命所先制者，改正朔，易服色，所以应天也。然则宫室旌旗之制，有法而然者也。故孔子曰：奢则不逊，俭则固。俭非圣人之中制也。臣闻良玉不瑑，资质润美，不待刻瑑，此亡异于达巷党人不学而自知也。然则常玉不瑑，不成文章；君子不学，不成其德。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">玄黄：</span>黑、黄二色，泛指礼制服色。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">改正朔：</span>新王朝改换一年的起始月份，以示承命。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">瑑：</span>雕刻玉石上的花纹。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">达巷党人：</span>见《论语·子罕》。达巷是地方名，党是古代基层编制。此处借指不学而知之人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我听说，制度和带有纹彩的服饰礼器，用来表明尊卑、区别贵贱，并鼓励有德之人。《春秋》说接受天命之后最先改定历法、变更服色，以响应上天。因此宫室、旌旗的规制自有原则。孔子说，奢侈便不谦逊，太俭便鄙陋。俭也还没达到圣人持中的规制。</p><p>我听说好玉不用雕琢，因为它本身温润美好，不必另行刻染，就像达巷党人那样，未经学习也能领会。然而一般的玉不雕刻便没有花纹，君子不学习也不能成就德行。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">成康教化与秦刑之败</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻圣王之治天下也，少则习之学，长则材诸位，爵禄以养其德，刑罚以威其恶，故民晓于礼谊而耻犯其上。武王行大谊，平残贼，周公作礼乐以文之，至于成康之隆，囹圄空虚四十馀年，此亦教化之渐而仁谊之流，非独伤肌肤之效也。至秦则不然。师申商之法，行韩非之说，憎帝王之道，以贪狼为俗，非有文德以教训于天下也。诛名而不察实，为善者不必免，而犯恶者未必刑也。是以百官皆饰空言虚辞而不顾实：外有事君之礼，内有背上之心。造伪饰诈，趣利无耻；又好用憯酷之吏，赋敛亡度，竭民财力，百姓散亡，不得从耕织之业，群盗并起。是以刑者甚众，死者相望，而奸不息，俗化使然也。故孔子曰导之以政，齐之以刑，民免而无耻，此之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">材诸位：</span>按才能安排到合适职位上。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">囹圄：</span>监狱。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">申商：</span>申不害、商鞅，战国时人。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">趣利：</span>奔竞于利益。趣通趋。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">憯酷：</span>残忍酷烈。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我听说圣王治理天下，少年时让人学习，长大了依照才干安排职位。用爵禄培养他们的德行，用刑罚威慑他们的恶行，所以民众懂得礼义，以冒犯上位者为耻。周武王行大义，平定残暴，周公用礼乐使之具有文治。到成王、康王兴盛之时，监狱空了四十多年。这是教化的浸润、仁义的影响，单靠伤人身体的刑罚不会有这种效果。</p><p>秦正好相反。它取法申不害、商鞅，推行韩非的主张，憎恶帝王之道，养成贪婪狠戾的风气，没有用文德教导天下。只按罪名诛罚，不察实情，以致做善事未必免罪，作恶也未必受刑。百官全借空话装饰，而不顾实情。外表保持事君的礼，内心却要背弃上位；处处作伪欺诈，追逐利欲而不知羞耻。秦又爱用酷吏，征敛没有节度，耗光民众财力，百姓逃散，无从耕织，群盗并起。所以受刑的多，死人接连不断，邪恶却没有停止，都是长期风俗教化使之如此。孔子说，用政令引导，用刑罚整齐，民只求避免刑罚，心里没有羞耻。说的就是这件事。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">行其所知才有功</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今陛下并有天下，海内莫不率服，广览兼听，极群下之知，尽天下之美，至德昭然，施于方外。夜郎，康居，殊方万里，说德归谊，此太平之致也。然而功不加于百姓者，殆王心未加焉。曾子曰：尊其所闻，则高明矣；行其所知，则光大矣。高明光大，不在于它，在乎加之意而已。愿陛下因用所闻，设诚于内而致行之，则三王何异哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">方外：</span>王化或版图外围的地区。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">夜郎，康居：</span>夜郎在西南，康居在西域以西一带，均为汉代史籍中的称谓。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">说德归谊：</span>悦服德政，归向正义。说同悦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今陛下统有天下，海内无人不归服。您广察兼听，用尽臣下的智识，招揽天下的美才。至德显明，远施方外。夜郎、康居远在殊域，却喜悦于您的德，归向于义，这是太平之极。然而功德还没有实际加在百姓身上，大概君王的心思还没有深入这些事。曾子说，尊重已经听到的道理，便能高明，实行已经懂得的道理，便能光大。要达到高明光大，在于对这些事实际用心。愿陛下依照听到的意见，内心诚恳，把它推行到底，结果能与三王比肩。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">太学养士与地方教化</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下亲耕藉田以为农先，夙寤晨兴，忧劳万民，思惟往古，而务以求贤，此亦尧舜之用心也，然而未云获者，士素不厉也。夫不素养士而欲求贤，譬犹不瑑玉而求文采也。故养士之大者，莫大乎太学；太学者，贤士之所关也，教化之本原也。今以一郡一国之众，对亡应书者，是王道往往而绝也。臣愿陛下兴太学，置明师，以养天下之士，数考问以尽其材，则英俊宜可得矣。今之郡守，县令，民之师帅，所使承流而宣化也；故师帅不贤，则主德不宣，恩泽不流。今吏既亡教训于下，或不承用主上之法，暴虐百姓，与奸为市，贫穷孤弱，冤苦失职，甚不称陛下之意。是以阴阳错缪，氛气充塞，群生寡遂，黎民未济，皆长吏不明，使至于此也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">素不厉：</span>平时没有受到砥砺。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">对亡应书：</span>没有士人能应试作答。亡同无。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">师帅：</span>教导并统率百姓的人。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">承流而宣化：</span>承受上面的政教，使教化向下传播。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">与奸为市：</span>同奸恶者勾连牟利。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陛下亲耕藉田，给农民作表率，早醒早起，忧劳万民，思考古事，致力求贤。这是尧、舜的用心。但至今还没有获得理想人才，因为士人平时缺少培养砥砺。平常不养士，却要找到贤才，犹如不琢玉，却要玉上的纹彩。养士最要紧的是办太学。太学关系着贤士的培养，是教化的根源。现在以一郡一国之众，居然没有能应试作答的人，这是王道在各地常常断绝的表现。我希望陛下兴办太学，设置明师，培养天下士人，不时考察问难以尽其才，这样就能发现英俊之士。</p><p>现在的郡守、县令是百姓的导师和统领，应承上面的政教，宣布教化。如果他们不贤，君主的德不能宣行，恩泽也无从传下去。现在官吏既不在下教导民众，有的也不奉行朝廷法令，对百姓施暴，与奸人勾连牟利。贫穷孤弱者蒙冤受苦，失去本业，很不符合陛下的本意。如今阴阳错乱，凶气充塞，生物少有长成，百姓未得济助，都是地方长吏缺乏明识造成的。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">岁举贤良与以实试才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫长吏多出于郎中，中郎，吏二千石子弟选郎吏，又以富訾，未必贤也。且古所谓功者，以任官称职为差，非所谓积日累久也。故小材虽累日，不离于小官；贤材虽未久，不害为辅佐。是以有司竭力尽知，务治其业而以赴功。</p><p>今则不然：累日以取贵，积久以致官，是以廉耻贸乱，贤不肖浑殽，未得其真。臣愚以为使诸列侯，郡守，二千石各择其吏民之贤者，岁贡各二人以给宿卫，且以观大臣之能；所贡贤者有赏，所贡不肖者有罚。夫如是，诸侯，吏二千石皆尽心于求贤，天下之士可得而官使也。遍得天下之贤人，则三王之盛易为，而尧舜之名可及也。毋以日月为功，实试贤能为上，量材而授官，录德而定位，则廉耻殊路，贤不肖异处矣。陛下加惠，宽臣之罪，令勿牵制于文，使得切磋究之，臣敢不尽愚！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">郎中：</span>宫廷侍从官。与下文中郎均为汉代的郎官。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">二千石：</span>汉代较高的官俸品秩，也指居此秩的官员。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">富訾：</span>财产丰厚。訾指资财。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">称职为差：</span>按任官时与职责相称的程度分等。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">宿卫：</span>在宫中值宿、担任护卫，也为仕进历练。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>地方长吏多从郎中、中郎中出任，二千石官员的子弟可以获选为郎吏，也有人因家资丰厚获选，未必就是贤才。古人所谓功劳，是看任官是否称职，依照实绩区分等级，未必要按任职日月来算。所以只有小才的人即使资历深，也仍在小职位上。贤才入仕虽然不久，也不妨做辅助政事的大臣。因此各主管官尽力尽智，致力于做成应做的事，以实际成绩建功。</p><p>现在靠累积日月求尊贵，靠资历长久取得官职，廉与耻相混，贤与不肖难分，人才的实情也无从认清。我以为可让各列侯、郡守和二千石官员，在所辖官吏、民众中各选贤者，每年各贡两人担任宿卫，同时用来考察大臣的识人之能。荐送贤者的有奖，荐送不肖之人的有罚。这样，诸侯和二千石官员都会尽心求贤，天下士人也就能被任官使用。招到天下贤人，三王的盛治容易实现，尧舜的声名可以达到。不要把日月当作功劳，实际试验贤能才是上策。按照才能授职，考录德行以定职位，廉洁与可耻便各走一条路，贤者与不肖也得以分别。陛下加惠，宽恕臣的冒犯，允许不受成文规则束缚，得以切磋究明，我敢不把浅陋的意见全说出来。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据《汉书》卷五十六《董仲舒传》简体录文，取第二次策问、对策全篇，参校识典古籍录文与《古今图书集成·经籍典》所录《董仲舒贤良对策》。策题为汉武帝制问，答策为董仲舒所对。古注用以核释，不混入正文。「屮」「虖」「迺」「廼」「絫」「儁」排为通行字「草」「乎」「乃」「乃」「累」「俊」，经书篇名改用书名号，标点有微调。分节、注释与今译为本阅读版所编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7056">《汉书》卷五十六《董仲舒传》</a>：策题与对策正文的底本。颜师古等历代夹注不入正文，义解择要参看。</li><li><a href="https://www.shidianguji.com/book/NGJ8924119990089023382/chapter/1luvgzss7x8hr">识典古籍《汉书》卷五十六</a>：对校本文及校理字形、说话人标记。</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E7%90%86%E5%AD%B8%E5%BD%99%E7%B7%A8/%E7%B6%93%E7%B1%8D%E5%85%B8/%E7%AC%AC183%E5%8D%B7">《古今图书集成·经籍典》第183卷《董仲舒贤良对策》</a>：参校古录三策次序与题答起讫。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

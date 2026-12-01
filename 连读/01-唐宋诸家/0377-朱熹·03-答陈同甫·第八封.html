@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="朱熹"/>
+<title>答陈同甫·第八封 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">答陈同甫·第八封</h1>
+  <p class="book-meta">南宋　朱熹<span class="book-subtitle">《答陈同甫书·二 王霸义利》组篇之 3／5</span></p>
+  <p class="book-intro">本篇属于指南所列《答陈同甫书·二 王霸义利》。从「第八封《答陈同甫》·开篇陈说分歧」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第八封《答陈同甫》·开篇陈说分歧</span></a></li><li><a href="#section-002"><span>汉唐、三代与三才</span></a></li><li><a href="#section-003"><span>心无常泯与法无常废</span></a></li><li><a href="#section-004"><span>人心、道心与授受</span></a></li><li><a href="#section-005"><span>儒者如何守住这条道</span></a></li><li><a href="#section-006"><span>英雄偶合与动机</span></a></li><li><a href="#section-007"><span>道的存在和人对道的实行</span></a></li><li><a href="#section-008"><span>为何取法最完备者</span></a></li><li><a href="#section-009"><span>追究行为的根底</span></a></li><li><a href="#section-010"><span>约法、除乱与杂金</span></a></li><li><a href="#section-011"><span>成人与管仲</span></a></li><li><a href="#section-012"><span>绝学与论辩的界限</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第八封《答陈同甫》·开篇陈说分歧</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>来教累纸，纵横奇伟，神怪百出，不可正视。虽使孟子复生，亦无所容其喙，况于愚昧蹇劣，又老兄所谓贱儒者，复安能措一词于其间哉？然于鄙意实有所未安者，不敢雷同，曲相阿狥，请复陈其一二，而明者听之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">贱儒：</span>陈亮来信引荀子“游、夏之门人，贱儒也”，比较儒家各支所成就的不同人格。将此语接到自称上，是朱熹的反讽。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>您的信写了好几页，纵横奇伟，变化百出，令人几乎不敢正视。即使孟子再生，怕也插不上嘴，何况我愚昧无能，又是您口中所谓的“贱儒”，怎能在这里说上一句呢？不过我的心里确实有不安之处，不敢随声附和，违拗自己来迎合您的意见，所以请容我再说一二，请您听听。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">汉唐、三代与三才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>来教云云，其说虽多，然其大槩不过推尊汉、唐，以为与三代不异；贬抑三代，以为与汉、唐不殊。而其所以为说者，则不过以为古今异宜，圣贤之事不可尽以为法，但有救时之志、除乱之功，则其所为虽不尽合义理，亦自不妨为一世英雄。然又不肯说此不是义理，故又须说天、地、人并立为三，不应天地独运而人为有息。今既天地常存，即是汉、唐之君只消如此，已能做得人底事业，而天地有所赖以至今。其前后反覆，虽缕缕多端，要皆以证成此说而已。若熹之愚，则其所见固不能不与此异，然于其间又有不能不同者。今请因其所同而核其所异，则夫毫厘之差，千里之缪，将有可得而言者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">02　</span><span class="note-term">三才：</span>天、地、人。陈亮来信申论天地与人并立之说，见《龙川集》卷二十《与朱元晦秘书》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>来信话虽多，大意不过是抬高汉唐，认为它们与三代无异，同时贬低三代，认为它与汉唐没有区别。您所以这样说，是因为古今形势各有适宜，圣贤的行为不能全数奉为准则。一个人若有匡救时势的志向，做出了平定祸乱的功业，即使作为不全合乎义理，也仍不妨是一代英雄。可是您又不肯说这不算义理，于是更说天、地、人并立为三，不能说天地独自运行而人为活动有所停息。现在天地既然常存，按这说法，汉唐之君做到这样就已能完成人所该做的事业，天地也才能有所仰赖而存在至今。您前后反复细说，头绪虽多，总是为证成这一个意思。依我浅陋的见解，有些地方不能不与您不同，却也有些地方不能不同。现在请先从共同处查明差异，或能把失之毫厘、谬以千里的地方说出来。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">心无常泯与法无常废</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>来书“心无常泯，法无常废”一段，乃一书之关键。鄙意所同，未有多于此段者也；而其所异，亦未有甚于此段者也。盖有是人则有是心，有是心则有是法，固无常泯常废之理。但谓之无常泯，即是有时而泯矣；谓之无常废，即是有时而废矣。盖天理人欲之并行，其或断或续，固宜如此。至若论其本然之妙，则惟有天理而无人欲。是以圣人之教，必欲其尽去人欲而复全天理也。若心则欲其常不泯，而不恃其不常泯也；法则欲其常不废，而不恃其不常废也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">无常与常不：</span>“无常泯”是难以恒久泯灭，“常不泯”是始终保持。朱熹据此区分历史中时显时失的事实与道德上持续持守的要求。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>来信说“心无常泯，法无常废”，这是全信的关键。我最赞同的地方无过于这一段，意见最不同的也无过于这一段。有人就有这样的心，有这心就有这样的法，本没有永久泯灭、永远废弃的道理。但是说它不会永远泯灭，就是承认有时会泯灭；说不会永远废弃，就是承认有时会废弃。天理、人欲同时活动，有时中断，有时接续，按经验本来会如此。可是要论它本来的精微处，只有天理，没有人欲。所以圣人的教导，必定要除尽人欲，恢复完整的天理。对于心，我要它始终不泯灭，不能仗着它不会永久泯灭；对于法，我要它始终不废弃，不能仗着它不会永久废弃。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">人心、道心与授受</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>所谓“人心惟危，道心惟微，惟精惟一，允执厥中”者，尧、舜、禹相传之密旨也。夫人自有生而梏于形体之私，则固不能无人心矣。然而必有得于天地之正，则又不能无道心矣。日用之间，二者并行，迭为胜负，而一身之是非得失，天下之治乱安危，莫不系焉。是以欲其择之精，而不使人心得以杂乎道心；欲其守之一，而不使天理得以流于人欲。则凡其所行，无一事之不得其中，而于天下国家无所处而不当。夫岂任人心之自危，而以有时而泯者为当然；任道心之自微，而幸其须臾之不常泯也哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">人心惟危，道心惟微：</span>语见传世本《尚书·大禹谟》。“危”是容易失守，“微”是难以察见。“精”“一”分别落在辨别与持守。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>“人心惟危，道心惟微，惟精惟一，允执厥中”，就是尧、舜、禹相传的精微宗旨。人活在世上，免不了受形体带来的私欲牵制，因而不能没有人心；必定也得到了天地正理，因而不能没有道心。日常生活中，两者同时运作，相互争胜。个人的是非得失，天下的安危治乱，都与此相系。所以选择必须精细，不能让人心混杂了道心；持守必须专一，不能让天理滑入人欲。那么所行无一事不能得其中正，治理天下国家也处处能合宜。怎能任由人心陷于危险，把有时泯灭看成理所当然，又任由道心幽微难见，只庆幸它偶尔还没有泯灭呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">儒者如何守住这条道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫尧、舜、禹之所以相传者既如此矣，至于汤、武，则闻而知之，而又反之，以至于此者也。夫子之所以传之颜渊、曾参者，此也。曾子之所以传之子思、孟轲者，亦此也。故其言曰：“一日克己复礼，天下归仁焉。”又曰：“吾道一以贯之。”又曰：“道不可须臾离也，可离非道也。是故君子戒慎乎其所不睹，恐惧乎其所不闻。”又曰：“其为气也，至大至刚，以直养而无害，则塞乎天地之间。”此其相传之妙，儒者相与谨守而共学焉，以为天下虽大，而所以治之者不外乎此。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">克己复礼、一以贯之：</span>分别见《论语·颜渊》《里仁》。其后二引分见《中庸》首章、《孟子·公孙丑上》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>尧、舜、禹相传的既是如此，到了商汤、周武王，就是从听闻中明白了它，又反身践行，达到同样的境界。孔子所传给颜渊、曾参的是这些，曾参传给子思、孟轲的也是这些。所以古人说“一旦克制自己，回复到礼，天下就归于仁”，又说“我的道由一理贯穿”，又说“道片刻也不能离开，能够离开的就不是道，所以君子对没看见的地方也保持慎重，对没听见的地方也保持敬惧”，又说“这种气至大至刚，用正直来培养，不加伤害，就能充满天地之间”。这就是他们相传的精微意义。儒者共同谨慎守住，互相学习，认为天下虽大，治理天下的道理也不出于此。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">英雄偶合与动机</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然自孟子既没，而世不复知有此学。一时英雄豪杰之士，或以资质之美，计虑之精，一言一行偶合于道者，盖亦有之。而其所以为之田地根本者，则固未免乎利欲之私也。而世之学者稍有才气，便自不肯低心下意做儒家事业、圣学功夫。又见有此一种道理，不要十分是当，不碍诸般作为，便可立大功名，取大富贵，于是心以为利，争欲慕而为之。然又不可全然不顾义理，便于此等去处指其须臾之间偶未泯灭底道理，以为只此便可与尧、舜、三代比隆，而不察其所以为之田地本根者之无有是处也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">田地根本：</span>宋人口语，以“田地”喻行为和修养所立脚的基础。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>但是孟子去世以后，世人不再知道有这门学问。有些一时的英雄豪杰，凭良好的资质、缜密的谋划，一言一行有时碰巧也合乎道，这样的人确实有。但他们立身行事的根底，终究不免还有求利逐欲的私心。世间的读书人稍稍有些才气，往往就不肯放低身段，去做儒家的事业、下圣贤之学的功夫。他们又见有人说，不必处处合乎义理，也不妨碍各种权宜手段，就可以建立大功名、取得大富贵，于是认为这对自己有利，争着仿效。可是又不能完全不顾义理，于是只在这些地方指出他们偶尔尚未泯灭的一点道理，竟以为光凭这一点就足以和尧、舜、三代并列，却不去检查他们心术的底子其实没有一点站得住的地方。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">道的存在和人对道的实行</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫三才之所以为三才者，固未尝有二道也。然天地无心而人有欲，是以天地之运行无穷，而在人者有时而不相似。盖义理之心顷刻不存则人道息，人道息则天地之用虽未尝已，而其在我者则固即此而不行矣。不可但见其穹然者常运乎上，颓然者常在乎下，便以为人道无时不立，而天地赖之以存之验也。夫谓道之存亡在人，而不可舍人以为道者，正以道未尝亡，而人之所以体之者有至有不至耳。非谓苟有是身则道自存，必无是身然后道乃亡也。天下固不能人人为尧，然必尧之道行，然后人纪可修，天地可立也。天下固不能人人皆桀，然亦不必人人皆桀，而后人纪不可修，天地不可立也。但主张此道之人，一念之间不似尧而似桀，即此一念之间，便是架漏度日，牵补过时矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">穹然、颓然：</span>分别描摹天的高覆与地的低厚。这里用来区分自然秩序的运行与人对义理的实践。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天、地、人所以并立为三才，本没有两套道理。然而天地并无意志，人却有欲望。因此天地运转无穷，体现在人这里的道理却有时不能与之相应。义理之心片刻不在，人道便停止了。人道一停，天地的作用虽从未停止，它在我身上便已经不能实行。不能只看苍天依然在上运转，大地依然在下安处，就认为这是人道时时成立、天地有赖它才能存在的证据。说人道可在人的实践中存亡，道不可离开人来谈，是因为道从未消亡，体行它到了什么地步，人与人却有差异。并非只要人有这个身体，道就自然存在，必须连身体都没有了，道才消亡。天下人自然不可能个个都是尧，然而必得实行尧之道，而后人伦纲纪得以修明，天地之道得以立于人间。天下人也不会个个都是桀，然而不必人人都成了桀，才会使人伦纲纪无可修、天地之道无可立。主掌此道的人只要有一念不像尧而像桀，就在这一念之间，已经只是支撑破屋、牵补过日了。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">为何取法最完备者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且曰心不常泯而未免有时之或泯，则又岂非所谓半生半死之虫哉？盖道未尝息而人自息之，所谓“非道亡也，幽、厉不由也”，正谓此耳。惟圣尽伦，惟王尽制，固非常人所及。然立心之本，当以尽者为法，而不当以不尽者为准。故曰：“不以舜之所以事尧事君，不敬其君者也；不以尭之所以治民治民，贼其民者也。”而况谓其非尽欺人以为伦，非尽罔世以为制，是则虽以来书之辨，固不谓其绝无欺人罔世之心矣。欺人者人亦欺之，罔人者人亦罔之。此汉唐之治所以虽极其盛，而人不心服，终不能无愧于三代之盛时也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">不以舜之所以事尧事君：</span>所引见《孟子·离娄上》，将尧、舜的作为定为臣、君效法的尺度。书中“惟圣尽伦”等句回应陈亮的来信。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>既说此心不会永远泯灭，却又不免有时泯灭，那么岂不是半生半死的虫子？道从来没有停止，是人自己使它不能贯彻。所谓“道并没有消亡，只是周幽王、周厉王不肯遵循它”，正说的是这件事。只有圣人能把人伦的道理贯彻到底，只有真正的王能把制度做周全，这当然不是常人能做到的。但立心所取的根本标准，应以做到了极致的为法，不应以做得不完全的为准。因此说：“不按舜侍奉尧那样侍奉君主，就是不敬君；不按尧治理百姓那样治理百姓，就是戕害百姓。”何况您只说汉唐君主并非全凭欺人建立人伦，并非全凭蒙骗世人建立制度。即使按您的辩解，也不能说他们绝无欺罔之心。欺骗别人的，别人也会欺骗他；蒙骗众人的，众人也会蒙骗他。这就是汉唐的治理即使盛到极点，也不能使人从心底信服，终究不能无愧于三代盛时的缘故。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">追究行为的根底</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫人只是这个人，道只是这个道，岂有三代、汉、唐之别？但以儒者之学不传，而尧、舜、禹、汤、文、武以来，转相授受之心不明于天下，故汉、唐之君，虽或不能无暗合之时，而其全体却只在利欲上。此其所以尧、舜、三代自尧、舜、三代，汉祖、唐宗自汉祖、唐宗，终不能合而为一也。今若必欲撤去限隔，无古无今，则莫若深考尧、舜相传之心法，汤、武反之之功夫，以为准则而求诸身，却就汉祖、唐宗心术微处痛加绳削，取其偶合而察其所自来，黜其悖戾，而究其所从起，庶几天地之常经，古今之通义，有以得之于我，不当坐谈既往之迹，追饰已然之非，便指其偶同者以为全体，而谓其真不异于古之圣贤也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">反之：</span>回到自身而践履之。本段先以圣贤反身用功为准，再评后世君主之用心。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人还是这样的人，道还是这样的道，怎会因在三代还是汉唐就有区别？只是儒者的学术后来失传了，自尧、舜、禹、汤、文王、武王以来转相传授的心法，不再为天下人明白。因此，汉唐君主虽然也难免有暗合道的时候，整个用心却仍在私利和欲望上。所以尧舜三代自有尧舜三代的品格，汉高祖唐太宗自有自己的品格，终究不能合成一类。如今既想撤去古今的隔膜，最好深入考察尧舜相传的心法，以及汤、武反身践行的功夫，以此为准，回头在自己身上求证。再就汉高祖和唐太宗心术的细微处严格辨别，取出他们偶尔合于道的作为，追查出于何处；剔除他们悖逆不正的行为，究查发端于哪里。或许可以从自己身上得到贯通古今的天地常理。不能坐而空谈过去的事迹，事后替已经犯下的错误粉饰，便把他们偶然相同的地方当成整体，说他们真和古代圣贤没有区别。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">约法、除乱与杂金</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且如约法三章固善矣，而卒不能除三族之令，一时功臣，无不夷灭；除乱之志固善矣，而不免窃取宫人，私侍其父，其他乱伦逆理之事，往往皆身犯之。盖举其始终而言，其合于义理者常少，而其不合者常多；合于义理者常小，而其不合者常大。但后之观者，于此根本功夫自有欠阙，故不知其非，而以为无害于理，抑或以为虽害于理，而不害其获禽之多也。观其所谓学成人而不必于儒，搅金、银、铜、铁为一器而主于适用，则亦可见其立心之本在于功利，有非辨说所能文者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">约法三章：</span>《史记·高祖本纪》记刘邦入关约秦人，杀人者死，伤人及盗抵罪。本段的严厉评断属于朱熹对历史叙事的取用，例如太宗宫闱一节不可径当作已核定的史实。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>比如汉高祖约法三章本来是好事，却始终没能除掉诛灭三族的法令，当时的功臣无一不被夷灭。唐太宗去除祸乱的志向本来是好事，却私下取来服侍父亲的宫女，其他违背人伦和道理的事，他往往亲自做了。通看他们所做的事，符合义理的时候总少，不符合的时候总多；合于义理的事总小，不合于义理的事总大。只是后来评论的人自己缺少根本的修养功夫，看不出那是错，便认为无碍于义理，或者认为即便有害于义理，也不妨碍他们收获许多功业。看您所说，学习做一个完备的人不必依从儒者之学，如同把金银铜铁混作一件器皿，只要合用即可，就可明白您立心的根本放在功利上。这是靠辩说也不能掩饰的。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">成人与管仲</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫成人之道，以儒者之学求之，则夫子所谓“成人”也。不以儒者之学求之，则吾恐其畔弃绳墨，脱略规矩，进不得为君子，退不得为小人。正如搅金、银、铜、铁为一器，不唯坏却金、银，而铜、铁亦不得尽其铜、铁之用也。荀卿固讥游、夏之贱儒矣，不以大儒目周公乎？孔子固称管仲之功矣，不曰“小器而不知礼”乎？“人也”之说，古注得之。若管仲为当得一个人，则是以子产之徒为当不得一个人矣。圣人词气之际，不应如此之粗厉而鄙也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">管仲小器：</span>《论语·八佾》批评管仲器小、僭礼，《宪问》则称其霸齐、会诸侯有功。与对方争论的“人也”也涉《宪问》论子产等语，旧注多作因事品评。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>要学成人之道，从儒者之学求得，就是孔子所说的成人。如果不从儒者之学求，我担心会背弃准绳、丢掉规矩，进而不能成君子，退也不能成一个通常意义上行迹分明的小人。正如把金银铜铁混作一器，不只毁了金银，也没能充分发挥铜铁各自的用处。荀子固然讥评子游、子夏的门下为贱儒，可也把周公称作大儒啊！孔子固然称许管仲之功，可也批评他器量小、不知礼啊！说管仲“人也”，古注解得对；如果把它理解为管仲算得上是一个人，就等于说子产那类人算不得人了。圣人的语气，想来不会这样粗暴、急厉而浅薄。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">绝学与论辩的界限</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其他琐屑，不能尽究。但不传之绝学一事，却恐更须讨论，方见得从上诸圣相传心法，而于后世之事有以裁之而不失其正。若不见得，却是自家耳目不高，闻见不的，其所谓洪者，乃混杂而非真洪；所谓惯者，乃流狥而非真惯。窃恐后生传闻，轻相染习，使义利之别不明，舜蹠之涂不判，眩流俗之观听，坏学者之心术，不唯老兄为有识者所议，而朋友亦且陷于收司连坐之法。此熹之所深忧而甚惧者，故敢极言以求定论。若犹未以为然，即不若姑置是事而且求诸身，不必徒为譊譊，无益于道，且使卞庄子之徒得以窃笑于旁而阴行其计也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">卞庄子：</span>这里可能借《史记·张仪列传》卞庄子待两虎相争而后出手的故事，比喻旁观者趁双方相争得利。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>其他细处来不及逐一推究。只有所谓失传了的那门绝学，恐怕还得深入讨论，才能知道上古诸圣相传的心法，并用它衡量后来的事而不失其正。如果看不清，只是自己的见识不够高、所见所闻不够确切。那么所谓宏阔，其实是混杂；所谓见惯，其实是随俗逐流。我担心后辈听了这些说法，容易受到熏染，使义与利的分别不明，舜与盗跖的行路不分，让世人的视听受迷惑，败坏学者的心术。不仅您要受有识之士非议，您的朋友也要像受到官府收捕连坐一样受牵连。这是我特别忧虑和惧怕的，所以敢把话说到尽头，求得定论。若您仍不赞同，不妨暂搁下这件事，各自反求自身。不必只争吵不休，对道没有助益，还让卞庄子一类人躲在旁边暗笑，悄悄实行自己的谋算。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《答陈同甫·第八封》。</p><p>组篇导读　第六至第十封，包含陈亮出狱后的进一步通信、武夷山水与园亭问答，以及朱熹论三代、汉唐、道心、事功的长札和后续回应。</p><p>组篇校读　《答陈同甫书》是本项目给这组通信采用的名称。四部丛刊本《晦庵先生朱文公文集》卷三十六集中收十三封，卷二十八另收二封，续集卷七另收一封。各信原题中的“同甫”“同父”都指陈亮，本文保留底本原题。按通信阶段分为三册。个别信札无落款纪年，编号仅标明本版编次。</p><p>第六封与陈亮《又甲辰秋书》合读，陈亮随后一封又回应了“不平之气”一语。第七封带出另纸，第八封详答陈亮的长信，所举“心无常泯，法无常废”可在《龙川集》卷二十《与朱元晦秘书》中对照。再读陈亮下一封《又书》的“三代做得尽，汉唐做得不尽”，再看第九封对同一句的辨驳。第十封转向先穷理修身。第六封在另一种《晦庵先生文集》中有篇末礼物问答及九月十五日落款，本文按四部丛刊本保留其收文范围。第九封开头据四部丛刊本作“只是一体”，同治刊本转录作“只是一理”。</p><p>原文据四部丛刊本，参同治刊本等校补录文，使用简体字和现代标点，个别俗字按通行字录入。小标题、今译和随文注为本阅读版所加。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK218/chapter/SBCK218_1541">《答陈同甫》第八封 · 识典古籍</a>：可复查“心无常泯，法无常废”一札的录文及书影。</li><li><a href="https://www.shidianguji.com/zh/book/SBCK218/chapter/SBCK218_1542">《答陈同甫》第九封 · 识典古籍</a>：可复查“只是一体”“点铁成金”一札的录文及书影。</li><li><a href="https://www.shidianguji.com/zh/book/SDZJ0476/chapter/1kbptlo8ypz4r">《晦庵先生文集》所收另一札本</a>：第六封参校，另有问候、礼物及日期。</li><li><a href="https://zh.wikisource.org/wiki/%E6%99%A6%E5%BA%B5%E5%85%88%E7%94%9F%E6%9C%B1%E6%96%87%E5%85%AC%E6%96%87%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B8%89%E5%8D%81%E5%85%AD">《晦庵先生朱文公文集》卷三十六 · 四部丛刊本</a>：卷三十六所收十三札的卷内位置和正文。</li><li><a href="https://commons.wikimedia.org/wiki/File:SSID-12353872_%E6%9C%B1%E5%AD%90%E5%A4%A7%E5%85%A8%E9%9B%86_%E6%96%87%E9%9B%86_%E5%8D%B735-36.pdf">《朱子大全集·文集》卷三十五至三十六 · 书影</a>：查看版面、篇题及文字。</li><li><a href="https://zh.wikisource.org/wiki/%E9%BE%8D%E5%B7%9D%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B720">《龙川集》卷二十 · 四库全书本</a>：陈亮致朱熹的相关复信。</li><li><a href="https://ctext.org/wiki.pl?chapter=878825&amp;if=en">王懋竑《朱子年谱》卷七</a>：存札数量、补收卷次与系年。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

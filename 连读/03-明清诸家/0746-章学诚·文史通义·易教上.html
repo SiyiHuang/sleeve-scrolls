@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="章学诚"/>
+<title>文史通义·易教上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAATAAA8AAAAACdQAAARsAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYN3GyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGG8oIEZWceUl+JMbGyh4zsU7sSrzssDpNPnAO4rGuvl4y417xi8KJOqqz7AYYgKB/OVcHyuycYlIAKHPpJuXtJOmB0C+k/Ks1tbdzKgqFwvEvbJSNcHHZC+1vgAsMCsGzbowqWWYNKEyV7qKbiHgJHiyU6anXXggBfPSlJy68NWtvLomCPcYpP1G5z3D0EpX7dgtloqAuHDFAsAsP7GbCRGU8AChcZCY7uVlbCvpmFuFEM5s4p4mujjhzuYjF1a+HeElbzzgWkqIgHNV9fhFvoLA4/zBAGCu4FCIS23iIoTML9Xi11rz0gyZk/paKJoPJuMDKbDKJyaxMFm3iXSn5Lb2nYnKHpDfuzPkpt26LlSUTOI6VsW+H2fesXCaHldN+GIFXxBPaY8Lf3ruv+AXf4RqxtXj10Qs9iahaWch790Ne17uVKt4pzlc4K8aZ8G+Qimp8jcP/Ok1NvcG8DMJ5EKh10KIGqGOyxl9stPSjsQnUqK/XE+nH919TJ+B3WRCUiGoeanolLYlJq+dNcR8cYkvmHXblBbsy/N1+xS68JsuopYPWjl3rS0mYMWNAc/s/z4LBGZpMXXM9i33Ka5/t8Nq096TqlM8x9oaS06ds8KaJKZo1gBLxR5isVu6lplykyZbuWjkyeWL0/xgjtTQK8uusGtkCdsbnKRntvt7QmJS+KaVq2gW8/VOy1UopWbP4uvFbhqwcdeXxpX/HbZcvtecr0857vOuFFlsHnXocP2p7ga8D9vj+BBEgQEYyI4fsIB8uAMcBgLi8JrUPoSwtS8vSsrQsPVfpfoD9tX4hS3GDmq/aAg3Sf5LOFJdaoIJuAmMADXWa7OeJqs6r6MiZC9dcyQoIgMqi3gJZ8SCghwKgABcQjSYgmi2wZoQWQZV46D8VBAGUeGZ1ub+yS1jFfz6tfwC8Obq4lPhPZHSOdUfXBTQKAAHX3PQPoH+QkWz6DkJAwqSe+kVpCgrwMxyNuPxAS8i7hJy0dClCGTtTs2a6RJebnsx2ecjKL1eIWi2Bs4RSUm9lH4+s6qpqmkoa1cWbgCELeUEgy2YYkb5KKD8VZQz2u8o4EqjIKTvzIfSGwBmnEJ9PAwtM6ARJMR+j3CBFc5AQFZV1Ud3DgI0YnElvXdaonC6q6UJ6BhgPAvsK6At7oZZI7VReW1UD2RhaQGu5sDkozTPEBn9PIhgfpNi3H/Rwn4NDIQ1ZQCxkQQow7MUPX9oAexF8dO+zN72I4tjbADWMlw7QsZU2G6rtJWYwApUA5mgzhs7AsiUDjMpQg+Led0sXC3tXF1E7dHIytCtZmrbfe+8EjO3tTFrBMrpjwwydnk9gbQnD/kuQs0FqqxRdHC2AtcbEMDuCEp/jcHm5G49wa/OBQLSwbtfCOQQY6cSN6SvFGEmHjCCIa1KiegujFg8gYLPBGL1FIu/2EGLPWvBDYioa40Ly0JkksXOVLz7WvGtzRAyX8ZX4ysssliqb32IjLfDozFBcT5nk060bk7dZua4A8aX0vAAAAA==) format("woff2");unicode-range:U+233CC;font-display:swap;}
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAANkAA0AAAAABbgAAAMYAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYMYHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhvRBBEVlHiQHwd2Y9fCv3wZw0kU2tBKWzYyMhAP9WO/P3sXtWgynRDdmmnEEyGROjRSJUTmTQf/MmiX98inSAFOwgqDo+bOHRYl76O53awhlfgRU42TnwqWCY3/uRwf3dkEms/PbS/6dnc0agOVHXBAiY+JvePGAgkoDSgwzTYbMrAaCCaGuxy1CGKv9oeqQkXQRN3ic+K903McZIsNUSPqnUiTaNCIJr3emkGUmS9bjiv7E2h2MIRIS4Py7IB0sa0UdkAGRAXpY2cZqjpoLElLp5DZbsZ0pok0yqPqGL+Qa9es8ry0zzT6fw1W0o9V5ObkanuPfskJHPoTGjf+lxTVr4ASNPpbhP2VqBC7mLiSup61mb9bsg8qD+tPWg8B94w1i3vg9TV4fYDSADiWPpUyl76QuZK7XrBVuFd6XH5WuVvjHw54J/hE4TZ7uLKsvba4MDUvPTsrMy+tIKU4sTyuKqa+ffBwdn9uZ2FzcW15ZXVxfW5zZntqF5ANnKZwHQNK+d9wlt0JuZHES+G1fqK+qgGY/cLr67zAzYRm3DcbHHK3qrwM93CjAH0chRFcS7wFS5kNIq63m7Ikb8EbES1k2E8MZTlV8uRHYR2BBqPiyMnp9Rki5wemAjE0/BcCIPM1jDCUh3IHFmoeu4qROaCK4oXI1sJtC/D/BZn3v4289UdAvJdv9CMFeQFHqjpdKA2FDEF3g04o1a32VEKgrvZpe7Z8io223+syK/By/TWjdq3/j3mYXSAVEPTHqsQxlRmC2hGzLW1hFRTUOUWJqnqsgyMhDDsKRYu7ZkaaVSRUu/cTavSHQy3GAynKy6vJ8K0L6pAZ3YdNdqPQKLKQAZ0OOVJIZD5PAPPsftcTJsg60WFYFkBOeC4LrSA6cywTt0gS0LFc1zNIcVBYfBxSl5VXktcis/h47jwhBbKz3uK8qhYDS4PbdUTYO69dJKQCVZXyy4YSZGziamJtZ29jYuvc32nWGWT+ztiacqF0bdCXbaFISY5R8HDHg2WxXzXoKOD/sTE6HG2It39o+2hWjGnlI2JkFJmnCA==) format("woff2");unicode-range:U+2050F;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">文史通义·易教上</h1>
+  <p class="book-meta">清　章学诚<span class="book-subtitle">《文史通义》内篇一</span></p>
+  <p class="book-intro">章学诚以“六经皆史”起笔，以最难纳入政典的《易》为例，说明经典怎样形成于王朝的政教与民用。他区分文王系辞、武王设为典教、孔子阐义三件事，并据此批评后世拟作。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>六经都是先王政典</span></a></li><li><a href="#section-002"><span>夏正与《易》象</span></a></li><li><a href="#section-003"><span>文王系辞与武王立典</span></a></li><li><a href="#section-004"><span>后儒何以不可拟《易》</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">六经都是先王政典</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>六经皆史也。古人不著书，古人未尝离事而言理，六经皆先王之政典也。或曰：《诗》、《书》、《礼》、《乐》、《春秋》，则既闻命矣。《易》以道阴阳，愿闻所以为政典，而与史同科之义焉。曰：闻诸夫子之言矣。“夫《易》开物成务，冒天下之道。”“知来藏往，吉凶与民同患。”其道盖包政教典章之所不及矣。象天法地，“是兴神物，以前民用。”其教盖出政教典章之先矣。《周官》，太卜掌三《易》之法，夏曰《连山》，殷曰《归藏》，周曰《周易》，各有其象与数，各殊其变与占，不相袭也。然三《易》各有所本，《大传》所谓庖羲、神农与黄帝、尧、舜，是也。〈《归藏》本庖羲，《连山》本神农，《周易》本黄帝。〉由所本而观之，不特三王不相袭，三皇、五帝亦不相沿矣。盖圣人首出御世，作新视听，神道设教，以弥纶乎礼乐刑政之所不及者，一本天理之自然，非如后世托之诡异妖祥，谶纬术数，以愚天下也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">开物成务：</span>《周易·系辞上传》用语。开物指使事物之理显明，成务指完成实际事务。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">冒天下之道：</span>冒，覆盖、包举。同段“知来藏往”也见《系辞上传》。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">神物、以前民用：</span>《系辞上传》有“是兴神物，以前民用”。神物与卜筮有关。前，作动词，使百姓预先有所依据。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">《周官》、太卜：</span>《周官》又称《周礼》。太卜为其《春官》所列官职，掌卜筮。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">庖羲：</span>即伏羲。章学诚夹注关于三《易》渊源的说法属于古代传说及经学解释。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">弥纶：</span>统摄、弥补，使所及周全。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>六经都是历史。古人并不以个人名义立说著书，也从未离开实际事物而谈论道理。六经都是先王施政的典籍。有人说：“关于《诗》《书》《礼》《乐》《春秋》的这个道理已经领教了。《易》说的是阴阳之理，愿听听它为什么也是政典，又凭什么与史书算同一类。”答道：“我从孔子的言论里知道了其中的道理。”《易》启发人认识事物、成办事务，涵盖天下的道。它知道将来、保存过去，在吉与凶上和百姓有共同的忧患。它的道理所涵盖的范围，大概是政教典章所达不到的。它取天地为法象，因此兴用神妙之物，在百姓行动之前作指引。这样的教化，大概先于政教典章。《周官》记载，太卜掌管三种《易》的方法。夏代叫《连山》，商代叫《归藏》，周代叫《周易》，各有象和数，各有不同的变化和占断办法，彼此没有袭用。但是三《易》各有渊源，就是《系辞传》所说的伏羲、神农以及黄帝、尧、舜。〈《归藏》本于伏羲，《连山》本于神农，《周易》本于黄帝。〉从各自的渊源来看，不仅夏、商、周三代不相沿袭，三皇五帝也未互相沿袭。圣人在开创之际临御天下，更新民众的耳目见闻，用神道来施行教化，照料礼乐刑政还达不到的地方，一切本于天理的自然运行。后代有人假托怪异征兆和谶纬术数来愚弄天下人，与古人的做法有别。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">夏正与《易》象</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫子曰：“我观夏道，杞不足征，吾得夏时焉。我观殷道，宋不足征，吾得坤乾焉。”夫夏时，夏正书也。坤乾，《易》类也。夫子憾夏、商之文献无所征矣，而坤乾乃与夏正之书同为观于夏、商之所得；则其所以厚民生与利民用者，盖与治宪历明时，同为一代之法宪；而非圣人一己之心思，离事物而特著一书，以谓明道也。夫悬象设教，与治宪历授时，天道也。《礼》、《乐》、《诗》、《书》，与刑、政、教、令，人事也。天与人参，王者治世之大权也。韩宣子之聘鲁也，观书于太史氏，得见《易》象、《春秋》，以为周礼在鲁。夫《春秋》乃周公之旧典，谓周礼之在鲁可也，《易》象亦称周礼，其为政教典章，切于民用而非一己空言，自垂昭代而非相沿旧制，则又明矣。夫子曰：“《易》之兴也，其于中古乎？作《易》者，其有忧患乎？”顾氏炎武尝谓《连山》、《归藏》，不名为《易》。太卜所谓三《易》，因《周易》而牵连得名。今观八卦起于伏羲，《连山》作于夏后，而夫子乃谓《易》兴于中古，作《易》之人独指文王，则《连山》、《归藏》不名为“易”，又其征矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">杞、宋：</span>周代相传由夏后氏、殷商的后裔分别受封于杞、宋。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">夏正：</span>夏代正朔或历制。孔子“我观夏道”一引见《礼记·礼运》。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">韩宣子之聘鲁：</span>事见《左传》昭公二年。聘为诸侯国之间派使者问候、访问。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">《易》之兴也：</span>两处引语见《周易·系辞下传》。中古在此指商末周初。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：“我考察夏代的道，杞国没有足够的材料可以证明，但我得到了记载夏代历法的书。我考察商代的道，宋国没有足够的材料可以证明，但我得到了叫作《坤乾》的书。”所谓“夏时”，就是夏代颁订历法的书。“坤乾”是《易》一类的典籍。孔子遗憾夏、商的文献不足以征验，考察时得到的却恰好是《坤乾》和夏历这类典籍。这表明，用筮法来改善人民的生活、便利百姓办事，大约与制定历法、辨明时令一样，都是一代通行的法度。它有具体的用处，出自施政活动。悬示卦象以教民，与制定历法、颁授时令，在此都属天道。《礼》《乐》《诗》《书》和刑罚、政事、教化、命令，则属人事。参合天地运行与人间事务，是王者治理时代的一项大权。晋国韩宣子出使鲁国，到太史那里看书，见到《易》象和《春秋》，便以为周礼在鲁。《春秋》是周公留下的旧典，把它当作留在鲁国的周礼，当然可以。韩宣子也把《易》象称为周礼。这更足以说明，《易》原是一代政教典章，切近百姓所用，有本朝创设并垂示后世的法度在内。</p><p>孔子说：“《易》的兴起，大概是在中古吧？作《易》的人，大概有忧患吧？”顾炎武曾说，《连山》《归藏》原来并不叫“易”。太卜所谓“三易”，是因为有《周易》，才把前两部连带如此称呼。现在看来，八卦始于伏羲，《连山》作于夏代，而孔子说《易》兴于中古，说到作《易》的人时只指文王。说《连山》《归藏》原来不叫“易”，这又是一条凭据。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">文王系辞与武王立典</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：文王拘幽，未尝得位行道，岂得谓之作《易》以垂政典欤？曰：八卦为三《易》所同，文王自就八卦而系之辞，商道之衰，文王与民同其忧患，故反复于处忧患之道，而要于无咎，非创制也。周武既定天下，遂名《周易》，而立一代之典教，非文王初意所计及也。夫子生不得位，不能创制立法，以前民用；因见《周易》之于道法，美善无可复加，惧其久而失传，故作《彖》、《象》、《文言》诸传，以申其义蕴，所谓述而不作；非力有所不能，理势固有所不可也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">拘幽：</span>相传周文王为商纣王囚于羑里。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">系之辞：</span>给卦附上说明和判断的话。系读 xì。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">无咎：</span>免于过失或灾咎。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">《彖》《象》《文言》：</span>均为解释《周易》的传文。章学诚沿用传统的孔子作传说。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说：“文王被囚禁的时候，并未取得天下而推行自己的道，怎么能说他作《易》是要留下政典？”答道：“八卦为三《易》共有。文王就原有的八卦附上文辞。那时商朝的统治正在衰败，文王与百姓同有忧患，所以反复探求应付和处置忧患的方法，以免招致过失，当时还谈不上创建制度。周武王平定天下以后，才定名为《周易》，把它立为一代的典章与教法，这是文王起初未预料到的。孔子一生没有取得施政的位分，无法创设制度、制定法令，在百姓行动之前给他们指引。他见《周易》的原则和制度已经善美到无法再加，担心年久失传，于是作《彖》《象》《文言》等传来阐明义理，就是所谓传述旧典、不自创作。这里的限制出自道理和所处的情势。”</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">后儒何以不可拟《易》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后儒拟《易》，则亦妄而不思之甚矣！彼其所谓理与数者，有以出《周易》之外邪？无以出之，而惟变其象数法式，以示与古不相袭焉，此王者宰制天下，作新耳目，殆如汉制所谓色黄数五，事与改正朔而易服色者为一例也。扬雄不知而作，则以九九八十一者，变其八八六十四矣。后代大儒，多称许之，则以其数通于治宪历，而蓍揲合其吉凶也。夫数乃古今所共，凡明于宪历学者，皆可推寻，岂必《太玄》而始合哉？蓍揲合其吉凶，则又阴阳自然之至理。诚之所至，探筹钻瓦，皆可以知吉凶；何必支离其文，艰深其字，然后可以知吉凶乎？《元包》妄托《归藏》，不足言也。司马《潜虚》，又以五五更其九九，不免贤者之多事矣。</p><p>故六经不可拟也。先儒所论，仅谓畏先圣而当知严惮耳。此指扬氏《法言》、王氏《中说》，诚为中其弊矣。若夫六经，皆先王得位行道，经纬世宙之迹，而非托于空言。故以夫子之圣，犹且述而不作。如其不知妄作，不特有拟圣之嫌，抑且蹈于僭窃王章之罪也，可不慎欤！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">色黄数五：</span>古代王朝以五行配合颜色、数目，章学诚借汉制比喻更改制度的权柄。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">揲蓍：</span>揲读 shé，分取并数算蓍草以成卦。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">《太玄》《元包》《潜虚》：</span>《太玄》为汉扬雄所作，《元包》为北周卫元嵩所作，《潜虚》为宋司马光所作。章学诚以《太玄》八十一首、《周易》六十四卦与《潜虚》二十五组说明仿作时改换了数目。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">经纬世宙：</span>经纬本为织物的纵线和横线，这里指治理、组织当代的人事。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">僭窃王章：</span>僭读 jiàn，逾越身份行事。王章是王朝典章。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后代儒者仿作《易》，真是妄为而欠考虑。所说的理与数，有超出《周易》的吗？没有超出，只变动象、数和法式，显示自己没有沿用古法，这原是统治天下的王者更新耳目见闻的做法。大概如汉代定服色尚黄、取五为数，和改换正朔、改换服色一类。扬雄不知这个道理而仿作，就用九乘九的八十一来变换《周易》八乘八的六十四。后来许多大儒称许它，是因为它的数与制定历法的办法相通，揲取蓍草也可以验合其吉凶。但是数是古今共有的，通晓历法的人都可以推算，何必一定要通过《太玄》才合呢？揲蓍草可以验合吉凶，又是阴阳自然的道理。诚心到了，抽取筹签、钻灼瓦片都可以知道吉凶，何必要文字纠缠破碎、用字艰深才知道呢？《元包》胡乱假托《归藏》，不值得说了。司马光的《潜虚》又用五乘五更换扬雄的九乘九，贤者也难免做了多余之事。</p><p>所以说，六经不可仿作。前辈儒者论到这点，只说应当敬畏先圣，要知严肃慎重。这批评用在扬雄的《法言》和王通的《中说》上，确实切中其弊病。至于六经，都是先王在位行道、治理时代与天下所留下的痕迹，所记有切实的事务。所以连孔子那样的圣人，也只传述旧典而不自己创制。要是不懂得这个道理而乱作，不仅有模拟圣人的嫌疑，而且犯下越权窃用王朝典章的罪过，能不谨慎吗？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《文史通义》卷一为底本，收《易教上》全篇。“𣏌”“𠔏”分别归作“杞”“共”。底本“太元玄”参中华典藏及超星卷一清刻录文所见，按书名改“太玄”。中华典藏作“治历”“历学”的两处，底本作“治宪历”“宪历学”，保留底本读法。原夹注保留，节题为编者所加。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%96%87%E5%8F%B2%E9%80%9A%E7%BE%A9/%E5%8D%B71#%E6%98%93%E6%95%99%E4%B8%8A">维基文库《文史通义》卷一《易教上》</a>：全文底本，紧接《易教中》。</li><li><a href="https://www.shidianguji.com/zh/book/NGJ892411999010476117075/chapter/1lujpwgpztgky">识典古籍《章学诚全集五种》第一册</a>：参校开篇及三《易》一段。此电子录文有个别识读讹误。</li><li><a href="https://www.diancangwang.cn/lishizhuanji/ed3b5bc18fa2/aa83f1e3f341.html">中华典藏《文史通义》卷一</a>：核对“太玄”、历法字样及后半篇边界。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

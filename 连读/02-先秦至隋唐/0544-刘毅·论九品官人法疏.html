@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘毅"/>
+<title>论九品官人法疏 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论九品官人法疏</h1>
+  <p class="book-meta">西晋　刘毅</p>
+  <p class="book-intro">曹魏所设九品官人法为西晋沿用。刘毅向晋武帝陈述其八项弊端，并请罢中正、除九品。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>任官三难</span></a></li><li><a href="#section-002"><span>名状当才，等第得实</span></a></li><li><a href="#section-003"><span>第一损　门第、贿赂压过才实</span></a></li><li><a href="#section-004"><span>第二损　州都失去公信</span></a></li><li><a href="#section-005"><span>第三损　定格任私，优劣倒置</span></a></li><li><a href="#section-006"><span>第四损　申诉禁绝，监督缺位</span></a></li><li><a href="#section-007"><span>第五损　乡里德行与实际表现无从查验</span></a></li><li><a href="#section-008"><span>第六损　品第压倒任内功绩</span></a></li><li><a href="#section-009"><span>第七损　品级与专业能力互相牵制</span></a></li><li><a href="#section-010"><span>第八损　升黜无据，众人转向钻营</span></a></li><li><a href="#section-011"><span>请求罢中正、除九品</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">任官三难</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻立政者，以官才为本；官才有三难，而兴替之所由也。人物难知，一也；爱憎难防，二也；情伪难明，三也。今立中正，定九品，高下任意，荣辱在手。操人主之威福，夺天朝之权势。爱憎决于心，情伪由于己。公无考校之负，私无告讦之忌。用心百态，求者万端。廉让之风灭，苟且之俗成。天下讻讻，但争品位，不闻推让，窃为圣朝耻之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">中正、九品：</span>中正是品评本地士人的官员。九品是用来评定士人、供铨选参照的九等。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">讻讻：</span>众人纷纭喧争。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我听说，建立政事，要以把合适的人才任用于官职为根本。任用人才有三难，国家的兴衰就在此处。难以了解人物的才能品行，是第一难。难以防止偏爱和憎恶，是第二难。难以辨清真情和伪饰，是第三难。如今设中正、定九品，等级任由中正决定，人的荣辱也掌握在他们手里。他们行使人君奖惩的权力，夺取朝廷的人事权。爱谁恶谁由自己的心决定，把什么看成真实或伪饰也由自己说了算。公事上他们不担考核不实的责任，私下也不用担心有人告发。掌权者的心思千般百态，求进者的门路成千上万。廉洁谦让的风气衰灭，投机苟且成了习俗。天下纷纷争论，只知道争夺品位，听不到有人推贤让位。我私下替圣明的朝廷觉得羞耻。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">名状当才，等第得实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫名状以当才为清，品辈以得实为平，安危之要，不可不明。清平者，政化之美也；枉滥者，乱败之恶也，不可不察。然人才异能，备体者寡。器有大小，达有早晚。前鄙后修，宜受日新之报；抱正违时，宜有质直之称；度远阙小，宜得殊俗之状；任直不饰，宜得清实之誉；行寡才优，宜获器任之用。是以三仁殊途而同归，四子异行而均义。陈平、韩信笑侮于邑里，而收功于帝王；屈原、伍胥不容于人主，而显名于竹帛，是笃论之所明也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">名状、品辈：</span>名状为品行才具的评语，品辈为按照等级所划的等第。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">三仁：</span>《论语·微子》所称微子、箕子、比干。三人于殷亡采取不同做法。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">四子：</span>本疏未列姓名，今译保留为四位贤士。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>写评语符合本人的才具，才叫清明。划等第以真实情况为据，才叫公平。这关系国家安危，必须分辨清楚。清明公平是施政教化的好处，冤枉滥评是导致混乱败坏的坏处，都须详察。人才各有专长，样样兼备的人很少。人的器量有大有小，显达也有早有晚。早先粗鄙、后来修养有成的人，应该得到与其日日进步相应的待遇。坚持正道而不合时俗的人，应该得到质朴正直的评价。谋虑深远而略有小缺点的人，应该有超出一般标准的评语。直率不粉饰的人，应该得到清白笃实的声誉。德行不多而才能出众的人，应该有依他的才具任职的机会。所以殷末三仁走不同的路而同归于仁，四位贤士行事不同而合于义。陈平、韩信在乡里遭到嘲笑凌辱，却为帝王立下功劳。屈原、伍子胥不能为他们的君主所容，却在史册上留下了名声。这些都是持论笃实的人所能明白的道理。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第一损　门第、贿赂压过才实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今之中正，不精才实，务依党利，不均称尺，务随爱憎。所欲与者，获虚以成誉；所欲下者，吹毛以求疵。高下逐强弱，是非由爱憎。随世兴衰，不顾才实，衰则削下，兴则扶上，一人之身，旬日异状。或以货赂自通，或以计协登进，附托者必达，守道者困悴。无报于身，必见割夺；有私于己，必得其欲。是以上品无寒门，下品无势族。暨时有之，皆曲有故。慢主罔时，实为乱源。损政之道一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">称尺：</span>秤与尺，喻公平一致的衡量标准。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">暨时有之：</span>即使有时出现上述规律的例外。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今的中正不认真查考真实才具，专看朋党的利益。不用同一杆秤、一把尺衡量人，一味跟着自己的好恶。想提拔的，就编造好话给他造成声誉。想压低的，就吹毛求疵。品级高下跟着势力强弱走，好坏取决于中正的爱憎。门第兴衰一变，就跟着调整，连真实的才具也不顾。门第衰微的压下去，兴盛的扶上来，同一个人过了十天就得到不同的评语。有人用财货打通关节，有人靠谋划勾连取得升进。攀附的人必能显达，坚守正道的却受困憔悴。无法给中正回报的人一定被剥夺好处，能私下送给中正好处的人一定如愿。所以高等没有寒微家门，低等没有有势力的家族。即使偶然有例外，也另有隐曲的缘故。轻慢君主，欺骗当世，这正是祸乱的源头。这是损害政事的第一项。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">第二损　州都失去公信</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>置州都者，取州里清议，咸所归服，将以镇异同，一言议，不谓一人之身，了一州之才，一人不审便坐之。若然，自仲尼以上，至于庖牺，莫不有失，则皆不堪，何独责于中人者哉！若殊不修，自可更选。今重其任而轻其人，所立品格，还访刁攸。攸非州里之所归，非职分之所置。今访之，归正于所不服，决事于所不职，以长谗构之源，以生乖争之兆，似非立都之本旨、理俗之深防也。主者既善刁攸，攸之所下而复选以二千石，已有数人。刘良上攸之所下，石公罪攸之所行，驳违之论横于州里，嫌仇之隙结于大臣。夫桑妾之讼，祸及吴、楚；斗鸡之变，难兴鲁邦。况乃人伦交争而部党兴，刑狱滋生而祸根结。损政之道二也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">州都：</span>州一级的中正，也称州大中正。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">二千石：</span>汉魏以来以俸秩称指郡守等高官。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">桑妾之讼：</span>《史记·吴太伯世家》记吴、楚边地女子争桑引起两国冲突。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">斗鸡之变：</span>《左传》鲁昭公二十五年载季氏与郈氏因斗鸡结怨，引发鲁国政治变乱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>设立州都，本来要选州里公论推重、众人一致信服的人，以调和异议、统一评议。并非要一个人识尽全州的人才，只要一人评得不详就治他的罪。照这样做，从孔子往上，直到伏羲，都难免有所失误，人人就都不胜任了，为什么单单对普通才具的人有这样的要求！如果州都实在不称职，自可另选。现在看重这个职任，却轻慢任职的人，定下的品级反要拿去询问刁攸。刁攸不受州里推重，也没有裁定此事的职权。向他问意见，就是把裁正的权力交给众人不信服的人，让没有这个职务的人来作决定，因而打开谗言构陷的源头，显出意见分裂争竞的苗头。这似乎不合设立州都的本意，也无法切实防止风俗受损。主管的人虽认为刁攸好，他压低品级的人中，后来又被选任二千石官员的，已有几人。刘良给被刁攸压低的人提高品级，石公指责刁攸的行为，反驳的议论传遍州里，嫌疑和仇怨结在大臣之间。从前吴、楚因采桑女子争讼而发生祸事，鲁国因斗鸡发生变乱。何况品评人物相互争夺就会形成朋党，刑狱不断增加就会埋下祸根。这是损害政事的第二项。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">第三损　定格任私，优劣倒置</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>本立格之体，将谓人伦有序，若贯鱼成次也。为九品者，取下者为格，谓才德有优劣，伦辈有首尾。今之中正，务自远者，则抑割一国，使无上人；秽劣下比，则拔举非次，并容其身。公以为格，坐成其私。君子无小人之怨，官政无绳奸之防。使得上欺明主，下乱人伦。乃使优劣易地，首尾倒错。推贵异之器，使在凡品之下；负戴不肖，越在成人之首。损政之道三也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">贯鱼：</span>语见《周易·剥》。这里以串鱼形容人物品列依次排定。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">务自远者：</span>语意较晦，此处按一味与受评者保持距离、苛抑一方理解。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">负戴：</span>背负顶戴，比喻推举拔升。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>起初设置品级，是想品评人物有一定次序，好比把鱼按顺序串在一起。评定九品，从后面的等级确定品格，以为才德分优劣，同辈分先后。如今的中正有人一意对州内的人疏远，就压低全境的人，不让任何人评为上等。自己品德低劣而结交下品的人，就越次提拔他们，以便使自己也有容身的余地。表面上按公家品格办理，结果成全了私意。受压抑的君子不轻易像小人那样抱怨，制度又缺少制止奸诈的措施。便让中正在上欺瞒君主，在下破坏人物等第。这样优劣换了位置，前后颠倒。推开才质卓异的人，让他们居于平常人之下。抬举品行不佳的人，让他们越次排在才德具备的人之前。这是损害政事的第三项。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">第四损　申诉禁绝，监督缺位</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下践阼，开天地之德，弘不讳之诏，纳忠直之言，以览天下之情，太平之基，不世之法也。然赏罚，自王公以至于庶人，无不加法。置中正，委以一国之重，无赏罚之防。人心多故，清平者寡，故怨讼者众。听之则告讦无已，禁绝则侵枉无极，与其理讼之烦，犹愈侵枉之害。今禁讼诉，则杜一国之口，培一人之势，使得纵横，无所顾惮。诸受枉者抱怨积直，独不蒙天地无私之德，而长壅蔽于邪人之铨，使上明不下照，下情不上闻。损政之道四也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">践阼：</span>登上阼阶，指君主即位。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">铨：</span>衡量、评定，此处指人物品评。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陛下即位，发扬天地无私的德行，广下诏令允许直言，听取忠直的话，以了解天下的真实情况。这是太平的根基，是罕见的好法度。然而从王公到庶人，都有法令管束，适用赏罚。设置中正，交给他一方重大的权力，却没有用赏罚加以约束。人心多有曲折，能做到清明公平的人很少，因此抱怨申诉的人很多。允许申诉，告发揭短就会无休无止。禁绝申诉，欺压冤枉就没有尽头。受理申诉虽然麻烦，比起纵容侵害冤屈，总还好一些。如今禁止申诉，等于封住一方众人的嘴，增长一人的权势，让他任意妄为，毫无顾忌。受冤屈的人满怀怨愤，有理无处说，不能受到天地无私之德的恩泽，长久被邪佞之人主持的品评所压制。上面的明察无法照临到下，下面的情形无法让上面知道。这是损害政事的第四项。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">第五损　乡里德行与实际表现无从查验</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔在前圣之世，欲敦风俗，镇静百姓，隆乡党之义，崇六亲之行，礼教庠序以相率，贤不肖于是见矣。然乡老书其善以献天子，司马论其能以官于职，有司考绩以明黜陟。故天下之人退而修本，州党有德义，朝廷有公正，浮华邪佞无所容厝。今一国之士多者千数，或流徙异邦，或取给殊方，面犹不识，况尽其才力！而中正知与不知，其当品状，采誉于台府，纳毁于流言。任己则有不识之蔽，听受则有彼此之偏。所知者以爱憎夺其平，所不知者以人事乱其度。既无乡老纪行之誉，又非朝廷考绩之课，遂使进官之人弃近求远，背本逐末。位以求成，不由行立；品不校功，党誉虚妄。损政五也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">庠序：</span>古代地方学校。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">黜陟：</span>降黜和提升官员。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">台府：</span>这里泛指官署。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前圣人当政，希望使风俗淳厚，百姓安定，使乡里的义道得到发扬，亲属之间的德行受到尊重，于是用礼教和学校引导人们，贤与不肖由此显现。乡老把善行记录下来献给天子，司马衡量才具后授给相称的官职，主管官员考核政绩，明确升降。这样天下人回家就修养自身，乡里讲德义，朝廷有公正，浮华邪佞的人找不到可容身的地方。如今一方的士人多则数千，有的搬到外地去，有的在异地谋生，连面也不认识，更何从知道每个人全部的才能！无论认识不认识，中正决定品级和评语时，都去台府采集好话，把流言中的坏话接受进来。只依自己的意见，便有不认识人的蔽障。听别人的说法，又有各执一端的偏见。对认识的人，爱憎夺去公平。对不认识的人，人情往来搅乱标准。既没有乡老记录德行得来的名誉，又没有朝廷考核政绩得来的结果，想做官的人于是离开身边可用功的地方，跑到远处找门路，背弃根本而逐细末。官位靠钻营求成，不靠品行建立。品级不查实绩，朋党造成的声誉全是虚妄。这是损害政事的第五项。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">第六损　品第压倒任内功绩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡所以立品设状者，求人才以理物也，非虚饰名誉，相为好丑。虽孝悌之行，不施朝廷，故门外之事，以义断恩。既以在官，职有大小，事有剧易，各有功报，此人才之实效，功分之所得也。今则反之，于限当报，虽职之高，还附卑品；无绩于官，而获高叙。是为抑功实而隆虚名也。上夺天朝考绩之分，下长浮华朋党之士。损政六也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">剧易：</span>繁难与简易。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">叙：</span>据功、资排定官员等序。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>设立品第、撰写评语，是为了找人才治理事务，不能用来粉饰虚名、彼此评定好坏。即使孝顺友爱这样的德行，也不能原样搬到朝廷公务中去，所以家门之外的事情，要以公义裁断私人恩情。既然已经任官，职责有大有小，事情有繁有简，各有相应的功效作为考核结果。这是人才发挥作用的实际成绩，也是按功劳应该得到的待遇。如今反其道而行，该按时考核奖叙时，即使职务很高，仍按原来的低品级办理。在任上没有政绩的人，却因为品第高而得到高等资叙。这就是压低实绩、抬高虚名。在上侵夺朝廷考核政绩的职权，在下助长浮华结党的士人。这是损害政事的第六项。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">第七损　品级与专业能力互相牵制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡官不同事，人不同能，得其能则成，失其能则败。今品不状才能之所宜，而以九等为例。以品取人，或非才能之所长；以状取人，则为本品之所限。若状得其实，犹品状相妨，系絷选举，使不得精于才宜。况今九品，所疏则削其长，所亲则饰其短。徒结白论，以为虚誉，则品不料能，百揆何以得理，万机何以得修？损政七也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">例：</span>分等选任的成例。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">百揆、万机：</span>泛指各官负责的事务及繁多的政务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>不同的官职有不同的事务，不同的人有不同的能力。用上适合的能力，事情便成功。没有这种能力，事情就失败。如今评品不表明人的才能适合做什么，只按九等套用选任规定。根据品级取人，给他的职事有时不合其所长。根据评语取人，又受原有品级限制。即使评语如实，品级与评语仍互相妨碍，束缚铨选，使它不能精确地让才能与职务相配。何况现行九品，对于关系疏远的人减去他的优点，对于关系亲近的人掩饰他的缺点。只结成没有实据的清议名声，把它当作声誉，评品便不能衡量能力。百官事务怎么能治理，繁多的政务怎么能办理妥当？这是损害政事的第七项。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">第八损　升黜无据，众人转向钻营</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>前九品诏书，善恶必书，以为褒贬，当时天下，少有所忌。今之九品，所下不彰其罪，所上不列其善，废褒贬之义，任爱憎之断，清浊同流，以植其私。故反违前品，大其形势，以驱动众人，使必归己。进者无功以表劝，退者无恶以成惩。惩劝不明，则风俗污浊，天下人焉得不解德行而锐人事？损政八也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">反违前品：</span>改变或颠倒先前的评定等级。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">解德行而锐人事：</span>解通「懈」。锐指专力于某事。人事指结交、钻营的门路。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前有关九品的诏书规定，善恶必须写出来，作为褒奖贬抑的依据。当时天下人还有些顾忌。如今按九品评价，降等的人不公开他的过失，升等的人不列出他的善行，废弃褒贬本意，任凭个人好恶裁断，清浊混在一处，用来培植私党。于是中正颠倒原有品第，扩大自己的权势，驱使众人都来投靠。升等的人没有功绩可用来表彰劝勉，降等的人没有恶行可用作惩戒。劝惩不清，风俗便被污染，天下人怎能不松懈德行、努力钻营关系？这是损害政事的第八项。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">请求罢中正、除九品</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>由此论之，选中正而非其人，授权势而无赏罚，或缺中正而无禁检，故邪党得肆，枉滥纵横。虽职名中正，实为奸府；事名九品，而有八损。或恨结于亲亲，猜生于骨肉，当身困于敌仇，子孙离其殃咎。斯乃历世之患，非徒当今之害也。是以时主观时立法，防奸消乱，靡有常制，故周因于殷，有所损益。至于中正九品，上圣古贤皆所不为，岂蔽于此事而有不周哉？将以政化之宜无取于此也。自魏立以来，未见其得人之功，而生仇薄之累。毁风败俗，无益于化。古今之失，莫大于此。愚臣以为宜罢中正，除九品，弃魏氏之弊法，立一代之美制。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">离其殃咎：</span>离通「罹」，遭受。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">仇薄：</span>相互仇视、轻薄。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这样看来，选中正而选的人不合适，给他权势却没有赏罚。有的地方缺置中正，也没有法令检束。所以奸邪的朋党得以放肆，冤枉滥评随处可见。职名虽叫中正，实际成了容纳奸私的所在。制度名叫九品，却有八种损害。怨恨可能结在本来相亲的亲属间，猜疑可能从骨肉之中生出。自己受敌仇所困，子孙接着遭殃。这是累世的祸患，绝非只在当下有害。因此当世君主观察时势制定法令，防奸消乱，并没有一成不变的制度。周朝沿袭殷朝，也有所削减和增补。中正九品之制，上古的圣贤都没有设立。难道他们对此茫然无知，考虑得不周全吗？是因为恰当的施政教化不取这种办法。从曹魏设立这项制度以来，没有见到它获得人才的功劳，反而产生仇怨轻薄的牵累。它败坏风俗，对教化没有益处。古往今来的失政，无过于此。我以为应撤掉中正，废除九品，抛弃曹魏的弊法，为本朝建立良好的制度。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>题名据指南。以《晋书》卷四十五《刘毅传》四库本所引疏为底本，起「臣闻立政者」，止「立一代之美制」。《晋书》通行网络录文参校分句。四库录文「天心讻讻」据通行录文作「天下讻讻」。通行网络录文「备体者衅」「备随爱憎」「尝罚」「进宫」依底本作「备体者寡」「务随爱憎」「赏罚」「进官」。底本「君子无小人之怨」，通行录文作「君子无大小之怨」。传文记刘毅上疏后，武帝答以褒奖诏书，后来卫瓘等再请省九品、复乡议里选，均未实施。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%99%89%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7045">《晋书》四库本卷四十五《刘毅传》</a>：上疏全文，底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%99%89%E6%9B%B8/%E5%8D%B7045">《晋书》卷四十五《刘毅传》</a>：标点录文，参校</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

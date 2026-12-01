@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修等"/>
+<title>新唐书·兵志序论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">新唐书·兵志序论</h1>
+  <p class="book-meta">北宋　欧阳修等<span class="book-subtitle">《新唐书》卷五十卷首</span></p>
+  <p class="book-intro">唐代军制从府兵转为彍骑，继而由方镇之兵居于强势。序论用这几次变化说明，置兵的原意与军制变化的后果可以相反。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>府兵的立制与失守</span></a></li><li><a href="#section-002"><span>军势三变与修志旨趣</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">府兵的立制与失守</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之有天下国家者，其兴亡治乱，未始不以德，而自战国、秦、汉以来，鲜不以兵。夫兵岂非重事哉！然其因时制变，以苟利趋便，至于无所不为，而考其法制，虽可用于一时，而不足施于后世者多矣，惟唐立府兵之制，颇有足称焉。</p><p>盖古者兵法起于井田，自周衰，王制坏而不复；至于府兵，始一寓之于农，其居处、教养、畜材、待事、动作、休息，皆有节目，虽不能尽合古法，盖得其大意焉，此高祖、太宗之所以盛也。至其后世，子孙骄弱，不能谨守，屡变其制。夫置兵所以止乱，及其弊也，适足为乱，又其甚也，至困天下以养乱，而遂至于亡焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">苟利趋便：</span>苟且求利，专取当下便宜。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">府兵：</span>由地方军府编管、应征或轮值宿卫的兵士及其制度。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">井田：</span>古人所说的一种土地组织制度。此处是史臣用以理解古代兵农关系的理想框架。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">节目：</span>制度条目、规程。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古时统有天下国家的君主，他们的兴亡治乱，无不与德行有关。而从战国、秦、汉以来，极少不与军队有关。军事难道不是重大的事情吗！然而各代往往随着时势制定、变更军制，图一时之利，取行事之便，以至什么办法都用。考察这些办法，虽能用于一时，却多半不足以推行于后世。唯有唐朝建立的府兵制度，很有值得称道的地方。</p><p>古代兵制起自井田。周室衰微以后，先王的制度败坏，再没有恢复。到了府兵时，才又把兵役寓于农事。兵士的居住、训练给养、培养人才、等候征发、出动作战和退居休息，都有制度上的条目。虽不能完全符合古法，大体掌握了古法的意旨。这是高祖、太宗两代所以强盛的缘故。到了后世，子孙骄纵衰弱，不能审慎遵守，多次变更兵制。设置军队本来是用来制止动乱的，弊端形成时，却恰好足以引发动乱。到了严重的时候，甚至困苦天下来养成动乱，终于走向灭亡。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">军势三变与修志旨趣</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖唐有天下二百余年，而兵之大势三变，其始盛时有府兵，府兵后废而为彍骑，彍骑又废，而方镇之兵盛矣。及其末也，强臣悍将兵布天下，而天子亦自置兵于京师，曰禁军。其后天子弱，方镇强，而唐遂以亡灭者，措置之势使然也。若乃将卒、营阵、车旗、器械、征防、守卫，凡兵之事不可以悉记，记其废置、得失、终始、治乱、兴灭之迹，以为后世戒云。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">彍骑：</span>彍读 guō，张满弓的意思。唐玄宗时招募“长从宿卫”，后名彍骑，承担轮番宿卫。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">方镇：</span>唐代地方军事辖区，此处指节度使等控制的地方军镇。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">禁军：</span>由中央设置、驻守京城及宫禁的军队。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">措置：</span>军政力量的制度安排。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐朝统有天下二百多年，军制的大势经过三种格局。起初强盛时有府兵，后来废了府兵，改为彍骑。彍骑又废，方镇的军队强盛起来。到了末年，权重的臣子和强悍的将领把军队布满天下，天子在京师也自设军队，叫作禁军。后来天子的军事力量弱，方镇的力量强，唐朝因而灭亡。这是军队配置逐渐造成的形势。至于将官士卒、军营阵法、车马旗帜、器具军械、出征驻防和宫廷守卫，凡属军事的事情无法全部记录。本志记录制度废除与设立、得与失、从头到尾的经过，以及治乱和兴灭的事迹，给后世作鉴戒。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册收录《新唐书》卷五十《兵志》开头三段，止于「以为后世戒云」，以下「府兵之制」进入制度正文。采用维基文库卷五十录文。影印本的搜索识别将「鲜不以兵」呈作「弊不以兵」，后者句义不通。其同页搜索识别又将「府兵后废而为彍骑」误作涉及藩镇的文字，与正文叙述所载开元改制及由彍骑至方镇的次序不合。本册据录文保留「鲜」「彍骑」，其余未逐字核对影印。</p><p>《新唐书》为欧阳修、宋祁等奉诏合修，本册以集体著作署名。序中由井田追溯兵制、以制度变迁解释唐亡，是史臣的历史说明。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7050">《新唐书》卷五十《兵志》</a>：卷首序论与其后府兵制度的详载</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/5/5f/SSID-10797993_%E6%96%B0%E5%94%90%E6%9B%B8.pdf">《新唐书》影印本</a>：比照卷五十《兵志》卷首</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

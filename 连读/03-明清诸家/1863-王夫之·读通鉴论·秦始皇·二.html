@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·秦始皇·二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·秦始皇·二</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">卷一·秦始皇·二</span></p>
+  <p class="book-intro">孔鲋在禁书之世保存典籍。王夫之借这件事讨论士人怎样保全自己的学问，以及学问的长远价值由谁来判断。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>孔鲋所谓无用之学</span></a></li><li><a href="#section-002"><span>保存足以供天下采用的学问</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">孔鲋所谓无用之学</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔鲋藏书，陈馀危之。鲋曰：“吾为无用之学，知吾者为友。秦非吾友，吾何危哉？”呜呼！能为无用之学，以广其心而游于乱世，非圣人之徒而能若是乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">孔鲋：</span>孔子后裔。相传秦禁书时藏书于孔氏旧宅的夹壁。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">陈馀：</span>秦末赵地人士，曾与张耳共同参与反秦。馀同「余」。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">危之：</span>以这件事为危险，为孔鲋的处境担忧。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔鲋收藏经书，陈馀觉得这会使他陷入危险。孔鲋说：“我做的是世人以为无用的学问，懂我的人才是朋友。秦人不是我的朋友，我又有什么危险呢？”唉，能做世人以为无用的学问，用它扩展心胸，从容生活在乱世里，除了圣人门下的弟子，谁能做到这样呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">保存足以供天下采用的学问</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>诗曰：“握粟出卜，自何能谷。”谷者，在我而已，何用卜为？屈其道而与天下靡，利在而害亦伏；以其道而与天下亢，身危而道亦不竞。君子之道，储天下之用，而不求用于天下。知者知之，不知者以为无用而已矣。故曰“其愚不可及也”。秉道以自安，慎交以远物，存黄、农、虞、夏于盗贼禽兽之中，奚不可谷，而安用卜为！庄周惩乱世而欲为散木，言无用矣，而无以储天下之大用。握粟忧深而逃羿彀，其有细人之情乎！知进退存亡而不失其正，易简以消天下之险阻，非圣人之徒，其孰与归？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">握粟出卜：</span>引《诗经·小雅·小宛》。谷通「穀」，这里依作者发挥作吉善解。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">其愚不可及：</span>引《论语·公冶长》孔子评宁武子。危世中能藏智守正，表面似愚。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">散木：</span>《庄子·人间世》以不适合做器具的树譬喻免遭砍伐。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">羿彀：</span>《庄子·德充符》以身在羿的箭程以内比喻处在危险范围。彀，读 gòu。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">易简：</span>本于《周易·系辞上》的「易简」。这里指平易简要的原则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《诗经》说：“握着谷粒出门去占卜，从哪里能求得吉善？”有没有吉善，全在自己的所作所为，何必占卜呢？弯折自己的原则去迎合天下，当下有利，祸害也潜伏着。拿自己的原则同天下对抗，人会遇险，原则也不能发扬。君子掌握的道足以供天下采用，却不主动要求被世人任用。懂他的人自然懂，不懂的以为无用罢了。因此说“他的愚拙，别人赶不上”。持守自己的道而安身，谨慎交游，远离外界的利害纠缠，在盗贼禽兽横行的世道里保存黄帝、神农、虞舜和夏禹的学问，哪里做不到吉善，又何须占卜！庄周忧惧乱世，想做一株无用的树。无用虽说得不错，那样却无从为天下蓄存可供大用的学问。像握粟去占卜的人那样忧心深重，急着躲开后羿能射到的地方，恐怕还带着常人的私心吧！懂得进退存亡而能守得住正道，用平易简要的原则化解天下险阻，不追随圣人门下的人，还能追随谁呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册收王夫之《读通鉴论》卷一·秦始皇·二全文。指南在专题二及第一批阅读计划点名卷一。原书以帝王名和数字编号定位，本册保留原有篇序。底本为维基文库简体录文。与中华典藏同篇逐段比对。该录「陈馀」作「陈余」，「谷」作「穀」，正文沿底本。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E9%80%9A%E9%91%92%E8%AB%96/%E5%8D%B701#%E4%BA%8C">维基文库《读通鉴论》卷一</a>：卷一·秦始皇·二全文。</li><li><a href="https://www.diancangwang.cn/lishizhuanji/4f0e7b8678f1/90529452acf4.html">中华典藏《读通鉴论》卷一·秦始皇</a>：参校分篇、段落及正文。</li><li><a href="https://ctext.org/book-of-poetry/xiao-wan/zh">《诗经·小宛》</a>：「握粟出卜」出处。</li><li><a href="https://ctext.org/zhuangzi/zh">《庄子·人间世》《德充符》</a>：散木和羿彀的典故。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

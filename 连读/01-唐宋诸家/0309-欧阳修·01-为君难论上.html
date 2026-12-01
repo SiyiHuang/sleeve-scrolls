@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>为君难论上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">为君难论上</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">《为君难论》组篇之 1／2</span></p>
+  <p class="book-intro">本篇属于指南所列《为君难论》。从「专任与听取群议」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇｜专任与听取群议</span></a></li><li><a href="#section-002"><span>上篇｜前秦苻坚与后唐清泰帝</span></a></li><li><a href="#section-003"><span>上篇｜举国从令，治理见效</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇｜专任与听取群议</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>语曰「为君难」者，孰难哉？盖莫难于用人。夫用人之术，任之必专，信之必笃，然后能尽其材，而可共成事。及其失也，任之欲专，则不复谋于人，而拒绝群议，是欲尽一人之用，而先失众人之心也。信之欲笃，则一切不疑，而果于必行，是不审事之可否，不计功之成败也。夫违众举事，又不审计而轻发，其百举百失，而及于祸败，此理之宜然也。</p><p>然亦有幸而成功者，人情成是而败非，则又从而赞之，以其违众为独见之明，以其拒谏为不惑群论，以其偏信而轻发为决于能断。使后世人君慕此三者以自期，至其信用一失，而及于祸败，则虽悔而不可及，此甚可叹也。前世为人君者，力拒群议、专信一人，而不能早悟，以及于祸败者，多矣。不可以遍举，请试举其一二。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">为君难：</span>语见《论语·子路》定公所问章。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">笃：</span>深厚，坚定。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">审计：</span>审察并筹算。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">信用：</span>信任和任用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>俗语说「做国君难」，难在哪里呢？大概没有比用人更难的事。用人的办法，是交付职事必让他专责，信任他必深厚，这样才能让他充分施展才干，可以共同办成事。用得不对时，想让他专责，就不再同别人商量，把众人的意见都拒之门外，这样是想充分发挥一个人的作用，却先失了众心。想要深信一个人，就凡事不加怀疑，决意照办，这就不审查事情可不可行，也不考虑能否成功。违背众人的意见办事，又不仔细筹算便轻率发动，那便百做百失，终于招来灾祸和失败，这本是理所当然。</p><p>不过也有侥幸成功的。按人之常情，成功便算正确，失败便算错，于是又跟着称赞，视违背众人为独到见识，视拒绝劝谏为不受众议迷惑，视偏信和轻率行动为果敢善断。让后世君主企慕这三种品性，用来自我期许，一旦信错、用错人，酿成灾祸、失败，虽然后悔也来不及了，这很值得叹息。过去的君主里，竭力拒绝群议，只相信一个人，不能及早醒悟，终于招来灾祸和失败的，多得很。不能遍举，试举一两例。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇｜前秦苻坚与后唐清泰帝</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔秦苻坚地大兵强，有众九十六万，号称百万，蔑视东晋，指为一隅，谓可直以气吞之耳。然而举国之人，皆言晋不可伐，更进互说者不可胜数。其所陈天时人事，坚随以强辩折之，忠言谠论，皆沮屈而去。如王猛、苻融，老成之言也，不听；太子宏、少子诜，至亲之言也，不听；沙门道安，坚平生所信重者也，数为之言，不听。惟听信一将军慕容垂者。垂之言曰：「陛下内断神谋足矣，不烦广访朝臣，以乱圣虑。」坚大喜曰：「与吾共定天下者，惟卿尔。」于是决意不疑，遂大举南伐。兵至寿春，晋以数千人击之，大败而归。比至洛阳，九十六万兵，亡其八十六万。坚自此兵威沮丧，不复能振，遂至于乱亡。</p><p>近五代时，后唐清泰帝患晋祖之镇太原也，地近契丹，恃兵跋扈，议欲徙之于郓州，举朝之士皆谏，以为未可。帝意必欲徙之，夜召常所与谋枢密直学士薛文遇问之，以决可否。文遇对曰：「臣闻作舍道边，三年不成。此事断在陛下，何必更问群臣。」帝大喜曰：「术者言我今年当得一贤佐，助我中兴，卿其是乎！」即时命学士草制，徙晋祖于郓州。明旦宣麻，在廷之臣皆失色。后六日而晋祖反书至。清泰帝忧惧不知所为，谓李崧曰：「我适见薛文遇，为之肉颤，欲自抽刀刺之。」崧对曰：「事已至此，悔无及矣！」但君臣相顾涕泣而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">谠论：</span>直率正当的言论。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">寿春：</span>前秦南伐时的重要据点，今安徽寿县。文中概叙淝水战事。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">清泰帝：</span>后唐末帝李从珂，清泰是其年号。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">晋祖：</span>后晋开国君主石敬瑭，此时尚为后唐将领。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">作舍道边：</span>在路旁盖房，众议不一，难以完工。典出《诗经·小雅·小旻》。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">宣麻：</span>宣布用麻纸书写的诏书。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前前秦苻坚地广兵强，有兵九十六万，号称百万，蔑视东晋，把它看成一小块地方，说声势就足以吞并它。然而全国上下都说东晋不可攻，轮番进谏、反复劝说的人多到数不清。他们陈说天时、人事，苻坚随即强辩压服，进忠直意见的都受挫而去。王猛、苻融的话出于老成，他不听。太子苻宏、小儿子苻诜的话出自至亲，他不听。僧人道安是他平时信重的人，多次进言，他也不听。只听信一个叫慕容垂的将领。慕容垂说：「陛下只须凭自己的神明谋略裁断，不必遍问朝臣，以免扰乱圣虑。」苻坚大喜，说：「能同我平定天下的，只有你。」从此决心已定，毫不犹疑，便大举南征。兵到寿春，东晋派数千人迎击，前秦大败退回。等到了洛阳，九十六万兵已损失八十六万。苻坚由此丧失兵威，再不能振作，终于陷于动乱，走向灭亡。</p><p>较近的五代时，后唐清泰帝担忧后晋的开国君主石敬瑭镇守太原，地近契丹，仗着有兵而骄横，想调他去郓州，满朝廷的臣子都进谏，认为不可这样做。清泰帝执意调他，夜里把平时经常一起商议的枢密直学士薛文遇叫来询问，要决定可否。薛文遇回答：「臣听说，在路边造屋，三年也造不成。这事应由陛下决断，何必再问群臣？」清泰帝大喜，说：「术士说我今年会得到贤臣辅佐，助我使国家中兴，大概就是你吧！」立刻命学士起草诏书，将石敬瑭调往郓州。第二天早上宣布诏书，朝臣全吓得变了脸色。六天后，石敬瑭谋反的书文送到。清泰帝又怕又急，不知怎么办，对李崧说：「我刚才见到薛文遇，气得浑身发颤，恨不得亲手抽刀刺他。」李崧回答：「事情已经到了这个地步，悔也来不及了。」君臣相互看着，只有掉泪。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上篇｜举国从令，治理见效</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>由是言之，能力拒群议、专信一人，莫如二君之果也；由之以致祸败乱亡，亦莫如二君之酷也。方苻坚欲与慕容垂共定天下，清泰帝以薛文遇为贤佐、助我中兴，可谓临乱之君，各贤其臣者也。</p><p>或有诘予曰：「然则用人者不可专信乎？」应之曰：「齐桓公之用管仲，蜀先主之用诸葛亮，可谓专而信矣，不闻举齐、蜀之臣民非之也。盖其令出而举国之臣民从，事行而举国之臣民便，故桓公、先主得以专任而不贰也。使令出而两国之人不从，事行而两国之人不便，则彼二君者，其肯专任而信之，以失众心而敛国怨乎？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">各贤其臣：</span>各以自己亲信的臣子为贤。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">先主：</span>蜀汉昭烈帝刘备。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">贰：</span>心意动摇。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">敛国怨：</span>把全国的怨愤积聚起来。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>由此说来，说到竭力拒绝群臣议论、只信任一个人，谁都比不过这两位君主果决。由此招致失败、动乱和灭亡，也没有谁比他们的遭遇更惨重。当初苻坚想与慕容垂共同平定天下，清泰帝把能帮助自己中兴的贤臣之名给了薛文遇，可真是快要生乱的君主，都自以为找到了贤臣。</p><p>有人诘问我说：「这样说来，用人就不能专任信赖了吗？」我答：「齐桓公用管仲，蜀汉先主刘备用诸葛亮，可说是专任而信赖了，没有听说齐、蜀两国的臣民对此有异议。政令一出，全国臣民都听从，事情办起来，全国臣民都得到便利，所以齐桓公、刘备可以专任而不动摇。如果出令而两国人不遵从，推行事务而两国人都觉不便，那么那两位君主难道肯专任他们、深信不疑，以至失去众心、招来全国的怨恨吗？」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《为君难论上》。</p><p>组篇导读　上篇论君主怎样信任受任的大臣，同时审查群议和政事效果。下篇论君主怎样判断进言，尤其提防以说辞的动听或合意代替对人和事的考察。</p><p>组篇校读　以识典古籍《居士集》卷十七为底本，完整收录上下篇，重分自然段。上篇「不可，以徧举」断作「不可以遍举」，「恃兵践扈」依《宋文鉴》作「恃兵跋扈」。文中苻坚兵数及溃散数字依欧阳修本篇。下篇的秦军杀降人数也照录底本，是文章沿用的记载。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6f8btixx">《欧阳文忠公文集·为君难论上》</a>：《居士集》卷十七底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6f8btvl1">《欧阳文忠公文集·为君难论下》</a>：《居士集》卷十七底本</li><li><a href="https://zh.wikisource.org/wiki/%E7%9A%87%E6%9C%9D%E6%96%87%E9%91%91_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B9%9D%E5%8D%81%E5%9B%9B">《皇朝文鉴》卷九十四</a>：宋代总集所收两篇，用于参校</li><li><a href="https://zh.wikisource.org/wiki/%E5%AE%8B%E6%96%87%E9%91%91_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7094">《宋文鉴》卷九十四</a>：参校「跋扈」「不可以偏举」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

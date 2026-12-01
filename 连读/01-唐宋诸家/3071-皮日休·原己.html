@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="皮日休"/>
+<title>原己 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原己</h1>
+  <p class="book-meta">唐　皮日休<span class="book-subtitle">《皮子文薮》卷三 · 十原</span></p>
+  <p class="book-intro">皮日休把自身视为求道的起点。他用竖貂、鲍庄和尧舜禹的故事区分两种损及自身的行为，一种出于求进，一种出于持守道义。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>自身为何重要</span></a></li><li><a href="#section-002"><span>何时甘受损害</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">自身为何重要</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>能以心求道者，不曰己乎？能以心为天子、为诸侯、为贤圣者，不曰己乎？是己之重，不独重于人，抑亦重于道也。尝试论之，能辱己者必能辱于人，能轻己者必能轻于人，能苦己者必能苦于人。为颜、孔者，非他，宝乎己者也；为盗跖者，非他，残乎己者也。故古之士有不出户庭，名重于嵩、衡，道广于溟、渤者，敬于己而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">颜、孔：</span>颜回和孔子。这里与盗跖相对举。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">盗跖：</span>先秦文献中著名的大盗，多见于寓言、议论。跖读 zhí。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">嵩、衡：</span>嵩山、衡山，分别代指中岳、南岳。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">溟、渤：</span>大海的称呼，在此用来比拟道之广大。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>能用内心求道的，不就是自己吗？能用自己的心做天子、做诸侯、做贤人圣人的，不也是自己吗？所以自身的分量，不只关乎如何做人，也关乎如何行道。试来论一论：甘愿侮辱自己，别人自然也能侮辱你；甘愿看轻自己，别人自然也能看轻你；甘愿让自己受苦，别人自然也能使你受苦。成为颜回、孔子那样的人，没有别的，就在珍惜自身。成为盗跖那样的人，也没有别的，就在残害自身。所以古代士人有的连家门都不出，名声却重过嵩山、衡山，所行的道比大海还广大，不过是敬重自身罢了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">何时甘受损害</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：“所谓敬己者，不曰不能害己乎？如竖貂自宫，能敬己乎？鲍庄刖足，能敬己乎？”曰：“均是敬也，均是害也，其媚与直不同也。所谓敬于己者以道也，害及己者亦以道也。”或曰：“圣人汲汲于民，至若尧如腊，舜如腒，其劳至矣，于己安乎？”曰：“劳者，劳于心也。劳一心而安天下。若禹者，股无胈，胫无毛，其劳亦至矣。劳者，劳于身也。劳一身而安万世者也。古者有杀身以成仁者，况劳者欤？”呜呼！吾观于今之世，谄颜媮笑，辱身卑己，汲汲于进，如竖貂者几希！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">竖貂：</span>又称竖刁，旧说自行受宫刑以侍奉齐桓公。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">鲍庄：</span>鲍庄子鲍牵。事见《左传》成公十七年。鲍牵因告发宫闱之事遭刖，本文以他为直。刖（yuè）为断足一类的古刑。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">尧如腊，舜如腒：</span>腊读 xī，指干肉；腒读 jū，指干雉等干禽肉。比喻二人为民操劳而清瘦。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">胈、胫：</span>胈（bá）指细毛，胫（jìng）指小腿。“股无胈，胫无毛”的禹事又见《韩非子·五蠹》。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">杀身以成仁：</span>语本《论语·卫灵公》，指在保全性命与践行仁发生冲突时取其仁。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">谄颜媮笑：</span>谄媚地作出笑脸。媮（tōu）这里有苟且取悦之意。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">几希：</span>相差很少。句意承接上文，将时人比作竖貂。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：“所说的敬重自己，难道不是不能损害自身吗？像竖貂自行受宫刑，算敬重自己吗？鲍庄遭到断足之刑，算敬重自己吗？”回答说：“谈的是同一件敬己的事，受的也同是损害，然而一个为的是献媚，一个为的是正直，动机不同。所说敬重自己，是依据道义。即使损害落到身上，也是出于对道义的坚持。”有人又问：“圣人急切为百姓操劳，尧像干肉，舜像干雉，劳累到了极点，对自己有安适可言吗？”回答说：“他们劳累，劳在心上。让一颗心劳累，换来天下安定。至于禹，大腿不生细毛，小腿也没有毛，同样劳累到了极点。他的劳累落在身体上，让一身受劳，求得万世安定。古人还有牺牲性命成全仁德的，何况仅是操劳呢？”唉，看看当世那些装出谄媚笑脸，羞辱自己的身子、贬低自身，急切求取进用的人，和竖貂相差无几啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以四部丛刊景湘潭袁氏藏明刊本《皮子文薮》卷三为底本，校以四库本和《全唐文》。原文保留全篇，分段并加现代标点，采用简体字。</p><p>四部丛刊本篇题及内文“已”“巳”据文义统一为“己”。“能若己”“腫无毛”参四库本和《全唐文》校作“能苦己”“胫无毛”。“盗跖”用通行字。</p><p>小标题、随文注与今译为本阅读版所加。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E7%9A%AE%E5%AD%90%E6%96%87%E8%97%AA_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B8%89">四部丛刊本《皮子文薮》卷三</a>：景湘潭袁氏藏明刊本，本篇底本。</li><li><a href="https://zh.wikisource.org/wiki/%E7%9A%AE%E5%AD%90%E6%96%87%E8%97%AA_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B703">四库全书本《皮子文薮》卷三</a>：据相应篇题核对首尾和关键字句。</li><li><a href="https://zh.wikisource.org/wiki/%E5%85%A8%E5%94%90%E6%96%87/%E5%8D%B70798">《全唐文》卷七九八·十原</a>：参校录文与句读。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

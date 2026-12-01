@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="墨翟及墨家后学"/>
+<title>墨子·尚同中 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">墨子·尚同中</h1>
+  <p class="book-meta">先秦　墨翟及墨家后学<span class="book-subtitle">《墨子·尚同上／中／下》组篇之 2／3</span></p>
+  <p class="book-intro">本篇属于指南所列《墨子·尚同上／中／下》。从「统一各级判断，也允许向上规谏」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>中篇 · 统一各级判断，也允许向上规谏</span></a></li><li><a href="#section-002"><span>中篇 · 从里长依次同于天子</span></a></li><li><a href="#section-003"><span>中篇 · 同于天怎样落实到礼与政</span></a></li><li><a href="#section-004"><span>中篇 · 任人徇私，奖罚就失效</span></a></li><li><a href="#section-005"><span>中篇 · 以众人的耳目取得远方实情</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">中篇 · 统一各级判断，也允许向上规谏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子墨子言曰：方今之时，复古之民始生未有正长之时，盖其语曰：「天下之人异义。」是以一人一义，十人十义，百人百义。其人数兹众，其所谓义者亦兹众。是以人是其义，而非人之义，故交相非也。内之父子兄弟作怨雠，皆有离散之心，不能相和合，至乎舍余力不以相劳，隐匿良道不以相教，腐朽余财不以相分，天下之乱也，至若禽兽然。无君臣上下长幼之节、父子兄弟之礼，是以天下乱焉。</p><p>明乎民之无正长以一同天下之义，而天下乱也，是故选择天下贤良圣知辩慧之人，立以为天子，使从事乎一同天下之义。天子既已立矣，以为唯其耳目之请，不能独一同天下之义，是故选择天下赞阅贤良圣知辩慧之人，置以为三公，与从事乎一同天下之义。天子三公既已立矣，以为天下博大，山林远土之民不可得而一也，是故靡分天下，设以为万诸侯国君，使从事乎一同其国之义。国君既已立矣，又以为唯其耳目之请，不能独一同其国之义，是故择其国之贤者，置以为左右将军大夫，以远至乎乡里之长，与从事乎一同其国之义。</p><p>天子、诸侯之君、民之正长，既已定矣。天子为发政施教，曰：「凡闻见善者必以告其上，闻见不善者亦必以告其上。上之所是必亦是之，上之所非必亦非之。己有善傍荐之，上有过规谏之。尚同义其上，而毋有下比之心，上得则赏之，万民闻则誉之。意若闻见善不以告其上，闻见不善亦不以告其上。上之所是不能是，上之所非不能非。己有善不能傍荐之，上有过不能规谏之。下比而非其上者，上得则诛罚之，万民闻则非毁之。」故古者圣王之为刑政赏誉也，甚明察以审信，是以举天下之人皆欲得上之赏誉，而畏上之毁罚。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">耳目之请：</span>请通情，耳目了解的实况。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">赞阅：</span>传本文字不一，按能够辅佐之意试读。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">规谏：</span>按照准则劝止过错。本段与「上之所是」并列。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>墨先生说，如今的情形又像远古百姓初生、没有各级负责人的时候。据说那时天下人各有各的义。一人一义，十人十义，百人百义。人越多，认定的义也越多。人人认自己的义为是，以别人的义为非，互相批判。家里父子兄弟互结怨仇，都有离散的念头，不能和睦。有余力也搁着，不肯相助，藏着好方法不教人，让剩余财物腐坏也不拿来分享。天下之乱，就如禽兽一般。君臣、上下、长幼没有节度，父子兄弟没有礼节，于是天下混乱。</p><p>弄清楚天下混乱是因为百姓没有负责人来统一天下的义，于是选出贤良、聪慧、善辨的人做天子，负责统一天下所奉行的义。天子立定，认为仅凭自己耳目所得，不能独力统一天下的义，又选天下足以辅佐的贤良聪慧者任三公，一道来做。天子与三公立定，认为天下辽阔，山林远地的百姓难以一统，便划分天下，设众诸侯国君，各自统一一国奉行的义。国君立定，也知道靠自己的耳目不能独力统一一国的义，于是选择国中贤人任左右将军、大夫，直至乡里之长，都来共同统一国中奉行的义。</p><p>天子、诸侯国君和百姓的各级负责人都定下来后，天子颁政施教，凡看到听到善的，就必须报告上级，看到听到不善的，也必须报告上级。上级以为对的也认可，以为不对的也反对。下面有善者就举荐，上级有过错就规劝。向上统一到道义标准，而没有私下结党的心，上级知道后便奖赏，百姓听说便赞扬。倘若知道善恶却不上报，不认可上级所认可的，不反对上级所反对的，身边有善者不举荐，上级有过不规劝，下相勾连而反对上级，掌权者查知便惩罚，民众听说便批评。所以古代圣王施行刑政和奖赏称誉，明白清楚，审慎可信，使天下人都希望受到上级奖赏和表彰，惧怕责难和惩罚。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">中篇 · 从里长依次同于天子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故里长顺天子政，而一同其里之义。里长既同其里之义，率其里之万民以尚同乎乡长，曰：「凡里之万民，皆尚同乎乡长，而不敢下比。乡长之所是必亦是之，乡长之所非必亦非之。去而不善言，学乡长之善言；去而不善行，学乡长之善行。」乡长固乡之贤者也，举乡人以法乡长，夫乡何说而不治哉？察乡长之所以治乡而乡治者，何故之以也？曰：唯以其能一同其乡之义，是以乡治。</p><p>乡长治其乡，而乡既已治矣。有率其乡万民以尚同乎国君，曰：「凡乡之万民，皆上同乎国君，而不敢下比。国君之所是必亦是之，国君之所非必亦非之。去而不善言，学国君之善言；去而不善行，学国君之善行。」国君固国之贤者也，举国人以法国君，夫国何说而不治哉？察国君之所以治国而国治者，何故之以也？曰：唯以其能一同其国之义，是以国治。</p><p>国君治其国，而国既已治矣。有率其国之万民以尚同乎天子，曰：「凡国之万民，皆上同乎天子，而不敢下比。天子之所是必亦是之，天子之所非必亦非之。去而不善言，学天子之善言；去而不善行，学天子之善行。」天子者，固天下之仁人也。举天下之万民以法天子，夫天下何说而不治哉？察天子之所以治天下而天下治者，何故之以也？曰：唯以其能一同天下之义，是以天下治。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">去而不善言：</span>去掉你的不善言辞。「而」在此通「尔」，下文同。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此里长依照天子的政令，统一本里奉行的义。里长统一了本里奉行的义，又率本里百姓向上与乡长一致，说，本里百姓都要向上与乡长一致，不得私下结党。乡长认为对的就认可，认为不对的便反对。去掉自己不好的言行，学习乡长好的言行。乡长本是全乡贤人，让全乡人以他为榜样，乡又有什么理由不能治理？乡长治理全乡而使全乡得治，是什么原因？就是他能统一全乡奉行的义。</p><p>乡长治乡，乡得到治理之后，又率领全乡百姓向上与国君一致，说，全乡百姓都要向上与国君一致，不得私下结党。国君认为对的就认可，认为不对的便反对。去掉自己不好的言行，学习国君好的言行。国君本是一国贤人，让一国的人以他为榜样，国有什么理由不能治理？国君治理国家而使一国得治，是什么原因？就是他能统一全国奉行的义。</p><p>国君治国，国得到治理之后，又率全国百姓向上与天子一致，说，全国百姓都要向上与天子一致，不得私下结党。天子认为对的就认可，认为不对的便反对。去掉自己不好的言行，学习天子好的言行。天子本是天下有仁德的人，让天下百姓以他为榜样，天下有什么理由不能治理？天子治理天下而使天下得治，是什么原因？就是他能统一天下奉行的义。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">中篇 · 同于天怎样落实到礼与政</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下既尚同乎天子，而未尚同乎天者，则天葘将犹未止也。故当若天降寒热不节，雪霜雨露不时，五谷不孰，六畜不遂，疾葘戾疫，飘风苦雨，荐臻而至者，此天之降罚也，将以罚下人之不尚同乎天者也。</p><p>故古者圣王明天鬼之所欲，而避天鬼之所憎，以求兴天下之利，除天下之害。是以率天下之万民，斋戒沐浴，絜为酒醴粢盛，以祭祀天鬼。其事鬼神也，酒醴粢盛不敢不蠲洁，牺牲不敢不腯肥，珪璧币帛不敢不中度量，春秋祭祀不敢失时几，听狱不敢不中，分财不敢不均，居处不敢怠慢。曰：其为正长若此，是故上者天鬼有厚乎其为政长也，下者万民有便利乎其为政长也。天鬼之所深厚，而彊从事焉，则天鬼之福可得也；万民之所便利，而能彊从事焉，则万民之亲可得也。其为政若此，是以谋事得，举事成，入守固，出诛胜。曰：何故之以也？曰：唯而以尚同为政者也。故古者圣王之为政若此。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">荐臻：</span>连续到来。荐为接连，臻为到达。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">粢盛：</span>祭祀用的谷物，读 zī chéng。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">蠲洁：</span>洁净，蠲读 juān。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">腯肥：</span>牲畜肥壮，腯读 tú。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下已向上与天子一致，却还没有向上与天一致，那么天灾还会降临。像寒暖与节候不合，霜、雪、雨、露不应时，庄稼不成熟，牲畜养不成，疾病灾荒、瘟疫、暴风苦雨接连发生，这都是从天而来的惩罚，是要惩罚下边不肯向上与天一致的人。</p><p>所以古代圣王明白天与鬼神的愿望，避开它们厌恶的事，为天下兴利除害。率领天下百姓斋戒沐浴，备洁净的甜酒、谷物来祭祀天和鬼神。事奉鬼神，酒和谷物不敢不洁净，牲畜不敢不肥壮，礼玉与帛不敢不合规制，春秋祭祀不敢错过时节，断案不敢不当，分财不敢不均，日常起居不敢怠慢。这样做负责治理的人，向上能得天和鬼神看重，向下能让百姓觉得政事有益。为天和鬼神看重的事努力，就可得它们的福佑，为百姓方便有益的事努力，就可得百姓亲爱。如此施政，谋事有所得，做事会成功，守卫时牢固，对外征讨能取胜。为什么？正因为用尚同施政。古代圣王就这样施政。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">中篇 · 任人徇私，奖罚就失效</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今天下之人曰：方今之时，天下之正长犹未废乎天下也，而天下之所以乱者，何故之以也？子墨子曰：方今之时之以正长，则本与古者异矣，譬之若有苗之以五刑然。昔者圣王制为五刑，以治天下，逮至有苗之制五刑，以乱天下。则此岂刑不善哉？用刑则不善也。是以先王之书《吕刑》之道曰：「苗民否用练，折则刑，唯作五杀之刑，曰法。」则此言善用刑者以治民，不善用刑者以为五杀。则此岂刑不善哉？用刑则不善，故遂以为五杀。是以先王之书《术令》之道曰：「惟口出好兴戎。」则此言善用口者出好，不善用口者以为谗贼寇戎。则此岂口不善哉？用口则不善也，故遂以为谗贼寇戎。</p><p>故古者之置正长也，将以治民也。譬之若丝缕之有纪，而罔罟之有纲也，将以运役天下淫暴而一同其义也。是以先王之书《相年》之道曰：「夫建国设都，乃作后王君公，否用泰也，卿大夫师长，否用佚也，维辩使治天均。」则此语古者上帝鬼神之建设国都立正长也，非高其爵、厚其禄、富贵佚而错之也，将以为万民兴利除害、富贫众寡、安危治乱也。故古者圣王之为政若此。</p><p>今王公大人之为刑政则反此。政以为便嬖宗族、父兄故旧，立以为左右，置以为正长。民知上置正长之非正以治民也，是以皆比周隐匿，而莫肯尚同其上，是故上下不同义。若苟上下不同义，赏誉不足以劝善，而刑罚不足以沮暴。何以知其然也？曰：上唯毋立而为政乎国家，为民正长，曰：「人可赏，吾将赏之。」若苟上下不同义，上之所赏，则众之所非，曰：人众与处，于众得非。则是虽使得上之赏，未足以劝乎。上唯毋立而为政乎国家，为民正长，曰：「人可罚，吾将罚之。」若苟上下不同义，上之所罚，则众之所誉，曰：人众与处，于众得誉。则是虽使得上之罚，未足以沮乎。若立而为政乎国家，为民正长，赏誉不足以劝善，而刑罚不足以沮暴，则是不与乡吾本言民始生未有正长之时同乎？若有正长与无正长之时同，则此非所以治民一众之道。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">否用练：</span>《尚书·吕刑》今本作「弗用灵」，录文读法有分歧，今译取不用善法之意。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">便嬖：</span>亲近、偏爱。嬖读 bì。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">比周：</span>彼此勾连，结党偏私。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今天下人问，各级负责人今天还在，天下却混乱，为什么？墨先生说，今天选用、安置负责人，本来就与古代不同，就像有苗使用五刑一样。古代圣王定五刑来治理天下，有苗设五刑却使天下动乱。难道是刑罚不妥？是使用刑罚不当。先王的《吕刑》说，苗民不肯用良法，把刑罚当决断，创制五种杀人的酷刑，把它称为法。这是说善于用刑的人治理百姓，不善用刑的把它用作酷刑。刑并非一概不当，是使用不当，所以成了酷刑。先王的《术令》说，口能出好话，也能招来争斗。善用言辞的人说出好话，不善用的人就会引来谗谤、损害和兵祸。口并非有害，是运用不当，所以引来谗害和兵祸。</p><p>古代设立各级负责人，是为了治理民众。如同丝线有总绪，渔网有总绳，是为了约束天下的放纵暴虐之人，使大家遵从同一标准。先王的《相年》说，建立国家、设立都邑，置后王君公，并不是供他们骄纵，置卿大夫师长，也不是让他们安逸，是为了辨择其人，使之治理得合天道而公平。古代上帝鬼神建国筑都、设立负责人，不是只把官爵抬高，给丰厚俸禄，安放在富贵安逸中，而是要他们为百姓兴利除害，使穷者富足、少者增多、危者安定、乱者治理。古代圣王这样施政。</p><p>今世王公贵人施行刑政，恰好相反。安排政务只为偏爱家族、父兄、旧交，任他们做近臣，选他们做各级负责人。百姓知道统治者安置这些人并非为了治理，于是相互勾连，有事隐瞒，不肯认同上级。上下便不能奉行同一标准。上下标准不同，赏誉便不能劝人行善，刑罚不能阻止暴行。怎么知道？治理国家、做百姓首长的人说，有人该赏，我将奖赏他。可上下标准不同，上面奖赏的人，恰是众人所批评的人。他要生活在众人中，受到众人的否定，即使给他上级的奖赏，也未必能勉励他。上级又说，有人该罚，我将惩罚他。可若上下不同义，上面所罚的人恰是众人所赞扬的。他生活在众人中，得到他们赞扬，即使让他受上级处罚，也未必能阻止他的行为。奖赏劝不了行善，刑罚阻不了作恶，就同前面说的百姓初生、尚未设立正长时一样。设正长与不设一样，可见这并非治理民众、使大家一致的办法。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">中篇 · 以众人的耳目取得远方实情</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故古者圣王唯而以尚同以为正长，是故上下情请为通。上有隐事遗利，下得而利之；下有蓄怨积害，上得而除之。是以数千万里之外有为善者，其室人未徧知，乡里未徧闻，天子得而赏之；数千万里之外有为不善者，其室人未徧知，乡里未徧闻，天子得而罚之。是以举天下之人皆恐惧振动惕栗，不敢为淫暴，曰：「天子之视听也神。」先王之言曰：「非神也，夫唯能使人之耳目助己视听，使人之吻助己言谈，使人之心助己思虑，使人之股肱助己动作。」助之视听者众，则其所闻见者远矣；助之言谈者众，则其德音之所抚循者博矣；助之思虑者众，则其谈谋度速得矣；助之动作者众，即其举事速成矣。</p><p>故古者圣人之所以济事成功，垂名于后世者，无他故异物焉，曰：唯能以尚同为政者也。是以先王之书《周颂》之道之曰：「载来见彼王，虽求厥章。」则此语古者国君诸侯之以春秋来朝聘天子之廷，受天子之严教。退而治国，政之所加，莫敢不宾。当此之时，本无有敢纷天子之教者。《诗》曰：「我马维骆，六辔沃若。载驰载驱，周爰咨度。」又曰：「我马维骐，六辔若丝。载驰载驱，周爰咨谋。」即此语古者国君诸侯之闻见善与不善也，皆驰驱以告天子。是以赏当贤，罚当暴，不杀不辜，不失有罪，则此尚同之功也。</p><p>是故子墨子曰：今天下之王公大人士君子，请将欲富其国家，众其人民，治其刑政，定其社稷，当若尚同之不可不察，此之本也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">情请：</span>实情。「请」为「情」的借字。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">载来见彼王：</span>《诗经·周颂·载见》有对应句，今本次序与字形有异。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">六辔：</span>驾车用的六条缰绳，辔读 pèi。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代圣王以尚同之道任用各级负责人，上下的实情得以互通。上层有隐而不明的事、有待实现的好处，下边的人可以得到好处。下边积聚怨恨、蒙受伤害，上面可以解除。因此千里万里外有人行善，家人还不知道全情，乡里也没有都听说，天子已经能奖赏。他也能惩罚那里作恶的人，尽管家人和乡里知道得还不齐。于是天下人敬畏、警惕，不敢放纵作恶，说天子的耳目真神奇。先王的话说，并非神奇，只是让别人的耳目帮助看和听，让别人的嘴帮助说，让别人的心帮助考虑，让别人的身体帮助行动。帮着看听的人多，见闻就传得远。帮着传达的人多，政令教导就传得广。帮着思虑的人多，谋划就快。帮着做事的人多，事情就迅速办成。</p><p>所以古代圣王能成事立功，把声名留给后世，并没有什么特别的异术，就是用尚同来治理。先王的《周颂》说，前来拜见君王，求得他的典章。它说的是从前诸侯国君春秋按时到天子朝廷朝聘，接受严格的训令。回去治国，政令所及，无人不从。当时没有人敢扰乱天子的教令。《诗》说，我的马白身黑鬣，驾车的六条缰绳润泽，快快驱驰，遍访询问、求得决断。又说，我的马青黑相杂，六条缰绳仿佛丝线，快快驱驰，四处询求谋略。这是说古代诸侯国君听闻看见善与不善，都迅速奔驰去报告天子。因此奖赏落到贤人身上，罚落到暴人身上，不杀无辜，不漏有罪。这就是尚同的功用。</p><p>所以墨先生说，如今天下的王公贵人和士君子要使国家富足、百姓众多、刑政有序、社稷安定，就不能不考察尚同。它是治理的根本。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《墨子·尚同中》。</p><p>组篇导读　《尚同》三篇都从人人各是其是讲起，讨论怎样统一治理所依的标准。上、中篇展开里、乡、国、天子的层级，要求下报告善恶，也要求规谏上级。下篇从「得下之情」立论，说明共同的标准、上报见闻和奖惩之间的关系。</p><p>组篇校读　底本用维基文库《墨子·尚同》上、中、下，全录三篇，按段落阅读需要拆分少数长段，转为简体。上、中篇「腐」后的异体字用《墨子新事标点》等见证的「腐朽」，底本原字为 U+3C59。孙诒让《墨子闲诂》上篇作「腐臭」。中篇引《周颂》「载来见彼王」、下篇「百姓姓付」等仍用底本，结合参校录文与上下句理解。《闲诂》指出篇中「请」可读「情」。传文旧籍引语有异同，按本篇实际引文保留。</p><p>分节标题为编者所加。组篇词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%B0%9A%E5%90%8C%E4%B8%8A">维基文库《墨子·尚同上》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%B0%9A%E5%90%8C%E4%B8%AD">维基文库《墨子·尚同中》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%B0%9A%E5%90%8C%E4%B8%8B">维基文库《墨子·尚同下》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90%E9%96%92%E8%A9%81/%E5%8D%B7%E4%B8%89">孙诒让《墨子闲诂》卷三</a>：参校三篇及异文</li><li><a href="https://ctext.org/mozi-jiangu/juan-san/zhs">中国哲学书电子化计划《墨子闲诂》卷三</a>：参校校语</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/9/9d/NLC511-023031404036130-36364_%E5%A2%A8%E5%AD%90_%E6%96%B0%E4%BA%8B%E6%A8%99%E9%BB%9E.pdf">《墨子新事标点》影印</a>：对校「腐朽余财」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

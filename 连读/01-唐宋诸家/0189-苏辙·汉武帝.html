@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>汉武帝 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">汉武帝</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第十篇</span></p>
+  <p class="book-intro">把援救东瓯与马邑设伏两次议决并观，追索能言的臣下如何迎合武帝急于求功的心意。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>出兵东瓯</span></a></li><li><a href="#section-002"><span>马邑之谋</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">出兵东瓯</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下利害，不难知也。士大夫心平而气定，高不为名所眩，下不为利所怵者，类能知之。人主生于深宫，其闻天下事至鲜矣，知其一不达其二，见其利不睹其害，而好名贪利之臣，探其情而逢其恶，则利害之实乱矣。汉武帝即位三年，年未二十，闽、越举兵围东瓯。东瓯告急，帝问太尉田蚡。蚡曰：「越人相攻，其常事耳，又数反复，不足烦中国往救。」帝使严助难蚡曰：「特患力不能救，德不能复。诚能，何故弃之？小国以穷困来告急，天子不救，尚何所诉！」帝诎蚡议，而使助持节发会稽兵救之。自是征南越，伐朝鲜，讨西南夷，兵革之祸加于四夷矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">难：</span>诘问、驳斥。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">东瓯：</span>汉时越人诸政权之一，约在今浙江温州一带。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下的利害并不难辨。士大夫心气平和，高处不受名声迷惑，低处不为利益驱使，多半判断得出。君主生于深宫，听到的天下事情极少，知道一面却看不见另一面，见到好处却看不见坏处。求名贪利的臣下摸透他的心思，迎合他的偏好，于是真正的利害被搅乱了。汉武帝即位三年，还不到二十岁，闽越起兵包围东瓯。东瓯告急，武帝询问太尉田蚡。田蚡说，越人相互攻伐本是常事，又时常反复，不值得劳烦汉朝去救。武帝让严助反驳说，只该担心力量不够救援，恩德不能恢复小国的国势。果能办到，为什么舍弃它？小国走投无路，来向天子告急，天子不救，它还能向谁申诉？武帝否决田蚡的意见，派严助手持符节调动会稽兵救援。此后征南越、伐朝鲜、讨西南夷，战争的灾祸蔓延到了边疆各地。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">马邑之谋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后二年，匈奴请和亲，大行王恢请击之，御史大夫韩安国请许其和，帝从安国议矣。明年，马邑豪聂壹因恢言：「匈奴初和亲，亲信边，可诱以利致之，伏兵袭击，必破之道也。」帝命公卿议之，安国、恢往反议甚苦。帝从恢议，使聂壹卖马邑城以诱单于。单于觉之而去，兵出无功。自是匈奴犯边，终武帝无宁岁，天下几至大乱。此二者，田蚡、韩安国皆知非，而迫于利口，不能自伸。武帝志求功名，不究利害之实，而遽从之。及其晚岁，祸灾并起，外则黔首耗散，内则骨肉相贼杀，虽悔过自咎，而事已不救矣。然严助以交通淮南，张汤论杀之。王恢以不击匈奴，亦坐弃市。二人皆罪不至死，而不免大戮，岂非首祸致罪，天之所不赦故耶！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">马邑：</span>今山西朔州一带。聂壹奉命以城为诱饵，试图引单于入塞。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">弃市：</span>在市众面前处死的刑罚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>两年后，匈奴请求和亲，掌宾客事务的王恢请求进攻，御史大夫韩安国请求准许讲和，武帝听了韩安国。第二年，马邑豪强聂壹通过王恢上言，说刚同匈奴和亲，匈奴亲近信任边境上的人，可以拿利益把他们引来，埋伏部队袭击，一定能打败他们。武帝命群臣议论，韩安国与王恢来回激烈争辩。武帝接受王恢的意见，让聂壹以交出马邑城为诱饵，引诱单于。单于察觉后离开，汉军出动而无功。此后匈奴侵犯边境，武帝一朝再没有太平的年岁，天下几乎大乱。田蚡和韩安国都知道各自所争的主张有害，却被巧言压住，无法说服君主。武帝立志求取功名，没有追究切实的利害便立刻听从。到了晚年，各种灾祸一起发生，对外百姓日渐耗散，对内父子骨肉相残，即使认错责备自己，事情也无从挽救。后来严助因私通淮南王，被张汤论罪处死。王恢因为没敢出击匈奴，也判了弃市。两个人依案情都还罪不至死，最终却未能免去杀身之祸。难道不是因为他们先开了祸事，连天也不能饶恕吗？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>《历代论》卷二作“高不为名所眩”“德不能复”。四库本漏“眩”字，“复”作“覆”。今保留底本文字，按“恢复受援者的国势”理解“复”。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B702#%E6%BC%A2%E6%AD%A6%E5%B8%9D">《历代论》卷2·漢武帝</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B708">《栾城后集》卷8</a>：四库全书本，参校篇目及正文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

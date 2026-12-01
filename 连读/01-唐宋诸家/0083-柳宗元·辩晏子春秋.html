@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>辩晏子春秋 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">辩晏子春秋</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">柳宗元怎样从书中的思想倾向推断编作者？先辨晏婴其人，再看讲述晏婴故事的人。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从晏子的节俭推测编者</span></a></li><li><a href="#section-002"><span>从主张与故事辨别学派</span></a></li><li><a href="#section-003"><span>目录应当按谁的主张分类</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从晏子的节俭推测编者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>司马迁读《晏子春秋》，高之，而莫知其所以为书。或曰：晏子为之，而人接焉；或曰：晏子之后为之，皆非也。吾疑其墨子之徒有齐人者为之。墨好俭，晏子以俭名于世，故墨子之徒尊著其事，以增高为己术者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">高之：</span>认为这部书有价值。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">接焉：</span>接续增补。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">以增高为己术：</span>把晏子的事迹说得更崇高，为自己一派的主张增加权威。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>司马迁读了《晏子春秋》，很看重这部书，却不知道它是怎样写成的。有人说晏子自己撰写，后来有人续写；有人说是晏子的后人写的。两种说法都不对。我怀疑它出自墨子门徒中的齐国人。墨子崇尚节俭，晏子也以节俭闻名，所以墨子门徒尊崇晏子，把他的事迹写下来，抬高他的声望，用来为自己一派的主张张本。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">从主张与故事辨别学派</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且其旨多尚同、兼爱、非乐、节用、非厚葬久丧者，是皆出《墨子》。又非孔子，好言鬼事、非儒、明鬼，又出《墨子》。其言问枣及古冶子等尤怪诞，又往往言墨子闻其道而称之，此甚显白者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">尚同：</span>墨家主张统一是非准则。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">非乐：</span>墨家反对奢费人力物力的礼乐活动。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">明鬼：</span>墨家申论鬼神能赏善罚恶。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">问枣：</span>齐景公用东海枣树开花不结果等事问晏子，晏子因问话不实而假言作答的故事。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">古冶子：</span>齐国勇士，《晏子春秋》载晏子以二桃使三士自杀，他是三士之一。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>而且书里的宗旨，多数是尚同、兼爱、反对奢费的音乐、节省用度、反对厚葬久丧，这些主张都出自《墨子》。它又非议孔子，爱谈鬼神之事，非难儒家、阐明鬼神，这些也出自《墨子》。书里讲齐景公问枣树、古冶子等故事，尤其怪诞。它又往往说墨子听见晏子的主张便赞许，这些痕迹已经很明显了。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">目录应当按谁的主张分类</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自刘向、歆，班彪、固父子皆录之儒家中。甚矣，数子之不详也！盖非齐人不能具其事，非墨子之徒则其言不若是。后之录诸子书者，宜列之墨家。非晏子为墨也，为是书者墨之道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">刘向、歆：</span>西汉刘向、刘歆父子，与校雠群书及《七略》编纂有关。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">班彪、固：</span>东汉班彪、班固父子，其史学工作终于班固《汉书》。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">儒家：</span>此处是目录中的类目，《汉书·艺文志》把《晏子》列入儒家。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从刘向、刘歆到班彪、班固两对父子，都把它归在儒家一类。这几位真是太不审慎了！因为不是齐国人便不能把那些事情记得如此详细，不是墨子的门徒，书中的话也不会像这样。后世著录诸子书的人，应把它列入墨家。这不是说晏子信奉墨家，而是说制作此书的人用的是墨家的一套道理。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本用维基文库《全唐文》卷五百八十五所收录文，对看《古今图书集成》经籍典第四百六十九卷引录。底本「其旨多尚同、兼爱」照录，录本间句读另有不同。柳宗元从内容推定编者为齐地墨者，此系作者的归属判断。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%BE%AF%E6%99%8F%E5%AD%90%E6%98%A5%E7%A7%8B">《辩晏子春秋》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E7%90%86%E5%AD%B8%E5%BD%99%E7%B7%A8/%E7%B6%93%E7%B1%8D%E5%85%B8/%E7%AC%AC469%E5%8D%B7">《古今图书集成》经籍典第四百六十九卷</a>：见「唐柳宗元柳州文集」下引文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

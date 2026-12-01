@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·晋宋正统 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·晋宋正统</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">卷十五·宋武帝·一</span></p>
+  <p class="book-intro">从刘裕代晋与司马氏代魏的比较入手，看王夫之怎样质问以疆域和胜势授予正统的标准。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>代晋与代魏情势不同</span></a></li><li><a href="#section-002"><span>中原失于晋，刘宋曾有北伐</span></a></li><li><a href="#section-003"><span>以道论君天下</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">代晋与代魏情势不同</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>宋得天下与晋奚若？曰：视晋为愈矣，未见其劣也。魏、晋皆不义而得者也，不义而得之，不义者又起而夺之，情相若、理相报也。虽然，曹氏有国，虽非一统天下，而亦汔可小康矣。芳与髦，中主也，皆可席业以安。而司马氏生其攘心以迫夺之，视晋之桓玄内篡、卢循中起、鲜卑羌虏攘臂相加，而安帝以行尸视肉离天下之心，则固不侔矣。宋乃以功力服人而移其宗社，非司马氏之徒幸人弱而掇拾之也。论者升晋于正统，黜宋于分争，将无崇势而抑道乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">宋：</span>刘裕所建刘宋，南朝之一。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">曹芳、曹髦：</span>三国曹魏君主，先后受司马氏控制。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">不侔：</span>不相等，不一样。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">宗社：</span>宗庙、社稷，代指王朝。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刘宋取得天下同晋相比怎样？回答是：比晋好，没有看出它不如晋。魏、晋都是以不合道义的手段取得的。不义得来的东西，又被另一个不义者夺走，立场相似，理上正是报应。尽管如此，曹家建国时虽没有统一天下，尚足以做到小康。曹芳、曹髦都算中等君主，可以承接祖业维持安定。而司马家有了夺取的野心，逼迫人家交权，跟晋朝内有桓玄篡权、又有卢循起兵，鲜卑、羌人举兵进逼，而东晋安帝如行尸走肉、让天下人离心的情况，当然不一样。刘宋是以功劳实力使人信服而更换帝系，不像司马氏只是趁别人弱势把政权轻易窃取过来。论者把晋捧为正统，把宋贬为分争的政权，这岂不是尊崇形势、压低道义吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">中原失于晋，刘宋曾有北伐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>固将曰：“晋平吴、蜀一天下矣，而宋不能。”魏、吴皆僭也，而魏篡，则平吴不可以为晋功；若蜀汉之灭，固殄绝刘氏二十余世之庙食，古今所肃然而伤心者。混一不再传而已裂，土宇之广，又奚足以雄哉？中原之失，晋失之，非宋失之也。宋武兴，东灭慕容超，西灭姚泓，拓拔嗣、赫连勃勃敛迹而穴处。自刘渊称乱以来，祖逖、庾翼、桓温、谢安经营百年而无能及此。后乎此者，二萧、陈氏无尺土之展，而浸以削亡。然则永嘉以降，仅延中国生人之气者，唯刘氏耳。举晋人坐失之中原，责宋以不荡平，没其挞伐之功而黜之，亦大不平矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">庙食：</span>后代以宗庙祭祀先祖。这里指汉室传承。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">慕容超、姚泓：</span>南燕和后秦末主，先后被刘裕灭国。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">拓拔嗣：</span>北魏明元帝，一般写作「拓跋嗣」。正文保留录文。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">二萧：</span>分别由萧道成、萧衍建立的南齐、梁。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">永嘉：</span>晋怀帝年号；永嘉五年洛阳陷落。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">挞伐：</span>出师征讨。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人一定会说：「晋平定了吴、蜀，一统天下；宋没能做到。」魏、吴都属僭越，魏的君权出自篡夺，把平吴算为晋的功劳便不合适。至于蜀汉消亡，是使刘氏二十余代的宗庙祭祀断绝，古今人想到这件事都肃然伤心。统一后不到两次传位又出现分裂，疆域虽大，还有什么值得自豪的？中原既是晋丢失的，就不该归于宋。宋武帝兴起，东灭慕容超，西灭姚泓，拓跋嗣、赫连勃勃都收敛形迹、缩居一隅了。自刘渊起兵以来，祖逖、庾翼、桓温、谢安经营了百年，还不能达到这地步。刘宋以后，萧齐、萧梁和陈没有拓展一尺土地，渐渐削弱以至灭亡。那么永嘉之乱以来，仅有刘氏还能延续华夏民众的一线生机。拿晋人坐失的中原责备宋朝未能完全平定，抹掉宋出兵制敌的功劳，因此贬抑它，也太不公平了。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">以道论君天下</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君天下者，道也，非势也。如以势而已矣，则东周之季，荆、吴、徐、越割土称王，遂将黜周以与之一等；而嬴政统一六寓，贤于五帝、三王也远矣。拓拔氏安得抗宋而与并肩哉？唐臣隋矣，宋臣周矣，其乐推以为正者，一天下尔。以义则假禅之名，以篡而与刘宋奚择焉？中原丧于司马氏之手，且爱其如线之绪以存之；徒不念中华冠带之区，而忍割南北为华、夷之界乎？半以委匪类而使为君，顾抑挞伐有功之主以不与唐、宋等伦哉？汉之后，唐之前，唯宋氏犹可以为中国主也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">六寓：</span>上下四方，指天下。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">五帝、三王：</span>传统史论称上古帝王与夏商周圣王，各说名目略有不同。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">唐臣隋、宋臣周：</span>李渊曾为隋臣，赵匡胤曾为五代后周臣。此处第三段的「宋」一处指赵宋，语境有别于刘宋。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">如线之绪：</span>细如一线的传承，这里指东晋延续西晋的帝业。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">匪类：</span>不同族类的人，体现作者的华夷之辨。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>能够君临天下的是合宜的道，并非一时的强势。若只凭强势而已，那么东周末年，楚、吴、徐、越据有土地而称王，就该贬低周王，使他和这些诸侯同一地位；而嬴政一统天下，就远比五帝三王贤明了。拓跋氏凭什么与刘宋抗衡、并列同等呢？唐曾臣服于隋，宋曾臣服于后周，后人乐于推为正统的原因，不过是他们统一了天下。从道义上说，他们假借禅让之名而篡夺帝位，跟刘宋有什么区别？中原亡在司马家手里，人们还珍爱它一线般的余绪，保存它的正统。难道竟不顾中原礼冠衣带的地方，忍心割开南北，当作华夏和夷狄的疆界吗？将一半土地委给他们所认定的异族，使之为君，却反而贬低有征讨功劳的君主，不让他与唐、宋同列吗？汉以后、唐以前，只有刘宋还可以作为华夏的君主。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《读通鉴论》简体录文，范围为卷十五·宋武帝·一全文。原书各条通常只有序号，本册封面的论题沿用或改写自阅读指南。</p><p>中华典藏所录同条与底本文字相合。正文「拓拔」保留录文，译注采用通行姓氏名「拓跋」。国图出版社选目将本条题作「论正统者不宜升晋黜宋」。</p><p>「晋平吴、蜀一天下」是本文设为反驳对象的说法，史事上灭蜀的是司马昭权掌之下的曹魏；西晋建立后方灭吴。刘宋北伐功业是事实，作者对何种政权足以为「中国主」的判断则有其立论标准和时代背景。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E9%80%9A%E9%91%92%E8%AB%96/%E5%8D%B715#%E4%B8%80">维基文库《读通鉴论》</a>：卷十五·宋武帝·一（底本文字）</li><li><a href="https://www.diancangwang.cn/lishizhuanji/4f0e7b8678f1/eb813f0d3dd9.html">中华典藏《读通鉴论》卷十五·宋武帝</a>：第一条对校</li><li><a href="https://www.nlcpress.com/ProductView.aspx?Id=12497">国家图书馆出版社《中华传统文化百部经典·读通鉴论》</a>：核对选目与对应论题，仅用目录定位</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

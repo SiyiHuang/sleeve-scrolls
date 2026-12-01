@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>天对 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAVAAA8AAAAACjAAAATtAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYRRGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGGyQJUZRMTpPgx4Hd8FWElrCYOHlwyoFQhqVGJrSc5Zz/aFPfl47tEMKUAhFORDh1ApTSs5395t6MQBJlCCTvtyl8uLS8OUQ5PTWt9zwT/3Gjff0sCSyThJOgmoIEm8BCjqTx8/v/71V99zwKTQrO4x80pAGL5WbefzNo7q7tc/jmFrA0B81BPR7sJC4QVgU3US8WvFjZ/NRrbwQCGPpTpdLH+dVdaJ1PnDiMLw7FYHwVUodWW5hiF+LKh/AkjEsHAIwiWrV6bxXAj3Pyleca/U+gqqLN8ymC06ZN0SKbzzNVYocTcmTHzaJII1uceRqAjA+lAYWCm7LHO0K6M8srrnLGtp80IdAolTJCRi5yRssoktFMxnAZqtjpTv6u+H+b6rdqdDqGnm3OmChATY2zWrzyEW+dSbKTM1F88ENGSPPuNelh/63X/PzvcQ3aXrwCqVlPI56aMWy8A+LprooKz+mTbsqO5TkZ/w/SIze+yuF9paayNFRpB3EuhGYNd2qhOWz1yAsOt/1sbBS16ku9iX9+f4QLKSHV9LZjNIcdnv63QqfPVx34uQogLMTGeydab/r/an2x/+Eroe2OJFyoPGLkic5BLXpZz/L/EW0q3qZtG7xykiFm3Lr692/4N931Xa6Ks0SIPra+7OFamY/jrckLxy8evdhYO37l0Akl7wt3L9q6ZPvSzcs3rDX2blt34nL47YnPan+IPvL26Lf97zvGZgtjeEI2WMj0k7HO5OVyhP9PHO051v9vcuBXkPNhXwOQFlKd0Q17fsRHOYI89KD6vKNiS73WJfE5wyafRs+aM33BtIWOILu16NDwf3Fz+eWGveee6CFa2z3u122QYYe3DfoOL4qLEt0+B4mYotgob1kkk4Lse4/FMvHSXvZU3NPtfrY7yAECWCJVSDrC52VSAKipAQDAFtbG/BGX/bJf9st+2T9df1+As3k9peVQgd2sPQCN6K9oQnfqAFinIqFlFKjXbGMBJmvegVs18wHlolgACAA2sPcAYqUj4GcnoLQFSmFp+lwwRoI2wt4HaSzSEdww2qT9N35086n8a3D+FQDeHV9apP0RWzWH+GVeDwCOAQAC5fJ8AviHFmioyyAJIoB621eF5gAGMI1ECmpNAK0BRXaSaNfOeBs/mVdPVlS7qjeu7ZpYn3avZi1ZF/FWWNtxQKxunbr0arOoW32oGGiKikUQ1Mjg8ViGdegQpgrtBNpY7RQsoUOTdjviCAkQtEPhYHFxLrRIkLYRnS9OcOwjDpeJSWbUbovOXYwwMI8CUGDLLmqnu3cZNCJBiCF4oIYco56oT92oX59+nXrYDWP5rLZdBpOpfh6TVwA7oHHIFvv3gk+PMymI5CIq5JNUxIE8xgaklqzSzAarzZARpq72BK3DbgV0YXr+kCGrVO9xOiJ8Hk/gDBKBstqUHWiprRqaLkYLWnc/sGTXog17dlXllG3bpqxnlsz1QRvhbmjGhnWzlgAs8oYwj+36HkErllAcI0PMTfJsl0cythbBrsVcqTclMnFmwO1LXn1C27seaVgadtu2KUxaC8YTkeUpSYJ4JZEWJKKuMGF3G8PqaYDQWo/g2W06FvQBEntXohPM54R9biggBmMUd7r2C5Dd09dssnjczjET177UtK5DgDarUiSc1lzI15d6JP08zpuTq2lq6jqA3ERNAwAA) format("woff2");unicode-range:U+2CBCE;font-display:swap;}
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAQoAA0AAAAABngAAAPbAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYRYHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhuRBRGVnBMAviiwjRmjP8kVF1HJqDgXsekVzNbdRujfbf79KoiDfxtBtYb17AZJEggTloyWQIZVhEKjo+hf+RcKy6P6G7SrmJ0DWbED3MEVyJVzIp5o3zWTvTyu1rZvjSETj2aq9UU0czQ3tHSNoyQybaa43ysikqATEolEBPY+OlXzlNgEGtMSt8/uWFqtfa/bao2FsOJvDXbammLVAhXU+6ZDBkqHYCvVuWEEsavFoSSJiMq57IaXLjdS/N5BbIbNGeqW2EIeWypgS0VsrPQo+t5JtgUs6Yr/1a3MLwl1W+SrhQLUHfB7dXsUrCNXGlFWNxAi73ZLtjPNDBM8qpXyC7m7rUGr9Jkm/q/BwfATqNloRmKrH3cbwfk0k+Z/Cx+1Y3JISUjxrCl7gcPgRgM1xI+w4xHbi+pIaZaGeseuZ4ulbN3qaCORbW5H4zuTGzOL87NL46vDmwDuCA84G4DY00awC5VLvhs07zmLczhvIugQdUl6JH1SugTcdNGYPaxuVh+HzqXz6AAp016QDhDR2onOYIsEWgB4+K8l/mBwbpcPwwRTUDQkHekfgWMD4wOTA7zO2koYoCEaIcCIEEoYZTzMpIqLtf93DmAXYj2CrCn8n9QMni951JzvTJAOs9IYqqAQiW/uR6OHY3vjuxPbUzxO1WztvPMgzKaIZ+3mg1yHmw/pq03/DX2wo7ntkTwgovDR38VjlzUia3nD5pQx1ph8r82uzM/PcThgI4MNdedebbbuNYb8Nl+r2IL9ySR9BmnNyjXSIaxuH9RMdzdD+wbdsEvaCdthK2yBFBII0rNgtGOkfbhtsHXwNsNaYiypAujr1ZPegQyFNYvo7v+s1B15+IvufaM+/mHACkOVfjn41MzpBemzfUOGDBKK/0Bxzl9DQJHu8R+w2CcQOxq6OaCE4BOP7cXvBaC4Q7YKIN9IgID4nWTohAvyeQBUAi0IVU1MIbcCCOkzc94XhEBF+atKuHO0Rr8rFPNPwJc/HdabF+UbkQWyBIKMSj8tOO+As6IasWAcrPGjVzhBiJJKbHBwbYReDyOpc5vPunwJGKXu/I0ynaGozkQgDTU1XWU8d10PsqWJWSRfMpWsApnTaJAHmUjicXma5+I5AnByKp60Ks8EeWL1VdM/8IEdmuFJE/k0NMcnBnHJTP1ySE9FTVPNkMTkYRECSB3aFXUqd2hSR1Pxlh4CXoRHDdTGXG7LX/Y1IStrH2snVzdnaxevjLMYYzBXTMQyUJVNcXXYsGz6iaKqImPxwZpUK95f1WkIoNjSIEajAfbrv/rx0fzNVS+/A4ja6OSWKwA=) format("woff2");unicode-range:U+2B362;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">天对</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">柳宗元假托上天之口逐条应答屈原《天问》，先论天地生成、日月运行，再辨洪水、先王与诸国兴亡的传说，最后回应屈原对楚国的忧虑。本册保留底本全篇所引的屈原问辞及柳宗元的答辞，白话译文标明问答。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>开天说与元气</span></a></li><li><a href="#section-002"><span>天何所系，日月何所托</span></a></li><li><a href="#section-003"><span>日出与月相</span></a></li><li><a href="#section-004"><span>神女、时气与昼夜</span></a></li><li><a href="#section-005"><span>鲧治水受刑，禹继业成功</span></a></li><li><a href="#section-006"><span>天地的倾斜与水的往复</span></a></li><li><a href="#section-007"><span>昆仑、四时和异域传说</span></a></li><li><a href="#section-008"><span>怪兽、黑水与不死说</span></a></li><li><a href="#section-009"><span>禹、启与伯益</span></a></li><li><a href="#section-010"><span>后羿何以得国又失国</span></a></li><li><a href="#section-011"><span>鲧的后世祭祀与王子乔</span></a></li><li><a href="#section-012"><span>雨气、神鹿与背山之鳌</span></a></li><li><a href="#section-013"><span>夏的兴复与商汤的讨伐</span></a></li><li><a href="#section-014"><span>舜的婚配与贤者为帝</span></a></li><li><a href="#section-015"><span>象、太伯与伊尹</span></a></li><li><a href="#section-016"><span>简狄、蓐收与有扈</span></a></li><li><a href="#section-017"><span>瑞兽、陈女与伊尹的出生</span></a></li><li><a href="#section-018"><span>周武王赴誓期与殷周易代</span></a></li><li><a href="#section-019"><span>昭王南征、穆王远游与褒姒之说</span></a></li><li><a href="#section-020"><span>齐桓与商纣怎样用人</span></a></li><li><a href="#section-021"><span>后稷、周文王与周武王</span></a></li><li><a href="#section-022"><span>申生、天命与君臣相得</span></a></li><li><a href="#section-023"><span>彭祖、蜂蚁、祥鹿与秦鍼</span></a></li><li><a href="#section-024"><span>楚国的败政与屈原的忠直</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">开天说与元气</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问曰：遂古之初，谁传道之？上下未形，何由考之？冥昭瞢暗，谁能极之？冯翼惟像，何以识之？明明暗暗，惟时何为？</p><p>对曰：本始之茫，诞老者传焉。鸿灵幽纷，曷可言焉！曶黑晰眇，往来屯屯，庞昧革化，惟元气存，而何为焉！</p><p>阴阳三合，何本何化？</p><p>合焉者三，一以统同。吁炎吹冷，交错而功。</p><p>圜则九重，孰营度之？</p><p>无营以成，遝阳而九。运辕浑沦，蒙以圜号。</p><p>惟兹何功，孰初作之？</p><p>冥凝元釐，无功无作。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">遂古：</span>邈远的上古。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">冥昭瞢暗：</span>昼明夜昏及晦昧之象。瞢读 méng。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">曶：</span>hū，此处可联系初晓之光。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">元气：</span>古代用以说明天地万物生成和变化的一种本原之气。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">圜：</span>yuán，圆形。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">遝：</span>tà，积聚、会合。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：追溯极远的古初，是谁把它讲出来的？天地还没成形，凭什么考究？光明与昏暗相推，谁能穷尽其中的缘由？充满天地的万般形象，可以凭什么认识？这一明一暗，到底是谁使它如此？</p><p>答：最初的情形太渺茫，是讲诞妄故事的人传下来的。洪荒幽深纷繁，哪里说得清！若明若昏，往来未分，混沌中变化不止。只可说有元气在那里，谁又在造作呢？</p><p>问：阴、阳与天如何合一？什么是本原，又是怎样变化的？</p><p>答：会合的有三，由一气统贯。热气嘘出、冷气吹来，冷热交错，事情就在其中自然成了。</p><p>问：圆天分九重，是谁营建量定的？</p><p>答：不用营建而成，阳数积合，就叫九重。像车一样运行，浑然无间，人便加给它一个「圆」的名字。</p><p>问：这是谁的功劳？起初是谁造作的？</p><p>答：它无形地凝定，幽微地成理，无须谁的功劳，也无须谁来造作。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">天何所系，日月何所托</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>斡维焉系？天极焉加？</p><p>乌溪系维，乃糜身位。无极之极，漭弥非垠。或形之加，孰取大焉！</p><p>八柱何当，东南何亏？</p><p>皇熙亹亹，胡栋胡宇！宏离不属，焉恃夫八柱！</p><p>九天之际，安放安属？</p><p>无青无黄，无赤无黑。无中无旁，乌际乎天则。</p><p>隅隈多有，谁知其数？</p><p>巧欺淫诳，幽阳以别。无隈无隅，曷懵厥列。</p><p>天何所遝？十二焉分？</p><p>折篿剡筳，午施旁竖，鞠明究曛，自取十二。非予之为，焉以告汝！</p><p>日月安属？列星安陈？</p><p>规毁魄渊，太虚是属。棋布万荧，咸是焉托。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">斡维：</span>古人设想用来维系天体运行的绳索。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">糜：</span>底本作「糜」，杨万里所录作「縻」，训牵系。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">漭弥非垠：</span>广大漫延，没有边际。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">八柱：</span>古代传说中支撑天地的八根柱子。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">折篿剡筳：</span>折弯竹片、削细竹签，用作占筮或推算。篿读 tuán，剡读 yǎn。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">规毁魄渊：</span>日如圆形的火，月如生缺的水。杨万里以「毁」为日火、「渊」为月水。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：维持运转的天绳系在哪里？天的尽头接在哪里？</p><p>答：哪里可以把天绳系起而束住它？没有限极的限极，广大到没有边界。倘若还有别的形体可以加在它外面，又可把什么称为最大？</p><p>问：八根柱子分别当着什么地方？东南为何有缺陷？</p><p>答：苍天广大而运行不息，哪里有什么栋梁和屋宇？它广大独立，无所附着，哪里要倚赖那八根柱子？</p><p>问：九天的边际，各自依傍连接在什么地方？</p><p>答：天没有青黄赤黑的分区，也没有中心和旁边，哪里有所谓天的界限？</p><p>问：天地多有边角，谁知道它们的数目？</p><p>答：那是机巧之人用夸妄的话欺骗世人。这里只能分辨阴暗和阳明。本来没有边角，何必迷信那样的排列？</p><p>问：天体运行在哪里会合？十二辰怎样划分？</p><p>答：折取竹片，削成细签，纵横摆布，遍推明昼与昏暮，于是自行取定十二之数。这可不是我做出来的，怎么向你说明它们的来由？</p><p>问：日月附着在哪里？星辰陈列在哪里？</p><p>答：圆亮的日、会缺的月，都属于太虚。棋子般遍布的万点星光，也全托在这里。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">日出与月相</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>出自汤谷，次于蒙汜？</p><p>辐旋南昼，轴奠于北。轨彼有出次，惟汝方之侧。平施旁运，恶有谷汜！</p><p>自明及晦，所行几里？</p><p>当焉为明，不逮为晦。度引无穷，不可以里。</p><p>夜光何德，死则又育？</p><p>毁炎莫俪，渊迫而魄，遐违乃专，何以死育！</p><p>厥利维何，而顾菟在腹？</p><p>玄阴多缺，爰感厥兔，不形之形，惟神是类。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">汤谷：</span>同旸谷，古代神话所说日出之地。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">蒙汜：</span>古传日落的所在。汜读 sì。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">夜光：</span>月亮。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">遐违：</span>远离。柳宗元以日月的距离解释月相，用的是古代观念。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">顾菟：</span>古传在月腹之中的形象。王逸、杨万里从月兔说理解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：太阳真的从汤谷出来，在蒙汜停宿吗？</p><p>答：天体像车轮旋转，在南面形成白昼，而轴定在北面。所谓看见它出发与停宿，是因为你从一方的侧面去看。日随天体平展旁行，哪有什么汤谷和蒙汜？</p><p>问：从天明到日暮，太阳走了多少里？</p><p>答：日光到处是明，不及处是暗。运行的尺度引伸无穷，没法拿陆地上的里数来量。</p><p>问：月亮有什么本领，死去之后又能再生？</p><p>答：日光炎热，不能与月并耀。月靠近日时光便亏缺，离得远就自身独显。哪里有什么死去与再生？</p><p>问：又有什么缘故，使月腹中有顾菟？</p><p>答：幽阴的月时常显出缺形，便有人取兔来感应它。把本来无实形的东西说成有形，是以神异来归类。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">神女、时气与昼夜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>女歧无合，夫焉取九子？</p><p>阳健阴淫，降施蒸摩，歧灵而子，焉以夫为！</p><p>伯强何处？惠气安在？</p><p>怪弥冥更，伯强乃阳。顺和调度，应气出行。时届时缩，何有处乡。</p><p>何阖而晦？何开而明？</p><p>明焉非辟，晦兮非藏。</p><p>角宿未旦，曜灵安藏？</p><p>孰旦孰幽，缪躔于经。苍龙之寓，而廷彼角亢。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">女歧：</span>古代传说的神女，传说无夫而生九子。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">伯强：</span>古传的疫鬼。柳宗元从古代阴阳之气解释它的出没。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">惠气：</span>和顺的气息。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">辟：</span>打开。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">角宿：</span>二十八宿之一，属东方苍龙。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">曜灵：</span>太阳。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">躔：</span>chán，日月星辰运行所经的轨道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：女歧没有配偶，是从哪里得来九个孩子的？</p><p>答：阳气强健，阴气弥漫，两者下施而蒸腾相摩。女歧既是神灵，能有子，何必有丈夫？</p><p>问：疫鬼伯强在何处？和顺的惠气又在哪里？</p><p>答：怪异幽隐之中变化不止，所谓伯强也是阳气的表现。气候顺和、调节得宜，惠气便行于其时。两者随时伸缩进退，哪里各有住处？</p><p>问：关上什么就暗了？打开什么便亮了？</p><p>答：亮时并非开了什么门户，暗时也并非把光藏了起来。</p><p>问：角宿当前而天未明，太阳藏在哪里？</p><p>答：哪里是清晨，哪里是夜晚？硬把这种推移分派给星辰固定的行度，是弄错了。太阳经过苍龙的位置，难道以角、亢二宿作为自己的宫廷吗？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">鲧治水受刑，禹继业成功</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>不任汩鸿，师何以尚之？佥答何忧，何不课而行之？</p><p>惟鲧𫍢𫍢，邻圣而孽。恒师庞蒙，乃尚其圯。后惟师之难，矉頞使试。</p><p>鸱龟曳衔，鲧何听焉？顺欲成功，帝何刑焉？永遏在羽山，夫何三年不施？</p><p>盗堙息壤，招帝震怒。赋刑在下，而投弃于羽。方陟元子，以允功定地。胡离厥考，而鸱龟肆喙！</p><p>伯禹腹鲧，夫何以变化？纂就前绪，遂成考功。何续初继业，而厥谋不同？</p><p>气孽宜害，而嗣续得圣，污涂而蕖，夫固不可以类。胝躬躄步，桥楯勚踣。厥十有三载，乃盖考丑。宜仪刑九畴，受是玄宝。昏成厥孽，昭生于德。惟氏之继，夫孰谋之式！</p><p>洪泉极深，何以窴之？</p><p>行鸿下𬯎，厥丘乃降。焉填绝渊，然后夷于土！</p><p>地方九则，何以坟之？</p><p>从民之宜，乃九于野。坟厥贡艺，而有上中下。</p><p>应龙何画？河海何历？</p><p>胡圣为不足，反谋龙智？畚锸究勤，而欺画厥尾！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">汩鸿：</span>治理洪水。杨万里也把这两个字读作阻乱了洪水的流向。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">𫍢𫍢：</span>yáo yáo，旧注据文义形容鲧固执自是。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">息壤：</span>传说中能自行生长的土。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">陟元子：</span>擢升其长子，指让鲧的儿子禹继治水之事。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">胝躬躄步：</span>劳作使身体生茧、步履艰难。躄读 bì。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">九畴：</span>《尚书·洪范》所载治理天下的九类大法。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">𬯎：</span>tuí，向下坠落。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">九则：</span>九州各地的等差。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">应龙：</span>古代传说中的龙，传说曾用尾巴画地导水。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">畚锸：</span>畚筐和铁锹。锸读 chā。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：鲧不足以担任治水，众人何以推举他？大家回答说有什么可忧虑的话，又为何不试一试就让他办呢？</p><p>答：鲧性情固执，接近圣人也仍不改其过。众人一向蒙昧，竟然推举了这个会坏大事的人。君主难以违逆众人，只得皱着眉让他试一试。</p><p>问：鸱与龟牵引、衔取，鲧为什么听信它们？他想如所愿完成工程，天帝为什么刑罚他？长久阻留在羽山，何以三年不宽宥他？</p><p>答：鲧盗取能生息的土堵洪水，招来天帝震怒，刑罚降下，把他放逐到羽山。此时提升他的儿子，让他继续功业、安定国土。至于鲧怎样离世，岂能容鸱龟的传说任意开口？</p><p>问：禹由顽愎的鲧而生，为何有这样的变化？他承继父亲未竟的事业，完成父亲的大功，何以继承原先的事业，方略却不同？</p><p>答：禀气有过，应当有害，后嗣却出了圣人。污泥里面能长荷花，原就不能只以亲类来推。禹熬得身体生茧、走得蹒跚，持着治水用具，跌倒仍勤于劳作。这样十三年，补救了父亲的过失。他遵行九畴的法则，接受这深奥的珍宝。暗昧导致了鲧的祸患，明达则出于禹自身的德。父子宗族相继，谁规定儿子一切都要效法父亲？</p><p>问：洪水积成的深渊极深，拿什么填平？</p><p>答：从下方疏放洪水，人居的高地才可下到低处。怎么会先填尽深渊，才能在平地安居呢？</p><p>问：广大土地分成九等，是凭什么划分的？</p><p>答：依照民生之所宜，把田野分为九州，再区别各地物产和供纳的贡赋，于是有上中下的等第。</p><p>问：应龙怎样画地？江河与大海如何流经各处？</p><p>答：圣人难道还不够能干，反过来要向龙借智慧？挖土疏道用的是畚筐和铁锹，劳作到了极处，怎么编出龙尾画地的话来骗人！</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">天地的倾斜与水的往复</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>鲧何所营？禹何所成？康回冯怒，地何故以东南倾？</p><p>圜焘廓大，厥立不植。地之东南，亦已西北。彼回小子，胡颠陨尔力！夫谁骇汝为此，而以慁天极？</p><p>九州何错？川谷何洿？</p><p>州错富媪，爰定于处。躁川静谷，形有高庳。</p><p>东流不溢，孰知其故？</p><p>东穷归墟，又环西盈。脉穴土区，而浊浊清清。坟垆燥疏，渗渴而升。充融有馀，泄漏复行。器运浟浟，又何溢为！</p><p>东西南北，其修孰多？</p><p>东西南北，其极无方。夫何鸿洞，而课校修长。</p><p>南北顺椭，其衍几何？</p><p>茫忽不准，孰衍孰穷！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">康回：</span>共工，传说争帝不胜，怒触不周山。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">圜焘：</span>圆形覆盖着万物，指天。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">慁：</span>hùn，扰乱、烦扰。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">富媪：</span>指广大丰厚的后土。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">归墟：</span>古传众水会聚而归的深处。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">浟浟：</span>yóu yóu，流水不断的样子。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">课校：</span>考核、比较。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：鲧办成了什么？禹又做成什么？共工大发其怒，大地为何因此向东南倾斜？</p><p>答：圆天如此广阔，立在虚空中而没有柱子。地势倾向东南，与天势倾向西北一样原是如此。康回这个小人，怎么用蛮力就弄得天地颠坠？谁编这说法吓人，还拿来搅扰苍天呢？</p><p>问：九州怎样散布？河川山谷为何凹下去？</p><p>答：各州交错在丰厚的大地上，位置从而确定。奔流的河川、静止的山谷，本来有高低不等的形状。</p><p>问：水向东流却不溢出，谁知道是什么缘故？</p><p>答：水到了东端入归墟，又环回去把西方充盈。泉脉穿过不同的土质，所以有浑有清。土壤干燥疏松时，水便渗入上行。充满而有余时，又从中泄出继续流动。像水在一个器皿内循环不息，哪里会溢出来？</p><p>问：东、西、南、北，延伸得最远的是哪个方向？</p><p>答：东、西、南、北的极端所在都不能确定。广大无际，哪里能计量比较谁更长远？</p><p>问：南北狭长如椭圆，它横向有多宽？</p><p>答：渺茫得无从准定，谁知道哪里更宽、哪里到头？</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">昆仑、四时和异域传说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昆仑县圃，其尻安在？</p><p>积高于干，昆仑攸居。蓬首虎齿，爰穴爰都。</p><p>增城九重，其高几里？</p><p>增城之里，万有三千。</p><p>四方之门，其谁从焉？</p><p>清温燠寒，迭出于时。时之丕革，由是而门。</p><p>西北辟启，何气通焉？</p><p>辟启以通，兹气之元。</p><p>日安所到？烛龙何照？</p><p>修龙口燎，爰北其首，九阴极冥，厥朔以炳。</p><p>羲和之未扬，若华何光？</p><p>惟若之华，禀羲以耀。</p><p>何所冬暖？何所夏寒？</p><p>狂山凝凝，冰于北至。爰有炎洲，司寒不得以试。</p><p>焉有石林？何兽能言？</p><p>石胡不林？往视西极！兽言嘐嘐，人名是达。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">县圃：</span>县读 xuán，同「悬」。传说中昆仑高处的神圃。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">积高于干：</span>干在这里同「乾」，指西北方。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">蓬首虎齿：</span>传说中的西王母。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">增城：</span>昆仑上层叠相连的城。杨万里录「万有五千」，亦注明「五」又作「三」。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">烛龙：</span>北方幽暗处以口衔烛的神龙。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">羲和：</span>神话中驾日车者，这里也借指太阳。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">若华：</span>若木的花，神话中光华可照。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">嘐嘐：</span>jiāo jiāo，此处描写兽开口发声。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：悬圃在昆仑，它的根脚落在哪里？</p><p>答：高远的昆仑积耸在西北，披发虎齿的西王母就在那里居住，以山穴为家，以昆仑为都。</p><p>问：增城层叠九重，高度共有几里？</p><p>答：增城的距离有一万三千里。</p><p>问：天地四方各有门，各是什么从那里出来？</p><p>答：清凉、温暖、炎热、严寒，依时令轮流出现。四时大幅变化，把这里当成出入的门户。</p><p>问：西北的门户打开，什么气由此贯通？</p><p>答：门户打开让气通过，这便是该方之气的源头。</p><p>问：太阳到什么地方？烛龙又照亮何处？</p><p>答：长长的龙口含烛火，把头朝向北面，极北幽深昏暗，在那里由它照亮。</p><p>问：羲和还没有驾起日车，若木的花为什么有光？</p><p>答：若木的花也须禀得太阳的光才能照耀。</p><p>问：何处冬天温暖？何处夏天严寒？</p><p>答：高山寒凝，北极结冰。又有炎热的洲土，连掌寒之神也不能在那里施展。</p><p>问：什么地方有石头形成的林子？什么动物能说话？</p><p>答：石头何妨林立？去最西边看看便知。那能言的兽咕咕发声，还会叫出人的姓名。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">怪兽、黑水与不死说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>焉有虬龙，负熊以游？</p><p>有虬蜲蛇，不角不鳞，嬉夫元熊，相待以神。</p><p>雄虺九首，倏忽焉在？</p><p>南有怪虺，罗首以噬。倏、忽之居，帝南北海。</p><p>何所不死，长人是守？</p><p>员邱之国，身民后死。封嵎之守，其横九里。</p><p>靡蓱九衢，枲华安居？</p><p>有萍九歧，厥图以诡。浮山孰产？赤华伊枲。</p><p>灵蛇吞象，厥大何如？</p><p>巴蛇腹象，足觌厥大。三岁遗骨，其修已号。</p><p>黑水元趾，三危安在？</p><p>黑水淫淫，穷于不姜。元趾则北，三危则南。</p><p>延年不死，寿何所止？</p><p>仙者幽幽，寿焉孰慕！短长不齐，咸各有止。胡纷华漫汗，而潜谓不死！</p><p>鲮鱼何所？鬿堆焉处？</p><p>鲮鱼人貌，迩列姑射。鬿雀峙北号，惟人是食。</p><p>羿焉毕日？乌焉解羽？</p><p>焉有十日，其火百物！羿宜炭赫厥体，胡庸以枝屈！大泽千里。群乌是解。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">虬：</span>qiú，传说中的无角之龙。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">倏、忽：</span>《庄子》所写南海之帝与北海之帝。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">员邱：</span>员读 yuán，同「圆」。本为传说中的不死国。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">封嵎：</span>传说为长大的防风氏所守。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">枲：</span>xǐ，麻。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">巴蛇：</span>《山海经》记载的能吞象的大蛇。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">元趾：</span>即「玄趾」，与三危均为传说中的山。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">不姜：</span>传说地名，确切位置未详。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">鲮鱼：</span>líng，传说中人面之鱼。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">鬿堆：</span>qí zhuī，传说中吃人的异鸟。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：哪里有虬龙，背着熊游走？</p><p>答：有一种蜿蜒的虬，没有角也没有鳞，和黑熊嬉戏，二者相待而成神异。</p><p>问：九个头的雄蛇在哪里？倏和忽又在哪里？</p><p>答：南方有怪蛇，排开诸头咬噬。倏、忽各有所居，分别做南海、北海的帝王。</p><p>问：哪里的人不死？长人守的是什么？</p><p>答：员邱国的人民活得较久。守封嵎的巨人，身躯横亘有九里。</p><p>问：浮萍有九个分岔，枲花生在哪里？</p><p>答：有种浮萍分成九岔，形状非常奇异。浮山的产物是什么呢？红色的花正是枲。</p><p>问：灵蛇能吞下大象，它该有多大？</p><p>答：巴蛇肚里能装进大象，足可看出它的大小。过三年才排出骨骼，这就称得出它的长大了。</p><p>问：黑水、玄趾、三危，各在哪里？</p><p>答：黑水浩浩而流，终于不姜。玄趾在北，三危在南。</p><p>问：能延年而不死，寿命又止于哪儿？</p><p>答：所谓仙人踪影幽隐，谁知道该羡慕何等寿数？寿命长短不齐，各有尽头。为何编出纷繁浩荡的故事，再暗地里说人不会死？</p><p>问：鲮鱼在哪里？鬿堆住在哪里？</p><p>答：鲮鱼有人的面貌，住得离姑射很近。鬿雀在北面高处，专吃活人。</p><p>问：羿在哪里射尽太阳？乌从哪里掉下羽毛？</p><p>答：哪里真有十个太阳？那样万物早烧起来了。羿的身体也该被烧得通红，怎么能只弯一张弓就把太阳射掉？若论群乌掉羽，在那千里大泽中或可有之。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">禹、启与伯益</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>禹之力献功，降省下土四方。焉得彼嵞山女，而通之于台桑？闵妃匹合，厥身是继。胡维嗜欲不同味，而快鼂饱？</p><p>禹惩于续，嵞妇亟合。胈离厥肤，三门以不氐。呱呱之不衋，而孰图厥味！卒燥中野，民攸宇攸暨。</p><p>启代益作后，卒然离蠥？</p><p>彼呱克臧，俾姒作夏。献后益于帝，谆谆以不命。复为叟耆，曷戚曷孽！</p><p>何启惟忧，而能拘是达？皆归射鞠，而无害厥躬？</p><p>呱勤于德，民以乳活。扈仇厥正，帝授柄以挞凶穷。圣庸夫孰克害！</p><p>何后益作革，而禹播降？</p><p>益革民艰，咸粲厥粒。惟禹授以土，爰稼万亿。违溺践垍，休居以康食。姑不失圣，天胡往不道！</p><p>启棘宾商，《九辩》《九歌》？</p><p>启达厥声，堪舆以呻。辨同容之序，帝以货嫔。</p><p>何勤子屠母，而死分竟坠？</p><p>禹母产圣，何疈厥旅！被淫言乱噣，聪聝以不处。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">60　</span><span class="note-term">嵞山：</span>嵞同「涂」。夏禹妻为涂山氏女，台桑为传说地名。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">胈：</span>bá，腿上的细毛。此处说劳苦到小腿细毛脱落。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">蠥：</span>niè，忧患。底本私用字形据杨万里录文补字。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">彼呱：</span>前答提到的啼哭婴儿，即禹子启。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">扈：</span>有扈氏，传说反对夏启，为启所伐。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">垍：</span>jì，坚硬的土。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">九辩》《九歌：</span>传说中的乐舞，此处杨万里解作启作乐。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">货嫔：</span>据杨万里录文补「货」，杨注据交换、配合解释此句。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">疈：</span>pì，剖开。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">聝：</span>guó，割耳，这里用以表示拒绝听妄言。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：禹竭力治水奏功，行遍四方巡省大地。他在哪里遇上涂山氏女，在台桑和她结合？他把婚配放在心上，是想使自己后继有人，为什么又说他另有不同欲求，只图很快满足呢？</p><p>答：禹因为忧虑没有后嗣，才赶紧与涂山氏女成婚。腿上的细毛已经脱落，三次过家门还不进去。听见孩子呱呱啼哭也无暇顾惜，哪里顾得上自己的欲求？最终他把人们从水患中带到干地，百姓有家可住，得以安定。</p><p>问：启代替益做君主，为什么会突然遭遇忧患？</p><p>答：那曾经呱呱啼哭的孩子能够为善，所以姒姓继续为夏。禹郑重把伯益推荐给天帝作继承人，天命却没有归给伯益。他仍做夏的老臣，何须担忧，有什么祸患？</p><p>问：启有什么忧虑，困顿之中怎样通达？众人回来时竟以射逐相向，为何不能害及他自身？</p><p>答：启勤修德政，百姓得到养育，赖以生存。有扈氏仇视启的正道，天授启权力去挞伐凶恶。圣人的功业，谁能损害？</p><p>问：伯益做了什么改变，禹又怎样将种植推广下去？</p><p>答：伯益改变百姓缺乏粮食的窘迫，谷粒都光洁丰富。又是禹把平地交给百姓，四面耕种，收获无数。老百姓离开水患，踩上实土，居所安稳，食用无虞。若后继者不丢弃圣人的做法，天又哪里不引导他呢？</p><p>问：启怎样陈列宫商乐声，作成《九辩》和《九歌》？</p><p>答：启把音乐传扬开来，天地间无不吟咏。他辨定与天地和合的音序，使两相匹配，得到天的赞许。</p><p>问：为什么禹这个勤劳的儿子竟剖开母体而生，令母亲死亡，身体散落在地？</p><p>答：母亲生下圣人禹，怎么会剖开脊背？那些都是好说神异之徒嘴里的乱话，聪明人只是拒绝听取。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">后羿何以得国又失国</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>帝降夷羿，革孽夏民。胡羿射夫河伯，而妻彼雒嫔？</p><p>夷羿滔荒，割更后相。夫孰作厥孽，而诬帝以降。震高厥鳞，集矢于睆。肆叫帝不谌，失位滋嫚。有洛之雩，焉妻于狡！</p><p>冯珧利决，封豨是射。何献蒸肉之膏，而后帝不若？</p><p>夸夫快杀，鼎豨以虑饱。馨骨腴帝，叛德恣力。胡肥台舌喉，而滥厥福！</p><p>浞娶纯狐，眩妻爰谋。何羿之射革，而交吞揆之？</p><p>寒谗妇谋，后夷卒戕。荒弃于野，俾奸民是臧。举土作仇，徒怙身弧！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">70　</span><span class="note-term">雒嫔：</span>洛水女神，即洛嫔。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">后相：</span>夏王相。后，君主。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">冯珧利决：</span>凭借弓和扳指等射具。冯读 píng，凭恃。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">封豨：</span>大野猪一类神兽。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">台：</span>读 yí，古代第一人称。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">浞：</span>读 zhuó，寒浞，后羿的臣下。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">纯狐：</span>神话中女子所属的氏族。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：天帝降下夷羿，改换君位，使夏民遭祸。羿为何射伤河伯，又娶了洛水女神？</p><p>答：夷羿纵情荒怠，推翻夏王相而取代他。他自己作孽，怎能说是天帝降下？河伯化作白龙，鳞光照人，箭便都射向它那明亮的眼睛。他高声向天帝控诉，天帝不许，他离开水神该守的位置，才更加受人侮辱。洛水的美女，哪肯嫁给那狡诈的人！</p><p>问：羿凭借利弓好扳指，射杀大野猪，献上肥美的蒸肉，为什么天帝仍不悦纳？</p><p>答：夸耀武力的人只图杀戮痛快，把猎来的野猪煮熟填饱肚子。他用肥美的肉祭天帝，却背弃德行、恣意逞强。天帝岂会因为他拿肥肉讨好口舌，便把福分滥赐给他？</p><p>问：寒浞娶纯狐氏女，宠爱她，又一起谋划。羿那样善射称雄，他们何以合力将他吞灭？</p><p>答：寒浞进谗，他的妻子参与谋划，夷羿终于被害死，尸骨被弃在野外，这是因为他把奸诈的人当成了善人。举国都成为他的仇敌，他却只依靠体力和自己的弓。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">鲧的后世祭祀与王子乔</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>阻穷西征，岩何越焉？化为黄熊，巫何活焉？</p><p>鲧殛羽岩，比黄而渊。</p><p>咸播秬黍，莆藿是营？</p><p>子宜播殖穉，于丘于川。维莞维蒲，维菰维芦。丕彻以图，民以讙以都。</p><p>何由并投，而鲧疾修盈？</p><p>尧酷厥父，厥子激以功，克硕厥祀，后世是郊。</p><p>白蜺婴茀，胡为此堂？安得夫良药，不能固臧？天式从横，阳离爰死。大鸟何鸣，夫焉丧厥体？</p><p>王子怪骇，形茀裳。衣褫操戈，犹懵夫药良。终鸟号以游，奋厥篚筐。曶漠莫谋，形胡在胡亡。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">77　</span><span class="note-term">黄熊：</span>古传鲧化为黄熊；「熊」在此也有读作三足鳖的旧解。</p>
+      <p class="note"><span class="note-index">78　</span><span class="note-term">秬黍：</span>jù shǔ，黑黍。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">莞：</span>guān，一类水中生长的草本植物。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">郊：</span>郊祀，君王在都城外祭天，此处指鲧得以配享。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">白蜺：</span>白霓。此处与王子乔化霓的神仙传说有关。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">婴茀：</span>婴，环绕；茀在这里指蛇形的云气，读 fú。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">篚筐：</span>竹编筐子。篚读 fěi。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：鲧被放逐向西，路尽险绝，如何越过岩山？变成黄熊，巫师怎能使他活转来？</p><p>答：鲧在羽山受刑，后来成为黄熊，入到深渊。</p><p>问：人们普遍播种黑黍，怎样治理原先满是草莽的地方？</p><p>答：禹因地制宜，在山丘河川种植幼苗。那儿的莞、蒲、菰、芦等野生草木，都被彻底清理，才可以发展农事，百姓因此欢呼称美。</p><p>问：为什么用禹而弃鲧，是因鲧积恶太久，罪过盈满了吗？</p><p>答：尧严厉处置了他的父亲，儿子却因此发奋成功，使宗族的祭祀显扬，后世还让鲧在郊祀时配享。</p><p>问：白霓裹着蛇形的云气，为何出现在这个堂里？得到了良药，怎么没能妥善收藏？阴阳纵横变化，阳气离开人便死亡。大鸟为什么鸣叫，他又到哪里丧失了形体？</p><p>答：王子乔化作可惊的异象，以霓为形，以云气作衣。崔文子吓得拿起戈，还不知道带来的是好药。故事又说，大鸟最后鸣叫着飞走，挣开了罩盖它的筐子。这样的幽冥之事难以推求，身体究竟何以还在，又何以消失？</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">雨气、神鹿与背山之鳌</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>蓱号起雨，何以兴之？</p><p>阳潜而爨，阴蒸而雨。蓱凭以兴，厥号爰所。</p><p>撰体协胁，鹿何膺之？</p><p>气怪以神，爰有奇躯。胁属支偶，尸帝之隅。</p><p>鳖戴山抃，何以安之？</p><p>宅灵之邱，掉焉不危，鳌厥首而恒以恬夷。</p><p>释舟陵行，何以迁之？</p><p>要释而陵，殆或谪之。龙伯负骨，帝尚窄之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">84　</span><span class="note-term">蓱：</span>指蓱翳，古代传说中的雨师。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">爨：</span>cuàn，灶中炊火，这里喻指阳气聚积如热。</p>
+      <p class="note"><span class="note-index">86　</span><span class="note-term">撰体协胁：</span>杨万里据古注联系有两首八足的神鹿传说。</p>
+      <p class="note"><span class="note-index">87　</span><span class="note-term">尸帝之隅：</span>尸，主持、主管。</p>
+      <p class="note"><span class="note-index">88　</span><span class="note-term">鳖戴山抃：</span>传说大龟驮着仙山可以舞动。抃读 biàn。</p>
+      <p class="note"><span class="note-index">89　</span><span class="note-term">龙伯：</span>神话中的巨人国。《列子》有龙伯之人钓得巨鳌、致使仙山移位的记载。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：传说雨师蓱翳一呼号，雨便起来，是怎样兴起的？</p><p>答：阳气潜在下面如灶中燃火，阴气蒸腾而成了雨。蓱翳不过借着这气象出来，在当地大声呼号。</p><p>问：身躯合为一体、两边肋旁并在一起，神鹿怎么得到这种形貌？</p><p>答：气有异样而显出神异，就生出这样的奇怪身躯。两胁连合、肢足成对，主持天帝一方。</p><p>问：大龟抬着仙山，还能舞动，凭什么使仙山稳固？</p><p>答：仙山安放于神鳌所驮之处，它摇动也没有危险。鳌托着它，长久安稳平静。</p><p>问：舍去水中行舟，到陆地上走，又怎样迁走仙山？</p><p>答：要离水登岸，大概需有谪罚使它如此。龙伯国的人能钓起大鳌、负其骨骼，天帝仍嫌这样的本事不足夸耀。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">夏的兴复与商汤的讨伐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>惟浇在户，何求于嫂？何少康逐犬，而颠陨厥首？</p><p>浇嫪以力，兄麀聚之。康假于田，肆克宇之。</p><p>女歧缝裳，而馆同爰止。何颠易厥首，而亲以逢殆？</p><p>既裳既舍，宜咸坠厥首。</p><p>汤谋易旅，何以厚之？</p><p>汤奋癸旅，爰以伛拊。载厥德于葛，以诘仇饷。</p><p>覆舟斟寻，何道取之？</p><p>康复旧物，寻焉保之。覆舟喻易，尚或艰之。</p><p>桀伐蒙山，何所得焉？妹嬉何肆，汤何殛焉？</p><p>惟桀嗜色，戎得蒙妹，淫处暴娱，以大启厥伐。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">90　</span><span class="note-term">浇：</span>读 ào，寒浞之子，传说力大。</p>
+      <p class="note"><span class="note-index">91　</span><span class="note-term">兄麀：</span>兄长的妻室，麀读 yōu，本指母鹿。</p>
+      <p class="note"><span class="note-index">92　</span><span class="note-term">田：</span>同「畋」，狩猎。</p>
+      <p class="note"><span class="note-index">93　</span><span class="note-term">女歧：</span>此处传说中的浇嫂，与前段同名的神女分开理解。</p>
+      <p class="note"><span class="note-index">94　</span><span class="note-term">癸：</span>夏桀之名。</p>
+      <p class="note"><span class="note-index">95　</span><span class="note-term">葛：</span>商汤所征讨的古国。</p>
+      <p class="note"><span class="note-index">96　</span><span class="note-term">斟寻：</span>支持寒浞一方的古国名。</p>
+      <p class="note"><span class="note-index">97　</span><span class="note-term">妹嬉：</span>又作妺喜，夏桀之妃。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：浇站在嫂嫂的门口，要向她求什么？少康追逐猎犬，怎么让浇跌倒丢了脑袋？</p><p>答：浇好淫而有勇力，竟强行把兄嫂据为己有。少康借田猎之机，终于侵袭了他的居处。</p><p>问：女歧缝着衣裳，与浇同住一所屋子。为什么错换了砍下的头，连她自己也遇到危险？</p><p>答：既为他缝衣，又与他同住，便都逃不过丢掉自己的脑袋。</p><p>问：商汤谋使夏的民众改变归向，用什么厚待他们？</p><p>答：商汤想让夏桀的民众转而追随自己，便安抚爱护他们。他先从葛国施行德政，讨伐在那里杀人抢夺馈送饭食的暴虐者。</p><p>问：少康灭斟寻如同翻转小船，按什么办法能攻取它？</p><p>答：少康恢复祖先的基业，斟寻哪里守得住？拿翻船说它容易，恐怕还把这事说难了。</p><p>问：桀讨伐蒙山，得了什么？妹嬉纵情做了什么？汤为什么处死桀？</p><p>答：夏桀贪好女色，用兵得到蒙山的妹嬉，过起纵欲暴虐的生活，给商汤大举讨伐自己打开了门路。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">舜的婚配与贤者为帝</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>舜闵在家，父何以鳏？尧不姚告，二女何亲？厥萌在初，何所意焉？</p><p>瞽父仇舜，鳏以不俪。尧专以女，兹俾允厥世。惟蒸蒸翼翼，于妫之汭。</p><p>璜台十成，谁所极焉？</p><p>纣台于璜，箕克兆之。</p><p>登立为帝，孰道尚之？</p><p>惟德登帝，师以首之。</p><p>女娲有体，孰制匠之？娲躯虺号，占以类之。胡曰日化七十，工获诡之！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">98　</span><span class="note-term">鳏：</span>guān，成年男子无配偶。</p>
+      <p class="note"><span class="note-index">99　</span><span class="note-term">瞽父：</span>瞽叟，舜父，传说不喜爱舜。</p>
+      <p class="note"><span class="note-index">100　</span><span class="note-term">妫之汭：</span>妫水的弯曲或会合处。妫读 guī，汭读 ruì。</p>
+      <p class="note"><span class="note-index">101　</span><span class="note-term">璜台：</span>用玉修饰的楼台，此处为纣王所筑。</p>
+      <p class="note"><span class="note-index">102　</span><span class="note-term">箕：</span>箕子。杨万里联系他见纣用象牙筷而预料其日益奢侈的故事。</p>
+      <p class="note"><span class="note-index">103　</span><span class="note-term">女娲：</span>神话传说中的上古女神。根据杨万里分开底本同一段中的问和答。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：舜在家中忧苦，父亲何以让他长久不娶？尧不告诉姚姓舜家，两个女儿如何和舜结亲？这件事在最初萌生时，尧想的是什么？</p><p>答：盲眼的父亲把舜视为仇敌，使他没有配偶。尧自行决定把女儿嫁给舜，让他这一代得以延续。舜和二女在妫水边，孝敬而勤谨。</p><p>问：玉饰的高台有十重，是谁把它造得如此穷极奢华？</p><p>答：纣王用玉装饰高台，箕子早早看出了他会走到这一步。</p><p>问：登上君位、立为帝王，是谁引导他取得了这个地位？</p><p>答：有德之人登上帝位，天下相率推举他为首。</p><p>问：女娲具备这种形体，是谁造出来的？答：传说女娲有蛇形之躯，就据这种形象比类作画。怎么会一日变形七十次？是画工把她说得更神怪罢了。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">象、太伯与伊尹</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>舜服厥弟，终然为害。何肆犬体，而厥身不危败？</p><p>舜弟氐厥仇，毕屠水火。夫固优游以圣，而孰殆厥祸！犬断于德，终不克以噬。昆庸致爱，邑鼻以赋富。</p><p>吴获迄古，南岳是止。孰期去斯，得两男子？</p><p>嗟伯之仁，逊季旅岳。雍同度厥义，以嘉吴国。</p><p>缘鹄饰玉，后帝是飨。何承谋夏，桀终以灭丧？帝乃降观，下逢伊挚。何条放致罚，而黎伏大说？</p><p>空桑鼎殷，谄羹厥鸽。惟轲知言，间焉以为不。仁易愚危，夫曷揆曷谋。咸逃丛渊，虐后以刘。降厥现于下，匪挚孰承！条伐巢放，民用溃厥疣，以夷于肤，夫曷不谣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">104　</span><span class="note-term">舜弟：</span>象。传说曾以焚廪、塞井谋害舜。</p>
+      <p class="note"><span class="note-index">105　</span><span class="note-term">邑鼻：</span>使象居于有鼻的封邑。</p>
+      <p class="note"><span class="note-index">106　</span><span class="note-term">两男子：</span>太伯和仲雍。</p>
+      <p class="note"><span class="note-index">107　</span><span class="note-term">逊季：</span>太伯让位于弟季历。</p>
+      <p class="note"><span class="note-index">108　</span><span class="note-term">挚：</span>伊尹之名。</p>
+      <p class="note"><span class="note-index">109　</span><span class="note-term">空桑：</span>传说伊尹生于中空桑树下，柳宗元质疑此说。</p>
+      <p class="note"><span class="note-index">110　</span><span class="note-term">轲：</span>孟轲。《孟子·万章上》驳斥伊尹以厨艺求见商汤的说法。</p>
+      <p class="note"><span class="note-index">111　</span><span class="note-term">条伐巢放：</span>在鸣条讨伐桀，将他流放南巢。</p>
+      <p class="note"><span class="note-index">112　</span><span class="note-term">疣：</span>疣赘，此处比喻暴政。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：舜尽自己的心侍奉弟弟，弟弟终究想害他。为什么弟弟纵肆如恶犬，舜仍未受害？</p><p>答：舜的弟弟把舜当作仇人，水与火都用来谋害他。舜以圣德从容应对，那祸患谁能逼到他身上？恶犬之志被德行折服，最终未能咬伤他。舜尽兄弟的情义，以恩爱相待，把有鼻封给弟弟，让他生活充足。</p><p>问：吴的国统从古传承，二人在南岳停居。谁邀他们离开故地，获此两位贤者？</p><p>答：太伯何等仁厚！他把继承权让给季历，自己远行到南岳。仲雍也认同这番道义，成就了吴国的美名。</p><p>问：伊尹凭着烹鹄、装饰玉器给王献食，后来何以参与谋夏，使桀终遭灭亡？商汤外出巡视，遇到伊挚，为什么讨伐并流放夏桀，黎民便十分悦服？</p><p>答：说伊尹出生于空桑，带着鼎到商，以做羹奉承君主，只有孟轲识得那话，说它不实。用有仁之政替换愚暴危亡之政，用得着多少谋度？百姓都从暴君那里逃往可容身之地，暴君因此遭到征讨。商汤到下面观察世情，除了伊挚还有谁值得任用？在鸣条讨伐夏桀，把他流放南巢，如同为百姓除掉疮疣，使皮肤恢复平整。人们怎么会不歌唱？</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">简狄、蓐收与有扈</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>简狄在台，喾何宜？元鸟致贻，女何喜？</p><p>喾狄祷禖，契形于胞。胡乙鷇之食，而怪焉以嘉！</p><p>该秉季德，厥父是臧？</p><p>该德允考，蓐收于西。爪虎手钺，尸刑以司慝。</p><p>胡终弊于有扈，牧夫牛羊？</p><p>牧正矜矜，浇扈爰踣。</p><p>干协时舞，何以怀之？</p><p>阶干以娱，苗革而格。不迫以死，夫胡狃厥贼！</p><p>平胁曼肤，何以肥之？</p><p>辛后騃狂，无忧以肥。肆荡弛厥体，而充膏于肌。啬宝被躬，焚以旗之。</p><p>有扈牧竖，云何而逢？击床先出，其命何从？</p><p>扈释于牧，力使后之。民仇焉宇，启床以斮。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">113　</span><span class="note-term">喾：</span>kù，古传帝王。</p>
+      <p class="note"><span class="note-index">114　</span><span class="note-term">禖：</span>méi，主婚育之神，亦指有关祭祀。</p>
+      <p class="note"><span class="note-index">115　</span><span class="note-term">契：</span>读 xiè，商的先祖。</p>
+      <p class="note"><span class="note-index">116　</span><span class="note-term">乙鷇：</span>乙，燕。鷇读 kòu，雏鸟。本处连着吞燕卵生商契的故事。</p>
+      <p class="note"><span class="note-index">117　</span><span class="note-term">该：</span>古传少皞之子，被尊为西方之神蓐收。</p>
+      <p class="note"><span class="note-index">118　</span><span class="note-term">慝：</span>tè，邪恶。</p>
+      <p class="note"><span class="note-index">119　</span><span class="note-term">干：</span>盾，一类武舞时所执器具。</p>
+      <p class="note"><span class="note-index">120　</span><span class="note-term">平胁曼肤：</span>身形丰腴、皮肤润泽。</p>
+      <p class="note"><span class="note-index">121　</span><span class="note-term">辛后：</span>帝辛，也就是商纣王。</p>
+      <p class="note"><span class="note-index">122　</span><span class="note-term">斮：</span>zhuó，斩杀。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：简狄在台上，为什么与帝喾相宜？玄鸟带来礼物，简狄得了什么而欢喜？</p><p>答：帝喾和简狄祭过婚育之神，契就在母胎里成形了。怎么会因吃下燕鸟所遗而怀孕，还赞叹这怪异的事吉祥呢？</p><p>问：该能承守晚世的德行，他的父亲真如此善吗？</p><p>答：该的德行确实继承自父亲，成为西方之神蓐收。有虎爪，手执斧钺，主管刑罚，用以司察奸恶。</p><p>问：浇的国为什么最终灭亡在一位放牧牛羊的人手里？</p><p>答：掌管放牧的少康谨慎戒惧，浇和他的国家于是覆亡。</p><p>问：拿着盾舞起来，怎样使有苗归服？</p><p>答：在阶前执盾为舞，给有苗留下改过归来的余地。他们改变而来到这里。既不把他们逼上死路，何必再说他们一定执著于为乱？</p><p>问：身体丰腴、皮肤润泽，他怎么养得那么肥？</p><p>答：商纣王愚狂而不知忧，所以肥胖。他荒荡松弛身体，肌中长满膏脂。舍不得珍宝，披宝于身，终至自焚，又成为被悬示的亡国之君。</p><p>问：有扈氏原来只是个小牧人，怎么遇到时机上台？后来竟有人攻到床前，他的命数怎么落得如此？</p><p>答：有扈脱离牧业，靠武力使自己得居君位。可百姓都视他为仇人，他哪里还有安身之所？竟被人攻到床前斩杀。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">瑞兽、陈女与伊尹的出生</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>恒秉季德，焉得夫朴牛？何往营班禄，不但还来？</p><p>殷武踵德，爰获牛之朴。夫唯陋民是冒，而丕号以瑞。卒营而班，民心是市。</p><p>昏微循迹，有狄不宁。何繁鸟萃棘，负子肆情？</p><p>解父狄淫，遭悫以报。彼中之不目，而徒以色视。</p><p>眩弟并淫，危害厥兄。何变化以作诈，后嗣而逢长？</p><p>象不兄龚，而奋以谋盖。圣孰凶怒，嗣用绍厥爱。</p><p>成汤东巡，有莘爰极。何乞彼小臣，而吉妃是得？水滨之木，得彼小子。夫何恶之，媵有莘之妇？</p><p>莘有玉女，汤巡爰获。既内克厥合，而外弼于德。伊知非妃，伊之知臣，曷以不识！胡木化于母，以蝎厥圣！喙鸣不良，谩以诡正。尽邑以垫，孰译彼梦！</p><p>汤出重泉，夫何罪尤？不胜心伐帝，夫谁使挑之？</p><p>汤行不类，重泉是囚。违虐立辟，实罪德之由。师凭怒以割，癸挑而仇。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">123　</span><span class="note-term">朴牛：</span>大牛，传说被当成祥瑞。</p>
+      <p class="note"><span class="note-index">124　</span><span class="note-term">解父：</span>解居父。旧注据其过陈国墓门而欲强逼妇人的典故解释。</p>
+      <p class="note"><span class="note-index">125　</span><span class="note-term">象：</span>舜弟，传说多次图谋害舜而仍得封。</p>
+      <p class="note"><span class="note-index">126　</span><span class="note-term">有莘：</span>古国名，一说是商汤妻子的母国。</p>
+      <p class="note"><span class="note-index">127　</span><span class="note-term">媵：</span>yìng，随诸侯之女出嫁而陪送。</p>
+      <p class="note"><span class="note-index">128　</span><span class="note-term">蝎：</span>在此借蛀虫危害树木，比喻损害贤名。</p>
+      <p class="note"><span class="note-index">129　</span><span class="note-term">垫：</span>陷没，此处指被洪水淹没。</p>
+      <p class="note"><span class="note-index">130　</span><span class="note-term">重泉：</span>古地名，传说夏桀囚禁商汤于此。</p>
+      <p class="note"><span class="note-index">131　</span><span class="note-term">癸：</span>夏桀。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：商汤一直继承末世的德行，怎么得到那头大牛？他为什么出猎后还分赐财物，而并非只是打猎回来？</p><p>答：殷汤继承先人的德行，故事才说他得了一头大牛。盲从的百姓受蒙蔽，把它叫作特别的祥瑞。故事又说他分发猎获，借以买得人心，商汤立国哪里靠这一点小惠？</p><p>问：暗中循着踪迹行不正之事，如何能得安宁？鸟聚在荆棘上时，那个背着孩子的妇人，为何遭人放纵相逼？</p><p>答：解居父强暴好淫，遇到正直的妇人而得到斥责。他只看见妇人的姿色，看不见她的内心。</p><p>问：象迷惑亲人、胡作非为，想害自己的兄长。他变着法儿行诈，后代为什么还能长久？</p><p>答：象对兄长不恭敬，奋力谋算要害他。舜有圣德，岂会因他的凶狠而怀恨？象的后嗣所以延续，承受的是舜对弟弟的爱护。</p><p>问：成汤向东巡视，到达有莘。为什么求一名小臣，却得了一位贤妃？水边的树里有个小孩，谁厌恶他，便叫他陪嫁有莘的女子？</p><p>答：有莘有美女，商汤巡视时得到她。在内与贤妃相配，在外有贤臣辅佐德业。伊尹的才智，不在得到王妃才显露，商汤怎么会不认识贤臣呢？说他的母亲化成树木，岂非蛀食贤者的名声？那张不良的嘴用诡说来欺骗正直的人。既说全邑都淹没了，又是谁把那场梦传了下来？</p><p>问：商汤从重泉出来，他原究竟有什么罪过？他忍不住讨伐君王，又是谁挑起的？</p><p>答：商汤的德行与夏桀不同，遂被囚在重泉。抗拒暴虐之政而立法度，这正是夏桀给商汤加罪的缘由。百姓怀着愤怒推翻夏桀，是夏桀挑起了他们的仇怨。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">周武王赴誓期与殷周易代</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>会鼂争盟，何践吾期？苍鸟群飞，孰使萃之？到击纣躬，叔旦不嘉。何亲揆发，足周之命以谘嗟？授殷天下，其位安旅？反成乃亡，其罪伊何？争遣伐器，何以行之？并驱击翼，何以将之？</p><p>胶鬲比漦，雨行践期。捧盎救灼，仁兴以毕随。鹰之咸同，得使萃之。颈纣黄钺，旦孰喜之！民父有釐，嗟以美之。位庸芘民，仁克莅之。纣淫以害，师殛圮之。咸逭厥死，争徂器之。冀鼓颠御，让舞靡之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">132　</span><span class="note-term">鼂：</span>同「朝」，清早。</p>
+      <p class="note"><span class="note-index">133　</span><span class="note-term">苍鸟：</span>杨万里释为鹰，用来比喻周军聚集。</p>
+      <p class="note"><span class="note-index">134　</span><span class="note-term">叔旦：</span>周公旦，周武王之弟。</p>
+      <p class="note"><span class="note-index">135　</span><span class="note-term">胶鬲：</span>原为殷臣，出见武王问其行军日期。据传武王冒雨应期以免胶鬲失信获罪。</p>
+      <p class="note"><span class="note-index">136　</span><span class="note-term">盎：</span>àng，盆一类器物。</p>
+      <p class="note"><span class="note-index">137　</span><span class="note-term">黄钺：</span>黄铜装饰的大斧，古代象征征伐之权。</p>
+      <p class="note"><span class="note-index">138　</span><span class="note-term">逭：</span>huàn，逃脱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：早晨会合争取结盟，为什么要照约定的日期来到？像鹰一样群飞的将士，是谁使他们聚集？及至兵刃来到纣王身上，周公旦可不以此为喜。为什么赞叹武王能够使周的天命安定？把天下交给殷时，居这个位子是做什么的？后来好好的天下竟然丢掉，过错在哪里？人们争着把兵器送去讨伐，是怎样做到的？并力驱驰、争击两翼，如何统率他们？</p><p>答：胶鬲眼看将要获罪，武王冒雨赶到，践行约定，像捧一盆水去救灼烧的人。仁义兴起，众人都来追随。群鹰心意相同，所以能够聚集。把黄钺加在纣的颈上，周公哪里以杀戮为喜？他赞美的是百姓得到慈父，天下得福。位子用来庇护人民，只有仁者能够居之。纣王恣肆害人，众军就诛灭他，使他的统治覆亡。为了全都免于一死，众人争相趋赴，提供兵器，随军迎击。鼓令将士向前，众人如欢舞一般随之而往。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">昭王南征、穆王远游与褒姒之说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昭后成游，南土爰底。厥利惟何，而逢彼白雉？</p><p>水滨玩昭，荆陷弑之。缪迓越裳，畴肯雉之。</p><p>穆王巧拇，夫何为周流？环理天下，夫何索求？</p><p>穆懵《祈招》，猖洋以游。轮行九野，惟怪之谋。胡绐娱戴胜之兽，觞瑶池以迭谣！</p><p>妖夫曳衒，河号乎市？周幽谁诛，焉得夫褒姒？</p><p>孺贼厥诜，爰檿其弧。幽祸挐以夸，惮褒以渔。淫嗜薎杀，谏尸谤屠。孰鳞漦以征，而化鼋是辜。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">139　</span><span class="note-term">昭后：</span>周昭王。古传南征而死。</p>
+      <p class="note"><span class="note-index">140　</span><span class="note-term">越裳：</span>古代南方国名，传说曾向周进献白雉。</p>
+      <p class="note"><span class="note-index">141　</span><span class="note-term">《祈招》：</span>《左传》传述的诗篇，用来劝周穆王节制漫游。</p>
+      <p class="note"><span class="note-index">142　</span><span class="note-term">戴胜：</span>西王母所戴的首饰。《山海经》描述西王母虎齿而戴胜。</p>
+      <p class="note"><span class="note-index">143　</span><span class="note-term">檿：</span>yǎn，山桑。古童谣把山桑制的弓与周的亡国联系起来。</p>
+      <p class="note"><span class="note-index">144　</span><span class="note-term">鳞漦：</span>漦读 chí，涎沫。古传夏代神龙留下涎沫，后来化为鼋并与褒姒的出生相涉。</p>
+      <p class="note"><span class="note-index">145　</span><span class="note-term">鼋：</span>yuán，大鳖。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：周昭王游历到南方，这趟行程有什么所得？为什么能遇见白雉？</p><p>答：周昭王在水边游赏玩乐，楚人设下陷阱杀害了他。白白地想去迎接越裳，又有谁肯献给他白雉？</p><p>问：周穆王贪求远游，为什么四处周行？走遍天下，到底在找些什么？</p><p>答：周穆王不懂《祈招》的劝戒，漫无节制地游览。他驾车走遍九野，尽在打算寻找奇异之事。怎能又用仙话欺骗人，说他和戴胜的神兽在瑶池饮酒，相答唱歌？</p><p>问：叫卖妖物的人为何被拖过街市，他们在那里呼号什么？周幽王杀了谁，又从哪里得到褒姒？</p><p>答：童谣说道，山桑弓会带来祸根。幽王自己却因夸侈招来祸害，一味沉迷于褒姒，又鱼肉百姓。他被嗜欲驱使，轻率杀戮，进谏的暴尸，指出过失的被杀。哪里有谁因为龙涎的征验而亡国？怎么反倒把罪推给涎沫化成大鳖的传说？</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">齐桓与商纣怎样用人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天命反侧，何罚何佑？</p><p>天邈以蒙，人么以离。胡克合厥道，而洁彼允违。</p><p>齐桓九会，卒然身杀？</p><p>桓号其大，任属以傲。幸良以九合，逮孽而坏。</p><p>彼王纣之躬，孰使乱惑？何恶辅弼，谗谄是服？比干何逆，而抑沈之？雷开何顺，而赐封之？何圣人之一德，卒其异方？梅伯受醢，箕子佯狂？</p><p>纣无谁使惑，惟志为首。逆图倒视，辅谗以僇宠。干异召死，雷济克后。文德迈以被，芮鞫顺道。醢梅奴箕，忠咸丧以丑厚。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">146　</span><span class="note-term">反侧：</span>反复不定。</p>
+      <p class="note"><span class="note-index">147　</span><span class="note-term">任属：</span>交付职责而任用他人。</p>
+      <p class="note"><span class="note-index">148　</span><span class="note-term">九合：</span>齐桓公多次会合诸侯。柳宗元以先任贤臣、后近弊幸说明其盛衰。</p>
+      <p class="note"><span class="note-index">149　</span><span class="note-term">比干：</span>殷宗室，因谏纣而被杀。</p>
+      <p class="note"><span class="note-index">150　</span><span class="note-term">雷开：</span>商纣的佞臣。</p>
+      <p class="note"><span class="note-index">151　</span><span class="note-term">醢：</span>hǎi，肉酱。此处用作动词，指施极刑。</p>
+      <p class="note"><span class="note-index">152　</span><span class="note-term">芮鞫：</span>传本此处字形不一。杨万里联系周文王以德平息虞、芮争讼的史事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：天命反复不定，它为什么惩罚，又为了什么保佑？</p><p>答：天广大遥远而幽昧，人渺小而分散。怎么能把两者的道理强合在一起，再责问天为什么有时保佑、有时违逆人的期待？</p><p>问：齐桓公九次会合诸侯，何以骤然连身命也不保？</p><p>答：齐桓公仗着国势发号施令，托任人才时却粗疏自满。幸而有贤臣，才有九合诸侯之功，后来亲近奸邪的人，便败坏了。</p><p>问：谁使商纣王昏乱迷惑？他为何厌恶贤臣辅佐，却任用进谗与谄媚的人？比干有什么违逆竟被杀害，雷开又因如何顺从竟得到封赏？受持一类德行的贤人，为何结果彼此悬殊，梅伯被剁成肉酱，箕子只得佯狂？</p><p>答：没有谁使纣王被迷惑，他自己的心志是首要缘由。主意颠倒，眼见也反了，拿侮辱和宠爱分别对待忠辅与奸谗。比干与他持不同意见便召来杀身之祸，雷开帮助他作恶却做了诸侯。周文王的德政广被，连争讼者也归向公道。纣王残杀梅伯，把箕子变成奴隶，忠良都被排除，恶行从而益重。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">后稷、周文王与周武王</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>稷惟元子，帝何笃之？投之于冰上，鸟何燠之？何冯弓挟矢，殊能将之？既惊帝切激，何逢长之？</p><p>弃灵而功，笃胡爽焉。翼冰以炎，盍崇长焉。既歧既嶷，宜庸将焉。纣凶以启，武绍尚焉。</p><p>伯昌号衰，秉鞭作牧。何令彻彼歧社，命有殷之国？</p><p>伯鞭于西，化江汉浒。易岐社以太，国之命以祚武。</p><p>迁藏就岐，何能依？</p><p>逾梁橐囊，膻仁蚁萃。</p><p>妲有惑妇，何所讥？</p><p>妲灭淫商，痡民以亟去。</p><p>受赐兹醢，西伯上告。何亲就上帝，罚殷之命以不救？</p><p>肉梅以颁，乌不台诉！孰盈癸恶，兵躬殄祀！</p><p>师望在肆，昌何志？鼓刀扬声，后何喜？</p><p>牙伏牛渔，积内以外萌。歧目厥心，了氐显光。奋力屠国，以髀髋厥商。</p><p>武发杀殷，何所悒？载尸集战，何所急？</p><p>发杀曷逞，寒民于烹。惟栗厥文考，而虔予以徂征。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">153　</span><span class="note-term">稷：</span>后稷，名弃，周人始祖，传说曾遭弃置而获鸟护暖。</p>
+      <p class="note"><span class="note-index">154　</span><span class="note-term">燠：</span>yù，温暖。</p>
+      <p class="note"><span class="note-index">155　</span><span class="note-term">伯昌：</span>西伯姬昌，即周文王。</p>
+      <p class="note"><span class="note-index">156　</span><span class="note-term">彻彼歧社：</span>更换岐地一国的社坛。杨万里从周兴后成为天下大社解释。</p>
+      <p class="note"><span class="note-index">157　</span><span class="note-term">膻仁蚁萃：</span>比喻众人归向仁政，如蚂蚁聚向膻味。</p>
+      <p class="note"><span class="note-index">158　</span><span class="note-term">妲：</span>妲己，商纣王妃。</p>
+      <p class="note"><span class="note-index">159　</span><span class="note-term">痡：</span>pū，使劳苦。</p>
+      <p class="note"><span class="note-index">160　</span><span class="note-term">肉梅：</span>将梅伯剁成肉酱而分赐，作为暴君残虐的证据。</p>
+      <p class="note"><span class="note-index">161　</span><span class="note-term">台：</span>在这里读 yí，第一人称，由代天作答的作者说出。</p>
+      <p class="note"><span class="note-index">162　</span><span class="note-term">师望：</span>吕望、姜太公，名尚，字子牙。</p>
+      <p class="note"><span class="note-index">163　</span><span class="note-term">髀髋：</span>bì kuān，腿与胯部。以分解肢节比喻灭殷。</p>
+      <p class="note"><span class="note-index">164　</span><span class="note-term">载尸：</span>载文王的神主，尸是在祭礼中代表死者的存在。</p>
+      <p class="note"><span class="note-index">165　</span><span class="note-term">文考：</span>美称已故的父亲，此处指周文王。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：后稷是长子，天帝怎么厚待了他？把他弃在冰上，鸟为什么来温暖他？为何他能张弓持箭，具备不同寻常的才具？既使君王惊惧震怒，为何还能得到长久的延续？</p><p>答：名叫弃的后稷聪灵而有功，天对他的厚待哪里落空了？鸟张翼为冰上的他保暖，怎会不让他长大？他长得强健而聪颖，便适合承担大任。纣的凶暴使他的后裔兴起，武王继承这份功业，使它显扬。</p><p>问：西伯姬昌在殷商号令衰微时，手执治民之鞭做州牧。为何能除去原先岐地的社，奉命拥有殷国？</p><p>答：西伯在西方执政，政教传到江汉水边。周以天下的大社代替旧有的岐地之社，得国之命遂赐给武王。</p><p>问：迁移储物到岐地，怎么就得到人们依附？</p><p>答：百姓带着大小口袋过桥跟去，向仁之心好比群蚁聚向膻香。</p><p>问：有迷惑纣王的妲己，其可讥之处在哪里？</p><p>答：妲己使淫乱的商室走向覆亡，百姓被残害得劳苦不堪，急着离开。</p><p>问：西伯接到纣赐的肉酱，便向上天申告。他怎么会亲自向天帝请求惩罚殷，使殷的命运无法挽救？</p><p>答：把梅伯做成肉酱分给众人，谁会不向我苍天申诉？纣的恶行已经超过夏桀，故终至用兵讨他、终结他的宗祀。</p><p>问：吕望原先在店里做事，姬昌从中见到他什么志向？他挥刀扬声，君王为什么高兴？</p><p>答：姜子牙隐于屠牛捕鱼之间，才德积在内里，渐显于外。岐地的文王把他的心思辨得很清楚，才智便彰明出来。姜子牙奋力如屠解一国，从腿胯这样的关节处瓦解了殷商。</p><p>问：姬发灭殷，有什么郁结在心？载着文王神主会战，又为什么那样急迫？</p><p>答：姬发用兵哪里是泄恨？他是把百姓从汤火中救出来，使他们得清凉。他敬畏父亲文王，又对我上天怀有敬意，因而去征伐。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">申生、天命与君臣相得</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>伯林雉经，维其何故？何感天抑坠，夫谁畏惧？</p><p>中谮不列，恭君以雉。胡螾讼蛲贼，而以变天地。</p><p>皇天集命，惟何戒之？受礼天下，又使至代之？</p><p>天集厥命，惟德受之。允怠以弃，天又祐之。</p><p>初汤臣挚，后兹承辅。何卒官汤，尊食宗绪？</p><p>汤挚之合，祚以久食。昧始以昭末，克庸成绩。</p><p>勋阖梦生，少离散亡。何壮武厉，能流厥严？</p><p>光征梦祖，憾离以厉。仿惶激覆，而勇益德迈。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">166　</span><span class="note-term">伯林：</span>杨万里释为晋太子申生。下文「恭君」亦指申生。</p>
+      <p class="note"><span class="note-index">167　</span><span class="note-term">雉经：</span>上吊、自缢。</p>
+      <p class="note"><span class="note-index">168　</span><span class="note-term">中谮不列：</span>在宫中遭到谗毁，无法当面陈说。</p>
+      <p class="note"><span class="note-index">169　</span><span class="note-term">螾讼蛲贼：</span>螾通「蚓」，蛲读 náo。将人的争讼和伤害比作小虫间的事。</p>
+      <p class="note"><span class="note-index">170　</span><span class="note-term">挚：</span>伊尹。</p>
+      <p class="note"><span class="note-index">171　</span><span class="note-term">阖：</span>吴王阖庐，名光，寿梦之孙。</p>
+      <p class="note"><span class="note-index">172　</span><span class="note-term">离：</span>通「罹」，遭遇。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：晋太子申生为什么自缢？怎么就能感动苍天使它坠落，又是谁在畏惧呢？</p><p>答：宫中有人进谗，申生不得陈辩，这位恭太子就自缢了。类似蚯蚓与蛲虫间的争讼相害，怎么能使天地发生变化？</p><p>问：天命降下以后，应当戒惧什么？先使一个王朝按礼拥有天下，怎么又让别的王朝来替代它？</p><p>答：上天所归的命，惟有有德之人能受。承受天命后如果怠惰而丢掉德行，上天又怎么会继续护佑他呢？</p><p>问：商汤起初以伊挚为臣，后来听从其辅佐，何以终于能君临天下，使宗族长久享有祭祀？</p><p>答：商汤和伊挚相互契合，所得福运因而长久。开始未能完全识得贤者，后来才明白如何用他，终于成就了功业。</p><p>问：有功的阖庐是寿梦的后代，年少时遭远离流散。何以壮年能以武力振奋，向四方施展威严？</p><p>答：阖庐继承了祖父寿梦的事业，把离散的遗憾化为自励。本虽彷徨动荡，反以此激发志气，勇武以及功业日益彰明。</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">彭祖、蜂蚁、祥鹿与秦鍼</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>彭铿斟雉，帝何飨？受寿永多，夫何久长？</p><p>铿羹于帝，圣孰嗜味！夫死自暮，而谁飨以俾寿！</p><p>中央共牧，后何怒？蜂蚁微命，力何固？</p><p>螝啮已毒，不以外肆。细腰群螫，夫何足病！</p><p>惊女采薇，鹿何祐？比至回水，萃何喜？</p><p>萃回偶昌，鹿曷祐以女！</p><p>兄有噬犬，弟何欲？易之以百两，卒无禄？</p><p>鍼欲兄爱，以快侈富。愈多厥车，卒逐以旅。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">173　</span><span class="note-term">彭铿：</span>彭祖，古代传说中长寿的人物。</p>
+      <p class="note"><span class="note-index">174　</span><span class="note-term">斟雉：</span>烹制雉羹。</p>
+      <p class="note"><span class="note-index">175　</span><span class="note-term">共牧：</span>杨万里旧注以「牧」为草名，依据两首之蛇争相啮咬的传说解释。</p>
+      <p class="note"><span class="note-index">176　</span><span class="note-term">细腰：</span>常用来指蜂一类昆虫，古书称细腰之虫。</p>
+      <p class="note"><span class="note-index">177　</span><span class="note-term">回水：</span>传说地名，此处涉及女子采薇遇鹿之说。</p>
+      <p class="note"><span class="note-index">178　</span><span class="note-term">百两：</span>一百辆车。两，车辆的古量词。</p>
+      <p class="note"><span class="note-index">179　</span><span class="note-term">鍼：</span>zhēn，秦公子。底本问中说「弟」，旧注以秦伯之弟秦鍼解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：彭铿烹了野鸡汤，天帝为什么享用？他得了很长的寿命，为什么能够活那么久？</p><p>答：彭铿献羹给天帝，圣者有谁爱贪这种味道？他只是自己晚死而已，难道天帝享了汤，就让他延寿吗？</p><p>问：传说中央争食牧草，君主为什么发怒？蜂蚁是微小的生命，力量何以坚定？</p><p>答：小虫彼此咬噬，自有其毒，不必把它扩大到外面。蜂群一起蜇，又哪里值得真正忧虑？</p><p>问：采薇的女子受惊，鹿给她什么福佑？来到回水聚居，为什么有喜事？</p><p>答：到回水那里而家室偶然兴盛，鹿难道能把福佑赐给女子吗？</p><p>问：兄长有擅咬的狗，弟弟想要它做什么？要用百辆车换取，为什么终于丢了禄位？</p><p>答：公子鍼要哥哥宠爱他，想快意富贵奢侈。他把车积蓄得更多，却终于被逐出国，成了外乡人。</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">楚国的败政与屈原的忠直</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>薄暮雷电，归何忧？厥严不奉，帝何求？伏匿穴处，爰何云？荆勋作师，夫何长先？悟过改更，我又何言？</p><p>咨吟于野，胡若之很！严坠谊殄丁厥任，合行违匿固若所。咿嗄忿毒意谁与？丑齐徂秦啖厥诈，谗登狡庸咈以施。甘恬祸凶亟锄夷。愎不可化徒若罢。</p><p>吴光争国，久予是胜？何环穿自闾社丘陵，爰出子文？吾告堵敖以不长，何试上自予，忠名弥彰？</p><p>阖绰厥武，滋以侈颓。於菟不可以作，怠焉庸归？款吾敖之阏以旅尸，诚若名不尚，曷极而辞？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">180　</span><span class="note-term">荆：</span>即楚国。</p>
+      <p class="note"><span class="note-index">181　</span><span class="note-term">咨吟：</span>叹息吟咏。</p>
+      <p class="note"><span class="note-index">182　</span><span class="note-term">丁厥任：</span>正当其任，在其位者须负责任。</p>
+      <p class="note"><span class="note-index">183　</span><span class="note-term">丑齐徂秦：</span>楚与齐交恶、转往秦国。徂读 cú，往。</p>
+      <p class="note"><span class="note-index">184　</span><span class="note-term">吴光：</span>吴王阖庐，名光。</p>
+      <p class="note"><span class="note-index">185　</span><span class="note-term">子文：</span>楚令尹斗穀於菟，古传曾由虎哺乳。</p>
+      <p class="note"><span class="note-index">186　</span><span class="note-term">堵敖：</span>传为楚文王的儿子，楚成王之兄；王逸在此将「堵敖」联系屈原对怀王的告诫。</p>
+      <p class="note"><span class="note-index">187　</span><span class="note-term">於菟：</span>古楚语称虎，也用在子文之名中，此处指子文，读 wū tú。</p>
+      <p class="note"><span class="note-index">188　</span><span class="note-term">旅尸：</span>在外客死。杨万里联系楚怀王客死于秦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：临近黄昏，响雷闪电，归去又有什么忧愁？楚王的威势不能再奉持，还向上天求些什么？若躲伏到山穴里，又能说什么？楚国曾有功勋，兴建军队，何以不能长久保存先业？君王若醒悟而改正，我又还有什么可说？</p><p>答：你在野外叹息吟咏，何以执著不肯放下？威严将坠，道义将灭，自有处在那个职位的人负起责任。合于自己的道就出而行之，不合便隐退，这本合乎你的处境。怀着愤懑不住吟叹，你想和谁一起行道？楚与齐交恶却前往秦国，吃了秦人欺诈的亏。把说谗话的人提拔起来，让狡猾的人任事，于是悖逆众意而施政。祸患临头还甘心安处，灭亡不远还安然玩乐。这样顽固的人难以感化，你只会白白劳苦。</p><p>问：吴王光争夺国势，曾长久胜过我们。怎样才可遍过乡里、穿越丘陵，找到像子文那样的贤臣？我曾告诫堵敖祚位不能长久，难道是试探君王，好让自己的忠名越发显明吗？</p><p>答：阖庐凭武力强盛，却因日益骄奢走向衰颓。子文已经不能复生起来，你这般徒劳，又能归附谁呢？你告诫君王国祚要遇阻，最后他竟客死异乡。你的忠名果真没有可敬的地方吗？那又为什么把话说得这样尽呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《天对》所录《全唐文》卷五八五，参校《增广注释音辩唐柳先生集》卷十四和杨万里《天问天对解》。《全唐文》网页两处私用区字形据杨氏录文补为「蠥」「货」，「騃」采用繁写字形，便于 PDF 显示和复制。其余从底本。问答译读多参杨氏解，古代神话的答辞随原文保留，疑难处按旧注与上下文译，非据现代科学补写。各节标题由本版增设。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/天對">《天对》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://www.shidianguji.com/book/SBCK148/chapter/SBCK148_155">《增广注释音辩唐柳先生集》卷十四所收《天对》</a>：核对全篇问答起讫与次序。其「诞者」「沓阳」「无青无黄」等字句可参看，与《全唐文》有异处保留底本。</li><li><a href="https://www.shidianguji.com/book/SK2560/chapter/1kf2nv80n7fae">杨万里《天问天对解》</a>：宋代问答合注，参校字词、所涉典故以及「蠥」「货」两字。</li><li><a href="https://zh.wikisource.org/zh-hans/楚辭/天問">《楚辞·天问》</a>：屈原问辞，原篇与柳集引文有异。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

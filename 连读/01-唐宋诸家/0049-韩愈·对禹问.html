@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>对禹问 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">对禹问</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">韩愈设问，若禅让与传子都是为了避免天下失序，它们各在什么条件下可行？读末段时，可和孟子判定「天与」的说法对照。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>尧舜传贤，禹为何传子</span></a></li><li><a href="#section-002"><span>因继承人和时势选择</span></a></li><li><a href="#section-003"><span>预定继承能否避免争乱</span></a></li><li><a href="#section-004"><span>韩愈怎样回答孟子</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">尧舜传贤，禹为何传子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或问曰：“尧舜传诸贤，禹传诸子，信乎？”曰：“然。”“然则禹之贤，不及于尧与舜也欤？”曰：“不然。尧舜之传贤也，欲天下之得其所也；禹之传子也，忧后世争之之乱也。尧舜之利民也大，禹之虑民也深。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">诸：</span>相当于「之于」。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">得其所：</span>天下获得合宜的归属与安顿。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">大、深：</span>「大」说使人受益广大，「深」说考虑深远。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，尧和舜把天下传给贤人，禹把天下传给自己的儿子，这话可信吗？回答说，是的。又问，这样说来，禹的贤德比不上尧和舜吗？回答说，不是。尧和舜传位给贤人，是想让天下得到妥善安顿。禹传位给儿子，是担心后世争夺皇位而引起动乱。尧、舜使百姓得到的利益广大，禹为百姓考虑得深远。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">因继承人和时势选择</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：“然则尧舜何以不忧后世？”曰：“舜如尧，尧传之；禹如舜，舜传之。得其人而传之，尧舜也；无其人，虑其患而不传者，禹也。舜不能以传禹，尧为不知人；禹不能以传子，舜为不知人。尧以传舜为忧后世，禹以传子为虑后世。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">如：</span>比得上。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">无其人：</span>没有同等可托付天下的人。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">不传：</span>在这一句中指不传给外姓贤者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，那么尧、舜为什么不为后世担忧呢？回答说，舜能比得上尧，尧把天下传给他。禹能比得上舜，舜把天下传给他。找到适当的人便传给他，这是尧、舜的做法。没有这样的人，考虑到传位的隐患而不传给外人，这是禹的做法。如果舜不懂得把天下传给禹，尧便不能算识人。如果禹不懂得把天下传给儿子，舜也不能算识人。尧以传舜为后世担忧，禹以传子为后世考虑。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">预定继承能否避免争乱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：“禹之虑也则深矣，传之子而当不淑，则奈何？”曰：“时益以难理，传之人则争，未前定也；传之子则不争，前定也。前定虽不当贤，犹可以守法，不前定而不遇贤，则争且乱。天之生大圣也不数，其生大恶也亦不数。传诸人，得大圣，然后人莫敢争；传诸子，得大恶，然后人受其乱。禹之后四百年，然后得桀；亦四百年，然后得汤与伊尹。汤与伊尹不可待而传也。与其传不得圣人而争且乱，孰若传诸子，虽不得贤，犹可守法。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">不淑：</span>不贤、不好。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">前定：</span>在继位之前预先确定承继规则。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">数：</span>音 shuò，频繁。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">桀：</span>夏末君主，与商汤、伊尹对举。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，禹的考虑确实深远了，但传给儿子，如果碰上不贤的，又怎么办？回答说，时势越发难以治理。传给外人便会争夺，因为承继者没有预先确定。传给儿子就不会争夺，因为承继者预先确定了。预先定下，即使未遇贤君，也还可以守住成法。未预先定下，又遇不到贤人，就会争夺并且陷入动乱。上天生出大圣人并不频繁，生出大恶人也不频繁。传给外人，要遇到大圣人，别人方才不敢争。传给儿子，要遇到大恶人，百姓才受其乱。禹之后过了四百年才有桀，也过了四百年才有商汤和伊尹。商汤、伊尹这样的人，不能指望等到他们再传位。与其传给外人，得不到圣人而引发争乱，怎么比得上传给儿子，即使没有贤人，还能守住成法？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">韩愈怎样回答孟子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：“孟子之所谓‘天与贤，则与贤；天与子，则与子’者，何也？”曰： “孟子之心，以为圣人不苟私于其子以害天下。求其说而不得，从而为之辞。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">天与贤：</span>见《孟子·万章上》，此处是韩愈转引。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">苟私：</span>徇私而没有正当理由。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">为之辞：</span>为这个说法拟出一种解释。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，孟子说的「上天把天下给予贤人，就传给贤人。上天把天下给予君主之子，就传给君主之子」，是什么意思？回答说，按孟子的心意，圣人不会无缘无故偏袒儿子，以至危害天下。他要寻求一种说法却没有找到，因而作出这样的解释。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷559所收独立篇页，参校朱熹校《昌黎先生集》卷十一。底本和朱校本比对，正文字序无实质差别，重整篇首引号。「禹传诸子」中的「诸」与「传诸贤」的「诸」相同，按「之于」处理。夏代年数和禅让叙事从韩文照译。孟子以天意与民心解释承继，韩愈这里强调现实的继承风险。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%B0%8D%E7%A6%B9%E5%95%8F">《全唐文》卷559《对禹问》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/SBCK147/chapter/SBCK147_334">朱熹校《昌黎先生集》卷十一</a>：识典古籍四部丛刊本录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%AD%9F%E5%AD%90/%E8%90%AC%E7%AB%A0%E4%B8%8A">《孟子·万章上》</a>：「天与贤则与贤，天与子则与子」的论述</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

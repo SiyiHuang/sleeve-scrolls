@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="董仲舒"/>
+<title>春秋繁露·基义 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">春秋繁露·基义</h1>
+  <p class="book-meta">西汉　董仲舒</p>
+  <p class="book-intro">《基义》把上下、昼夜、寒暑等成对现象，逐步引向君臣、父子、夫妇的等级关系。后半又以阳暖和阴寒的时序论证德教与刑罚的不同分量。读时可留意从自然现象推到政治准则的每一步。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>成对而又相兼</span></a></li><li><a href="#section-002"><span>定人伦的上下与增减</span></a></li><li><a href="#section-003"><span>以阳阴说明德刑多寡</span></a></li><li><a href="#section-004"><span>气候渐变与教化渐进</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">成对而又相兼</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡物必有合；合必有上，必有下，必有左，必有右，必有前，必有后，必有表，必有里，有美必有恶，有顺必有逆，有喜必有怒，有寒必有暑，有昼必有夜，此皆其合也。阴者，阳之合，妻者，夫之合，子者，父之合，臣者，君之合，物莫无合，而合各相阴阳。阳兼于阴，阴兼于阳，夫兼于妻，妻兼于夫，父兼于子，子兼于父，君兼于臣，臣兼于君，</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">合：</span>在此指成对相应的一方。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">相阴阳：</span>彼此形成阴阳关系。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">兼：</span>相互兼有、配合。此处不能直接等同为地位均等。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>事物必有与它相配合的一方。配合必有上与下、左与右、前与后、表与里。美与丑相对，顺与逆相对，喜与怒相对，寒与暑相对，白天与黑夜相对。这些都是相应成对的事物。阴与阳相合，妻与夫相合，子与父相合，臣与君相合。事物没有不成对的，成对的双方又彼此分作阴与阳。阳有阴相配，阴有阳相配，夫有妻相配，妻有夫相配，父有子相配，子有父相配，君有臣相配，臣有君相配。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">定人伦的上下与增减</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君臣、父子、夫妇之义，皆取诸阴阳之道。君为阳，臣为阴，父为阳，子为阴，夫为阳，妻为阴，阴阳无所独行，其始也不得专起，其终也不得分功，有所兼之义。是故臣兼功于君，子兼功于父，妻兼功于夫，阴兼功于阳，地兼功于天。举而上者，抑而下也，有屏而左也，有引而右也，有亲而任也，有疏而远也，有欲日益也，有欲日损也，益其用而损其妨，有时损少而益多，有时损多而益少，少而不至绝，多而不至溢。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">取诸：</span>取之于。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">阴阳无所独行：</span>按底本读是阴、阳须相兼。对校本作「阴道无所独行」，更直接指阴从属于阳。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">兼功：</span>功业合在另一方名下。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">屏：</span>排开，向外推。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">损其妨：</span>削弱有妨碍的部分。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君臣、父子、夫妇的义理，都取法阴阳。君为阳，臣为阴，父为阳，子为阴，夫为阳，妻为阴。阴阳不能各自独行。居于阴的一方，开始不能自行起事，完成时不能独分功劳，这是归并功业的义理。因此臣的功归在君名下，子的功归在父名下，妻的功归在夫名下，阴的功归在阳名下，地的功归在天名下。有举到上方的，也有抑到下方的，有排向左边的，也有引向右边的，有亲近而任用的，也有疏远而遣开的，有希望日日增益的，也有希望日日减损的。增益有用的部分，减损有所妨害的部分。有时减得少而增得多，有时减得多而增得少，少也不至断绝，多也不至过量。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">以阳阴说明德刑多寡</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>阴阳二物，终岁各壹出，壹其出，远近同度而不同意，阳之出也，常县于前而任事，阴之出也，常县于后而守空处，此见天之亲阳而疏阴，任德而不任刑也。是故仁义制度之数，尽取之天，天为君而覆露之，地为臣而持载之，阳为夫而生之，阴为妇而助之，春为父而生之，夏为子而养之，秋为死而棺之，冬为痛而丧之，王道之三纲，可求于天。天出阳为暖以生之，地出阴为清以成之，不暖不生，不清不成，然而计其多少之分，则暖暑居百而清寒居一，德教之与刑罚犹此也。故圣人多其爱而少其严，厚其德而简其刑，以此配天。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">各壹出：</span>在一年更迭中各有一次出行主事的时段。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">县：</span>通「悬」。此处指运行次序排在前面或后面。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">覆露：</span>覆育，使万物在其覆盖下生长。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">三纲：</span>本文在上文所述君臣、父子、夫妇三种关系。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">暖暑居百而清寒居一：</span>用悬殊比例表明阳暖居多、阴寒很少，可结合前章比较。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>阴阳这两类，在一年中各出来一次，运行远近的度数相等，作用却不相同。阳出来，总是置于前面处理事务。阴出来，总是置于后面守着空处。由此可见，天亲近阳而疏远阴，重用德行而不倚赖刑罚。因此仁义、制度的法则，都从天道取来。天如君，覆盖万物。地如臣，承载万物。阳如夫，产生万物。阴如妻，辅助其成长。春像父亲，使万物萌生。夏像子女，用自己的长养延续这一生机。秋令万物死去，将它们收入棺柩般封藏。冬像哀痛之人，为万物服丧。王道的三纲可以从天道寻求。天发出阳气使其温暖，从而生长，地发出阴气使其清凉，从而成熟。没有温暖就不生长，没有清凉就不成熟。但是计算二者所占分量，温暖暑热占到百份，清凉寒冷只占一份。德教与刑罚的分量就仿佛如此。所以圣人施爱多、用严少，德泽厚、刑罚简，以此与天道相合。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">气候渐变与教化渐进</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天之大数，必有十旬，旬天地之数，十而毕反，旬生长之功，十而毕成。天之气徐，占寒占暑，故寒不冻，暑不暍，以其有馀徐来，不暴卒也。易曰：“履霜坚冰。”盖言逊也。然则上坚不逾等，果是天之所为弗作而成也，人之所为亦当弗作而极也，凡有兴者，稍稍上之，以逊顺往，使人心说而安之，无使人心恐，故曰：君子以人治人，慬能愿。此之谓也。圣人之道，同诸天地，荡诸四海，变易习俗。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">旬：</span>这里依十为周遍、完备之数。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">占：</span>这里指趋近、达到某种状态，句意重在冷热缓来。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">暍：</span>读 yē，中暑。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">履霜坚冰：</span>《周易·坤》初六爻辞，踩到霜，预示坚冰将至。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">逊：</span>渐次顺行。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">作：</span>骤然兴作、强为。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">慬能愿：</span>「慬」可读如「仅」。此句有异文，结合「使人心说而安之」理解为施行渐进，使人能愿意接受。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">荡：</span>遍及。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天运行的大数必以十为一个周期。遍历天地之数，到十就完成而返回开端，遍及万物生长的过程，也到十而完成。天的气候缓慢地走向寒冷或暑热，因此寒冷不立刻冻伤人，暑热也不立刻使人中暑，因为变化有余地，渐渐来到，并不急骤。《周易》说：「脚踩到霜，坚冰将要到来。」讲的大概就是逐步顺行。这样一步步从霜到坚冰，没有跳过层次，正是天不突然动作而能成事。人做事也该不突兀强求，而能达到目标。凡要兴办事情，就逐渐推进，依次顺行，使人心里喜悦而安定，不要让人感到恐惧。所以说，君子以合乎人情的方式治理人，使人能够愿意接受，讲的就是这个。圣人的治道与天地相同，遍及四海，改变旧的习惯风俗。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《春秋繁露》卷十二《基义第五十三》录文为工作底本。对校识典古籍《四部丛刊》本以及《四库全书》本。工作底本「阴阳无所独行」在两种对校录文均作「阴道无所独行」，但本册沿用底本，以下文归功关系释阴方地位。底本「履霜坚在」据对校《四库全书》录文及《周易·坤》改「履霜坚冰」，并把「盖言逊也」断作董氏的解释。《四库全书》录文「谨能愿」与底本「慬能愿」有别，保留底本文字并按文意译。</p><p>本篇将传统身份秩序附会于阴阳时序。《春秋繁露》传本篇次和作者归属存在文本史问题，本册沿用该书传统题署。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B9%81%E9%9C%B2/%E5%8D%B712#基義第五十三">《春秋繁露》卷十二</a>：工作底本</li><li><a href="https://www.shidianguji.com/book/SK0486/chapter/1jurs8g5da04b">《春秋繁露》基义第五十三，《四库全书》本</a>：参校「履霜坚冰」等</li><li><a href="https://www.shidianguji.com/book/SBCK018/chapter/SBCK018_67">《春秋繁露》（董子）基义第五十三，《四部丛刊》本</a>：参校「阴道无所独行」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

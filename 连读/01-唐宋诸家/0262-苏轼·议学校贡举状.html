@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>议学校贡举状 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">议学校贡举状</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">熙宁四年，朝廷命官员陈述学校和贡举制度的利弊。苏轼把问题立在“知人、责实”上，然后分别回应以德行取士、以策论代诗赋、凭声誉解封卷、用经义代帖墨等提议。末尾回到朝廷奖掖的学风，说明他所担心的浮饰怎样进了读书与选士。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>奉诏陈说学校贡举</span></a></li><li><a href="#section-002"><span>能否得人，在知人与责实</span></a></li><li><a href="#section-003"><span>改制度要顺着已经变化的风俗</span></a></li><li><a href="#section-004"><span>庆历兴学留下的教训</span></a></li><li><a href="#section-005"><span>四种贡举改革意见</span></a></li><li><a href="#section-006"><span>奖励某个名声会诱发作伪</span></a></li><li><a href="#section-007"><span>用文章选人之后还须用政事检验</span></a></li><li><a href="#section-008"><span>策论也能背成套话</span></a></li><li><a href="#section-009"><span>凭声望和请托取人的利害</span></a></li><li><a href="#section-010"><span>把诸科改考经义未必多得人才</span></a></li><li><a href="#section-011"><span>得人要靠层层会用人的官员</span></a></li><li><a href="#section-012"><span>君主奖励怎样的学风</span></a></li><li><a href="#section-013"><span>逐风尚与实有操守的差别</span></a></li><li><a href="#section-014"><span>考合乎规范的语言，取扎实的学问</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">奉诏陈说学校贡举</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>熙宁四年正月日，殿中丞直史馆判官告院苏轼状奏：准敕讲求学校贡举利害，令臣等各具议状闻奏者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">熙宁四年：</span>1071年，宋神宗年号。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">殿中丞直史馆判官告院：</span>文中列苏轼的本阶、馆职与差遣。告院掌官员告身，直史馆为馆职。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">贡举：</span>地方荐送，中央考试并选取士人等制度。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>熙宁四年正月，殿中丞、直史馆、判官告院的苏轼上奏：接到敕令，要详细研议学校和贡举的利弊，命臣等各自写成奏状上报。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">能否得人，在知人与责实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>右臣伏以得人之道，在于知人，知人之法，在于责实。使君相有知人之才，朝廷有责实之政，则胥史皂隶，未尝无人，而况于学校贡举乎？虽因今之法，臣以为有余。使君相无知人之才，朝廷无责实之政，则公卿侍从，常患无人，况学校贡举乎？虽复古之制，臣以为不足矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">责实：</span>按实际表现和所办成的事考核。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">胥史皂隶：</span>办理案牍、承担役使的低层吏役。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">公卿侍从：</span>高官及在朝中亲近君主的官员。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣以为，得到人才要靠识别人；识别人要靠按实绩考核。如果君主和宰相有识人的能力，朝廷也有考核实际表现的制度，连低级吏役中都会有人才，更何况学校和贡举里的人？沿用现在的办法，臣认为已有余地。如果君相没有识人的能力，朝廷没有考实绩的制度，公卿侍从中还常怕没有人可用，何况学校和贡举？即便恢复古代制度，臣也认为不够。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">改制度要顺着已经变化的风俗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫时有可否，物有废兴。方其所安，虽暴君不能废。及其既厌，虽圣人不能复。故风俗之变，法制随之。譬如江河之徙移，顺其所欲行而治之，则易为功；强其所不欲行而复之，则难为力。使三代圣人复生于今，其选举养才，亦必有道矣，何必由学？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">废兴：</span>哪些制度到什么时代还行得通，哪些已应放弃。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">三代：</span>夏、商、周。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>时势有些允许、有些不允许；制度有的会废掉，有的会兴起来。在人们安于某事时，即使暴君也废不了；大家已经厌它，即使圣人也恢复不了。所以风俗变化，法制随之变化。比如江河改道，顺着它愿意流的方向治理，容易收效；硬要它去不愿流的地方，回到原有河道，就很难做到。假使三代的圣人今天再生，要选拔人才、培养人才，自然也会有方法，为什么一定要经由学校？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">庆历兴学留下的教训</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且天下固尝立学矣。庆历之间，以为太平可待，至于今日，惟有空名仅存。今陛下必欲求德行道艺之士，责九年大成之业，则将变今之礼，易今之俗，又当发民力以治宫室，敛民财以食游士，百里之内，置官立师，狱讼听于是，军旅谋于是，又当以时简不率教者，屏之远方，终身不齿，则无乃徒为纷乱，以患苦天下耶？若乃无大变改，而望有益于时，则与庆历之际何异？故臣以谓今之学校，特可因循旧制，使先王之旧物不废于吾世，足矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">庆历：</span>宋仁宗年号，1041—1048年，其间曾推行兴学。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">九年大成：</span>《礼记·学记》论古学校分年考察，九年学业达到“大成”。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">简、屏、不齿：</span>简是检选；屏是摒逐；不齿是终身不与列于同等人群。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下原先已经开办过学校。庆历年间，人们以为可以等到太平，到了今天，只剩一个空名。如果陛下非得求有德行、懂道艺的人，要求达到九年大成的旧标准，就要改变现在的礼法和风俗；还得征发民力营建校舍，征收民财供养外来求学的人，百里之内设官置师，诉讼在这里听断，军旅在这里谋划，又得按时检察不服教化的人，把他们逐到远方，终身不录。这样恐怕只是添了纷扰，让天下受苦。如果不大加改动，却盼它对时局有益，与庆历时又有什么不同？所以臣认为，今日学校只需沿用旧制，使先王留下的制度不在我们这一代完全废掉，就够了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">四种贡举改革意见</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至于贡举之法，行之百年，治乱盛衰，初不由此。陛下视祖宗之世贡举之法，与今为孰精？言语文章，与今为孰优？所得文武长才，与今为孰多？天下之事，与今为孰办？较比四者，而长短之议决矣。今议者所欲变改，不过数端。或曰乡举德行而略文章；或曰专取策论而罢诗赋；或欲举唐室故事，兼采誉望，而罢封弥；或欲罢经生朴学，不用帖、墨，而考大义。此数者皆知其一，不知其二者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">封弥：</span>将卷面姓名糊封，避免考官认出考生。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">帖、墨：</span>帖经考原文记忆，墨义考章句记诵或简短书面答案。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">大义：</span>经文的大旨，与机械记诵相别。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贡举办法已经施行百年，国家治乱盛衰，起初就不由它而定。陛下看看祖宗时的考试办法和现在的哪个更精密？言语文章和现在的哪个更好？选得的文武杰出人才和现在比谁更多？天下事务和现在比谁办得好？对比这四项，长短便可分明。现在议者希望改变的，不过几项：或主张让乡里推举有德行者，放轻文章；或主张只用策论，废诗赋；或想仿唐朝故事，另听平日声誉，取消糊名；或想改变经生偏重记诵的考试，取消帖经、墨义，改考经书大义。这几条都是只知一面，不知另一面。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">奖励某个名声会诱发作伪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣请历言之。夫欲兴德行，在于君人者修身以格物，审好恶以表俗，孟子所谓“君仁莫不仁，君义莫不义”。君之所向，天下趋焉。若欲设科立名以取之，则是教天下相率而为伪也。上以孝取人，则勇者割股，怯者庐墓。上以廉取人，则弊车羸马，恶衣菲食。凡可以中上意，无所不至矣。德行之弊，一至于此乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">格物、表俗：</span>通过修身使人的行为受到感通，明确爱恶以为风俗表率。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">割股、庐墓：</span>割大腿上的肉为父母疗疾；在墓旁搭庐守孝。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">羸：</span>瘦弱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>请让臣逐一说明。要提倡德行，在于君主修养自身，以感化万物；明辨该爱什么、厌什么，以示范风俗。孟子说：“君主仁，没有人不仁；君主义，没有人不义。”君主所向，天下追随。如果设科立名，按名目选人，等于教天下争相造假。上面按孝选人，勇的就割自己大腿的肉，胆怯的就住在亲人墓旁。上面按清廉选人，人们就用坏车、驾瘦马，穿破衣、吃粗饭。凡是能迎合上意的事，没有做不到的。推行德行怎么能让流弊到了这个地步？</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">用文章选人之后还须用政事检验</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自文章而言之，则策论为有用，诗赋为无益；自政事言之，则诗赋、策论均为无用矣。虽知其无用，然自祖宗以来莫之废者，以为设法取士，不过如此也。岂独吾祖宗，自古尧舜亦然。《书》曰：“敷奏以言，明试以功。”自古尧舜以来，进人何尝不以言，试人何尝不以功乎？议者必欲以策论定贤愚、决能否，臣请有以质之。近世士大夫文章华靡者，莫如杨亿。使杨亿尚在，则忠清鲠亮之士也，岂得以华靡少之。通经学古者，莫如孙复、石介，使孙复、石介尚在，则迂阔矫诞之士也，又可施之于政事之间乎？自唐至今，以诗赋为名臣者，不可胜数，何负于天下，而必欲废之！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">敷奏以言，明试以功：</span>《尚书》语，先以言辞陈述，再由实际功效检验。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">杨亿、孙复、石介：</span>杨亿以文采驰名，孙复、石介是北宋经学家；此处并举是苏轼对考试文体与从政能力的反证。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">鲠亮：</span>正直坦荡、敢说话。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>单说写文章，策论有用，诗赋无益；从从政来说，诗赋、策论都不能直接派上用场。虽知如此，祖宗以来却一直没有废掉它们，因为设立文试取士，办法也不过如此。岂止本朝祖宗，自古尧舜也是这样。《尚书》说：“让人用言辞充分陈述，再用实际表现明确检验。”自尧舜以来，举荐人何尝不看他说什么，考验人何尝不看他办得如何？议者一定要用策论判贤愚、定能否，臣请举例求证。近世士大夫文章华美莫如杨亿；如果杨亿还在，他是个忠诚清正、敢于直谏的人，怎么可以因为文风华美便轻视他？通经学古莫如孙复、石介；如果两人还在，依臣看，那是脱离实际、行为矫异的人，可以拿他们处理政务吗？自唐至今，通过诗赋考试而成名臣的多得不可胜数，哪里对不起天下，一定要废掉它呢？</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">策论也能背成套话</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>近世士人纂类经史，缀缉时务，谓之策括。待问条目，搜抉略尽，临时剽窃，窜易首尾，以眩有司，有司莫能辨也。且其为文也，无规矩准绳，故学之易成；无声病对偶，故考之难精。以易学之士，付难考之吏，其弊有甚于诗赋者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">策括：</span>汇集经史与时务材料，供临场套用的应试手册。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">声病、对偶：</span>诗赋须遵守的声律禁忌与句式对应规则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>近世士人分类收集经史，又编辑当时政务，称为策括。各类考题搜集得差不多，临场抄来，换一换头尾，就能迷惑主考官，主考官也没法辨别。这种文章没有固定规矩，所以容易学成；没有声病和对偶，所以难以精确考核。拿容易学成的考生交给难以考核的官吏，弊病可能比考诗赋还大。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">凭声望和请托取人的利害</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐之通榜，故是弊法。虽有以名取人，厌伏众论之美，亦有贿赂公行，权要请托之害，至使恩去王室，权归私门，降及中叶，结为朋党之论。通榜取人，又岂足尚哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">通榜：</span>唐代某些依声名、公议影响榜次的取人做法，所指与当时录取习俗有关。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">厌伏：</span>使人心悦诚服。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">恩去王室、权归私门：</span>受取士之恩者归附举荐权贵，实际权力从王室流入私人门户。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐朝的通榜本是有弊的办法。尽管有凭声名取人、让众人信服的好处，也有公开行贿、权贵请托的害处。以致录取的恩不归朝廷，权力落到私家，到了唐代中叶，引出结党议论。用通榜选人，又有什么可尊崇的？</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">把诸科改考经义未必多得人才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>诸科举取人，多出三路。能文者既已变而为进士，晓义者又皆去以为明经，其余皆朴鲁不化者也。至于人才，则有定分，施之有政，能否自彰。今进士日夜治经传，附之以子史，贯穿驰骛，可谓博矣。至于临政，曷尝用其一二？顾视旧学，已为虚器，而欲使此等分别注疏，粗识大义，而望其才能增长，亦已疏矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">诸科：</span>进士以外若干考试门类，与以经文训练为主的取士渠道相关。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">明经：</span>通晓经义者，此处亦指旧科目。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">虚器：</span>空有其形而难以用于政务的学问。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>设诸科取人，大体分出三路。有文章能力的已改考进士，懂义理的人也已去应明经，剩下的大都是质朴而不甚通达的人。至于才能，本有一定限度，放到行政职位上，自然显出他的能力。现在进士日夜研读经传，兼读诸子、史籍，贯穿各处，可以说很广博了。到了做官，何尝用得上一两分？回头看原有学问，已有些成了空器；还想让这些人区分注疏，大致懂得经义，就指望他们才能增长，也太迂疏了。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">得人要靠层层会用人的官员</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣故曰：此数者皆知其一，而不知其二也。特愿陛下留意其远者大者。必欲登俊良，黜庸回，总览众才，经略世务，则在陛下与二三大臣，下至诸路职司与良二千石耳，区区之法何预焉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">登俊良，黜庸回：</span>升用才德出众者，罢退平庸邪曲者。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">职司、二千石：</span>职司指诸路监司官，二千石借汉制称地方长官。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以臣说，这几种建议都只知一面，不知另一面。只希望陛下留意长远大事。若一定要进用贤良，斥退庸曲，总揽人才，谋划世务，全靠陛下与几位大臣，往下靠各路监司和贤良的州郡长官。这一小套考试办法能起多大作用！</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">君主奖励怎样的学风</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然臣窃有私忧过计者，敢不以告。昔王衍好老庄，天下皆师之，风俗凌夷，以至南渡。王缙好佛，舍人事而修异教，大历之政，至今为笑。故孔子罕言命，以为知者少也。子贡曰：“夫子之文章，可得而闻也。夫子之言性与天道，不可得而闻也。”夫性命之说，自子贡不得闻，而今之学者，耻不言性命，此可信也哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">王衍、南渡：</span>西晋王衍崇尚老庄清谈，南渡指西晋覆亡后晋室南迁。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">王缙、大历：</span>王缙为唐代宗朝大臣，奉佛甚笃；大历是唐代宗年号。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">文章、性与天道：</span>《论语》子贡语。此处文章包括可闻见的教言和礼文。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣私下还有忧虑过度之处，怎敢不告诉陛下？从前王衍喜欢老庄，天下都学习他，风俗衰落，直到晋室南渡。王缙爱好佛教，抛下人事而修其他教法，大历年间的政治至今让人讥笑。所以孔子很少说命，认为懂的人少。子贡说：“夫子的文章，可以听到；夫子论人性与天道，不能听到。”性与命这样的说法，连子贡都不能听到，如今学者却以不谈性命为耻，这可信吗？</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">逐风尚与实有操守的差别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今士大夫至以佛老为圣人，粥书于市者，非庄老之书不售也。读其文，浩然无当而不可穷；观其貌，超然无著而不可挹，岂此真能然哉？盖中人之性，安于放而乐于诞耳。使天下之士，能如庄周齐死生，一毁誉，轻富贵，安贫贱，则人主之名器爵禄，所以砺世摩钝者，废矣。陛下亦安用之？而况其实不能，而窃取其言以欺世者哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">粥书：</span>粥同“鬻”，卖书。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">无当、不可挹：</span>无边而难以把握，挹是舀取、取用。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">齐死生、一毁誉：</span>平看死与生，把诽谤、称誉一视同仁。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">名器爵禄、砺世摩钝：</span>官爵、名位与俸禄；比喻用以激励世人、磨砺才质迟钝者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>当今士大夫到了把佛、老说成圣人的地步，市场卖书的人不拿庄、老的书便卖不出去。读那些人的文章，浩荡无边，读不到尽头；看他们的形貌，仿佛超然物外，不能触及。难道他们真有这样的修养吗？不过是一般人喜欢放任，爱夸大罢了。假使天下士人真能像庄周那样把死生看一样、把毁誉看相同，轻富贵而安贫贱，那么君主拿来激励世人、磨砺迟钝之人的名位、爵禄，就都失效了，陛下又怎么任用他们？何况他们实际上做不到，只窃取这种话欺骗世人呢？</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">考合乎规范的语言，取扎实的学问</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣愿陛下明敕有司，试之以法言，取之以实学。博通经术者，虽朴不废；稍涉浮诞者，虽工必黜。则风俗稍厚，学术近正，庶几得忠实之士，不至蹈衰季之风，则天下幸甚。谨录奏闻，伏候敕旨。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">法言：</span>有正当准则、合于经术的言说。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">衰季：</span>一个时代晚期、风俗衰败之时。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">敕旨：</span>皇帝的命令，末句为奏状常式。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣希望陛下明白下令，由负责的官员以合乎规范的话考察他们，把有实学的选取出来。广通经术的人，即使朴质也不废弃；稍带浮夸虚妄的，即使技巧工巧也一定淘汰。那样风俗会渐变厚实，学术渐趋正当，有望得到忠信笃实的人，不致重蹈衰世风气，那是天下大幸。谨将意见记录上报，恭候陛下旨意。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>全文据《东坡全集》所收《议学校贡举状》录文，参《宋名臣奏议》卷七十八所收《上神宗答诏论学校贡举之法》。据词义改底本“贴”为“帖”，按所论四项及奏状首尾分段。</p><p>文中对唐代取士及庆历学校的叙述、对杨亿等人的评判，均依苏轼原论。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AD%B0%E5%AD%B8%E6%A0%A1%E8%B2%A2%E8%88%89%E7%8B%80">维基文库录文｜《议学校贡举状》</a>：原文底本</li><li><a href="https://zh.wikisource.org/wiki/宋名臣奏議_%28四庫全書本%29/卷七十八">《宋名臣奏议》卷七十八</a>：另收本篇，题《上神宗答诏论学校贡举之法》。</li><li><a href="https://ctext.org/liji/xue-ji/zh">《礼记·学记》</a>：查“九年”学业大成的古说。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

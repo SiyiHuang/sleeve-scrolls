@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="契嵩"/>
+<title>非韩·第十一篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">非韩·第十一篇</h1>
+  <p class="book-meta">北宋　契嵩<span class="book-subtitle">《非韩》组篇之 11／30</span></p>
+  <p class="book-intro">本篇属于指南所列《非韩》。从「扬雄《太玄》与《周易》」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>中卷 · 第十一 · 扬雄《太玄》与《周易》</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">中卷 · 第十一 · 扬雄《太玄》与《周易》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩子与冯宿书论文，谓人不知其文，遂自比杨子云为太玄之时，乃引雄之言曰：世不知我，无害也。后世复有杨子云，必好之矣。因谓子云死近千载，竟未有杨子云，可叹也。其时桓谭亦以雄书胜老子。老子未足道也，子云岂止与老子争疆而已乎？此不为知雄者。其弟子侯芭颇知之，以为其师之书胜周易。然侯之他文不见于世，不知其人果何如耳。以此而言，作者不祈人之知也明矣已上皆退之文吾视此，未尝不抚书而为其太息，谓韩子可贤耶？何其为言之易也！夫圣贤之所以著书，岂欲与人争彊乎？圣贤唯恐道不明而人不治，故为之书，欲以传其道也，岂意与人争疆也？不争而乃有所为耳。夫以其所为而与人欲争疆鬪胜者，此特流俗使气不逞者之所尚也。圣贤如此而为，其去众人也何远哉！其道至，自形人之不至。其言是，自形人之不是。其人有知，遂自服而尊美也，岂有争之而得人尊美乎？自古著书，而其文章炳然蔼如也，孰如孔子？而孔子曰：文，莫吾犹人也。圣人岂以其道而苟胜乎？中庸曰：宽柔以教，不报无道。南方之强，君子居之。是岂以争之而为强耶？语曰：由也兼人，故退之。是圣人岂欲儒者而与人争彊乎？韩子师儒，为言不类其法，不亦误后世之学者也？</p><p>若老子之书，其所发明三皇五帝之道德者也，其文约而详，其理简而至，治国治家、修身养神之方，出师用兵之法，天地变化之道，莫不备之矣。孔子尝从事而师问其人，岂非以其如此也？而老子岂易胜之乎？又况其所尚以不争为德也。子云平生学问于蜀人严遵君平，故其法言盛称于君平，君平乃治老子者也。及子云为太玄，乃以一生三为创制之本，是亦探老子所谓一生二，二生三者也此说见太玄解义故子云曰：老子之言道德，吾有取焉耳。雄书之宗本既出于老子，而谓玄胜老氏，亦其未之思也。然桓谭岂为能知子云乎？而韩子乃援桓谭之言，则已可笑矣。乃又曰：其弟子侯芭颇知之，以为其师之书胜周易。此又韩子之大谬矣。若雄之太玄。设方、州、部、家四位者，乃易之四象六画耳。布八十一首者，易之六十四卦也。二百四十二表存之而不尽书者，依周武口诀也。展七百二十九赞者，乃易之三百六十爻耳。其本不出乎阴阳二仪，其生克不出乎七、八、九、六五行之数，其纪纲不出乎三极之道，而雄之书大底资易而成之耳。其法言曰：其事则述，其书则作。汉书称雄亦曰：以为经莫大于易，故作太玄皆酙酌其本，相与放依而驰骋云。</p><p>吾尝治易，得其四象八卦之数，凡玄之所存者，六气、五行、三才、七政、四时、十二月、二十四节、七十二候、五纪、五方、五神、五音、十二律、九宫、十日、十二辰，莫不统而贯之。盖圣人含章天机，秘而不发耳。至汉而焦赣、京房辈辄分爻直日，而易之道遂露矣。子云盖得意于焦氏之分爻也，复参之以浑天之法，然其巧思推数，自起其端，为位、为首、为赞，以钤乎一岁。傚易以占天人之事，此其贤也。夫易者，资河图、洛书以成之，盖天地自然至神之法，非圣人之创制也。然非圣人亦不能发明之。虽其时世更历三古，藉圣人发挥者九人焉，唯伏牺、文王、孔子事业尤著。若子云之书，其始何出而何得之？其为书之人，何如于伏牺、文王、仲尼乎？然玄之法，盖出于人之意思经营之致耳，与夫天地自然之道，固不可同日而言哉。子云之贤不及伏牺、文王、孔子，虽童蒙亦知其然也。而韩子以侯芭为颇知之，而谓玄胜易，何其惑之甚也。晋书谓王长文尝著书号通玄，有文言卦象，可用卜筮，时人比之杨雄太玄，是亦可谓胜易乎？彼侯芭者，尚不知其师之所祖述，何妄为之说，掩抑圣人之经，乱后世学者之志，非细事也。此足以识芭之狂愚何甚也，不必待见其他文而知其为人也。韩子于此，当辨斥之，以尊证圣人之道可也。乃更从事其说，苟以资其自矜，儒者果当尔耶？吾恐以文争强，而后生习为轻薄，人人无谦敬之德，未必不自韩子之造端也。吾尝谓。杨子因易以成书，其谓述之可也，不应作经自为其家，与夫大易抗行。孔子述而不作，信而好古，窃比于我老彭。仲尼犹不敢作，子云乃作之欤？汉书谓诸儒讥杨子非圣人而作经，盖亦以其不能尊本也。何复用其书胜易，以重儒者之相非耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">太玄：</span>扬雄仿《周易》所作之书，按方、州、部、家排出八十一首，分七百二十九赞。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">焦赣、京房：</span>汉代治《易》者。焦赣即通常所称焦延寿。爻直日是将《易》爻分配给日序。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">渾天：</span>古代说明天体构造与运转的理论，此处联系《太玄》的历法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈写信给冯宿谈文章，说人们不理解自己的文章，便用扬雄写《太玄》来比拟自己。他引用扬雄的话，世人不知道我无妨，后世若再出一个扬雄，定会喜欢我的著作。韩愈说扬雄死后将近千年，却终于没再出一个扬雄，这令人感叹。当时桓谭说扬雄的书胜过老子，老子不值一提。韩愈说，扬雄岂止是要和老子争高低，这并不算懂得扬雄。他的弟子侯芭算是懂得扬雄，说老师的书超过了《周易》。可惜侯芭别的文章没有传世，不知道他到底是怎样的人。由此可知立言著书的人不指望别人理解。以上是韩愈的话。我读到这些，每次都搁下书为之深叹。能说韩愈贤吗？他说得怎么这样轻率？圣贤著书哪里是要与人争强？他们担心道理不彰明、世人不安治，所以写书传道，并无与人争地盘的意思，他们只是不争而有所作为。拿作品跟人争地位高低、斗才力胜负，是庸俗任气、心有不平的人所崇尚的。圣贤这样做，会和普通人差多少？自己的道到了，自然显出别人未到。自己的话正确，自然显出别人的不正确。明白的人自然信服而尊美。难道争能使人尊美？自古著书，文章明白而亲切的人谁及孔子？孔子还说，论文章，我跟别人差不多。圣人难道用他的道来求胜？《中庸》说宽和柔顺地教育人，不报复无道者，这是南方的刚强，君子能做。这样的强难道靠争而取得？《论语》说仲由好胜过人，所以我要让他退后一步。圣人岂会要儒者与人争强？韩愈师法儒家，话却不符儒家的做法，岂不误导了后学？</p><p>《老子》阐明三皇五帝的道德，文章简约而意思周详，义理简明而深至，治国、治家、修己养神的方略，出征用兵的办法，天地变化之道，无所不备。孔子曾向他请教为师，岂不就因为这些？能轻易超过老子吗？何况老子以不争为德。扬雄平日向蜀人严遵君平学习，所以在《法言》高度称赞他，而君平研究《老子》。扬雄作《太玄》用一生三作为建制起点，正采用老子所讲一生二、二生三，这见于《太玄解义》。所以扬雄说，老子的道德之言，我有所取。扬雄的书根基在老子，说《太玄》胜老子，就欠思量。桓谭岂能算了解扬雄？韩愈援引桓谭的话，已经可笑，又说侯芭懂得老师，以为《太玄》胜《周易》，错得就更厉害了。《太玄》设方、州、部、家四位，相当于《易》的四象六画，排八十一首，相当于六十四卦，存二百四十二表而不全写，依周武王的口诀，布列七百二十九赞，相当于《易》的三百六十爻。它的本原不外阴阳二仪，生克不外七八九六和五行的数字，纲领不外三极之道。扬雄一书大抵依《易》而成。他的《法言》说，事情是述，书是作。《汉书》也记他以为经典没有大过《易》的，作《太玄》都参酌《易》的本原，比拟它展开论述。</p><p>我曾研治《易》，知道其中四象、八卦的数，凡《太玄》里有的六气、五行、三才、七政、四时、十二月、二十四节、七十二候、五纪、五方、五神、五音、十二律、九宫、十日和十二辰等，《易》都能统贯起来。圣人把精采藏在里面，天机秘而不发。到汉代焦赣、京房等人把各爻分派给日子，《易》的道才逐渐显露。扬雄大概得益于焦氏分爻的办法，又参以浑天之法。他巧妙推算，自创起点，立位、首、赞来统领一年，仿效《易》占验天事人事，这正是他的高明处。《易》依据河图、洛书而形成，乃天地间自然至神的法则，不是圣人发明的。不过，没有圣人也无法阐发。历三古九位圣人阐明它，尤以伏羲、文王和孔子贡献显著。扬雄的书起源何处，得自何方？写书的人比得上伏羲、文王、孔子吗？《太玄》的法则出于人的心思筹画，同天地间自然的道不能相提并论。即便孩童也知道扬雄比不上伏羲、文王、孔子。韩愈却说侯芭了解扬雄，还说《太玄》胜过《易》，怎么这样的不明事理？《晋书》称王长文写过《通玄》，有文辞和卦象，可以用于卜筮，当时人将它与《太玄》相提并论。难道也可以说它胜过《易》？侯芭连老师的著述从哪来的都不知道，怎么妄作此说来压抑圣人的经典，搅乱后世人的志向？这不是小事。这已足见侯芭多么狂妄愚昧，无需等看了他别的文章才了解他。韩愈理当驳斥错误，尊重并印证圣人之道，却跟着侯芭的话来帮助自己夸耀，儒者该这样吗？我担心拿文章来争强使得后生习成轻薄，人人缺少谦敬，起头的未必不是韩愈。我一向认为，扬雄根据《易》写书，说述也可以，不该自创一家、作成经书，与《易》比肩。《论语》说孔子述而不作、信而好古，把自己私下比作老彭。孔子还不敢作，扬雄倒敢作吗？《汉书》说儒者讥评扬雄并非圣人却要作经，大约是他不知道尊重根本。又何必讲他的书超过了《易》，加重儒者之间的非议？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《非韩·第十一篇》。</p><p>组篇导读　北宋僧人契嵩以经史为据，逐篇评议韩愈《原道》《原性》《原人》等论说，也评到书信、表奏、碑志及仕宦行事。第一篇专辩《原道》，涉及道德与仁义的次序、道的传授及儒释道对人伦和治理的作用。全书为上、中、下三卷，本册收自序和三十篇全篇。</p><p>组篇校读　以 CBETA《大正藏》T52 no. 2115《镡津文集》卷十四至十六为文字底本，与《钦定四库全书》本《镡津集》卷十七至十九逐篇核定范围、对齐正文和参照标点。上卷包含自序及第一篇，中卷第二至第十三篇，下卷第十四至第三十篇。</p><p>古籍原以数字编号。组篇按议题为各篇补题，第一篇另分小节。原文繁转简，个别底本夹注加〔〕，移除电子版脚注回指标记。保留底本用字及分歧。如第一篇《说卦》前有“昧或作衰”夹注，第六篇“杀或救字”，第十四篇“马遂”，第十五篇“汉孝景”，第二十五篇“晋泰熙之五载”，相关疑义见各篇注释。引文按契嵩书录。今译按组篇原文编写，书中宗教论述和史例均依作者论证语境理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2115/14">CBETA《大正藏》T52 no. 2115 卷十四</a>：《非韩上》，含自序及第一篇。</li><li><a href="https://deerpark.app/cbeta/T2115/15">CBETA《大正藏》T52 no. 2115 卷十五</a>：《非韩中》，第二至第十三篇。</li><li><a href="https://deerpark.app/cbeta/T2115/16">CBETA《大正藏》T52 no. 2115 卷十六</a>：《非韩下》，第十四至第三十篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1k05yw3cdzeau">《钦定四库全书》本《镡津集》卷十七</a>：异本对照，自序及第一篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m1ff2j685j5a">《钦定四库全书》本《镡津集》卷十八</a>：异本对照，第二至第十三篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m12r1dei30oe">《钦定四库全书》本《镡津集》卷十九</a>：异本对照，第十四至第三十篇。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

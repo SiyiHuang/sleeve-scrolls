@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘安及其宾客"/>
+<title>淮南子·要略 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAQkAA0AAAAABrQAAAPVAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYURHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhvKBVFUS3KALw5sY1pDFyGGGUaILC7nJH3FYPPq0wgOGAt2boKnV+77O0mW+qBRAeiI04MVO2jyNouLuf02aByZ+BFTyRPRDDHjvssxMRrQjP9r0bwF+kprbZVUORtXDWZ3NLe0HGmNRJuY3M8ck+TJE/N/Ob3aNjaOjUeY2c3B3yob27LOjjDBXjTmokTSgALjBt0NQPJVd8EZRCSu02iDvsjGyrap54v6YlsTS/ji4ksYdVvrC7knvbO7kUcoscXmJ5Ys1qNcYhltnqKtEstH0hPLads00iLRyXXbDfjajfqcqW402K7KVT8hZztOiy3pMQ35X4Ox0VclpmFi960fSUptp0euNP+PABQ9gDEIRp4l++J+RUbWw5nQH9HnTj5HlB3Cp5ie03En/Jgk9ZuJ0O+AmC926Ng4B+xCzOaz6ij1cqJatmvYbMVizNrsE87lnmtJ7xo12aY4NefuMX+d/136R+3dNJvUcqv05mQx2DIxlzudxsvlYepnToSNjfEfNE+EH+Gl/ogON/SoNzltmvdGcMvKZkGbansNXIhpdI6cw/o6S94vIxF44IBFhBkN0SeslUotlULOxNCXCgmH3sDYDd039yGFVt+WdUQv6qyYMPXIf6qa6Gd8xlMCmvyIuXPnNxgLw4QwSxsXNIkJFXRB1u1J4USS0auWMUkkillmTvOMkBYjzz9UQQ0lYCLerih2foxtiQ63QrGsjYfhONj6w1IipHzKJWw6J7+wFMB2OZ9zKZswJkzRGIxajbP+sEQ4pq1mCwKbALx/AaLRVymlWnilTEoT+Zjnk7e+l/uSiRV2R0qmZy/L9H+EWQggngryyHYdzm/IThptyJCTAsjPR9Df2s9SjTSYLWYQQNd0SkbQrGsAcAQWA4z++10B8l9gZ+XfYOeTAARA/pkIKIVEwM4agMblMlHEY1sGHMVATjAPK8anAoIAsTGXB1Z+e9dOafYv1trvAK/u8BNcrMk/tcdtTQCLAUBgipjvLcy2mFUGvAwr1wT00q9vLBNQiIsD+gDyYaGcZ9iQzAK1rVM7GI5imX84mlKhVzJtUoqmurqeCrt1Qx/a0cQskh+ZSlaFFjQa9CQTSTyureW5eI4AxnOqXjSetyyiHMth9sf65PZoRs+MyKdhm+PLOi2AzGSzob6qupa6EYnJw7JcADUgqGpgtsurdTQV3xJGwIvwmqamA7o64S8HWtDaxtfG2c3dxcbVe4qVjGRA4mG/Zagmi0vHFLJmP5uo5pexeGyZ8NXeX9VpKADIv6WOoFxSIf7mJcqP2u+0Nu15QLaNtJ3FAgAAAA==) format("woff2");unicode-range:U+2C227;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">淮南子·要略</h1>
+  <p class="book-meta">西汉　刘安及其宾客</p>
+  <p class="book-intro">《要略》是《淮南子》的全书总叙。先逐篇说明前二十篇的用意，再解释为什么一个统贯性的“道”需要分篇和譬例来讲。篇末回顾儒家、墨家、管晏之学、纵横家及申不害、商鞅之学如何应处不同政局，进而交代刘氏之书会通古今、随事立制的取径。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>作书如何兼顾道与事</span></a></li><li><a href="#section-002"><span>《原道》</span></a></li><li><a href="#section-003"><span>《俶真》</span></a></li><li><a href="#section-004"><span>《天文》</span></a></li><li><a href="#section-005"><span>《地形》</span></a></li><li><a href="#section-006"><span>《时则》</span></a></li><li><a href="#section-007"><span>《览冥》</span></a></li><li><a href="#section-008"><span>《精神》</span></a></li><li><a href="#section-009"><span>《本经》</span></a></li><li><a href="#section-010"><span>《主术》</span></a></li><li><a href="#section-011"><span>《缪称》</span></a></li><li><a href="#section-012"><span>《齐俗》</span></a></li><li><a href="#section-013"><span>《道应》</span></a></li><li><a href="#section-014"><span>《氾论》</span></a></li><li><a href="#section-015"><span>《诠言》</span></a></li><li><a href="#section-016"><span>《兵略》</span></a></li><li><a href="#section-017"><span>《说山》与《说林》</span></a></li><li><a href="#section-018"><span>《人间》</span></a></li><li><a href="#section-019"><span>《修务》</span></a></li><li><a href="#section-020"><span>《泰族》</span></a></li><li><a href="#section-021"><span>二十篇为何相互补充</span></a></li><li><a href="#section-022"><span>从总纲进入众多事例</span></a></li><li><a href="#section-023"><span>广取譬例，回到道的本义</span></a></li><li><a href="#section-024"><span>文王为何求太公之谋</span></a></li><li><a href="#section-025"><span>周初政教与儒学来历</span></a></li><li><a href="#section-026"><span>禹时水患与墨家的薄葬说</span></a></li><li><a href="#section-027"><span>齐桓公为何用管仲</span></a></li><li><a href="#section-028"><span>齐景公为何招致晏子进谏</span></a></li><li><a href="#section-029"><span>战国形势与纵横之学</span></a></li><li><a href="#section-030"><span>韩国新旧政令与刑名</span></a></li><li><a href="#section-031"><span>秦国条件与商鞅之法</span></a></li><li><a href="#section-032"><span>刘氏之书怎样会通诸家</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">作书如何兼顾道与事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫作为书论者，所以纪纲道德，经纬人事，上考之天，下揆之地，中通诸理。虽未能抽引玄妙之中才，繁然足以观终始矣。总要举凡，而语不剖判纯朴，靡散大宗，惧为人之惛惛然弗能知也，故多为之辞，博为之说，又恐人之离本就末也，故言道而不言事，则无以与世浮沉；言事而不言道，则无以与化游息。故著二十篇，有《原道》，有《俶真》，有《天文》，有《地形》，有《时则》，有《览冥》，有《精神》，有《本经》，有《主术》，有《缪称》，有《齐俗》，有《道应》，有《氾论》，有《诠言》，有《兵略》，有《说山》，有《说林》，有《人间》，有《修务》，有《泰族》也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">纪纲、经纬：</span>纪纲本指整理纲绳，经纬本指织物的纵线和横线。此处都比喻组织学说和安排人事。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">纯朴、大宗：</span>高诱注以“太素”释纯朴，以“事本”释大宗，都是指未展开成各个分题的原初义理。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">二十篇：</span>这里将《原道》至《泰族》算作二十篇。《要略》作为总叙，传本编在卷二十一。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>写书立论，用来以道德统摄学说，以经纬织理人事。向上考察天象，向下衡量地理，在中间贯通事理。即便还不能揭出极玄妙的真谛，这些众多论述也足以让人观察事物的始终。开列要点，归举纲领，如果言语始终含在纯朴的整体里，不曾分剖根本大义，恐怕听者心里一片茫然，无法理解。所以多用一些文辞，广设各种说法，又担心读者舍弃根本，只追求末节。因此，只谈道而不谈具体事物，便无从与世间情势一同起落。只谈事情而不谈道，便无从随变化进退游处。所以写成二十篇，依次是《原道》《俶真》《天文》《地形》《时则》《览冥》《精神》《本经》《主术》《缪称》《齐俗》《道应》《氾论》《诠言》《兵略》《说山》《说林》《人间》《修务》《泰族》。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">《原道》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《原道》者，卢牟六合，混沌万物，象太一之容，测窈冥之深，以翔虚无之轸。托小以苞大，守约以治广，使人知先后之祸福，动静之利害。诚通其志，浩然可以大观矣。欲一言而寤，则尊天而保真；欲再言而通，则贱物而贵身；欲参言而究，则外欲而反情。执其大指，以内洽五藏，瀸𬈧肌肤，被服法则，而与之终身，所以应待万方，览耦百变也。若转丸掌中，足以自乐也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">卢牟六合：</span>卢牟指囊括、笼罩，六合是天地与四方。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">太一：</span>这里指融为一体的宇宙本原。高诱以北极之气浑合为一释其形貌。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">虚无之轸：</span>轸本是车后横木，这里按高诱注作道路、境域的边界讲。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《原道》笼罩上下四方，浑然包纳万物，描绘太一的形貌，探测幽暗的深处，从而在虚无的境界中自在遨游。借助微小的事物来包举宏大的义理，执持简约的纲领来治理广博的事物，使人知道先行、后随各有什么福祸，动、静各有什么利害。如果真正领会它的意旨，便能够开阔胸怀，纵观全局。用一句话使人醒悟，那就是尊崇自然，保全自己的本真。再用一句话使人通达，那就是看轻外物，珍重自身。再用第三句话推究到底，那就是将欲望置于身外，返归真实的性情。掌握这篇的宗旨，对内调和五脏，一直浸润到肌肤，身体力行，将这些准则持守终身，由此应接各种局面，明察而适应纷繁变化。这就像在手掌中转动弹丸，足可自得其乐。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">《俶真》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《俶真》者，穷逐终始之化，嬴垀有无之精，离别万物之变，合同死生之形，使人知遗物反己，审仁义之间，通同异之理，观至德之统，知变化之纪，说符玄妙之中，通回造化之母也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">嬴垀：</span>高诱注释“嬴”为绕行一周，后一字以摩察解。这里指周遍探究。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">造化之母：</span>万物化生的根源。高诱注以元气、太一之初说明。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《俶真》追究从开始到终结的变化，周遍探究有和无的精义，辨析万物的种种变化，把生与死的形态合在一起考察。它使人懂得放下外物而反观自身，审察仁和义之间的分际，贯通同与异的道理，看见最高德行的统绪，认识变化的纲纪，使言说符合幽深玄妙的义理，回通到产生天地万物的根源。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">《天文》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《天文》者，所以和阴阳之气，理日月之光，节开塞之时，列星辰之行，知逆顺之变，避忌讳之殃，顺时运之应，法五神之常，使人有以仰天承顺，而不乱其常者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">开塞：</span>指因时而开放或闭藏。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">五神：</span>与五方、五行相应的神。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《天文》用来调和阴阳之气，考察日月光照的规律，确定开通和闭藏的时节，列出星辰运行的次序，辨识顺行逆行的变化，避开触犯禁忌的灾祸，顺应四时运转，效法五方之神的常度，使人可以仰观天象，顺承天时，从而不扰乱它的规律。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">《地形》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《地形》者，所以穷南北之修，极东西之广，经山陵之形，区川谷之居，明万物之主，知生类之众，列山渊之数，规远近之路，使人通洞周备，不可动以物，不可惊以怪者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">修：</span>这里指长度。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">经、区、规：</span>分别指测理、划分和规画。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《地形》用来探究南北延伸的长度，穷尽东西横跨的宽度，记录山陵的形势，辨别川谷的位置，说明各种事物赖以生长的主因，认识生物类别之多，列出山脉和深水的数目，画定远远近近的路径。这使人周备透彻地了解地理，面对事物和罕见现象时可以不受动摇，不被吓倒。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">《时则》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《时则》者，所以上因天时，下尽地力，据度行当，合诸人则，刑十二节，以为法式，终而复始，转于无极，因循仿依，以知祸福，操舍开塞，各有龙忌，发号施令，以时教期，使君人者知所以从事。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">刑十二节：</span>刑读为型，指取法。高诱说一月为一节，此处十二节合为一年。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">龙忌：</span>这里概指特定时节应遵守的禁忌。高诱将它和不同地域的祭神、请龙之俗相联系。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《时则》向上依循自然时序，向下尽量发挥土地的生产能力，依据尺度安排得当的行动，使它们符合人间的准则。它以一年十二个时节为法式，年终复始，往复无穷。人们遵循时序的指引，由此得知福祸。应当执持还是舍弃，应当开通还是闭藏，各有相应的禁忌。发布政令、规定教令实施的日期都依时而行，使治理人民的人知道应当怎样办事。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">《览冥》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《览冥》者，所以言至精之通九天也，至微之沦无形也，纯粹之入至清也，昭昭之通冥冥也。乃始揽物物引类，览取挢掇，浸想宵类，物之可以喻意象形者，乃以穿通窘滞，决渎壅塞，引人之意，系之无极，乃以明物类之感，同气之应，阴阳之合，形埒之朕，所以令人远观博见者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">浸想宵类：</span>据高诱注，浸指细察，宵指相似。合言是把相似的众多事物放在一起想察。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">形埒之朕：</span>埒是形体的界限，朕指可以观察到的征兆。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《览冥》说最精粹的事物能通达九天，最细微的事物潜入无形，纯粹的事物能进入极清明的境界，清楚显露的事物也能通向幽暗难见的根源。于是把各种事物拿来比类，观察拣取，仔细想象彼此相似的众多形态，选出足以说明意旨、呈现形状的事物，借它打开窒碍，疏浚壅塞，引导人的思路，并把它系在没有穷尽的道上。从而说明同类事物如何相感，同气如何相应，阴阳如何结合，形体和界限如何显露征兆，使人看得远，见识也更广。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">《精神》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《精神》者，所以原本人之所由生，而晓寤其形骸九窍，取象于天，合同其血气，与雷霆风雨，比类其喜怒，与昼宵寒暑并明，审死生之分，别同异之迹，节动静之机，以反其性命之宗。所以使人爱养其精神，抚静其魂魄，不以物易己，而坚守虚无之宅者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">九窍：</span>指两眼、两耳、两鼻孔、口以及前后二阴。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">虚无之宅：</span>虚静本源的比喻，这里指安顿精神的内在状态。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《精神》追究人所以生成的根本，使人了解身体与九窍。从天象取得比照，把人体的血气与雷霆风雨相配合，把人的喜怒与昼夜寒暑相比较，借此相互说明。仔细辨明生死的分际，分别相同与相异的迹象，调节动静的时机，从而回到天性和生命的根源。它使人爱惜、涵养精神，安抚魂魄，不因外物改变自己，牢牢守住虚静无欲的内在居所。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">《本经》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《本经》者，所以明大圣之德，通维初之道，埒略衰世古今之变，以褒先圣之隆盛，而贬末世之曲政也。所以使人黜耳目之聪明，静精神之感动，樽流遁之观，节养性之和，分帝王之操，列小大之差者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">维初：</span>事物最原初之时。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">樽流遁之观：</span>樽通撙，高诱释为止。流遁是放逸散漫，合言指节制四处追逐的视听。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《本经》阐明大圣的德行，贯通最初的道，撮举自古至今、特别是衰世的变迁，褒扬先代圣人的盛治，贬斥末世邪曲的政事。它使人收敛耳目的敏锐追逐，平息精神受外物刺激而来的扰动，节制放逸的目光，保养天性内在的平和，并区分帝与王的操守，列出高下大小的差等。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">《主术》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《主术》者，君人之事也，所以因作任督责，使群臣各尽其能也。明摄权操柄，以制群下，提名责实，考之参伍，所以使人主秉数持要，不妄喜怒也。其数直施而正邪，外私而立公，使百官条通而辐凑，名务其业，人致其功，此主术之明也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">提名责实：</span>据职名、名分检查实际作为和成果。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">参伍：</span>将来自不同方面的信息并举，交互查核。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">辐凑：</span>众多车辐汇聚于轮毂，比喻官职虽分而合力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《主术》讲为人君的事务。它说明如何因事分派职任，督促查考，使众臣各自尽展才干，说明君主如何掌握权柄，管理下属，举出职名来检验实际政绩，再从不同线索相互核实，由此使君主掌握制度的要领，不随意发怒或欢喜。这套办法公正施行，就能纠正偏邪，排除私情并确立公义，使百官的职责条理清楚而又汇合于朝廷，各办自己的业务，各自取得成效。这就是《主术》要讲明的道理。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">《缪称》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《缪称》者，破碎道德之论，差次仁义之分，略杂人间之事，总同乎神明之德。假象取耦，以相譬喻，断短为节，以应小具，所以曲说攻论，应感而不匮者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">取耦：</span>取与某一件事相配的另一形象，使两者得以类比。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《缪称》把整套道德论说拆成小段，依次分别仁和义的分际，略举混杂纷繁的人间事情，总归到高明通达的德行。它假借某种形象，找出可以相配的事例作譬喻，把截取下来的短语各立一节，应对局部的用处。所以能够曲折详尽地说理、探究论题，遇事有所感触便能作出解答，所用的资源永不匮乏。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">《齐俗》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《齐俗》者，所以一群生之短修，同九夷之风气，通古今之论，贯万物之理，财制礼义之宜，擘画人事之终始者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">九夷：</span>古代对远方多族群的泛称。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">财制：</span>财通裁，指裁定、制定。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《齐俗》用来调和各种生物及群人的不同长短，会通远方各族不同的风俗气习，贯通古今的论说和万物的事理，裁定适宜的礼义规范，分条筹划人间事务从开始到结束的各个环节。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">《道应》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《道应》者，揽掇遂事之踪，追观往古之迹，察祸福利害之反，考验乎老庄之术，而以合得失之势者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">遂事：</span>已经完成或已经发生的事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《道应》搜取已发生事情的踪迹，回看过去的人和事，观察福祸、利害如何相反相成，用事实来检验老子、庄子的学说，使它能与人事得失的趋势相印证。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">《氾论》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《氾论》者，所以箴缕縩繺之间，楔唲齵之郄也。接径直施，以推本朴，而兆见得失之变，利病之文，所以使人不妄没于势利，不诱惑于事态，有符曮晲，兼稽时世之变，而与化推移者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">箴缕縩繺、楔唲齵：</span>箴同针，唲齵指错杂不合。两组生僻语连用，以针缝、楔合比喻弥补不同言论和处置之间的裂隙。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">有符曮晲：</span>符为可以印合验证的迹象。后两字文义未详，暂按察辨迹象译。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《氾论》用来在缝隙处穿针引线，楔补彼此龃龉留下的空隙。它接续近便的途径，直通看似偏斜的路径，以推求质朴的根本，让得失的变化、利益和弊病的情状显露为可辨的征兆。这样使人不随意陷进权势利益，不被事态表象诱惑，有所凭证、能够分辨，并通盘考察时世之变，随变化推移。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">《诠言》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《诠言》者，所以譬类人事之指，解喻治乱之体也。差择微言之眇，诠以至理之文，而补缝过失之阙者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">诠：</span>这里指按事理选择、说明言论。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">眇：</span>细微、幽深。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《诠言》通过比类说明人间事情的意旨，解说安定和混乱各是怎样形成的。它辨选精微的言说，把最根本的道理写成有条理的文字，据此弥补过失和缺漏。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">《兵略》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《兵略》者，所以明战胜攻取之数，形机之势，诈谲之变，体因循之道，操持后之论也。所以知战阵分争之非道不行也，知攻取坚守之非德不强也。诚明其意，进退左右无所击危，乘势以为资，清静以为常，避实就虚，若驱群羊，此所以言兵也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">持后：</span>高诱解释为不抢先做主动的一方，处在应对的位置。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">无所击危：</span>底本作此，四库本增“失”字。这里把原文读作无所牵系拘碍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《兵略》说明取胜克敌的办法、形势与时机、虚实欺诈的变化，也说明如何体察可依循的情势，持守以待对方先动。它使人明白战阵争胜违背道义便难以展开，攻取和坚守没有德行的根基便难以强固。真正明白其意，进退左右便无所滞碍，以形势为凭借，以清静为常，避开对方充实处，趋向空虚处，像驱赶群羊一样从容。这就是这一篇论兵的用意。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">《说山》与《说林》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《说山》、《说林》者，所以窍窕穿凿百事之壅遏，而通行贯扃万物之窒塞者也。假譬取象，异类殊形，以领理人之意，懈堕结细，说捍抟囷，而以明事埒事者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">窍窕、贯扃：</span>开凿孔窍、贯通门限，都比喻打开认识上的堵塞。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">埒事：</span>比类、估量另一件事的征兆或情状。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《说山》和《说林》用来打通各种事情里的障碍，使人能够贯通对万物的认识。它们借用譬喻，取不同类别、不同形态的事物作比，从而引导人的思路，解开细小的纠结，疏通盘结而难解之处，再用一件明白的事来比照另一件事。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">《人间》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《人间》者，所以观祸福之变，察利害之反，钻脉得失之迹，标举终始之坛也。分别百事之微，敷陈存亡之机，使人知祸之为福，亡之为得，成之为败，利之为害也。诚喻至意，则有以倾侧偃仰世俗之间，而无伤乎谗贼螫毒者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">钻脉：</span>沿着细微脉络向深处钻研。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">螫毒：</span>原指虫刺造成毒害，这里比喻恶意的中伤。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《人间》用来观察祸福的变化，考察利害的反转，钻研获利与失利的具体踪迹，标出事情由始到终的范围。它辨明百事细微的差别，陈述存亡转化的关节，使人知道灾祸怎样转成福分，失去怎样转成获得，成功怎样转成失败，利又怎样转成害。真正领会这个意旨，就能在人世间俯仰进退、灵活应变，免受谗毁和恶意的伤害。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">《修务》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《修务》者，所以为人之于道未淹，味论未深，见其文辞，反之以清净为常，恬惔为本，则懈堕分学，纵欲适情，欲以偷自佚，而塞于大道也。今夫狂者无忧，圣人亦无忧。圣人无忧，和以德也；狂者无忧，不知祸福也。故通而无为也，与塞而无为也同，其无为则同，其所以无为则异。故为之浮称流说其所以能听，所以使学者孳孳以自几也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">恬惔：</span>安静淡泊，惔同淡。篇中批评的是拿它当借口放弃学习和践履。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">孳孳自几：</span>孳孳是勤勉不息，几指接近。高诱读为“庶几”之几。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《修务》是为这样的人作的。他们没有深入研究道，也没有细细体会书中的议论，看到文辞讲清静、恬淡，反把清静当作一成不变的常规，把淡泊当作唯一的根本，于是懈怠于应学之事，放纵欲望、迁就性情，只想偷闲自安，结果在大道上走不通。狂妄的人没有忧虑，圣人也没有忧虑。圣人不忧是因为内在德行调和，狂妄的人不忧则是因为根本不懂祸福。所以通达的人无为，蔽塞的人也无为，无为的表面相同，根由却各不相同。因此铺陈各种说法，把道理说到他们可以听懂，使求学的人孜孜不倦，靠自己逐渐接近。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">《泰族》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《泰族》者，横八极，致高崇，上明三光，下和水土，经古今之道，治伦理之序，总万方之指，而归之一本，以经纬治道，纪纲王事。乃原心术，理情性，以馆清平之虚，澄澈神明之精，以与天和相婴薄。所以览五帝三王，怀天气，抱天心，执中含和，德形于内，以莙凝天地，发起阴阳，序四时，正流方，绥之斯宁，推之斯行，乃以陶冶万物，游化群生，唱而和，动而随，四海之内，一心同归。故景星见，祥风至，黄龙下，凤巢列树，麟止郊野。德不内形，而行其法藉，用制度，神祇弗应，福祥不归，四海弗宾，兆民弗化。故德形于内，治之大本。此鸿烈之泰族也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">三光：</span>日、月、星。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">馆、婴薄：</span>馆作动词，意为以某处为居所。婴是缠绕、拥抱，薄指迫近、相接。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">莙凝：</span>语义依上下文推定，指凝聚、调合。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">景星、黄龙、凤、麟：</span>古代关于盛世祥瑞的说法。作者借它们说明内德与外应的关系。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《泰族》的范围横贯八方极远之处，向上达到至高的境界，阐明日、月、星三光，向下调和水土。它贯通古今的道，理顺人伦的秩序，总括各方的意旨而归于同一个根本，以整治治理之道，统摄王者的事业。于是推究内心如何运作，调理性情，把澄静平和的虚境作为精神的居所，澄清那神明的精气，使之与天地和气相拥相接。这正是用来统观五帝、三王的治道，怀抱天之气、体会天之心，保持中正，含有和气，使德行在内心成形。这种德凝合天地，引发阴阳运行，排列四时，端正各方流转，安抚便能使之安宁，推进便能使之施行，因而可以陶铸万物，逐步化育众生。一倡众和，一举众从，四海之内同心归向。所以祥星显现，和风到来，黄龙下降，凤凰栖于成排的树木，麒麟止息在郊野。如果德行未曾在内心成形，只靠成文法令和现成制度，神灵不会响应，福祥不会来归，四方不会归服，百姓也不会受到感化。所以德行在内心成形，是政治的根本。这就是《淮南鸿烈》的《泰族》所讲的道理。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">二十篇为何相互补充</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡属书者，所以窥道开塞，庶后世使知举错取舍之宜适，外与物接而不眩，内有以处神养气，宴炀至和，而己自乐所受乎天地者也。故言道而不明终始，则不知所仿依；言终始而不明天地四时，则不知所避讳；言天地四时而不引譬援类，则不识精微；言至精而不原人之神气，则不知养生之机；原人情而不言大圣之德，则不知五行之差；言帝道而不言君事，则不知小大之衰；言君事而不为称喻，则不知动静之宜；以称喻而不言俗变，则不知合同大指；已言俗变而不言往事，则不知道德之应；知道德而不知世曲，则无以耦万方；知氾论而不知诠言，则无以从容；通书文而不知兵指，则无以应卒；已知大略而不知譬谕，则无以推明事；知公道而不知人间，则无以应祸福；知人间而不知修务，则无以使学者劝力。欲强省其辞，览总其要，弗曲行区入，则不足以穷道德之意。故著书二十篇，则天地之理究矣，人间之事接矣，帝王之道备矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">属书、举错：</span>属书是连缀文字成书，举错同举措，指行动或安置，也包括取舍。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">宴炀：</span>宴是安息，炀本指向火取暖，此处写习于和暖安适。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">小大之衰：</span>衰读 cuī，指等级和分差。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">从容：</span>此处指能运用具体说理方法，安然应付不同情势。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">应卒：</span>卒读 cù，突然。应卒指应付骤起的事情。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">曲行区入：</span>沿曲折的途径行进，分区入门，用细密分项的方式研习。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>各种著述是为了让人观察道如何开通、如何闭塞，希望后人知道行止取舍该怎样才合宜。对外接触事物而不受迷惑，对内使精神各得其所，涵养气息，在安宁温和之中达到最为和谐的状态，自得于从天地所禀受的一切。因此，谈道而不阐明终始，就不知道有所依据的地方。谈终始而不说明天地和四时，就不知道该避开什么禁忌。谈天地四时而不引进譬喻和同类的事物，就不能认识细微之理。谈极精微的东西而不追究人的精神气息，就不知道养生的关键。追究人情而不谈大圣的德，就不知道五行各有区别。谈帝王之道而不谈君主的事务，就不知道大小之间的差等。谈君主的事务却不举譬喻，就不知道行动和静止该如何相宜。举譬喻而不谈风俗的变化，就不知道如何汇合各种情形而不离宗旨。已经谈了风俗的变化却不谈过去的事，就不知道道德如何在人事中得到印证。懂得道德却不懂得世间多有曲折，就无法适应各种情势。了解《氾论》而不了解《诠言》，应对起来就不能从容。读通文本而不知道军事的要旨，就不能应付突发情势。已知大略而不明白譬喻，就不能把事理推明。懂得公共的道理而不了解人世间的实际变化，就不能应付福祸。懂得人世间的变化而不明白为何要修养用功，就无从鼓励求学的人勤勉努力。如果勉强删减言辞，只看看全书纲要，不沿着曲折的途径逐项进入，就不足以穷究道德的意旨。所以写成二十篇，穷究天地的事理，联结人间的事务，周备地陈述帝王之道。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">从总纲进入众多事例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其言有小有巨，有微有粗，指奏卷异，各有为语。今专言道，则无不在焉，然而能得本知末者，其唯圣人也。今学者无圣人之才，而不为详说，则终身颠顿乎混溟之中，而不知觉寤乎昭明之术矣。今易之乾、坤，足以穷道通意也，八卦可以识吉凶、知祸福矣，然而伏戏为之六十四变，周室增以六爻，所以原测淑清之道，而捃逐万物之祖也。夫五音之数，不过宫、商、角、徵、羽，然而五弦之琴不可鼓也，必有细大驾和，而后可以成曲。今画龙首，观者不知其何兽也，具其形，则不疑矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">颠顿、混溟：</span>颠顿指颠踬困顿，混溟指蒙昧不明的状态。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">伏戏：</span>同伏羲。下文以卦爻逐步展开，说明一个总纲足以包蕴全书，但求学需要层次和例证。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这些言论有的论题小，有的论题大，有的细微，有的粗略，趋向各不相同，每一种说法都有特定的缘由。若专门谈道，道可以说无所不在，可是得到根本又懂得末节的，大概只有圣人。如今求学的人没有圣人的才具，如果不详细向他们说，他们就会终身在昏茫中困顿，无法醒悟而找到清明的途径。比如《易》的乾、坤足以穷尽大道、贯通意旨，八卦也足以判识吉凶、认识祸福，但是伏羲仍创设六十四种卦变，周人又增入六爻，用来追溯、探测清明之道，找寻万物的根源。五音只不过宫、商、角、徵、羽，但只靠五弦琴的五个音，并不能弹成曲调，须有高低大小各声相互配合，才能成曲。现在只画一个龙头，看的人不知道它是哪种动物。把它的形状画全，就不会再怀疑。</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">广取譬例，回到道的本义</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今谓之道则多，谓之物则少，谓之术则博，谓之事则浅，推之以论，则无可言者，所以为学者，固欲致之不言而已也。夫道论至深，故多为之辞以抒其情；万物至众，故博为之说以通其意。辞虽坛卷连漫，绞纷远援，所以洮汰涤荡至意，使之无凝竭砥滞，捲握而不散也。夫江河之腐胔不可胜数，然祭者汲焉，大也。一杯酒白，蝇渍其中，匹夫弗尝者，小也。诚通乎二十篇之论，睹凡得要，以通九野，径十门，外天地，捭山川，其于逍遥一世之间，宰匠万物之形，亦优游矣。若然者，挟日月而不烑，润万物而不耗。曼兮洮兮，足以览矣！藐兮浩浩，旷旷兮，可以游矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">52　</span><span class="note-term">坛卷连漫：</span>文辞伸展连绵、不拘一处的样子。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">洮汰：</span>冲洗、荡涤。高诱解作润泽，指使道不困在一两个说法里。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">九野、十门：</span>高诱说九野是八方和中央，十门是八方加上、下。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">捭：</span>高诱注为排开。这里形容所游所观不受山川阻隔。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>称它为道，涵盖的方面就多。称它为物，所指的范围便少。称它为术，施用的范围便广。落实为一件事，所见又浅。继续推论下去，最后道没有可以用语言完全说清的地方。所以为求学之人写作，本来是要引导他们到达无须言说即可体会的境地。对道的论说极深，因而多用文辞来抒发它的实意。万物极多，因而广设多种说法来通达它的意旨。言辞尽管铺陈连绵、牵连纷繁、旁引远及，目的在于冲刷、润泽其中深切的意旨，使它不致凝固、枯竭、滞塞，也不致局促聚束、无法展开。长江黄河里的腐肉多得无法计数，祭祀的人仍从江河取水，因为水体广阔。一杯清亮的酒，苍蝇泡在其中，平常人也不肯尝，因为酒太少。如果真正贯通二十篇的论说，看到纲领、领会要旨，便可以通达天的九个分野，行经天地十方，把天地置于身外，把山川从眼前推开，在整个世界自在遨游，有如主持、塑造万物形态的工匠那样游刃有余。到了这种境地，即使怀挟日月也不炫耀光芒，即使润泽万物也无所耗损。悠长而广大，足以浏览。邈远、浩大又空阔，可以自在遨游。</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">文王为何求太公之谋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文王之时，纣为天子，赋敛无度，戮杀无止，康梁沉湎，宫中成市，作为炮格之刑，刳谏者，剔孕妇，天下同心而苦之。文王四世累善，修德行义，处岐周之间，地方不过百里，天下二垂归之。文王欲以卑弱制强暴，以为天下去残除贼而成王道，故太公之谋生焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">56　</span><span class="note-term">康梁沉湎：</span>高诱注以耽于享乐释“康梁”，以过度饮酒释“沉湎”。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">岐周：</span>岐山一带的古周地，在今陕西。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">太公：</span>吕尚，又称姜太公。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周文王在世的时候，商纣是天下的君主。他搜刮赋税没有节制，杀戮没有止境，宴饮作乐，沉湎酒色，宫中聚集的人像市场那样多。他创设炮烙之刑，剖杀进谏者，剖开孕妇。天下人同心，都为此深受其害。文王继承周族数代积累的善行，修德行义，处在岐周，领地不过方圆百里，天下两方的边远处却都归附于他。文王要以地位低、力量弱的一方制住强横暴虐者，为天下人去除残暴的祸害，实现王道，所以有了太公为他策划的谋略。</p></div>
+  </section>
+  <section class="section" id="section-025">
+    <h2 class="section-heading">周初政教与儒学来历</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文王业之而不卒，武王继文王之业，用太公之谋，悉索薄赋，躬擐甲胄，以伐无道而讨不义，誓师牧野，以践天子之位。天下未定，海内未辑，武王欲昭文王之令德，使夷狄各以其贿来贡。辽远未能至，故治三年之丧，殡文王于两楹之间，以俟远方。武王立三年而崩，成王在襁褓之中，未能用事。蔡叔、管叔辅公子禄父而欲为乱。周公继文王之业，持天子之政，以股肱周室，辅翼成王。惧争道之不塞，臣下之危上也，故纵马华山，放牛桃林，败鼓折枹，搢笏而朝，以宁静王室，镇抚诸侯。成王既壮，能从政事，周公受封于鲁，以此移风易俗。孔子修成康之道，述周公之训，以教七十子，使服其衣冠，修其篇籍，故儒者之学生焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">59　</span><span class="note-term">悉索薄赋：</span>高诱释“薄”为少、“赋”为兵。这里指竭力调集有限的兵力。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">贿：</span>财物，这里指入贡所用的地方物产。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">两楹：</span>堂前的两根柱子。两楹之间是停殡行礼的地方。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">公子禄父：</span>武庚，商王室后裔。这里从《要略》叙述其参与周初叛乱的经过。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">枹、搢笏：</span>枹是鼓槌。搢是插在带间，笏是臣子上朝所用的手板。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文王着手经营这项事业而没有完成。武王承接文王的事业，采用太公的谋划，尽力动员手头有限的兵力，亲自穿上铠甲、戴上头盔，去讨伐无道不义的人。他在牧野誓师，后来登上了天子之位。天下尚未安定，海内也没能够辑和。武王想让文王的美德显扬，使各地族群拿出本地的财物来进贡。路远的还不能赶到，所以为文王办理三年之丧，将其遗体停殡在堂上两根柱子之间，以等待远方的人。武王即位三年去世，成王还在襁褓中，不能主政。蔡叔、管叔辅佐公子禄父，想要兴乱。周公继承文王的事业，代掌天子政事，辅佐周王室，护持成王。他担心争夺的路没有堵住，臣下会威胁君上，于是把战马放到华山，把役牛放到桃林，毁掉战鼓、折断鼓槌，插着朝笏上朝，使王室安宁，使诸侯安定归服。成王长大，能够掌理政事后，周公受封于鲁，用这些办法改变风俗。孔子修明周成王、康王的治道，述说周公的训诫，教导七十弟子，让他们穿戴相应的衣冠，研修传下的典籍，于是产生了儒者的学问。</p></div>
+  </section>
+  <section class="section" id="section-026">
+    <h2 class="section-heading">禹时水患与墨家的薄葬说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>墨子学儒者之业，受孔子之术，以为其礼烦扰而不悦，厚葬靡财而贫民，服伤生而害事，故背周道而用夏政。禹之时，天下大水，禹身执蔂垂，以为民先，剔河而道九岐，凿江而通九路，辟五湖而定东海。当此之时，烧不暇撌，濡不给扢，死陵者葬陵，死泽者葬泽，故节财、薄葬、间服生焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">64　</span><span class="note-term">蔂垂：</span>禹亲执的治水土工器具，蔂常释为盛土的筐。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">烧不暇撌，濡不给扢：</span>撌据高诱释为排去，扢释为擦拭。极言治水救急无暇料理日常作息。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">间服：</span>指使服丧制度简省。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>墨子学习儒者的学业，领受孔子传下的方法，但认为这套礼仪繁难而难于奉行，厚葬耗费财产、使百姓贫穷，长期服丧损害生计、妨碍办事。所以他背离周人的做法，采用夏代的政教。大禹之时天下发生水灾，禹拿起土工器具，亲自带领百姓，疏通黄河，让河水分九路流过，开凿长江，使它的九条分水道相通，疏辟五湖，平治东海一带。那个时候，遇上烧灼来不及清除，身上濡湿来不及擦拭，死在丘陵的就葬在丘陵，死在水泽的就葬在水泽。所以产生了节省财用、从简下葬、简省丧服的办法。</p></div>
+  </section>
+  <section class="section" id="section-027">
+    <h2 class="section-heading">齐桓公为何用管仲</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐桓公之时，天子卑弱，诸侯力征，南夷北狄，交伐中国，中国之不绝如线。齐国之地，东负海而北鄣河，地狭田少，而民多智巧。桓公忧中国之患，苦夷狄之乱，欲以存亡继绝，崇天子之位，广文武之业，故管子之书生焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">67　</span><span class="note-term">中国：</span>这里指中原诸侯国。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">存亡继绝：</span>使濒临灭亡的得以存续，让已经断绝的得以恢复。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐桓公在位时，周天子地位低微而势力弱，诸侯靠武力互相征伐，南方和北方族群交相进攻中原诸国，诸国的存续就像一根细线，随时可能断绝。齐地东靠海，北面以黄河为屏障，地域狭窄、田地少，百姓却多才智而善于筹划。齐桓公忧虑中原诸国的患难，苦于外来战乱，要保住将亡的诸国，恢复已绝的邦国，使天子的地位得到尊崇，扩大文王、武王的事业，因此产生了《管子》一书所载的治术。</p></div>
+  </section>
+  <section class="section" id="section-028">
+    <h2 class="section-heading">齐景公为何招致晏子进谏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐景公内好声色，外好狗马，猎射忘归，好色无辨，作为路寝之台，族铸大钟，撞之庭下，郊雉皆呴，一朝用三千钟赣，梁丘据、子家哙导于左右，故晏子之谏生焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">69　</span><span class="note-term">路寝：</span>国君宫中办理朝政、居处的正殿。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">呴：</span>鸣叫。高诱解释大钟的声响像雷震，野鸡受惊作声。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">三千钟赣：</span>据高诱，赣通赐，钟为容量单位，古量一钟十斛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐景公在内享受歌舞女色，在外喜爱猎狗马匹，打猎射箭忘了回宫，无节制地追求女色。他兴筑正寝的高台，聚众铸成大钟，在宫庭中撞击，连郊外的野鸡都应声鸣叫，一早就拿出三千钟谷物用于赏赐。梁丘据和子家哙在身边顺着他、引导他这样做，于是有了晏子劝谏的言论。</p></div>
+  </section>
+  <section class="section" id="section-029">
+    <h2 class="section-heading">战国形势与纵横之学</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>晚世之时，六国诸侯，溪异谷别，水绝山隔，各自治其境内，守其分地，握其权柄，擅其政令，下无方伯，上无天子，力征争权，胜者为右，恃连与国，约重致，剖信符，结远援，以守其国家，持其社稷，故纵横修短生焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">72　</span><span class="note-term">方伯：</span>统领一方诸侯的首长。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">与国、信符：</span>与国指盟国，信符指双方分持、能够合验身份和授权的符契。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">纵横修短：</span>纵横是合纵连横，修短指说辞、权谋的灵活长短变化。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到了衰晚的时世，六国诸侯各据不同的溪谷，水路阻绝，山势分隔，各在自己的国境内治理，守住分封所得的土地，掌握各自的权柄，自作决断、发布政令。近处没有统率诸侯的方伯，上面也没有主持大局的天子。诸侯靠武力彼此争权，以胜者为上。他们倚靠联合结盟的国家，以厚礼慎重订立盟约，分持符契来验证信用，联络远方的援助，由此守卫国家，维系社稷。所以产生了纵横家长短权变的说辞。</p></div>
+  </section>
+  <section class="section" id="section-030">
+    <h2 class="section-heading">韩国新旧政令与刑名</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>申子者，韩昭厘之佐；韩，晋别国也，地墽民险，而介于大国之间，晋国之故礼未灭，韩国之新法重出；先君之令未收，后君之令又下。新故相反，前后相缪，百官背乱，不知所用，故刑名之书生焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">75　</span><span class="note-term">申子、韩昭厘：</span>申子即申不害。韩昭厘指韩昭厘侯，通常称韩昭侯。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">墽：</span>土地坚瘠。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">刑名：</span>战国治术用语。这里指核对职名与实际作为，使官员的权责、政令的执行得到约束。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>申子是韩昭厘侯的辅佐者。韩国是从晋国分出来的国家，土地贫瘠，百姓多险悍，国境夹在强国之间。晋国旧有礼制尚未消失，韩国的新法又层层颁布。前一位国君的政令没有收回，后一位国君的政令又发下来。新旧互相违背，前后错乱，百官办事相互牵制，乱了章法，不知道该用哪一种。于是产生了讲求刑名的著述。</p></div>
+  </section>
+  <section class="section" id="section-031">
+    <h2 class="section-heading">秦国条件与商鞅之法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦国之俗，贪狼强力，寡义而趋利，可威以刑，而不可化以善，可劝以赏，而不可厉以名，被险而带河，四塞以为固，地利形便，畜积殷富。孝公欲以虎狼之势而吞诸侯，故商鞅之法生焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">78　</span><span class="note-term">贪狼：</span>贪求、强悍。高诱以“荒”释狼。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">被险而带河：</span>凭借山川险势，又以河流像衣带般环护。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>按本篇的说法，秦国风俗贪求而尚强力，看轻义、追逐利，可以用刑罚威慑，却很难用善行感化，可以用奖赏勉励，却很难以声名来激励。秦地依凭险要，环以河流，四面关塞巩固，地势有利便利，储积丰厚充足。秦孝公想凭这如虎似狼的势力吞并诸侯，所以产生了商鞅制定的法令。</p></div>
+  </section>
+  <section class="section" id="section-032">
+    <h2 class="section-heading">刘氏之书怎样会通诸家</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若刘氏之书，观天地之象，通古今之论，权事而立制，度形而施宜，原道之心，合三王之风，以储与扈冶，玄眇之中，精摇靡览，弃其畛挈，斟其淑静，以统天下，理万物，应变化，通殊类，非循一迹之路，守一隅之指，拘系牵连于物，而不与世推移也。故置之寻常而不塞，布之天下而不窕。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">80　</span><span class="note-term">刘氏之书：</span>高诱注谓《淮南子》在此指称自己的著述。通行归刘安及其宾客编撰。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">储与扈冶：</span>依高诱注，储与近于摄持其业，扈冶指广大。句义是统合之后规模宏阔。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">精摇靡览、畛挈：</span>高诱以楚地用语释“精摇”为精进，释后半为细小之处皆观，释“畛挈”为浑浊。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">寻常：</span>原为长度单位，寻八尺，倍寻为常。此处比喻范围近小，与施用于天下相对。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>至于刘氏的著作，它观察天地之象，贯通古今的论说，权衡事势然后建立制度，估量形势然后采取适宜的措施。它追究道的用心，汇合三王的风教，因而具有宽广的规模。对其中玄妙幽微的道理，它专心深入，连细微处也遍加察看，舍弃浑浊不清之处，斟酌选取清善宁静之处，用来统合天下，治理万物，应对变化，贯通各不相同的事类。它并非沿着一条固定路径，守住一隅之见，被事物拘束牵连而不与世事一同变化。因此把它用在日常近小的事务上，不会处处受阻，把它推行到天下，也不会因范围广大而显得疏漏不合。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>收卷二十一《要略》白文全篇，起于“夫作为书论者”，止于“布之天下而不窕”。以四部丛刊本《淮南鸿烈解》为底本，参校四库全书本和维基文库通行标点本，同参四部丛刊本高诱注解释难词。篇目与篇题采用通行写法，处理“冥览”为“览冥”。“惧为人之”“其无为则同”“序四时，正流方”等参四库本。“无所击危”保留四部丛刊本读法，四库本多一“失”字。补“神气”之“气”，以“腐胔”代识典转录“腐瘠”，参同版传统转写。“箴缕”下原录两字码位为 U+2E26F、U+2210C，据通行标点本作“縩繺”。“畛挈”“曮晲”等古语仍存歧解，今译从语境和高注求通，随文注明。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK089/chapter/1j713d63idj53_45">四部丛刊本《淮南鸿烈解》卷二十一《要略》</a>：识典古籍分篇录文，底本。</li><li><a href="https://zh.wikisource.org/wiki/淮南子_%28四部叢刊本%29/卷第二十一">四部丛刊本《淮南子》卷第二十一，高诱注</a>：核对底本古字、词义及篇末训解。</li><li><a href="https://www.shidianguji.com/book/SK1766/chapter/1m1eme46e1jqr">四库全书本《淮南鸿烈解》卷二十一</a>：参校字句及句读。</li><li><a href="https://zh.wikisource.org/zh-hans/淮南子/要略">《淮南子·要略》通行标点本</a>：参校篇名、文字和段落。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

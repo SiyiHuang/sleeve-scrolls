@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>非国语·三川震 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+3E11,U+23E23;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">非国语·三川震</h1>
+  <p class="book-meta">唐　柳宗元<span class="book-subtitle">从地震与河竭追问亡国的原因</span></p>
+  <p class="book-intro">《国语》写伯阳父由三川地震推断周室将亡。柳宗元从水火、土石的变化谈起，把山川的运动和国家的财用、政事分开考察。本册收《非国语》上卷《三川震》全则，依次呈现所引《国语》及柳宗元「非曰」。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>《国语》所记 · 伯阳父论地震</span></a></li><li><a href="#section-002"><span>柳宗元所辨 · 山川与人事</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">《国语》所记 · 伯阳父论地震</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>幽王三年，西周三川皆震。伯阳父曰：“周将亡矣。夫天之气不失其序，若过其序，民乱之也。阳伏而不出，阴迫而不能蒸，于是有地震。今三川实震，是失其所而镇阴也。阳失而在阴，川源必塞，塞必山崩川竭，亡之征也。川竭山必崩，若国亡，不过年数之纪也。夫天之所弃，不过其纪。”是岁也，三竭，岐山崩，幽王乃灭，周乃东迁。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">幽王三年：</span>《柳河东集》底本及识典《唐柳河东集》均作三年。《唐柳先生集》与今见《国语·周语上》录文另作二年。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">西周三川：</span>旧注谓泾水、渭水及汭水。西周在这里指周都镐京及附近地域。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">伯阳父：</span>周幽王时大夫，父读 fǔ。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">不能蒸：</span>此处蒸作升腾解，指阳气受阻不能上出。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">镇阴：</span>阳气陷在阴气之下，为阴所压。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">年数之纪：</span>计算年数的周期。参校本有「不过十年，数之纪也」。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">三竭：</span>指三川枯竭。参校《唐柳河东集》《唐柳先生集》两本均作「三川竭」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周幽王三年，西周三条河流一带都发生地震。伯阳父说：「周要灭亡了。天地之气不失次第，失次就出于人间之乱。阳气潜伏不能外出，受阴气逼迫，不能升腾，便地震。三川震动，是阳离其位，压在阴气之下。阳气失位而陷入阴中，水源必堵塞，堵塞后必有山崩河枯，这是亡国征兆。河枯山必崩，若是亡国，便不会超过一纪。上天要抛弃的，不超过这个期限。」那一年河流枯竭，岐山崩塌，后来幽王灭，周室向东迁。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">柳宗元所辨 · 山川与人事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>非曰：山川者，特天地之物也。阴与阳者，气而游乎其间者也。自动自休，自峙自流，是恶乎与我谋？自斗自竭，自崩自缺，是恶乎为我设？彼固有所逼引，而认之者不塞则惑。夫釜鬲而爨者，必涌溢蒸郁以糜百物；畦汲而灌者，必冲荡濆激以败土石。是特老圃者之为也，犹足动乎物。又况天地之无倪，阴阳之无穷，以澒洞轇轕乎其中，或会或离，或吸或吹，如轮如机，其孰能知之？且曰：“源塞，国必亡。”人乏财用，不亡何待？则又吾所不识也。且所谓者，天事乎？抑人事乎？若曰天者，则吾既陈于前矣；人也，则乏财用而取亡者，不有他术乎？而曰是川之为尤，又曰“天之所弃，不过其纪”，愈甚乎哉？吾无取乎尔也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">恶乎：</span>恶读 wū，哪里、怎么。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">逼引：</span>事物之间的推逼、牵引。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">釜鬲而爨：</span>以釜、鬲等器具在灶上烧煮，鬲读 lì，爨读 cuàn。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">濆激：</span>水涌起冲击。底本「𣸣」从《唐柳先生集》排作「濆」。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">老圃：</span>长于耕种的人，此处指善于灌溉蔬圃。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">无倪：</span>没有边际。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">澒洞轇轕：</span>hòng dòng jiāo gé，广大深远而交错连结。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">为尤：</span>成为可归咎的原因。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>柳宗元批评说：山川只是天地间的事物。阴阳只是游行在它们当中的两种气。山川自行运动歇息、自立自流，怎么会和我们谋划？自行冲撞、干涸、崩坍、缺裂，怎么是为了我们而安排？彼此自然有逼迫、牵引之力，硬认这些变化是冲着人而来的人，不是闭塞便是迷惑。把锅放在灶上烧，会沸腾、溢出、发出蒸气，煮烂东西。引水灌畦，会冲荡激荡，损坏土石。这不过是老菜农做的事，都足以使物变动，何况无边的天地和无穷的阴阳交结其间，或聚或分，或吸或吹，像轮转、机动，谁能穷知？若再说水源阻塞国家就灭亡，百姓缺乏财用怎么能不亡，我又不明白了。所谈到底是天事还是人事？天的事我已经说了。若是人事，财用不足而致亡，难道不能另想办法？定要把罪归到河流身上，又说天抛弃的对象一定熬不过一纪，岂不益发荒谬？我不取这说法。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《非国语》上卷《三川震》录文，参校识典古籍《唐柳河东集》《唐柳先生集》以及中国哲学书电子化计划《国语·周语上》。保留底本的「幽王三年」「是失其所」「三竭」等异文。伯阳父的引语按文意由「周将亡矣」连至「不过其纪」。正文「㸑」「𣸣」「其闲」分别采用参校本通行字形「爨」「濆」「其间」。分节、注释、今译为本阅读版所编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E9%9D%9E%E5%9C%8B%E8%AA%9E#三川震">《非国语》上卷《三川震》</a>：《柳河东集》录文底本，所引《国语》与「非曰」俱全。</li><li><a href="https://www.shidianguji.com/book/HY0627/chapter/1koev7jqyom5f">《唐柳河东集》之《三川震》</a>：参校三年、三川竭及十年等异文。</li><li><a href="https://www.shidianguji.com/zh/book/NA13050/chapter/1m47iza403ll6">《唐柳先生集》卷四十四</a>：参校二年、十年、三川竭及「爨」「濆」。</li><li><a href="https://ctext.org/guo-yu/zhou-yu-shang/zhs">《国语·周语上》</a>：查阅「西周三川皆震」记载，比较与柳宗元所引文字的差异。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

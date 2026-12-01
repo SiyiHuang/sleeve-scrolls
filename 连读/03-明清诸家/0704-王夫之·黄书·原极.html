@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>黄书·原极 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAT8AA8AAAAACgQAAASpAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYQmGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGG/kIUZRMTpPgR4Jx4/jliJFo6EFHFea/4Pl899q50qOkDrJLwLyA/LUsp+rUlzotDxOOX6IQwajYb0qi90lyYFjaYS3Rye4npCiw8de9pvtmKVQpWMc/aEgDFsvbtP0vhXrfCZUrVot3vghdo0o3oet044ed+MDoHrVpNhY2F+LWz3ztlRAgwgi6C8JNap3JyXcfxeYkNwLXJ7ll3Dz59pnNjrGJnyl+knMFgCJArkev/jtAX+YQ79ov8a8R3Qh2VgiQWraN1IzVyVO2jiRoy1f2/MnuDZRjtx4HCDMioBCR1HakaMy4LLfaUvta2Z80IeK91PGyvOzVTq6XI16u8vK0lx6wpRx9scaL3vlfBXNLUXPnficvB3zfeTRvx5n3nKLeHqeI+TCBsEgodvDs1Sdee80v9B7XHP3iFUgv+zQieibdEndAPN31gR3i9MmVLOfSXOv+H6TgG1/lCLxSU285bnA5JIoiXbfpdm7sugt2Ly5xrOzPxpbQq9VyyNDxP7//P01GRIL5X6UU4M/7ICgR9SQ2P93NsZ1smyamzfBwj5Xdl3TPtaMbm36hMTahqY2xlcrsmXd4/NZZpsyvn5nIRRN72xb5xEYMze0Hjpzcu8uGntc1cf1NsYgZ86FdFNp4f+39e5nnTccPbEfTKfzy3IqUseW6V+zQYcfsfcM2zjl3/szNE3cjZuy7tlVo58kdJ7eeith2L8elNDMZtnd4wOixM+bn7pi9d+zGGbv2Ht1rmhj+di0+tnKfjWmRboab9PB7Nt1kGXnXbm/+ddhmhWNRIlEJnusU2+BdSvQKwtnrvOuJL+Yk/58SXIgA0WSTi5yWt0UIAPg+AHC7m9DstOXVeDVejVfj1TaqNhdws9YfygaCoFapHkBr+CvpRyVpCqpAkIJRoaF5+/bNaeC/gXb9FRBYIS4gACpPfQ24hBDQEyaBgEpGE22ZHbBmgxLUlV/LzwVBACWhyBelfu4fV+e/iNa/AXx1YV1V848o5p/Vz3ULQKMAEAisePUd6N8oRkH9HKEgBSGH+JPSARQQxSQ0EogCukCTWyhCF7cilhlrdffagOkOMoRl7hAuf7hj1DaJvkssVfQBTuJSiQpUpAplPVnJvK80oEhHVhB4Z1EUV4qf375U9mHYj+CjIVt+H3zGNhDaQWBMI5CNDQk0MNwIMnk2GGEGCZKNcCDEJyAgIs1CFA2hdkDQlz6YDUrgBreYNUSPGtABziSjpoyBsZiAMLkFvKCnJiw2UXMNkZJhkBiUPVmcP4B8/IZNgzgJ6YCH0yEBKJYGsk0dmO9zx8xbYX1nJvheUBcQxPLOAUHSoVkR/RWPogmUByzRPioaA031CJSa0YPvi+eaJhr6piamtmhkpKiXb6rOcXHfCCjr66mMhGash4EaJoNLoK2JxTXyyNaS0JfgjFwpSHpEnWbbNr9hJ+ST+egR6nccGIgbkmOVxmaMIDgRiZ+SkoEAJ9yFbUIyE5N6jOmnAaKOK4zylYns5gCOs2vBEfGImEcNGcRkmexu5LsASZ6+dptLkY9ifsMna87kZ0DpOKfg1V+skkGJ5/TfV87NydcSXuoxED/QSwAAAA==) format("woff2");unicode-range:U+2B4E7;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">黄书·原极</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">《黄书》原极第一</span></p>
+  <p class="book-intro">《黄书》开篇从天地万物各有其类的观察，推论君长的责任，并以周代封建和春秋霸政为例。王夫之以亡明后的华夷观理解政治秩序，文中“夷狄”等称谓及其判断属于这一思想语境。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>天地化生万物，又使万物各有所分</span></a></li><li><a href="#section-002"><span>三维与君长的由来</span></a></li><li><a href="#section-003"><span>周室既衰，孔子关切何在</span></a></li><li><a href="#section-004"><span>周代如何依靠诸侯彼此支援</span></a></li><li><a href="#section-005"><span>《春秋》何以肯定霸主的部分功绩</span></a></li><li><a href="#section-006"><span>预见祸端，把制度留给后世</span></a></li><li><a href="#section-007"><span>以蚁群收束、反说君主之私</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">天地化生万物，又使万物各有所分</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫观初始于天地者，岂不大哉！洋洋乎金以铣之，木以干之，土以敦之，火烜、风挠、水裹以烝化之，彼滋此孕以繁之，脉脉门门，泮涣搏翕以离合之，故盛德行于无疆而不知其届也。然而清其族，绝其畛，建其位，各归其屏者，则函舆之功所以为虑至防以切。是故山禽趾疏，泽禽趾幂，乘禽力横，耕禽力枞，水耕宜南，霜耕宜北，是非忍于其泮散而使析其大宗也，亦势之不能相救而绝其祸也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">铣：</span>金属的明亮、坚利；一说这里表示修饰使光泽。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">烜、挠：</span>烜，晒、使之热；挠，扰动。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">泮涣搏翕：</span>泮涣，分散；搏翕，聚合。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">畛：</span>界限，原指田间道路。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">函舆：</span>包容、承载万物的天地。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">趾幂：</span>趾间有膜。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>考察万物从天地开始，规模岂不广大！浩浩荡荡，金使它坚明，木支撑它，土培厚它，火以热力、风以其鼓动、水以浸润蒸养使它变化。此长彼孕，以至繁多；各按脉络门类生长，散则分开，聚则合在一起。所以造化的盛德施行无边，不知到哪里才算尽头。然而天地又使各族明晰、界限分明，给它们立定位置、各有屏障。这是天地生成万物的功力，也是考虑周至、防备切实的办法。因此山禽脚趾疏开，水泽禽类的趾间有膜；供人乘骑的畜类力量横向发出，供人耕田的畜类力量顺直向前；用水耕种利于南方，霜寒条件下的耕作适合北方。天地并不是狠心要让万物分散、拆离共同的根源，而是有些情势下不能彼此救助，分别处置才可阻断祸患。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">三维与君长的由来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故圣人审物之皆然而自畛其类，尸天下而为之君长。区其灵冥，湔其疑似，乘其蛊坏，峻其墉廓，所以绝其祸而使之相救，故曰“圣人与天地合德”者，岂虚构哉！夫人之于物，阴阳均也，食息均也，而不能绝乎物。华夏之于夷狄，骸窍均也，聚析均也，而不能绝乎夷狄。所以然者何也人不自畛以绝物，则天维裂矣。华夏不自畛以绝夷，则地维裂矣。天地制人以畛，人不能自畛以绝其党，则人维裂矣。是故三维者。三极之大司也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">尸：</span>占其位而主持。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">湔：</span>洗除、清理。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">墉廓：</span>城墙、外围。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">三维、三极：</span>作者以人与物、华夏与其他地域、人群的界限，分别维系天、地、人之纲纪。极，统摄一方的纲纪。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">骸窍：</span>骨体和感官等孔窍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人明察万物都是如此，便为所属的群体划定界限，主持天下而做君长。他区分明灵与幽暗，清除疑似混杂，趁腐朽败坏尚可整治，筑高城墙、加固周边，是要隔绝祸患，使其中的人能互相救助。因此说“圣人和天地的德相合”，岂是虚构？人与别的生物同受阴阳之气，同样有饮食呼吸，但人和物的分别不能因此抹掉；华夏与作者所称的夷狄，同样有肢体孔窍，同样会聚会散，却不能因此取消彼此的区别。为什么？在作者看来，人若不自立界限来分别于物，天的纲纪便会撕裂；华夏若不自立界限来分别于夷狄，地的纲纪便会撕裂；天地用界限安排人的处境，而人自己不能按界限隔开异党，人的纲纪也会撕裂。因此，这三种界限是天、地、人三大纲纪的根本依据。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">周室既衰，孔子关切何在</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者，周之衰也，誓谐替，刺雅兴，镐京沦，东都徙，号祭存，纲纽佚，诅盟屡私，数圻日兼，故抱器服而思烹溉者，日恻恻然移玉之为忧。而圣人之所深长思者，或不在此，作春秋，明王道，内中夏，外戎狄，疑号者正其辜而终徕之，外会者斥其贱而等摈之。夫周之衰，非有匈奴、吐蕃、契丹、鞑靼以为之外逼也，陆浑、吾离、允姓、侨如之族种不能配中国之一名都也，燕之北鄙，秦之西陲，未尝晨夕于奔命也。葵邱束牲而小白求三脊之茅，城濮馆毂而重耳干隧道之请，周之玉步将上逼之为兢兢，而圣人终不以彼忧易此恤者，则其故何也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">镐京、东都：</span>西周旧都镐京；平王东迁洛邑。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">刺雅：</span>《诗经·雅》中讽刺时政的诗，泛指此类讽谏。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">移玉、玉步：</span>这里以玉的移易及天子行步喻天子之位与王权。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">小白、三脊之茅：</span>齐桓公名小白；祭祀滤酒所用的包茅。齐伐楚以包茅不贡为辞，事见《左传·僖公四年》。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">重耳、隧道之请：</span>重耳即晋文公，曾向周王请求使用天子葬礼的下葬隧道，见《左传·僖公二十五年》，具体发生在城濮战事之前。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>昔日周室衰弱，誓约和谐的盛治消退，讽谏的诗篇兴起；镐京陷落，王都东迁，天子的名号和祭祀还在，纲纪却已散失。诸侯屡以自家利益盟誓，王畿与各地日被兼并。所以身带礼器服饰而图得到王权的人不断出现，周室日日忧愁天子之位被夺。圣人深思远虑的重点，却并非全在这里。孔子作《春秋》以明王道，将中原诸国归入内部、戎狄归在外部；名号可疑者先正其罪，最后仍依条件招来；以外者参与会盟时，则指出其地位并加以拒斥。周衰之际，并没有后来匈奴、吐蕃、契丹、鞑靼一类的大势力来从外逼迫，陆浑、吾离、允姓、侨如这些部族连华夏一座大城都抵不上，燕北和秦西也不曾朝夕疲于奔命。葵丘会盟时拴着祭牲，齐桓公以进献三棱茅草的问题问罪；联想到城濮战事与晋国的强势，晋文公还曾请求以天子用的地道下葬。这样看来，周室天子之位受到强国逼迫，似乎更须戒惧。圣人却始终不拿王室受逼的忧虑来取代华夷边界的忧虑，其中缘故何在？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">周代如何依靠诸侯彼此支援</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文武之兴，昕履牧率，夕步天祚，滥唐沿虞，服夏裼商，承建列侯，各君分长，山河塞厄际蛮戎夷貊者，昔之天下也。既规规然惴其旁午，复鼎鼎然虞其上下，诸侯或僻介荒小，用寡捍强，以小藩大，势诎于所守，力仅于所争，固未尝不纠回蜿蜒于圣王之心。夫廷万国，一君长，挟尺捶而奔役四宇，功施𫓧钺，烂然开于共主而天下弗分其功名，圣人岂异人情而不欲此哉！然而山、河以西，师旦分牧。函、崟以东，召奭代理。五侯九伯，州长连率，经纬缝紩，割制员幅者，使之控大扶小，连营载魄。是故偏方远服，不受孤警。连城通国，若运揽臂。则周之盛王所以维系神皋，摈拒夷类者，意未有所弛而权不可得而衰。夷、厉而降，牧长无命，纲维溃破，锋矢寻于同仇，牖户薄于外御。是故孤竹蹙燕，淮夷病杞，鄋瞒、义渠侮齐，宋而窥河、渭，然而天子不能命伯。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">牧率：</span>牧长、首领。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">滥唐沿虞：</span>这里指继承唐尧、虞舜的制度传统。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">师旦、召奭：</span>即周公旦、召公奭。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">五侯九伯：</span>分封、征伐体系下拥有区域权责的诸侯与方伯。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">经纬缝紩：</span>以织、缝形容把地方各区彼此联结。紩，缝。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">神皋：</span>神州大地，指中原。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周文王、武王兴起，先行牧长的责任，继而承受天命。他们沿袭尧、舜，继夏而替商，封建诸侯，使各国有自己的君长。依山河、关塞等险要，与蛮、戎、夷、貊相接的，就是古时的天下。圣王既反复担忧诸方交错，还不断为国内上下的安危考虑。有的诸侯虽在偏僻小邦，却得以少挡强，以小邦守卫大国，形势受限于防守的地段，力量刚够用于争战，这种艰难从来萦绕圣王之心。让万国都来朝服一个君长，手持短鞭便使四方奔走效役，斧钺征伐的功业，显赫地归于共主、天下无人分这功名，圣人岂能全离人情而不想这样？然而山河以西，以周公旦分任治理；函地险关以东，由召公奭代理。设置诸侯、方伯、州长、连率来统合经纬、划分区域，是让他们控驭大国、扶持小国，互相联络，在各处支援。因此偏远地方不必孤立面对警急，城邑诸国彼此贯通，如挥动自己的手臂。周代盛王维系中原、抵挡外族的安排，目标不曾松懈，权力也不致衰弱。自周夷王、厉王以后，地方的首领不受王命，纲纪破坏，武器用于与同类互攻，防御外敌的门户日益薄弱。所以孤竹逼迫燕国，淮夷困扰杞国，鄋瞒、义渠轻侮齐、宋并窥伺河、渭地区；天子却无力命立主持一方的伯长。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">《春秋》何以肯定霸主的部分功绩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>列侯之彊大者矫激奋起，北斥南征，故斩令支，轹卑耳，拓西戎，刈潞氏者，犹赫赫然震矜其功以张赤县之帜。彼其左旋右携，夸武辟疆者，虽不足以与圣王权衡三维，裘领八极之盛心，而圣人犹将登进之，为稍持其祸而异于澌灭也。是以周之天子赐肵俎，锡彤弓，命随会，攽黻冕，贺任好，播金鼓，而不见讥于春秋。故曰“其事则齐桓、晋文，其义则某窃取之矣”，盖进之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">令支、卑耳：</span>令支为古国；卑耳为古山名。这里都涉及北方用兵。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">潞氏：</span>春秋时赤狄的一支，后为晋灭。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">澌灭：</span>像水流消尽，比喻完全灭亡。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">肵俎、彤弓：</span>肵俎本为祭祀时陈肉的器具，这里指天子所颁祭品；彤弓为红弓，是赏赐征伐之权的礼器。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">随会、任好：</span>随会即士会，晋大夫；任好为秦穆公名。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>一些强大的诸侯挺身而出，向北抵御、向南征讨。诛令支、越卑耳、开拓西戎、讨灭潞氏等人，犹能显扬威名，以这些功业来张立中原的旗帜。他们纵横运用兵力，凭武力拓宽疆界，虽不能与圣王衡量天地人三维、统摄八方的盛大用心相提并论，圣人仍愿肯定他们，因为多少阻住了祸患，使秩序不致完全毁灭。因此周天子赏给祭肉、赐红弓，任命随会、颁礼帽礼服，为秦穆公祝贺、颁示金鼓，这些并没有受到《春秋》讥斥。所以说，《春秋》所记的是齐桓、晋文的史事，里面的义理，则是我所选择采取的，这是对他们的肯定。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">预见祸端，把制度留给后世</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫奠三极，长中区，智周乎四皇，心尽乎来许。清露零柯而场圃入保，片云合岱而金堤戒滥，吴呼好冠而晋视命圭，杞用夷礼而胄绌神禹，莫不逆警萌甲而先靖宫庭。是故智小一身，力举天下，保其类者为之长，卫其群者为之邱。故圣人先号万姓而示之以独贵，保其所贵，匡其终乱，施于孙子，须于后圣，可禅，可继，可革，而不可使夷类间之。然后植其弱，掖其僵，扬其洁，倾其滓，冠昏饮射以文之，哭踊虞祔以哀之，堂廉级次以序之，刑杀征伐以整之，清气疏曜，血脉强固，物不干人，沴不侵祥；黄钟以节之，唱叹以浏之，故礼乐兴，神人和，四灵集，而朱草、醴泉相踵而奔其灵也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">来许：</span>尚待将来的后世。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">命圭：</span>天子依身份授予诸侯的玉制礼器。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">胄绌神禹：</span>杞国君为夏禹后裔；“绌”同“黜”，指被降抑。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">虞祔：</span>虞是安葬后安灵之祭；祔是把亡者附祭于先祖。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">黄钟：</span>古乐十二律之一，又是定律的基准。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">四灵：</span>传统以麟、凤、龟、龙为四灵。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>要安定三大纲纪而为中原的君长，智慧须周及历代古圣，心思须尽到未来。清露将落到枝条上时，晒场的收成已入仓保藏；一点云聚到泰山时，坚固的堤防已戒备漫溢。吴人说喜欢华冠，晋人便审察所授命圭与礼制；杞国采用外族礼仪，神禹的后裔便因而被国家秩序黜抑。这些都是预察刚萌生的端倪，先使朝廷安定。个人智力虽有限，却以力量承担天下，能保卫族类的才做君长，能守护群体的才做依靠。圣人先召告天下百姓，在其中立一独尊的君位，再保护它所应保护者，匡救它最后可能酿成的坏局，把责任留给子孙，也有待后来的贤明者。这个君位可以禅让、可以继承、也可以易姓变革，但照作者的观念，不能让外族从中隔断。然后扶植弱者，搀起倒下者，提拔清洁者，铲除污浊者；以冠礼、婚礼、乡饮、射礼来教化，以居丧哭踊、虞祭与祔祭表达哀思，以堂阶等第定尊卑，以刑罚征伐整治不顺。这样清气舒展光明，血脉强健稳固，异物不干犯人，灾异不侵入祥和；用黄钟调节，用歌咏使乐音清亮。于是礼乐兴起，人与神明和谐，四灵归集，朱草和甜泉等祥瑞也接连显现。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">以蚁群收束、反说君主之私</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今夫玄驹之右君也，长其穴壤，而赤蚍、飞蚹之窥其门者，必部其族以噬杀之，终远其垤，无相干杂，则役众蠢者，必有以护之也。若夫无百祀之忧，鲜九垓之辨，尊以其身于天下，愤盈俦侣，畛畔同气，猜割牵役，弱靡中区，乃霍霍然保尊贵，偷豫尸功，患至而无以敔，物逼而无以固，子孙之所不能私，种类之所不能覆，盖王道泯绝而春秋之所大慭也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">玄驹、赤蚍、飞蚹：</span>此处分别指黑蚁、赤色大蚁、有翼飞蚁。识典录为“元驹”“飞螱”。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">右君：</span>尊护、扶持君长；识典录作“有君”。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">百祀：</span>许多代，祀为年。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">九垓：</span>泛指广大疆域。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">敔：</span>在这里通“御”，抵挡。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">慭：</span>底本作“慭”，识典作“憖”；据语势按为之不忍、痛惜解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>黑蚁拥护君长，向外扩展自己的穴土；赤蚁、飞蚁来窥探门口，黑蚁必率其群围咬它们，最后使其远离蚁垤而不相混杂。由此可见，能率领群生的，必有办法保护它们。至于没有为百世后担忧的心，缺少统观广大地域的辨识，却只想让自己的地位尊于天下，猜忌、排斥同伴，隔绝同类，割裂辖域并到处征役，使中原日渐疲弱；还披着威势保存尊贵，偷享逸乐，把持功名。患难来了却无从制止，外力逼来却不能守固，子孙不能把天下保作自己所有，族类也不能彼此庇护。王道就此泯灭，这是《春秋》最为忧伤的事。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《黄书》简体录文为底本，收录〈原极第一〉全文。为便于手机阅读，按句意分节，维持原文次序。识典古籍录“水裛”“耕禽力纵”，底本作“水裹”“耕禽力枞”；“玄驹之右君”在识典录为“元驹之有君”。保留底本文字，选择可通的解释。专名及数个古奥譬喻按上下文译，译文有存疑余地。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E9%BB%83%E6%9B%B8#%E5%8E%9F%E6%A5%B5%E7%AC%AC%E4%B8%80">维基文库《黄书》</a>：原极（底本）</li><li><a href="https://www.shidianguji.com/book/CADAL02091846/chapter/1lb4rwy8bwf7k">识典古籍 ·《船山遗书》本《黄书》</a>：原极（古籍本录文与书影，对校）</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

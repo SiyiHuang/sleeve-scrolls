@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>狄仁杰 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">狄仁杰</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第三十六篇</span></p>
+  <p class="book-intro">并看汉廷除诸吕与唐廷恢复李氏继承的过程。苏辙讨论政治力量悬殊时，直谏和等待时机可能各有什么结果。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>在权力方盛时争辩</span></a></li><li><a href="#section-002"><span>狄仁杰为何等待</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">在权力方盛时争辩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>母后临朝，据人君之地而私其亲。有志之士，将欲正之，常患不克。汉吕后欲王诸吕，王陵以高帝旧约争之曰：「非刘氏而王，天下共击之！背之不可。」言虽直，不见省。陵幸而不死，亦废不用。唐武后废庐陵王，立豫王。豫王虽在位，未尝省天下事。徐敬业为之起兵于外，裴炎争之于内，皆不旋踵为戮。何者，位尊权重，臣下所无奈何，势必至此也。惠帝之亡也，陈平听张辟疆计，封王诸吕，吕后安之。故平与周勃得执将相之柄，以伺其间。后复听陆贾，交欢周勃。将相之权不分，故周勃得入北军，左袒一呼，而吕氏以亡。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">王诸吕：</span>封吕后族人为王。“王”作动词。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">省：</span>知悉并采纳。此处读 xǐng。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">左袒：</span>脱出左臂，以示站在刘氏一方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太后领朝政，居君位而偏爱自己的亲族。有志之士想纠正，常担心不能成功。吕后想给吕氏封王，王陵拿高帝旧约争辩，非刘氏封王，天下共击之，不可违约。话虽直，吕后不听。王陵没被杀，却被废而不用。唐武后废庐陵王，立豫王。豫王虽即位，没管过天下政事。徐敬业为此在外起兵，裴炎在内同太后争辩，都马上被杀。位高权重，臣下无可奈何，势必到这一步。汉惠帝死，陈平听张辟疆的计谋给吕氏封王，吕后因此安心。陈平同周勃才得以掌将相实权，伺机行事。后来又听陆贾建议，与周勃结好。将相不分心，周勃能进入北军，呼喊袒露左臂，吕氏因而灭亡。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">狄仁杰为何等待</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>豫王既立，武后革命称帝，追尊祖考，封王子弟，戕杀天下豪俊，志得气满，以为武氏有太山之安矣。狄仁杰虽为宰相，而未尝一言。及后欲以三思为太子，访之大臣，仁杰乃曰：「臣观天人未厌唐德。顷匈奴犯边，陛下使三思募士，逾月不及千人。及使庐陵王，不旬浃得五万人。今欲立嗣，非庐陵不可。」后怒罢议。久之，复召问曰：「朕数梦双陆不胜，何也？」对曰：「双陆不胜，无子也。意者天以此儆陛下耶。文皇帝身蹈锋刃，百战以有天下，传之子孙。先帝寝疾，诏陛下监国。陛下掩神器而取之十馀年矣，又欲以三思为后，且母子与姑侄孰亲？陛下立庐陵王，则千秋万岁血食于太庙。三思立宫庙，无祔姑之礼。」后感悟，即日遣徐彦伯迎庐陵于房州而立之。盖王陵、裴炎迎祸乱之锋，欲以一言折之，故不废则死。陈平、狄仁杰待其已衰而徐正之，故身与国俱全。惟吕后无子，亲止于侄，故没身而后变。武后有子，母子之爱，人情之所同，故老而自复。由此观之，陈、狄之所以成功者，皆以缓得之也。然庐陵既立，而张易之、昌宗未去。仁杰犹置之不问，复授之张柬之，俟其恶稔而后取。岂以祸乱之根生于母子之间？不如是，则必至于毁伤故耶！老氏有言：「将欲歙之，必固张之；将欲弱之，必固强之；将欲废之，必固兴之；将欲夺之，必固与之。」是谓微明，柔胜刚，弱胜强。鱼不可以脱于渊，国之利器不可以示人。二公得之矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">双陆：</span>一种博戏，“无子”既可说棋子，也借指无儿子承续。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">血食：</span>享受宗庙祭祀。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">祔：</span>将亡者牌位附祭于祖庙。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>豫王即位后，武后改朝称帝，追尊祖先，封子弟为王，杀害天下豪杰，踌躇满志，觉得武家如泰山稳固。狄仁杰虽做宰相，没说过一句反对的话。后来武后想立武三思为太子，问群臣，狄仁杰才说，我看上天和百姓都还没有厌弃唐德。先前匈奴侵犯边境，让武三思募兵，一个多月不到一千人；换庐陵王，不到十天便有五万。若立继承人，只能立庐陵王。武后发怒停议。很久后召问，为什么屡梦玩双陆不赢？狄仁杰说，不赢是没有子，上天大概用这个警告陛下。太宗身临刀锋，百战得天下，传给子孙。先帝病卧，让陛下代管国政，陛下取得神器已有十多年，还想立武三思为后嗣，母子和姑侄哪个亲？立庐陵王，陛下永远在太庙享祭；立武三思，他的祖庙没有附祭姑母的礼。武后醒悟，当天派徐彦伯到房州迎立庐陵王。王陵、裴炎迎着祸乱的锋头，想一句话扭转，所以或废或死。陈平、狄仁杰等势头衰落再慢慢纠正，国家、自身都得保全。吕后没有在世的儿子，亲情到侄子为止，所以身死才有变化。武后有儿子，母子之爱人之常情，因此晚年自己恢复李氏的继承。两人靠的是等待。庐陵王虽已立，张易之、张昌宗还没除去，狄仁杰仍不问，把事交给张柬之，等他们恶行累积再动手。大概祸根在母子之间，不这样就一定会有损伤吧？《老子》说，要使它收缩，必先张开；要使它衰弱，必先强大；要废掉它，必先兴盛；要夺取它，必先给它。这是微妙的明智，柔能胜刚，弱能胜强。鱼不能离开深水，国家有效的手段不可以显露给人。陈、狄两人领会了这个道理。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>四库本“武后废庐王”脱“陵”，据底本保留“庐陵王”。“先帝寝疾”四库本作“大帝寝疾”，都指唐高宗。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B704#%E7%8B%84%E4%BB%81%E5%82%91">《历代论》卷4·狄仁傑</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B710">《栾城后集》卷10</a>：四库全书本，参校篇目及正文</li><li><a href="https://ctext.org/dao-de-jing/wei-ming/zh">《老子·德经》第三十六章</a>：核对篇末“微明”“利器”等引语。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

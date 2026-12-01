@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>韩愈论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">韩愈论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">苏轼先问人为何尊崇圣人之道，再由仁爱的分际、祭祀和性情关系，检验韩愈的主张是否前后一致。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>声名与实益</span></a></li><li><a href="#section-002"><span>韩愈何以未尽其理</span></a></li><li><a href="#section-003"><span>孔门弟子怎样称赞老师</span></a></li><li><a href="#section-004"><span>仁爱有何分际</span></a></li><li><a href="#section-005"><span>喜怒哀乐是否属于性</span></a></li><li><a href="#section-006"><span>以老解《易》与学问的偏蔽</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">声名与实益</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣人之道，有趋其名而好之者，有安其实而乐之者。珠玑犀象，天下莫不好。奔走悉力，争斗夺取，其好之不可谓不至也。然不知其所以好之之实。至于粟米蔬肉，桑麻布帛，天下之人内之于口，而知其所以为美，被之于身，而知其所以为安，此非有所役乎其名也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">趋其名：</span>被名声吸引。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">珠玑犀象：</span>珠宝、犀角和象牙。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">内之于口：</span>送入口中。「内」读 nà，同「纳」。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">被之于身：</span>披在身上。「被」读 pī。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>对于圣人的道，有人追逐它的名声而喜爱它，有人安心体会它的内容而乐在其中。珍珠、犀角、象牙，天下人没有不喜欢的。他们跑来跑去，使尽气力争斗抢夺。这种喜爱可谓到了极点，但他们未必知道自己到底为什么喜欢。至于米粮蔬肉、桑麻衣帛，天下人吃下去便知道美味，穿在身上便知道舒适。这种喜爱并非由名声驱使。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">韩愈何以未尽其理</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩愈之于圣人之道，盖亦知好其名矣，而未能乐其实。何者？其为论甚高，其待孔子、孟轲甚尊，而拒杨、墨、佛、老甚严。此其用力，亦不可谓不至也。然其论至于理而不精，支离荡佚，往往自叛其说而不知。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">杨、墨、佛、老：</span>杨朱、墨翟、佛教和老子之学。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">支离荡佚：</span>散乱失序。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">自叛其说：</span>自己的论断与自己原先的主张冲突。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈对圣人之道，大概已懂得爱慕它的名声，却还不能真正安于其中。为什么？他立论很高，尊孔子、孟子极深，拒斥杨朱、墨翟、佛教和老子极严。用力也不可谓不深。然而论到义理时，他说得不够细密，论说支离散乱，往往背离自己的主张而不自知。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">孔门弟子怎样称赞老师</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者宰我、子贡、有若更称其师，以为生民以来未有如夫子之盛，虽尧舜之贤，亦所不及。其尊道好学，亦已至矣。然而君子不以为贵，曰：宰我、子贡、有若，智足以知圣人之污而已矣。若夫颜渊岂亦云尔哉！盖亦曰“夫子循循焉善诱人”。由此观之，圣人之道，果不在于张而大之也。韩愈者，知好其名，而未能乐其实者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">更称：</span>轮番称赞。宰我、子贡、有若赞孔子的记载见《孟子·公孙丑上》。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">圣人之污：</span>指圣人较浅近、容易看见的一面，「污」这里取低下之义。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">循循焉善诱人：</span>《论语·子罕》作「夫子循循然善诱人」。「循循」指有条不紊。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前宰我、子贡、有若接连赞扬老师，认为自从有人类以来就没有人像孔子这样伟大，即使贤明的尧舜也赶不上。他们尊崇道、喜爱学，已经做到了极处。然而君子并不因此特别看重他们，说这三个人的见识只能理解圣人较浅近的一面罢了。至于颜渊，难道也这样说吗？他说的是「老师有条不紊地善于引导人」。由此看来，圣人之道确实并不在于尽力张扬，把它说得极其宏大。韩愈就是懂得爱慕它的名声、还未能真正乐在其中的人。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">仁爱有何分际</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>愈之《原人》曰：“天者，日月星辰之主也。地者，山川草木之主也。人者，夷狄禽兽之主也。主而暴之，不得其为主之道矣。是故圣人一视而同仁，笃近而举远。”夫圣人之所为异乎墨者，以其有别焉耳。今愈之言曰“一视而同仁”，则是以待人之道待夷狄，待夷狄之道待禽兽也，而可乎？教之使有能，化之使有知，是待人之仁也。不薄其礼而致其情，不责其去而厚其来，是待夷狄之仁也。杀之以时，而用之有节，是待禽兽之仁也。若之何其一之！儒墨之相戾，不啻若胡越。而其疑似之间，相去不能以发。宜乎愈之以为一也。孔子曰：“泛爱众而亲仁。”仁者之为亲，则是孔子不兼爱也。“祭如在，祭神如神在。”神不可知，而祭者之心，以为如其存焉，则是孔子不明鬼也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">夷狄：</span>古代中原文献从自身立场称呼周边族群的词。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">笃近而举远：</span>笃厚于亲近者，并将这种关怀推及疏远者。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">相戾：</span>互相违背。「胡越」借指南北相隔甚远。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">发：</span>头发，借指极细的距离。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">泛爱众而亲仁：</span>《论语·学而》孔子语。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">祭如在：</span>《论语·八佾》之语。「明鬼」借指墨家关于鬼神的主张，参看《墨子·明鬼下》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈《原人》说：「天是日月星辰的主宰，地是山川草木的主宰，人是夷狄和禽兽的主宰。居于主宰地位却对所辖者施暴，便没有尽到主宰的责任。所以圣人同样以仁爱看待万物，厚待亲近的，也把仁爱推及疏远的。」圣人和墨家不同，正在于有分际。韩愈说「一视而同仁」，这样岂不是以对待华夏民众的方式对待夷狄，再以对待夷狄的方式对待禽兽了吗？教导人，使人获得能力，感化人，使人增长知识，这是对人的仁爱。礼数不薄而尽其情意，对离去的不加责难，对来归的厚待，这是对夷狄的仁爱。按时节猎取，节制使用，这是对禽兽的仁爱。怎么能把它们一概而论？儒家与墨家的主张彼此相背，其差异不亚于北方的胡地和南方的越地。但两家貌似相同之处，差别有时还不到一根头发那么细，难怪韩愈误认作一回事。孔子说：「广泛地爱众人，并亲近有仁德的人。」有仁德的人受特别亲近，据此便知孔子并不主张兼爱。「祭祀祖先，如同祖先在场。祭祀神灵，如同神灵在场。」神灵是人无从确知的，祭祀者心中却当作他们仿佛真在。因此孔子并不主张墨家所说的明鬼。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">喜怒哀乐是否属于性</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>儒者之患，患在于论性，以为喜怒哀乐皆出于情，而非性之所有。夫有喜有怒，而后有仁义；有哀有乐，而后有礼乐。以为仁义礼乐皆出于情而非性，则是相率而叛圣人之教也。老子曰：“能婴儿乎？”喜怒哀乐，苟不出乎性而出乎情，则是相率而为老子之“婴儿”也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">情：</span>这里是喜、怒、哀、乐等感情，与论者所划分的「性」相对。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">相率：</span>相随，相互带动。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">能婴儿乎：</span>《老子》第十章「专气致柔，能婴儿乎」，以婴儿比拟柔和纯一。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>儒者的毛病出在谈论人性：他们以为喜怒哀乐都从情感发出，不属于本性。然而有喜怒，才有仁义，有悲哀与欢乐，才有礼制与音乐。若把仁义礼乐都看作出自情感而与本性无关，就会相互带动着背离圣人的教诲。老子说：「能如婴儿一样吗？」假如喜怒哀乐都不是出于性而出于情，那么儒者便会相互带动着去做老子所说的「婴儿」。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">以老解《易》与学问的偏蔽</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>儒者或曰老、《易》，夫《易》，岂老子之徒欤？而儒者至有以老子说《易》，则是离性以为情者，其弊固至此也。嗟夫，君子之为学，知其人之所长而不知其蔽，岂可谓善学耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">曰老、《易》：</span>把老子与《周易》并提。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">说《易》：</span>解释《易经》。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">蔽：</span>见解的局限、偏蔽。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有些儒者把老子与《易》并提。《易》难道是老子一派的典籍吗？儒者竟有人用老子之学解释《易》。把情从性中分离出去，一路发展到这里确实就会产生这样的弊病。唉，君子治学，只知道那人的长处却不知道他的局限，能叫善于学习吗？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文取《东坡全集》维基文库单篇录文。与识典古籍《东坡先生全集》所见独立录文对读，繁简、标点有差异，末句该本作「岂可谓善学邪」，本册沿用底本的「耶」。底本「茍不」据对校本改作「苟不」，此处为假设连词。</p><p>《论语·子罕》今传作「循循然」，苏轼引文作「循循焉」，保留苏轼所引。《原人》的「一视而同仁」紧接「笃近而举远」，苏轼对其推论是本文的论辩立场。分节标题为今编，注释与今译本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E9%9F%93%E6%84%88%E8%AB%96">维基文库录文｜《韩愈论》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/HY0648/chapter/1kob6lrrn5c83">《东坡先生全集·韩愈论》</a>：对校录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8E%9F%E4%BA%BA">韩愈《原人》</a>：核对所引段落</li><li><a href="https://ctext.org/analects/zi-han/zhs">《论语·子罕》</a>：颜渊论学</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

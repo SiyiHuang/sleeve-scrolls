@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李贽"/>
+<title>答耿司寇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">答耿司寇</h1>
+  <p class="book-meta">明　李贽<span class="book-subtitle">《李氏焚书》卷一｜重刊传本全文</span></p>
+  <p class="book-intro">耿司寇即耿定向。李贽从朋友为何敢互相直言谈起，把读书、做官、置业等日常行事与讲学时的自我表述相对照，又托出他谈真机、取善和修身的一面。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>朋友相谏的难处</span></a></li><li><a href="#section-002"><span>两种不容已的本心</span></a></li><li><a href="#section-003"><span>从日常所行看道学所言</span></a></li><li><a href="#section-004"><span>舜如何向人取善</span></a></li><li><a href="#section-005"><span>规劝与回护</span></a></li><li><a href="#section-006"><span>学问、名号与官位</span></a></li><li><a href="#section-007"><span>以讲学前辈验其行</span></a></li><li><a href="#section-008"><span>把敬意落到修身</span></a></li><li><a href="#section-009"><span>求学的年月和工夫</span></a></li><li><a href="#section-010"><span>藏名与识人</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">朋友相谏的难处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>此来一番承教，方可称真讲学，方可称真朋友。公不知何故而必欲教我，我亦不知何故而必欲求教于公，方可称是不容已真机，自有莫知其然而然者矣。</p><p>嗟夫！朋友道绝久矣。予尝谬谓千古有君臣，无朋友，岂过论与？夫君犹龙也，下有逆鳞，犯者必死，然而以死谏者相踵也。何也？死而博死谏之名，则志士亦愿为之，况未必死而遂有巨福邪？避害之心，不足以胜其名利之心，以故犯害而不顾，况无其害而且有大利乎？若夫朋友则不然，幸而入，则分毫无我益；不幸而不相入，则小者必争，大者为雠，何心？老至以此杀身，身杀而名又不成，此其昭昭可监也。故予谓千古无朋友者，谓无利也。是以犯颜敢谏之士，恒见于君臣之际，而绝不闻之友朋之间。今者何幸而见仆之于公邪？是可贵也；又何幸而得公之教仆耶？真可羡也。快哉怡哉，居然复见愢愢切切景象矣。然则岂惟公爱依仿孔子，仆亦未尝不愿依仿之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">不容已真机：</span>内心自然发动，无法停住的真切动机。已，停止。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">逆鳞：</span>龙颔下反向生长的鳞片，触之会招致龙怒，比喻君主不可冒犯之处。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">相入：</span>对方肯接受劝告或教诲。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">愢愢切切：</span>恳切直言、相互劝勉。愢读 sī。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这一次承您教诲，可以称得上真讲学、真朋友。您不知为什么偏要教我，我也不知为什么偏要向您求教。这才叫作不由自己压得住的真心发动，自有一种说不清为何如此、自然便如此的情形。</p><p>唉，朋友之道久已断绝。我曾冒昧说过千古有君臣，无朋友，难道真是过分？君主像龙，颔下有逆鳞，触犯必死，然而冒死进谏的人接连不断。为什么？为进谏而死可以博得直臣之名，所以志士也愿去做；何况未必会死，还可能得到很大的好处。避害的心胜不过求名利的心，所以冒风险也不顾，何况并无危险，又有大利？</p><p>朋友之间情形却不同。幸而劝得了他，于我无半点利益；不幸他听不进去，轻则争执，重则结仇。谁会为了这个到老甘冒杀身之祸，死了又不能成名？这明明白白可以作为借鉴。我所以说千古无朋友，意思是这种事没有利可图。因此敢触怒对方而冒颜相谏的人，常见于君臣之间，在朋友之间几乎闻所未闻。如今多么幸运，我与您之间居然见到了这种情形，真是可贵。又何其幸运，能得到您的教诲，真令人羡慕。痛快啊，喜悦啊，居然重新见到直言恳劝的情景。既如此，岂只您愿向孔子学习，我又何尝不愿效法他？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">两种不容已的本心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>惟公之所不容已者，在于泛爱人，而不欲其择人；我之所不容已者，在于为吾道得人，而不欲轻以与人。微觉不同耳。公之所不容已者，乃人生十五岁以前，弟子职诸篇，入孝出弟等事，我之所不容已者，乃十五成人以后，为大人明大学，欲去明明德于天下等事，公之所不容已者博，而惟在于痛痒之末，我之所不容已者专，而惟直收吾开眼之功；公之所不容已者，多雨露之滋润，是故不请而自至。如村学训蒙师然，以故取效寡而用力艰。我之所不容已者，多霜雪之凛冽，是故必待价而后沽。又如大将用兵，直先擒王，以故用力少而奏功大。虽各各手段不同，然其为不容已之本心一也。心苟一矣，则公不容已之论，固可以相忘于无言矣。若谓公之不容已者为是，我之不容已者为非。公之不容已者是圣学，我之不容已者是异学，则吾不能知之矣。公之不容已者，是知其不可以已，而必欲其不已者为真不容已；我之不容已者，是不知其不容已，而自然不容已者非孔圣人之不容已，则吾又不能知之矣。恐公于此尚有执己自是之病在，恐未可遽以人皆悦之而遂自以为是而遽非人之不是也；恐未可遽以在邦必闻而遂居之不疑，而遂以人尽异学，通非孔孟之正脉笑之也。我谓公之不容已处若果是，则世人之不容已处总皆是；若世人之不容已处诚未是，则公之不容已处亦未必是也。此又我之真不容已处耳。未知是否，幸一教焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">《弟子职》：</span>今见《管子》，记弟子敬师、学习、起居诸礼。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">入孝出弟：</span>在家孝顺父母，在外敬爱长辈兄长。弟读 tì，通“悌”。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">明明德：</span>《大学》语，第一个“明”是彰明，后一个“明德”指本有的明德。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">待价而后沽：</span>等到合适的价钱才卖；这里说等到适合的人才传授。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">在邦必闻：</span>《论语·颜渊》里谈到在国中有名望。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>只是，您压不住的心愿是广爱众人，何人都要教；我压不住的心愿是替我们由之而行的道找个能承当的人，不欲随意传授，略觉不同。您热切要做的是人在十五岁之前读《弟子职》各篇所学的事，如在家孝顺、出门敬长；我热切要做的是十五岁成年之后学大人之学，要把人本有的明德彰显于天下。您热切要做的范围广，入手处却只在人情感受的细末；我热切要做的专一，径直要使人得着开眼明悟的成效。您那份本心，多有雨露的润泽，所以不用别人来请，也主动前来，像乡村里教蒙童的先生，因此费了许多气力，收效却少。我的多有霜雪的严厉，所以要待有相当的价值才肯出售，又像大将用兵，径直先擒住敌方的主帅，因此出力少，收效大。</p><p>两人的方法虽不同，但那种不能自已的本心是一样的。本心若一样，您对那股不能自已的劲头的说法，本来可以心照不宣。如果说您不能自已的事对，我的就错；您的属圣学，我的属异学，我便不能理解了。说您知道不能停止、一定不要停止才是真不能自已，而我说不出为什么停不下来、自己竟然止不住，就不属圣人孔子那种不能自已，这我也不能理解。怕是您在这里还有执守己见、以自己为是的毛病。恐怕不能因为众人欢喜，便立刻自以为是、遽断他人就有错；也不能因为自己在一国当中必有名声，便心安理得占住这位置，不加疑问，又把他人一概看作异学，讥笑人家都不是孔孟正脉。依我看，您这不能自已的心意果真都对，世人的不能自已也都可以为是；如果世人不能自已之处并非都对，您的也未必都对。这又是我真的按捺不住要说的话，不知对否，望您教我一教。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">从日常所行看道学所言</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>试观公之行事，殊无甚异于人者。人尽如此，我亦如此，公亦如此。自朝至暮，自有知识以至今日，均之耕田而求食，买地而求种，架屋而求安，读书而求科第，居官而求尊显，博求风水，以求福荫子孙，种种日用，皆为自己身家计虑，无一厘为人谋者。</p><p>及乎开口谈学，便说尔为自己，我为他人，尔为自私，我欲利他。我怜东家之饥矣，又思西家之寒。难可忍也。某等肯上门教人矣，是孔孟之志也；某等不肯会人，是自私自利之徒也。某行虽不谨，而肯与人为善；某等行虽端谨，而好以佛法害人。以此而观，所讲者未必公之所行，所行者又公之所不讲，其与言顾行，行顾言何异乎？以是谓非孔圣之训乎？翻思此等，反不如市井小夫，身履是事，口便说是事，作生意者但说生意，力田作者但说力田，凿凿有味。真有德之言，令人听之忘厌倦矣。</p><p>夫孔子所云言顾行者，何也？彼自谓于子臣弟友之道有未能，盖真未之能，非假谦也。人生世间，惟是四者终身用之，安有尽期？若谓我能，则自止而不复有进矣。圣人知此最难尽，故自谓未能，己实未能，则说我不能，是言顾其行也。说我未能，实是不能，是行顾其言也。故为慥慥，故为有恒，故为主忠信，故为毋自欺，故为真圣人耳。不似今人全不知己之未能，而务以此四者责人教人。所求于人者重，而所自任者轻，人其肯信之乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">言顾行，行顾言：</span>《中庸》语，言谈须照顾所行，行为须符合所说。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">子臣弟友：</span>用四种身份概括侍奉父亲、君主、兄长，以及与朋友交往。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">慥慥：</span>诚实厚道，笃实践履。慥，zào。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">主忠信：</span>以真诚和守信为主。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>且看您的日常行事，并没有什么特别不同于人。人人如此，我也如此，您也如此。早到晚、自懂事到如今，同样种田求吃饭，买地栽种，盖房求安居，读书求考取功名，做官求地位显达，又四处挑风水，想让子孙得福。天天做的各样事情，都为自己和家庭盘算，没有一丝是替别人谋划。到开口谈学问，却说：“你为自己，我为别人；你自私，我要利他。我怜悯东家挨饿，又想西家挨冻，怎么能忍心呢？某某肯上门教人，这是孔孟的志向；某某不肯和人交接，是自私自利一流。某人行为虽不够端谨，却肯助人为善；某人行为虽端正，却爱拿佛法害人。”从这里看，所讲的未必是您所做的，您做的又不谈，离言谈顾及行为、行为顾及言谈有多远？我们可以说这就不是孔子的教诲了吗？翻过来想，这等话反不如街市寻常人讲得实在：身在做什么事，口里就说什么事，做生意的只说生意，种田的只说种田，句句确切有味，确是有德者的话，叫人听得忘了厌倦。</p><p>孔子说言谈顾及行为，是什么意思？他自己说当儿子、臣子、弟弟和朋友的道理，有他做不到的，是真做不到，并非装着谦逊。人活在世上，这四项终身都要用，哪里有穷尽的一天？一说自己能做到，就会停住，再无进步。圣人知道最难做全，所以自己承认未能。实在没有做到，就说自己不能，这是言谈照应行为；自己说未能，实际果然未能，这是行为照应言谈。这便是诚笃，这便是恒常自守，这便是重忠信、无自欺，这才是真圣人。不像如今的人，全然不知自己哪些做不到，一味拿这四项责备人、教训人。要求别人的重，自任的轻，别人肯信他吗？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">舜如何向人取善</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣人不责人之必能，是以人人皆可以为圣。故阳明先生曰：满街皆圣人。佛氏亦曰：即心即佛，人人是佛。夫惟人人之皆圣人也，是以圣人无别不容已道理可以示人也，故曰：予欲无言。夫惟人人之皆佛也，是以佛未尝度众生也。无众生相，安有人相；无道理相，安有我相。无我相，故能舍己，无人相，故能从人。非强之也，以亲见人人之皆佛，而善与人同故也。善既与人同，何独于我而有善乎？人与我既同此善，何有一人之善而不可取乎？故曰自耕稼陶渔，以至为帝，无非取诸人者。后人推而诵之曰：即此取人为善，便自与人为善矣。</p><p>舜初未尝有欲与人为善之心也，使舜先存与善之心以取人，则其取善也必不诚，人心至神，亦遂不之与，舜亦必不能以与之矣。舜惟终身知善之在人，吾惟取之而已。耕稼陶渔之人，既无不可取，则千圣万贤之善独不可取乎？又何必专学孔子而后为正脉也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">予欲无言：</span>《论语·阳货》载孔子有意不说教，并以四时行、百物生来回应子贡。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">相：</span>佛教用语，此处着重指心所执着的分别和表象。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">耕稼陶渔：</span>《孟子·公孙丑上》言舜从耕田、制陶、捕鱼到做帝王，都取善于人。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">取人为善：</span>采纳他人的长处来做好事。下文“与人为善”是在取善的过程中赞助、成全他人的善。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人不要求别人一定当下做到，因此人人都有可能成为圣人。阳明先生才说“满街皆是圣人”，佛家也说“此心即佛，人人是佛”。正因人人都可以是圣人，圣人没有另一套非讲给别人不可的道理，所以说“我想不说话”；正因人人都可以是佛，佛也未尝把众生当成对象去救度。不执着有众生之相，哪里还有人相？不执着道理之相，哪里还有我相？没有我相，才能舍掉己见；没有人相，才能跟从别人。此非强作，而是亲见人人可以是佛，在善这件事上自己与别人一样。善既与人相同，岂只有我才有善？人与我同有此善，哪里有一个人的善是不能采纳的？所以说，舜从种田、制陶、打鱼一直到做天子，没有什么善行不是从别人处取得的。后人推演这话说，正因取法他人的善，便已在成全他人行善了。舜起初没有存心要来给人行善；若先存了这个心再向人取善，取就一定不诚。人心极有灵性，对方也就不会给他，舜也无法以此成全别人。舜一辈子只知道善也在别人那里，我只管从那里取而已。连种田、捕鱼、做陶器的人身上都能取善，难道独有千圣万贤的善不可取？又何必只学孔子才叫作正脉？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">规劝与回护</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫人既无不可取之善，则我自无善可与，无道可言矣。然则子礼不许讲学之谈，亦太苦心矣。安在其为挫抑柳老，而必欲为柳老伸屈，为柳老遮护至此乎？又安见其为子礼之口过，而又欲为子礼掩盖之邪？公之用心，亦太琐细矣。既已长篇大篇，书行世间，又令别人勿传，是何背戾也？反复详玩，公之用心，亦太不直矣。且子礼未尝自认以为己过，纵有过，渠亦不自盖覆，而公乃反为之覆，此诚何心也？古之君子，其过也如日月之食，人皆见而又皆仰；今之君子，岂徒顺之，而又为之辞，公其以为何如乎？</p><p>柳老平生正坐冥然寂然，不以介怀，故不长进。公独以为柳老夸，又何也？岂公有所憾于柳老而不欲其长进邪？然则子礼之爱柳老者心髓，公之爱柳老者皮肤，又不言可知矣。柳老于子礼为兄，渠之兄弟尚多也，而独注意于柳老，柳老又不在仕途，又不与之邻舍与田，无可争者，其不为毁柳老以成其私，又可知矣。既无半点私意，则所云者，纯是一片赤心。公固聪明，何独昧此乎？纵子礼之言不是，则当为子礼惜，而不当为柳老忧。若子礼之言是，则当为柳老惜。固宜将此平日自负孔圣正脉不容已真机，直为柳老委曲开导。柳老惟知敬信公者也，所言未必不入也。今若此，则何益于柳老？柳老又何贵于与公相知哉？然则子礼口过之称，亦谓无可奈何，姑为是言以逭责耳。设使柳老所造已深，未易窥见，则公当大为柳老喜，而又不必患其介意矣。何也？遁世不见知而不悔，此学的也。众人不知我之学，则我为贤人矣，此可喜也。贤人不知我之学，则我为圣人矣，又不愈可喜乎？圣人不知我之学，则吾为神人矣，尤不愈可喜乎？当时知孔子者唯颜子，虽子贡之徒亦不之知，此真所以为孔子耳，又安在乎必于子礼之知之也，又安见其为挫抑柳老，使刘金吾诸公辈轻视我等也邪？我谓不患人之轻视我等，我等正自轻视耳。区区护名，何时遮盖得完邪？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">子礼：</span>周友山，字子礼，与周柳塘为兄弟。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">柳老：</span>周柳塘。后文“柳塘”是同一人。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">如日月之食：</span>以日月食喻君子的过错人人可见，改过之后仍为人所仰望。见《论语·子张》。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">逭责：</span>逃避责备。逭，huàn。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">所造：</span>学问、修养所达到的境地。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">学的：</span>为学的目标，“的”指箭靶。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">刘金吾：</span>称刘姓任金吾一类武职者。金吾为官名。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>既没有什么人的善不可取，我自身也就没有独占的善可以给人，没有只能由我来讲的道。这样看来，子礼不赞成这一类讲学，可称是用心良苦了。哪里看出他有意贬抑柳老，以致您非要替柳老伸冤、回护到这番地步不可？又哪里看出是子礼的口误，以致您要给他遮掩？您用心也太细碎了。既写了长篇的书信传人世间，又吩咐人不要传，是何等前后抵牾！再细想几遍，您用心也太不直了。子礼并没有承认自己犯了过错，纵然有，他也不自己遮盖，您反倒给他遮盖，这是什么心思？古代君子犯错，像日月被蚀，人人都看见，改过后又人人仰望。如今的君子何止是顺着过错不改，还替它找说辞，您以为如何？</p><p>柳老平生正因深默寂静，对事情不放在心上，所以没有长进；您偏当成是柳老的长处，又为什么？难道您对柳老心有不满，不想他长进？可见子礼爱柳老深入骨髓，您的爱只在皮表，不说也能知道。柳老是子礼的兄长，子礼兄弟还多，却独独关心柳老。柳老又不在仕途，与他没有邻近房舍田地可争。他不是毁柳老以遂自己私愿，也可见了。没有半点私意，所说的纯是一片赤诚。您素来聪明，怎会独独没看清这一点？就算子礼说得不对，应该为子礼惋惜，用不着为柳老担心；如果他说得对，就该为柳老惋惜。您本应该拿平日自许有的孔子正脉、不能不发动的真心，直截地把曲折道理讲给柳老听。柳老一向敬重信任您，您的话未必听不进去。如今这样做，于他何益？柳老又何必以同您相知为可贵？所以说子礼口误，实际是没办法了，姑且这么说以逃避责难。</p><p>假若柳老所达到的境界已深，别人不易看见，您该大为柳老高兴，也不用担心柳老介怀。为什么？避世而无人识得，也不感后悔，这是为学的目标。一般人看不懂我的学问，我大概到贤者之境，值得高兴；贤人还看不懂，我大概到圣人之境，岂非更加可喜；圣人也看不懂，我大概到神人之境，岂非越发可喜！当年懂孔子的唯有颜回，子贡这些人也不懂他，这正是孔子之所以为孔子的地方，哪里非要子礼懂得柳老呢？又从哪里可见他在贬抑柳老，让刘金吾等人轻视我们？我说不用担心人家轻视我们，我们正轻视自己呢。一点名声处处回护，什么时候遮掩得完？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">学问、名号与官位</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且吾闻金吾亦人杰也，公切切焉欲其讲学，是何主意？岂以公之行履有加于金吾邪？若有加，幸一一示我，我亦看得见也。若不能有加，而欲彼就我讲，此无益之虚谈，是又何说也？吾恐不足以诳三尺之童子，而可以诳豪杰之士哉？然则孔子之讲学非欤？孔子直谓圣愚一律，不容加损。所谓麒麟与凡兽并走，凡鸟与凤凰齐飞，皆同类也；所谓万物皆吾同体是也。而独有出类之学，唯孔子知之，故孟子言之有味耳。然究其所以出类者，则在于巧中焉。巧处又不可容力，今不于不可用力处参究，而唯欲于致力处着脚，则已失孔孟不传之秘矣。此为何等事，而又可轻以与人谈邪？</p><p>公闻此言，必以为异端人只宜以训蒙为事，而但借明明德以为题目可矣，何必说此虚无寂灭之教，以眩惑人邪？夫所谓仙佛与儒，皆其名耳。孔子知人之好名也，故以名教诱之。大雄氏知人之怕死也，故以死惧之。老氏知人之贪生也，故以长生引之，皆不得已，权立名色以化诱后人，非真实也。唯颜子知之，故曰夫子善诱。今某之行事，有一不与公同者乎？亦好做官，亦好富贵，亦有妻孥，亦有庐舍，亦有朋友，亦会宾客，公岂能胜我乎？何为乎公独有学可讲，独有许多不容已处也。我既与公一同，则一切弃人伦，离妻室，削发披缁等语，公亦可以相忘于无言矣。何也？仆未尝有一件不与公同也，但公为大官耳，学问岂因大官长乎？学问如因大官长，则孔孟当不敢开口矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">行履：</span>平日实际践履。履，践行。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">不容加损：</span>不随身份或外在作用增加、损减。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">出类：</span>超出同类，《孟子·公孙丑上》以麒麟、凤凰等出类者比孔子。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">大雄氏：</span>对释迦牟尼的尊称。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">老氏：</span>指老子及其道家传统。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">削发披缁：</span>剃去头发、穿上黑色僧衣，即出家为僧。缁，zī。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我又听说金吾也是人中豪杰。您恳切地想让他来参加讲学，是什么心意？难道您行事超过了金吾？果真超过了，望一一指给我看，我也能看得见。如果并没有超过，却硬要他到我这里来谈这一番无益空话，又说的什么？我怕这些话连小孩都骗不了，还能骗豪杰吗？那么孔子讲学错了么？孔子只是说圣人愚人本来一个样，其本性不能增减。麒麟与普通的兽一同走，寻常鸟与凤凰一同飞，有同类的根本。也就是万物与我同体的意思。但其中独还有出类拔萃的学问，惟孔子究得，所以孟子的说法有意味。追究出类的缘由，在于恰合其巧，那巧处不是凭着使力就能达到的。不在用力够不到的地方用心体究，只在使得上力处落脚，就失去孔孟不轻传的奥妙。这是什么样的事，又怎么能轻易拿去跟人讲？</p><p>您听了这话，想必要说学异端的人只该教小孩，姑且借“明明德”作为题目即可，又何必要讲虚无寂灭之教来迷惑人？所谓仙、佛、儒，各是一个名号。孔子知道人喜欢名，用名分礼教引导；佛知道人怕死，用死提醒；老子知道人贪生，用长生吸引。这些都是不得已暂立的名目，用来引导后人，并非真实境界本身。只有颜回明白，所以说老师善于诱导。如今我的行事有一样跟您不同吗？也爱做官，也爱富贵，也有妻儿、屋舍，也有朋友，也会见客人。您哪里能比我多什么？为何独有您有学可讲，有那么多不能自已的事？我既与您一样，抛弃人伦、离开妻室、剃发穿黑衣这些说法，您也可忘却而不去说了。为什么？我没有一件事跟您不同，只不过您做了大官罢了。学问难道随着官做大而长进？如果学问是做大官长出来的，孔孟便应当不敢开口了。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">以讲学前辈验其行</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且东郭先生，非公所得而拟也。东郭先生专发挥阳明先生良知之旨，以继往开来为己任，其妙处全在不避恶名，以救同类之急，公其能此乎？我知公详矣，公其再勿说谎也，须如东郭先生方可说是，真不容已。近时唯龙溪先生足以继之，近溪先生稍能继之。公继东郭先生，终不得也。何也？名心太重也，回护太多也。实多恶也，而专谈志仁无恶，实偏私所好也，而专谈泛爱博爱，实执定己见也，而专谈不可自是。公看近溪有此乎？龙溪有此乎？况东郭哉？此非强为尔也，诸老皆实实见得善与人同，不容分别故耳。既无分别，又何恶乎？公今种种分别如此，举世道学无有当公心者，虽以心斋先生，亦在杂种，不入公彀率矣，况其他乎？其同时所喜者，仅仅胡庐山耳。麻城周柳塘，新邑吴少虞，只此二公为特出，则公之取善亦太狭矣。何以能明明德于天下也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">东郭：</span>邹守益，号东郭，王阳明弟子。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">龙溪：</span>王畿，号龙溪，王阳明弟子。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">近溪：</span>罗汝芳，号近溪，泰州学派重要人物。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">心斋：</span>王艮，号心斋，从学于王阳明。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">彀率：</span>衡量人的尺度、范围。彀，gòu。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">胡庐山：</span>胡直，号庐山。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">吴少虞：</span>吴化，字少虞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再说，东郭先生不是您所能比拟的。他专门发挥阳明先生的良知宗旨，自任继承过去、开导将来，其妙处全在不回避恶名，肯救同类急难，您做得到么？我了解您已很详细，您不要再说谎了。要像东郭先生那样，才可说真按捺不住做这事。近来惟龙溪先生足以继承他，近溪先生多少能继承他，您终究继承不了东郭。为什么？求名心太重，回护太多。实际有许多恶，却专说立志于仁便没有恶；实际上偏私于自己喜欢的，却专说普爱众人；实际坚执己见，却专说不可自以为是。您看近溪先生有这样的吗？龙溪先生有这样的吗？何况东郭！这并非强迫自己如此，诸位前辈实实在在看见自己和他人共有善，容不得横生分别。既无偏私分别，又有什么可称作恶的？您现在这么多分别，举世讲道学的人没有合您心意的，连心斋先生也归入您眼中的杂类，进不了您的范围，何况他人？您喜欢的同时代人物仅一个胡庐山。至于麻城的周柳塘、新邑的吴少虞，也只认这两位特别出色，取善未免太窄，凭什么把明德彰明于天下？</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">把敬意落到修身</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>我非不知敬顺公之为美也，以“齐人莫如我敬王”也。亦非不知顺公，则公必爱我。公既爱我，则合县士民俱礼敬我，吴少虞亦必敬我。官吏师生人等俱来敬我，何等好过日子，何等快活？但以众人俱来敬我，终不如公一人独知敬我。公一人敬我，终不如公之自敬也。吁！公果能自敬，则予何说乎？自敬伊何？戒谨不睹，恐惧不闻，毋自欺，求自慊，慎其独。孔圣人之自敬者盖如此。若不能自敬，而能敬人，未之有也。所谓本乱而求末之治，无是理也。故曰：壹是皆以修身为本，此正脉也。此至易至简之学，守约施博之道。故曰：君子之守，修其身而天下平。又曰人人亲其亲，长其长而天下平。又曰：上老老而民兴孝，更不言如何去平天下，但只道修身二字而已。孔门之教，如此而已，吾不知何处更有不容已之说也。公勿以修身为易，明明德为不难，恐人便不肯用工夫也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">齐人莫如我敬王：</span>《孟子·公孙丑下》记孟子认为自己向齐王只陈述先王之道，才是真正尊重齐王。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">戒谨不睹，恐惧不闻：</span>《中庸》语，在无人见闻、易于自放的地方仍然警惕。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">慊：</span>qiè，内心自觉真切、安足。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">慎独：</span>独处或独自知道心念时仍谨慎而不自欺。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">守约施博：</span>持守切身根本，推行可广及众人。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">老老：</span>第一个老是动词，尊敬；第二个老指长辈。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我当然知道尊敬、顺从您看起来是好事。我的心意，像孟子说齐人中没有比自己更尊敬齐王的一样。我也知道顺从您，您必然会喜爱我；您喜欢我，全县士人百姓都会以礼相敬，吴少虞也必敬我。官吏、先生、学生都来敬我，日子多么好过，多么快活？但众人都来敬我，终究不如您独自知道怎样敬我；您一人敬我，终究不如您尊重自己。唉，如果您真能自敬，我还有什么话说？怎样自敬？在别人看不见时戒慎，在别人听不到时警惕，不欺骗自己，求内心安足，独处时也能自持。圣人孔子自敬大概如此。如果不能自敬却能敬别人，是没有的。根本乱了还求枝节治好，没有这样的道理。所以说人人都以修身为根本，这才是正脉。这是至易至简之学，是持守简要根本却能广施于众人的道理。所以说“君子的持守，是修好自身而天下平”；又说“人人亲爱自己的父母、敬重自己的长辈而天下平”；又说“居上者敬重自己的长辈，百姓便兴起孝心”。不另说怎样平天下，只道修身两字。孔门教诲就是这样，我不知道哪里另有一种非做不可的说法。您别以为修养自身容易、彰显明德不难，担心人们因而不肯下工夫。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">求学的年月和工夫</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>实实欲明明德者，工夫正好艰难，在埋头二三十年，尚未得到手，如何可说无工夫也？龙溪先生年至九十，自二十岁为学，又得明师，所探讨者尽天下书，所求正者尽四方人，到末年方得实诣，可谓无工夫乎？公但用自己工夫，勿愁人无工夫用也。有志者自然来共学，无志者虽与之谈，何益？近溪先生从幼闻道，一第十年乃官，至今七十二岁，犹历涉江湖，各处访人，岂专为传法计与？盖亦有不容已者。彼其一生好名，近来稍知藏名之法，历江右、两浙、姑苏以至秣陵，无一道学不去参访。虽弟子之求师，未有若彼之切者，可谓致了良知，更无工夫乎？</p><p>然则公第用起工夫耳。儒家书尽足参详，不必别观释典也，解释文字，终难契入；执定己见，终难空空，耘人之田，终荒家稼。愿公无以刍荛陶渔之弃忽之也。古人甚好察此言耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">实诣：</span>实在达到的境界。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">一第十年乃官：</span>科举中第后过了十年才入仕。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">秣陵：</span>今南京一带。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">释典：</span>佛教典籍。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">耘人之田，终荒家稼：</span>只替人除草，终会荒了自己田里的庄稼。比喻只教别人，耽误自身修养。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">刍荛：</span>割草打柴的人。刍荛陶渔在这里泛指寻常劳动者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>真心想使明德彰明，工夫恰好艰难，埋头二三十年尚且没有到手，怎么能说没有工夫可做？龙溪先生活到九十，自二十岁学习，又遇得明师，天下的书几乎都探究过，四处的人几乎都请教过，到晚年方得到实际体会，能说没有下工夫么？您只管做自己的工夫，不必替别人担心他们没有事可做。有志的人自然来共学，无志的人即使说给他听又有什么益处？近溪先生自幼闻道，科举得中十年才做官，今日七十二岁了，还在各地跋涉访人，难道只为了传法？他也有自己不能自已的志愿。此人一生爱名，近来稍知道隐藏名声的办法，走过江西、两浙、苏州直到南京，有讲道学的人，无不前去探访。便是弟子追寻老师，也没有像他这样殷切的，怎能说把良知致到，便再也没工夫可做了呢？所以您只管自己用功。儒书已足以详加研求，不必另去读佛经。只会解释字句，终究难以契入本心；执守自己的见解，终究难以放空这些成见；只替旁人耘田，自己的庄稼终要荒废。希望您别因人是打柴种田、制陶捕鱼的就弃置不听，古人很爱审察这类人的话。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">藏名与识人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>名乃锢身之锁，闻近老一路，无一人相知信者。柳塘初在家时，读其书，便十分相信，到南昌则七分，至建昌，又减二分，则得五分耳。及乎到南京，虽求一分相信，亦无有矣。柳塘之徒曾子，虽有一二分相信，大概亦多惊讶。焦弱侯自谓聪明特达，方子及亦以豪杰自负，皆弃置大法师，不理会之矣。乃知真具双眼者，举世绝少，而坐令近老受遁世不见知之妙用也。至矣近老之善藏其用也。曾子回对我言曰：近老无知者，唯先生一人知之。吁！我若不知近老，则近老有何用乎？惟我二人知之足矣，何用多知乎？多知即不中用，犹是近名之累，曷足贵与？故曰：知我者希，则我贵矣。吾不甘近老之太尊贵也。近老于生岂同调乎？正尔似公举动耳，乃生深信之，何也？</p><p>五台与生稍相似，公又谓五台公心热，仆心太冷。吁！何其相马于牝牡骊黄之间也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">锢身：</span>束缚自身。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">焦弱侯：</span>焦竑，字弱侯。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">方子及：</span>方沆，字子及。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">曾子回：</span>据文意为周柳塘门人，承上文“曾子”。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">知我者希，则我贵矣：</span>语本《老子》第七十章，希同稀。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">牝牡骊黄：</span>雌雄与黑黄。用《列子·说符》九方皋相马故事，讥人只看外表、未得内在真质。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>名声是锁住自身的锁。听说近溪老人走这一趟，无一人懂得并信服他。柳塘起先在家读他的书，有十分信服，到了南昌剩七分，到建昌再少两分，只得五分。到了南京，连一分信服也找不到。柳塘的门人曾子，虽有一两分信服，大致也多惊疑。焦弱侯自认为聪明卓越，方子及也以豪杰自许，都把这位大法师搁在一边，不肯理会。由此知道天下真正眼光独到的人极少，倒让近溪老人领受了隐遁世间而不为人知的妙处。近溪老人真善于收起自己的功用呀。曾子回对我说：“没人懂老先生，只有您一人懂他。”唉，我如果不懂近溪老人，他在我这里又有什么用处？只有我俩自己领会就够了，何必多人都懂？懂的人多反而不管用，还是近名之累，哪里值得贵重？所以说“知我的人少，我便可贵了”。我可也不甘心近溪老人太过尊贵。近溪老人和我怎会同调？他的举动恰像您，我倒深信他，为什么呢？</p><p>五台与我稍有些相似，您又说五台公热心，我心太冷。唉，怎么只会在雌雄黑黄之间相马！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文用识典古籍《李氏焚书》卷一所载重刊传本文字，完整收录，从“此来一番承教”至“何其相马于牝牡骊黄之间也”。邹国平的版本研究指出，初刊正文合七封书信，后刊修订约三分之一。维基文库见有“展转千百言”及其后较长的篇尾异文，参校生字和明显识读误差，保留重刊传本的篇幅和分际。此版的刊本范围不同于初刊长本。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SDZJ0272/chapter/1jtxmwjn661p7">识典古籍《李氏焚书》卷一·答耿司寇</a>：重刊传本文字为底本，取其本篇首尾</li><li><a href="https://zh.wikisource.org/zh-hans/焚書/卷1#答耿司寇">维基文库《焚书》卷一·答耿司寇</a>：用于复核共同字句和篇尾异文</li><li><a href="https://www.jsus.shu.edu.cn/CN/Y2019/V36/I1/63">邹国平《再论李贽〈答耿司寇〉的文献问题》</a>：2019年论文，辨初刊、重刊结构与文字变化</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

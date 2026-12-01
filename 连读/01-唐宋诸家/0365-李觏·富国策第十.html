@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>富国策第十 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">富国策第十</h1>
+  <p class="book-meta">北宋　李觏</p>
+  <p class="book-intro">末篇讨论官府专营茶叶的积压、掺假和缉私成本，并比较开放商营后官府收租、征税的办法。篇末回答通商与抑末是否冲突。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>茶叶成为国用的一部分</span></a></li><li><a href="#section-002"><span>官茶购入时的掺杂与存放风险</span></a></li><li><a href="#section-003"><span>东南官卖与民间私贩的对照</span></a></li><li><a href="#section-004"><span>放开茶叶买卖，以租税取代官营</span></a></li><li><a href="#section-005"><span>茶盐通商与抑末是否冲突</span></a></li><li><a href="#section-006"><span>茶盐之利与长远愿望</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">茶叶成为国用的一部分</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：天下之货，茶最后出，而国用赖焉。今兹有说乎？曰：茶非古也，源于江左，流于天下，浸淫于近代。君子小人靡不嗜也，富贵贫贱靡不用也。有国者从而笼之，利一孔矣。而世之所贵，家之所蓄，则非有公茶者何？公茶滥恶，不味于口故也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">江左：</span>长江下游以东，亦泛指江南。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">笼之：</span>归拢、统管，此处指官府垄断。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">一孔：</span>所有利益出自一个渠道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：天下财货之中，茶出得最晚，国家财用却已经依靠它了。对此有什么话要说吗？回答说，茶并不是上古的事物。它发端于江左，流行到天下，到近代愈加普遍。在上在下的人都喜欢喝，富贵贫贱的人家没有不用。掌管国家的人于是把它统管起来，求利的渠道也就归于一处。可是世人珍重、家家储藏的，往往不是官茶，为什么？公茶低劣，喝到嘴里没有好滋味。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">官茶购入时的掺杂与存放风险</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>每岁之春，芽者既掇，焙者既出，则吏呼而买之，民挽而输之矣。民之淳或以利而奸也，吏之察或以贿而暗也，于是乎行滥入焉。草邪，木邪，唯恐器之不盈也；尘邪，煤邪，唯恐行之不昂也。商算而行，或不售也，则贩者鲜矣；仓储之久，或腐败也，则水火乘之矣。是以邦之泉布竭于市，估而积之亡用之地，息未收而本或丧矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">掇：</span>采摘。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">行滥：</span>低劣、掺杂不纯的货物。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">本：</span>购茶所费的本钱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>每年春天，茶芽采摘下来，焙制出炉，官吏就传话收买，茶农拉送茶叶去交付。原本淳厚的人有时为利作假，原本明察的官吏有时因贿赂而不察，于是低劣的货也进了官仓。管它是草是木，只怕容器填不满，管它是尘土还是煤屑，只怕货品过秤分量不够。商人估量着贩运，有时恐怕卖不出去，来贩运的人也就少。茶在仓库存得太久，有时就腐坏，水灾火灾也可能乘隙而来。国家为收买而耗费钱财，给存进无处可用的茶物估价，收益还未收到，本钱有时就已亏损。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">东南官卖与民间私贩的对照</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若东南列郡，则吏自斥卖，课不甚多，时或不登焉，而民之自用，常数倍矣。来有甚远，价有甚贵，而人争取之者，味美也。涂有甚险，法有甚重，而人争贩之者，利厚也。巡按之使，逐捕之卒，日驰于野；黥额之吏，鞭背之人，日满于庭。愁怨愈多而奸不可禁，督责愈重，而财不可阜。势之所运，末如之何也已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">斥卖：</span>直接出售。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">课不甚多：</span>官府给卖茶定下的数额不高。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">黥：</span>在犯人脸额刺字的刑罚。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">阜：</span>丰富、增多。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>至于东南各郡，官吏直接卖茶，课额本来不多，有时还达不到，而百姓自己取用的茶，常常超过官卖的数倍。茶有从极远地方运来、卖得极贵的，却有人争着买，因为味道好。路有非常艰险的，法有非常严厉的，却有人争着私贩，因为利润高。巡按使者、追捕的兵卒，每天在野外奔驰。负责在额头刺字的吏员、背上挨鞭的人，每天挤满官府庭院。愁怨越来越多，却禁不住作奸。督责越重，税入也无法增加。形势如此，已没有多少办法应付。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">放开茶叶买卖，以租税取代官营</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今日之宜，亦莫如一切通商。官勿卖买，听其自为，而籍茶山之租，科商人之税，以此校彼，殊涂一致。且商人自市，则所择必精，所择精，则儥之必售。儥之售，则商人众，商人众，则入税多矣。又昔之所以披草莽、怀兵刃、务私贩者，禁严故也。既已通商，则当安行，夷路自实，官府亦入税多矣。况不滞本泉，不烦威狱，利国便人，莫善于此。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">籍、科：</span>籍是登录，科是按规定课取。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">儥：</span>读 yù，出售。此处据异文统一两处。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">夷路：</span>可公开往来的平坦大道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>按今天的情形，最好把茶叶买卖开放给商人。官府不再出面买卖，听任民间自行经营，同时登记征取茶山的租入、按规定征收商人所缴的税。把这两种办法放在一起算，途径不同，目的都可以达到。商人自行购买，一定择取精良的茶。选得精良，出售时就会有人买。卖得动，做生意的人就多，商人多，政府税收也就多。从前人穿灌木丛、怀藏刀兵，执意私下贩卖，是因为禁令严。通商以后，他们便能安心出行，平坦的大路自然商旅频繁，官府收到的税也会增多。再说，国家不必把本金积压在茶上，也不必为动用刑罚而劳烦。对国家有利、对百姓便利，没有比这更好的。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">茶盐通商与抑末是否冲突</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：子谓通茶盐之商，其如逐末何？曰：昔之未通商也，文峻而网密，富厚重慎之子，罔游其间，故蚩蚩细民以身易财者入焉。若法通商，则大贾蓄家射时而趋，细民何利焉？非逐末之路也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">蚩蚩：</span>敦朴无知的样子，语气含俯视。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">射时：</span>窥伺、把握获利的时机。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，你说应准许商人经营茶叶和盐，又怎样限制末业呢？回答说，先前没有允许通商，法令严酷，禁网密，富足而审慎的人不参与，因而只有无知小民进去，拿自己的安危换钱。如果法度允许商营，大商人和有资本囤货的人就会瞄准时机赶来做这一行，小民在其中还能得到什么利呢？这也就不是诱引小民从事末业的路。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">茶盐之利与长远愿望</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>于戏盐始于汉，茶始于唐，取以济时，事非师古。异日邦财饶衍，王道寖昌，弃之于民，不胜大愿。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">于戏：</span>读 wū hū，同「呜呼」。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">寖：</span>读 jìn，渐渐。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，取盐利始于汉朝，取茶利始于唐朝，当初是借此度过一时的难处，这种事并不是跟古人学来的。将来国家财用丰足，王道逐渐昌明，就让这些利归还百姓吧。这是我无比恳切的愿望。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册收《富国策》十篇中的第十篇全篇。以《四部丛刊》所收明成化刊本《直讲李先生文集》卷十六为底本，并以《四库全书》本《旴江集》卷十六校读，转简并整理分段、标点。分节标题为编者所加。</p><p>「商算」作通用字。底本数字转写两处「觌之」从同版录文及四库本均校为「儥之」，即出售。全文到「不胜大愿」为止，下接的卷终题记不入文。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK196/chapter/SBCK196_116">《直讲李先生文集》卷十六·富国策第十</a>：底本文字及影像</li><li><a href="https://zh.wikisource.org/zh-hant/%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%8D%81%E5%85%AD">《直讲李先生文集》卷十六</a>：同版录文，复核分篇和字词</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%97%B4%E6%B1%9F%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716">《旴江集》卷十六</a>：四库本，供核对异文</li><li><a href="https://commons.wikimedia.org/wiki/File:NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第三册</a>：中国国家图书馆藏本扫描，含卷十六</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

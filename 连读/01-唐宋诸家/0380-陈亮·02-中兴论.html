@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>中兴论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">中兴论</h1>
+  <p class="book-meta">南宋　陈亮<span class="book-subtitle">《中兴五论》组篇之 2／6</span></p>
+  <p class="book-intro">本篇属于指南所列《中兴五论》。从「中兴论」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>中兴论</span></a></li><li><a href="#section-002"><span>中兴论｜中原人心会随世代变化</span></a></li><li><a href="#section-003"><span>中兴论｜政化、人心与天时</span></a></li><li><a href="#section-004"><span>中兴论｜先整顿朝廷与地方政务</span></a></li><li><a href="#section-005"><span>中兴论｜内外充实之后再进取</span></a></li><li><a href="#section-006"><span>中兴论｜审地形以谋齐秦</span></a></li><li><a href="#section-007"><span>中兴论｜以荆襄蓄势</span></a></li><li><a href="#section-008"><span>中兴论｜荆襄军与中原守备</span></a></li><li><a href="#section-009"><span>中兴论｜分取秦地和齐地的设想</span></a></li><li><a href="#section-010"><span>中兴论｜主帅须守全局</span></a></li><li><a href="#section-011"><span>中兴论｜不宜孤注一掷</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">中兴论</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣窃惟海内涂炭四十余载矣。赤子嗷嗷无告，不可以不拯；国家凭陵之耻，不可以不雪；陵寝不可以不还，舆地不可以不复。此三尺童子之所共知，曩独畏其强耳。韩信有言：能反其道，其强易弱。况今敌主庸懦，政令日弛，舍边地鞍马之长，而从事中州浮靡之习，君臣之间，日趋怠惰。自古外裔之强，未有四五十年而无变者。稽之天时，揆之人事，当不远矣。不于此时早为之图，纵有他变，何以乘之？万一敌人惩创，更立令主。不然，豪杰并起，业归他姓，则南北之患方始。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">凭陵：</span>依仗强势欺凌他人。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">韩信有言：</span>参看《史记·淮阴侯列传》，韩信对比项羽与汉王的人心、任用之法。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">四五十年而无变：</span>陈亮对金朝局势的历史类比和判断。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣私想，海内备受战祸已经四十多年。百姓哭泣求告无门，不能不救。国家受人欺凌的耻辱，不能不洗雪。先帝陵寝不能不收还，疆土不能不恢复。这是小孩子也知道的，从前只是畏惧对方强盛。韩信说，能反用强敌所行的办法，对方的强盛就容易化为衰弱。何况如今金主庸懦，政令日渐松弛，舍弃边地骑射之长，转而效仿中原浮靡的风气，君臣日趋怠惰。自古外族政权强盛，少有过了四五十年还不发生变化的。按天时、人事考察，变化应当不远。不趁现在及早筹划，即使对方生变，又拿什么乘势而行？万一他们从挫败中得到教训，另立有作为的君主，或者豪杰一并兴起，他们的政权归了另一姓氏，那么南北相争的长久祸患才刚开始。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">中兴论｜中原人心会随世代变化</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又况南渡已久，中原父老日以殂谢，生长于北，岂知有我？昔宋文帝欲取河南故地，魏太武以为我自生发未燥，即知河南是我境土，安得为南朝故地？故文帝既得而复失之。河北诸镇，终唐之世，以奉敌为忠义，狃于其习而时被其恩，力与上国为敌而不自知其为过。过此以往而不能恢复，则中原之民乌知我之为谁？纵有倍力，功未必半。以俚俗谕之，父祖质产于人，子孙不能继赎，更数十年，时事一变，皆自陈于官，认为故产，吾安得言质而复取之！则今日之事，可得而更缓乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">殂谢：</span>去世。殂读 cú。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">宋文帝、魏太武：</span>南朝宋文帝刘义隆，北魏太武帝拓跋焘。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">质产：</span>把产业典押，日后按条件可赎。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>何况宋朝南渡久了，中原父老日渐凋亡，在北方出生长大的人，怎么知道有我们？从前刘宋文帝想收取黄河以南的故地，北魏太武帝说，我从刚出生时就知道黄河以南是我国国土，怎么成了南朝的故土？所以宋文帝得到又失去。河北诸镇到唐代终世，都把事奉与朝廷抗衡的人当成忠义。他们习惯这种做法，又时时受到这些人的恩惠，竭力抗拒中央朝廷，却不自知有过。如果从今以后还不能恢复故地，那么中原百姓哪里知道我们是谁？即使用加倍气力，功效也未必有一半。拿日常事打个比方，父祖把田产典给别人，子孙不能接着赎回。再过几十年，时事发生变化，大家向官府申报，把田产认作自家故产。到那时我们哪里还能说这是典出去的产业，要把它要回来？那么今天的事，还容再拖延吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">中兴论｜政化、人心与天时</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下以神武之资，忧勤侧席，慨然有平一天下之志，固已不惑于群议矣。然犹患人心之不同，天时之未顺，贤者私忧而奸者窃笑，是何也？不思所以反其道故也。诚反其道则政化行，政化行则人心同，人心同则天时顺。天不远人，人不自反耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">侧席：</span>君主不安坐正席，旧时也用来表示恳切礼遇贤士。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">反其道：</span>与上文所引韩信的话相应，此处转谈宋朝应使政令、人心转变。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陛下具有神武的天资，勤勉忧心，侧身求贤，慨然有平定统一天下的志向，本已不受纷纷议论干扰。但是人心仍不一致，天时还不顺，贤者私下忧虑，奸邪之人暗中发笑，这是为什么？是因为还没有考虑怎样反转所用的办法。果真反其道而行，政令教化就能推行。政令教化推行，人心就能归一。人心归一，天时就会顺应。天意离人并不远，是人自己不反求而已。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">中兴论｜先整顿朝廷与地方政务</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今宜清中书之务以立大计；重六卿之权以总大纲；任贤使能以清官曹；尊老慈幼以厚风俗；减进士以列选能之科；革任子以崇荐举之实；多置台谏，以肃朝纲；精择监司，以清郡邑；简法重令，以澄其源；崇礼立制，以齐其习。立纲目以节浮费，示先务以斥虚文；严政条以核名实，惩吏奸以明赏罚。时简外郡之卒，以充禁旅之数；调度总司之赢，以佐军旅之储。择守令以滋户口，户口繁则财自阜；拣将佐以立军政，军政明而兵自强。置大帅以总边陲，委之专而边陲之利自兴；任文武以分边郡，付之久而边郡之守自固。右武事以振国家之势，来敢言以作天下之气。精间谍以得敌人之情，据形势以动中原之心。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">六卿：</span>古指六类职官长官，本文借称六部。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">任子：</span>以亲属官位等条件荫授其子弟入仕资格。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">时简：</span>依时挑选。简指选拔。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">总司：</span>宋时掌军费、军粮等事务的总领所。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今宜使中书省的职责清楚，确立大计。加重六部的权责，总领纲纪。任用贤能来整顿各个官署，尊敬老人、爱护儿童来敦厚风俗。减少专重辞章的进士取额，另设选拔有实才的科目。改革荫补子弟的制度，使荐举有实效。增设台谏官以肃清朝纲，精择监司以整顿州县。精简法条、郑重发布命令以清理政事的源头，尊重礼义、确立制度以齐一风俗。定下条目，节制虚浮用度。指出优先办理的事项，去掉空文。严格施政规则，使名目同实际相符。惩治奸吏，申明奖罚。按时从外郡军队中选拔士卒，补足禁军的人数。统筹总领司的盈余，补充军储。慎择知州县令来增殖户口，户口增多，财力自然充裕。挑选将领僚佐来整顿军政，军政清明，兵力自然强盛。设置统帅掌管边疆，专一委任，边疆便可兴利。任用文官武官分管边郡，给他们充足任期，沿边守备便稳固。尊重军事，振起国家声势。招来敢言之人，振作天下的意气。慎用探子以知敌情，据有地利以撼动中原人心。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">中兴论｜内外充实之后再进取</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>不出数月，纪纲自定；比及两稔，内外自实，人心自同，天时自顺。有所不往，一往而民自归。何者？耳同听而心同服。有所不动，一动而敌自斗。何者？形同趋而势同利。中兴之功，可跷足而须也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">两稔：</span>两次庄稼成熟，指约两年。稔读 rěn。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">跷足而须：</span>举足等待，比喻用不了多久。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>不出几个月，纲纪自然可定。等到两次庄稼成熟，朝内外自然充实，人心自然一致，天时自然顺应。有所不往，一去百姓就自然归附，为什么？他们同听朝廷政教，心中也同样信服。有所不动，一动敌人就自然分兵相斗，为什么？他们所见到的情势趋向相同，同受形势利害驱使。中兴的功业，跷足不多时便可期待。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">中兴论｜审地形以谋齐秦</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫攻守之道，必有奇变。形之而敌必从，冲之而敌莫救，禁之而敌不敢动，乖之而敌不知所如往。故我常专而敌常分，敌有穷而我常无穷也。夫奇变之道，虽本乎人谋，而常因乎地形。一纵一横，或长或短，缓急之相形，盈虚之相倾，此人谋之所措，而奇变之所寓也。今东西弥亘，绵数千里，如长蛇之横道，地形适等，无所参错，攻守之道，无他可变。今朝廷鉴守江之弊，大城两淮，虑非不深也，能保吾城之卒守乎？故不若为术以乖其所之。至论进取之道，必先东举齐，西举秦，则大江之南，长淮以北，固吾腹中物。齐、秦诚天下之两臂也。纵虏人以为天设之险而固守之乎？故必有批亢捣虚，形格势禁之道。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">弥亘：</span>绵延横亘。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">大城两淮：</span>城在这里用作动词，指在两淮大举筑城备守。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">批亢捣虚，形格势禁：</span>语出《史记·孙子吴起列传》所载孙膑救赵故事。批亢指击其要害。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>攻守有它的准则，也一定要有出乎意料的变化。给敌人显示一种形势，他们就跟随我们的意图。冲击一处，对方无从救应。各处有所牵制，对方不敢行动。使对方乱了预谋，他们就不知道往哪去。这样我军常能集中，对方常被分散，对方的应对有穷尽，我方的办法始终不尽。奇变虽然出于人的谋划，却总要依托地形。地形有纵横长短，缓急的态势互相显现，充实和空虚可以相互倾制，这些都是人谋着力、奇变托身的地方。现在前线东西绵延数千里，像一条长蛇横在路上，地形大致相同，没有交错嵌入的地方，攻守的办法很难有变化。如今朝廷鉴于只守长江的弊病，大举在两淮修城，思虑不可谓不深，但能确保城池一直守得住吗？所以不如设法搅乱对方动向。至于进取之道，必须先向东取齐、向西取秦，那么长江之南、长淮以北就成了手中之物。齐、秦实是天下的两条手臂，岂能任敌人凭借天设的险阻牢牢守住？所以需要抓住要冲、打击空虚，通过地形隔阻、态势牵制来取胜。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">中兴论｜以荆襄蓄势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃尝观天下之大势矣。襄、汉者，敌人之所缓，今日之所当有事也。控引京、洛，侧睨淮、蔡，包括荆、楚，襟带吴、蜀，沃野千里，可耕可守，地形四通，可左可右。今诚命一重臣，德望素著、谋谟明审者，镇抚荆襄，辑和军民，开布大信，不争小利，谨择守宰，省刑薄敛，进城要险，大建屯田。荆楚奇才剑客，自昔称雄，徐行召募，以实军籍。民俗剽悍，听于农隙时讲武艺。襄阳既为重镇，而均、随、信阳及光、黄一切用艺祖委任边将之法，给以州兵而更使自募，与以州赋而纵其自用，使之养士足以得死力，用间足以得敌情。兵虽少而众建其助，官虽轻而重假其权，列城相援，比邻相和，养锐以伺，触机而发。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">京、洛：</span>指东京开封、西京洛阳，这里合称中原要地。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">荆襄：</span>荆州、襄阳一带，是南宋中线军事重地。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">均、随、信阳及光、黄：</span>均州、随州、信阳军、光州、黄州。四库电子文本末作「先」，据影本参校。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">艺祖：</span>这里指宋太祖赵匡胤。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我曾经考察过天下大势。襄阳、汉水一带，是敌人防备较松、我们今天可以有所作为的地方。这里可以控制京洛，旁顾淮地蔡州，包有荆楚，联结吴蜀。有千里沃野，可以耕种，也可以防守，地势四通，能够左右策应。现在如果能派一位素有德行声望、谋略明审的重臣镇抚荆襄，使军民和睦，明示大信，不争小利，审慎挑选地方官，少用刑罚、减轻征税，在险要处前移筑城，大力兴办屯田，便可着手。荆楚的奇才与剑客，从来以勇武称雄，可慢慢招募他们，充实军籍。民风勇悍，让人们在农闲时讲习武艺。襄阳已是重镇，均州、随州、信阳军及光州、黄州等地一律采用太祖任用沿边守将的办法，既拨给州兵，也允许守将自行招募，既给他们本州赋税，也准许由他们自行使用，使他们能供养勇士而得到竭力相助，用间谍而能获知敌情。兵虽少，以多方建立援助来弥补。官位虽低，给他们足以行使的权力。各城彼此救援，近邻相互协调，蓄养精锐，等待时机而动。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">中兴论｜荆襄军与中原守备</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>一旦敌人玩故习常，来犯江淮，则荆襄之帅率诸军进讨，袭有唐、邓诸州，见兵于颍、蔡之间，示必截其后。因命诸州转城进筑，如三受降城法，依吴军故城为蔡州，使唐、邓相距各二百里，并桐柏山以为固。扬兵捣垒，增陂深堑，招集土豪，千家一堡，兴杂耕之利，为久驻之基。敌来则婴城固守，出奇制变；敌去则列城相应，首尾如一。精间谍，明斥堠，诸军进屯光黄、安、随、襄郢之间，前为诸州之援，后依屯田之利。朝廷徙都建业，筑行宫于武昌，大驾时一巡幸。敌知吾意在京洛，则京洛、陈许、汝郑之备当日增，而东西之势分矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">三受降城：</span>唐人沿黄河筑东、中、西三受降城，作为相互策应的边防要塞。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">婴城：</span>环城据守。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">斥堠：</span>侦察敌情的瞭望设施或侦察、警戒人员。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">建业：</span>即今南京。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如果对方有一天照习惯出兵江淮，荆襄统帅就领各军进讨，袭取唐州、邓州等地，在颍州、蔡州之间展示兵力，表示一定要截断敌人后路。趁势命各州向前移筑城，以唐代三受降城为例，用东吴旧城设蔡州，让唐州、邓州等城彼此相距各约二百里，并以桐柏山作为屏障。举兵击打营垒，增加蓄水设施，挖深壕堑，招集当地豪强，每千家编为一堡，兴办多种耕作，建立长期驻守的基础。敌军来，就依城固守，用出奇来应付变化。敌军离去，各城相互策应，首尾如一。慎用间谍，明设侦候，各军移屯光、黄、安、随、襄、郢诸地，向前支援各州，向后依赖屯田供给。朝廷迁都建业，在武昌设行宫，皇帝时常亲往巡察。对方知道我意在京洛，就会日益增兵防备京、洛、陈、许、汝、郑，防守东西两面的力量便被分散。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">中兴论｜分取秦地和齐地的设想</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>东西之势分，则齐秦之间可乘矣。四川之帅亲率大军以持凤翔之敌，别命骁将出祁山以截陇右，偏将繇子午以窥长安，金房开达之师入武关以镇三辅，则秦地可谋矣。命山东之归正者往说豪杰，阴为内应，舟师繇海道以捣其脊，彼方支吾奔走，而大军两道并进，以揕其胸，则齐地可谋矣。吾虽示形于唐邓、上蔡，而不再谋进，坐为东西形援，势如猿臂，彼将愈疑吾之有意京洛，特持重以示不进，则京洛之备愈专，而吾必得志于齐秦矣。抚定齐秦，则京洛将安往哉？此所谓批亢捣虚，形格势禁之道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">子午：</span>子午谷，秦岭山谷通道之一。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">三辅：</span>汉京畿的京兆、左冯翊、右扶风，这里泛指长安周围。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">归正：</span>南宋常用以指从北方来归宋朝的人。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">揕：</span>刺击、逼迫。揕读 zhèn。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>把他们向东向西的势力分开，齐、秦之间就有可以乘用的机会。四川统帅亲领大军牵制凤翔守敌，另命勇将出祁山截断陇右，一支偏师从子午谷窥视长安，金州、房州、开州、达州的军队入武关镇住三辅，那么秦地就可以谋取。命由北归宋的山东人去劝说当地豪杰，暗作内应，水军沿海道出其后方。等他们正忙着支撑调度，大军从两路齐进，好比抵住其胸，齐地便可谋取。即便我军在唐、邓、上蔡一线展示用兵的态势，也不再筹划深入，坐守是为了策应东西两翼，像猿猴的双臂伸屈相顾。敌人将更疑心我们意在京洛。用兵稳重，刻意不进，敌人就更加专注于防守京洛，我们则一定能在齐、秦达到目的。平定齐、秦，京洛还能往哪里去呢？这就是所谓打击要害、捣其空虚，借形势相互牵制的方法。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">中兴论｜主帅须守全局</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>就使吾未为东西之举，彼必不敢离京洛而轻犯江淮，亦可谓乖其所之也。又使其合力以压唐蔡，则淮西之师起而禁其东，金房、开达之师起而禁其西，变化形敌，多方牵制，而权始在我矣。然荆襄之师，必得纯意于国家，而无贪功生事之心者，而后付之。平居无事，则欲开布诚信，以攻敌心。一旦进取，则欲见便择利而止，以禁敌势。东西之师有功，则欲制驭诸将，持重不进，以分敌形。此非陆抗、羊祜之徒，孰能为之？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">乖其所之：</span>扰乱敌方本来的去向。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">陆抗、羊祜：</span>陆抗为孙吴将领，羊祜为西晋将领，曾在荆襄一带相对防守。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>即使我们还未在东西两路用兵，对方一定也不敢离开京洛、轻率进犯江淮，这也可说是扰乱了对方所要去的地方。如果对方合力压迫唐州、蔡州，淮西驻军就起来从东边牵制，金、房、开、达的军队就起来从西边牵制。随形势多方制约，主动权才归于我方。但荆襄军一定要交给一心为国家、没有贪功生事之念的人。平时无事，要布诚信以争取人心。进取之时，看清便利，择有利形势适时止步，约束敌方进攻态势。东西两路建功时，要管住诸将，谨慎不进，使敌军兵势不能合一。若非陆抗、羊祜一类人物，谁能做到呢？</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">中兴论｜不宜孤注一掷</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫伐国，大事也。昔人以为譬拔小儿之齿，必以渐摇撼之，一拔得齿，必且损儿。今欲竭东南之力，成大举之势，臣恐进取未必得志，得地未必能守，邂逅不如意，则吾之根本撼矣。此岂谋国万全之道？臣故曰：攻守之间，必有奇变。臣謏人也，何足以明天下之大计？姑疏愚虑之崖略，曰中兴论，唯陛下财幸。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">邂逅：</span>在此指偶然、万一。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">崖略：</span>大概，轮廓。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">财幸：</span>财通裁，犹言裁察。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>讨伐一国是大事。从前有人说，这好比给小孩子拔牙，必须渐渐摇动它，一下就把牙硬拔出来，孩子必定受伤。如今想用尽东南的力量，形成大举出师之势，臣怕打出去未必能实现志愿，得了地未必能守住，万一遇到不顺，就会动摇我们自己的根本。这岂是为国筹谋的万全之道？所以臣说，攻守之间必须有出人意料的变化。臣是见识浅陋的人，怎能洞明天下大计？姑且写出愚见的大略，叫作《中兴论》，惟愿陛下裁察。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《中兴论》。</p><p>组篇导读　陈亮在序中提出，治国有大体，谋敌有大略。五篇分别讨论中兴全局、以诚任人、君主掌要、激励群臣、厘清君臣责任。组末附陈亮自跋。</p><p>组篇校读　据《四库全书》本《龙川集》卷二，参校《龙川文集》影印第21至30页（所链 PDF 第79–88页）与史朝富编刻《龙川先生文集》。影本卷二先以「中兴论」总标这一组文章，下列《中兴五论序》和五篇正文，末附陈亮自跋。组篇照此篇界。四库所改「敌主」「边地」「外裔」等称谓，保留底本；影本分别用「虏酋」「狄」「夷狄」。据影本校「可跷足」「纵虏人」「及光、黄」「荆襄之帅」「四川之帅」「臣謏人也」「己丑岁」「自视其几矣」等。最后一篇附记两处引《孟子》的句子见影本，史朝富本录文第二引有漏。段标题为编者所加。正文关于军队进退属于陈亮就宋、金战局提出的历史设想。</p><p>注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SK2596/chapter/1k0aua3jiehvt">四库本《龙川集》卷二《中兴五论序》</a>：底本，后续篇章可逐篇导航</li><li><a href="https://www.shidianguji.com/book/SK2596/chapter/1k0aua3jieuix">四库本《龙川集》卷二《中兴论》</a>：首篇底本</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/3/3c/SSID-13149741_%E9%BE%8D%E5%B7%9D%E6%96%87%E9%9B%86_1.pdf#page=79">《龙川文集》卷二影印</a>：第79–88页存五篇、序、跋</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902346848044/chapter/1lozqgb9mep0o">明刊《龙川先生文集》卷二</a>：篇界与传本参校</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%AE%8B%E5%8F%B2/%E5%8D%B7436#%E9%99%B3%E4%BA%AE">《宋史》卷四百三十六《陈亮传》</a>：记《中兴五论》呈进及不得答复</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

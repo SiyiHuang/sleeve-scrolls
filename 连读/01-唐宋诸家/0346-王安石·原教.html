@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>原教 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原教</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">教化何以进入人心</span></p>
+  <p class="book-intro">文章以日常示范和反复申饬作对照，最后用「本」「文」说明德行与法令可各司其职。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>善教的源头在教者自身</span></a></li><li><a href="#section-002"><span>以法令强行教导的结果</span></a></li><li><a href="#section-003"><span>顺性安习与外力强制</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">善教的源头在教者自身</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>善教者藏其用，民化上而不知所以教之之源。不善教者反此。民知所以教之之源，而不诚化上之意。</p><p>善教者之为教也，致吾义忠而天下之君臣义且忠矣，致吾孝慈而天下之父子孝且慈矣，致吾恩于兄弟而天下之兄弟相为恩矣，致吾礼于夫妇而天下之夫妇相为礼矣。天下之君君臣臣、父父子子、兄兄弟弟、夫夫妇妇皆吾教也。民则曰：“我何赖于彼哉？”此谓化上而不知所以教之之源也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">藏其用：</span>教化效果不以外在号令显露。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">致吾义忠：</span>君尽义、臣尽忠，把自身相应的德行实行到底。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">君君臣臣：</span>各人按其所处角色尽应有的责任，后文父父子子等同。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>善于教化的人把教化的作用藏着，百姓受到上位者的感化却不知道从哪里来的教化。不善教化的人恰好相反：百姓知道教化从哪里来，心里却并没有真受上位者感化。</p><p>善于教化的人教导别人，先尽自己的义与忠，天下君臣就合义而忠诚；尽自己的孝与慈，天下父子便孝顺而慈爱；对兄弟尽自己的恩爱，天下兄弟便相互关爱；在夫妇相处中尽自己的礼，天下夫妇便相互礼敬。天下的君臣、父子、兄弟、夫妇恪尽各自的职责，都受了我的教化。百姓却会说：「我哪里依赖了他呢？」这就是受上位者感化而不知道教化来源。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">以法令强行教导的结果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>不善教者之为教也，不此之务，而暴为之制，烦为之防，劬劬于法令诰戒之间，藏于府，宪于市，属民于鄙野。必曰：臣而臣，君而君，子而子，父而父；兄弟者无失其为兄弟也，夫妇者无失其为夫妇也。率是也有赏，不然则罪。乡闾之师，族酂之长，疏者时读，密者日告，若是其悉矣。顾有不服教而附于刑者，于是嘉石以惭之，圜土以苦之，甚者弃之于市朝，放之于裔末，卒不可以已也。此谓民知所以教之之源，而不诚化上之意也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">暴制烦防：</span>急切制定规则，繁密布设防禁。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">宪、属：</span>公开宣示；召集。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">族酂：</span>古代乡里组织。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">嘉石、圜土：</span>分别为让罪行较轻者坐而知耻的石及古代拘禁场所，见《周礼·秋官·大司寇》。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">弃之于市朝、裔末：</span>公开在市朝处死；放逐到边远之地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>不善教化的人教导别人，不在自己身上下这些功夫，急切订出规则，繁复设立防禁，辛辛苦苦忙于法令和告诫。条文收藏在官府，公布在集市，又在远乡聚集百姓宣讲，非要说：「做臣子的要守臣道，做君主要守君道，为子要守子道，为父要守父道。兄弟不要失了兄弟的本分，夫妇不要失了夫妇的本分。」遵守这些就奖赏，不遵守就定罪。乡闾的老师、族酂的长官，疏一些的不时宣读，密一些的天天告诫，这样也很周全了。可是仍有不受教而陷入刑罚的人。于是让他们坐嘉石以知耻，关进监牢让他受苦，严重的在市朝处死，或流放边远地方，最终还是没有办法止住违犯。这就是百姓知道教化从哪里来，心里却没有真受上位者感化。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">顺性安习与外力强制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>善教者浃于民心，而耳目无闻焉，以道扰民者也。不善教者施于民之耳目，而求浃于心，以道强民者也。扰之为言，犹山薮之扰毛羽，川泽之扰鳞介也，岂有制哉？自然然耳。强之为言，其犹囿毛羽沼鳞介乎！一失其制，脱然逝矣。噫！古之所以为古，无异焉，由前而已矣；今之所以不为古，无异焉，由后而异矣。</p><p>或曰：“法令诰戒不足以为教乎？”曰：法令诰戒，文也。吾云尔者，本也。失其本而求之文，吾不知其可也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">浃：</span>深入、浸透。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">扰：</span>使安习、驯顺。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">毛羽、鳞介：</span>分别指兽与鸟、鱼与甲壳水族。囿、沼在下文均用作动词，指圈养。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">文：</span>外在的制度形式，与德行身教之「本」相对。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>善于教化的人使道理深入民心，百姓耳目却没有听见什么强制的告诫，这是依着道理使百姓自然安习。不善教化的人只给百姓的耳目施加刺激，企图让道理深入内心，这是拿道理强迫百姓。所谓使之安习，像山林草泽养成鸟兽、江湖水泽养成鱼鳖，哪里有什么管制呢？自然而然罢了。所谓强迫，就像在园囿里圈养鸟兽，在池沼里圈养鱼鳖。外在的控制一失去，它们就立刻逃走。唉！古代之所以成为可称道的古代，原因没有别的，就在于采用前一办法；今天之所以不像古代，原因也没有别的，就在于采用后一办法而不同了。</p><p>有人问：「法令与告诫不够用来作教化吗？」我说：「法令和告诫是外在形式。我讲的是根本。丢了根本而去追求外在形式，我不知道怎么能行。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《王临川集》卷六十九录文为底本。四库本作「由后而已矣」，底本「由后而异矣」，语意均归结为采用后一做法而异于古。本册保留底本。「扰」在本文指顺性使之安习，不采用现代「扰乱」之义。嘉石、圜土见《周礼》狱制，本文把它们放在批评徒恃外在强制的语境。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7069#%E5%8E%9F%E6%95%99">《王临川集》卷69 · 原教</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7069">《临川文集》（四库全书本）卷69</a>：同卷对校录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%91%A8%E7%A6%AE/%E7%A7%8B%E5%AE%98%E5%8F%B8%E5%AF%87">《周礼·秋官司寇》</a>：大司寇条所载嘉石、圜土。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

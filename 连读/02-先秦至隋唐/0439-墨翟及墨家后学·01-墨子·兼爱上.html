@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="墨翟及墨家后学"/>
+<title>墨子·兼爱上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">墨子·兼爱上</h1>
+  <p class="book-meta">先秦　墨翟及墨家后学<span class="book-subtitle">《墨子·兼爱上／中／下》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《墨子·兼爱上／中／下》。从「像诊病一样追究乱从哪里来」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇 · 像诊病一样追究乱从哪里来</span></a></li><li><a href="#section-002"><span>上篇 · 把别人的损益看作自己的损益</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇 · 像诊病一样追究乱从哪里来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣人以治天下为事者也，必知乱之所自起，焉能治之；不知乱之所自起，则不能治。譬之如医之攻人之疾者然，必知疾之所自起，焉能攻之；不知疾之所自起，则弗能攻。治乱者何独不然，必知乱之所自起，焉能治之；不知乱之所自起，则弗能治。</p><p>圣人以治天下为事者也，不可不察乱之所自起。当察乱何自起？起不相爱。臣子之不孝君父，所谓乱也。子自爱不爱父，故亏父而自利；弟自爱不爱兄，故亏兄而自利；臣自爱不爱君，故亏君而自利。此所谓乱也。虽父之不慈子，兄之不慈弟，君之不慈臣，此亦天下之所谓乱也。父自爱也，不爱子，故亏子而自利；兄自爱也，不爱弟，故亏弟而自利；君自爱也，不爱臣，故亏臣而自利。是何也？皆起不相爱。虽至天下之为盗贼者亦然。盗爱其室，不爱异室，故窃异室以利其室；贼爱其身，不爱人，故贼人以利其身。此何也？皆起不相爱。虽至大夫之相乱家、诸侯之相攻国者亦然。大夫各爱其家，不爱异家，故乱异家以利其家；诸侯各爱其国，不爱异国，故攻异国以利其国。天下之乱物，具此而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">攻人之疾：</span>攻在这里指治疗。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">乱家：</span>扰乱别的大夫的宗族和采邑。家在这里是政治单位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人把治理天下当作自己的职责，必得知道祸乱从哪里发生，才有办法平治它。不知道祸乱的起因，就不能治理。譬如医生给人治病，必得知道病是怎么发生的，才有办法治。不懂病因，就治不了病。治理祸乱难道偏能例外吗？必得知道祸乱的起因，才有办法治理。不懂它的起因，就不能治理。</p><p>圣人以治理天下为职责，不能不查清祸乱从哪里发生。该问祸乱的起因是什么呢？起于人们彼此不爱护。臣子不忠于君主，儿子不孝敬父亲，就是所谓的乱。儿子只爱护自己，不爱护父亲，所以损害父亲来使自己得利。弟弟只爱护自己，不爱护兄长，所以损害兄长来使自己得利。臣子只爱护自己，不爱护君主，所以损害君主来使自己得利。这就是所谓的乱。至于父亲不慈爱儿子，哥哥不慈爱弟弟，君主不善待臣子，也都是天下所谓的乱。父亲、哥哥和君主只爱护自己，不爱护儿子、弟弟和臣下，所以各自损害儿子、弟弟和臣下来使自己得利。这是什么缘故？都起于彼此不爱护。扩展到天下做盗贼的人，也是如此。窃贼只爱护自己的家，不爱护别人的家，就偷别家东西来使自家得利。害人者只爱护自己的身体，不爱护别人，就伤害别人来使自己得利。这是什么缘故？都起于彼此不爱护。扩展到大夫之间扰乱对方的采邑，诸侯之间攻打对方的国家，也是如此。大夫各爱自己的采邑，不爱别人的采邑，就扰乱别人的采邑来使自己的采邑得利。诸侯各爱自己的国家，不爱别人的国家，就攻打别人的国家来使自己的国家得利。天下发生的种种祸乱，都包括在这些例子中了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇 · 把别人的损益看作自己的损益</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>察此何自起？皆起不相爱。若使天下兼相爱，爱人若爱其身，犹有不孝者乎？视父兄与君若其身，恶施不孝？犹有不慈者乎？视弟子与臣若其身，恶施不慈？故不慈不孝亡。犹有盗贼乎？视人之室若其室，谁窃？视人身若其身，谁贼？故盗贼有亡。犹有大夫之相乱家、诸侯之相攻国者乎？视人家若其家，谁乱？视人国若其国，谁攻？故大夫之相乱家、诸侯之相攻国者有亡。若使天下兼相爱，国与国不相攻，家与家不相乱，盗贼无有，君臣父子皆能孝慈，若此则天下治。</p><p>故圣人以治天下为事者，恶得不禁恶而劝爱？故天下兼相爱则治，交相恶则乱。故子墨子曰不可以不劝爱人者，此也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">恶施：</span>怎么会施加。恶读 wū。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">有亡：</span>有通又，亡同无，意思是也会消失。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>查一查这些祸乱从哪里来，都起于彼此不爱护。假使天下的人都彼此爱护，像爱护自身一样爱护别人，还会有不孝敬的人吗？把父亲、兄长和君主看作自己，又怎么会对他们不孝敬呢？还会有不慈爱的人吗？把弟弟、儿子和臣下看作自己，又怎么会对他们不慈爱呢？这样一来，不慈爱和不孝敬就消失了。还会有盗贼吗？把别人的家看作自己的家，会偷谁的东西？把别人的身体看作自己的身体，会伤害谁？这样一来，连盗贼也消失了。还会有大夫之间扰乱采邑、诸侯之间侵攻国家的事吗？把别人的采邑看作自己的采邑，会扰乱谁的采邑？把别人的国家看作自己的国家，会攻打谁的国家？这样一来，大夫扰乱别人的采邑、诸侯侵攻别国的事也消失了。假使天下的人都彼此爱护，国与国不交战，采邑与采邑不互相扰乱，世上没有盗贼，君臣父子都能尽到孝慈的责任，天下就安定了。</p><p>所以，圣人以治理天下为职责，怎么能不禁止彼此厌恶并劝人彼此爱护？天下的人普遍互相关爱就安定，互相憎恶就混乱。墨先生说不能不劝人爱护他人，理由就在这里。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《墨子·兼爱上》。</p><p>组篇导读　《兼爱》三篇都追问，人为什么伤害自己关切范围之外的人。上篇归结祸乱的起因。中篇解释兼相爱、交相利怎样实行，并援引治水与圣王政事。下篇进一步区分「兼」与「别」，检验人们择友、择君的实际选择，也回答兼爱是否会妨碍奉养父母。</p><p>组篇校读　全录传本《兼爱》上、中、下。依维基文库《墨子》分篇录文，转为简体，保留原篇段落。参校孙诒让《墨子闲诂》。中篇「君臣相爱」至「强不执弱」一段，孙诒让引述王念孙移整段次序的意见，底本已依校后语序。中篇「以相爱生也」承接的是前文「祸篡怨恨可使毋起」，照校语解为祸害之所以可以止息。下篇「意不忠亲之利」据《闲诂》读「忠」为「中」。下篇「以水救火」存底本，今译按俞樾脱文说。篇中先王事迹和古书引语都按作者使用的材料处理。各录本有个别用字异同。</p><p>分节标题为编者所加。组篇词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%85%BC%E6%84%9B%E4%B8%8A">维基文库《墨子·兼愛上》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%85%BC%E6%84%9B%E4%B8%AD">维基文库《墨子·兼愛中》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%85%BC%E6%84%9B%E4%B8%8B">维基文库《墨子·兼愛下》</a>：底本录文</li><li><a href="https://ctext.org/mozi-jiangu/jian-ai-shang/zh">中国哲学书电子化计划《墨子闲诂·兼爱上》</a>：对校录文</li><li><a href="https://ctext.org/mozi-jiangu/jian-ai-zhong/zh">中国哲学书电子化计划《墨子闲诂·兼爱中》</a>：参校章次及「以相爱生也」</li><li><a href="https://ctext.org/mozi-jiangu/jian-ai-xia/zh">中国哲学书电子化计划《墨子闲诂·兼爱下》</a>：参校「忠亲之利」</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/e/e2/SSID-11321550_%E8%AB%B8%E5%AD%90%E5%B9%B3%E8%AD%B0.pdf">俞樾《诸子平议》卷九</a>：对勘「以水救火」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

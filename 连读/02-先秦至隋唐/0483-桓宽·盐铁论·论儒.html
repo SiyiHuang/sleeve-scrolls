@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="桓宽"/>
+<title>盐铁论·论儒 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">盐铁论·论儒</h1>
+  <p class="book-meta">西汉　桓宽</p>
+  <p class="book-intro">御史以孔子未能改鲁、稷下诸儒未能救齐质疑儒术的政治效果。文学强调施政的职位与条件，并为守义而不随俗辩护。谈到孔子见南子，两方进一步争论原则、变通和救民之间的关系。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>御史质问儒者能否救国</span></a></li><li><a href="#section-002"><span>文学用权位与用人解释成败</span></a></li><li><a href="#section-003"><span>御史以办成政事衡量士人</span></a></li><li><a href="#section-004"><span>御史论权变也可合义</span></a></li><li><a href="#section-005"><span>文学论受知与苟合之别</span></a></li><li><a href="#section-006"><span>文学以退处说明守义</span></a></li><li><a href="#section-007"><span>御史以孔门行事反诘</span></a></li><li><a href="#section-008"><span>文学以救溺回应变通的尺度</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">御史质问儒者能否救国</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>御史曰：“文学祖述仲尼，称诵其德，以为自古及今，未之有也。然孔子修道鲁、卫之间，教化洙、泗之上，弟子不为变，当世不为治，鲁国之削滋甚。齐宣王褒儒尊学，孟轲、淳于髡之徒，受上大夫之禄，不任职而论国事，盖齐稷下先生千有馀人。当此之时，非一公孙弘也。弱燕攻齐，长驱至临淄，湣王遁逃，死于莒而不能救；王建禽于秦，与之俱虏而不能存。若此，儒者之安国尊君，未始有效也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">祖述：</span>追随前人的学说并加以阐述。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">洙、泗：</span>鲁国境内的两条河流，此处指孔子讲学一带。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">滋：</span>越发。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">淳于髡：</span>战国齐国著名的辩士，髡读 kūn。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">稷下先生：</span>齐国集于都城临淄稷门附近的诸家学者。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">公孙弘：</span>汉武帝时以儒学进身并任丞相。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">湣王：</span>齐湣王，败走莒后遭杀害。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">王建：</span>齐国最后一位国君田建。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">禽：</span>通“擒”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>御史说，文学继承孔子的说法，称颂他的德行，以为自古至今没有谁比得上他。然而，孔子在鲁国与卫国之间修明他的道，在洙水、泗水一带教化，连弟子也没有因此改变世道，当世仍没能治理好，鲁国反而愈加削弱。齐宣王尊崇儒者，推重学问，孟轲、淳于髡等人拿着上大夫的俸禄，不担任具体官职却能议论国事。齐国稷下的先生大约有一千多人，那个时候有才学的人岂止一个公孙弘。弱小的燕国攻齐，却长驱直入到了临淄；齐湣王逃走，死在莒地，儒者没能救他。齐王建被秦国擒获，齐人也随之被俘，儒者没能保住国家。如此看来，用儒者来安定国家、保住君上，并没有见到成效。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">文学用权位与用人解释成败</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文学曰：“无鞭策，虽造父不能调驷马。无势位，虽舜、禹不能治万民。孔子曰：‘凤鸟不至，河不出图，吾已矣夫！’故轺车良马，无以驰之；圣德仁义，无所施之。齐威、宣之时，显贤进士，国家富强，威行敌国。及湣王，奋二世之余烈，南举楚、淮，北并巨宋，苞十二国，西摧三晋，却强秦，五国宾从，邹、鲁之君，泗上诸侯皆入臣。矜功不休，百姓不堪。诸儒谏不从，各分散，慎到、捷子亡去，田骈如薛，而孙卿适楚。内无良臣，故诸侯合谋而伐之。王建听流说，信反间，用后胜之计，不与诸侯从亲，以亡国。为秦所禽，不亦宜乎？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">造父：</span>相传善于驾车的人。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">驷马：</span>同驾一车的四匹马。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">凤鸟不至：</span>语见《论语·子罕》。凤凰与河图被视为祥瑞，孔子由其不现而叹。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">轺车：</span>轻便小车，轺读 yáo。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">余烈：</span>前任君主留下的功业。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">苞十二国：</span>包容、控制十二个国家。苞通“包”。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">三晋：</span>韩、赵、魏三国。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">孙卿：</span>即荀况。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">后胜：</span>齐王建的相，旧史记其受秦人收买。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">从亲：</span>加入合纵联盟、与诸侯保持亲好。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文学说，没有鞭策，就算造父也不能驾驭四匹马；没有可行使权力的地位，就算舜、禹也不能治万民。孔子说，凤凰不来，黄河不出图，我大概没有指望了！有轻车和好马，没有驾驭它们的条件，便不能跑起来；有圣德和仁义，没有施行它们的机会，也无从推行。齐威王、齐宣王时，显用贤人、举进士人，国家富强，威势施及敌国。到齐湣王，凭借前两代君王留下的功业，南面夺取楚的淮地，北面兼并一度强盛的宋国，控制十二国，向西进攻韩、赵、魏，击退强大的秦国，使五国顺从，连邹、鲁国君和泗水一带的诸侯也都来做他的臣属。但他自夸功劳，无休无止，百姓难以承受。诸儒劝谏，他没有听从，诸儒便各自离散。慎到、捷子逃走，田骈去了薛地，荀卿去了楚国。国中缺乏贤良大臣，所以诸侯合谋攻打齐国。齐王建听信流言，中了离间计，采纳后胜的主张，不同诸侯合纵亲善，终于丢掉国家。遭秦国擒获，难道不是自然的结果？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">御史以办成政事衡量士人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>御史曰：“伊尹以割烹事汤，百里以饭牛要穆公，始为苟合，信然与之霸王。如此，何言不从？何道不行？故商君以王道说孝公，不用，即以强国之道，卒以就功。邹子以儒术干世主，不用，即以变化始终之论，卒以显名。故马效千里，不必胡、代；士贵成功，不必文辞。孟轲守旧术，不知世务，故困于梁宋。孔子能方不能圆，故饥于黎丘。今晚世之儒勤德，时有乏匮，言以为非，困此不行。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">割烹：</span>切肉烹调，以伊尹借掌厨事商汤的传说为例。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">百里：</span>百里奚。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">饭牛要穆公：</span>通过喂牛来求见秦穆公。“要”有求取、求见之意。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">苟合：</span>姑且迎合。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">邹子：</span>邹衍，以阴阳、五德转移等学说著名。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">干：</span>求见，希望得到任用。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">胡、代：</span>古代以产良马著称的北方地带。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">黎丘：</span>这里是原文所述孔子缺粮之地。四库本同作黎丘。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>御史说，伊尹借切肉烹调事奉商汤，百里奚借喂牛求见秦穆公。起初是暂且顺应对方，最终确实帮助君主成就王业或霸业。像这样，什么主张会全然得不到听从，什么治道一定不能推行？所以，商鞅先用王道游说秦孝公，秦孝公不用，他便改说使国家强大的办法，终于建功。邹衍起初以儒术求见当世君主，不被任用，便改用事物变化、终始循环的学说，终于扬名。马能跑千里就好，不必出自胡地、代地；士人贵在办成政事，不一定要有好听的文辞。孟轲固守旧说，不知时务，所以困于梁、宋。孔子能守方正，却不知如何圆通，所以在黎丘挨饿。近世的儒者勤于修德，一旦时势出现危困，便加以非议，也因此受到困阻，不能施行自己的主张。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">御史论权变也可合义</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自周室以来，千有馀岁，独有文、武、成、康，如言必参一焉，取所不能及而称之，犹躄者能言远不能行也。圣人异涂同归，或行或止，其趣一也。商君虽革法改教，志存于强国利民。邹子之作，变化之术，亦归于仁义。祭仲自贬损以行权，时也。故小枉大直，君子为之。今硁硁然守一道，引尾生之意，即晋文之谲诸侯以尊周室不足道，而管仲蒙耻辱以存亡不足称也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">文、武、成、康：</span>周文王、武王、成王、康王。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">参一：</span>拿当世同上述君王之一相比、相合。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">躄者：</span>双足不能行走的人。躄读 bì。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">异涂同归：</span>走的道路不同，归宿相同。涂通“途”。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">祭仲：</span>春秋郑国大夫。宋人胁迫他更立郑君，以权宜而获《公羊传》褒评。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">硁硁：</span>拘执而不知变通的样子，读 kēng kēng。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">尾生：</span>传说中的守信者，坚守约定而被水淹死。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">晋文：</span>晋文公，召周王到河阳的故事常用来说明其政治权变。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">管仲蒙耻辱：</span>管仲原事公子纠，公子纠死后转而辅佐齐桓公。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从周室以来一千多年，不过出了文王、武王、成王、康王。倘若一定要等到当世之君和其中一位相合才开口说话，只去称赞眼前做不到的事，就像不能走路的人尽能说远方，却走不到那里。圣人走的道路不同，最终能到同一处；有时前行，有时停下，所趋向的目标是一样的。商鞅虽然变革法律和教令，用意在使国家强盛、百姓受益。邹衍所作的讲阴阳变化的学说，也说要归于仁义。祭仲损抑自己的名声而采取权宜，是为了适应时势。所以，为成就更大的正道而在小处稍作屈曲，君子可以这样做。如果现在只固守一条道路，像尾生那样死守约定，那就会认为晋文公以权变应对诸侯、尊立周室不值得提，也会认为管仲忍受屈辱、使濒危者得存不值得称赞。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">文学论受知与苟合之别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文学曰：“伊尹之于汤，知圣主也。百里之归秦，知明君也。二君之能知霸主，其册素形于己，非暗而以冥冥决事也。孔子曰：‘名不正则言不顺，言不顺则事不成。’如何其苟合而以成霸王也？君子执德秉义而行，故造次必于是，颠沛必于是。孟子曰：‘居今之朝，不易其俗，而成千乘之势，不能一朝居也。’宁穷饥居于陋巷，安能变己而从俗化？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">37　</span><span class="note-term">二君：</span>承接上文，指伊尹和百里奚两位先生。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">册：</span>同“策”，指心中的筹划与计策。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">冥冥：</span>昏昧不明，指凭暗中揣测来判断。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">名不正：</span>引《论语·子路》。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">造次：</span>匆忙急迫的时候。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">颠沛：</span>困顿、遭遇挫折的时候。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">不能一朝居：</span>一天也不能居留。“朝”指一日，与上文朝廷的“朝”音义不同。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文学说，伊尹投身商汤，是知道汤是圣明的君主。百里奚归赴秦国，是知道秦穆公是明君。两位先生能识别有望称王称霸的君主，心中原有明确判断，并非对情形一无所知，凭昏暗的猜想作决定。孔子说，名分不正，话就说不顺；话说不顺，事情就办不成。怎么可能靠着苟且迎合而成就王业、霸业？君子依持德行、守住义而行动，即便处在紧急关头也这样做，即便遭遇困顿也这样做。孟子说，要在如今的朝廷为臣，不改变那里的风气，迎合现状便能得到千乘的权势，我一天也不能待在那里。宁愿困穷挨饿，住在简陋的小巷，怎么能改变自己去迎合时俗呢？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">文学以退处说明守义</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>阖庐杀僚，公子札去而之延陵，终身不入吴国。鲁公杀子赤，叔肸退而隐处，不食其禄。亏义得尊，枉道取容，效死不为也。闻正道不行，释事而退，未闻枉道以求容也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">阖庐杀僚：</span>吴王阖庐即位前使专诸刺杀吴王僚。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">公子札：</span>吴公子季札，封延陵。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">子赤：</span>鲁文公子，见《春秋》文公十八年《公羊传》。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">叔肸：</span>鲁宣公的弟弟。维基文库底本作“叔眄”，据四库本改。肸读 xī。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">效死：</span>献出生命，有即使死去也不肯改变之意。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">释事：</span>放下承担的职事，辞去任事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>阖庐杀了吴王僚，公子季札离开，去了延陵，一辈子不再进入吴国旧都。鲁宣公杀害子赤，叔肸也退隐，不吃他的俸禄。牺牲义以换取尊位，歪曲正道以取得别人的接纳，宁可献出生命也不做。听说正道无法推行，便放下职事退去；没听说要屈曲正道以求得容身。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">御史以孔门行事反诘</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>御史曰：“论语：‘亲于其身为不善者，君子不入也。’有是言而行不足从也。季氏为无道，逐其君，夺其政，而冉求、仲由臣焉。礼：‘男女不授受，不交爵。’孔子适卫，因嬖臣弥子瑕以见卫夫人，子路不说。子瑕，佞臣也，夫子因之，非正也。男女不交，孔子见南子，非礼也。礼义由孔氏，且贬道以求容，恶在其释事而退也？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">亲于其身为不善：</span>《论语·阳货》亦载此语，“亲于其身”指本人亲自做坏事。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">季氏：</span>鲁国季孙氏。鲁昭公与季氏冲突而出奔。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">仲由：</span>即子路。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">不授受：</span>不以手直接递接东西。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">交爵：</span>在仪礼中交换或传递酒器。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">嬖臣：</span>受君主宠爱的人，嬖读 bì。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">卫夫人：</span>卫灵公夫人南子。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">不说：</span>不悦。说通“悦”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>御史说，《论语》讲，自身亲自做坏事的人，君子不到他那里去。这话虽说过，行事却不足以同这话相符。季氏行事不合道，驱逐鲁君，夺其政权，冉求、仲由却给季氏做臣属。礼说，男女不能直接手递手接受物品，也不相互传酒杯。孔子到卫国，经受宠的弥子瑕引见去见卫君的夫人，子路不高兴。弥子瑕是善于取悦君主的臣子，孔子经由他引见，不合正道。男女本应有所隔别，孔子却去见南子，不合礼。礼义以孔门为宗，孔子还会放低自己的准则以求容身，哪里有放下职事退去的事呢？</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">文学以救溺回应变通的尺度</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文学曰：“天下不平，庶国不宁，明王之忧也。上无天子，下无方伯，天下烦乱，贤圣之忧也。是以尧忧洪水，伊尹忧民，管仲束缚，孔子周流，忧百姓之祸而欲安其危也。是以负鼎俎、囚拘、匍匐以救之。故追亡者趋，拯溺者濡。今民陷沟壑，虽欲无濡，岂得已哉？”
+御史默不对。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">58　</span><span class="note-term">庶国：</span>诸国。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">方伯：</span>主持一方诸侯的首领。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">周流：</span>周游各国。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">鼎俎：</span>烹调、盛放肉食的器具，指伊尹经烹调事汤的传说。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">趋：</span>快步追赶。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">濡：</span>沾湿，读 rú。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">沟壑：</span>山沟，借指穷困至死的处境。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文学说，天下不能太平，各国不能安宁，是明君忧虑的事。上没有可以主政的天子，下没有主持一方诸侯的人，天下纷乱，是贤圣所忧虑的事。因此，尧忧虑洪水，伊尹担忧人民，管仲从受捆缚拘囚的处境中出来辅助政事，孔子周游各国。他们忧虑百姓的祸患，想使处于危难的人安定下来。因此，有人背起炊具寻求君主的任用，有人身处拘囚还要为此奔走，有人跋涉俯伏来救民。追赶逃走的人，势必要跑；救落水的人，势必要把衣服弄湿。百姓如今陷入沟壑，即使想不沾水，难道可以袖手不救吗？御史沉默，没有回答。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>取维基文库《盐铁论》卷二《论儒》第十一全篇，末行“御史默不对”一并收入。文字参看四部丛刊本，统一引号、顿号及“苟”的通行写法。鲁国公子名一处，维基文库本和四部丛刊本分别转录为“叔眄”，据四库录文和《谷梁传》作“叔肸”。“二君之能知霸主”在四部丛刊本作“二君之能知霸王”，正文保留底本。儒者离齐等事迹按与辩者各自的说法译出。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E9%B9%BD%E9%90%B5%E8%AB%96/%E5%8D%B702#論儒第十一">《盐铁论》卷二《论儒》</a>：正文底本，取全篇。</li><li><a href="https://www.shidianguji.com/book/SBCK055/chapter/SBCK055_15">《盐铁论》四部丛刊本《论儒》</a>：对校六轮发言及结句。</li><li><a href="https://zh.wikisource.org/wiki/%E9%B9%BD%E9%90%B5%E8%AB%96_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B703">《盐铁论》四库全书本卷三</a>：比对“叔肸”等用字并参看所引《谷梁传》《节士传》。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>秋声赋 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">秋声赋</h1>
+  <p class="book-meta">北宋　欧阳修</p>
+  <p class="book-intro">夜读时传来一阵异响。欧阳修先用水、风雨、金铁与兵马写出声音的变化，再借秋令、乐律思考草木的凋落与人的衰老。篇末童子睡去，四壁仍有虫鸣。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>夜读时听见异声</span></a></li><li><a href="#section-002"><span>童子出门探看</span></a></li><li><a href="#section-003"><span>秋的声息与万物的凋落</span></a></li><li><a href="#section-004"><span>秋令、五行与乐律</span></a></li><li><a href="#section-005"><span>人的衰老由何而起</span></a></li><li><a href="#section-006"><span>四壁虫鸣</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">夜读时听见异声</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>欧阳子方夜读书，闻有声自西南来者，悚然而听之，曰：“异哉！”初淅沥以萧飒，忽奔腾而砰湃，如波涛夜惊，风雨骤至。其触于物也，鏦鏦铮铮，金铁皆鸣；又如赴敌之兵，衔枚疾走，不闻号令，但闻人马之行声。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">欧阳子：</span>欧阳修用第三人称自称。下文换作第一人称“余”。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">悚然：</span>因惊惧而警觉。悚读 sǒng。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">淅沥、萧飒：</span>都形容风雨、草木等发出的声响。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">砰湃：</span>声音浩大，如浪涌撞击。砰读 pēng，湃读 pài。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">鏦鏦铮铮：</span>摹写金属碰撞的声音。鏦读 cōng。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">衔枚：</span>古代士卒行军时以口含短木条，避免出声。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我夜里正读书，听见西南方向传来声响，警觉地凝神去听，说：“真怪！”开头是窸窸窣窣的一片清响，忽然轰鸣奔涌，仿佛夜里波涛陡然翻起，风雨猛地到了。声音撞到东西上，锵锵铮铮，如同金属一齐响起来；又像士兵奔赴战场，口里都衔着枚快速前进，听不到号令，只听见士卒和战马赶路的声音。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">童子出门探看</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>余谓童子：“此何声也？汝出视之。”童子曰：“星月皎洁，明河在天，四无人声，声在树间。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">明河：</span>银河。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">四无：</span>四周都没有。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我对童子说：“这是什么声音？你出去看看。”童子说：“月光和星光明亮，银河在天上。四周没人作声，响声从树丛里传出来。”</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">秋的声息与万物的凋落</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>余曰：“噫嘻，悲哉！此秋声也，胡为而来哉？盖夫秋之为状也，其色惨淡，烟霏云敛；其容清明，天高日晶；其气栗冽，砭人肌骨；其意萧条，山川寂寥。故其为声也，凄凄切切，呼号愤发。丰草绿缛而争茂，佳木葱笼而可悦；草拂之而色变，木遭之而叶脱。其所以摧败零落者，乃其一气之余烈。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">噫嘻：</span>表示感叹。噫读 yī。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">烟霏云敛：</span>烟雾浮动而云气聚拢。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">日晶：</span>日光清亮。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">栗冽：</span>寒冷、凛冽。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">砭：</span>原指用石针刺，这里写秋寒刺透皮肉。砭读 biān。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">绿缛：</span>草色浓绿而繁密。缛读 rù。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">余烈：</span>剩余的威力、力量。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我说：“唉，真令人伤感！这是秋声，怎么来到这里了呢？秋天的颜色灰暗，烟雾浮动，云气收敛；它的面貌明净，天空高远，日光清亮；它的气息寒冷，刺进人的皮肉骨头；它的意态冷落，山川空寂。因此它的声音时而凄切，时而激越如呼喊。草本来长得又密又绿，树本来枝叶蓊郁，悦人眼目。秋气一拂，草就变了颜色；树遭遇它，叶子也脱落了。草木因此败损、凋零，只是这股气息余下的力量所致。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">秋令、五行与乐律</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫秋，刑官也，于时为阴；又兵象也，于行为金。是谓天地之义气，常以肃杀而为心。天之于物，春生秋实。故其在乐也，商声主西方之音，夷则为七月之律。商，伤也，物既老而悲伤；夷，戮也，物过盛而当杀。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">刑官：</span>《周礼》称掌刑狱等事的司寇为秋官。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">于行：</span>从五行配属来说。金对应秋、西方，兼有兵器和肃杀的意象。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">义气：</span>这里指依时节施行裁断之气，“义”有合宜、决断之意。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">商声：</span>宫、商、角、徵、羽五声之一。古代常把商配于秋、西方和金。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">夷则：</span>古代十二律之一。《礼记·月令》将其配于孟秋，即农历七月。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">商，伤也：</span>作者借词语声音或意义的联系解释秋的象征。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古人把秋配于掌刑的官职，从四时的阴阳看，秋属于阴；秋又有用兵的意象，从五行看，秋属于金。这就是天地间顺时裁断的一股气，常以使事物收敛、凋落为志。大自然让万物春天生发，秋天结果。因此在乐律里，商音对应西方，夷则对应初秋的七月。“商”可借“伤”来解释，因为万物老去而令人伤感；“夷”有诛戮之意，因为事物过了最繁盛的时候，就该凋落。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">人的衰老由何而起</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>嗟乎！草木无情，有时飘零。人为动物，惟物之灵。百忧感其心，万事劳其形；有动于中，必摇其精。而况思其力之所不及，忧其智之所不能；宜其渥然丹者为槁木，黟然黑者为星星。奈何以非金石之质，欲与草木而争荣？念谁为之戕贼，亦何恨乎秋声！”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">动物：</span>古义指能活动的生物，与草木相对。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">渥然丹：</span>肤色饱满红润的样子。渥读 wò。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">黟然黑：</span>乌黑的样子。黟读 yī。这里指原来的黑发。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">星星：</span>零星斑白，这里形容白发点点。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">戕贼：</span>戕害，伤损。戕读 qiāng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉！草木虽无情思，时节一到也会飘零。人是能活动的生灵，又是万物中最灵敏的。许多忧虑牵动着心，纷繁的事务使身体操劳；内心一受触动，人的精气便会消耗。何况还想着自己办不到的事，为自己想不出办法的问题操心。这样一来，红润的容颜枯槁如木，乌黑的头发也变得点点斑白。人的身子又非金石，怎么还想与草木比谁更能保持繁盛？想想是什么伤损了自己，又该怎么怨这秋声呢！”</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">四壁虫鸣</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>童子莫对，垂头而睡，但闻四壁虫声唧唧，如助余之叹息。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">莫对：</span>没有作答。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">如助：</span>好像顺着我的叹息一同发声。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>童子没有回答，垂着头睡着了。只听见四壁一阵阵细碎的虫鸣，仿佛在应和我的叹息。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《四部丛刊》影元刊本《欧阳文忠公文集》居士集卷十五为底本，参校哈佛燕京图书馆藏《欧阳文忠公全集》卷十五影像及通行单篇录文。底本目录系于嘉祐四年（1059）。正文用简体与现代句读。“鏦鏦”保留繁体字形；“日晶”“愤发”“物过盛而当杀”按所校本保留。“于行为金”从哈佛燕京藏本及单篇录文，影元刊本作“于行用金”。发色句采用上述影像和通行录文的“黟然黑”。全篇止于“如助余之叹息”。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK201/chapter/SBCK201_555">《四部丛刊》影元刊本《欧阳文忠公文集》居士集卷十五</a>：底本。卷十五第三篇赋，前为《鸣蝉赋》，后为《病暑赋》。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/b/bd/Harvard_drs_50441048_%E6%AD%90%E9%99%BD%E6%96%87%E5%BF%A0%E5%85%AC%E5%85%A8%E9%9B%86_v.4.pdf">哈佛燕京图书馆藏《欧阳文忠公全集》第四册影像</a>：卷十五影像，参校于行用字、鸣响拟声及发色句。</li><li><a href="https://zh.wikisource.org/w/index.php?title=%E7%A7%8B%E8%81%B2%E8%B3%A6&amp;oldid=2371985">维基文库《秋声赋》</a>：参校通行正文和异文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%A6%AE%E8%A8%98/%E6%9C%88%E4%BB%A4">《礼记·月令》</a>：孟秋条举商音及夷则之律。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%91%A8%E7%A6%AE/%E7%A7%8B%E5%AE%98%E5%8F%B8%E5%AF%87">《周礼·秋官司寇》</a>：核“秋，刑官也”所用典制。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

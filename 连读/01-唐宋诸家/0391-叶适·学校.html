@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="叶适"/>
+<title>学校 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">学校</h1>
+  <p class="book-meta">南宋　叶适</p>
+  <p class="book-intro">叶适把太学和州县学的弊病并在一起看。太学把考核与利禄绑得太紧，州县学又缺少有效考察。他主张以长期讲学和考察德行取代这两种做法。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>太学以利诱人</span></a></li><li><a href="#section-002"><span>州县学如何考察和进士</span></a></li><li><a href="#section-003"><span>更法之前先正纲纪</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">太学以利诱人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓“京师之学，有考察之法，而以利诱天下”？三代、汉儒，其言学法盛矣，皆人耳目之所熟知而不复论。若东汉太学，则诚善矣，唐初犹得为美观。本朝其始议建学，久而不克就，至王安石乃卒就之，然未几而大狱起矣。崇、观间，以俊秀闻于学者，旋为大官。宣和、靖康所用误朝之人，大抵学校之名士也。及诸生伏阙搥鼓以请起李纲，天下或以为有忠义之气，而朝廷以为倡乱动众者无如太学之士。及秦桧为相，务使诸生为无廉耻以媚己，而以小利啖之，阴以拒塞言者。士人靡然成风，献颂拜表，希望恩泽，一有不及，谤议喧然。故至于今日，太学尤弊，遂为姑息之地。夫秉义明道，以此律己，以此化人，宜莫如天子之学。而今也何以使之至此？盖其本为之法，使月书季考，校正分数之毫牦，以为终身之利害，而其外又以势利招徕，是宜其至此而无怪也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">崇、观：</span>宋徽宗年号崇宁、大观。宣和也是徽宗年号，靖康是钦宗年号。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">李纲：</span>北宋末年主张抵抗金军的大臣，太学生曾伏阙为其请命。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">月书季考：</span>每月写记录，每季行考核。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">毫牦：</span>极微小的差别，类似「毫厘」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓京师官学虽有考察制度，却以利禄引诱天下读书人，是什么意思？三代的学校制度、汉代儒生谈论的学制，论述已经很多了，人们也耳熟能详，姑且不再讨论。东汉的太学确实办得好，唐初的学校也颇有可观之处。本朝起初议论建学，许久未能办成，到王安石时终于办成了，但不久就兴起了大规模的案件。崇宁、大观年间，在学校里以才华出名的人很快做了大官。宣和、靖康年间，得到任用却贻误朝廷的，大都是学校里的名士。后来学生到宫门前跪伏击鼓，请朝廷重新起用李纲。天下有人认为他们有忠义之气，朝廷却认为最会煽动群众、带头闹事的就是太学生。等到秦桧做宰相，他竭力让学生不顾廉耻来取悦自己，拿一点小利引诱他们，暗中把敢说话的人堵在外面。读书人竞相效仿，献颂词、拜呈表章，希望得到赏赐。稍有求而不得，议论和指责便纷纷而起。所以到了今天，太学的弊病越发严重，变成了只求敷衍了事的地方。坚守道义、阐明正道，以此约束自己、教化别人，本来最应该在天子的学校里做。如今怎么会弄到这个地步？原来制度一开始就要求每月作记录、每季度考试，把细小的分数差别算得精确无误，让它决定人一辈子的得失。除此以外又用权势和利益招揽学生，到了这个地步也就不奇怪了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">州县学如何考察和进士</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓“州县之学无考察之法则聚食而已”？往者崇、观、政和间，盖尝考察州县之学如天子之学，使士之进皆由此而罢科举矣。此其法度未必不善，然所以行是法者，皆天下之小人也，故不久而遂废。今州县有学，宫室廪饩，无所不备，置官立师，其过于汉、唐甚远。惟其无所考察而徒以聚食，而士之负俊气者不愿于学矣。州县有学，先王之遗意，幸而复见，将以造士，使之俊秀，而其俊秀者乃反不愿于学，岂非法度之有所偏而讲之不至乎？今宜稍重太学，变其故习，无以利诱，择当世之大儒，久于其职，而相与为师友讲习之道，使源流有所自出，其卓然成德者，朝廷官使之为无难矣。而州县之学，宜使考察，上于监司，闻于礼部，达于天子。其卓然成德者，或进于太学，或遂官之。人知由学，而科举之陋稍可洗去，学有本统，而古之文宪庶不坠失。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">宫室廪饩：</span>校舍与供应学生的粮食食物。廪饩读 lǐn xì。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">监司：</span>宋代代表朝廷分路巡察地方的官员。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">本统、文宪：</span>学问根本的传承，以及留有典据的制度文教。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓州县官学如果没有考察制度，就只剩下聚在一起吃饭，是什么意思？从前崇宁、大观、政和年间，州县学校也试过像太学一样考察学生，让读书人一律从学校进身，停止科举。这套制度未必没有长处，但执行这套制度的尽是些品行不好的人，所以没有多久就废了。现在州县设有学校，校舍和口粮都很齐备，还设置官职、聘立教师，比汉唐优越很多。可是没有人考察学生，学生只在一起吃饭，有出众才气的读书人就不愿到官学里来。州县设学是古代圣王遗留下来的主意，现在幸而恢复，本该培养读书人，使他们成为人才，结果人才反而不肯来，难道不是制度有所偏废、考虑得不够周详吗？现在应当提高太学的地位，改变旧习，停止用利禄吸引人，选择当世的大儒长期任教，使师友相互切磋讲习，让学问的传授有根有源。那些品德卓然有成的人，朝廷授官任用并不困难。州县学应当考察学生，结果报给监司，由礼部知悉，再禀达天子。对于品德卓然有成的人，可以送入太学，也可以直接授以官职。人们知道应从官学求学进身，科举的弊习便可逐渐涤除，学问和教化有了根本准则，古代典籍制度也或可免于散失。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">更法之前先正纲纪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若此类者，更法定制，皆于朝廷非有所难，顾自以为不可耳。虽然，治道不明，其纪纲度数不一一揭而正之，则宜有不可为者。陛下一揭而正之，则如此类者，虽欲不为，亦不可得也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">纪纲度数：</span>国家治理赖以运转的纲纪和具体法度。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>像这一类问题，朝廷要修改旧法、制定规则，本来没有什么难处，只是自己以为不能做罢了。不过，如果治理国家的原则不明确，国家的纲纪和法度没有逐一提出并纠正，当然有办不成的事。陛下一旦把这些原则揭示清楚并纠正有关制度，那么这一类改革，即使想不做，也由不得了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为四部丛刊《水心先生文集》卷三《学校》，从篇题后的第一问录到「亦不可得也」。四库本《水心集》作「二代、汉儒」「毫厘」「繇此」，本册保留底本「三代、汉儒」「毫牦」「由此」。另核四库本所收全文范围一致。本册段题为编者所加。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK228/chapter/SBCK228_47">《水心先生文集》卷三《学校》</a>：四部丛刊底本</li><li><a href="https://www.shidianguji.com/zh/book/SK2566/chapter/1lyf3d2j56ejf">《水心集》卷三《学校》</a>：四库本异文参校</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

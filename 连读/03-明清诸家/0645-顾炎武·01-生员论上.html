@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="顾炎武"/>
+<title>生员论上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAO8AA0AAAAABjgAAANtAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYQWHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhtPBVGUC0oO8sWBbUw76CLEMMMIkYfjvsMVu1qAAxEs0diEneD5HCvfT3Y5RwBlgPEHqgoQZKeWJMkq9JQs3/82D2t7y4s/AlNLIhL9cMsjZtx3OUY6AZ//7+7TFVrljLf33yiWTGiVqVMpFzCKjz3/t1DXNKz2/ueWl7ZmhKSv09tx6KFZvH0OPBTWliKkZp5NE41MJSQW9cpUmnVttOBRiEhw+gbrvVOtiRswxJW40kFT7srElSt9Yu0KPdbMjJZFPqJ8QKdMRencWlNtx2bYCabOnTW1dnIWnIgvvWfy0o/dgl8zdY0F99RI2/m4Mm136ihPaQK/NRjH3pbZlk3mbPxQkZg0Oclyx+8BQN0BoBSCklnp1uz9Z+V9ndXRXSQW+OdJiMyPXMyLT7z6TfTd54+1hZHo9g9YSYt60L3L8QhFDQanuC82rN4LP3+T13mVF9FLBgpnxHiPXZt32NKY/IwIPkWUrTr5HiW3vp6jJYgADCEAYAcbWMEM+1Wwz2NdeR3knhtO7b7pqpusdXs77jGX2sTEDQUMYLttUpPFxy0T4gfs6jzkt8245Ivl+xSQnO31z1NfrMCW+BvMuuV/c/6uwDExVhJb/XKB8la7Py9A96/zxV64iXnhBX9xZ2cxl1hskaVOs+c+87CLbGjtKZzXZ5+044SUoBk70jeAm7sKU9+4W9nR07n/P3n+QgEh6vHoyVO3V8hv32CpUMACpFKI47X+Lq1woAbUcoBZVQJkLY02PQAeoqrwYMkee4DUDfT+VB/0ETKAAMg/FQGVaAT0/t4lD+diCFE9B7ZSwIL6eCPfFQQBAv4n71IzPq3LGP0voPVvgK/n/Ia3O/5v26+HAWgUAALTE/7dXvFEZ44k7QixLcwHCgiwFYN4gsBCUOcWap3dinSOWnUbqwe7vZz2d/uoDOPSmZhKGmpquspw6roeYsGQcigeVDpVBTFiMBBnKpki4Lt1kQ95Iuin4sKAUBDB/OWx+8Y+eOnN6k/IQgbVPXfy2qdUNqxH9FTUNNUMKWyBL3CEqGOqVAFQp4tO05sOu2MJSsZLDSy1Ux3t9M++JmJq5m5m6+BoZ2bvOr1mCADOKQjhGKimpLxs5JjsvnRZ1a76QvahSr8/NRkYAEi91i02SybU36RRX9W/GaHb54BsGWW9nz4AAAA=) format("woff2");unicode-range:U+2CBA2;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">生员论上</h1>
+  <p class="book-meta">明末清初　顾炎武<span class="book-subtitle">《生员论（上、中、下）》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《生员论（上、中、下）》。从「生员制度的本意和现实」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>生员论上 · 生员制度的本意和现实</span></a></li><li><a href="#section-002"><span>身份优待如何造成请托</span></a></li><li><a href="#section-003"><span>选才与保护平人应各有办法</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">生员论上 · 生员制度的本意和现实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国家之所以设生员者何哉？盖以收天下之才俊子弟，养之于庠序之中，使之成德达材，明先王之道，通当世之务，出为公卿大夫，与天子分猷共治者也。今则不然，合天下之生员，县以三百计，不下五十万人，而所以教之者，仅场屋之文。然求其成文者，数十人不得一，通经知古今，可为天子用者，数千人不得一也。而嚚讼逋顽，以病有司者，比比而是。上之人以是益厌之，而其待之也日益轻，为之条约也日益苛。然以此益厌益轻益苛之生员，而下之人犹日夜奔走之如骛，竭其力而后止者何也？一得为此，则免于编氓之役，不受侵于里胥；齿于衣冠，得于礼见官长，而无笞捶之辱。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">生员：</span>由国家学校录取、取得一定身份和科考资格的学生，俗称秀才。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">庠序：</span>古代学校，此处泛指官办学校。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">分猷：</span>分担帝王谋划治理的责任。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">场屋之文：</span>考场写作的文章。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">嚚讼逋顽：</span>嚚（yín），以不合义的言辞强辩。这里泛指刁顽滋讼及逃避应负责任。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">编氓、里胥：</span>列在户籍中的平民；办理乡里公事的小吏。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">齿于衣冠：</span>列于有士人身份者之中。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家为了什么设立生员呢？原来是要招收天下才智出众的子弟，在学校里培养他们，使他们成就德行、通达才识，明白先王的道理，通晓当今的事务，出来做公卿大夫，分担天子的谋划，共同治理国家。现今却并非如此。合计天下生员，按每县三百人计算，不下五十万，可是教他们的不过是应试文章。即使在这群人里找能够写成文章的，几十个也找不到一个；通晓经典、知晓古今，堪为天子任用的，几千个找不到一个。无理告讼、逃避赋役、顽抗官府，使官府受累的人，反倒到处都是。位尊的人因此更加厌恶他们，对待他们越来越轻慢，为他们定下的规条越来越苛刻。不过对于这些越来越让人厌恶、被轻视、受苛责的生员资格，下层人仍像奔走的鸭子一样日夜追逐，耗尽力气才肯停下，为什么呢？一获得这种身份，就可免去平民的差役，不受乡吏侵扰，进入有士人身份的行列，可以按礼会见地方官长，不受笞杖之辱。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">身份优待如何造成请托</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故今之愿为生员者，非必其慕功名也，保身家而已。以十分之七计，而保身家之生员，殆有三十五万人，此与设科之初意悖，而非国家之益也。人之情孰不为其身家者？故日夜求之，或至行关节，触法抵罪而不止者，其势然也。今之生员，以关节得者十且七八矣，而又有武生、奉祀生之属，无不以钱鬻之。夫关节，朝廷之所必诛，而身家之情，先王所弗能禁，故以今日之法，虽尧、舜复生，能去在朝之四凶，而不能息天下之关节也。然则如之何？请一切罢之，而别为其制。必选夫五经兼通者而后充之，又课之以二十一史与当世之务而后升之。仍分为秀才、明经二科，而养之于学者，不得过二十人之数，无则阙之。为之师者，州县以礼聘焉，勿令部选。如此而国有实用之人，邑有通经之士，其人材必盛于今日也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">保身家：</span>保全个人及家族，说的是身份能免役、免受部分侵辱等用途。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">关节：</span>私下托人打通的门路。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">奉祀生：</span>有关奉祀职事的生员名目。鬻（yù），卖。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">四凶：</span>传说尧舜时被放逐的四个凶恶人物。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">二十一史：</span>顾氏时代通用的历代正史范围。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以现在那些想做生员的人，未必是图功名，不过为了保护自己和一家。若按十分之七计算，只为保全身家而当生员的，约有三十五万人。这违背设科的初意，对国家并无好处。按人情，有谁不替自己的身家考虑呢？所以人们日夜求取此种身份，甚至托人打通门路，触犯法律、招来罪责，还不肯止息，这由当下的形势决定。如今生员靠请托得到资格的，大约十分有七八；武生、奉祀生之类，又无一不拿钱来卖。徇私请托是朝廷一定要惩治的，保全身家的情意却是先王没法禁绝的。因此依照今天的制度，即使尧舜再生，能够除去朝廷里的四凶，也无法止住天下的请托。那么怎么办呢？请一律把现制废掉，改立制度。必须选同时通晓五经的人充任生员，再考察他们是否了解二十一部正史和当代事务，然后提拔他们。仍分秀才和明经两科，在学校里培养的不许超过二十人。没有合适的人就缺着。教师由各州县以礼聘请，无须交中央官署选派。这样国家就有能实际办事的人，地方也有明通经典的士人，人才一定比现在兴盛。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">选才与保护平人应各有办法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则一乡之中，其粗能自立之家，必有十焉，一县之中，必有百焉。皆不得生员以芘其家，而同于编氓，以受里胥之凌暴，官长之笞捶，岂王者保息斯人之意乎？则有秦汉赐爵之法，其初以赏军功，而其后或以恩赐，或以劳赐，或普赐，或特赐，而高帝之诏有曰：“今吾于爵，非轻也。其令吏善遇高爵，称吾意。”至惠帝之世，而民得买爵。夫使爵之重得与有司为礼，而复其户勿事，则人将趋之。开彼则可以塞此，即入粟拜爵，其名尚公，非若鬻诸生以乱学校者之为害也。夫立功名与保身家，二涂也；收俊乂与恤平人，二术也。并行而不相悖也，一之则敝矣。夫人主与此不通今古之五十万人共此天下，其芘身家而免笞捶者且三十五万焉，而欲求公卿大夫之材于其中，以立国而治民，是缘木而求鱼也。以守则必危，以战则必败矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">芘：</span>庇护，通「庇」。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">保息：</span>保护、抚恤。《周礼·地官·大司徒》有「以保息六养万民」。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">秦汉赐爵：</span>秦汉以爵位奖军功，又有赐爵和买爵等途径。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">复其户勿事：</span>免除该户负担的差役。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">入粟拜爵：</span>向国家输纳粮食获得爵位。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">俊乂、平人：</span>杰出人才；平民。缘木求鱼，语出《孟子·梁惠王上》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>那么一乡之内，稍能自立的家庭，总有十家；一县之内，一定总有百家。如果他们都不能靠生员身份护住自家，就只能同普通编户一样，受乡吏欺凌、受官长笞打，难道符合君王保护百姓的意思吗？可以用秦汉的赐爵办法。起初以爵赏军功，后来有加恩所赐、酬劳所赐，也有普赐和特赐。汉高帝曾下诏：「我并非轻视爵位。要命吏员善待高爵者，使之合乎我的用意。」到汉惠帝时，百姓可以购买爵位。若使爵位受到尊重，持爵者得以礼仪会见官府，并免除其家的差役，人们就会趋向这一途径。打开那条路，便可以堵住这条路。即使纳粮拜爵，其名义还算公开正当，危害也不似出卖生员身份而扰乱学校。建立功名和保护身家，是两条路；选拔杰出人才和周恤平民，是两种办法。两条路可以并行而不相抵触；合成一条就生弊病。君主与这五十万不通古今的人同有天下，其中为保身家免遭笞打的且有三十五万，却要从中求取公卿大夫之才，以建立国家、治理百姓，这就像爬到树上去找鱼。靠它守，一定危险；靠它打仗，一定失败。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《生员论上》。</p><p>组篇导读　从免役、请托和应试训练读起，看顾炎武提出如何在保留学校的同时改变取士路径。</p><p>组篇校读　底本为维基文库《顾亭林文集》卷一，完整收录《生员论》上、中、下三篇。对读识典古籍《亭林诗文集》三篇录文。上篇「如骛」识典录作「如鹜」，前者可按趋驰理解，组篇保留底本并译出纷纷奔走之意。中篇「群起而哄」识典另录「𬮢」，字形有别，按喧扰义译。下篇识典篇末有「亭林文集卷之一终」，属于卷末题记。</p><p>生员人数及请托比例是顾炎武在文中用来论证的估算，不据此推断每县实况。「废生员」所针对的是当时的制度，下篇明说仍保留生儒培养，并用荐举打开相对独立的入仕渠道。 “一县之地有十万顷”两例用来说明差役负担转嫁，并非实地统计。</p><p>分节小标题为编者所拟；各篇原题另行保留。词句注释与今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E9%A1%A7%E4%BA%AD%E6%9E%97%E6%96%87%E9%9B%86/1#%E7%94%9F%E5%93%A1%E8%AB%96%E4%B8%8A">《顾亭林文集》卷一《生员论》（维基文库）</a>：底本，后接中、下两篇。</li><li><a href="https://www.shidianguji.com/book/SBCK269/chapter/SBCK269_337">《亭林诗文集》《生员论上》（识典古籍）</a>：对读上篇。</li><li><a href="https://www.shidianguji.com/book/SBCK269/chapter/SBCK269_338">《亭林诗文集》《生员论中》（识典古籍）</a>：对读中篇。</li><li><a href="https://www.shidianguji.com/book/SBCK269/chapter/SBCK269_339">《亭林诗文集》《生员论下》（识典古籍）</a>：对读下篇。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

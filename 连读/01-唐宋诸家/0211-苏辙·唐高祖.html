@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>唐高祖 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">唐高祖</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第三十四篇</span></p>
+  <p class="book-intro">将李建成、李世民的争位与李宪辞让李隆基相比。两位开国、复国的父亲都倾向立长，结果却由兄弟是否愿让而分岔。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>谁建立了基业，谁应当继承</span></a></li><li><a href="#section-002"><span>立长是常法，变例不好处理</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">谁建立了基业，谁应当继承</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐高祖起太原，其谋发于太宗，诸子不与也。及克长安，诛锄群盗，天下为一，其功亦出于太宗。盖天心之所副予〔副，一作「付」〕，人心之所归向，其在太宗者审矣。至立太子，高祖以长立建成，建成当之不辞。于是兄弟疑间，卒至大乱。</p><p>夫建成不足言也，其咎在高祖。其后武氏之乱，废中宗，立睿宗，以睿宗长子宪为太子矣。及中宗之复，睿宗父子皆以王就第。韦氏之乱，临淄以兵入讨，睿宗践祚，而唐室复安。又将以长立宪，宪辞曰：「时平，先长嫡；国乱，先有功。不如此必且有难，敢以死请。」睿宗从之，而后临淄之位定。以太宗之贤，而不免于争夺。玄宗之贤，不逮太宗，而晏然受命，则宪之让贤于人远矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">宪：</span>李宪，初名成器，唐睿宗李旦长子。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">临淄：</span>临淄王李隆基，即后来的唐玄宗。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐高祖在太原起兵，谋划源自唐太宗，其他儿子没参与。攻陷长安后，扫除群雄，统一天下，主要战功也出于唐太宗。上天赋予使命、人心向往归附，明显都在太宗。等到立太子，高祖按长幼立李建成，建成接受而不推辞。兄弟从此互疑离间，最终发生大乱。</p><p>不必多说李建成，过失在高祖。后来武氏当权，罢黜中宗，立睿宗，以睿宗长子李宪为太子。等中宗复位，睿宗父子都以亲王身份回府。韦氏作乱，临淄王领兵入宫讨平，睿宗即帝位，唐室重新安定。又想按年龄立李宪。李宪辞说，平时以嫡长为先，国家有乱则以有功为先，不这样必有新祸，冒死请求。睿宗听从，临淄王地位才得以确定。太宗那么贤能，仍免不了争夺；玄宗贤能不及太宗，却安稳受命，李宪肯让，贤德远超过旁人。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">立长是常法，变例不好处理</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾尝论之，高祖、睿宗，皆中主也，其欲立长，非专其私也，以为立嫡以长，古今之正义也。谓之正义，而不敢违，胡不考之前世乎？太王舍太伯、仲雍而立季历，文王舍伯邑考而立武王，而周以之兴。诚天命之所在，而吾无心焉，乱何自生。虽然，太伯奔吴以避王季，亦畏乱故尔。废长而立少，虽圣贤犹难之，宪与玄宗兄弟相安，终身无间言焉，盖古今一人而已乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">太王：</span>周太王古公亶父，立幼子季历。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">间言：</span>挑拨、指责的话。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我议论过，高祖、睿宗都是中等才能的君主，想立长子，并非只有私心，而是以立嫡以长为古今公开承认的原则。既称常法便不敢违背，为什么不考察前代？太王舍太伯、仲雍而立季历，文王舍伯邑考而立武王，周由此兴盛。果真顺从天命，没有私心，乱从哪里生？即便这样，太伯去吴以避开王季，也因为怕发生动乱。废长立少，圣贤也觉得困难。李宪与玄宗兄弟相安，终身没有隔阂，大概是古今难有的一个人！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>篇首“一作付”是底本夹注，将其与正文“副予”分开显示。四库本“副予”无夹注，又在“避王季”处脱“季”，依底本。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B704#%E5%94%90%E9%AB%98%E7%A5%96">《历代论》卷4·唐高祖</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B710">《栾城后集》卷10</a>：四库全书本，参校篇目及正文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

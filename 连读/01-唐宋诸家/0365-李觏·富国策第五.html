@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>富国策第五 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">富国策第五</h1>
+  <p class="book-meta">北宋　李觏</p>
+  <p class="book-intro">本篇回应「驱僧道归农是否过甚」的质疑。李觏借用孟子、韩愈的论辩，把他所认定的十条弊害与十条政策收益逐项对应。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>韩愈的办法与渐次归农</span></a></li><li><a href="#section-002"><span>李觏列举的十害</span></a></li><li><a href="#section-003"><span>与十害相对应的十利</span></a></li><li><a href="#section-004"><span>以国家法度与《诗》结论</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">韩愈的办法与渐次归农</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：释老之弊，酷排者多矣。然以修心养真，化人以善，或有益于世，故圣贤相因，重其改作。今欲驱缁黄而归之，无乃已甚乎？曰：夫所谓修心化人者，舍吾尧舜之道，将安之乎？彼修心化人而不由于礼，苟简自恣而已矣。昔孟子之辟杨墨曰：“杨氏为我，是无君也；墨氏兼爱，是无父也。”今山泽之臞，务为无求于世，呼吸服食，谓寿可长，非为我乎？浮屠之法，弃家违亲，鸟兽鱼鳖，毋得杀伐，非兼爱乎？为我是无君，兼爱是无父。无父无君，不忠不孝，况其弗及者，则罪可知矣。故韩愈曰：“释老之弊，过于杨墨也。”然而曰“人其人，火其书，庐其居”，则言之太暴，驱之无渐。何者？饱食安居，其习已久，一旦敛数十百万人而冠之，则警扰甚矣。故前所谓止度人而禁修寺观者，渐而驱之之术也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">山泽之臞：</span>臞（qú）指瘦瘠，泛称隐居山泽、追求养生的人。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">杨氏、墨氏：</span>杨朱与墨翟，评语见《孟子·滕文公下》。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">人其人，火其书，庐其居：</span>语出韩愈《原道》。首字「人」「火」「庐」都用作动词。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说，猛烈排斥佛、道弊病的人很多。不过，两教修心养真、劝人行善，或许有益于世，所以一代代圣贤也慎重对待，轻易不改。现在要驱赶僧道，使他们回到农业，恐怕做得过分吗？回答说，所谓修心和教化世人，离了我们尧舜传下的道，又往哪里去呢？他们修心、化人而不遵循礼，只会因陋就简，任意而为。过去孟子批评杨朱、墨翟，说杨氏主张为我，是不承认君主，墨氏主张兼爱，是不承认父亲。现在山中水泽里的瘦瘠修道者，务求无所取于世，调理呼吸、服食药物，认为可以长生，不也是为我吗？佛徒的规矩要求人离开家庭亲族，不准杀鸟兽鱼鳖，不也是兼爱吗？为我即无君，兼爱即无父。无君无父，就是不忠不孝。何况有做得比杨、墨还差的，其罪可知。因此韩愈说，佛、道的弊害超过杨、墨。但是他说，把僧道变回平民，把他们的书烧了，把他们的住处变为民宅，这话太猛，驱归的办法没有渐进步骤。为什么呢？人们安居饱食已习以为常，忽然把几十万乃至上百万人收集起来，命他们改着平民冠服，震动和扰乱就太大了。先前所说停止度人、禁止修建寺观，正是让他们渐渐回归的办法。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">李觏列举的十害</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>缁黄存，则其害有十，缁黄去则其利有十。男不知耕而农夫食之，女不知蚕而织妇衣之，其害一也。男则旷，女则怨，上感阴阳，下长淫滥，其害二也。幼不为黄，长不为丁，坐逃繇役，弗给公上，其害三也。俗不患贫而患不施，不患恶而患不斋，民财以殚，国用以耗，其害四也。诱人子弟，以披以削，亲老莫养，家贫莫救，其害五也。不易之田，树艺之圃，大山泽薮，跨据略尽，其害六也。营缮之功，岁月弗已，驱我贫民，夺我农时，其害七也。材木瓦石，兼收并采，市价腾踊，民无室庐，其害八也。门堂之饬，器用之华，刻画丹漆，末作以炽，其害九也。惰农之子，避吏之猾，以佣以役，所至如归，其害十也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">不易之田：</span>可连年耕种的好田，与需轮休的田相对。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">黄、丁：</span>户籍所记年龄和役属等第。黄指幼龄，丁是达到服役之年的男丁。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>僧道继续存在就有十种害处，僧道归回一般户籍就有十种好处。男子不耕种，由农夫供给他们吃食。女子不养蚕，由织妇供给她们衣服。这是第一害。男子无妻，女子无夫，上会影响阴阳调和，下会助长淫乱，这是第二害。幼时不以幼童身份入籍，成年不以男丁身份登籍，安坐就可逃避徭役，不为朝廷服役，这是第三害。人们不怕穷，只怕没布施过，不怕自己行恶，只怕没斋戒供养过，耗尽了民间的钱财，国家用度也受损，这是第四害。诱引别家子弟披上宗教服饰、剃落头发，父母老了没人赡养，家贫也没人救助，这是第五害。年年可种的田、栽种树木作物的园圃、大山和水泽，几乎都被他们兼占，这是第六害。修建工程经年不止，驱使贫民出力，夺去农时，这是第七害。木材、瓦石都一并采收，市场价格上涨，普通人无材建屋，这是第八害。门庭殿堂装饰繁密，器物华丽，刻画涂漆，助长奢侈手工业，这是第九害。惰于农事或狡猾而逃避官法的人，前往帮工服役，到了那里就如同有了归宿，这是第十害。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">与十害相对应的十利</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>果去之，则男可使耕，而农夫不辍食矣；女可使蚕，而织妇不辍衣矣，其利一也。男则有室，女则有家，和气以臻，风俗以正，其利二也。户有增口，籍有增丁，繇役乃均，民力不困，其利三也。财无所施，食无所斋，民有羡余，国以充实，其利四也。父保其子，兄保其弟，冠焉带焉，没齿弗去，其利五也。土田之直，有助经费，山泽之富，一归衡虞，其利六也。营缮之劳，悉已禁止，不驱贫民，不夺农时，其利七也。良材密石，亦既亡用，民得筑盖，官得缮完，其利八也。淫巧之工，无所措手，弃末反本，尽缘南亩，其利九也。宫毁寺坏，不佣不役，惰者猾者，靡所逋逃，其利十也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">没齿：</span>终身。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">衡虞：</span>古代掌山林川泽的官职。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">南亩：</span>泛指田地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>果真使他们回归平民身份，就能让男子下田，农夫无须再分出粮食供给他们，让女子养蚕，织妇无须再省下衣料给她们。这是第一利。男子娶妻，女子出嫁，和气随之而来，风俗随之端正，这是第二利。民户增加人口，籍册增加壮丁，徭役便能摊得匀些，百姓不困于劳役，这是第三利。钱财无须施给寺观，食物无须拿去斋供，民间有余，国家由此充实，这是第四利。父亲能保住儿子，哥哥能保住弟弟，使他们着日常冠带，到老都不离弃家人，这是第五利。田地的价款能补助国家经费，山泽的收益悉由掌山泽的官员管理，这是第六利。营造的劳作悉数禁止，不再驱使贫民、耽误农时，这是第七利。良木和质密的石头不再用于寺观，百姓可以筑屋搭盖，官府可以修缮建筑，这是第八利。制作华而不实的东西的工匠没有施展的地方，就离开末业回到农本，都去耕种，这是第九利。宫观颓败，寺院损坏，既不雇人，也不役使人，懒惰、狡猾之人都没处逃避，这是第十利。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">以国家法度与《诗》结论</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>去十害而取十利，民人乐业，国家富强，万世之策也，何惮而不为哉？将以存而勿论乎？则董仲舒以为“诸不在六艺之科、孔子之术者，皆绝其道，勿使并进。邪辟之说灭息，然后统纪可一，而法度可明，民知所从矣”。将以为民祈福乎？则诗云：“岂弟君子，求福不回。”此皆贤人之至论，先圣之法言也。少留神明，孰御焉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">六艺：</span>这里指《诗》《书》《礼》《乐》《易》《春秋》诸经及相关学问。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">岂弟：</span>读 kǎi tì，同「恺悌」，和乐平易。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">不回：</span>正直而不邪曲。句见《诗经·大雅·旱麓》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>去掉十害，取得十利，百姓安于生业，国家富足强盛，这是关系万世的政策，有什么顾虑而不去做呢？如果想容留两教，不加议论，那么董仲舒认为，凡不属于儒家六艺和孔子学说的，都当断绝其进用的途径，不使一同发展，等偏邪之说消失，统绪才能一致，法度才得以明白，民众也就知道如何遵从。如果容留它们是想替百姓求福，那么《诗》说，和乐平易的君子，以正道求福。以上都是贤人深刻的议论、先圣合乎法度的言语。皇上稍加留心，谁能阻挡施行呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册收《富国策》十篇中的第五篇全篇。以《四部丛刊》所收明成化刊本《直讲李先生文集》卷十六为底本，并以《四库全书》本《旴江集》卷十六校读，转简并整理分段、标点。分节标题为编者所加。</p><p>「殴」据四库本作「驱」。「驱之无渐」从四库本，识典底本转写作「貌渐」。十害与十利均按文集原序照录，其中的人口估计、宗教评价和政策得失属于李觏的立论。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK196/chapter/SBCK196_111">《直讲李先生文集》卷十六·富国策第五</a>：底本文字及影像</li><li><a href="https://zh.wikisource.org/zh-hant/%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%8D%81%E5%85%AD">《直讲李先生文集》卷十六</a>：同版录文，复核分篇和字词</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%97%B4%E6%B1%9F%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716">《旴江集》卷十六</a>：四库本，供核对异文</li><li><a href="https://commons.wikimedia.org/wiki/File:NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第三册</a>：中国国家图书馆藏本扫描，含卷十六</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

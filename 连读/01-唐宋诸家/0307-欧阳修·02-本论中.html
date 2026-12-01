@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>本论中 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">本论中</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">《本论》组篇之 2／3</span></p>
+  <p class="book-intro">本篇属于指南所列《本论》。从「医者养气，治事修本」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>中篇｜医者养气，治事修本</span></a></li><li><a href="#section-002"><span>中篇｜田制、教化与人人所习</span></a></li><li><a href="#section-003"><span>中篇｜礼制衰废与民心所归</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">中篇｜医者养气，治事修本</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>佛法为中国患千余岁，世之卓然不惑而有力者，莫不欲去之。已尝去矣，而复大集，攻之暂破而愈坚，扑之未灭而愈炽，遂至于无可奈何。是果不可去邪？盖亦未知其方也。</p><p>夫医者之于疾也，必推其病之所自来，而治其受病之处。病之中人，乘乎气虚而入焉。则善医者，不攻其疾，而务养其气，气实则病去，此自然之效也。故救天下之患者，亦必推其患之所自来，而治其受患之处。佛为夷狄，去中国最远，而有佛固已久矣。尧、舜、三代之际，王政修明，礼义之教充于天下，于此之时，虽有佛无由而入。及三代衰，王政阙，礼义废，后二百余年而佛至乎中国。由是言之，佛所以为吾患者，乘其阙废之时而来，此其受患之本也。补其阙，修其废，使王政明而礼义充，则虽有佛，无所施于吾民矣，此亦自然之势也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">方：</span>方法。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">中人：</span>侵入人体。中，读 zhòng。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">王政阙：</span>王者之政有所缺失。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">无所施：</span>此处指没有施行并吸引民众的机会。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>佛法在中国成为祸患已有一千多年，世上卓然不受迷惑又有力量的人，没有不想除去它的。曾经除去过，又重新大盛，攻击它时暂时削弱，后来反更坚固，扑灭未尽，又更加兴旺，终于到了无可奈何的地步。真是无法除去它吗？大概还没有知道用什么办法。</p><p>医者面对疾病，必须推究病从哪里来，然后治疗受病的地方。病之所以侵入身体，是因为趁虚而入。医术高明的人不直接攻病，却着力调养身体之气，气充足时病就退去，这是自然而然的效验。所以消除天下的祸患，也必推想祸患从何而来，治理承受祸患之处。佛法出自外族地域，离中国很远，它在那里早已有很久的历史。尧、舜和三代时期，王者的政事修明，礼义之教遍及天下，这时即使有佛法，也没有机会传入。及至三代衰落，王政有缺失，礼义废弛，两百多年后佛法到了中国。由此说来，佛法所以被认为是我们的祸患，是因为它乘着王政缺失、礼义废弛的时候到来，这便是受患的根本。弥补缺的，修复废的，使王政明而礼义充，纵有佛法，也没有机会施行于百姓中了。这也是自然的趋势。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">中篇｜田制、教化与人人所习</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔尧、舜、三代之为政，设为井田之法，籍天下之人，计其口而皆授之田。凡人之力能胜耕者，莫不有田而耕之。敛以什一，差其征赋，以督其不勤，使天下之人，力皆尽于南亩，而不暇乎其他。然又惧其劳且怠，而入于邪僻也，于是为制牲牢酒醴以养其体，弦匏俎豆以悦其耳目。于其不耕休力之时，而教之以礼。故因其田猎而为蒐狩之礼，因其嫁娶而为婚姻之礼，因其死葬而为丧祭之礼，因其饮食群聚而为乡射之礼。非徒以防其乱，又因而教之，使知尊卑长幼，凡人之大伦也。故凡养生送死之道，皆因其欲而为之制，饰之物采而文焉，所以悦之，使其易趋也；顺其情性而节焉，所以防之，使其不过也。然犹惧其未也，又为立学以讲明之。故上自天子之郊，下至乡党，莫不有学，择民之聪明者而习焉，使相告语而诱劝其愚惰。呜呼，何其备也！</p><p>盖尧、舜、三代之为政如此，其虑民之意甚精，治民之具甚备，防民之术甚周，诱民之道甚笃。行之以勤，而被于物者洽；浸之以渐，而入于民者深。故民之生也，不用力乎南亩，则从事于礼乐之际，不在其家，则在乎庠序之间，耳闻目见，无非仁义礼乐，而趋之不知其倦，终身不见异物，又奚暇夫外慕哉？故曰虽有佛无由而入者，谓有此具也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">籍：</span>把人登记入册。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">什一：</span>以十取一的赋税。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">南亩：</span>耕种的田地。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">牲牢酒醴：</span>祭祀用的牲畜及酒饮。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">弦匏俎豆：</span>弦乐器与匏类乐器，以及置供物的俎、豆等礼器。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">蒐狩：</span>田猎。蒐读 sōu。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">乡射：</span>乡里会聚而进行的射礼。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">庠序：</span>古代地方学校。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前尧、舜和三代治理国家，建立井田制度，登记天下百姓，按人口一律授田。凡有能力耕种的，没有人没有田来耕种。以十分之一征税，差等规定赋役，用以督促不勤劳的人，让天下百姓都把力量用在田亩上，无暇旁及其他。又怕他们因劳苦而懈怠，走入邪僻，便备牲畜酒醴来滋养他们的身体，用弦乐器、匏类乐器和礼器使他们耳目愉悦。休息不耕种的时候，用礼仪教导他们。于是在打猎时办田猎礼仪，在嫁娶时办婚礼，在办丧葬时有丧祭礼仪，在聚食饮宴时有乡射礼仪。这除了防范混乱，还借此教他们懂得尊卑长幼，由此懂得人伦的大纲。所以凡生养死葬的办法，都顺着人们的需求定立规范，用有色彩的器物文饰，使他们喜欢而易于趋附。顺从他们的性情而加以节制，用来防止过度。还怕没有办周全，又兴办学校讲明道理。上从天子城郊，下至乡里民间，没有地方没有学校。选百姓中聪明的入学，使他们彼此交流，启发勉励愚昧懒惰的人。唉，多么完备！</p><p>尧、舜和三代就是这样治理国家的，为百姓考虑得周详，治民的工具齐备，防范百姓过失的方法周到，引导百姓的途径扎实。勤勉行之，恩泽便遍布于万物，逐渐熏陶，深入百姓的内心。所以百姓生活中，不在田里出力，就参与礼乐活动，不在家里，就到学校里，耳朵听见、眼睛看见的，无不是仁义礼乐，趋附它而不知疲倦，一生见不着异域的那一套，又哪里有空向往外来的东西呢？所以说即使有佛法也无法传入，是因为具备了这套办法。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">中篇｜礼制衰废与民心所归</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及周之衰，秦并天下，尽去三代之法，而王道中绝。后之有天下者不能勉强，其为治之具不备，防民之渐不周。佛于此时，乘间而出。千有余岁之间，佛之来者日益众，吾之所为者日益坏。井田最先废，而兼并游惰之奸起。其后所谓蒐狩、婚姻、丧祭、乡射之礼，凡所以教民之具，相次而尽废。然后民之奸者有暇而为他，其良者泯然不见礼义之及己。夫奸民有余力，则思为邪僻；良民不见礼义，则莫知所趋。佛于此时，乘其隙，方鼓其雄诞之说而牵之，则民不得不从而归矣。又况王公大人往往倡而驱之曰：「佛是真可归依者。」然则吾民何疑而不归焉？幸而有一不惑者，方艴然而怒曰：「佛何为者？吾将操戈而逐之！」又曰：「吾将有说以排之。」夫千岁之患，遍于天下，岂一人一日之可为？民之沉酣，入于骨髓，非口舌之可胜。</p><p>然则将奈何？曰：莫若修其本以胜之。昔战国之时，杨、墨交乱，孟子患之而专言仁义，故仁义之说胜，则杨、墨之学废。汉之时，百家并兴，董生患之而退修孔氏，故孔氏之道明而百家息。此所谓修其本以胜之之效也。今八尺之夫，被甲荷戟，勇盖三军，然而见佛则拜，闻佛之说则有畏慕之诚者，何也？彼诚壮佼，其中心茫然无所守而然也。一介之士，眇然柔懦，进趋畏怯，然而闻有道佛者，则义形于色，非徒不为之屈，又欲驱而绝之者，何也？彼无他焉，学问明而礼义熟，中心有所守以胜之也。然则礼义者，胜佛之本也。今一介之士知礼义者，尚能不为之屈，使天下皆知礼义，则胜之矣。此自然之势也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">泯然：</span>不明白，没有清楚地察觉。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">雄诞：</span>气势宏阔而离奇，属欧阳修的贬评。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">艴然：</span>变脸恼怒。艴读 fú。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">杨、墨：</span>杨朱、墨翟及各自的学说。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">董生：</span>汉代董仲舒。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">眇然：</span>微小的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>及至周朝衰落，秦兼并天下，全数废去三代的法度，王道中断。后来掌管天下的人不能自加勉励，治理的办法不完备，防范民间问题刚萌芽的办法不周详。佛教就在这时乘着空隙出现。一千多年间，传入的佛教日益兴盛，我们自己的制度日益坏下去。井田最先废除，侵吞土地、游荡懒惰的弊端随之兴起。后来的田猎、嫁娶、丧祭、乡射等礼仪等用来教导百姓的设施也相继废去。此后百姓中奸诈的得了空闲，干起别的勾当，良善的昏昏然再感受不到礼义施及自己。奸诈的人有了剩余的力量，就想干坏事。良善的人见不到礼义，就不知道归向哪里。佛教这时乘虚而入，鼓吹它宏阔而怪诞的说法来引导他们，百姓也就不由得随之归附。况且贵为王公的人还常倡议并催促百姓说：「佛才真正可以归依。」百姓还有什么疑虑而不归附呢？侥幸有个不受迷惑的人，刚变脸发怒道：「佛教是干什么的？我要拿起武器驱逐它！」又说：「我要立一种说法排斥它。」历经千年的祸患，遍布天下，哪里是一人一日就能去掉的？民众沉浸其中，已经入了骨髓，光靠口舌不能战胜。</p><p>那要怎么办？最好的办法，是修好自己的根本来胜过它。以前战国时代，杨、墨的学说互相交杂，扰乱思想，孟子以此为忧，专倡仁义，仁义之说兴盛，杨、墨的学说就衰落。汉代百家一齐兴起，董仲舒以此为患，回头研修孔子的学问，孔子的道理明白了，百家的说法就衰息。这就是修好根本来胜过对方所达到的效果。现在有个八尺壮汉，披甲扛戟，勇冠三军，却见佛便拜，听到佛的说法便真心敬畏仰慕，这是为什么？他的确壮健，心里却茫然无所持守，所以如此。一个微小的读书人，瘦弱柔懦，往来行走颇胆怯，却一听见人谈佛，便将义愤显在脸上，不但不为它屈服，还想排斥而断绝它，这是为什么？没有别的原因，他明了学问，熟悉礼义，内心有持守的东西，用以胜过它。由此可知，礼义是胜过佛教的根本。如今单个懂礼义的读书人，尚且不为它屈服，假如天下百姓都懂礼义，就能胜过它。这是自然的趋势。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《本论中》。</p><p>组篇导读　上篇从财用、军队、制度、用人与名节谈国家治理的先后。中篇以治病为喻，追问佛教何以深入社会，并以礼义和教化回应。下篇从人性向善和民众积习出发，论证何以要渐进施教。</p><p>组篇校读　上篇以识典古籍《居士外集》卷十为底本。中、下篇以维基文库《欧阳修集》卷十七为底本，与识典古籍校读。《居士集》四部丛刊本卷末识语说：编集时删原上篇，移录外集；正文把原中篇题作上篇。组篇依三篇全收的顺序，称该篇为中篇。上篇「諰諰」照维基文库通行三篇合录本用字。上篇「立法以制之」据所选底本保留，三篇合录作「立法以制财」。中篇底本「驱／殴」结合上下语义按催驱解；下篇「鄣」依通行写法作「障」。</p><p>中、下篇的排佛立场，及其中关于夷夏、王政、民俗的说法，是欧阳修的历史判断。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_1212">《欧阳文忠公文集·居士外集》论</a>：上篇底本，外集卷十</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7017">《欧阳修集》卷十七</a>：中、下底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6f8bs4dh">《欧阳文忠公文集·本论上》</a>：中篇对校，原刊本标作本论上</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6f8bsh0l">《欧阳文忠公文集·本论下》</a>：下篇对校</li><li><a href="https://zh.wikisource.org/wiki/%E6%9C%AC%E8%AB%96_%28%E6%AD%90%E9%99%BD%E4%BF%AE%29">《本论》三篇合录</a>：上中下次序与上篇异文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

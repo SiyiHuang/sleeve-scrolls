@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>伯夷颂 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">伯夷颂</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">《伯夷颂》把微子、武王和周公都置于贤圣的谱系中，却赞颂拒绝跟随武王的伯夷。留意韩愈用什么理由同时接受这两层判断。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>由一家非议推到举世非议</span></a></li><li><a href="#section-002"><span>伯夷叔齐不改所守</span></a></li><li><a href="#section-003"><span>后世士人何以自立</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">由一家非议推到举世非议</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>士之特立独行，适于义而已。不顾人之是非，皆豪杰之士，信道笃而自知明者也。一家非之，力行而不惑者，寡矣；至于一国一州非之，力行而不惑者，盖天下一人而已矣；若至于举世非之，力行而不惑者，则千百年乃一人而已耳。若伯夷者，穷天地、亘万世而不顾者也。昭乎日月不足为明，崒乎泰山不足为高，巍乎天地不足为容也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">特立独行：</span>立身有自己的原则，独自行其所信。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">适于义：</span>趋向合宜的道义。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">崒：</span>音 zú，高峻。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>士人能够自立而独行，只求合乎道义。能够不被别人的是非评判左右的，都是豪杰之士，他们坚定地相信道义，又明白自己的立场。一家人反对他，他还能努力实行而不疑惑，这样的人很少。扩展到一国一州都反对，而他仍能努力实行而不疑惑，恐怕全天下只有一人。若是全世上的人都反对，而他仍能努力实行而不疑惑，那千百年里也才有一人。伯夷这样的人，即使走遍天地、历经万世，也不会顾虑别人的非议。他光明到日月不足以比其明亮，高峻到泰山不足以比其高大，巍然到天地不足以容纳！</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">伯夷叔齐不改所守</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>当殷之亡、周之兴，微子贤也，抱祭器而去之；武王、周公圣也，从天下之贤士，与天下之诸侯，而往攻之，未尝闻有非之者也。彼伯夷叔齐者，乃独以为不可。殷既灭矣，天下宗周，彼二子乃独耻食其粟，饿死而不顾。繇是而言，夫岂有求而为哉？信道笃而自知明也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">微子：</span>殷王室宗亲，传统叙事中离纣而出。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">宗周：</span>尊周为天下共主。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">粟：</span>小米，泛指粮食。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">繇是：</span>因此。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>殷商将亡、周室将兴时，微子是贤人，抱着祭器离去了。武王和周公是圣人，带领天下贤士和天下诸侯前往讨伐殷商，没听说有什么人指责他们。伯夷和叔齐二人却独以为不可。殷已经灭亡，天下归附于周，唯独二人耻于食用周朝的粮食，饿死也不顾惜。因此说来，他们难道是为了求取什么才这样做的吗？他们是坚信道义，并且清楚知道自己所守的是什么。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">后世士人何以自立</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今世之所谓士者，一凡人誉之，则自以为有馀；一凡人沮之，则自以为不足。彼独非圣人，而自是如此。夫圣人乃万世之标准也。余故曰：若伯夷者，特立独行，穷天地、亘万世而不顾者也。虽然，微二子，乱臣贼子接迹于后世矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">沮：</span>贬抑、毁谤。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">微：</span>如果没有。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">接迹：</span>脚印前后相接，形容接连不断。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今人们所谓的士人，一个平常人赞美他，他便自以为超过别人。一个平常人毁谤他，他便觉得自己有所不足。唯独伯夷二人批评圣人的作为，却如此确信自己做得对。圣人原是万世的标准啊。所以我说，像伯夷这样特立独行的人，即使走遍天地、历经万世，也不会受外界的指责左右。话虽如此，如果没有这两个人，后世的乱臣贼子恐怕会接连不断。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷547所收独立篇页，参校朱熹校《昌黎先生集》卷十二。朱校本与底本篇幅一致，底本末段的「余」及「有馀」保留简体分写，四部丛刊录文将后者写作「有余」。首段「一国一州」见两本，照录。伯夷拒绝伐纣、不食周粟，见《史记·伯夷列传》，韩愈在此对其动机和后世影响作出自己的判断。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E4%BC%AF%E5%A4%B7%E9%A0%8C">《全唐文》卷547《伯夷颂》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/SBCK147/chapter/SBCK147_357">朱熹校《昌黎先生集》卷十二</a>：识典古籍四部丛刊本录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7061">《史记·伯夷列传》</a>：伯夷、叔齐叩马及首阳事</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

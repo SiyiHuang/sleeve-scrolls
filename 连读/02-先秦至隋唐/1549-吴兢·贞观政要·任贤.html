@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="吴兢"/>
+<title>贞观政要·任贤 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">贞观政要·任贤</h1>
+  <p class="book-meta">唐　吴兢</p>
+  <p class="book-intro">吴兢辑录贞观八位臣僚的事迹。从房玄龄延揽幕府人才、魏征由太宗旧敌变为谏臣，到马周借常何的奏书获知遇，本篇呈现君主如何识别、拔擢和信任才能各异的臣下。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　房玄龄入幕，先收人才</span></a></li><li><a href="#section-002"><span>二　房玄龄按人所能用人</span></a></li><li><a href="#section-003"><span>三　杜如晦由房玄龄举荐</span></a></li><li><a href="#section-004"><span>四　魏征获唐太宗任用</span></a></li><li><a href="#section-005"><span>五　魏征犯颜，太宗以良工比喻</span></a></li><li><a href="#section-006"><span>六　魏征被托以东宫，晚年病逝</span></a></li><li><a href="#section-007"><span>七　失去一面镜子之后的求言诏</span></a></li><li><a href="#section-008"><span>八　王珪品评诸臣，各有所长</span></a></li><li><a href="#section-009"><span>九　李靖获免，出任朝官</span></a></li><li><a href="#section-010"><span>十　李靖破定襄，太宗以李陵相比</span></a></li><li><a href="#section-011"><span>十一　李靖与张公谨争论是否进军</span></a></li><li><a href="#section-012"><span>十二　李靖又征吐谷浑，死后受旌表</span></a></li><li><a href="#section-013"><span>十三　虞世南以经史商榷辅政</span></a></li><li><a href="#section-014"><span>十四　虞世南获称五绝，画像凌烟阁</span></a></li><li><a href="#section-015"><span>十五　李勣不夺旧主李密之功</span></a></li><li><a href="#section-016"><span>十六　李勣受任并州，边境安定</span></a></li><li><a href="#section-017"><span>十七　李勣受托辅佐继承人</span></a></li><li><a href="#section-018"><span>十八　马周借常何奏书得到召见</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　房玄龄入幕，先收人才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>房玄龄，齐州临淄人也。初仕隋，为隰城尉。坐事，除名徙上郡。太宗徇地渭北，玄龄杖策谒于军门，太宗一见，便如旧识，署渭北道行军记室参军。玄龄既遇知己，遂罄竭心力。是时，贼寇每平，众人竞求金宝，玄龄独先收人物，致之幕府，及有谋臣猛将，与之潜相申结，各致死力。累授秦王府记室，兼陕东道大行台考功郎中。玄龄在秦府十余年，恒典管记。隐太子、巢刺王以玄龄及杜如晦为太宗所亲礼，甚恶之，谮之高祖，由是与如晦并遭驱斥。及隐太子将有变也，太宗召玄龄、如晦，令衣道士服，潜引入阁谋议。及事平，太宗入春宫，擢拜太子左庶子。贞观元年，迁中书令。三年，拜尚书左仆射，监修国史，封梁国公，实封一千三百户。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">徇地：</span>巡行各地以平定、收取地盘。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">杖策、记室：</span>手执鞭杖；记室主管机要文书。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">隐太子、巢刺王：</span>隐太子指李建成，巢刺王指李元吉，均是追封或谥号。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">入春宫：</span>春宫即东宫，李世民获立为太子。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">实封：</span>实际给享一定封户租赋的食邑，区别于只有名义户数的封邑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>房玄龄是齐州临淄人。起初在隋朝做隰城县尉，因一件事获罪除名，迁居上郡。后来太宗在渭水以北巡行收取各地，他拿着马鞭到军门求见。太宗初次见他，就像见到旧相识，委他做渭北道行军记室参军。房玄龄遇到了解自己的人，就把心力全用在这份事上。当时每次平定敌军，众人争取金银财宝，只有玄龄先招纳人才，送到幕府。遇见有谋略的臣士和勇猛的将领，他就暗中同他们增进交往，让各人在军中竭力任事。他先后被任为秦王府记室，兼陕东道大行台考功郎中。在秦王府十多年，他一直主管文书。隐太子李建成和巢刺王李元吉，因为房玄龄和杜如晦受到太宗的亲近礼遇，非常厌恶他们，在高祖面前进谗，玄龄便与杜如晦一同遭驱逐。隐太子一方将有变动，太宗召来房玄龄、杜如晦，让他们穿道士服，秘密进阁商议。事情平定，太宗成为太子，玄龄擢升为太子左庶子。贞观元年升中书令，三年任尚书左仆射，监修国史，封梁国公，实际享有一千三百户的封邑租赋。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　房玄龄按人所能用人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>既总任百司，虔恭夙夜，尽心竭节，不欲一物失所。闻人有善，若己有之。明达吏事，饰以文学，审定法令，意在宽平。不以求备取人，不以己长格物，随能收叙，无隔疏贱。论者称为良相焉。十三年，加太子少师，玄龄自以一居端揆十有五年，频抗表辞位，优诏不许。十六年，进拜司空，仍总朝政，依旧监修国史。玄龄复以年老请致仕，太宗遣使谓曰：「国家久相任使，一朝忽无良相，如失两手。公若筋力不衰，无烦此让。自知衰谢，当更奏闻。」玄龄遂止。太宗又尝追思王业之艰难，佐命之匡弼，乃作《威凤赋》以自喻，因赐玄龄，其见称类如此。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">求备、格物：</span>求备指要求样样完备；格物指以一定尺度衡量人事，此处指拿自己的长处要求他人。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">端揆：</span>宰相之位。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">抗表、致仕：</span>呈递奏表；交还职事、退休。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">佐命：</span>说明曾辅佐君主成就创业之功。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>总领百官以后，房玄龄早晚恭谨，竭尽心力和操守，希望人事各得其所。听说别人有长处，就像自己也有一样欣喜。他通晓实际行政，又以学问文章辅助，审核制定法令，以宽和公允为意。选人不要求人人完美，也不拿自己的长处去苛求别人。按照不同才能录用和安排，不因关系疏远、身份低微而加以隔绝。评论的人称他贤相。贞观十三年，加太子少师。玄龄想到自己居宰相之位已有十五年，多次上表辞职，太宗下诏慰留，不予许可。十六年，玄龄升司空，仍总理朝政，继续监修国史。玄龄又因年老请求退休，太宗派人对他说：「国家长久委任你，一下子没有好宰相，就像失掉两只手。如果你体力尚未衰弱，不必辞让。自知体力衰了，再上奏告诉我。」玄龄便停止请辞。太宗也曾追念创业的艰难、功臣的辅弼，写了《威凤赋》以威凤比喻自己，又把赋赐给玄龄。玄龄受到的称誉，大致如此。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三　杜如晦由房玄龄举荐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>杜如晦，京兆万年人也。武德初，为秦王府兵曹参军，俄迁陕州总管府长史。时府中多英俊，被外迁者众，太宗患之。记室房玄龄曰：「府僚去者虽多，盖不足惜。杜如晦聪明识达，王佐才也。若大王守藩端拱，无所用之；必欲经营四方，非此人莫可。」太宗自此弥加礼重，寄以心腹，遂奏为府属，常参谋帷幄。时军国多事，剖断如流，深为时辈所服。累除天策府从事中郎，兼文学馆学士。隐太子之败，如晦与玄龄功第一，迁拜太子右庶子。俄迁兵部尚书，进封蔡国公，实封一千三百户。贞观二年，以本官检校侍中。三年，拜尚书右仆射，兼知吏部选事。仍与房玄龄共掌朝政。至于台阁规模，典章文物，皆二人所定，甚获当时之誉，时称房、杜焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">守藩端拱：</span>安守封国，端坐拱手，比喻不主动经营四方。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">帷幄：</span>军中谋议的营帐，引申为军事筹策。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">检校、知：</span>检校表示以本官权领他官。知是主管一项职事。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">台阁规模：</span>朝廷官署的组织规制。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>杜如晦是京兆万年人。武德初年，他任秦王府兵曹参军，不久调任陕州总管府长史。当时秦王府中俊才很多，调往外任的也不少，太宗为此担忧。房玄龄说：「府里的人走了很多，未必都值得挽留。杜如晦聪明，见识通达，是能辅佐王者的人才。大王如果只安居封国、拱手清闲，用不到他；如果一定要经营四方，非此人不可。」太宗从此越发礼敬重视他，把他作为心腹，奏请调回府中，时常参与军中谋议。那时军国事务繁多，如晦能迅速果断地处理，令同辈敬服。先后被任为天策府从事中郎，兼文学馆学士。隐太子失败一事，如晦和玄龄的功劳排在首位，如晦升太子右庶子。不久，转兵部尚书，进封蔡国公，实封一千三百户。贞观二年，保留本官而兼掌侍中事务。三年，任尚书右仆射，兼管吏部选官，与房玄龄共同主持朝政。朝廷的官署架构、典章和礼制文物，都由两人确定，获时人称誉，合称「房、杜」。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四　魏征获唐太宗任用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>魏征，钜鹿人也，近徙家相州之内黄。武德末，为太子洗马。见太宗与隐太子阴相倾夺，每劝建成早为之谋。太宗既诛隐太子，召征责之曰：「汝离间我兄弟，何也？」众皆为之危惧。征慷慨自若，从容对曰：「皇太子若从臣言，必无今日之祸。」太宗为之敛容，厚加礼异，擢拜谏议大夫。数引之卧内，访以政术。征雅有经国之才，性又抗直，无所屈挠。太宗每与之言，未尝不悦。征亦喜逢知己之主，竭其力用。又劳之曰：「卿所谏前后二百余事，皆称朕意，非卿忠诚奉国，何能若是？」三年，累迁秘书监，参预朝政，深谋远算，多所弘益。太宗尝谓曰：「卿罪重于中钩，我任卿逾于管仲，近代君臣相得，宁有似我于卿者乎？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">太子洗马：</span>洗读 xiǎn。东宫属官，掌图籍等事。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">敛容、礼异：</span>改变神色而趋严肃；以特别的礼节相待。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">中钩：</span>管仲原辅佐公子纠，与公子小白对立，曾一箭射中小白衣带的钩。小白即位为齐桓公，仍任用管仲。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>魏征是钜鹿人，家里后来迁到相州内黄。武德末，做太子洗马。看到太宗和隐太子暗中互相排挤、争夺，经常劝李建成早作安排。太宗杀了隐太子后，召来魏征责问：「你为什么离间我兄弟？」众人都替魏征担心，魏征却神色从容，说：「皇太子要是听从了我的话，必定没有今天的灾祸。」太宗肃然改变神色，格外礼遇他，擢为谏议大夫，多次召入内室，询问治国之法。魏征一向有治国才略，性情刚直，不肯屈服。太宗每次同他谈话，没有不高兴的。魏征也欣喜遇见了解自己的君主，尽力效劳。太宗又慰勉他说：「你前后进谏二百多件事，都合我的心意。要不是你忠心为国，怎能这样？」贞观三年，魏征逐步升为秘书监，参与朝政，筹划深远，多有补益。太宗曾说：「你先前对我所做的事，比管仲一箭射中齐桓公衣带钩还严重，我对你的任用比齐桓公任用管仲还深。近来君臣相得，有像你我这样的吗？」</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">五　魏征犯颜，太宗以良工比喻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>六年，太宗幸九成宫，宴近臣，长孙无忌曰：「王珪、魏征，往事息、隐，臣见之若仇，不谓今者又同此宴。」太宗曰：「魏征往者实我所仇，但其尽心所事，有足嘉者。朕能擢而用之，何惭古烈？征每犯颜切谏，不许我为非，我所以重之也。」征再拜曰：「陛下导臣使言，臣所以敢言。若陛下不受臣言，臣亦何敢犯龙鳞，触忌讳也。」太宗大悦，各赐钱十五万。七年，代王珪为侍中，累封郑国公。寻以疾乞辞所职，请为散官。太宗曰：「朕拔卿于仇虏之中，任卿以枢要之职，见朕之非，未尝不谏。公独不见金之在矿，何足贵哉？良冶锻而为器，便为人所宝。朕方自比于金，以卿为良工。虽有疾，未为衰老，岂得便尔耶？」征乃止。后复固辞，听解侍中，授以特进，仍知门下省事。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">息、隐：</span>息王、隐太子均指李建成，「息」为追封称号，「隐」为谥。四部丛刊续编本此处有顿开。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">犯龙鳞：</span>借龙的逆鳞比喻君主难于触犯的忌讳。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">散官、特进：</span>散官表示品秩或荣衔，通常无相应职事。特进是一种高阶散官名。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">冶：</span>本指冶铸金属，这里指从事冶铸的工匠。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观六年，太宗到九成宫，在那里宴请近臣。长孙无忌说：「王珪、魏征从前事奉息王，也就是隐太子。我从前把他们看作仇人，没想到今天同赴一席。」太宗说：「魏征过去确是我的仇人。但他尽心事奉自己的主人，有其可嘉之处。我能提拔任用他，面对古人的功业也无愧。他每次冒犯我的脸色，直言劝谏，不许我做错事，这就是我看重他的原因。」魏征拜了两拜，说：「陛下引导我开口，我才敢说话。如果陛下不肯接受我的话，我怎么敢触碰龙鳞、犯了禁忌？」太宗非常高兴，赏给他们每人十五万钱。七年，魏征接替王珪做侍中，逐步封郑国公。不久因病请求辞职，改领散官。太宗说：「我把你从仇人之中提拔出来，任用在枢要职位。你看见我做错事，没有一次不劝谏的。你看看金属还在矿石里时，有什么可贵？好工匠把它锻成器，才被人当成宝。我正拿金属比自己，把你看作好工匠。你虽有病，还不到衰老的地步，怎么能就此辞去呢？」魏征于是作罢。后来又坚决请辞，太宗同意解除侍中，授以特进，仍掌门下省事务。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">六　魏征被托以东宫，晚年病逝</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>十二年，太宗以诞皇孙，诏宴公卿，帝极欢，谓侍臣曰：「贞观以前，从我平定天下，周旋艰险，玄龄之功无所与让。贞观之后，尽心于我，献纳忠谠，安国利人，成我今日功业，为天下所称者，惟魏征而已。古之名臣，何以加也。」于是亲解佩刀以赐二人。庶人承乾在春宫，不修德业。魏王泰宠爱日隆，内外庶寮，咸有疑议。太宗闻而恶之，谓侍臣曰：「当今朝臣，忠謇无如魏征，我遣傅皇太子，用绝天下之望。」十七年，遂授太子太师，知门下事如故。征自陈有疾，太宗谓曰：「太子宗社之本，须有师傅，故选中正，以为辅弼。知公疹病，可卧护之。」征乃就职。寻遇疾。征宅内先无正堂，太宗时欲营小殿，乃辍其材为造，五日而就。遣中使赐以布被素褥，遂其所尚。后数日，薨。太宗亲临恸哭，赠司空，谥曰文贞。太宗亲为制碑文，复自书于石。特赐其家食实封九百户。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">忠谠、忠謇：</span>谠读 dǎng，謇读 jiǎn，均指忠正敢言。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">用绝天下之望：</span>使议论继承人可能更易的人不再抱这种期待。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">疹病：</span>这里是身体有病。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">中使、薨：</span>中使即宫中派出的使者。薨为古代诸侯和高官之死的称呼。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观十二年，因皇孙出生，太宗诏令宴请公卿。皇帝十分欢喜，对身边大臣说：「贞观以前，跟我平定天下、历经艰险，房玄龄的功劳无人能超过。贞观以后，尽心辅助我，进献忠正意见，使国家安宁、百姓得利，成就我今日为天下所称的功业，只有魏征。古代的名臣又怎么能更高呢？」于是亲自解下佩刀，赐给两人。后来被废为庶人的李承乾当时在东宫，不修养德行、钻研学业。魏王李泰日益得宠，朝廷内外的官员因而有种种疑议。太宗听后厌恶这种局面，对身边大臣说：「如今朝臣中，忠直敢谏没有能比魏征的。我让他辅导太子，借此断绝天下人对另立太子的期待。」十七年，任命魏征为太子太师，仍旧主管门下省事务。魏征说自己有病，太宗说：「太子是国家的根本，需要师傅，因此选你这样不偏不倚、正直的人辅佐。知道你有病，可以躺着护持他。」魏征于是就职，不久病重。他家原来没有正堂，太宗正在准备造座小殿，便停下工程，用那些材料给他造正堂，五天就完工。派宫使送素布被子、褥子，顺着他爱简朴的意愿。数日后魏征去世。太宗亲自吊唁，痛哭，追赠司空，谥文贞，又亲自撰写碑文，并书写上石，特赐其家实封九百户。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">七　失去一面镜子之后的求言诏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太宗后尝谓侍臣曰：「夫以铜为镜，可以正衣冠；以古为镜，可以知兴替；以人为镜，可以明得失。朕常保此三镜，以防己过。今魏征殂逝，遂亡一镜矣！」因泣下久之。乃诏曰：「昔惟魏征，每显予过。自其逝也，虽过莫彰。朕岂独有非于往时，而皆是于兹日？故亦庶僚苟顺，难触龙鳞者欤！所以虚己外求，披迷内省。言而不用，朕所甘心。用而不言，谁之责也？自斯已后，各悉乃诚。若有是非，直言无隐。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">兴替：</span>政权或事业的兴盛与衰废。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">殂逝：</span>去世。殂读 cú。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">披迷内省：</span>把心内的蒙昧拨开，反躬省察。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>此后，太宗曾对身边大臣说：「拿铜当镜，可以端正衣冠；拿历史当镜，可以知道兴衰；拿别人当镜，可以看明白自己的得失。我一向保有这三面镜子，用来防自己的过错。如今魏征去世，就丢了一面镜子。」他为此流泪许久。于是颁诏说：「过去只有魏征经常指出我的过错。自他去世后，虽有过错，也无人讲明。难道我只是过去有错，如今就事事都对吗？恐怕也是众官都苟且顺从，不敢触犯君王的威严吧！所以我虚心向外求教，从内心除去蒙昧、反省自己。你们说了，我不用，我甘愿自己担责；我愿意听用，你们却不说，是谁的责任呢？从今往后，都应尽到自己的诚心。若有所议的对错，直说出来，不要隐瞒。」</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">八　王珪品评诸臣，各有所长</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>王珪，太原祁县人也，武德中，为隐太子中允，甚为建成所礼。后以连其阴谋事，流于巂州。建成诛后，太宗即位，召拜谏议大夫。每推诚尽节，多所献纳。珪尝上封事切谏，太宗谓曰：「卿所论皆中朕之失，自古人君莫不欲社稷永安，然而不得者，只为不闻己过，或闻而不能改故也。今朕有所失，卿能直言，朕复闻过能改，何虑社稷之不安乎？」太宗又尝谓珪曰：「卿若常居谏官，朕必永无过失。」顾待益厚。贞观元年，迁黄门侍郎，参预政事，兼太子右庶子。二年，进拜侍中。时房玄龄、魏征、李靖、温彦博、戴胄与珪同知国政，尝因侍宴，太宗谓珪曰：「卿识鉴精通，尤善谈论，自玄龄等，咸宜品藻。又可自量孰与诸子贤？」对曰：「孜孜奉国，知无不为，臣不如玄龄。每以谏诤为心，耻君不及尧、舜，臣不如魏征。才兼文武，出将入相，臣不如李靖。敷奏详明，出纳惟允，臣不如温彦博。处繁理剧，众务必举，臣不如戴胄。至如激浊扬清，嫉恶好善，臣于数子，亦有一日之长。」太宗深然其言，群公亦各以为尽己所怀，谓之确论。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">中允：</span>东宫属官，侍从太子、掌启奏等事。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">巂州：</span>巂读 suǐ，唐州名。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">封事：</span>密封呈上的奏章。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">品藻：</span>品评人物的优劣高下。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">出纳、处繁理剧：</span>前者指传达政令及进呈意见，后者指处理繁重艰难事务。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">一日之长：</span>稍长一筹，表示谦逊。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王珪是太原祁县人。武德年间，任隐太子中允，很受李建成礼遇。后来牵连李建成秘密谋划的事，被流放巂州。建成被杀后，太宗即位，把王珪召回，任为谏议大夫。王珪每每推诚尽节，进献许多意见。他曾密封奏疏，言辞切直地规劝。太宗对他说：「你论的都切中我的过失。自古君主都想让国家永远安宁，可未能做到，只因听不到自己的过错，或者听到了却不能改。现在我有过失，你能直言，我又能听了改正，何必忧虑国家不安呢？」太宗又曾说：「你若常任谏官，我必永远不会有过失。」对他的眷顾优待越发深厚。贞观元年，王珪升黄门侍郎，参与朝政，兼太子右庶子。二年，升侍中。当时房玄龄、魏征、李靖、温彦博、戴胄和王珪共同参与国政。王珪一次随侍宴席，太宗说：「你识人精准，尤其善于评论，从房玄龄起，都可以评一评。也可衡量自己同他们相比谁更贤能。」王珪答：「勤勤恳恳为国尽力，想到可以做的就一定去做，我不及房玄龄；将直谏放在心上，以君主赶不上尧舜为耻，我不及魏征；文武皆能，在外任将，在内为相，我不及李靖；陈奏详明，上传下达都恰当，我不及温彦博；应对繁难紧急的政事，样样都能办好，我不及戴胄。至于排斥邪恶、表彰清正，憎恨恶行、爱好善举，我同几位相比，也有一点长处。」太宗很赞同他的话，众臣也认为他把自己想的尽数说出，判断确切。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">九　李靖获免，出任朝官</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>李靖，京兆三原人也。大业末，为马邑郡丞。会高祖为太原留守，靖观察高祖，知有四方之志，因自锁上变，诣江都。至长安，道塞不通而止。高祖克京城，执靖，将斩之，靖大呼曰：「公起义兵除暴乱，不欲就大事，而以私怨斩壮士乎？」太宗亦加救靖，高祖遂舍之。武德中，以平萧铣、辅公祏功，历迁扬州大都督府长史。太宗嗣位，召拜刑部尚书。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">大业：</span>隋炀帝年号。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">自锁上变：</span>自加拘系以示郑重，向朝廷报告有变乱。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">舍：</span>放过、释放。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">辅公祏：</span>祏读 shí，隋末唐初割据势力首领。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李靖是京兆三原人。隋大业末，做马邑郡丞。恰逢唐高祖任太原留守，李靖观察李渊，知道他有征取四方的志向，便把自己锁起来，以告发变乱为由，要到江都报信。到了长安，道路阻塞，无法再往前，只得停下。高祖攻下京城，抓住李靖，要斩了他。李靖大喊：「您起义兵除暴乱，难道不想办成大事，却因为私人怨恨斩杀壮士吗？」太宗也替李靖求情，高祖便放了他。武德年间，因平定萧铣、辅公祏的功劳，先后升迁为扬州大都督府长史。太宗继位后，把李靖召回，任为刑部尚书。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">十　李靖破定襄，太宗以李陵相比</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观二年，以本官检校中书令。三年，转兵部尚书，为代州行军总管，进击突厥定襄城，破之。突厥诸部落俱走碛北。北擒隋齐王暕之子杨道政，及炀帝萧后，送于长安，突利可汗来降，颉利可汗仅以身遁。太宗谓曰：「昔李陵提步卒五千，不免身降匈奴，尚得名书竹帛。卿以三千轻骑，深入虏庭，克复定襄，威振北狄，实古今未有，足报往年渭水之役矣。」以功进封代国公。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">检校中书令：</span>以现任官身兼行中书令之职。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">碛北：</span>碛读 qì，沙石地，这里指漠北。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">杨暕、杨道政：</span>暕读 jiǎn。本文作「杨道政」，另有文献记为杨政道。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">李陵、竹帛：</span>李陵为西汉将领，兵败降匈奴。竹帛借指书籍和史册。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">渭水之役：</span>唐初突厥逼近长安，太宗与颉利会于渭水之畔。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观二年，李靖保持本官，兼掌中书令职事。三年，转兵部尚书，任代州行军总管，出击突厥的定襄城，把它攻破。突厥各部都逃向大漠以北。李靖向北抓到隋齐王杨暕的儿子杨道政和隋炀帝的萧皇后，将他们送往长安。突利可汗来降，颉利可汗只保住性命逃走。太宗对李靖说：「从前李陵领五千步兵，还是免不了投降匈奴，尚且名留史书。你率三千轻骑深入敌方王庭，取下定襄，威震北方。这是古今难有的功绩，足以报往年渭水一役的旧耻了。」因其功，晋封他为代国公。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">十一　李靖与张公谨争论是否进军</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>此后，颉利可汗大惧，四年，退保铁山，遣使入朝谢罪，请举国内附。又以靖为定襄道行军总管，往迎颉利。颉利虽外请降，而心怀疑贰。诏遣鸿胪卿唐俭、摄户部尚书将军安修仁慰谕之，靖谓副将张公谨曰：「诏使到彼，虏必自宽。」乃选精骑赍二十日粮，引兵自白道袭之。公谨曰：「既许其降，诏使在彼，未宜讨击。」靖曰：「此兵机也，时不可失。」遂督军疾进。行至阴山，遇其斥候千余帐，皆俘以随军。颉利见使者甚悦，不虞官兵至也。靖前锋乘雾而行，去其牙帐七里，颉利始觉，列兵未及成阵，单马轻走，虏众因而溃散。斩万余级，杀其妻隋义成公主，俘男女十余万，斥土界自阴山至于大漠，遂灭其国。寻获颉利可汗于别部落，余众悉降。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">43　</span><span class="note-term">内附、疑贰：</span>归附朝廷；怀疑而未诚心归附。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">鸿胪卿：</span>主管外宾接待、朝见礼仪等事务的官。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">白道、牙帐：</span>白道是古代北边交通要道。牙帐是可汗主帐。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">斥候、斥土界：</span>前者指侦候巡哨的人员，后者指开拓疆界。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>此后颉利可汗很惧怕。贞观四年，他退守铁山，遣使入朝谢罪，请求举国归附。朝廷又命李靖为定襄道行军总管，前去接领颉利。颉利表面请降，心里其实还疑虑不定。诏命鸿胪卿唐俭和代理户部尚书的将军安修仁去慰问、晓谕。李靖对副将张公谨说：「诏使到那里，他们必放松戒备。」便选择精锐骑兵，带二十天军粮，从白道领兵袭击。张公谨说：「已经答应让他投降，朝廷使者还在那里，不宜攻打。」李靖说：「这是用兵的时机，不可错过。」于是督兵迅速赶去，到阴山遇上对方一千多帐巡哨人员，全部俘获，带在军中。颉利见到使者非常高兴，没想到唐军会到。李靖的前锋趁着大雾前进，离可汗牙帐七里，颉利才发觉。列军尚未成阵，他已经单骑逃走，部众随之溃散。唐军斩首万余，杀了颉利的妻子隋义成公主，俘获男女十余万，把边界从阴山扩展到大漠，消灭了他的政权。过后在另一部落俘获颉利可汗，其余部众全都归降。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">十二　李靖又征吐谷浑，死后受旌表</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太宗大悦，顾谓侍臣曰：「朕闻主忧臣辱，主辱臣死。往者国家草创，突厥强梁，太上皇以百姓之故，称臣于颉利，朕未尝不痛心疾首，志灭匈奴，坐不安席，食不甘味。今者暂动偏师，无往不捷，单于稽颡，耻其雪乎！」群臣皆称万岁。寻拜靖光禄大夫、尚书右仆射，赐实封五百户。又为西海道行军大总管，征吐谷浑，大破其国。改封卫国公。及靖身亡，有诏许坟茔制度依汉卫、霍故事，筑阙象突厥内燕然山、吐谷浑内积石二山，以旌殊绩。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">47　</span><span class="note-term">强梁、偏师：</span>强横；相对于主力的一支军队。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">单于稽颡：</span>单于本为匈奴首领称号，这里指颉利。稽颡，额头触地。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">卫、霍：</span>汉代大将卫青、霍去病。此处援用有军功者的墓葬旧典。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太宗十分高兴，对身边的臣下说：「我听说君主有忧患，臣下便觉得羞辱；君主受辱，臣下便要效死。过去国家刚建立，突厥强暴，太上皇为了百姓，不得不向颉利称臣。我每想这一点就痛心，立志平定北方敌国，坐也坐不安稳，吃饭也觉得无味。现在稍一出动一支军队，所到之处无不告捷，连可汗也叩头投降。这耻辱该已洗雪了吧！」群臣都高呼万岁。不久李靖拜光禄大夫、尚书右仆射，实封五百户。又以西海道行军大总管身份讨伐吐谷浑，大败其国，改封卫国公。李靖去世，诏准墓葬按汉代卫青、霍去病的旧例建造，筑阙象征突厥境内的燕然山和吐谷浑境内的积石山，以表彰他的特殊功绩。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">十三　虞世南以经史商榷辅政</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虞世南，会稽余姚人也。贞观初，太宗引为上客。因开文馆，馆中号为多士，咸推世南为文学之宗。授以记室，与房玄龄对掌文翰。尝命写《列女传》以装屏风，于时无本，世南暗书之，一无遗失。贞观七年，累迁秘书监，太宗每机务之隙，引之谈论，共观经史。世南虽容貌懦弱，如不胜衣，而志性抗烈，每论及古先帝王为政得失，必存规讽，多所补益。及高祖晏驾，太宗执丧过礼，哀容毁悴，久替万机，文武百寮，计无所出，世南每入进谏，太宗甚嘉纳之，益所亲礼。尝谓侍臣曰：「朕因暇日，每与虞世南商榷古今，朕有一言之善，世南未尝不悦，有一言之失，未尝不怅恨。其恳诚若此，朕用嘉焉。群臣皆若世南，天下何忧不治？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">文翰：</span>文牍、文章，也包括当时为朝廷草拟的文字。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">暗书：</span>未看书本，凭记忆书写。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">如不胜衣：</span>连衣服都仿佛承受不起，形容体态柔弱。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">晏驾、替：</span>晏驾婉称帝王去世。替，废弛、搁置。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>虞世南是会稽余姚人。贞观初，太宗待他为上宾，又开设文馆。馆中人才众多，都推举虞世南为文章和学问上的宗师。太宗授他记室之职，和房玄龄共同掌管文书。太宗曾命他把《列女传》写在屏风上，当时手边没有书本，虞世南凭记忆写出，一点也不遗漏。贞观七年，先后升任秘书监。太宗一有政务空当，便召他谈论，共看经史。虞世南外表柔弱，像连衣服都担不起，志气和性情却刚强不屈。说到前代帝王施政的得失，总有规劝的意思，对太宗补益不少。高祖去世，太宗居丧超出了礼制，因哀痛容貌瘦损憔悴，长时间搁置各种政务，文武百官想不出办法。虞世南几次进宫规劝，太宗很赞同并采纳，更加亲近礼待他。太宗曾对侍臣说：「我得空时，每每和虞世南讨论古今。我有一句好话，他总会欢喜；有一句说得不当，他总觉得惆怅遗憾。如此诚恳，我因此赞赏他。如果大臣都像虞世南，何必担心天下治不好？」</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">十四　虞世南获称五绝，画像凌烟阁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太宗尝称世南有五绝：一曰德行，二曰忠直，三曰博学，四曰词藻，五曰书翰。及卒，太宗举哀于别次，哭之甚恸。丧事官给，仍赐以东园秘器，赠礼部尚书，谥曰文懿。太宗手敕魏王泰曰：「虞世南于我，犹一体也。拾遗补阙，无日暂忘，实当代名臣，人伦准的。吾有小善，必将顺而成之；吾有小失，必犯颜而谏之。今其云亡，石渠、东观之中，无复人矣，痛惜岂可言耶！」未几，太宗为诗一篇，追思往古理乱之道，既而叹曰：「锺子期死，伯牙不复鼓琴。朕之此篇，将何所示？」因令起居褚遂良诣其灵帐读讫焚之，其悲悼也若此。又令与房玄龄、长孙无忌、杜如晦、李靖等二十四人，图形于凌烟阁。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">54　</span><span class="note-term">别次：</span>另外设置的处所。次，临时停驻之地。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">东园秘器：</span>由宫廷主管部门制备、用于赐予显贵的棺具。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">准的：</span>标准、榜样。的读 dì。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">石渠、东观：</span>汉代藏书、校书和讲论之处，此处代称相类的文史机构。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">钟子期、伯牙：</span>伯牙善琴、钟子期知音。此处以失知音比喻失去虞世南。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">凌烟阁：</span>唐太宗朝绘列功臣像的宫阁。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太宗曾说，虞世南有五项出众的长处：一是德行，二是忠直，三是博学，四是写作有文采，五是擅长书法。虞世南去世，太宗在别处搭帐举哀，哭得十分悲痛。丧事由官府供给，还赐给特制棺具，追赠礼部尚书，谥文懿。太宗亲自写敕书告诉魏王李泰：「虞世南和我犹如一体。一日也没有忘记拾补我的遗漏和过失。他实在是当世名臣、为人的准则。我有一点善意，他一定帮助成就；有一点过失，他一定当面直谏。现在他去世了，掌典籍、议文史的地方再没这样的人了，痛惜的心情岂能用话说尽！」不久，太宗写了一首诗，追思过去治乱的道理，写完感叹：「钟子期死了，伯牙便不再弹琴。我写的这首诗，要给谁看呢？」于是让起居官褚遂良到虞世南灵帐，读完就焚给他。这便是太宗对他的悲悼。又让人把虞世南和房玄龄、长孙无忌、杜如晦、李靖等二十四人的画像画在凌烟阁。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">十五　李勣不夺旧主李密之功</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>李勣，曹州离狐人也。本姓徐，初仕李密，为左武侯大将军。密后为王世充所破，拥众归国，勣犹据密旧境十郡之地。武德二年，谓长史郭孝恪曰：「魏公既归大唐，今此人众土地，魏公所有也。吾若上表献之，则是利主之败，自为己功，以邀富贵，是吾所耻。今宜具录州县及军人户口，总启魏公，听公自献，此则魏公之功也，不亦可乎？」乃遣使启密。使人初至，高祖闻无表，惟有启与密，甚怪之。使者以勣意闻奏，高祖方大喜曰：「徐勣感德推功，实纯臣也。」拜黎州总管，赐姓李氏，附属籍于宗正。封其父盖为济阴王，固辞王爵，乃封舒国公，授散骑常侍。寻加勣右武侯大将军。及李密反叛伏诛，勣发丧行服，备君臣之礼，表请收葬。高祖遂归其尸。于是大具威仪，三军缟素，葬于黎阳山。礼成，释服而散，朝野义之。寻为窦建德所攻，陷于建德，又自拔归京师。从太宗征王世充、窦建德，平之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">60　</span><span class="note-term">魏公：</span>李密受隋末瓦岗军拥戴，称魏公。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">启：</span>向尊长报告或陈情的文书。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">宗正：</span>主管皇族谱牒等事的官署。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">行服、缟素：</span>行服指行服丧之礼。缟素指白色丧服。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李勣是曹州离狐人，本姓徐，最初在李密手下做左武侯大将军。后来李密被王世充击败，带部众归唐，李勣还占着李密旧辖的十郡之地。武德二年，他对长史郭孝恪说：「魏公李密已经归附大唐，现在的部众和土地都归魏公所有。我若上表献给朝廷，就是利用主人的失败，算作自己的功劳，求取富贵，这是我所羞耻的。应该备录各州县和军民的户口，一起呈报魏公，请他亲自进献。这样功劳是魏公的，岂不好吗？」便派人去报告李密。使者初到，高祖听说没有给朝廷的表章，只有给李密的启书，觉得很奇怪。使者把李勣的意思上奏，高祖这才高兴，说：「徐勣感念旧恩，把功劳归还给别人，实在是忠诚之臣。」任他为黎州总管，赐姓李，将他列入宗正所管宗室名籍。又封父亲徐盖为济阴王，徐盖坚辞王爵，便封为舒国公，授散骑常侍。不久加授李勣右武侯大将军。后来李密叛唐被杀，李勣为他办丧事、服丧，尽了旧日臣僚的礼节，上表请求收殓。高祖把尸体交还给他。他备全隆重的仪仗，全军服丧，将李密葬在黎阳山。礼成，脱下丧服，众人各散。朝廷内外都认为他这样做合乎道义。不久遭窦建德攻击，被窦建德俘获，又自行脱身回到京师。跟随太宗讨伐王世充、窦建德，将他们平定。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">十六　李勣受任并州，边境安定</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观元年，拜并州都督，令行禁止，号为称职，突厥甚加畏惮。太宗谓侍臣曰：「隋炀帝不解精选贤良，镇抚边境，惟远筑长城，广屯将士，以备突厥，而情识之惑，一至于此。朕今委任李勣于并州，遂得突厥畏威远遁，塞垣安静，岂不胜数千里长城耶？」其后并州改置大都督府，又以勣为长史，累封英国公。在并州凡十六年。召拜兵部尚书，兼知政事。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">64　</span><span class="note-term">并州：</span>并读 bīng，州治在今山西太原一带。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">令行禁止：</span>命令能行，下禁令则能止住不该做的事。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">塞垣：</span>边地城防，引申为边境。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">知政事：</span>参与商议和处理国家政务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观元年，李勣任并州都督，政令得到执行，禁令能够止邪，号称称职，突厥十分忌惮。太宗对近臣说：「隋炀帝不懂得选拔贤良来镇守边境，只知道建长长的边墙，屯驻许多士卒防备突厥，见识竟然糊涂到如此地步。我现在任李勣在并州，突厥畏惧他的威势，远远退去，边境安宁下来。这不胜过几千里的长城吗？」后来并州改设大都督府，又以李勣为长史，先后升封为英国公。他在并州总共十六年，后被召入朝任兵部尚书，兼知政事。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">十七　李勣受托辅佐继承人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>勣时遇暴疾，验方云须灰可以疗之，太宗自剪须为其和药。勣顿首见血，泣以陈谢。太宗曰：「吾为社稷计耳，不烦深谢。」十七年，高宗居春宫，转太子詹事，加特进，仍知政事。太宗又尝宴，顾勣曰：「朕将属以孤幼，思之无越卿者。公往不遗于李密，今岂负于朕哉！」勣雪涕致辞，因噬指流血。俄沈醉，御服覆之，其见委信如此。勣每行军，用师筹算，临敌应变，动合事机。自贞观以来，讨击突厥颉利及薛延陀、高丽等，并大破之。太宗尝曰：「李靖、李勣二人，古之韩、白，卫、霍岂能及也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">68　</span><span class="note-term">太子詹事：</span>主管东宫事务的官。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">属以孤幼：</span>属读 zhǔ，托付。孤幼指君主身后需要受辅佐的继承人。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">雪涕：</span>擦掉眼泪。雪是拂拭。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">韩、白、卫、霍：</span>指韩信、白起、卫青、霍去病，都是古代名将。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李勣一时患急病，医方说胡须灰可以治。太宗自己剪下胡须为他和药。李勣叩头叩得见血，哭着道谢。太宗说：「我为国家考虑，不必深谢。」贞观十七年，后来的唐高宗住在东宫，李勣调任太子詹事，加特进，仍知政事。太宗一次在宴席上看着李勣说：「我将把未能独立的嗣君托付给人，考虑来考虑去，没有人能胜过你。从前你对李密念念不弃，如今怎么会辜负我呢！」李勣擦泪陈词，竟咬指见血。不久他昏醉，太宗用自己的衣服盖着他。李勣所受的委托和信任有如此深厚。他出行用兵，善于筹划，遇敌能够应变，行动总合时机。贞观以来，讨击突厥颉利可汗以及薛延陀、高丽等，多有大胜。太宗曾说：「李靖和李勣两人，古时的韩信、白起、卫青、霍去病哪里能比得上呢？」</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">十八　马周借常何奏书得到召见</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>马周，博州茌平人也。贞观五年，至京师，舍于中郎将常何之家。时太宗令百官上书言得失，周为何陈便宜二十余事，令奏之，事皆合旨。太宗怪其能，问何，何对曰：「此非臣所发意，乃臣家客马周也。」太宗即日召之，未至间，凡四度遣使催促。及谒见，与语甚悦。令直门下省，授监察御史，累除中书舍人。周有机辩，能敷奏，深识事端，故动无不中。太宗尝曰：「我于马周，暂时不见，则便思之。」十八年，历迁中书令，兼太子左庶子。周既职兼两宫，处事平允，甚获当时之誉。又以本官摄吏部尚书。太宗尝谓侍臣曰：「周见事敏速，性甚慎至。至于论量人物，直道而言，朕比任使之，多称朕意。既写忠诚，亲附于朕，实借此人，共康时政也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">72　</span><span class="note-term">茌平：</span>茌读 chí，唐县名，在今山东。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">便宜：</span>符合实际情势、对施政有益的办法。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">机辩、论量：</span>应机辩答；评议衡量。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">两宫：</span>皇帝朝廷和太子东宫。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">摄：</span>临时代理官职。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>马周是博州茌平人。贞观五年来到京城，住在中郎将常何家。那时太宗让百官上书论政务得失，马周替常何写了二十多条切合时务的建议，让常何呈上，都合太宗心意。太宗惊讶常何有这本领，便问他，常何说：「这些意见并非我想到的，是我家的客人马周所写。」太宗当天召马周。他还没到，太宗已四次派使者催请。见面谈话后，太宗十分高兴，让马周在门下省当值，授监察御史，逐步任至中书舍人。马周善于应机辩答，能清楚陈奏，深明事情的由来，所以施为无不中肯。太宗曾说：「我对马周，一时没见，就会想他。」贞观十八年，他经多次升迁做了中书令，兼太子左庶子。同时在朝廷和东宫任职，政事处理公正得当，很受时人称誉。又以本官身份代理吏部尚书。太宗曾对侍臣说：「马周看事敏锐而快，性情极为谨慎。到衡量人物时，照公道直说。我近来任用他，多合我的心意。他尽吐忠诚，同我亲近，我实在是借助这个人，与他共同把当前的政事治理好。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《贞观政要》卷二《任贤第三》为底本，对校四部丛刊续编影明成化本。正文自房玄龄至马周，八人全录。成化本「会高祖」可订录文「曾高祖」。李靖与张公谨对话的标点据成化本理顺，指挥行动的叙事从前文引语分出。依文意将马周条「与语其悦」改为「与语甚悦」，此为本册校读，成化本识典录文也作「其悦」。王珪、李勣、魏征采用常见写法。</p><p>八人中多有官名迁转、封邑、战事、死后荣典，正文和今译都保留。写到李靖、李勣的战果及太宗评语时，沿用书中记述视角；相关人名、时间与他种史书记载有差别之处，按底本录出。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E8%B2%9E%E8%A7%80%E6%94%BF%E8%A6%81/%E5%8D%B702">《贞观政要》卷二《任贤》</a>：底本，按本篇正文边界收录</li><li><a href="https://www.shidianguji.com/book/SBCK343/chapter/1j713loepqf5i_10">四部丛刊续编本《贞观政要·任贤》</a>：核定八人次序、本文边界及李靖段标点</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

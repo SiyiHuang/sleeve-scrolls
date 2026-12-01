@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>安民策第二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">安民策第二</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">《直讲李先生文集》卷十八 · 十首之二</span></p>
+  <p class="book-intro">李觏从教化转向学校。他比较古今学制，强调选择教师和考察士人德行，主张让学官对培养人才负责。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第二首 · 学校与师资</span></a></li><li><a href="#section-002"><span>第二首 · 续1</span></a></li><li><a href="#section-003"><span>第二首 · 续2</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第二首 · 学校与师资</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：欲教化之明且具，则奚由？曰：莫若学校之宜于时也。夫士者，众之所仰望也。服儒衣，读儒书，而躬小人之行，是涂民耳目也。士之不德，师非其师也；师之不才，学校不修之过也。记曰：“君子知至学之难易，而知其美恶，然后能博喻。能博喻，然后能为师。能为师，然后能为长。能为长，然后能为君。故师也者，所以学为君也。是故择师不可不慎也。”然则师者，虽非人君之位，必有人君之德也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">躬：</span>亲身实行。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">博喻：</span>用多种讲解引导学生理解。引文见《礼记·学记》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：“要让教化清楚而完备，应该从哪里着手？”答道：“最好使学校切合当世所需。百姓仰望读书人。穿儒者的衣、读儒者的书，却亲行小人的事，就会蒙蔽百姓的耳目。读书人没有德行，是因为教师不是合适的教师；教师没有才干，是因为学校没有办好。《礼记》说，君子了解达到学业目标的难易，能够分清其中的优劣，才会广用譬喻使人明白。能这样启发人，才能做教师；能做教师，才能做首领；能做首领，才能做君主。所以做教师是在学习做君主，选择教师不能不慎重。这样说来，教师虽不居君主的地位，却必须具备君主应有的德行。”</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第二首 · 续1</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古者家有塾，党有庠，术有序，国有学。仕焉而已者，归教于闾里，大夫为父师，士为少师。闾里之细，犹以国之老臣为之师，况其大者乎？师有其人，教有其业，诗、书、礼、乐以本之，干戈羽籥以文之。天子于是养老焉，世子于是齿胄焉，党正于是饮酒焉，乡大夫于是宾贤能焉。父子、君臣、长幼之道，于是乎观之，六德、六行、六艺之教，于是乎取之。司马辩论官材，论定然后官之，任官然后爵之，位定然后禄之。其不帅教者，命国之右乡移之左，左乡移之右，不变移之郊，不变移之遂，不变屏之远方，终身不齿其教之也备，其选之也至。善者必兴，恶者必废，则其学者皆劝勉愧耻而求为君子矣。士皆君子，则众人望之若景向焉，奚不善之云乎？故曰：君子如欲化民成俗，其必由学乎！古之王者，建国君民，教学为先也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">术有序：</span>引《礼记·学记》，“术”旧注读为“遂”，为郊外区划，序是学校。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">干戈羽籥：</span>干、戈是武舞用的盾与兵器，羽、籥是文舞用的羽饰与管乐器。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">齿胄：</span>太子与贵族子弟以年龄为序同在学舍受教。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">不齿：</span>不准列入同等人之列，这里指受放逐者不再列入教选。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">景向：</span>影和响，譬喻民众随读书人的示范响应。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古时候，家有塾，党有庠，遂有序，国都有学。做官退休的人回到乡里教书，大夫做父师，士做少师。乡里这么小的地方还由国家的退休官员当老师，何况更大的地方？教师有合适的人选，教授有分定的课程，以诗、书、礼、乐为根本，配以持盾、戈、羽饰和箫管的礼舞。天子在学校礼养老者，太子在这里同贵族子弟按年龄排列，党正在这里举行饮酒礼，乡大夫在这里以礼款待贤能的人。父子、君臣、长幼之道在学校可以观摩，六德、六行、六艺也从学校学得。司马审议任官人选，评定之后才授职，任官之后才授爵，职位确定之后才给俸禄。对不肯遵从教化的，命国都右乡把他迁到左乡，左乡的迁到右乡；再不改就迁到郊外，仍不改就迁到远郊的遂，再不改便放逐到远方，一辈子不录入同列。教导如此周备，选拔如此周到，善的必受提拔，恶的必被废黜，学的人就会互相勉励，以做坏事为耻，人人求做君子。读书人都是君子，众人仰望他们，就像影子随形、回声应声，怎么会不向善呢？所以君子要教化百姓、形成风俗，必定从学校着手。古代君王建国、治理百姓，总把教育放在首位。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第二首 · 续2</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后王多务，古制未暇，家自为学，人自择师。学乎学，孰孔孰墨，在我而已矣。师乎师，孰尧孰桀，在我而已矣。故有以无用之文为学，以不令之人为师。听其言则欲齐名于圣哲，观其行，则或惭色于闾阎。乘流一迁，汗漫弗复，往者不知其非，来者以为当然。蚩蚩之氓，何以取法？今者内有国子之馆，外有诸侯之学，圣人之意有所在矣。然师以讲说为名，而不掌于教育；士以文辞为业，而不举其德行。师不掌教育，则解经之外，人之贤不贤，一不当知也。士不举德行，则执笔之余，身之善不善，一不足虑也。是则何补于事哉？诚宜申命学官，以教育为职，时无贤才，则其咎也。明著学版，以德行为选，乡有善誉则可进也。如此而人材不多，俗化不美，是六经群言皆欺后世也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">不令：</span>不善、品行不佳。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">闾阎：</span>里巷的门，代指普通乡里百姓。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">蚩蚩之氓：</span>朴素而少见识的百姓。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">学版：</span>登记入学者的名册，借指入学资格。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后世君王事务繁多，无暇实行古制，家家自行求学，各人自行选择教师。论学术，分辨谁是孔子、谁是墨子，全凭自己；论教师，分辨谁是尧、谁是桀，也全凭自己。于是有人把没有实际用处的文章当学问，把品行不端的人当老师。听他们谈论，好像可以和圣贤并名；看他们的举止，有的乡里百姓也会替他们惭愧。世风顺流一变，漫无边际难以回复，早先的人不知道它不对，后来的人以为本当如此。朴实的百姓到哪里去取法？如今朝廷有国子监，外地有各州的学校，可见圣上用意所在。然而教师以讲解经书为本职，不负责培养学生；读书人专习文章辞藻，考核又不举察他们的德行。教师不负责培养，解经之外，学生贤不贤都无须知道；不考核德行，士人执笔之外，自己行善与否都无须顾虑。这对治国有什么补益？应再向学官明确任命，以教育为职责，当地没有贤才便追究其责任。公开规定学籍取舍以德行为准，在乡里素有好名声的就可以进学。做到了这样若人才还不多、风俗还不好，那就等于说六经和诸家学说都在欺骗后世了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册完整收录卷十八《安民策》第二首。底本采用《四部丛刊》影江南图书馆藏明刊本《直讲李先生文集》，取识典古籍录文，参照卷十八另一录本及《四库全书》本《旴江集》。统一常用简体与部分异体，标点、分段、今译与注释由本稿编订。</p><p>“后王多务，古制未暇”与“其教之也备，其选之也至”均按文义重断句。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK196/chapter/SBCK196_130">《安民策》第二首底本</a>：识典古籍所录四部丛刊本单篇。</li><li><a href="https://zh.wikisource.org/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十八">《直讲李先生文集》卷十八</a>：四部丛刊影江南图书馆藏明刊本录文，检核全卷与十首次序。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第3册书影</a>：中国国家图书馆藏明刊本书影，卷十八至十九在此册。</li><li><a href="https://www.shidianguji.com/zh/book/SK2344/chapter/1kfojx1j2h7vf">《旴江集》卷十八</a>：《四库全书》本对校。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>天说 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">天说</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">韩愈先把人和虫类比，倒转人们对天意的想象。柳宗元沿用他的比喻，却撤去了其中会赏罚的天。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>韩愈借人与虫倒转天意</span></a></li><li><a href="#section-002"><span>柳宗元论天无赏罚</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">韩愈借人与虫倒转天意</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩愈谓柳子曰：“若知天之说乎？吾为子言天之说。今夫人有疾痛、倦辱、饥寒甚者，因仰而呼天曰：‘残民者昌，佑民者殃！’又仰而呼天曰：‘何为使至此极戾也？’若是者，举不能知天，夫果蓏饮食既坏，虫生之；人之血气败逆壅底，为痈疡、疣赘、瘘痔，虫生之；木朽而蝎中，草腐而萤飞，是岂不以坏而后出耶？物坏，虫由之生；元气阴阳之坏，人由之生。虫之生而物益坏，食啮之，攻穴之，虫之祸物也滋甚。其有能去之者，有功于物者也；繁而息之者，物之仇也。人之坏元气阴阳也亦滋甚：垦原田，伐山林，凿泉以井饮，窾墓以送死，而又穴为偃溲，筑为墙垣、城郭、台榭、观游，疏为川渎、沟洫、陂池，燧木以燔，革金以熔，陶甄琢磨，悴然使天地万物不得其情，幸幸冲冲，攻残败挠而未尝息。其为祸元气阴阳也，不甚于虫之所为乎？吾意有能残斯人，使日薄岁削，祸元气阴阳者滋少，是则有功于天地者也；蓄而息之者，天地之仇也。今夫人举不能知天，故为是呼且怨也。吾意天闻其呼且怨，则有功者受赏必大矣，其祸焉者受罚亦大矣。子以吾言为何如？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">若：</span>你，指柳宗元。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">极戾：</span>困厄到了极点。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">果蓏：</span>果实与瓜类。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">壅底：</span>阻塞停滞。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">蝎：</span>此处指朽木中的蠹虫。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">窾墓：</span>挖掘墓穴。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">偃溲：</span>厕所。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">沟洫：</span>田间水沟。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">陶甄：</span>烧制陶器。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">幸幸冲冲：</span>忙乱不停的样子，形容人不断改变外物。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">日薄岁削：</span>一天天变少，一年年削减。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈对我说：「你懂关于天的道理吗？我给你讲讲。人患了重病、疲困受辱或挨饿受冻到了极点，就会仰天呼喊：『伤害百姓的人兴旺，爱护百姓的人受灾！』又抬头喊：『怎么叫我们落到如此艰难的地步？』这类人全不懂天。瓜果食物腐坏以后，其中生出虫子。人血气败坏、流行不畅而积结成脓疮、赘瘤、瘘疮或痔疾，其中也生出虫子。木头朽坏，蠹虫钻在里面；草腐烂了，萤虫从中飞出。这些难道不是在东西腐坏以后才出现的吗？东西坏了，虫就生出来；元气阴阳坏了，人就由此产生。虫一生出来，东西坏得更厉害。它们咬食、打洞，给这些东西造成的损害更大。能去掉它们的，对这些东西有功；使它们繁殖的，是这些东西的仇敌。人损坏元气阴阳的情形也更严重。开垦平原为田，砍伐山林，凿出泉水作为饮用的井，挖出墓穴送葬死者，又开洞做厕所，筑出围墙、大小城池、亭台楼榭和游观之所，疏通河道，开出沟渠池塘。钻木取火来烧东西，改变金属形态而铸熔，制作陶器、雕琢打磨，使天地万物受到损伤，不能保持原本的状态。人忙忙碌碌，侵害毁损，始终不停。这样给元气阴阳带来的祸害，难道不是比虫做的更厉害吗？我想，要是有人能残伤这些人，让他们一日少一日、一年减一年，祸害元气阴阳的人也就越来越少。这样做的人，是对天地有功的人。养育人、使人繁多的，倒是天地的仇敌。眼下的人全不懂天，所以这样喊叫和怨恨。我以为，天听见他们喊叫和怨恨，有功于天的必得重赏，给天带来祸患的必受重罚。你觉得我这话怎样？」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">柳宗元论天无赏罚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>柳子曰：“子诚有激而为是耶？则信辩且美矣。吾能终其说。彼上而玄者，世谓之天；下而黄者，世谓之地；浑然而中处者，世谓之元气；寒而暑者，世谓之阴阳。是虽大，无异果蓏、痈痔、草木也。假而有能去其攻穴者，是物也，其能有报乎？蕃而息之者，其能有怒乎？天地，大果蓏也；元气，大痈痔也；阴阳，大草木也，其乌能赏功而罚祸乎？功者自功，祸者自祸，欲望其赏罚者，大谬矣；呼而怨，欲望其哀且仁者，愈大谬矣。子而信子之仁义以游其内，生而死尔，乌置存亡得丧于果蓏、痈痔、草木耶？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">有激：</span>有感于现实的不平而发议论。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">玄：</span>深黑色。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">元气：</span>古代用来说明万物生成的未分之气。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">蕃而息之：</span>使它繁殖滋长。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">信子之仁义：</span>信守自己的仁义。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我说：「你确实有感于不平才说这样的话吧？那么这番话确实有辩才，也说得漂亮。我可以把这个道理讲到底。那上面幽黑的，世人叫作天；下面土黄的，世人叫作地；浑然处在天地之间的，世人叫作元气；带来寒暑变化的，世人叫作阴阳。这些虽然广阔，和瓜果、脓疮、草木又没有什么不同。假使有人能替这些东西除掉挖洞啃噬的虫，这些东西会报答他吗？有人使虫繁殖起来，这些东西会发怒吗？天地是大瓜果，元气是大脓疮，阴阳是大草木。它们哪里会奖赏有功的、惩罚为害的呢？有功原就是有功，为祸原就是为祸。如果想要从天那里得到赏罚，那就大错了。呼喊怨恨，指望天哀怜施恩，错得更厉害。你信守自己的仁义，在这天地之中行事，由生至死罢了，怎么能把存亡得失寄托给瓜果、脓疮和草木呢？」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本用维基文库《柳河东全集》录文，参校四部丛刊本《增广注释音辩唐柳先生集》卷十六。简体录文的「元」「著」「署」「郾溲」依对校本改作「玄」「者」「暑」「偃溲」。腐草生萤的说法属于古代物候认识，这里用作论辩的比喻。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%A4%A9%E8%AA%AA">《天说》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://www.shidianguji.com/book/SBCK148/chapter/SBCK148_161">四部丛刊本《增广注释音辩唐柳先生集》卷十六</a>：对校两段话及字形</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

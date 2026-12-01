@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>原正统论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原正统论</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">《正统论及诸篇辩论》组篇之 6／14</span></p>
+  <p class="book-intro">本篇属于指南所列《正统论及诸篇辩论》。从「正与统为何需要论辨」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>原正统论｜正与统为何需要论辨</span></a></li><li><a href="#section-002"><span>原正统论｜四个转折、三类旧说</span></a></li><li><a href="#section-003"><span>原正统论｜五德之说与南北相争</span></a></li><li><a href="#section-004"><span>原正统论｜为何排斥后梁</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">原正统论｜正与统为何需要论辨</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《传》曰「君子大居正」，又曰「王者大一统」。正者，所以正天下之不正也；统者，所以合天下之不一也。由不正与不一，然后正统之论作。尧、舜之相传，三代之相代，或以至公，或以大义，皆得天下之正，合天下于一，是以君子不论也，其帝王之理得而始终之分明故也。及后世之乱，僭伪兴而盗窃作，由是有居其正而不能合天下于一者，周平王之有吴、徐是也；有合天下于一而不得居其正者，前世谓秦为闰是也。由是正统之论兴焉。</p><p>自汉而下，至于西晋，又推而下之，为宋、齐、梁、陈。自唐而上，至于后魏，又推而上之，则为夷狄。其帝王之理舛，而始终之际不明，由是学者疑焉，而是非不公。非其不公，盖其是非之难也。自周之亡，迄于显德，实千有二百一十六年之间，或理或乱，或取或传，或分或合，其理不能一概，是以论者于此而难也。大抵其可疑之际有四，其不同之说有三，此论者之所病也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">大居正：</span>大，推崇。此语见《春秋公羊传》隐公三年。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">大一统：</span>此语见《春秋公羊传》隐公元年。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">闰：</span>借闰月比喻附在正统之外的朝代。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">后魏：</span>北魏，拓跋氏建立，孝文帝时改姓元。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">显德：</span>五代后周年号。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《春秋》的传文说「君子推重大位由名正言顺者居之」，又说「王者推重天下统属于一」。正，是用来纠正天下失其正的情形。统，是用来把不统一的天下合起来。因为有失正和分裂，才产生了关于正统的论议。尧、舜传位，夏商周彼此取代，有的出于至公，有的出于大义，都取得天下的正当名位，使天下归一。所以君子无需争论，原因是其中帝王兴替的道理成立，起始和终结的界限分明。到了后世动乱时，僭号冒充和盗夺篡窃相继发生。由此有人居于正位，却不能合天下为一，周平王时有吴、徐称王就是。有的能合天下为一却被认为并非居正，以前有人把秦视为附在正统之外的朝代，就是如此。正统的论议由此而生。</p><p>从汉往下数到西晋，再推下去是宋、齐、梁、陈。从唐往上数到后魏，再推上去，则到了华夏诸朝之外的族群。这样接续，在帝王承继的道理上有错乱，哪朝该从何时起、到何时终也不清楚。学者因而疑惑，褒贬各有偏向。并非他们立意不公，实在是是非难判。从周消亡到后周显德年间，历一千二百一十六年，有安定有动乱，有夺取有相传，有分裂有合一，其中道理不能一概而论，所以论者对此感到棘手。大致有四处容易起疑，有三类彼此不同的说法，这就是论者难处理的地方。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">原正统论｜四个转折、三类旧说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓可疑之际？周、秦之际也，汉、魏之际也，东晋、后魏之际也，朱梁、后唐之际也。秦亲得周而一天下，其迹无异禹、汤，而论者黜之，其可疑一也。王莽得汉而天下一，莽不自终其身而汉复兴，论者曰伪，宜也。魏得汉而天下三分，论者曰正统，其可疑二也。以东晋承西晋，则无终；以周、隋承元魏，则无始，其可疑三也。梁之取唐，无异魏、晋，而梁为伪。刘备汉之后裔，以不能一天下而自别称蜀，不得正统，可也。后唐非李氏，未尝一天下，而正统得之，其可疑四也。何谓不同之说三？有昧者之论，有自私之论，有因人之论。</p><p>正统之说肇于谁乎？始于《春秋》之作也。当东周之迁，王室微弱，吴、徐并僭，天下三王，而天子号令不能加于诸侯，其《诗》下同于列国，天下之人莫知正统。仲尼以为周平虽始衰之王，而正统在周也。乃作《春秋》，自平王以下，常以推尊周室，明正统之所在。故书王以加正月而绳诸侯。王人虽微，必加于上；诸侯虽大，不与专封。以天加王，而别吴、楚。刺讥褒贬，一以周法。凡其用意，无不在于尊周。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">朱梁：</span>五代的后梁，为朱温所建，以别于南朝萧梁。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">元魏：</span>北魏。元是拓跋氏改用的姓。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">后唐非李氏：</span>后唐李氏出自沙陀，曾受唐赐姓，欧阳修据此否认同宗承继。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">其《诗》下同于列国：</span>指周王都一带的诗列在《诗经》国风中，和诸侯国之风同列。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">绳诸侯：</span>以礼法约束诸侯。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>什么是容易起疑的关节？周和秦交接、汉和魏交接、东晋和北魏对峙、后梁和后唐交接。秦直接取得周的天下，又统一天下，事迹与夏禹、商汤并无不同，可论者把秦排除，这是可疑的第一处。王莽取汉而天下统一，未及安然终身汉就重新兴起，论者说他的帝位是伪的，有道理。曹魏承接汉而天下三分，论者却认它为正统，这是可疑的第二处。拿东晋承接西晋，晋朝灭亡的界限便不清。拿北周、隋承接元魏，又没有可以确指的开端，这是可疑的第三处。后梁取代唐，无异于魏、晋的取代，后梁却被判作伪朝。刘备是汉朝后裔，因为不能统一天下，只在一方建立后来被人称为蜀的政权，说他没有取得正统，可以。后唐并非唐朝李氏一族，又未统一天下，却得到正统，这是可疑的第四处。什么是三种不同说法？有未明其理的说法、有偏袒一方的说法、有沿袭别人主张的说法。</p><p>正统说由谁发端呢？始于《春秋》的写作。周王室东迁以后势力微弱，吴、徐都僭越称王，天下有三个王，周天子的号令管不到诸侯，他的诗也降到和各诸侯国的诗同列，世人不知道正统在哪里。孔子认为周平王虽处在由盛转衰之始，正统仍在周室，于是作《春秋》。从平王以下，《春秋》一直尊崇周室，表明正统何在。因而在「正月」前写「王」字，以周王的历法约束诸侯。王室来的使者身份虽低，也一定排在前面。诸侯再强大，也不认可他们自行封立。称周王为「天王」，与吴、楚之王相区别。讥刺、褒贬，一概以周的制度为准。凡所用心，没有一处不在尊崇周室。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">原正统论｜五德之说与南北相争</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>而后之学者不晓其旨，遂曰黜周而王鲁。或曰起鲁隐之不正，或曰起让国之贤君，泥其说于私鲁。殊不知圣人之意在于尊周，以周之正而统诸侯也。至秦之帝，既非至公大义，因悖弃先王之道，而自为五胜之说。汉兴，诸儒既不明《春秋》正统之旨，又习秦世不经之说，乃欲尊汉而黜秦，无所据依，遂为三统五运之论，诋秦为闰而黜之。夫汉所以有天下者，以至公大义而起也。而说者直曰以火德当天统而已。甚者，至引蛇龙之妖，以为左验。至于王莽、魏、晋，直用五行相胜而已。故曰昧者之论也。</p><p>自西晋之灭，而南为东晋、宋、齐、梁、陈，北为后魏、后周、隋。私东晋者曰：「隋得陈，然后天下一。」则推其统曰：晋、宋、齐、梁、陈、隋。私后魏者曰：「统必有所受。」则正其统曰：唐受之隋，隋受之后周，后周受之后魏。至其甚相戾也，则为《南史》者诋北曰虏，为《北史》者诋南曰夷。故曰自私之论也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">鲁隐：</span>鲁隐公。《春秋》起于鲁隐公元年。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">五胜：</span>以五行依次相克解释王朝易代。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">三统五运：</span>三统以天、地、人配不同正朔，五运则借五德轮转解释朝代更替。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">蛇龙：</span>指高祖斩白蛇、刘媪感龙一类祥异传说。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">左验：</span>佐证。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">相戾：</span>相违，相互抵牾。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后来的学者不懂孔子的用意，便说《春秋》排斥周而尊鲁为王。有人说它从即位不合正礼的鲁隐公写起，也有人说从愿让国的贤君写起，都把这说法拘限在偏爱鲁国上。他们实在不懂圣人的意思是尊周，以周的正当名位管辖诸侯。秦取得帝位，既非出于至公大义，就舍弃先王之道，自立五行相胜之说。汉兴起，儒者不懂《春秋》论正统的用意，又习惯了秦代荒诞之说，要尊汉而黜秦，找不到根据，便作三统、五运的论说，贬秦为附在正统之外的朝代，将它排除。汉之所以有天下，是因为出于至公大义而起。论者却只说汉为火德，适逢上天所定的统绪。更甚的，引斩蛇、感龙一类异事作为旁证。到了王莽、曹魏和晋，也不过套用五行相胜罢了。所以叫作未明其理的说法。</p><p>西晋灭亡，南边是东晋、刘宋、南齐、南梁和陈，北边是北魏、北周和隋。偏袒东晋的说：「隋拿下陈，天下才统一。」从而把统系推为晋、宋、齐、梁、陈、隋。偏袒北魏的说：「正统一定有可承受的来源。」从而把统系定为唐承隋、隋承北周、北周承北魏。到了彼此严重对立的时候，作南朝史的人骂北朝是虏，作北朝史的人骂南朝是夷。所以叫作偏袒一方的说法。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">原正统论｜为何排斥后梁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫梁之取唐，无异魏、晋之取也，魏、晋得为正，则梁亦正矣。而独曰伪何哉？以有后唐故也。彼后唐者，初与梁为世仇。及唐之灭，欲借唐为名，托大义以窥天下，则不得不指梁为伪，而为唐讨贼也。而晋、汉承之，遂因而不改。故曰因人之论也。</p><p>以不同之论于可疑之际，是以是非相攻，而罕得其当也。《易》曰：「天下之动，正夫一。」夫帝王之统，不容有二。而论者如此，然搢绅先生未尝有是正之者，岂其兴废之际，治乱之本难言与？自《春秋》之后，述者多焉，其通古今、明统类者希矣。司马子长列序帝王，而项羽亦为《本纪》，此岂可法邪？文中子作《元经》，欲断南北之疑也，绝宋于元徽五年，进魏于太和元年。是绝宋不得其终，进魏不得其始。夫以子长之博通，王氏之好学，而有不至之论，是果难言与！若夫推天下之至公，据天下之大义，究其兴废，迹其本末，辨其可疑之际，则不同之论息，而正统明矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">正夫一：</span>出《周易·系辞下》。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">搢绅先生：</span>士大夫和有学问者。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">司马子长：</span>司马迁，字子长。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">文中子：</span>隋代王通。这里按欧阳修所见记为《元经》作者。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">元徽五年：</span>477年，刘宋后废帝末年，随后仍有顺帝升明年间。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">太和元年：</span>北魏孝文帝太和元年也是477年，北魏建国已久。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后梁取代唐和曹魏、西晋的改朝换代没有什么不同。魏、晋可以称正，梁也可以称正。为什么只有梁被称为伪朝？因为有后唐。后唐的创建者起初同后梁是世仇。唐灭后，后唐想借唐的名号，假托大义来图谋天下，就不得不指后梁为伪朝，以替唐讨贼自居。后晋、后汉承继下来，沿用旧说没有改动。所以叫作沿袭他人的说法。</p><p>拿不同的说法处理容易起疑的关节，所以彼此指责，少有合宜的结论。《易》说：「天下事物的变动，以归一为正。」帝王的统绪容不得两条。论者争纷到这种地步，有学识的士大夫却没有人为此订正，难道是兴废的关节和治乱的根本很难说清吗？《春秋》以后著述的人很多，通晓古今、懂得正统纲领的人却很少。司马迁排列帝王的次序，却也给项羽写《本纪》，这可以效法吗？文中子作《元经》，想决断有关南北朝的疑难，把宋的正统终止在元徽五年，从太和元年起认可北魏。这既没有在宋的末年终止它的正统，也没有从北魏的开端认可它。凭司马迁的广博通晓，王氏的勤于向学，论说还有不周全的地方，确实难以说清啊！若能推行天下至公的标准，依据天下公认的大义，深究政权的兴废，追查其来龙去脉，辨明容易起疑的关节，不同说法的争论就会平息，正统就能弄明白了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《原正统论》。</p><p>组篇导读　欧阳修区分政治名位的正当性与天下统一，从宋代官修史书和历法的抵牾入手，以秦、东晋、北魏和五代检验这一尺度。《或问》和《魏梁解》继续追问史书怎样承认一国之君而如实记其罪。附录收入七篇初稿与《正统辨》上下，可对照曹魏、五代等政权在各稿中的不同位置。</p><p>组篇校读　《正统论》序、上、下、或问以维基文库《欧阳修集》卷十六为底本，校以识典所载《欧阳文忠公文集》。「假穷」「居正」「安予奋」分别据识典校作「假窃」「居上」「安予夺」。《魏梁解》以识典古籍《居士集》卷十七为底本，「不待贬其为王」从所据底本，维基卷十七作「不得贬其为王」。</p><p>在欧阳修后来修订的《正统论》中，秦、西晋、隋列入正统，曹魏与五代被排除。《或问》《魏梁解》又从实际当过国君的意义出发，拒绝称梁为伪，不抹去篡弑违法的事实。</p><p>附录依次收录正统论七篇初稿及《正统辨》上下。《原正统论》《明正统论》的校记见组篇对应词注及独立阅读册。其余五篇以维基文库《欧阳修集》卷十六为底本，与识典古籍《居士外集》卷九对校。《秦论》采用「五十三年」，《梁论》据别本补入「昇」字，详见对应词注。《正统辨》据维基文库《居士外集》卷十，保留录文小注。两篇撰年未定，论断也与七篇初稿、定稿有别。</p><p>《居士集》卷末编者曾另提及《正统后论》二篇，所查通行内外集未见同名单篇。关于这一题名，何泽恒提出可能与《正统辨》相涉。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7016">《欧阳修集》卷十六</a>：序、上下篇、或问的底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_564">《欧阳文忠公文集·正统论三首》</a>：定稿参校，正「假窃」「居上」「安予夺」</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_567">《欧阳文忠公文集·或问》</a>：参看卷尾识语，记录早稿与增删</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6f8bt6at">《欧阳文忠公文集·魏梁解》</a>：《魏梁解》底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7017">《欧阳修集》卷十七</a>：参校《魏梁解》</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_1214">《欧阳文忠公文集·正统论七首》</a>：四部丛刊本《居士外集》卷九，校初稿</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7060">《欧阳修集》卷六十《正统辨》上下</a>：《居士外集》卷十，两篇底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_1216">《欧阳文忠公文集·正统辨下》</a>：对照下篇正文，识典录本无三条小注</li><li><a href="https://tdr.lib.ntu.edu.tw/retrieve/043696d5-0355-4a71-918e-f9525d1e41bf/ntu-113-2.pdf">〈欧阳修的正统论〉</a>：页95、144—145，参看定稿与初稿及《正统辨》的分别和撰年争议</li><li><a href="https://ctext.org/shiji/qin-ben-ji/zh">《史记·秦本纪》</a>：对照《秦论》涉及周归秦的纪年</li><li><a href="https://nccur.lib.nccu.edu.tw/retrieve/79333/102401.pdf">《正统后论》题名考辨</a>：页33注157引何泽恒关于存佚的判断</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7016">《欧阳修集》卷十六附论七首</a>：整理底本，卷内有前后两稿</li><li><a href="https://zh.wikisource.org/wiki/%E6%96%87%E5%BF%A0%E9%9B%86_%28%E6%AD%90%E9%99%BD%E4%BF%AE%2C_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7059">四库全书本《文忠集》卷五十九</a>：初稿七篇并见，参校小注</li><li><a href="https://www.shidianguji.com/zh/book/HY1103/chapter/1kp3uaz8fssv9">《欧阳文忠公全集·正统论七首》</a>：参校初稿七篇</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

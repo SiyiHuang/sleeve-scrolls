@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>春秋或问二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">春秋或问二</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">《春秋论》组篇之 5／5</span></p>
+  <p class="book-intro">本篇属于指南所列《春秋论》。从「经文能否离传而读」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>五　春秋或问｜经文能否离传而读</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">五　春秋或问｜经文能否离传而读</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或问：「子于隐摄，盾、止之弑，据经而废传。经简矣，待传而详，可废乎？」曰：「吾岂尽废之乎？夫传之于经勤矣，其述经之事，时有赖其详焉，至其失传，则不胜其戾也。其述经之意，亦时有得焉，及其失也，欲大圣人而反小之，欲尊经而反卑之。取其详而得者，废其失者，可也；嘉其尊大之心，可也；信其卑小之说，不可也。」问者曰：「传有所废，则经有所不通，奈何？」曰：「经不待传而通者十七八，因传而惑者十五六。日月，万物皆仰，然不为盲者明，而有物蔽之者，亦不得见也。圣人之意皎然乎经，惟明者见之，不为他说蔽者见之也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">失传：</span>传述出了差错，此处不指作品亡佚。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">十七八、十五六：</span>十之七八、十之五六，都是约略说法。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">皎然：</span>明亮清楚的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：「您在鲁隐公摄位、赵盾和许止弑君的问题上，依据经文舍弃传文。经文简略，靠传文才详细起来，能够舍弃吗？」回答：「我难道全舍弃吗？传解释经，用功可说很深。它叙述经文的事，时而有赖它的详实。传错了的地方，荒谬却也不少。它陈说经的用意，有时也有心得，可说错的时候，想显出圣人的伟大，反而让圣人变得渺小，想尊崇经，反而降低它。吸收其中详实恰当之处，舍弃那些不当之处，可以。赞赏他们尊敬、推重经与圣人的心意，可以。相信那些降低经的地位、贬小圣人的说法，便不可以。」问者又说：「有所舍弃，就会有些地方不明白，怎么办？」回答：「经不用传便能明白的，十成有七八；因传而困惑的，十成有五六。万物都仰望日月，但盲人见不到它们的光明；有事物挡住视线的人，也看不见它们。圣人的意思在经中明若日月，只有眼光明亮的人看得到，不被别的说法蒙蔽的人看得到。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《春秋或问二》。</p><p>组篇导读　欧阳修从鲁隐公的名分、晋灵公与许悼公被弑的记载入手，讨论经文与三传发生冲突时如何判断，并以两则问答说明《春秋》的起讫及他取舍传文的尺度。</p><p>组篇校读　以维基文库《欧阳修集》卷十八为底本。前三篇题作上、中、下，后二篇是《春秋或问》的两问，按《欧阳文粹》的五篇编法分开呈现。「蔑」保留底本字，《春秋左氏传》同作「蔑」，《公羊》经文作「昧」。题内「穀梁」为经学传名，保留「穀」，其余按简体排写。</p><p>经文诸条与传文解释有异，文中先有欧阳修对三传主张的撮述，又有他为推论而设的情形，应与经文记载和传文原文分别核对。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7018">《欧阳修集》卷十八</a>：底本，完整收《春秋论》上中下和《春秋或问》</li><li><a href="https://ctext.org/wiki.pl?chapter=697587&amp;if=gb&amp;remap=gb">《欧阳文粹》卷一至卷三</a>：五篇题序及末两问的分篇参照</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6g4q2kui">《欧阳文忠公文集·春秋论上》</a>：对校上篇</li><li><a href="https://www.shidianguji.com/zh/book/HY0023/chapter/1lpdrh9q0z5ta">《历代文粹·春秋论》</a>：对校下篇</li><li><a href="https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E6%88%96%E5%95%8F_%28%E6%AD%90%E9%99%BD%E4%BF%AE%29">《春秋或问》</a>：对校末两问</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

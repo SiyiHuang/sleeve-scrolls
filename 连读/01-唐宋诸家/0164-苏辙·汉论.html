@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>汉论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAVMAA8AAAAACjQAAAT7AAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYRSGyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGGykJUZRMTovkqwKbyKSjC0bUdy1ERZedB+NDpyyHS/HH1FrTGGuFEfKWcpD/p8Hz737ofUnKxANixb5naopJMsqpWULL+esv/Dn35tO286h2b4iQ376W83pJOvQsDElBSu48I4fspkYlaERH23v5Dzt4/P5qQd+lTacOZZkNQBKVAud9WP1+at/NU1GZL2Ro/J8IF2UjXOQGLxdQTCVVdgiedWNUSaFC0JURplWywrk+cNOIRmys2s689kUI4M06pjRe7Z0LG6xh5YUM2NBaiT4bWseFzRpk5aqNit95E9eCDZEDgMKQSBlVPKaSPs+fYPK5JjMR3WqeBEMk6fUrrSx/9LRrIkkKRaue61SxhUK+xynuzs5gFCISOUia1vkYQo3PzSuj8QdNAPulHumRocXfhIxUx0RzzHRHw3DtAn2rbiIU2/Uw2ak5ckpgNsIM/zK4CrK3/hnoxj8dHkLwEvEMXLnnYebmFb/QO1wzphanT7TgScSfKwU1tx+2uv9S8G+dfG1hMsWV8G+Q/qXGaxyB12kas7lGEwr9YBBbsO4N4pzQ/IONN/5obAE52rPJSD++f6RiCKkFQYkoK7JN/2uUztQKcsoTJIwIrfp/eb8vcDMxV8hkkyK3RnlARG77O333jbCJwWfLGd/HnpW7zy71VR7xOtdWs9yTXQO3i+H68bK+aqBdtObel1dvm876GrbyoJ/cvuHJieF+15OZV9s2OND8mNzKGjs2Ojo0ygH0cyD4f+Fljl35trj0v3CPBRyXjKguFoFWebGe335sx1h21enM+fypqPzil32jlcOVHCI05LvL0z2S4K9xKZeH6kbLeqqBe9ZG7L/98HYdXzZelhJaZfyrOH1a3DpNRG8kX/SGk6fuYtb48fHxsQmOCCXiE4IsgsxO512oYw1Pb3c+h05UK76UypkuJQH4Ek8Jie17XR4GYAYAMNvbTW1v3aW7dJfu0l1rddVDXK316xzAA9R+NQ9GX/hHsoQ26YApPw8cqzdT6fryNBtZhvgtetsMMOOSDEMAVJJ6C5LJQUBvgwEK0EA4KYQz0iSTUTJUlzEDye3FGwLwUCWe3ncaXi0Nqv/rrfUPwJvtZP9q/cx91gwYGgWAgBmf/gD9Qx5V+hkBngXkVfJd2TCmAB92SCHGB5iFxV1COhsuRSA7V2popWFdHqxy7fIkmU9XgDoovjcJpFyf5opk2mihlQ4aJW5jHwWMMpEsBNTg0LRIH824+qzSBMf1VxMGEmqmlibWBRA6hYB1BokEAgowgxPWIFsswElbkKS4iCDFTbJqOYN+HEQzQD6VdSs3hc9upYd+QpwPkeMt6BzWwp0sd4V6umihndgcUlAa2uBwSRpTSDT90cSinRFF3QHU2wMuAxIUZAJigglJgOYM/vezFgDLIkjUvnqhFmqYcxqoFf7WATkxw4YmR7JimiJRAeCGuYxR64DZoTKAsTRI1HD2tlkbZizbtMGaR61ZM2qpMGuy/PRla4BxywBNAEQ8YNIUyozeBcybxaH+AnInyD9V/uWSaACiJCHAcIWFgGtI03APHuHU9gIWWhZR5YYMLgstsAlFbEfmocBy6IjCpFqUuJrCuLkFgDiscVoespHT8iRQsxm4QGIyHtPC4sFY5MKu1XT4RG1dmyuipYleIdA0TLYxmPzGghSO15mUMlqCSfyZ9r+YfO1To58AwRUM) format("woff2");unicode-range:U+3B25;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">汉论</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《栾城应诏集》进论</span></p>
+  <p class="book-intro">以王莽篡汉、曹操挟献帝作比较，说明权臣的力量有多少来自君主的名位，并把论点放回《论语》对礼乐征伐的讨论。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>臣的才能为什么需要君</span></a></li><li><a href="#section-002"><span>王莽和曹操借的是什么</span></a></li><li><a href="#section-003"><span>礼乐征伐的权力从哪来</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">臣的才能为什么需要君</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之圣人制为君臣之分。天子以其一身立乎天下之上，安受天下之奉已而不辞；天下之人，奇才壮士争出其力，自尽于天子之下而无所逃遁。此二者何为如此也？天下之事，固其贤者为之也。仁人君子尽其心以制天下之事而无所不成，武夫猛士竭其力以剪天下之㬥乱而无所不定。此其类非不智且勇也，然而不得其君，则其心常鳃鳃然，旷四海而不能以自安，功成事立，缺然反顾而莫之能受。是以天下之贤才，其才虽足以取之，而常喜天下之有贤君者，利其有以受之也。</p><p>盖古之人君收天下之英雄而不失其心，故天下皆争归之；而英雄之士因其君之资以用力于天下，功成求得，而不敢为背叛之操，故上下相守，而可以至于无穷。惟其君臣相戾而不能以相用，君以为无事乎其臣，臣以为无事乎其君，君无所用，以至于天下之不亲，臣无以用之，以至于惸惸而无所底丽，而天下始大乱矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">鳃鳃然：</span>忧虑不安的样子。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">惸惸：</span>孤立无助的样子。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">底丽：</span>依凭，寄托。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代圣人确立君臣分位。天子以一身居天下之上，安然接受天下对自己的供奉；天下有才能勇力的人争着出力，在天子下面尽力而不逃避。为什么两者会这样？天下事务本是由贤人做成。仁人君子尽心处置事务，没有不能办成的；勇士竭力剪除暴乱，没有不能平定的。他们既聪明又勇敢，却若没有适合的君主，便忧虑不安，四海虽大也无处自安。事情办成、功劳立定，回头反而有缺憾，没有能承接他们的功业的人。所以贤者才能即使够得上取天下，也常盼有贤明君主，因为需要有人承接功业。</p><p>古代君主聚集天下英雄，不失他们的心，众人便争投其下。英雄依靠君主的地位和资源，在天下施展才力，建成事业、实现所求，不敢怀叛心。上下互守，可以长久。只有君臣彼此乖违、不能发挥各自作用，君主觉得用不着臣子，臣子觉得用不着君主，才会使君主无人可用、天下不亲近他，使臣子无从施展、孤独而无所依靠。天下就从此大乱。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">王莽和曹操借的是什么</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且彼不知夫天下之意也。天下之人皆人臣也，而谁能以相从？惟其因天子之权而用之，是以虽其比肩之人而莫敢抗。彼见天下之莫吾抗也，则以为天下之畏我，而不知已之戴君之威而行也。故或狃天下之畏已，而反以求去其君。其君既去，而天下之人孰畏而不为变哉？</p><p>昔者西汉之衰，王莽窃取其人君之权，而执之以求取其天下。方其执之而未取也，天下不知其将取之，是以俛首而奉其所为。何者？天下之心犹以为汉役之也。至于天下在莽，而其英雄之士遂起而共攻之，不数年而莽以大败。何者？天下不服无汉之王莽也。其后东汉之乱，献帝奔走于草莽之中，曹操出之以为帝王。当是之时，天下已无汉矣，而唯曹氏之为听，然天下之英雄犹以为名，皆起而争之，终曹公之身而不能以自安。犹幸其当时之人皆知汉之天下已去，而操收之也，是以心服曹氏而安为之臣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">狃：</span>习惯于，因习惯而视为当然。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">俛首：</span>低头，表示顺从。俛通俯。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>那些臣子不懂天下的心意。天下人同是臣子，凭什么彼此追随？唯有凭借天子权威，即使从前并肩同等的人也不敢抗拒。权臣看到天下无人抗拒，便以为众人怕自己，不知道自己是戴着君主的威权办事。有的习惯于众人的畏惧，反求去掉君主。君主去掉了，天下谁还会害怕而不起来作变？</p><p>西汉衰亡时，王莽窃取君权，想凭它取得天下。在他掌权却尚未取代汉室时，天下不知道他要篡夺，所以低头接受他的作为，因为众人以为在为汉室效力。等天下落在王莽手中，英雄起而合攻，不久王莽大败。因为天下不服离开汉室的王莽。后来东汉乱了，献帝奔走草莽之间，曹操让他出来继续做皇帝。那时天下实已没有汉室，只听曹氏号令，但天下英雄仍能以汉的名义和曹操争，直到曹操死，他还不能完全自安。幸而当时人都知道汉已失天下，曹操将之收拾，因此心服曹氏，安心做其臣属。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">礼乐征伐的权力从哪来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故孔子曰：「天下有道，礼乐征伐自天子出；天下无道，礼乐征伐自诸侯出，盖十世希不失矣；自大夫出，五世希不失矣；陪臣执国命，三世希不失矣。」盖天下之情，居下而干其上之政者，以为已之享其利也，而不知天下之争心皆将嚣然而不平，是以其素所服者愈狭，则其失之也愈速。何则？其不平者众也。故曰：「禄之去公室，五世矣；政在大夫，四世矣；而三桓之子孙微矣。」呜呼，公室既微，则三桓之子孙，天下之所谓宜盛者也，而终以衰弱而不振，则夫君臣之分，可知也巳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">陪臣：</span>卿大夫的家臣。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">三桓：</span>鲁桓公子孙中的季孙、孟孙、叔孙三家。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以孔子说，天下有道，礼乐征伐的权力出于天子；天下无道，出于诸侯，延至十代很少有不丢的；出于大夫，五代少有不丢的；家臣掌国命，三代少有不丢的。身居下位而干预上位政事，觉得自己得到了好处，却不知道天下人想争夺的心都喧腾不平。他原来能使之服从的人越少，权力就失去得越快，因为不服的人多。孔子又说，任官食禄的权柄离开鲁国公室已有五代，政归大夫四代，三桓的子孙也衰微了。鲁君已经衰微，人们本以为三桓子孙该兴盛，结果却日渐衰弱，振作不起来，由此可知君臣的分位。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>依四库本《栾城应诏集》卷二全文新标点。录文“㬥”同“暴”；“奉已”“已之戴”“畏已”“已之享”中的“已”依语义读为“己”，“也巳”是终结语气，正文保留底本字形。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E6%87%89%E8%A9%94%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B702">《栾城应诏集》卷2</a>：四库全书本</li><li><a href="https://ctext.org/analects/ji-shi/zh">《论语·季氏》</a>：核对末段所引孔子之言。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

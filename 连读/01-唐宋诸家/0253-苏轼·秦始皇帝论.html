@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>秦始皇帝论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">秦始皇帝论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">苏轼从工具、文字和礼制的关系论秦政。他认为，让事务更方便的技艺改善了生活，也给巧诈留下机会。秦统一后主要依凭便利，打破了原有的礼制约束。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>器具便利何以需要礼制</span></a></li><li><a href="#section-002"><span>礼有意为人增加节制</span></a></li><li><a href="#section-003"><span>秦政崇尚便利的后果</span></a></li><li><a href="#section-004"><span>记录越方便，欺诈也可能越易</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">器具便利何以需要礼制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者生民之初，不知所以养生之具，击搏挽裂与禽兽争一旦之命，惴惴焉朝不谋夕，忧死之不给，是故巧诈不生，而民无知。然圣人恶其无别，而忧其无以生也，是以作为器用、耒耜、弓矢、舟车、网罟之类，莫不备至，使民乐生便利，役御万物而适其情，而民始有以极其口腹耳目之欲。器利用便而巧诈生，求得欲从而心志广，圣人又忧其桀猾变诈而难治也，是故制礼以反其初。礼者，所以反大复始也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">挽裂：</span>扯拉、撕裂，用以形容人与兽争食。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">耒耜：</span>古代翻土农具。网罟指渔猎所用的网。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">反大复始：</span>回归根本与本始，此处指以礼节制巧诈和欲望。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人类刚出现时，还不知道赖以生活的器具，徒手搏击撕扯，同禽兽争夺一时的性命，惶恐得早晨想不到晚上，只怕活不下来。巧诈还不曾产生，百姓也没有多少知识。圣人厌恶人和禽兽没有分别，担忧百姓无以生存，便制作各种器具，耒耜、弓箭、舟车、网罟一应俱全。百姓得以生活便利，驾驭外物，顺遂性情，开始能够尽情满足口腹和耳目的欲求。器具好用，机巧欺诈就生出来；追求得到满足，心里的欲望也更广。圣人又担心百姓变得狡猾多诈而难以治理，所以制定礼制，引导他们回到本始。礼，就是使人回归根本和本始的办法。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">礼有意为人增加节制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣人非不知箕踞而坐，不揖而食便于人情，而适于四体之安也。将必使之习为迂阔难行之节，宽衣博带，佩玉履舄，所以回翔容与而不可以驰骤。上自朝廷，而下至于民，其所以视听其耳目者，莫不近于迂阔。其衣以黼黻文章，其食以笾豆簠簋，其耕以井田，其进取选举以学校，其治民以诸侯，嫁娶死丧莫不有法，严之以鬼神，而重之以四时，所以使民自尊而不轻为奸。故曰：礼之近于人情者，非其至也。周公、孔子所以区区于升降揖让之间，丁宁反复而不敢失坠者，世俗之所谓迂阔，而不知夫圣人之权固在于此也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">箕踞：</span>双腿张开而坐，形似簸箕，礼法视为失敬。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">舄：</span>音 xì，古代有复底的礼鞋。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">黼黻、笾豆簠簋：</span>黼黻是礼服纹样；笾、豆、簠、簋是礼仪中盛食物的器具。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">升降揖让：</span>登堂下阶、行揖相让等礼节。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人何尝不知道，两腿随意张开地坐着，吃饭不必作揖，更合人情，也让身体舒服？他们偏要人们习惯那些看似迂远而难行的礼节，穿宽衣、束阔带，佩玉，踏礼鞋，让人只能徐徐从容而行，不能快步奔跑。上从朝廷，下到百姓，他们日常所见所听，无不带有这种迂远的样子。衣服有黼黻的纹样，饮食使用笾豆簠簋，耕田实行井田制，选拔人才凭学校，治百姓通过诸侯。婚娶和丧葬都有法度，用鬼神增加庄严，用四时之序加重礼义，让百姓知道自重，不轻易做奸邪的事。所以接近人的自然情愿，还没有达到礼的极处。周公、孔子在升降、揖让间这样认真，反复叮嘱，不敢让这些礼节丢失，在世俗眼里叫迂阔，却不知道圣人用来治理的权柄就掌在这里。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">秦政崇尚便利的后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自五帝三代相承而不敢破，至秦有天下，始皇帝以诈力而并诸侯，自以为智术之有馀，而禹、汤、文、武之不知出此也。于是废诸侯、破井田，凡所以治天下者，一切出于便利，而不耻于无礼，决坏圣人之藩墙，而以利器明示天下。故自秦以来，天下惟知所以救生避死之具，而以礼者为无用赘疣之物。何者？其意以为生之无事乎礼也。茍生之无事乎礼，则凡可以得生者无所不为矣。呜呼！此秦之祸，所以至今而未息欤！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">井田：</span>古书所述划分与经营田地的制度。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">藩墙：</span>篱笆和围墙，比喻防止越界的礼制。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">赘疣：</span>多长出来的肉瘤，比喻多余的东西。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从五帝和夏、商、周相继传下来的礼制，无人敢打破。到秦取得天下，始皇用权诈和武力兼并诸侯，自以为智谋有余，而禹、汤、文、武不懂用这个办法。于是他撤掉诸侯、破坏井田，治天下的办法都求方便，也不以无礼为羞耻，拆毁圣人所设的围墙，把谋利的器具明明白白摆在天下人眼前。于是秦以来，天下只知道用什么保命避死，却把礼看成无用的赘疣。为什么？人们认为生存用不着礼。假如生存用不着礼，只要能活下去，还有什么事不做呢？唉，这难道就是秦的祸害直到今日仍没有消除的原因吗？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">记录越方便，欺诈也可能越易</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者始有书契，以科斗为文，而其后始有规矩摹画之迹，盖今所谓大小篆者。至秦而更以隶，其后日以变革，贵于速成，而从其易。又创为纸以易简策。是以天下簿书符檄，繁多委压，而吏不能究，奸人有以措其手足。如使今世而尚用古之篆书简策，则虽欲繁多，其势无由。由此观之，则凡所以便利天下者，是开诈伪之端也。嗟乎！秦既不可及矣。茍后之君子欲治天下，而惟便利之求，则是引民而日趋于诈也，悲夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">书契：</span>文字、刻记。科斗即蝌蚪，是古文字形态的一种传统说法。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">简策：</span>用竹简木牍编联而成的书写材料。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">簿书符檄：</span>泛指公文和行政文书。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去开始有文字时，以蝌蚪状的字形写文，后来才有合于规则的笔画，就是今天所称的大篆小篆。到秦又改用隶书，此后日渐变化，贵在写得快，取其容易。此后又发明纸，来代替竹简。天下账簿、公文和符檄因此又多又杂，成堆压着，官吏查不清，奸人便有地方从中做手脚。假如今日还沿用古篆和竹简，即便想要有这么多文书，从情势上也做不到。这样看来，给天下带来方便的，都可能成为欺诈的开端。唉，秦的事已经来不及挽回了。后来的君子若想治理天下，却一味求方便，就是把百姓一天一天引入欺诈，可悲啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《秦始皇帝论》，参校《东坡先生全集录》卷一。“击搏”在该本作“击摶”，义近；“又创为纸”按文脉译作后来变化，苏轼在对比书写工具时并未将造纸归于秦始皇。可与本册《秦废封建》对读，两文分别从礼与时势讨论秦政。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%B8%9D%E8%AB%96">维基文库录文｜《秦始皇帝论》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/HY5088/chapter/1ksgv9c01kw0r">《唐宋十大家全集录》｜《东坡先生全集录》卷一</a>：对校苏轼论说</li><li><a href="https://www.shidianguji.com/zh/book/SK1992/chapter/1kf01o107bmyx">《经济类编》卷四十四</a>：古集所收《秦始皇帝论》</li><li><a href="https://zh.wikisource.org/wiki/史記/卷006">《史记·秦始皇本纪》</a>：秦定郡县和书同文字的历史叙述</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

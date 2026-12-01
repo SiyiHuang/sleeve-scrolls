@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="吴兢"/>
+<title>贞观政要·君道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">贞观政要·君道</h1>
+  <p class="book-meta">唐　吴兢</p>
+  <p class="book-intro">吴兢辑录唐太宗与魏征、房玄龄等人的问答，以及魏征的两道奏疏与太宗的手诏。篇中先论护民、正身与兼听，又追问取天下和守天下各难在哪里。关节在于君主得势以后，还能否约束自己、听到异议。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　先护百姓，再正己身</span></a></li><li><a href="#section-002"><span>二　兼听才能知下情</span></a></li><li><a href="#section-003"><span>三　草创与守成，难处各异</span></a></li><li><a href="#section-004"><span>四　魏征第一疏：隋炀帝为什么失天下</span></a></li><li><a href="#section-005"><span>五　魏征第一疏：接手隋朝宫室以后怎么办</span></a></li><li><a href="#section-006"><span>六　魏征第二疏：创业时的戒惧如何保持</span></a></li><li><a href="#section-007"><span>七　魏征第二疏：把十思落实到政事</span></a></li><li><a href="#section-008"><span>八　唐太宗答诏：作臣下不能只在退朝后议论</span></a></li><li><a href="#section-009"><span>九　居安之后仍能听谏</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　先护百姓，再正己身</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观初，太宗谓侍臣曰：「为君之道，必须先存百姓，若损百姓以奉其身，犹割股以啖腹，腹饱而身毙。若安天下，必须先正其身，未有身正而影曲，上治而下乱者。朕每思伤其身者不在外物，皆由嗜欲以成其祸。若耽嗜滋味，玩悦声色，所欲既多，所损亦大，既妨政事，又扰生民。且复出一非理之言，万姓为之解体，怨讟既作，离叛亦兴。朕每思此，不敢纵逸。」谏议大夫魏征对曰：「古者圣哲之主，皆亦近取诸身，故能远体诸物。昔楚聘詹何，问其理国之要。詹何对以修身之术。楚王又问理国何如？詹何曰：『未闻身理而国乱者。』陛下所明，实同古义。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">存：</span>使人得以生存。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">怨讟：</span>讟读 dú，怨恨、诽议。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">近取诸身：</span>从自己身上取譬、反省。语见《周易·系辞下》。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">詹何：</span>战国时楚人，修身治国的问答亦见《列子·说符》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观初年，太宗对随侍的大臣说：「做君主，必须先使百姓能够存活。损害百姓去供养自己，像割下大腿的肉填肚子，肚子饱了，自己却死了。要安定天下，必须先端正自己。没有身体端正而影子歪斜的，也没有上面治理得好、下面却混乱的。我常想，伤害自己的不在身外的东西，祸患总是由嗜欲所酿成。沉溺美味和歌舞女色，想要的多了，造成的损害也大，既妨碍政事，又扰累人民。倘若再说一句不合理的话，万民就会离心。怨恨和诅骂一发生，离叛也就接着兴起。我每每想到这一层，不敢放纵安逸。」谏议大夫魏征回答：「过去圣明的君主，也都是先从自己身上求取道理，所以能推知外物。从前楚王聘请詹何，问他治国的要领，詹何拿修身的方法来回答。楚王再次问治国该怎么办，詹何说：『没听过自身治理好了，国家却混乱的。』陛下所阐明的，实在与古义相合。」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　兼听才能知下情</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观二年，太宗问魏征曰：「何谓为明君暗君？」征曰：「君之所以明者，兼听也；其所以暗者，偏信也。《诗》云：『先人有言，询于刍荛。』昔唐、虞之理，辟四门，明四目，达四聪。是以圣无不照，故共、鲧之徒，不能塞也；靖言庸回，不能惑也。秦二世则隐藏其身，捐隔疏贱而偏信赵高，及天下溃叛，不得闻也。梁武帝偏信朱异，而侯景举兵向阙，竟不得知也。隋炀帝偏信虞世基，而诸贼攻城剽邑，亦不得知也。是故人君兼听纳下，则贵臣不得壅蔽，而下情必得上通也。」太宗甚善其言。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">刍荛：</span>刍荛读 chú ráo，割草打柴的人。引文出《诗经·大雅·板》。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">辟四门，明四目，达四聪：</span>语见《尚书·舜典》。四门、四目、四聪借指广开通道，了解四方情况。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">共、鲧：</span>共工、鲧，传统尧舜叙事中受惩处的人。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">靖言庸回：</span>貌似言语恭谨、实则行为邪僻。见《尚书·尧典》。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">朱异、虞世基：</span>朱异为梁武帝近臣，虞世基为隋炀帝朝掌机要的大臣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观二年，太宗问魏征：「怎样才算明君，怎样是昏君？」魏征说：「君主之所以明，在于多方听取意见；之所以昏，在于只信一面。《诗经》说：『前人有句话，连打柴的人也要请教。』唐尧、虞舜治理时，开通四方之门，广纳各方的见闻。所以圣人没有照察不到的事情，共工、鲧这类人无法蒙蔽他，那些言语貌似恭敬、行动却邪僻的人也不能迷惑他。秦二世深居宫中，把关系疏远、地位低微的人摒隔在外，只相信赵高，直到天下瓦解反叛也听不到实情。梁武帝偏信朱异，侯景带兵打向宫阙，竟不知情。隋炀帝偏信虞世基，群盗攻城、劫掠乡邑，也不能知道。因此人君多方听取消息，接纳下面的意见，显贵大臣便无从蒙蔽，下情也一定能传到上面。」太宗很赞同这番话。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三　草创与守成，难处各异</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观十年，太宗谓侍臣曰：「帝王之业，草创与守成孰难？」尚书左仆射房玄龄对曰：「天地草昧，群雄竞起，攻破乃降，战胜乃克。由此言之，草创为难。」魏征对曰：「帝王之起，必承衰乱。覆彼昏狡，百姓乐推，四海归命，天授人与，乃不为难。然既得之后，志趣骄逸，百姓欲静而徭役不休，百姓雕残而侈务不息，国之衰弊，恒由此起。以斯而言，守成则难。」太宗曰：「玄龄昔从我定天下，备尝艰苦，出万死而遇一生，所以见草创之难也。魏征与我安天下，虑生骄逸之端，必践危亡之地，所以见守成之难也。今草创之难，既已往矣，守成之难者，当思与公等慎之。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">尚书左仆射：</span>仆射读 pú yè。唐初总领尚书省的高官。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">草昧：</span>本指昏暗未开，此指局势混乱。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">侈务：</span>奢侈耗费的事务，和徭役相连。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观十年，太宗对随侍大臣说：「帝王的事业，创立和维持哪一个难？」尚书左仆射房玄龄回答：「天下昏乱，群雄争起，攻破了才肯降服，战胜了才能取得地盘。这样看，开创更难。」魏征说：「帝王兴起，必然承接一个衰乱的局面。推翻昏庸狡暴的统治者，百姓乐于推举，四方愿意归附，天与人都把天下交给他，倒不算难。可是得到天下以后，志趣转向骄奢安逸，百姓想安静生活，劳役却不停；百姓已经困苦凋残，奢侈工程仍不停止。国家的衰落往往从这里开始。这样说，维持基业更难。」太宗说：「玄龄当初跟我平定天下，尝遍艰辛，从万死之中得一生，因此懂得开创的艰难。魏征和我共同使天下安定，担心一旦滋长骄纵安逸之心，就会走进危亡境地，因此懂得守成的艰难。开创的艰难已经过去。守成的艰难，我应当与诸位一起谨慎对待。」</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四　魏征第一疏：隋炀帝为什么失天下</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观十一年，特进魏征上疏曰：</p><p>臣观自古受图膺运，继体守文，控御英雄，南面临下，皆欲配厚德于天地，齐高明于日月，本支百世，传祚无穷。然而克终者鲜，败亡相继，其故何哉？所以求之，失其道也。殷鉴不远，可得而言。</p><p>昔在有隋，统一寰宇，甲兵强锐，三十余年，风行万里，威动殊俗。一旦举而弃之，尽为他人之有。彼炀帝岂恶天下之治安，不欲社稷之长久，故行桀虐，以就灭亡哉！恃其富强，不虞后患。驱天下以从欲，罄万物而自奉，采域中之子女，求远方之奇异。宫苑是饰，台榭是崇，徭役无时，干戈不戢。外示严重，内多险忌，谗邪者必受其福，忠正者莫保其生。上下相蒙，君臣道隔，民不堪命，率土分崩。遂以四海之尊，殒于匹夫之手，子孙殄绝，为天下笑，可不痛哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">特进：</span>表示爵位和尊崇的高阶散官名。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">受图膺运：</span>受符图与天命，指开国；下句「继体守文」指继承前代、持守成法。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">南面：</span>君主临朝面向南方，代指在位治理。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">殷鉴：</span>用《诗经·大雅·荡》语，劝人以不远的亡国者为鉴。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">干戈不戢：</span>戢读 jí，收藏。此指战争不止。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观十一年，特进魏征上奏说：</p><p>我考察自古以来承受符命、建立基业的君主，以及继承大统、维持成法的君主，他们驾驭英雄，面南治理臣民，无不想使深厚的德行配于天地，光明的声名可比日月，让子孙绵延百代，使国运无穷。然而能够善终的少，败亡的却接连不断。是什么缘故？探究原因，正在于失去了持守国家的正道。商人当以先亡的夏朝为鉴，前朝的教训离今天并不远，可以讲来参考。</p><p>以往隋朝统一天下，甲兵强锐，三十多年风教行于万里，威势震动风俗不同的地方。一下子就失去这一切，全归了别人。难道隋炀帝厌恶天下太平，不愿国家长久，因此有意效法夏桀的暴虐，走向灭亡吗？他仗着富强，不考虑日后的祸患。驱使天下人顺从个人欲望，竭尽各种物产奉养自身，搜采国中的少男少女，征求远方奇珍异物。装饰宫苑，抬高台榭，征发徭役不分时节，兵事从未止息。表面上装得严肃郑重，内心多猜忌阴险。以谗言取悦他的一定受福，忠直的人却保不住性命。上下互相蒙骗，君臣不能沟通，百姓受不住政令，天下分崩离析。最后贵为一国之君，却死在普通人手中，子孙灭绝，给天下人耻笑，怎能不令人痛心呢！</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">五　魏征第一疏：接手隋朝宫室以后怎么办</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣哲乘机，拯其危溺，八柱倾而复正，四维弛而更张。远肃迩安，不逾于期月；胜残去杀，无待于百年。今宫观台榭，尽居之矣；奇珍异物，尽收之矣；姬姜淑媛，尽侍于侧矣。四海九州，尽为臣妾矣。若能鉴彼之所以失，念我之所以得，日慎一日，虽休勿休，焚鹿台之宝衣，毁阿房之广殿，惧危亡于峻宇，思安处于卑宫，则神化潜通，无为而治，德之上也。若成功不毁，即仍其旧，除其不急，损之又损。杂茅茨于桂栋，参玉砌以土阶，悦以使人，不竭其力，常念居之者逸，作之者劳，亿兆悦以子来，群生仰而遂性，德之次也。若惟圣罔念，不慎厥终，忘缔构之艰难，谓天命之可恃，忽采椽之恭俭，追雕墙之靡丽，因其基以广之，增其旧而饰之，触类而长，不知止足，人不见德，而劳役是闻，斯为下矣。譬之负薪救火，扬汤止沸，以暴易乱，与乱同道，莫可测也，后嗣何观！夫事无可观则人怨，人怨则神怒，神怒则灾害必生，灾害既生，则祸乱必作，祸乱既作，而能以身名全者鲜矣。顺天革命之后，将隆七百之祚，贻厥子孙，传之万叶，难得易失，可不念哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">八柱、四维：</span>八柱喻支撑天下。四维原指礼、义、廉、耻，见《管子·牧民》，这里泛指国家纲纪。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">期月、胜残去杀：</span>期月读 jī yuè，此处是一年。胜残去杀语出《论语·子路》，化解残暴以不用刑杀。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">鹿台、阿房：</span>鹿台是商纣贮财之处。阿房是秦始皇营建的大宫殿。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">日慎一日，虽休勿休：</span>前一「休」指美善，后一指停止。意为越是安顺越不停止勤慎。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">采椽、雕墙：</span>采椽指用未加修饰的木料作椽。雕墙指墙面彩画雕饰。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">七百之祚：</span>祚是国运。「七百」用传统周历年数，代指长久。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣明的陛下乘时而起，拯救危亡中的人。支撑天下的柱子倾而又正，松弛的国家纲纪重新张开。远方肃服，近处安定，未满一年就已经做到；克服残暴、废除杀戮，也不必等百年。现在宫观台榭，你全都可以居住；奇珍异物，已经全归你掌握；贵族美女，都在左右侍奉。四海九州的人，也都是你的臣民。如果能以隋亡的原因作鉴戒，记着自己怎样得到天下，天天更加谨慎，即使美好顺遂也不停止警省；烧掉鹿台的华服，拆了阿房宫那样的大殿，从高大屋宇想到亡国之危，甘心住在低小宫室，那么教化可暗中通行，无须烦扰就能达到治理，德行最高。如果不把已经造好的东西拆掉，暂且仍用旧物，把不急用的部分一减再减，在香木梁栋间杂用茅草屋顶，在玉石台阶中参用泥土台阶，役使人民也让人乐于从事，不用尽他们的力气，常记住住进去的人安逸、修建的人劳苦，百姓便像儿女听到号召一样欣然来助，众人仰赖此政而能遂其本性，这是次一等的德行。如果自恃圣明而不动念警戒，不谨慎地把事业做到底，忘记创业的艰难，以为天命可以凭恃，不理会柞木作椽那样的节俭，竞相追求雕绘墙壁的奢华；就在原有地基上扩展，在旧建筑上添装饰，处处仿效增长，不知止足，人民看不见德政，只听见劳役的号令，这便是下等。好比背柴救火、舀沸水止住沸腾，以暴政替代乱世，仍走上乱政的同一条路，祸患不可测，后代凭什么效法？政事没有可以效法的地方，人就抱怨；人怨，则神怒；神怒，则灾害生；灾害生，则祸乱起；祸乱起来，还能保全性命和声名的人很少。顺承天意更革政权以后，正要使国运长达数百年，把它交给子孙，传之后世。得之艰难、失之容易，怎可不常常想到呢？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">六　魏征第二疏：创业时的戒惧如何保持</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是月，征又上疏曰：</p><p>臣闻求木之长者，必固其根本；欲流之远者，必浚其泉源；思国之安者，必积其德义。源不深而望流之远，根不固而求木之长，德不厚而思国之治，臣虽下愚，知其不可，而况于明哲乎？人君当神器之重，居域中之大，将崇极天之峻，永保无疆之休。不念居安思危，戒奢以俭，德不处其厚，情不胜其欲，斯亦伐根以求木茂，塞源而欲流长者也。</p><p>凡百元首，承天景命，莫不殷忧而道著，功成而德衰。有善始者实繁，能克终者盖寡，岂取之易而守之难乎？昔取之而有余，今守之而不足，何也？夫在殷忧，必竭诚以待下；既得志，则纵情以傲物。竭诚则胡越为一体，傲物则骨肉为行路。虽董之以严刑，震之以威怒，终苟免而不怀仁，貌恭而不心服。怨不在大，可畏惟人，载舟覆舟，所宜深慎，奔车朽索，其可忽乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">神器：</span>象征天下政权的尊位。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">景命、殷忧：</span>景命是上天的大命。殷是深重。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">胡越：</span>胡、越相隔遥远，此喻素不相亲、距离很大的人。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">董：</span>督责、督察。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">载舟覆舟：</span>喻人民有力量拥护君主，也能推翻君主。相近的说法见《荀子·王制》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>同月，魏征又上奏说：</p><p>我听说，要树长得高，必须稳固它的根。要水流得远，必须疏浚源头。要国家安定，必须多积德义。水源不深而想水流得远，树根不牢而要树长得高，德行不深而盼国家治好，我虽愚钝，也知道行不通，更何况明哲的人呢！君主承担国家重任，身居天地之间尊大的地位，想要有如天高的地位更加崇隆，并永远保有无穷的福祉。如果身在安时不想危险，不以俭朴戒除奢侈，德行达不到深厚的程度，心志不能克服欲望，就等于砍掉根却要树繁茂，堵住源头却要水长流。</p><p>历代君主，承受上天的大命，没有不在深切忧患中彰明正道、功业成就后德行却衰落的。开头做得好的实在很多，能始终做好的大概很少。难道真是取得容易、守住艰难吗？从前取得时力量有余，如今守成却不足，为什么呢？身处深忧之中，必定竭尽诚心对待下面的人；一旦志愿得偿，就任凭情性傲视他人。竭诚相待，即便远隔南北的人也能结成一体；傲视他人，即便是骨肉亲属也会形同路人。哪怕以严刑督责，以君威震慑，下面的人也不过苟且免罪，不感怀君主的仁德，外表恭顺，内心仍不服。怨恨未必要积得多深，真正可畏的是人民。他们能载舟，也能覆舟，应当深切戒慎。用朽绳驾驭奔驰的车，怎能掉以轻心！</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">七　魏征第二疏：把十思落实到政事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君人者，诚能见可欲，则思知足以自戒；将有作，则思知止以安人；念高危，则思谦冲而自牧；惧满溢，则思江海下百川；乐盘游，则思三驱以为度；忧懈怠，则思慎始而敬终；虑壅蔽，则思虚心以纳下；想谗邪，则思正身以黜恶；恩所加，则思无因喜以谬赏；罚所及，则思无因怒而滥刑。总此十思，弘兹九德，简能而任之，择善而从之。则智者尽其谋，勇者竭其力，仁者播其惠，信者效其忠。文武争驰，君臣无事，可以尽豫游之乐，可以养松乔之寿，鸣琴垂拱，不言而化。何必劳神苦思，代下司职，役聪明之耳目，亏无为之大道哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">谦冲、自牧：</span>谦虚而不自满；自我修养。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">三驱：</span>用《周易·比》典。古说三面围驱、留一面让禽兽逃逸，表示有所节制，亦有其他解释。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">九德：</span>用《尚书·皋陶谟》语，指宽而栗、柔而立等九项相辅的德行。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">简能：</span>选拔有才能的人。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">松乔：</span>古代传说中的仙人赤松子、王子乔。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">鸣琴垂拱：</span>以弹琴、拱手的从容姿态象征政事合度，治理少扰。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>做君主的，如果看见想要的东西，想到知足来警戒自己；将兴作工程，想到适可而止以安定百姓；想到位高有危险，便谦虚自持；怕自己自满，便想江海以低处容纳百川；喜欢游猎，便想到以三面驱猎为限；担心懈怠，便想到谨慎开始，恭敬地做到最后；担心被蒙蔽，便虚心纳取来自下面的意见；想到有人进谗献媚，便端正自身，斥退邪恶；施加恩惠，便告诫自己不可因一时高兴而错误赏赐；施加惩罚，便想到不可因发怒而滥用刑罚。汇总这十项思虑，发扬九种德行，选拔有才的人加以任用，选择可取的意见加以听从。这样，有智者尽其谋划，勇敢者全力任事，仁惠者广施恩惠，诚信者竭尽忠心。文臣武将争相效力，君臣便没有挠乱之事。君上可以尽享巡游之乐，涵养如赤松子、王子乔那么长的寿命，奏琴端坐，让教化在少有号令的情形下通行。何必费神苦思，代替下属履行职责，役使自己聪敏的耳目，损害从容而治的大道呢？</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">八　唐太宗答诏：作臣下不能只在退朝后议论</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太宗手诏答曰：</p><p>省频抗表，诚极忠款，言穷切至。披览忘倦，每达宵分。非公体国情深，启沃义重，岂能示以良图，匡其不及。朕闻晋武帝自平吴已后，务在骄奢，不复留心治政。何曾退朝谓其子劭曰：「吾每见主上不论经国远图，但说平生常语，此非贻厥子孙者，尔身犹可以免。」指诸孙曰：「此等必遇乱死。」及孙绥，果为淫刑所戮。前史美之，以为明于先见。朕意不然，谓曾之不忠其罪大矣。夫为人臣，当进思尽忠，退思补过，将顺其美，匡救其恶，所以共为理也。曾位极台司，名器崇重，当直辞正谏，论道佐时。今乃退有后言，进无廷诤，以为明智，不亦谬乎！危而不持，焉用彼相？公之所陈，朕闻过矣。当置之几案，事等弦、韦。必望收彼桑榆，期之岁暮，不使康哉良哉，独美于往日，若鱼若水，遂爽于当今。迟复嘉谋，犯而无隐。朕将虚襟静志，敬伫德音。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">省、宵分：</span>省读 xǐng，察看。宵分为夜半。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">体国、启沃：</span>深察国事；诚心开导，以意见补助君主。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">台司、名器：</span>台司指三公一类的高位；名器是与名号和等级相应的礼制地位。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">弦、韦：</span>《韩非子·观行》载西门豹佩韦戒急，董安于佩弦戒缓。作自我警戒之物。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">桑榆、岁暮：</span>桑榆指日落处，喻晚时；岁暮喻事情走到末尾。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">康哉良哉：</span>用《尚书·益稷》歌辞「股肱良哉」「庶事康哉」，喻明君良臣共治。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太宗亲笔答道：</p><p>看了你屡次上表，诚意极深，话直说到最切要之处。我读得忘了困倦，常到半夜。要不是你深切体察国事，诚恳恳切地进言劝导，怎能给我看这样的好办法，纠正我做得不够的地方？听说晋武帝平吴以后，专事骄奢，不再留心政事。何曾退朝，告诉儿子何劭：「我每次见君主，都听不到他谈治理国家的长远计划，只说一向惯常的话。这种做法不能给子孙留下基业。你还可能躲过祸乱。」又指着几个孙子说：「他们必定遇乱而死。」后来孙子何绥果然被滥施刑罚而杀死。过去的史书称赞何曾，说他有先见之明。我看不同。何曾未尽忠心，罪过很大。作臣下的，进见时应想着如何尽忠，退下来也想着如何补救君主过错。助成他的好处，纠正他的恶事，本为共同把国家治理好。何曾官居三公，名位很重，正该直言劝谏，讲明治道来辅佐国家。如今他离开之后有私下的议论，进朝却没有当面诤谏，还被说成明智，岂不荒谬！临危不能扶持，还要这种辅助的人做什么？你这一番陈奏使我知道自己的过错，我当放在几案上，像弓弦、熟皮那样用来提醒自己。务必争取在晚时有所得，期望到末了仍有成效。莫让和乐贤明的称颂只让古人享有，也莫让君臣如鱼水一样的融洽在今天落空。盼你再有好主意，犯颜也不要隐讳。我将敞开胸怀，稳定心志，恭敬地等待你的进言。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">九　居安之后仍能听谏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观十五年，太宗谓侍臣曰：「守天下难易？」侍中魏征对曰：「甚难。」太宗曰：「任贤能、受谏诤，即可，何谓为难？」征曰：「观自古帝王，在于忧危之间，则任贤受谏。及至安乐，必怀宽怠，言事者惟令兢惧，日陵月替，以至危亡。圣人所以居安思危，正为此也。安而能惧，岂不为难？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">41　</span><span class="note-term">侍中：</span>唐门下省长官，实际参与宰相议政。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">谏诤：</span>直言规劝并据理争论。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">日陵月替：</span>陵、替均含衰落、废弛之义。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观十五年，太宗问随侍的大臣：「守住天下是难还是容易？」侍中魏征回答：「非常难。」太宗说：「用贤能的人，接受劝谏，不就可以了吗？有什么难？」魏征说：「看自古以来的帝王，在有忧患危险的时候，能够任用贤者、听取劝谏。到了安乐时期，必定宽纵懈怠，只让敢谈政事的人心里畏惧。一天比一天衰颓，一月比一月退步，直至危亡。圣人身处安乐还想着危险，正是为了防备这种情况。已经安定还能够保持警惧，这难道不难吗？」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《贞观政要》卷一《君道第一》录文，对勘四部丛刊续编影明成化本。收录篇内全部纪事，自「贞观初，太宗谓侍臣」至「安而能惧，岂不为难？」；其中魏征的两道奏疏及太宗答诏各据本篇全文。录文「修尝」据四部丛刊续编本作「备尝」。姓名写作「魏征」。</p><p>第二疏即通称《谏太宗十思疏》。此处保留吴兢书中的文本，以便连读上下文及太宗答诏。本篇作「胡越为一体」，《古文观止》系统的本项目单篇作「吴越为一体」。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E8%B2%9E%E8%A7%80%E6%94%BF%E8%A6%81/%E5%8D%B701">《贞观政要》卷一《君道》</a>：底本，按本篇正文边界收录</li><li><a href="https://www.shidianguji.com/book/SBCK343/chapter/1j713lo410fnj_7">四部丛刊续编本《贞观政要·君道》</a>：元戈直集论本，核正文与评注边界，兼校「备尝」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

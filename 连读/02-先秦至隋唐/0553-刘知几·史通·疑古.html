@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘知几"/>
+<title>史通·疑古 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">史通·疑古</h1>
+  <p class="book-meta">唐　刘知几</p>
+  <p class="book-intro">刘知几以《尚书》为中心，追问古史何以多载美言、少载实事。他从经书与异说相抵处提出十疑，并用后世政权交替的事例解释疑点从何而来。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>序　记言多，记事少</span></a></li><li><a href="#section-002"><span>序　讳恶使流传更难辨</span></a></li><li><a href="#section-003"><span>第一疑　尧世能否家家封爵</span></a></li><li><a href="#section-004"><span>第二疑　尧授舜是禅让还是夺位</span></a></li><li><a href="#section-005"><span>第三疑　舜南巡而死的原因</span></a></li><li><a href="#section-006"><span>第四疑　启杀益与后世争位</span></a></li><li><a href="#section-007"><span>第五疑　汤是否刻意布置禅让</span></a></li><li><a href="#section-008"><span>第六疑　桀、纣恶名有无夸大</span></a></li><li><a href="#section-009"><span>第七疑　武庚为何被斥为顽民</span></a></li><li><a href="#section-010"><span>第八疑　文王称王与服事殷</span></a></li><li><a href="#section-011"><span>第九疑　太伯出走有无避祸之意</span></a></li><li><a href="#section-012"><span>第十疑　周公诛放管、蔡是否太重</span></a></li><li><a href="#section-013"><span>结语　用异说互相核验</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">序　记言多，记事少</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖古之史氏，区分有二焉：一曰记言，二曰记事。而古人所学，以言为首。至若虞、夏之典，商、周之诰，仲虺、周任之言，史佚、臧文之说，凡有游谈、专对、献策上书者，莫不引为端绪，归其的准。其于事也则不然。乃若少昊之以鸟名官，陶唐之以御龙拜职；夏氏之中衰也，其盗有后羿、寒浞；齐邦之始建也，其君有蒲姑、伯陵。斯并开国成家，异闻奇事，而后世学者罕传其说，唯夫博物君子，或粗知其一隅。此则记事之史不行，而记言之书见重，断可知矣。及左氏之为传也，虽义释本经，而语杂它事，遂使两汉儒者嫉之若雠，故二传大行，擅名后世。又孔门之著述也，《论语》专述言辞，《家语》兼陈事业，而自古学徒相授，唯称《论语》而已。由斯而谈，并古人轻事重言之明效也。然则上起唐尧，下终秦缪，其书所录，惟有百篇，而书之所载，以言为主。至于废兴行事，万不记一，语其缺略，可胜道哉！故令后人有言，唐虞以下帝王之事，未易明也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">陶唐之以御龙拜职：</span>陶唐即尧。其后人刘累擅驯龙，为夏孔甲赐姓御龙氏，见《史记·夏本纪》。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">蒲姑、伯陵：</span>《左传》昭公二十年记蒲姑氏、逢伯陵先后据有后来齐国的土地。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">秦缪：</span>秦穆公。「缪」此处同「穆」。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">百篇：</span>据《尚书》百篇和《书序》的传统说法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代史官的工作大体分两类，一是记录言论，二是记载事件。古人学习，把言论放在首位。像虞、夏的典章，商、周的诰命，仲虺、周任的话，史佚、臧文仲的说法，出使游说、临事应对、献策上书的人，都把这些言论引作题端，作为准则。对于事件，做法便不同。比如少昊根据鸟名给官职命名，陶唐氏的后代因驯龙受任。夏朝中衰，有后羿、寒浞等夺权的人。齐地开创时，有蒲姑、伯陵等为君长。这些都是有关立国治家的罕见事件，后代学者却很少传述，只有见识广博的人可能大略知道一部分。由此可以断定，记事的史书传播不广，记言的书却备受重视。左氏为《春秋》作传，虽然义理在于解释原经，叙事却包括其他事件，两汉儒者因此恨它如同仇敌，所以《公羊》《谷梁》两传广泛流行，名传后世。再看孔门的作品，《论语》专述言论，《孔子家语》也叙述人的行事，自古学徒相授却只举《论语》。这些都是古人轻事重言的明显结果。《尚书》上起唐尧，下到秦穆公，书中只有一百篇，记载以言论为主。涉及君主废立、国家兴亡的事件，写不出万分之一。说到其中的缺漏，哪里能说尽！所以后人说，唐尧、虞舜以下的帝王事迹，并不容易弄明白。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">序　讳恶使流传更难辨</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>按《论语》曰：「君子成人之美，不成人之恶。」又曰：「成事不说，遂事不谏，既往不咎。」又曰：「民可使由之，不可使知之。」夫圣人立教，其言若是，在于史籍，其义亦然。是以美者因其美以美之，虽有其恶，不加毁也；恶者因其恶而恶之，虽有其美，不加誉也。故孟子曰：「尧舜不胜其美，桀纣不胜其恶。」魏文帝曰：「舜禹之事，吾知之矣。」汉景帝曰：「学者不言汤武受命，不为愚。」斯并曩贤精鉴，已有先觉。而拘于礼法，限以师训，虽口不能言，而心知其不可者，盖亦多矣。</p><p>又按鲁史之有《春秋》也，外为贤者，内为本国，事靡洪纤，动皆隐讳，斯乃周公之格言。然何必《春秋》，在于六经，亦皆如此。故观夫子之刊《书》也，夏桀让汤，武王斩纣，其事甚著，而芟夷不存。观夫子之定《礼》也，隐、闵非命，恶、视不终，而奋笔昌言，云「鲁无篡弑」。观夫子之删《诗》也，凡语国风，皆有怨刺，在于鲁国，独无其章。观夫子之《论语》也，君娶于吴，是谓同姓，而司败发问，对以「知礼」。斯验世人之饰智矜愚，爱憎由己者多矣。</p><p>加以古文载事，其词简约，推者难详，缺漏无补，遂令后来学者，莫究其源，蒙然靡察，有如聋瞽。今故言其疑事，以著于篇。凡有十条，列之于后。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">孟子曰：</span>此语见《风俗通义·正失》引孟子。今《孟子》另有关于武王伐纣详略的说法。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">隐、闵、恶、视：</span>鲁隐公及闵公皆遇弑。恶、视为鲁文公之子，左传记襄仲杀恶与视而立宣公。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">君娶于吴：</span>《论语·述而》陈司败问鲁昭公知礼与否。鲁君与吴君皆姬姓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>考《论语》说：「君子成全别人的好事，不成全别人的坏事。」又说：「做完的事不再解释，已经实行的事不再劝阻，过去的事不再追究。」又说：「可以让百姓照它行事，却难以让百姓知道其中的道理。」圣人立教这样说，在史籍中也用相同的原则。于是受称美的人，顺着其美处去赞美他，即使有恶，也不加贬斥。受贬斥的人，顺着其恶处去贬斥他，即使有美，也不加称誉。所以孟子说：「尧、舜的好处说不尽，桀、纣的坏处说不尽。」魏文帝说：「舜、禹的事，我知道怎么回事了。」汉景帝说：「治学的人不谈商汤、武王是否受命，也算不上愚昧。」这些都是以往有见识的人先有所觉悟。受礼法拘束，受师传限制，口头不能说、心里知道不可尽信的人，恐怕也有很多。</p><p>再考鲁国的史书《春秋》，对外为贤者，对内为国人，不论大小，动不动就隐讳，这正是周公所定的成法。又何止《春秋》，六经也都如此。看孔子编订《尚书》，夏桀把王位让给汤、武王斩纣，这些事传闻显著，却被删去。看孔子厘定礼的说法，鲁隐公、闵公死于非命，恶、视也未得善终，却断然落笔说「鲁无篡弑」。看孔子删《诗》，其他诸国的国风都有怨刺的诗，唯独鲁国没有。再看《论语》，鲁君在吴国娶妻，属于同姓通婚。陈司败发问，孔子却回答他懂礼。由此可见，在世人中拿智慧文饰愚昧、任凭自己的好恶去评判的人很多。</p><p>加之古文记事，措辞简略，推求的人难以尽知详情，缺漏之处也没有材料补上，以致后世学者无法追寻来龙去脉，茫然不能有所察，好比耳不闻、目不见。所以现在把有疑问的事情写在本篇，共有十条，列在后面。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第一疑　尧世能否家家封爵</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖《虞书》之美放勋也，云「克明峻德」。而陆贾《新语》又曰：「尧、舜之臣，比屋可封。」盖因《尧典》成文，而广造奇说也。按《春秋传》云：高阳、高辛二氏，各有才子八人，谓之「元」「凯」。此十六族也，世济其美，不陨其名，以至于尧，尧不能举。帝鸿氏、少昊氏、颛顼氏各有不才子，谓之「浑沌」「穷奇」「梼杌」。此三族也，世济其凶，增其恶名，以至于尧，尧不能去。缙云氏亦有不才子，天下谓之「饕餮」，与此三族，俱称「四凶」，而尧亦不能去。斯则当尧之世，小人君子，比肩齐列，善恶无分，贤愚共贯。但《论语》有云：「舜举咎繇，不仁者远。」是则当咎繇未举，不仁甚多，以验尧时群小在位者，又安得谓之「克明峻德，比屋可封」者乎？其疑一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">放勋：</span>尧的称号。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">元、凯：</span>《左传》文公十八年记高辛氏八才子称八元，高阳氏八才子称八恺。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">咎繇：</span>即皋陶。舜举皋陶语出《论语·颜渊》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《虞书》称美尧，说他「能彰明崇高的德行」。陆贾《新语》也说：「尧、舜时的臣子，连着一户又一户，都可以受封。」这大概是凭借《尧典》现成的话，增添出奇的说法。考《春秋》传说，高阳氏、高辛氏各有八个贤能的后人，称为八恺、八元。这十六族世世承继美德，不曾丧失名声，到了尧的时候，尧不能举用他们。帝鸿氏、少昊氏、颛顼氏各有不成器的后人，称作浑沌、穷奇、梼杌。这三族世世沿袭凶行，增添恶名，到了尧的时候，尧不能除去他们。缙云氏也有不成器的后人，天下称为饕餮，连同前三族共称四凶，尧也没有除去。这样，当尧在位时，小人与君子并列，善恶未分，贤愚混在一处。《论语》说：「舜任用皋陶，不仁的人就远离了。」可见皋陶尚未被任用时，有很多不仁的人。由此印证尧时小人在位的情形，又怎能说能彰明崇高的德行、家家可封呢？这是第一处疑问。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">第二疑　尧授舜是禅让还是夺位</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《尧典》序又云：「将逊于位，让于虞舜。」孔氏注曰：「尧之子丹朱不肖，故有禅位之志。」按《汲冢琐语》云：舜放尧于平阳。而书云某地有城，以「囚尧」为号。识者凭斯异说，颇以禅授为疑。然则观此二书，已足为证者矣，而犹有所未睹也。何者？据《山海经》，谓放勋之子为帝丹朱，而列君于帝者，得非舜虽废尧，仍立尧子，俄又夺其帝者乎？观近有奸雄奋发，自号霸王，或废父而立其子，或黜兄而奉其弟，始则示相推戴，终亦成其篡夺。求诸历代，往往而有。必以古方今，千载一揆。斯则尧之授舜，其事难明，谓之让国，徒虚语耳。其疑二也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">孔氏注：</span>传统题为孔安国传的《尚书》古文注。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">《汲冢琐语》：</span>西晋在汲郡古墓所得书，今传多辑佚。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">一揆：</span>同一尺度、准则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《尧典》的书序又说：「尧将退位，把君位让给虞舜。」孔氏注说：「尧的儿子丹朱不成器，所以尧有禅让君位的意思。」考《汲冢琐语》却说，舜把尧放逐到平阳。又有书说，某处有一座城叫「囚尧」。有识者根据这些异说，很怀疑禅授。只看这两项记载，似乎便可以佐证，但还有未被顾及的材料。为什么？根据《山海经》，尧的儿子被称为帝丹朱，居然把丹朱列在帝王中，难道是说舜废尧后还一度立其子，而不久又夺了帝位？看后世奸雄发迹，自号霸王，有的废掉父亲再立其子，有的罢黜兄长再拥戴他的弟弟，开始摆出推戴的样子，最终完成篡夺。查考历代，经常见到。果真以古比今，千年之间可以用同一尺度衡量。那么尧把君位授予舜，真实经过便难说清，称为让国不过是句空话。这是第二处疑问。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">第三疑　舜南巡而死的原因</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《虞书·舜典》又云：「五十载，陟方乃死。」注云：「死苍梧之野，因葬焉。」按苍梧者，于楚则川号汨罗，在汉则邑称零桂。地总百越，山连五岭，人风婐划，地气歊瘴。虽使百金之子，犹惮经履其途，况以万乘之君，而堪巡幸其国？且舜必以精华既竭，形神告劳，舍兹实位，如释重负。何得以垂殁之年，更践不毛之地？兼复二妃不从，怨旷生离，万里无依，孤魂溘尽。让王高蹈，岂其若是者乎？历观自古人君废逐，若夏桀放于南巢，赵嘉迁于房陵，周王流彘，楚帝徙郴，语其艰棘，未有如斯之甚也。斯则陟方之死，其殆文命之志乎？其疑三也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">陟方：</span>旧注解为升道远方或出巡方岳，传世另有不同解释。刘知几着眼于舜何以远至苍梧。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">婐划、歊瘴：</span>婐划读 wǒ huà，这里形容风俗异于中原。歊读 xiāo，湿热蒸腾。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">楚帝徙郴：</span>项羽迁楚怀王之孙、义帝熊心至郴，遣人杀之。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">文命：</span>禹的名号。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《虞书·舜典》又说：「五十年后，出巡方岳而死。」注说：「死在苍梧原野，就安葬在那里。」考苍梧之地，在楚地说来有名为汨罗的水流，在汉朝有零陵、桂阳等地。整个地域接连百越，山脉毗连五岭，人的风俗各异，天气湿热多瘴。即便家有百金的人，还怕经过那样的道路，何况拥有万乘的君主，怎么能到那里巡行？再说舜想必因为精力耗尽，形体心神疲乏，放下大位，如同卸去重担。怎么在临死之年还要踏上荒僻的土地？两位妃子都没有跟随，带着怨愁生离万里，孤独无依，突然就这样死去。让出君位、超然退隐，难道会是这种处境吗？看古来君主被废被逐的事，像夏桀放逐到南巢、赵嘉迁到房陵、周厉王流亡彘地、楚义帝被迁到郴，讲到困窘，没有比舜经历更严重的。那么舜出巡而死，或许出于禹的意图？这是第三处疑问。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">第四疑　启杀益与后世争位</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《汲冢书》云：「舜放尧于平阳，益为启所诛。」又曰：「太甲杀伊尹，文王杀季历。」凡此数事，语异正经。其书近出，世人多不之信也。按舜之放尧，文之杀季，无事别说，足验其情，已于此篇前后言之详矣。夫惟益与伊尹受戮，并于正书，犹无其证。推而论之，如启之诛益，仍可核也。何者？舜废尧而立丹朱，禹黜舜而立商均，益手握机权，势同舜、禹，而欲因循故事，坐膺天禄，其事不成，自贻伊咎。观夫近古篡夺，桓独不全，马仍反正。若启之诛益，亦犹晋之杀玄乎？若舜、禹相代，事业皆成，惟益覆车，伏辜夏后，亦犹桓效曹、马，而独致元兴之祸者乎？其疑四也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">益、启：</span>益是传说中禹的辅佐者，启是禹的儿子。两人争位说见《汲冢书》等异传。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">丹朱、商均：</span>分别为尧子、舜子。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">元兴：</span>东晋安帝年号。桓玄曾篡晋称帝，后被讨灭，晋室复位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《汲冢书》说：「舜把尧放逐到平阳，益被启杀掉。」又说：「太甲杀伊尹，文王杀季历。」这几件事与正统经书记载不同。这书是后来出土的，世人多不信。其中舜放逐尧、文王杀季历，另采异传便能印证其情形，本篇的前后已经详谈。只有益和伊尹被杀的事，在正统典籍中都没有凭证。但从情势推论，启杀益之类的事还可以推核。为什么？舜废尧而立丹朱，禹黜舜而立商均。益手中握有大权，态势与舜、禹相同，想循以前的做法，自然而然得到君位。事情没有成功，祸咎落到自己身上。看近一些时候的夺权者，只有桓玄没有成功，司马氏又恢复正统。启杀益，是不是就像晋朝杀掉桓玄？舜、禹相继接替前主，都能成就事业，只有益翻了车，在夏君手下获罪，是否就像桓玄仿效曹氏、司马氏夺权，却单独遭致元兴之祸？这是第四处疑问。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">第五疑　汤是否刻意布置禅让</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《汤诰》云：「汤伐桀，战于鸣条。」又云：「汤放桀于南巢，唯有惭德。」而《周书·殷祝》篇称「桀让汤王位」，此则有异于《尚书》。如《周书》之所说，豈非汤既胜桀，力制夏人，使桀推让，归王于己，盖欲比迹尧、舜，袭其高名者乎？又按《墨子》云：汤以天下让务光，而使人说曰：「汤欲加恶名于汝。」务光遂投清冷之泉而死，汤乃即位无疑。然则汤之饰让，伪迹甚多。考墨家所言，雅与《周书》相会。夫《书》之作，本出《尚书》，孔父截剪浮词，裁成雅语，去其鄙事，直云「惭德」，岂非欲减汤之过，增桀之恶者乎？其疑五也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">鸣条：</span>传说商汤战胜夏桀之处。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">《周书·殷祝》：</span>即传世《逸周书·殷祝解》，载桀与汤对话。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">务光：</span>传说中的隐士。《庄子·让王》也有汤让位于务光的故事。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">本出《尚书》：</span>句义存疑，四库《史通》亦同。上文刘知几以《尚书》为裁整后的文字，推想其未裁删材料或有异说。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《汤诰》说：「汤征伐桀，在鸣条交战。」又说：「汤把桀放逐到南巢，心中自有惭愧。」《周书·殷祝》篇却说「桀把王位让给了汤」，与《尚书》不同。按《周书》的说法，难道不是汤胜了桀，以武力制伏夏人，让桀把王位推到自己这里，想仿照尧、舜的举动，接续他们的美名？又考《墨子》说，汤把天下让给务光，却让人去对务光说：「汤是要把坏名声加给你。」务光便投进清冷之泉而死，汤从此即位，别无阻碍。这样看来，汤粉饰禅让，留下不少虚假的痕迹。考察墨家所说，恰与《周书》契合。诸篇本从《尚书》一类的材料出，孔子剪掉浮泛的说辞，裁成典雅的语言，删掉不体面的事，只说汤有「惭德」，难道不是想减轻汤的过错，增加桀的恶名吗？这是第五处疑问。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">第六疑　桀、纣恶名有无夸大</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫五经立言，千载犹仰，而求其前后，理甚相乖。何者？称周之盛也，则云三分有二，商纣为独夫；语殷之败也，又云纣有臣亿万人，其亡流血漂杵。斯则是非无准，向背不同者焉。又按武王为《泰誓》，数纣过失，亦犹近代之有吕相为书绝秦，陈琳为袁檄魏，欲加之罪，能无辞乎？而后来诸子，承其伪说，竟列纣罪，有倍五经。故孔子曰：「桀、纣之恶不至是，君子恶居下流。」班生亦云：「安有据妇人于朝。」刘向又曰：「世人有弑父害君，桀、纣不至是，而天下恶者，皆以桀、纣为先。」此其自古言辛、癸之罪，将非厚诬者乎？其疑六也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">吕相绝秦：</span>《左传》成公十三年载，晋使吕相绝秦，陈说秦的过失。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">陈琳为袁檄魏：</span>袁绍讨曹操时，陈琳所撰檄书罗列曹操罪状。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">桀、纣之恶不至是：</span>传世《论语·子张》这一意思见于子贡的话，仅提到纣。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">辛、癸：</span>商纣称帝辛，夏桀名履癸。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>五经的说法历经千年仍受仰慕，但考查前后，有些情理很不相合。为什么？说周兴盛，就说三分天下拥有二分，商纣只剩孤身一人。说殷战败，又说纣有亿万臣众，灭亡时血流得可以漂起木杵。这样看来，评断没有一致的准则，人的向背也说得不同。再考武王作《泰誓》，历数纣的过失，就像较近的时代吕相撰文与秦绝交、陈琳替袁绍向曹操发出檄文。要给对方加罪，怎会没有一套说辞？后来诸子承接这些虚夸的说法，竟然列出比五经多出许多的纣的罪状。所以有孔门的话说：「桀、纣的恶没有达到这种地步，君子怕身处下流，恶名都会归过来。」班彪也说：「哪有在朝堂上让妇人坐在膝前的事？」刘向又说：「世人还有杀父弑君的，桀、纣没到这种地步，可说到天下的恶人，总把桀、纣列在最前。」那么自古以来所说帝辛、履癸的罪行，岂不是大有冤枉的地方？这是第六处疑问。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">第七疑　武庚为何被斥为顽民</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《微子之命》篇云：「杀武庚。」按禄父即商纣之子也。属社稷倾覆，家国沦亡，父首枭悬，母躯分裂，永言怨耻，生死莫二。向使其侯服事周，而全躯保其妻子也，仰天俯地，何以为生？含齿载发，何以为貌？既而合谋二叔，徇节三监，虽君亲之怨不除，而臣子之诚可见。考诸名教，生死无惭于义者。苟以其功业不成，便以顽人为目，必如是，则有君若夏少康，有臣若伍子胥，向若殒雠雪怨，众败身灭，亦当隶迹丑徒，编名逆党者邪？其疑七也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">武庚、禄父：</span>均指纣子武庚。《书序》载周公杀武庚而封微子于宋。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">二叔、三监：</span>二叔指管叔、蔡叔。三监传统上与管、蔡、霍三叔相联系，另有不同说法。这里指武王灭商后监领殷地、参与其后争乱的势力。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">含齿载发：</span>长着牙齿与头发，泛指具有人的形貌。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《微子之命》篇的序说：「杀了武庚。」考禄父就是商纣的儿子。当国家覆灭、家国沦亡，他父亲的人头被悬起，母亲的身体被分裂，念及仇怨耻辱，生死始终不改。如果他以诸侯的身份服事周朝，保全自己和妻儿，那么仰对天地，凭什么活下去？还具一身人的形貌，又用什么面目见人？后来他和二叔合谋，追随三监之事以全其节。虽然没有报君父之仇，却可以看见臣子的一片诚心。按名分礼教衡量，是一位不论生死都无愧于义的人。若因他的功业没有成功，就给他冠上顽民的称号，那么像夏少康那样的君主、像伍子胥那样的人臣，假设他们报仇雪恨时兵败身死，也要把事迹归在丑类，名字列进逆党中吗？这是第七处疑问。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">第八疑　文王称王与服事殷</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《论语》曰：「夫周之德也，三分天下有其二，犹服事殷。」按《尚书》云：「西伯戡黎，殷始咎周。」夫姬氏爵乃诸侯，而辄行征伐，结怨王室，殊无愧畏，此则《春秋》荆蛮之灭诸姬，《论语》季氏之伐颛臾也。又按其书曰：「朱雀，文王受命称王。」夫天无二日，地惟一人，有殷犹存，而王号遽立，此即《春秋》楚及吴、越僭号而陵天子也。然则戡黎灭崇，自同王者，服事之道，理不如斯。亦犹近者魏司马文王害权臣，黜少帝，坐加九锡，行驾六马，及其殁也，而荀勖犹谓之人臣以终。盖姬之事殷，当比马之臣魏，必称周德之大者，不亦虚为其设也？其疑八也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">朱雀：</span>这里指文王受命的祥瑞传闻，四库《史通》也录有关于文王受命称王的说法。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">戡黎灭崇：</span>古书有西伯攻克黎国、讨灭崇国的记载。西伯传统上指周文王。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">司马文王：</span>司马昭，追尊晋文帝。「少帝」篇中未明指其人。司马昭执政时，高贵乡公曹髦为司马昭的部属所杀。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">九锡：</span>加给重臣的九种礼物，魏晋以后常用于禅代前的封赏。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《论语》说：「周人的德行，在于已占天下的三分之二，仍服事殷朝。」考《尚书》说：「西伯战胜黎国，殷朝开始怪罪周。」周姬氏的爵位还是殷的诸侯，却擅自发动征伐，同王室结怨，没有惭愧畏惧。这就像《春秋》中楚国灭掉姬姓诸侯国，《论语》中季氏要征伐颛臾。又考有关文献，说有朱雀之瑞，文王受命称王。天无两个太阳，地上也只能有一位共主。殷还存在，周人骤然立起王的名号，犹如春秋时楚以及吴、越僭称王号、凌逼天子。那么周克黎、灭崇，把自己等同天子，按照服事上国的道理，不该这样。就像后代魏国的司马文王杀掉握权的大臣，废去少帝，安坐获得九锡，出行驾车用六匹马。到他死时，荀勖还说他以人臣身份终身。姬姓之于殷，大概同司马氏之臣事魏国一样。一定要把这种事说成周朝具有大德，岂非凭空造出来赞颂的？这是第八处疑问。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">第九疑　太伯出走有无避祸之意</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《论语》曰：「太伯可谓至德也已。三以天下让，民无德而称焉。」按《吕氏春秋》所载，斯则太王钟爱厥孙，将立其父。太伯年居长嫡，地实妨贤。向若强颜苟视，怀疑不去，大则类卫伋之诛，小则同楚建之逐。虽欲勿让，君亲其立诸？且太王之殂，太伯来赴，季历承考遗命，推让厥昆。太伯以形质已残，有辞获免。原夫毁兹玉体，从彼被发者，本以外绝嫌疑，内释猜忌。譬雄鸡自断其尾，用获免于人牺者焉。又按《春秋》，晋士为申生之将废也，曰：「为吴太伯，犹有令名。」斯则太伯、申生，事如一体，直以出处有异，故成败不同。若夫子之论太伯也，必美其因病成妍，转祸为福，斯则当矣。如云「可谓至德」者，无乃谬为其誉乎？其疑九也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">太王、太伯、季历：</span>太王即古公亶父。太伯是长子，季历是少子，季历的儿子姬昌即周文王。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">毁兹玉体：</span>太伯至荆蛮断发文身，有别于华夏继位者的礼制。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">卫伋、楚建、申生：</span>均为春秋太子，分别在储位斗争中被杀、出奔或被迫自尽。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《论语》说：「太伯可谓有最高的德行了。他多次将天下让出，百姓不知道该用什么德行来称颂他。」按《吕氏春秋》所载，是周太王格外疼爱自己的孙子姬昌，想立孙子的父亲季历。太伯年纪居长，又是正妻所生，所处的位置确实阻碍了自己贤能的弟弟。如果太伯硬着脸留在原位，在猜疑之中不离开，重则如卫太子伋被杀，轻则如楚太子建被逐。即使不想让位，作为君主和父亲的太王也会立他吗？太王去世时，太伯来奔丧，季历接受父亲的遗命，把君位推让给哥哥。太伯以身体已经毁损为由辞谢，得以不受位。推究他为何毁损身体、去和披发的人相处，原是对外消除嫌疑、对内解除猜忌。像雄鸡自行弄断尾巴，因而避免被人拿去作祭品。又考《春秋》所载，晋国人谈到申生将被废时说：「效法吴太伯，还可以得到美名。」由此可见太伯与申生所遇相似，只因去留选择不同，成败才不同。如果孔子评论太伯，只称赞他化难为美、转祸为福，倒很恰当。如果说是最高的德行，恐怕是赞誉失当吧？这是第九处疑问。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">第十疑　周公诛放管、蔡是否太重</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《尚书·金縢》篇云：「管、蔡流言，公将不利于孺子。」《左传》云：「周公杀管叔而放蔡叔，夫其不爱王室故也。」按《尚书·君奭》篇序云：「召公为保，周公为师，相成王为左右，召公不说。」斯则旦行不臣之礼，挟震主之威，迹居疑似，坐招讪谤。虽奭以亚圣之德，负明允之才，目睹其事，犹怀愤懑。况彼二叔者，才处中人，地居下国，侧闻异议，能不怀猜？原其推戈反噬，事由误讹，而周公自以不谐，遽加显戮，与夫汉代赦淮南，明帝宽阜陵，一何远哉！斯则周公于友于之义薄矣。而《诗》之所述，用为美谈者，何哉？其疑十也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">金縢、君奭：</span>均为《尚书》篇名。縢读 téng，金縢指以金属封缄的盒柜。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">召公奭：</span>奭读 shì，召公名。与周公同辅周成王。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">淮南、阜陵：</span>分别指西汉淮南厉王刘长、东汉阜陵王刘延。两人获罪，本当重罚而降处。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">友于：</span>友爱兄弟，语本《尚书》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《尚书·金縢》篇说：「管叔、蔡叔散布流言说，周公将对幼主不利。」《左传》说：「周公杀管叔，放逐蔡叔，是因为他们不爱护王室。」考《尚书·君奭》篇的序说：「召公担任太保，周公担任太师，分别在左右辅佐成王，召公心里不高兴。」那么周公做了超出臣礼的举动，掌握足以使幼主震动的威权，处在容易被猜疑的位置，因而招来讥谤。即使召公奭有近于圣人的德行，兼有明察可信的才具，亲眼见到，也还心里愤懑。何况管叔、蔡叔才具平常，处在臣属的封国，从旁听到不同的议论，能不起疑吗？追究他们举兵反抗的根由，事情出于传言误会。周公却认为他们不相协同，仓促施加公开的诛罚。这和汉文帝宽赦淮南王、汉明帝宽待阜陵王，相差多远！因此周公对兄弟友爱的义道有所亏薄。《诗》却把这类事传作美谈，为什么呢？这是第十处疑问。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">结语　用异说互相核验</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>大抵自《春秋》以前，《尚书》之事，其作者述事如此。今取其正经雅言，理有难晓，诸子异说，义或可凭，参而会之，以相研覆。如异于此，则无论焉。</p><p>夫远古之书，与近古之史，非唯繁约不类，故亦向背皆殊。何者？近古之史也，言唯详备，事罕甄择，使夫学者睹一邦之政，则善恶相参；观一主之才，而贤愚殆半。至于远古则不然，夫其所录也，略举纲维，务存褒讳，寻其终始，隐没者多。尝试言之，向使汉、魏、晋、宋之君生于三代，尧、舜、禹、汤之主出于中叶，俾史官易地而书，各叙时事，校其得失，固未可量。若乃轮扁称其糟粕，孔氏述其传疑，孟子曰：「尽信不如无书。」《武成》篇，吾取其二三策。推此而言，则远古之书，其妄甚矣。岂比夫王沈之不实、沈约之多诈，若斯而已哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">43　</span><span class="note-term">轮扁：</span>《庄子·天道》写轮扁斫轮，并称齐桓公所读古书为古人糟粕。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">传疑：</span>《谷梁传》隐公七年有「信以传信，疑以传疑」。孔门也主张对不知的事存疑。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">王沈、沈约：</span>王沈等著《魏书》，沈约撰《宋书》。刘知几用二人作为近古史书失实的例子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>概括说来，《春秋》以前的事，《尚书》的作者便是这样叙述的。现在选取正经中雅正的文字，义理有难懂之处，又找来诸子所载的异说，其中的说法有可以依据的，便放在一起参读，互相研讨核查。与这个范围有异的，就不在这里讨论了。</p><p>远古的典籍和近古的史书，除了详略不同，好恶取舍也各异。为什么？近古的史书把言辞记得详备，对于事情较少筛去不写，让学者看一国政治，可以见到善与恶相杂，考查一位君主的才具，能看到贤明与昏愚的成分差不多各占一半。远古的史书不同，记载略举纲要，务求保留褒美和隐讳。从头到尾追究，隐没的事很多。试着说，假使汉、魏、晋、刘宋的君主出生于三代，尧、舜、禹、汤这样的君主生活在后来的时代，让史官换个时地叙事，各记当时的事情，比较起来，谁得谁失恐怕原本难以算定。轮扁说书是古人的糟粕，孔子说疑处应该留下来，孟子说「完全相信《书》，还不如没有《书》」。《武成》这一篇，他只取两三片简。照此推论，远古的典籍颇多虚妄，哪里只像王沈或沈约书里的失实欺饰那样而已！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>收《史通》外篇卷十三《疑古第三》篇首、十疑和结语。以四部丛刊本为底本，对读四库本和浦起龙《史通通释》。底本录「北迹」从四库作「比迹」，「楚帝徙柳」从四库作「楚帝徙郴」，「其始文命」从四库作「其殆文命」，「晋之杀玄」保留底本，四库本作「元」，涉及旧讳。「殷祝」从底本，四库《史通》作「殷祀」。《武成》「二三策」从底本，四库《史通》作「二三简」。旧注择要纳入注释。正文关于上古史实的设问和推论属于刘知几的史学论证。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK049/chapter/1j712s2ob5dsc_67">四部丛刊本《史通·疑古第三》</a>：全篇底本</li><li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E9%80%9A_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B713">《史通》四库本卷十三</a>：十疑的分节及异文参校</li><li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E9%80%9A%E9%80%9A%E9%87%8B_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B713">浦起龙《史通通释》卷十三</a>：事典参校与篇旨异解</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

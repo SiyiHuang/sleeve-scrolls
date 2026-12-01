@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="黄宗羲"/>
+<title>胥吏 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">胥吏</h1>
+  <p class="book-meta">明末清初　黄宗羲<span class="book-subtitle">《明夷待访录》</span></p>
+  <p class="book-intro">本篇把负责文书的胥吏和负责奔走的差役分开，追问为什么久据官府的人能架空官员，以及各类岗位该怎样补充人员。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>先分两类胥吏</span></a></li><li><a href="#section-002"><span>用宋制说明役职</span></a></li><li><a href="#section-003"><span>差派轮替为何能约束滥权</span></a></li><li><a href="#section-004"><span>给入仕者安排实际事务</span></a></li><li><a href="#section-005"><span>吏权世袭与佐属任用</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">先分两类胥吏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之胥吏者一，今之胥吏者二。古者府史胥徒，所以守簿书，定期会者也。其奔走服役，则以乡户充之。自王安石改差役为雇役，而奔走服役者亦化而为胥吏矣。故欲除奔走服役吏胥之害，则复差役；欲除簿书期会吏胥之害，则用士人。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">府史胥徒：</span>古代官府办理日常事务的人员名称，见《周礼》的职官著录。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">期会：</span>约定办理的时限。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">差役、雇役：</span>此处前者指差派百姓承担劳务，后者指用钱募人服役。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代胥吏只有一类，如今有两类。在古代，府、史、胥、徒是用来管理文书簿册、安排办事期限的。需要到处奔走服役的，另由乡户担任。自王安石把差派民户服役改为雇人应役后，奔走服役的人也变成胥吏了。因此，要消除奔走服役的吏胥造成的害处，就恢复差派民户应役；要消除经管文书和办事期限的胥吏造成的害处，就任用士人。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">用宋制说明役职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓复差役？宋时差役，有衙前、散从、承符、弓手、手力、耆长、户长、壮丁色目。衙前以主官物，今库子、解户之类。户长以督赋税，今坊里长。耆长、弓手、壮丁以逐捕盗贼，今弓兵、捕盗之类。承符、手力、散从以供驱使，今皂隶、快手、承差之类。凡今库子、解户、坊里长皆为差役，弓兵、捕盗、皂隶、快手、承差则雇役也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">色目：</span>种类、名目。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">库子、解户：</span>保管官库、解送官物或钱粮的人。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">坊里长：</span>里坊负责公事的基层役职。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>什么叫恢复差役？宋代的差役，分为衙前、散从、承符、弓手、手力、耆长、户长、壮丁等名目。衙前主管官物，像现在的库子、解户一类。户长督办赋税，像现在的坊里长。耆长、弓手、壮丁追捕盗贼，像现在的弓兵和捕盗一类。承符、手力、散从听候使唤，像现在的皂隶、快手、承差一类。现今的库子、解户、坊里长都是差派民户应役，弓兵、捕盗、皂隶、快手、承差则都是雇人担任。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">差派轮替为何能约束滥权</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>余意坊里长值年之后，次年仍出一人以供杂役。盖吏胥之敢于为害者，其故有三：其一，恃官司之力，乡民不敢致难；差役者，则知我之今岁致难于彼者，不能保彼之来岁不致难于我也。其二，一为官府之人，一为田野之人，既非同类，自不相顾；差役者，则侪辈尔汝，无所畏忌。其三，久在官府，则根株窟穴牢不可破；差役者，伎俩生疏，不敢弄法。是故坊里长同勾当于官府，而乡民之于坊里长不以为甚害者，则差与雇之分也。治天下者亦视其势，势可以为恶，虽禁之而有所不止；势不可以为恶，其止之有不待禁也。差役者，固势之不可以为恶者也。议者曰：自安石变法，终宋之世欲复之而不能，岂非以人不安于差役与？曰：差役之害，唯有衙前，故安石以雇募救之。今库子、解户且不能不仍于差役，而其无害者顾反不可复乎？宋人欲复差役，以募钱为害。吾谓募钱之害小，而胥吏之害大也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">致难：</span>发难、刁难。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">侪辈尔汝：</span>同辈相处，以「你」「我」直接称呼。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">勾当：</span>办理事务。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">募钱：</span>用于募人应役而征收的钱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我主张坊里长当值一年之后，次年本坊里再出一人承担杂役。胥吏敢于害人，有三个原因。第一，他们仗着官府的权力，乡民不敢向他们发难。轮流差派服役的人却明白：我今年刁难他，保不住他明年不来刁难我。第二，一个在官府，一个在田野，既不是同一类人，便不相顾惜。而差派来的同乡彼此是平辈，可以直用你我相称，彼此没有畏忌。第三，久在官府的人已经结成根深蒂固的关系网，很难破除；差来服役的人对那些手段生疏，不敢舞弄法令。所以坊里长也在官府办事，乡民却不觉得他们危害很大，缘由就在差派和雇募有别。治理天下要看事情的条件，条件容许作恶，即使禁止，也不能全止；条件不容许作恶，无须禁令便可停止。差役就是在制度条件上使人难以作恶的办法。有人说：自王安石变法，整个宋代后来想恢复差役而不能，岂不是因为人们不安于差役吗？答：差役有害，只在衙前这种负担上，所以王安石试图用雇募挽救。现在库子、解户这样的重役尚且还非由差役担任不可，倒是那些危害小的职位，反而不能恢复差役吗？宋人想恢复差役，是以雇募所收的钱为弊害。我说募钱的害处小，胥吏坐大的害处大。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">给入仕者安排实际事务</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓用士人？六部院寺之吏，请以进士之观政者为之，次及任子，次及国学之应仕者。满调则出官州县，或历部院属官、不能者落职。郡县之吏，各设六曹，请以弟子员之当廪食者充之。满调则升之国学，或即补六部院寺之吏，不能者终身不听出仕。郡之经历、照磨、知事，县之丞、簿、典史，悉行汰去。行省之法，一如郡县。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">观政：</span>登第的进士先在有关官署观习政务。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">任子：</span>高官子弟因父祖获得任官资格。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">满调：</span>任职期满可以调任。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">弟子员：</span>注册入学的生员；「当廪食」指依制有廪饩资助。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>什么叫任用士人？六部及院、寺等官署的吏，请先用观政的进士，之后可用因父祖获任的子弟，再其次用国学中达到出仕条件的人。任期满了，调任州县官，或历任部门属官，不能胜任的革去职任。郡县各设六曹，其吏请由有资格领取廪粮的学生担任。任期满了，可升国学，或补作六部及院、寺的吏；不称职者终身不许出仕。郡府的经历、照磨、知事，县里的县丞、主簿、典史，一概裁汰。行省的办法与郡县相同。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">吏权世袭与佐属任用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖吏胥之害天下，不可枚举，而大要有四：其一，今之吏胥，以徒隶为之，所谓皇皇求利者，而当可以为利之处，则亦何所不至，创为文网以济其私。凡今所设施之科条，皆出于吏，是以天下有吏之法，无朝廷之法。其二，天下之吏，既为无赖子所据，而佐贰又为吏之出身，士人目为异途，羞与为伍。承平之世，士人众多，出仕之途既狭，遂使有才者老死丘壑，非如孔孟之时，委吏、乘田、抱关、击柝之皆士人也。其三，各衙门之佐贰，不自其长辟召，一一铨之吏部，即其名姓且不能遍，况其人之贤不肖乎！故铨部化为签部，贻笑千古。其四，京师权要之吏，顶首皆数千金，父传之子，兄传之弟，其一人丽于法后而继一人焉，则其子若弟也，不然，则其传衣钵者也。是以今天下无封建之国，有封建之吏。诚使吏胥皆用士人，则一切反是，而害可除矣。且今各衙门之首领官与郡县之佐贰，在汉则为曹掾之属，其长皆得自辟，即古之吏胥也。其后选除出自吏部，其长复自设曹掾以为吏胥，相沿至今，曹掾之名既去，而吏胥之实亦亡矣。故今之吏胥，乃曹掾之重出者也。吾之法，亦使曹掾得其实，吏胥去其重而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">文网：</span>用繁细文书、法条织就、可罗织拘束他人的网。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">佐贰：</span>副职、佐官。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">委吏、乘田、抱关、击柝：</span>管仓计账、管放牧牲口、守门、击木巡夜；前两种是《孟子》所举孔子曾任的职位。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">铨部、签部：</span>「铨部」指掌任官选授的吏部，「签部」是作者讥其只会照册书签的说法。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">顶首：</span>承接职位或营生时给付的价钱。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">丽于法：</span>触犯法条、受到法律制裁。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">曹掾：</span>分曹管事的属吏。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>吏胥害天下的事情说不完，总的有四类。第一，现在做吏胥的是役隶，即所谓急切逐利的人，遇到有利可图的地方，他们无所不用其极，编出条文法网来成全私利。现在施行的规条都是吏所出的，所以天下只行胥吏的法，朝廷的法反而没有用。第二，天下的吏职既被无赖子弟把持，副职又从吏员中提升，士人便将之视为异途，耻于同他们一道做事。天下太平时士人众多，出仕机会本来已经狭窄，这就使有才的人老死山野。孔孟时代，保管仓储、掌理牲畜、守门和巡夜的人，都可以是士人，情形并不这样。第三，各衙门的副手不由本衙长官聘任，而由吏部逐一选授。吏部尚且不能认识他们每个人的姓名，何况了解谁贤谁不肖！因此掌铨选的吏部，变成只管签发的衙门，留下千古笑柄。第四，京师有权势的吏，其职位的盘顶价都达到数千金，父传子、兄传弟。一个人触犯法律，后来接手的是他儿子或弟弟，否则就是继承他手艺的人。这就是如今天下没有封建的邦国，却有世袭的胥吏。如果胥吏全由士人担任，一切便和这些情形相反，这些害处也就可以消除。再说现在各衙门的首领官和郡县副职，在汉代都属分曹办事的掾吏，官署长官可以自行聘用，便是古代的胥吏。后来任用出自吏部，长官又自设曹掾来当胥吏，一直沿用到如今。曹掾的名称消失了，胥吏的实际职分也丢了。所以如今的胥吏，是旧有曹掾职事的重复设置。我定下的办法，也就是让曹掾恢复本来的职分，撤去多出来的重叠胥吏而已。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《明夷待访录》录文，转为简体并调整引号与分段；保留有训诂意义的旧字。收录《胥吏》全篇。注释与今译为本册新编。</p><p>对照 SimpleLits 录文，末节「姓名且不能遍」彼作「偏」，据底本取「遍」，承上「一一铨之」理解。底本「枚擧」用简体通行字「枚举」。</p><p>宋代役法在新旧党争中反复调整。黄宗羲将奔走服役者逐渐固定为胥吏追溯到王安石改法，归因及其功过判断按原文保留。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84#%E8%83%A5%E5%90%8F">维基文库《明夷待访录·胥吏》</a>：录文底本</li><li><a href="https://simplelits.com/books/classical/classical-03881-%E6%98%8E%E5%A4%B7%E5%BE%85%E8%AE%BF%E5%BD%95/13">SimpleLits《明夷待访录·胥吏》</a>：公版原文简体录文，核对篇章及字句</li><li><a href="https://zh.wikisource.org/wiki/宋史/卷177">《宋史·食货志》役法</a>：宋代差役、雇役及改法</li><li><a href="https://ctext.org/mengzi/wan-zhang-ii/zhs">《孟子·万章下》</a>：孔子为委吏、为乘田等事</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>桐叶封弟辩 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUkAA8AAAAACiQAAATTAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYRHGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGGxoJUZQsTpTk54EN7lDgPGVTb1yMtShki32lyKPQ73J6yBehZjdFUK3927N79z6CCiApBg0EFrg8C5MokpGxkbHElvDum3vbAvEUgeT+ZAI0CbfC4KEkZxmFvncej8bc/BExS+JxFhHVTjaRUEi7h1sh2lr9fmrfzVNRqCJx/Bc2yka4uGzw/gUUFPlNVdkheNaNUSWFCkFXVrLSFU71UZvqMlkhNlfI+pmvvZJAvV1EiermL9w4YB1bz12DTe10UWdTu7gls46BUtVexS+9j/sWm5IMkkI/dZo8OEr5qGbtCl2IqshzYQ+F3o5v91Yptvt8VURyybRqjdymSh3GqYePQzgViiQieleST/vc8ubX1j2h8wdNQN/L/jlUnxq0KxhRQyatZtEaNi3lYJsC+4Hff/Hfa9nPju/otIKxIUZVKdTBWduPD81D6ZqCBdx0IBG11q38WyuHr/il3+Ea51tcfeyxTyKJVCWwuftB63bp0YR26mzHDeA4H/4NMiE1XuNIvk7THlsrdJFgBkOvE9LDoTcpNrW1+c4fjU0jRVdsBdKP7/+RHouI8k82r8mnfYaQItI7pR+P6ZOeP7K+IEt+NGm9xAYvHvz6OVDzjxOqxIAKOpPWYK6J4aPgH7JHJ7hFQm6HLse2J7M2dcbsxfDG/zaiAcFAYxf/oPu076Rfxg6L4l9ig3f8B7bFJfwuRU2CVPUwClSnYW0Fpld0m09wc3USZIByHE0g54SsAU3CR71cVEVLp1viuaYhISi/7v/ehsRVLDu1/Jw6NDmzPDGK6fvRoFIJbjKA51Gwjl3gxJOS9LVnZg1y3shjbNME5U9sIz/7QEdzUq3jgfuj+4e0ShENHdREwaqHfu78aQrHdtEfnb8FGhLN4aH+FIdGfVSLa7VnpSqgqgDK2vmWWrUe0kN6SA/pocWGyiGn5/wk7itJV9IJZhn8VWzQF5FYaiotnY0sFq3aXmYz1Ztku0JxKQATkPqnNwyQLMiHMCQU6JagMXZn4u2DmZB6Fy2w7wquGbXm00dvi5XnfEvN+SM8vdc1mPwRzdXd/DqvYLIEguLS/0/yR8NV5RNhyYHytsFl2WosocERCaJowHpsPxyGOAgnrU7Nz9j8Ig6XtrkI1wzwM9ySrkb6eVpNyTPuGKBPj14DOvvcF98XzBKRGARaKHw+25hu3aJVcxdO+whdBMTUrVWXfQaEQgjsE7iIweABKzjLHiQLGDjXEeTyqIgF9OnSo8eAcQriE1ATAr0D7oK1vUYoA02cDolDJegMlsKDMQ+BqiE9+plN0k/1zQGFytK9hNjfo32SJGKKspOkxxtUAmTxIBEIWETIBXyK9bWrNmD9Nps+ofSFG6Wojsn9QL3YrB6wExG6fW5/TMDnSFQP+NRaZ9Y+sGrqgLlj6FPH4cdWHVix7dBBbJ21Z8+srfpVi/l5e9YD5m0jDgtAsZ+c0RLyDDwF1q3SUH49Uj2U8FVCLrEtEK8vhLhVZr1BnUqXvduP0LfVQEKyiJfPCFQSGXLCM9Ajc5CUQ9tkFj1R8p4P86IGQNjp4/yBkZEwP1ko2QrOkYCbD3hBPExnKOxiXRefeNr1q2y+dPGrN3TZWSfr9r6xIcEyanXWJAOjXdzX/wo3plhHaM5biDiwRwA=) format("woff2");unicode-range:U+21647;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">桐叶封弟辩</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">一片桐叶能否决定一国的归属？留意柳宗元怎样把守信的问题转回决策是否妥当。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>桐叶作封爵凭据</span></a></li><li><a href="#section-002"><span>封与不封，要看是否合宜</span></a></li><li><a href="#section-003"><span>辅佐的分寸与另一种传说</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">桐叶作封爵凭据</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之传者，有言成王以桐叶与小弱弟戏，曰：“以封汝。”周公入贺。王曰：“戏也。”周公曰：“天子不可戏。”乃封小弱弟于唐。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">小弱弟：</span>年幼的弟弟，篇末称唐叔。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">唐：</span>古唐国，周初封国，后来的晋国由此发展。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代传下来的故事说，周成王拿桐叶同年幼的弟弟开玩笑，说：「拿这片叶子封你。」周公进来道贺。成王说：「我是闹着玩。」周公说：「天子不能开玩笑。」成王于是把年幼的弟弟封到唐。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">封与不封，要看是否合宜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾意不然。王之弟当封耶？周公宜以时言于王，不待其戏而贺以成之也。不当封耶？周公乃成其不中之戏。以地以人与小弱弟者为之主，其得为圣乎？且周公以王之言不可苟焉而已，必从而成之耶？设有不幸，王以桐叶戏妇寺，亦将举而从之乎？凡王者之德，在行之何，若设未得其当，虽十易之不为病；要于其当，不可使易也，而况以其戏乎？若戏而必行之，是周公教王遂过也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">不中：</span>不合宜。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">妇寺：</span>宫里的妇人和宦官，「寺」指寺人。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">为病：</span>成为过失，有害。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">遂过：</span>沿着原先的错误做下去。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我认为事情不会是这样。成王的弟弟应当受封吗？周公本应在合适的时候向成王提起，无须等到他开玩笑，再借道贺促成此事。若弟弟不应受封呢？周公就成全了一个不合宜的玩笑，把土地和人民交给这个小孩子，让他做他们的君主。这难道算得上圣人吗？况且周公至多认为成王的话不能随便说，难道还非要跟着把话办成吗？假使不巧，成王拿桐叶同宫里的妇人或宦官开玩笑，也要全照办吗？君王的德行，要看事情做得怎么样。假使做得不恰当，改十次也没有什么妨害。要紧的是事情办得妥当，妥当了就不要再改，何况这里只是玩笑！若一开玩笑就必须照办，那是周公在教成王把错误做到底。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">辅佐的分寸与另一种传说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾意周公辅成王宜以道，从容优乐，要归之大中而已，必不逢其失而为之辞。又不当束缚之，驰骤之，使若牛马然，急则败矣。且家人父子尚不能以此自克，况号为君臣者耶？是直小丈夫缺缺者之事，非周公所宜用，故不可信。或曰：封唐叔，史佚成之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">大中：</span>恰当而合乎正道的准则。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">逢其失：</span>迎合君主的过失，「辞」是为此辩解的说辞。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">缺缺：</span>拘执局促的样子。底本异体作「𡙇𡙇」。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">史佚：</span>西周史官。另有传说将促成分封之事归于他。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我想周公辅佐成王，应当用正道引导他，宽缓从容，使他最终走到恰当的路上。他一定不会迎合成王的过失，再替他辩解。也不该拘束他、驱赶他，把他当成牛马，逼得太急，事情就坏了。即便一家之内的父子，也不能用这样的办法彼此约束，何况名分上是君臣呢？这种事只是拘执的小人物才会做，周公不该用这个办法，所以这传说不可信。有人则说，唐叔受封，是史佚促成的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《柳河东全集》明嘉靖济美堂翻刻宋廖氏世彩堂本录文。底本「𡙇𡙇」从《古文观止》卷九读作「缺缺」，保存其拘执狭小的含义。底本「宜用」「不可信」照录。篇中质疑的是周公借戏言促成封爵的说法，尾句另存史佚说。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%A1%90%E8%91%89%E5%B0%81%E5%BC%9F%E8%BE%AF">《桐叶封弟辩》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/b/b2/SSID-12552170_%E5%8F%A4%E6%96%87%E8%A7%80%E6%AD%A2_%E8%A8%80%E6%96%87%E5%B0%8D%E7%85%A7_%E5%8D%B77-9.pdf">《古文观止》言文对照本影印</a>：卷九对校「缺缺」及篇末异文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

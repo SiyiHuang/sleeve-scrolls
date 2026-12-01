@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="孙武"/>
+<title>孙子兵法·军形 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">孙子兵法·军形</h1>
+  <p class="book-meta">春秋　孙武<span class="book-subtitle">先立不败，再审可胜</span></p>
+  <p class="book-intro">孙武传统题署。《孙子兵法》第四篇从能否自保讲起，依次讨论攻守、怎样判断容易取得的胜利，以及衡量双方力量的根据。苏洵《攻守》以北宋的处境另立攻守之论，正可与这里的古典命题对读。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>先为不可胜</span></a></li><li><a href="#section-002"><span>守与攻</span></a></li><li><a href="#section-003"><span>胜于易胜者</span></a></li><li><a href="#section-004"><span>先胜而后求战</span></a></li><li><a href="#section-005"><span>度量数称胜</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">先为不可胜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孙子曰：昔之善战者，先为不可胜，以待敌之可胜。不可胜在己，可胜在敌。故善战者，能为不可胜，不能使敌之可胜。故曰胜可知，而不可为。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">不可胜：</span>自己具备不被敌人打败的条件。「可胜」从对方说，指敌人出现可受挫败的条件。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孙子说，以前善于作战的人，先使自己处于敌人不能战胜的地位，等待敌人出现可以战胜的条件。能不能站稳脚跟，取决于自己；有没有可乘之机，取决于敌人。所以善战的人能够使自己立于不败之地，却无法保证敌人一定会露出破绽。这就叫作胜机可以判断，却无法强求。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">守与攻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>不可胜者，守也。可胜者，攻也。守则不足，攻则有余。善守者藏于九地之下，善攻者动于九天之上，故能自保而全胜也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">02　</span><span class="note-term">守则不足，攻则有余：</span>按底本。不足、有余说的是比较过双方力量之后，己方取胜的条件够不够。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">九地：</span>极深之地，与「九天」相对，两句写守之深藏和攻之锐疾，九都是极言。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>处在敌人无法战胜我的状态，用的是守；碰到敌人显出可被战胜的条件，用的是攻。在夺取胜利的力量还不足时防守，有足够的力量时进攻。会防守的人，如同藏在极深的地底；会进攻的人，如同从极高的天上出动。因此能够保全自己并取得完全的胜利。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">胜于易胜者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>见胜不过众人之所知，非善之善者也。战胜而天下曰善，非善之善者也。故举秋毫不为多力，见日月不为明目，闻雷霆不为聪耳。古之所谓善战者，胜于易胜者也。故善战者之胜也，无智名，无勇功。故其战胜不忒。不忒者，其所措必胜，胜已败者也。故善战者，立于不败之地，而不失敌之败也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">秋毫：</span>鸟兽入秋新长的细毛，比喻轻微之物。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">不忒：</span>忒，音 tè，差错。不忒，指判断和行动都没有偏差。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">其所措：</span>他们采取的处置。措，施行、安排。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人人都能预见的胜利，即使能够事先看出，也算不得最高明。打胜以后天下人都说好，也算不得最高明。所以，能举起入秋新长出来的细毛，不能说力气大；看得见日月，不能说视力格外好；听见雷声，不能说耳朵格外灵。古人所谓善于作战的人，打败的是容易打败的对手。因此，他们获胜时，既不以智谋闻名，也不因勇武立下显眼的战功，但他们取胜从不出差错。不出差错，是因为他们每次采取行动，都具备能够取胜的条件，所击败的对手本来就已经处在会败的地位。善战者既立于不败之地，又不错过敌人显出的败势。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">先胜而后求战</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故胜兵先胜而后求战，败兵先战而后求胜。善用兵者，修道而保法，故能为胜败之政。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">先胜：</span>先具备胜利所需的条件。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">修道而保法：</span>修治决定军队能否有效运转的政治、组织和纪律，保持可据以行事的法度。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">胜败之政：</span>主导胜败的权柄和依据。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以，能打胜的军队先具备获胜条件，然后才寻求交战；要打败仗的军队先打起来，然后才想办法求胜。擅长用兵的人整治政治和军队，持守用兵的法度，因此能够掌握导致胜败的条件。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">度量数称胜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>兵法：一曰度，二曰量，三曰数，四曰称，五曰胜。地生度，度生量，量生数，数生称，称生胜。故胜兵若以镒称铢。败兵若以铢称镒。胜者之战民也，若决积水于千仞之溪者，形也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">度：</span>音 duó，丈量、测度。开篇从地形、土地及其承载力推算用兵条件。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">称：</span>比较两方轻重读作 chēng。镒、铢都是古代重量单位，一镒远比一铢重。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">千仞：</span>仞是古代长度单位。这里极言落差之大。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>衡量用兵的条件，第一步叫度，第二步叫量，第三步叫数，第四步叫称，第五步叫胜。从地形与疆域求得可测的尺度；由尺度推求所能容纳或供给的数量；由这些数量推算可动员的力量；根据双方力量的数目作比较；比较之后可以判断胜负。所以处于胜势的军队，如同拿重重的一镒来和一铢相称；处在败势的军队，则像拿一铢来和一镒相称。胜者率领民众投入战斗，犹如让积水冲决而下，涌入千仞深的峡谷，这就是形势形成的力量。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>指南称《军形》。底本四部丛刊《孙子集注》卷四篇题为《形篇》，两名指同篇。本版收孙子经文全文，版面按文义划分，调整标点。底本作「守则不足，攻则有余」，从此本。十一家注只作校读参考。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK063/chapter/SBCK063_8">四部丛刊本《孙子集注》·形篇</a>：识典古籍电子录文，取本篇经文。</li><li><a href="https://zh.wikisource.org/wiki/十一家注孫子/形篇">《十一家注孙子》·形篇</a>：维基文库录文，校读经文字句，参照旧注。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩非"/>
+<title>韩非子·喻老 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">韩非子·喻老</h1>
+  <p class="book-meta">先秦　韩非</p>
+  <p class="book-intro">《喻老》逐条引《老子》，以战争、政治、寓言和日常观察来阐释经句。扁鹊见桓侯、箕子见象箸等故事说明事变初萌的意义，末段则从观察外物转向看清自己。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　戎马、祸患与知足</span></a></li><li><a href="#section-002"><span>二　权位、赏罚和收放</span></a></li><li><a href="#section-003"><span>三　事从细微处发生</span></a></li><li><a href="#section-004"><span>四　守柔与顺物</span></a></li><li><a href="#section-005"><span>五　内明、借力与待时</span></a></li><li><a href="#section-006"><span>六　明于自见，强于自胜</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　戎马、祸患与知足</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下有道，无急患，则曰静，遽传不用。故曰：「却走马以粪。」天下无道，攻击不休，相守数年不已，甲胄生虮虱，鷰雀处帷幄，而兵不归。故曰：「戎马生于郊。」</p><p>翟人有献丰狐、玄豹之皮于晋文公。文公受客皮而叹曰：「此以皮之美自为罪。」夫治国者以名号为罪，徐偃王是也；以城与地为罪，虞、虢是也。故曰：「罪莫大于可欲。」</p><p>智伯兼范、中行而攻赵不已，韩、魏反之，军败晋阳，身死高梁之东，遂卒被分，漆其首以为溲器。故曰：「祸莫大于不知足。」</p><p>虞君欲屈产之乘与垂棘之璧，不听宫之奇，故邦亡身死。故曰：「咎莫憯于欲得。」</p><p>邦以存为常，霸王其可也；身以生为常，富贵其可也。不以欲自害，则邦不亡，身不死。故曰：「知足之为足矣。」</p><p>楚庄王既胜，狩于河雍，归而赏孙叔敖。孙叔敖请汉间之地，沙石之处。楚邦之法，禄臣再世而收地，唯孙叔敖独在。此不以其邦为收者，瘠也，故九世而祀不绝。故曰：「善建不拔，善抱不脱，子孙以其祭祀世世不辍。」孙叔敖之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">遽传：</span>驿传系统使用的车辆，供紧急传递消息。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">却走马以粪：</span>退下作战或传递军情的快马，用于耕田或为田地施肥。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">屈产之乘：</span>屈地出产的良马，乘读 shèng。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">垂棘之璧：</span>垂棘所产的美玉。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">河雍：</span>古地名，文中为楚庄王打猎处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下有道，没有亟须应对的祸患，便是安定，传递紧急消息的车辆也用不上。所以《老子》说：「让奔走的马退下来，用来耕作。」天下无道，彼此争战不停，两军相持数年，铠甲头盔中生了虱子，燕雀在军帐里筑巢，出征的人仍回不了家。所以说：「战马在郊野繁殖。」</p><p>有个翟人向晋文公献上大狐狸和黑豹的皮。文公收下皮毛，叹道：「它们因为皮毛好看，自己招来了祸患。」国君有因名号而获罪的，徐偃王就是一例。有因城池土地而获罪的，虞、虢就是例子。所以说：「没有比具有可被觊觎之物更大的祸因了。」</p><p>智伯吞并范氏、中行氏，又攻打赵氏，仍不停手。韩、魏倒戈，智氏的军队在晋阳战败，智伯死在高梁以东。其地尽为他人所分，他的头骨又被漆成便器。所以说：「没有比不知满足更大的祸患。」</p><p>虞君想得到屈产的良马和垂棘的美玉，不听宫之奇劝告，终于国灭身死。所以说：「没有比贪求占有更惨的灾祸。」</p><p>国家以保全为常，能称王称霸也可以。人以保全生命为常，能富贵也可以。不因欲望而自己祸害自己，国家便不会亡，自己也不会死。所以说：「知道何处应当满足，才是真正的满足。」</p><p>楚庄王取胜后，在河雍打猎，回来赏赐孙叔敖。孙叔敖选了汉水附近多沙石的一块地。楚国的制度是功臣的封地传两代便收回，只有孙叔敖的封地留了下来。楚国不收回这块地，是因为它贫瘠，所以他的祭祀延续了九代仍未中断。《老子》说：「善于建立的，不能拔除。善于持守的，不能剥夺。子孙的祭祀，代代不止。」说的就是孙叔敖这样的事。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　权位、赏罚和收放</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>制在己曰重，不离位曰静。重则能使轻，静则能使躁。故曰：「重为轻根，静为躁君。」故曰「君子终日行，不离辎重」也。邦者，人君之辎重也。主父生传其邦，此离其辎重者也，故虽有代、云中之乐，超然已无赵矣。主父，万乘之主，而以身轻于天下。无势之谓轻，离位之谓躁，是以生幽而死。故曰：「轻则失臣，躁则失君。」主父之谓也。</p><p>势重者，人君之渊也。君人者，势重于人臣之间，失则不可复得也。简公失之于田成，晋公失之于六卿，而邦亡身死。故曰：「鱼不可脱于深渊。」赏罚者，邦之利器也，在君则制臣，在臣则胜君。君见赏，臣则损之以为德；君见罚，臣则益之以为威。人君见赏，而人臣用其势；人君见罚，人臣乘其威。故曰：「邦之利器，不可以示人。」</p><p>越王入宦于吴，而观之伐齐以弊吴。吴兵既胜齐人于艾陵，张之于江、济，强之于黄池，故可制于五湖。故曰：「将欲翕之，必固张之；将欲弱之，必固强之。」晋献公将欲袭虞，遗之以璧马；知伯将袭仇由，遗之以广车。故曰：「将欲取之，必固与之。」起事于无形，而要大功于天下，「是谓微明」。处小弱而重自卑损，谓「弱胜强」也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">辎重：</span>装载行李、军资等的车辆及其所载物资。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">主父：</span>赵武灵王退位后的自称。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">田成：</span>田成子，即田常。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">固：</span>在「必固张之」等句中通「姑」的一说较常见，据此译作「先」。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">仇由：</span>春秋时国名，又作仇犹。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>把控制权握在自己手里叫「重」，不离开自己的位置叫「静」。掌握权力的人能役使无权的人，守住位置的人能控制躁动的人。所以说：「重是轻的根本，静是躁的主宰。」又说：「君子整天行路，也不离开载物的车。」国家是国君的载物车。赵主父在世时把国家交给后继者，等于离开了自己的载物车。他虽可以在代地、云中游乐，超然独处，却已失去赵国。主父曾是拥有万乘兵车的君主，后来在天下失去了分量。没有权势就叫「轻」，脱离地位就叫「躁」，因此他活着被幽禁，最后死去。《老子》说「轻则失去臣属，躁则失去主位」，正可用来说明主父的遭遇。</p><p>厚重的权势，是君主赖以立足的深水。做国君的人凭权势居于臣子之上，一旦失掉它，就无法再得。齐简公的权势落到了田成子手里，晋君的权势落到了六卿手里，终于国亡身死。所以说：「鱼不可离开深渊。」赏罚是国家的利器，掌握在国君手里，便能驾驭臣下。落到臣下手里，他们便能压倒国君。君主显露赏人的意图，臣下便从中截取赏赐之恩，当作自己的德惠。君主显露处罚的意图，臣下便加重处罚，借来树立自己的威势。国君暴露奖赏，臣下借用他的权势。国君暴露处罚，臣下乘用他的威势。所以说：「国家的利器不可以拿来示人。」</p><p>越王到吴国服役，观察吴国伐齐如何自损。吴国在艾陵打败齐军，又在江、济一带扩张，到了黄池显露强盛，后来却能在五湖一带被制伏。所以说：「要使它收敛，必先使它扩张。要使它衰弱，必先使它强大。」晋献公准备袭击虞国，先给它良马和美玉。智伯准备袭击仇由，先给它宽大的车。所以说：「要从它那里得到，先要给它。」事情发端时不露形迹，却能在天下取得大的成效，这叫「微明」。处于弱小地位而肯下己自损，这就是所谓弱胜强。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三　事从细微处发生</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有形之类，大必起于小；行久之物，族必起于少。故曰：「天下之难事必作于易，天下之大事必作于细。」是以欲制物者于其细也，故曰：「图难于其易也，为大于其细也。」千丈之堤，以蝼蚁之穴溃；百尺之室，以突隙之烟焚。故曰：白圭之行堤也塞其穴，丈人之慎火也涂其隙，是以白圭无水难，丈人无火患。此皆慎易以避难，敬细以远大者也。</p><p>扁鹊见蔡桓公，立有间，扁鹊曰：「君有疾在腠理，不治将恐深。」桓侯曰：「寡人无。」扁鹊出。桓侯曰：「医之好治不病以为功。」居十日，扁鹊复见曰：「君之病在肌肤，不治将益深。」桓侯不应。扁鹊出。桓侯又不悦。居十日，扁鹊复见曰：「君之病在肠胃，不治将益深。」桓侯又不应。扁鹊出。桓侯又不悦。居十日，扁鹊望桓侯而还走，桓侯故使人问之。扁鹊曰：「疾在腠理，汤熨之所及也；在肌肤，鍼石之所及也；在肠胃，火齐之所及也；在骨髓，司命之所属，无柰何也。今在骨髄，臣是以无请也。」居五日，桓侯体痛，使人索扁鹊，已逃秦矣。桓侯遂死。故良医之治病也，攻之于腠理。此皆争之于小者也。夫事之祸福亦有腠理之地，故圣人蚤从事焉。</p><p>昔晋公子重耳出亡，过郑，郑君不礼。叔瞻谏曰：「此贤公子也，君厚待之，可以积德。」郑君不听。叔瞻又谏曰：「不厚待之，不若杀之，无令有后患。」郑君又不听。及公子返晋邦，举兵伐郑，大破之，取八城焉。晋献公以垂棘之璧假道于虞而伐虢，大夫宫之奇谏曰：「不可。唇亡而齿寒，虞、虢相救，非相德也。今日晋灭虢，明日虞必随之亡。」虞君不听，受其璧而假之道。晋已取虢，还，反灭虞。此二臣者皆争于腠理者也，而二君不用也。然则叔瞻、宫之奇亦虞、郑之扁鹊也，而二君不听，故郑以破、虞以亡。故曰：「其安易持也，其未兆易谋也。」</p><p>昔者纣为象箸而箕子怖，以为象箸必不加于土铏，必将犀玉之杯；象箸玉杯必不羮菽藿，必旄、象、豹胎；旄、象、豹胎必不衣短褐而食于茅屋之下，则锦衣九重，广室高台。吾畏其卒，故怖其始。居五年，纣为肉圃，设炮烙，登糟丘，临酒池，纣遂以亡。故箕子见象箸以知天下之祸，故曰：「见小曰明。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">腠理：</span>皮肤、肌肉的纹理与间隙。这里也借指事变初起的细处。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">汤熨：</span>热汤熨敷，即热敷。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">火齐：</span>用火煎制或调制的药。齐读 jì。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">司命：</span>古人观念中掌管寿命的神。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">土铏：</span>陶制的盛羹器。铏读 xíng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>凡有形的东西，必从小变大。凡绵延长久的事物，必从少逐渐积聚。所以说：「天下的难事必须从容易处做起，天下的大事必须从细小处做起。」要控制事物的变化，就要在它还细微的时候着手，所以说：「在它尚易处理时谋划难事，在它还细微的时候做好大事。」千丈长堤，因为蝼蚁打洞而崩溃。百尺高的房屋，由于烟从烟囱缝隙中冒出而烧毁。因此白圭巡视堤防，就堵上蚁穴。谨防火患的老人会抹上泥封住烟囱的裂缝。白圭没有遭遇水患，老人没有遭遇火灾。这都是谨慎对待易处置的事，免去了后来的困难，认真对待细微处，远离大祸。</p><p>扁鹊拜见蔡桓公，站了一会儿，说：「您有病在皮肤的纹理间，不加治疗，怕会深入。」桓侯说：「我没有病。」扁鹊出去后，桓侯说：「医生喜欢给没病的人治病，算作自己的功劳。」过了十天，扁鹊再见，说病已到了肌肤，不治疗会更深。桓侯不回答，扁鹊出去后桓侯很不高兴。又过了十天，扁鹊来见，说病到了肠胃，不治会更深。桓侯仍不作答，扁鹊出去后，桓侯又不高兴。再过十天，扁鹊远望见桓侯，转身就走。桓侯特地派人去问，扁鹊说：「病在皮肤纹理间，热汤熨敷所能及。在肌肤，针刺砭治所能及。在肠胃，汤药所能及。进了骨髓，归司命掌管，无能为力。如今病在骨髓，我便不再请治。」五天后，桓侯身痛，派人寻找扁鹊，他已逃往秦国。桓侯就死了。良医治病，在病至皮肤纹理之间便着手。这就是在细小处力争。祸福也有好比皮肤纹理的开端，圣人便早早着手。</p><p>从前晋国公子重耳流亡，经过郑国，郑君没有以礼相待。叔瞻劝说：「这是贤明的公子，您厚待他，可以积德。」郑君不听。叔瞻又说：「既不肯厚待他，便不如杀了他，免留后患。」郑君也不听。等重耳返回晋国，就领兵讨伐郑国，大败郑军，夺取八座城。晋献公拿垂棘的玉璧，请虞国借道去讨伐虢国。大夫宫之奇劝说：「不可。嘴唇没了，牙齿就冷。虞虢互相救援，是出于相互依存，无须彼此感恩。今日晋灭虢，明日虞国必然跟着灭亡。」虞君不听，收下玉璧，把道路借给晋国。晋吞并了虢，回师又灭了虞。这两位臣子都在祸患初现时力争，两位君主却不听从。叔瞻、宫之奇就是郑、虞两国的扁鹊。两国国君不听，所以郑遭战败，虞遭灭亡。故说：「局面安稳的时候容易维持，祸患尚未显露的时候容易谋划。」</p><p>从前商纣王用象牙筷子，箕子害怕起来。用象牙筷子，食具就不会再用陶器，必会改用犀角和玉做的杯子。用象牙筷子和玉杯，就不会喝豆叶羹，必会换成旄牛、象肉和豹胎。吃这些珍馐，便不会穿短粗衣、在茅屋下用餐，必会层层穿上华服，住上宽阔的宫室，登上高台。箕子担心最后的后果，所以一开始就害怕。五年后，纣王设置肉圃、炮烙的酷刑，登上酒糟堆成的山丘，俯临酒池，终于就此灭亡。箕子见到象牙筷子，便预见将来的祸患，所以说：「能看见细微处，叫作明。」</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四　守柔与顺物</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>勾践入宦于吴，身执干戈为吴王洗马，故能杀夫差于姑苏。文王见詈于王门，颜色不变，而武王擒纣于牧野。故曰：「守柔曰强。」越王之霸也不病宦，武王之王也不病詈。故曰：「圣人之不病也，以其不病，是以无病也。」</p><p>宋之鄙人得璞玉而献之子罕，子罕不受。鄙人曰：「此宝也，宜为君子器，不宜为细人用。」子罕曰：「尔以玉为宝，我以不受子玉为宝。」是鄙人欲玉，而子罕不欲玉。故曰：「欲不欲，而不贵难得之货。」</p><p>王寿负书而行，见徐冯于周涂。冯曰：「事者，为也。为生于时，知者无常事。书者，言也。言生于知，知者不藏书。今子何独负之而行？」于是王寿因焚其书而儛之。故知者不以言谈教，而慧者不以藏书箧。此世之所过也，而王寿复之，是学不学也。故曰：「学不学，复归众人之所过也。」</p><p>夫物有常容，因乘以导之。因随物之容，故静则建乎德，动则顺乎道。宋人有为其君以象为楮叶者，三年而成。丰杀茎柯，毫芒繁泽，乱之楮叶之中而不可别也。此人遂以功食禄于宋邦。列子闻之曰：「使天地三年而成一叶，则物之有叶者寡矣。」故不乘天地之资而载一人之身，不随道理之数而学一人之智，此皆一叶之行也。故冬耕之稼，后稷不能羡也；丰年大禾，臧获不能恶也。以一人力，则后稷不足；随自然，则臧获有余。故曰：「恃万物之自然而不敢为也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">见詈：</span>被人辱骂。詈读 lì。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">璞玉：</span>未经雕琢的玉。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">周涂：</span>大道。涂通「途」。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">丰杀：</span>粗大与细小，杀读 shài。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">臧获：</span>古代对奴婢的称呼。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>勾践到吴国服役，亲自操持兵器、为吴王照料车马，终于能在姑苏杀死夫差。周文王在商王门前受辱，脸色不变，后来他的儿子周武王在牧野擒住纣王。故说：「持守柔弱叫作强。」越王称霸，不把曾在吴国服役当成耻辱。武王称王，也不把父亲曾遭辱骂当成耻辱。故说：「圣人之所以没有祸患，在于不把它视为祸患，因此没有祸患。」</p><p>宋国一位乡野人得到一块未雕琢的玉，献给子罕。子罕不收。乡野人说：「这是宝物，应当给君子制器，不适合我们小民使用。」子罕说：「你把玉当宝，我把不收你的玉当宝。」乡野人想要玉，子罕却不求玉。故说：「想要的是不贪求，不看重难得的财货。」</p><p>王寿背着书行路，在大路上遇到徐冯。徐冯说：「事情是行动。怎么行动取决于时机，有才智的人没有永远沿用的做法。书里是言论，言论产生于才智，有才智的人不靠收藏书籍。怎么唯独你背着书走呢？」王寿于是烧掉自己的书，跳起舞来。所以有才智的人不靠言谈授教，有智慧的人不靠把书藏在箱子里。这是世人反而忽略了的，王寿复归于此，也就是学人们向来不学的。故说：「学习众人不学的，回到众人忽略的地方。」</p><p>万物各有常态，依循它的情势来引导。顺着事物原有的状态，静处便立足于德，行动便合乎道。宋国有个人用象牙给国君做楮树叶，三年才做成。叶柄叶片有粗有细，叶上的细毛纤毫可辨，润泽美观，混进真楮叶中也不能分辨。此人在宋国因此得了俸禄。列子听说后道：「假使天地三年才生一片叶子，有叶子的东西就少了。」不借天地赋予的条件，单靠个人身体承担。不循事物本有的道理，只去学个人的智巧，便都是雕刻一片叶子这样的行为。冬天耕种的庄稼，连后稷也不能让它丰收。丰年长得高大的稻禾，连奴仆也不能让它变坏。单靠个人的力气，后稷也不够。顺自然的条件，连奴仆也绰绰有余。故说：「依靠万物本来的情状，于其中不敢妄作。」</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">五　内明、借力与待时</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>空窍者，神明之户牗也。耳目竭于声色，精神竭于外貌，故中无主。中无主，则祸福虽如丘山，无从识之。故曰：「不出于户，可以知天下；不闚于牗，可以知天道。」此言神明之不离其实也。</p><p>赵襄王学御于王子于期，俄而与于期逐，三易马而三后。襄王曰：「子之教我御，术未尽也？」对曰：「术已尽，用之则过也。凡御之所贵：马体安于车，人心调于马，而后可以进速致远。今君后则欲逮臣，先则恐逮于臣。夫诱道争远，非先则后也，而先后心皆在于臣，上何以调于马？此君之所以后也。」白公胜虑乱，罢朝，倒杖而策锐贯顊，血流至于地而不知。郑人闻之曰：「顊之忘，将何不忘哉！」故曰：「其出弥远者，其智弥少。」此言智周乎远，则所遗在近也。是以圣人无常行也。能并智，故曰：「不行而知。」能并视，故曰：「不见而明。」随时以举事，因资而立功，用万物之能而获利其上，故曰：「不为而成。」</p><p>楚庄王莅政三年，无令发，无政为也。右司马御座而与王隐曰：「有鸟止南方之阜，三年不翅，不飞不鸣，嘿然无声，此为何名？」王曰：「三年不翅，将以长羽翼；不飞不鸣，将以观民则。虽无飞，飞必冲天；虽无鸣，鸣必惊人。子释之，不谷知之矣。」处半年，乃自听政。所废者十，所起者九；诛大臣五，举处士六，而邦大治。举兵诛齐，败之徐州，胜晋于河雍，合诸侯于宋，遂霸天下。庄王不为小害善，故有大名；不蚤见示，故有大功。故曰：「大器晩成，大音希声。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">户牗：</span>门户和窗户。牖读 yǒu。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">王子于期：</span>战国时以善于驾车著称的人。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">顊：</span>下巴。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">隐：</span>隐语、谜语。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">不谷：</span>古代一些诸侯的谦称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>耳目等孔窍是精神知觉的门窗。耳目在声色上耗竭，精神在外在形貌上耗竭，心里就失去主宰。心中没有主宰，祸福即使像丘山那样显眼，也无从辨别。故说：「不用迈出门户，便可以知道天下的事。不用窥望窗外，便可以知道天道。」这是说精神知觉不脱离它的根本。</p><p>赵襄王向王子于期学驾车，不久便和他竞跑。换了三次马，三次都落在后面。襄王问：「你教我驾车，还没有把本领全教给我吧？」于期说：「我全教了，用得不妥。驾车的要领在于马匹与车配合妥帖，人的心意又与马相协调，这样才能跑得快、到得远。如今您落后想追上我，领先又怕我追上。赶车竞跑，领先或落后是常事，无论先后您的心思都在我身上，怎么能同马相协调？您因此落后。」白公胜谋划作乱，退朝时倒拿着手杖，杖尖刺穿了下巴，血流到地上仍不知道。郑人听说后说：「连下巴都忘了，还有什么会不忘呢！」故说：「出得越远，智虑所得越少。」意思是把心智都用在远处，遗漏的就在近旁。圣人没有固定不变的行动方式，能把众人的智慧合起来，所以说「不行而知」。能把众人的观察结合起来，所以说「不见而明」。随着时机举事，靠已有条件成功，借万物的能力而居其上享受成果，所以说「不为而成」。</p><p>楚庄王执政三年，没有发号施令，也没有处置政事。右司马上前侍坐，拿谜语问他：「有只鸟落在南方的土山上，三年不展翅，不飞也不叫，悄无声息，是什么鸟？」庄王说：「三年不展翅，是为了长成羽翼。不飞不鸣，是为了观察民间情形。它虽还没有飞，一飞必然冲天，虽还没有叫，一叫必会惊人。你且放下，我已经知道了。」过了半年，庄王亲自处理政事。废除十项旧政，推行九项新措施，惩处五位大臣，擢升六位未出仕的士人，楚国大治。他出兵攻齐，在徐州击败齐军，在河雍战胜晋军，在宋国会合诸侯，遂称霸天下。庄王没有因小事妨害大作为，因而得到大名。没有早露端倪，因而建立大功。所以说：「大器迟成，大音少声。」</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">六　明于自见，强于自胜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>楚庄王欲伐越，杜子谏曰：「王之伐越，何也？」曰：「政乱兵弱。」杜子曰：「臣愚患之。智如目也，能见百步之外而不能自见其睫。王之兵自败于秦、晋，丧地数百里，此兵之弱也；庄蹊蹻为盗于境内而吏不能禁，此政之乱也。王之弱乱，非越之下也，而欲伐越，此智之如目也。」王乃止。故知之难，不在见人，在自见。故曰：「自见之谓明。」</p><p>子夏见曾子。曾子曰：「何肥也？」对曰：「战胜，故肥也。」曾子曰：「何谓也？」子夏曰：「吾入见先王之义则荣之，出见富贵之乐又荣之，两者战于胷中，未知胜负，故臞。今先王之义胜，故肥。」是以志之难也，不在胜人，在自胜也。故曰：「自胜之谓强。」</p><p>周有玉版，纣令胶鬲索之，文王不予；费仲来求，因予之。是胶鬲贤而费仲无道也。周恶贤者之得志也，故予费仲。文王举太公于渭濵者，贵之也；而资费仲玉版者，是爱之也。故曰：「不贵其师，不爱其资，虽知大迷，是谓要妙。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">庄蹊蹻：</span>通行底本字形如此，常见人名作「庄蹻」。蹻读 jué。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">臞：</span>瘦，读 qú。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">玉版：</span>玉制的版，可以用来书写或刻记，也是宝物。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">其师／其资：</span>此篇把「师」落实为文王礼遇的太公，把「资」落实为周利用的费仲。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">要妙：</span>精要深微之处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>楚庄王想攻打越国，杜子进谏说：「您为什么要攻打越国？」庄王说：「它政治混乱，军队弱小。」杜子说：「我见识浅，为此担忧。智虑如同眼睛，眼睛能看见百步以外的东西，却无法看见自己的睫毛。您的军队屡败于秦、晋，失地数百里，这是楚国军队弱小。庄蹻在国内聚众作乱，官吏不能制止，这是楚国政治混乱。您的弱与乱并不比越国轻，却想攻打越国，这就是智虑如同眼睛的例子。」庄王于是罢兵。因此，认识事理的难处在看清自己。所以说：「能看清自己叫作明。」</p><p>子夏拜见曾子。曾子问：「你怎么胖了？」子夏说：「打胜仗了，所以胖了。」曾子问是什么意思。子夏说：「我在家看到先王的义理，会心向往之。出门见到富贵的享乐，也会心向往之。这两种念头在心中交战，分不出胜负，所以我瘦了。现在先王的义理取胜，所以我胖了。」立定志向，难在战胜自己。所以说：「能战胜自己叫作强。」</p><p>周有一件玉版。商纣王命胶鬲去索取，周文王没有给。费仲来索取，文王就交给他。胶鬲贤明，费仲无道。周不愿意见到商的贤臣得志，所以把玉版给了费仲。文王在渭水边举用太公，是看重他。用玉版资助费仲，是刻意利用他。故说：「不尊重可以为师的人，不珍惜可以凭借的人，即使聪明也会陷入大迷惑。这叫作深微的关键。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>依维基文库通行点校录文简化字形，按引文与故事的关联分六节。在扁鹊故事起处分段，以便对照。</p><p>参照四部丛刊本卷七《喻老第二十一》。两本文字有异，如通行录文「赵襄王」及「庄蹊蹻」保留底本字样，今译对后者采用常见人名写法「庄蹻」。</p><p>原篇自用《老子》异文，按原篇保留「罪莫大于可欲」等，不依其他传本改引文。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/韓非子/喻老">《韩非子·喻老》通行点校录文</a>：原文底本。</li><li><a href="https://zh.wikisource.org/wiki/韓非子_%28四部叢刊本%29/卷第七">《韩非子》四部丛刊本卷七</a>：景上海涵芬楼藏景宋钞校本，参校知足、鱼不脱渊、扁鹊等段。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

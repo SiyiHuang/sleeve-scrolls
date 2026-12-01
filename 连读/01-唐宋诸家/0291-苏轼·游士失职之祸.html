@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>游士失职之祸 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">游士失职之祸</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《东坡志林》卷五 · 论古</span></p>
+  <p class="book-intro">从诸侯养士说起，苏轼追问六国苛虐百姓却能久存、秦统一后却迅速覆亡的原因。他认为，失去制度位置的才智之士会转而反抗，这正是秦废弃养士又无法安置游士所留下的隐患。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>游士与养士的规模</span></a></li><li><a href="#section-002"><span>先王给才智之士安排位置</span></a></li><li><a href="#section-003"><span>秦使游士失去出路</span></a></li><li><a href="#section-004"><span>汉初宽容宾客及先王教养</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">游士与养士的规模</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>春秋之末，至于战国，诸侯卿相皆争养士。自谋夫说客、谈天雕龙、坚白同异之流，下至击剑扛鼎、鸡鸣狗盗之徒，莫不宾礼，靡衣玉食以馆于上者，何可胜数。越王句践有君子六千人；魏无忌，齐田文，赵胜、黄歇、吕不韦，皆有客三千人；而田文招致任侠奸人六万家于薛，齐稷下谈者亦千人；魏文侯、燕昭王、太子丹，皆致客无数。下至秦、汉之间，张耳、陈馀号多士，宾客厮养皆天下豪杰，而田横亦有士五百人。其略见于传记者如此，度其馀，当倍官吏而半农夫也。此皆奸民蠹国者，民何以支而国何以堪乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">谈天雕龙：</span>《史记·孟子荀卿列传》所谓“谈天衍，雕龙奭”，指稷下善论辩的邹衍、驺奭。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">坚白同异：</span>战国名家辩论所涉及的概念。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">厮养：</span>地位低的杂役。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">薛、稷下：</span>薛是田文的封地；稷下是战国齐招集学士的地方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从春秋末年到战国，诸侯卿相争相供养士人。从谋士、说客，谈论天道、雕饰文辞的人，争辩坚白、同异的人，到击剑、举鼎、学鸡叫、钻狗洞的技术之士，无不受宾客之礼。获供给美衣好饭、安置于权贵家的，有多少能数得清？越王句践有君子六千人；魏无忌、齐田文、赵胜、黄歇、吕不韦都养客三千人。田文还招来游侠和不法之徒六万家居于薛。齐国稷下善谈之士有千人。魏文侯、燕昭王、燕太子丹也都招来宾客无数。直到秦汉之际，张耳、陈馀以拥有众多士人闻名，连宾客中的杂役都是天下豪杰，田横也有士五百人。这是传记可略见的情形。推估没有记载的，还会是官吏的两倍，农夫的一半。这些人是扰民害国之辈，民间怎么供养得起，国家又怎么经受得住呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">先王给才智之士安排位置</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>苏子曰：此先王之所不能免也。国之有奸也，犹鸟兽之有鸷猛，昆虫之有毒螫也。区处条理，使各安其处，则有之矣；锄而尽去之，则无是道也。吾考之世变，知六国之所以久存而秦之所以速亡者，盖出于此，不可以不察也。夫智、勇、辨、力，此四者，皆天民之秀杰者也。类不能恶衣食以养人，皆役人以自养者也，故先王分天下之贵富与此四者共之。此四者不失职，则民靖矣。四者虽异，先王因俗设法，使出于一：三代以上出于学，战国至秦出于客，汉以后出于郡县吏，魏、晋以来出于九品中正，隋、唐至今出于科举，虽不尽然，取其多者论之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">辨：</span>同“辩”，言辞论说的才能。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">不失职：</span>使各类人才有职业、地位或可发挥作用的途径。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">九品中正：</span>魏晋设置中正官分等评量人物，以供选任。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>苏子说：这是先王也不能使之绝迹的事。国家有行为不轨的人，如同鸟兽有凶猛的、昆虫有螫人之毒。从制度上分门别类，安排他们各得其所，这可以办到；连根铲除干净，没有这种办法。我考察世代变迁，知道六国能长存而秦很快灭亡，大概就是因为这个缘故，不能不弄清楚。智谋、勇武、论辩、气力，这四种人才，都是民间出众的。大抵不能自己穿粗衣、吃粗食而供养别人，总要靠别人劳动供养自己。所以先王把天下的尊贵富裕分一些给这四种人，使他们都有位置，民间就安定了。四类人虽然不同，先王根据风俗订出制度，使他们有统一的出路。夏商周三代及更早通过学校，战国至秦通过充当宾客，汉以后通过郡县任吏，魏晋以来通过九品中正，隋唐到当时通过科举。虽非人人如此，就以多数情况来谈。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">秦使游士失去出路</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>六国之君虐用其民，不减始皇、二世，然当是时，百姓无一人叛者，以凡民之秀杰者多以客养之，不失职也。其力耕以奉上，皆椎鲁无能为者，虽欲怨叛，而莫为之先，此其所以少安而不即亡也。始皇初欲逐客，因李斯之言而止。既并天下，则以客为无用，于是任法而不任人，谓民可以恃法而治，谓吏不必才取，能守吾法而已。故堕名城，杀豪杰，民之秀异者散而归田亩。向之食于四公子、吕不韦之徒者，皆安归哉？不知其能槁项黄馘以老死于布褐乎？抑将辍耕太息以俟时也？秦之乱虽成于二世，然使始皇知畏此四人者，有以处之，使不失职，秦之亡不至若是速也。纵百万虎狼于山林而饥渴之，不知其将噬人，世以始皇为智，吾不信也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">椎鲁：</span>质朴迟钝。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">槁项黄馘：</span>脖颈消瘦，面色发黄。此处馘指脸面，音 xù。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">布褐：</span>粗布衣，指平民的处境。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>六国君主虐使百姓，不亚于秦始皇、秦二世，可当时百姓没有一个带头反叛的，因为民间才干出众的人多半作为宾客得到供养，没有失去位置。种地供养他们的，都是迟钝而做不成事的人，纵然心存怨恨、想要反叛，也没人领头，所以能够稍安，没有立即亡国。秦始皇起初想驱逐客卿，听了李斯的话才作罢。统一天下以后，他认为宾客没有用处，便依靠法令而不依靠人才，以为百姓可靠法令治理，做官不必挑选有才的，能遵守自己的法令就够了。因此拆毁大城，诛杀豪杰，民间才智特秀的人散回田野。原先受四公子、吕不韦供养的人，都要到哪儿去？他们会颈瘦面黄，穿着粗布直到老死吗？还是会停止耕作，长吁短叹，等待时机呢？秦的动乱虽在二世时形成，如果始皇知道敬畏这四类人，找到办法安置他们，让他们各得其所，秦不至于灭亡得这么快。把百万虎狼放到山林，使它们饥渴，还看不出它们将要咬人。世人认为秦始皇聪明，我不信。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">汉初宽容宾客及先王教养</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>楚、汉之祸，生民尽矣，豪杰宜无几，而代相陈豨从车千乘，萧、曹为政，莫之禁也。至文、景、武之世，法令至密，然吴王濞、淮南、梁王、魏其、武安之流，皆争致宾客，世主不问也。岂惩秦之祸，以为爵禄不能尽縻天下士，故少宽之，使得或出于此也耶？若夫先王之政则不然，曰：“君子学道则爱人，小人学道则易使也。”呜呼，此岂秦、汉之所及也哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">陈豨：</span>汉初代相，曾招养宾客，随从车多至千乘。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">淮南、梁王、魏其、武安：</span>此处指汉初至武帝时养客的宗室和重臣，包括淮南王刘安、梁孝王刘武、魏其侯窦婴、武安侯田蚡。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">縻：</span>羁系、笼络。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>楚汉战乱，百姓死伤殆尽，照说也剩不了多少豪杰。可是代相陈豨的随从车队竟多到一千乘，萧何、曹参执政，也没有禁止。到了文帝、景帝、武帝时期，法令极为严密，而吴王刘濞、淮南王、梁王、魏其侯、武安侯之类还是争着招揽宾客，皇帝也不加过问。难道是吸取了秦的教训，知道不能靠官爵俸禄网尽天下的士人，所以稍加放宽，让一部分人由这条路获得出身吗？至于先王的政治，则又不是这样。《论语》说：“地位高的人学习道理，就懂得爱人；普通人学习道理，就容易按正道做事。”唉，这哪里是秦、汉所能达到的！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《东坡志林》卷五录文，参校明焦竑评本。人数及对士、民的评价照录为苏轼的叙述与判断，相关人物和制度可查所列史传。“馘”在“黄馘”中指面部，和取耳计功的 guó 不同。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%9D%B1%E5%9D%A1%E5%BF%97%E6%9E%97/%E5%8D%B7%E4%BA%94#%E9%81%8A%E5%A3%AB%E5%A4%B1%E8%81%B7%E4%B9%8B%E7%A6%8D">维基文库录文｜《东坡志林·游士失职之祸》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902079142293/chapter/1ln2dzvvaemnm">明焦竑评本｜《东坡先生志林》卷五</a>：参校古籍影印录文，评语与正文分开</li><li><a href="https://zh.wikisource.org/wiki/史記/卷074">《史记·孟子荀卿列传》</a>：稷下学士与“谈天”“雕龙”</li><li><a href="https://zh.wikisource.org/wiki/史記/卷075">《史记·孟尝君列传》</a>：田文与门客事</li><li><a href="https://zh.wikisource.org/wiki/史記/卷093">《史记·韩信卢绾列传》</a>：陈豨随从甚众的记述</li><li><a href="https://zh.wikisource.org/wiki/論語/陽貨">《论语·阳货》</a>：篇末所引子游复述孔子之言</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

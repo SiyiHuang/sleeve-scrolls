@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="墨翟及墨家后学"/>
+<title>墨子·非命下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAR8AA0AAAAABtwAAAQwAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYU5HCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhvyBRGVnHlAfhbYjS8FD4m6LWubMuKFWJLRO4nNwRBqxSGPhfEixmAbQbRWVs88ovoAC5MoIHIE5IBlhAdWgC76ZRQ6oNvnnx9n05ur0lwZ15R/nI4cqdCPNe1qLr+wadm9rbToOh4QL3TZAD8AqxIZQcYCGv1+a7HGkIkvYuqXkO+a7/+/n/zof1skRtuGPJHIu+R7vo2qKNI+4QSH2ZQNPLE9dBsGrMKuy86hLImI6rkbLPfo3aIxLcYVHcWgK919xeAoOEkeNhfssjfzzxO6PpQPudzy380dtBPRR5QmNZaUdaO7xteNKs1oxkBERcPYmbpv3ZwfM9WMxLqjerKn4+jc5Le9PaRx/NVg68izAlaLlYe2fXNFQDM1QXHHt8LQjB6kJKT40fCxONde3ik0QGzjEXw/anuBnhpA24jGqkTnMWmkzSCzMlbWHjNn562ChcezbrPP4jMHLAFr0Bpi64bhEmHXgy1YfueNDn9+wcfnNsa07V1R+l7RgyqqR0KlOxX7ZDQGoxeeko/pvF52i/AiX95NOCAyspT1ZwKpYDIY8SOWRkp+fzOSMPk/A6Yw9Jw6SS8unoxwrLIH9Xx/y7jsvv/S0vZkbOplFLZLa8PIKyCpsAjYRitAJjNcz/z+a69tZAfAS14fohaqhauN58kjwm+kfGl/JpA2JRIb0V48RSSKRxGDgsag4SsFQ7fg5O2cnTW/IK3FgGdk89raCfuymYNdS8gcMAVM/k/vp+fDbYKbTIlWaEgMioCM5tbfxg9l42KyFfLnw07Xg/ORSR1Pjudm9hePvVGKq3ElwUCllnJSAYuaycBZ8Dxw7r8E2nfdcvBm8K58587ZCQcy0Reflj3eq/cY05FV1j3YTsDPorJ/DxTFSnIIS6vtN1FfOXV4erSbrC5HHTFn7MLjjOs8GV+4E95kJUr3FtC7jV684NaNufU5bzmf9mv7+MMQQI0xEoIzZ28uiG3fIHOIC8PAANA958+RESFdTgawoCqCWKvUpgGU8ZzEyKoF9x0wsGZWB1jIR/ggIP6lLgwTFCa4v3dSFmsTUlPFiyIYBLGQnr+LN4UQqKq8d/Vuf/C2sfOvKufvQOdF+BPMVxv4ytssB1kCwfS4v7enDa2m3kO0A5AcSyFhla15eZRVYznUqcMoJ3XS4Cg7t2GXgbrcaf/qCsNCfoPpQZQUAlOXrR6/qIGYE3lUrDuOgJNrToYREXFCYNoyJqMeKUaMOpvg1y2cEahgbQIEY186pW9rH7GFN7m/CMMi5jzdDfT2yFFwOqIhp6CsoI2lMH0xZiOKgDnFHGqUK3kTUN3p0yguipRIFWuq4Z9NZcTE1M3Uxt7B1tTOZXrr0YHIMnO5qiUfZJYN5YDSF4+Rl3O+qJiBkus3RyIK8SYHnipJjyaBv/108dP8XV89PwSxZYSyqg8=) format("woff2");unicode-range:U+2B7C3;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">墨子·非命下</h1>
+  <p class="book-meta">先秦　墨翟及墨家后学<span class="book-subtitle">《墨子·非命上／中／下》组篇之 3／3</span></p>
+  <p class="book-intro">本篇属于指南所列《墨子·非命上／中／下》。从「三法与史事」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下篇 · 三法与史事</span></a></li><li><a href="#section-002"><span>下篇 · 失政者怎样拿命开脱</span></a></li><li><a href="#section-003"><span>下篇 · 人还会不会尽力做事</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下篇 · 三法与史事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子墨子言曰：凡出言谈，则不可而不先立仪而言。若不先立仪而言，譬之犹运钧之上而立朝夕焉也，我以为虽有朝夕之辩，必将终未可得而从定也。是故言有三法。何谓三法？曰：有考之者，有原之者，有用之者。恶乎攷之？考先圣大王之事。恶乎原之？察众之耳目之请。恶乎用之？发而为政乎国家万民而观之。此谓三法也。</p><p>故昔者三代圣王禹汤文武方为政乎天下之时，曰：「必务举孝子而劝之事亲，尊贤良之人而教之为善。」是故出政施教，赏善罚暴。且以为若此，则天下之乱也，将属可得而治也；社稷之危也，将属可得而定也。若以为不然，昔桀之所乱，汤治之；纣之所乱，武王治之。当此之时，世不渝而民不易，上变政而民改俗。存乎桀纣而天下乱，存乎汤武而天下治。天下之治也，汤武之力也；天下之乱也，桀纣之罪也。若以此观之，夫安危治乱存乎上之为政也，则夫岂可谓有命哉？故昔者禹汤文武方为政乎天下之时，曰：「必使饥者得食，寒者得衣，劳者得息，乱者得治。」遂得光誉令问于天下，夫岂可以为命哉？故以为其力也。今贤良之人，尊贤而好功道术，故上得其王公大人之赏，下得其万民之誉，遂得光誉令问于天下，亦岂以为其命哉？又以为力也。然今执有命者，不识昔也三代之圣善人与？意亡昔三代之暴不肖人与？若以说观之，则必非昔三代圣善人也，必暴不肖人也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">耳目之请：</span>请通情，指人们见闻的实况。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">将属：</span>将要。此句说局势有望转治、转安。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">令问：</span>好名声。问通闻。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>墨先生说，凡发表言论，不能不先有准则。没有准则便说话，好比在转动的陶轮上竖标杆来辨东西，即使懂得如何辨别东西，终究无法取得可依的方位。因此说话有三法。哪三法？要考察，要查验，要施用。从哪里考察？考察先代圣王的事。在哪里查验？审察众人耳目接触到的实情。怎样施用？实行到邦国和百姓的治理当中，观察结果。这就是三法。</p><p>过去三代圣王禹、汤、文王、武王治理天下，说一定要推举孝子，勉励他们侍奉父母，尊重贤良，教养他们向善。因此发布政令，实行教化，对善行奖励，对暴行惩罚。这样做，天下的动乱就可以治理，国家的危难就可以平定。若以为不然，从前夏桀搞乱的天下，汤治理好了。商纣搞乱的天下，武王治理好了。在这两个时候，世道没有变，百姓也没有换，上面改变政令，百姓就改变风俗。在桀纣时天下乱，在汤武时天下治。天下治，是汤武努力的结果，天下乱，是桀纣的罪过。照这个事实看，安危治乱取决于当政者怎样施政，怎么能说由命决定呢？过去禹、汤、文、武治理天下，说一定要让饥饿者得食，寒冷者得衣，劳累者得休息，动乱得到治理。他们因此享有天下美好的声誉，怎么能说是命？是他们努力所得。如今天下的贤良者敬重贤人，重视实绩和治道，上有王公贵人嘉奖，下有百姓称赞，终于得到天下的好名声，怎么能说由命决定？这也是努力所得。现在那些宣扬有命的人，究竟继承的是从前三代的圣贤，还是三代暴虐不贤的人？照这么说，必定并非出于昔日的圣贤，而是出于暴虐不贤的人。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">下篇 · 失政者怎样拿命开脱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然今以命为有者，昔三代暴王桀纣幽厉，贵为天子，富有天下。于此乎不而矫其耳目之欲，而从其心意之辟，外之驱骋田猎毕弋，内湛于酒乐，而不顾其国家百姓之政。繁为无用，暴逆百姓，遂失其宗庙。其言不曰：「吾罢不肖，吾听治不强。」必曰：「吾命固将失之。」虽昔也三代罢不肖之民，亦犹此也。不能善事亲戚君长，甚恶恭俭而好简易，贪饮食而惰从事，衣食之财不足，是以身有陷乎饥寒冻馁之忧。其言不曰：「吾罢不肖，吾从事不强。」必曰：「吾命固将穷。」昔三代伪民，亦犹此也。</p><p>昔者暴王作之，穷人术之，此皆疑众迟朴，先圣王之患之也，固在前矣。是以书之竹帛，镂之金石，琢之盘盂，传遗后世子孙。曰：何书焉存？禹之《总德》有之，曰：「允不著惟天，民不而葆。既防凶心，天加之咎。不慎厥德，天命焉葆？」《仲虺之告》曰：「我闻有夏人矫天命于下，帝式是增，用爽厥师。」彼用无为有，故谓矫。若有而谓有，夫岂谓矫哉？昔者桀执有命而行，汤为《仲虺之告》以非之。《太誓》之言也，于《去发》曰：「恶乎君子，天有显德，其行甚章。为鉴不远，在彼殷王。谓人有命，谓敬不可行，谓祭无益，谓暴无伤。上帝不常，九有以亡；上帝不顺，祝降其丧。惟我有周，受之大帝。」昔纣执有命而行，武王为《太誓》《去发》以非之。曰：子胡不尚考之乎商周虞夏之记，从《卜简》之篇以尚皆无之也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">驱骋：</span>驱马奔走。本文依《群书治要》引文例和《墨子》同篇研究的通行字形书写。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">毕弋：</span>以网捕鸟兽，以系绳的箭射鸟。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">术：</span>通述，此处指传播、沿袭。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">葆：</span>保护。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">九有：</span>九州，泛指天下。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今主张命存在的人，起于三代的暴君桀、纣、幽王、厉王。他们贵为天子，富有天下，却不节制耳目的欲望，反顺着内心的邪僻，对外纵马打猎，张网放箭，对内沉溺酒色声乐，不管治理国家、百姓的政事。他们干了许多无益的事，暴虐对待百姓，终于丢掉宗庙。他们不说我无能不贤、不肯勤于治理，却一定说我命里本来就要失去。从前三代疲弱不肖的民众也一样。不能好好侍奉亲族和君长，极不喜欢恭敬节俭，喜欢怠慢苟且，贪吃喝又不努力做事，维持衣食的物资不足，落到挨饿受冻的地步。他们不说我无能不贤，劳动不努力，却一定说我命中注定穷。三代的虚伪之人，也是这个样子。</p><p>过去暴君创出这种说法，困穷的人跟着传播，迷惑了许多诚朴的人，先代圣王早就为此担忧。因此把说的话写在简帛、刻在金石与盘盂上，留传给后世子孙。有哪些书可证明呢？禹的《总德》说，诚实与否，上天知道。人若没有可取之处，便难获庇佑。即使隐藏恶意，上天也会加罪。不谨守自己的德行，又怎能获得天命的庇佑？《仲虺之告》说，我听说夏人假借天命号令下民，上帝厌弃这种做法，使他的军众失序。拿没有的东西说成有，所以叫假托。真有的说成有，怎么叫假托？从前桀奉行命定，汤用《仲虺之告》批驳他。《太誓》中的《去发》说，啊，诸位君子，上天的德行显明，它做的事很鲜明。镜鉴就在不远处，就是殷商的王。他说人有命定，恭敬不必做，祭祀没益处，残暴也害不了自己。上帝不再保他，九州因此丧亡。上帝不顺从他，于是降下亡国之祸。只有我们周接受上天的授命。昔日纣奉行命定，武王作《太誓》《去发》反对他。还有人说，何不考察商、周、虞、夏的记载，从《卜简》往上，并无命定的记载。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">下篇 · 人还会不会尽力做事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故子墨子曰：今天下之君子之为文学、出言谈也，非将勤劳其喉舌，而利其唇呡也，中实将欲为其国家邑里万民刑政者也。</p><p>今也王公大人之所以蚤朝晏退，听狱治政，终朝均分而不敢怠倦者，何也？曰：彼以为强必治，不强必乱，强必宁，不强必危，故不敢怠倦。今也卿大夫之所以竭股肱之力，殚其思虑之知，内治官府，外敛关市、山林、泽梁之利，以实官府，而不敢怠倦者，何也？曰：彼以为强必贵，不强必贱，强必荣，不强必辱，故不敢怠倦。今也农夫之所以蚤出暮入，强乎耕稼树蓺，多聚叔粟，而不敢怠倦者，何也？曰：彼以为强必富，不强必贫，强必饱，不强必饥，故不敢怠倦。今也妇人之所以夙兴夜寐，强乎纺绩织𫟃，多治麻丝葛绪，捆布縿，而不敢怠倦者，何也？曰：彼以为强必富，不强必贫，强必煖，不强必寒，故不敢怠倦。</p><p>今虽毋在乎王公大人，蒉若信有命而致行之，则必怠乎听狱治政矣，卿人夫必怠乎治官府矣，农夫必怠乎耕稼树艺矣，妇人必怠乎纺绩织𫟃矣。王公大人怠乎听狱治政，卿大夫怠乎治官府，则我以为天下必乱矣。农夫怠乎耕稼树蓺，妇人怠乎纺绩织𫟃，则我以为天下衣食之财将必不足矣。若以为政乎天下，上以事天鬼，天鬼不使；下以持养百姓，百姓不利，必离散不可得用也。是以入守则不固，出诛则不胜。故虽昔者三代暴王桀纣幽厉之所以失抎其国家，倾覆其社稷者，此也。</p><p>是故子墨子言曰：今天下之士君子，中实将欲求兴天下之利，除天下之害，当若执有命者之言，不可不强非也，曰：命者，暴王所作，穷人所术，非仁者之言也。今之为仁义者，将不可不察而强非者此也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">唇呡：</span>指嘴唇。呡是底本字形，个别录本写作吻。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">股肱：</span>腿与臂，泛指四肢。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">叔粟：</span>叔通菽，豆类。与粟并称指粮食。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">抎：</span>读 yǔn，与陨近，失落。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此墨先生说，如今世上的君子著文立论、发表言谈，并非只是要动喉、耍嘴皮，实在是想给邦国、城邑和百姓确立能够实行的刑法政令。</p><p>如今王公贵人早朝晚退，审理案件、处理政务，整朝分理事务而不敢懈怠，为什么？因为他们认为勤奋就能使国家安定，不努力就会混乱，勤奋就平安，不努力就危险，所以不敢偷懒。卿大夫竭尽四肢的力气，用尽心智，向内治理官府，向外征收关市、山林、水泽和鱼梁的收益以充实府库，而不敢懈怠，为什么？他们认为努力就会显贵，不努力便低贱，努力就会光荣，不努力便受辱，所以不敢懈怠。农夫早出晚归，勤于耕种，多收豆类和粮食而不敢懈怠，为什么？他们认为努力就会富足、吃饱，不努力就会贫穷、挨饿。妇人早起晚睡，努力纺纱织布，多加工麻、丝、葛线，成匹整理布帛而不敢懈怠，为什么？她们认为努力就会富足、穿暖，不努力就会贫穷、受冻。因此农夫和妇人都不敢懈怠。</p><p>如今即使先只说王公贵人，一旦相信有命并照着实行，就一定懈怠理政断狱，卿大夫一定懈怠治理官府，农夫一定懈怠耕种土地，妇人一定懈怠纺纱织布。王公贵人与卿大夫都懈怠，我看天下必然混乱。农夫妇人懈怠耕织，我看天下的衣食物资一定不足。如果拿这一套治理天下，向上事奉天和鬼神，天与鬼神不会护佑。向下养护百姓，百姓得不到好处，必然四处离散，不能再为国家效力。因此在内不能坚守，在外征讨不能取胜。古代三代暴君桀、纣、幽王、厉王之所以丢失国家、倾覆社稷，原因就在这里。</p><p>所以墨先生说，如今的士君子若诚心求兴天下之利、除天下之害，就不能不大力批判命定说。命定说是暴君创的、穷困者传述的，并非仁人的话。如今要实行仁义的人，不可不审察并力加批判，说的就是这件事。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《墨子·非命下》。</p><p>组篇导读　这三篇批驳一种认为富贫、治乱和寿夭都由「命」决定的主张。上篇提出检验言论的三表，中篇考察见闻、政治事例和文献，下篇推演官员或生产者一旦服从命定论，会怎样影响国家和生活。</p><p>组篇校读　底本为维基文库《非命》上、中、下三篇，全录传文。若干过长段落按论旨拆开，转为简体。下篇的异体字（U+22FDB）采用通行的「驱骋」，参照《群书治要》所引中篇平行语句及故宫博物院论文所引下篇校文。上篇列举文献后写「五者」，与前文数量不合。中篇旧书名及若干古书引文有讹脱。组篇保留底本字句，并在相应处按可辨明的语意译解。上、中、下对于「本」「原」「用」的说明略有不同，各按本篇译。</p><p>分节标题为编者所加。组篇词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E9%9D%9E%E5%91%BD%E4%B8%8A">维基文库《墨子·非命上》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E9%9D%9E%E5%91%BD%E4%B8%AD">维基文库《墨子·非命中》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E9%9D%9E%E5%91%BD%E4%B8%8B">维基文库《墨子·非命下》</a>：底本录文</li><li><a href="https://ctext.org/mozi-jiangu/fei-ming-shang/zhs">孙诒让《墨子闲诂·非命上》</a>：参校「仲虺之告」与命说背景</li><li><a href="https://ctext.org/mozi-jiangu/fei-ming-zhong/zh">孙诒让《墨子闲诂·非命中》</a>：参校「由文学」等处</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/d/da/NLC511-023031404016166-25855_%E7%BE%A4%E6%9B%B8%E6%B2%BB%E8%A6%81_7.pdf">《群书治要》卷三十四《墨子》节录</a>：参校「驱骋田猎」</li><li><a href="https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4348">国立故宫博物院《从战国秦汉出土文献用字再谈典籍「虐」字的几处异文》</a>：对读下篇「驱骋」「暴逆」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="晁错"/>
+<title>论贵粟疏 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论贵粟疏</h1>
+  <p class="book-meta">西汉　晁错</p>
+  <p class="book-intro">晁错从农户的生活代价讲到边地存粮。他要解释的是，法令给予农商的名分为何与现实收益相反，以及怎样借爵位和赎罪改变人们提供粮食的意愿。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>使百姓有生产资财的出路</span></a></li><li><a href="#section-002"><span>饥寒迫人，刑罚不足以留民</span></a></li><li><a href="#section-003"><span>轻便的贵重物与粮帛</span></a></li><li><a href="#section-004"><span>农户怎样陷入负债</span></a></li><li><a href="#section-005"><span>商人的收益与地方力量</span></a></li><li><a href="#section-006"><span>让纳粟得到实际回报</span></a></li><li><a href="#section-007"><span>用国家可授之爵充实边仓</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">使百姓有生产资财的出路</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣王在上而民不冻饥者，非能耕而食之，织而衣之也，为开其资财之道也。故尧、禹有九年之水，汤有七年之旱，而国亡捐瘠者，以畜积多而备先具也。今海内为一，土地人民之众不避汤、禹，加以亡天灾数年之水旱，而畜积未及者，何也？地有遗利，民有馀力，生谷之土未尽垦，山泽之利未尽出也，游食之民未尽归农也。民贫，则奸邪生。贫生于不足，不足生于不农，不农则不地著，不地著则离乡轻家，民如鸟兽，虽有高城深池，严法重刑，犹不能禁也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">食：</span>读 sì，给人吃。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">衣：</span>读 yì，给人穿衣。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">捐瘠：</span>困瘦、无所依恃而被弃的人。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">不避：</span>不逊于。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">遗利：</span>尚未开发利用的物产。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">地著：</span>定居在土地上。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">池：</span>护城河。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣王在上，百姓不受饥寒，不是因为圣王能亲自耕种来供他们吃、亲自纺织来供他们穿，而是为他们开辟获得物资的途径。所以尧、禹时有九年水灾，商汤有七年旱灾，国内却没有被抛弃的困瘦饥民，因为积储多，预先作好了准备。现在海内已经统一，土地和人口并不逊于商汤、大禹之时，又没有连年水旱的天灾，积储却不及他们，为什么呢？土地的收益还没用尽，百姓的劳力还有余，能生粮食的土地没有全部开垦，山林湖泽的物产没有全部开发，流动谋食的人没有全部回到农业。百姓贫穷，奸邪之事就会发生。贫穷出于物资不足，物资不足出于不从事农耕，不务农就不安定在土地上，不安定在土地上就容易离乡、看轻家园。到百姓像鸟兽般奔散时，即使有高城深壕、严法重刑，还是不能阻止。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">饥寒迫人，刑罚不足以留民</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫寒之于衣，不待轻暖；饥之于食，不待甘旨；饥寒至身，不顾廉耻。人情，一日不再食则饥，终岁不制衣则寒。夫腹饥不得食，肤寒不得衣，虽慈母不能保其子，君安能以有其民哉！明主知其然也，故务民于农桑，薄赋敛，广畜积，以实仓廪，备水旱，故民可得而有也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">轻暖：</span>轻软而保暖的衣服。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">甘旨：</span>美味食物。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">再食：</span>进食两次。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">薄赋敛：</span>减少向百姓征收的赋税。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">水旱：</span>水灾和旱灾。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人受冻时，只想有衣可穿，不等轻软暖和的衣服。人饥饿时，只想有东西可吃，不挑美味。饥寒迫到身上，就顾不得廉耻。就人的常情，一天不能吃两顿便挨饿，一年到头没有做衣服便受冻。肚子饿却找不到吃的，皮肤冷却得不到衣服，即便慈爱的母亲也不能保全自己的孩子，君主怎么能保有他的百姓！贤明的君主明白这个道理，所以使百姓从事农耕蚕桑，减轻赋税，广行积储，充实粮仓，预备水旱灾荒，这样才留得住百姓。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">轻便的贵重物与粮帛</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>民者，在上所以牧之，趋利如水走下，四方亡择也。夫珠玉金银，饥不可食，寒不可衣，然而众贵之者，以上用之故也。其为物轻微易臧，在于把握，可以周海内而亡饥寒之患。此令臣轻背其主，而民易去其乡，盗贼有所劝，亡逃者得轻资也。粟米布帛生于地，长于时，聚于力，非可一日成也；数石之重，中人弗胜，不为奸邪所利，一日弗得而饥寒至。是故明君贵五谷而贱金玉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">牧：</span>治理。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">臧：</span>通「藏」。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">把握：</span>手中可握，形容体积小。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">有所劝：</span>得到助长、诱因。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">中人弗胜：</span>体力一般的人担负不了。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>百姓趋向哪里，要看上位者怎样引导。人追逐利益如水流向低处，并不挑方向。珠玉金银，饿了不能吃，冷了不能穿，大家却看重它们，因为上位者拿它们作重要用途。它们小而轻，容易收藏，拿在一只手里，就可以凭它们走遍天下，不担心挨饿受冻。这样一来，臣下容易背弃君主，百姓容易离开故乡，盗贼受利欲鼓动，逃亡的人又得到便于携带的资财。粮食和布帛出于土地，随时节生长，靠劳力积聚，并非一天做得出来。几石粮的重量，普通人担不起，作奸的人不便拿它牟利，可一日得不到，人就会受饥冻。所以贤明的君主看重五谷，看轻金玉。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">农户怎样陷入负债</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今农夫五口之家，其服役者不下二人，其能耕者不过百亩，百亩之收不过百石。春耕夏耘，秋获冬臧，伐薪樵，治官府，给繇役；春不得避风尘，夏不得避暑热，秋不得避阴雨，冬不得避寒冻，四时之间亡日休息；又私自送往迎来，吊死问疾，养孤长幼在其中。勤苦如此，尚复被水旱之灾，急政暴虐，赋敛不时，朝令而暮改。当具有者半贾而卖，亡者取倍称之息，于是有卖田宅鬻子孙以偿责者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">夏耘：</span>夏季为庄稼除草。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">四时：</span>春夏秋冬。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">送往迎来：</span>迎送宾客及往来应酬。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">被：</span>遭遇。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">半贾：</span>按半价出售。「贾」同「价」。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">倍称之息：</span>向他人举债，付出倍增的利息。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">责：</span>通「债」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今一个五口农家，服公家徭役的不少于两人，能耕种的不超过百亩，百亩的收成不超过百石。春耕、夏锄、秋收、冬藏，还要砍柴、替官府办事、承担徭役。春天不能躲避风尘，夏天不能躲避暑热，秋天不能躲避阴雨，冬天不能躲避寒冻，一年四季没有一天休息。家中还得迎送宾客、吊丧问病、抚养孤儿和幼小的人。这样辛勤劳苦，仍然可能碰上水旱灾荒。政令又急又苛，征敛没有定期，早晨发的命令晚上就改。碰到急需拿出东西时，手里有的只能半价卖掉，手里没有的只得借债，担负加倍的利息。于是有人只能卖掉田地住宅，甚至卖儿孙抵债。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">商人的收益与地方力量</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>而商贾大者积贮倍息，小者坐列贩卖，操其奇赢，日游都市，乘上之急，所卖必倍。故其男不耕耘，女不蚕织，衣必文采，食必梁肉；亡农夫之苦，有仟伯之得。因其富厚，交通王侯，力过吏势，以利相倾；千里游敖，冠盖相望，乘坚策肥，履丝曳缟。此商人所以兼并农人，农人所以流亡者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">坐列：</span>列肆而居，在市廛设铺。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">奇赢：</span>余利，经营所得。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">仟伯：</span>通「阡陌」。这里指田亩收益。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">乘坚策肥：</span>乘坐坚车，策赶肥马。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">履丝曳缟：</span>脚穿丝鞋、身着细绢，形容富厚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>商人之中，大商人囤积货物取得加倍的息利，小商人开铺售卖，手里持有余利，天天奔走都市，遇到官府急需货物时，卖价一定翻倍。于是男人不用耕田，女人不用养蚕织布，穿的衣服一定华美，吃的一定是精粮和肉。他们不受农人的劳苦，却能得到田亩的收益。他们凭着丰厚的财力与王侯交往，力量超过官吏，凭利益相互倾轧，出游远至千里，一路上车盖相望，坐坚固的车，赶肥壮的马，穿丝鞋，拖着细绢袍。这就是商人兼并农民、农民流离逃亡的原因。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">让纳粟得到实际回报</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今法律贱商人，商人已富贵矣；尊农夫，农夫已贫贱矣。故俗之所贵，主之所贱也；吏之所卑，法之所尊也。上下相反，好恶乖迕，而欲国富法立，不可得也。方今之务，莫若使民务农而已矣。欲民务农，在于贵粟；贵粟之道，在于使民以粟为赏罚。今募天下入粟县官，得以拜爵，得以除罪。如此，富人有爵，农民有钱，粟有所渫。夫能入粟以受爵，皆有馀者也；取于有馀，以供上用，则贫民之赋可损，所谓损有馀补不足，令出而民利者也。顺于民心，所补者三：一曰主用足，二曰民赋少，三曰劝农功。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">乖迕：</span>相逆、抵触。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">县官：</span>汉人常用来指朝廷或官府。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">拜爵：</span>授予爵位。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">渫：</span>散出，取得供求的流通出口。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">劝农功：</span>鼓励从事农耕。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今法令轻视商人，商人已经富贵了。法令尊崇农人，农人已经贫贱了。所以世俗尊贵的，正是君主轻贱的。官吏轻视的，正是法令尊崇的。上下相反，好恶相悖，还想使国家富裕、法令立得住，无法做到。当务之急，莫过于使百姓致力农业。要使他们致力农业，就要让粮食有价值。让粮食有价值的方法，是让百姓凭粮食取得奖赏或抵销罪责。现在可以招募天下人向官府缴纳粮食，交一定粮食即可授爵，也可以免罪。这样富人能得到爵位，农人能靠粮食得到钱，粮食也有流通销路。能够交粮以求爵的人都有余物。取有余者的粮食来供国家使用，就可以减少穷人的赋税。这就是削减有余、弥补不足，法令一发，百姓便得到好处。它顺着百姓的意愿，可以办到三件事：充足朝廷的用度，减少百姓的赋税，鼓励人们从事农业。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">用国家可授之爵充实边仓</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今令民有车骑马一匹者，复卒三人。车骑者，天下武备也，故为复卒。神农之教曰：“有石城十仞，汤池百步，带甲百万，而亡粟，弗能守也。”以是观之，粟者，王者大用，政之本务。令民入粟受爵至五大夫以上，乃复一人耳，此其与骑马之功相去远矣。爵者，上之所擅，出于口而亡穷；粟者，民之所种，生于地而不乏。夫得高爵与免罪，人之所甚欲也。使天下入粟于边，以受爵免罪，不过三岁，塞下之粟必多矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">复卒：</span>免除充当兵卒的义务。「复」读 fù。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">汤池：</span>沸水般难越的壕沟，形容城防坚固。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">五大夫：</span>秦汉二十等爵的第九级。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">擅：</span>独自掌有。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">塞下：</span>边塞地区。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在规定，百姓家中有一匹可供战车或骑乘的马，就可以免三人的兵役。战车、骑兵是国家的武备，所以可以据此免役。神农的训言说：「石头城墙高十仞，难以越过的壕沟宽百步，披甲的士兵有百万，若没有粮食，仍守不住。」由此可见，粮食是君主极重要的资用，是为政的基本事务。让民众交粮获爵，受爵达到五大夫或以上，才免一个人的兵役。这和一匹战马得到的回报相差很远。爵位是君主独掌的，口中说出便可授予，取用不尽。粮食是百姓种的，土地能生，不会没有来源。取得高爵和免除罪过，都是人们很想得到的。让天下人把粮交到边地，用粮食取爵、免罪，不到三年，边塞的粮必然多起来。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《汉书》卷二十四《食货志上》中「晁错复说上曰」所引的一篇为工作底本，止于「塞下之粟必多矣」。《古文观止》卷六单篇也以此为篇末。落实纳粟授爵之后「错复奏言」的第二次进言，在《汉书》紧接本篇记载，可另作政策后续阅读。</p><p>《汉书》「地有遗利」，《古文观止》作「地有馀利」，都是尚有未开发的收益。《汉书》「当具有者」，《古文观止》作「当其有者」，今译参考旧注把它理解为遇到急征时手头有货的农人。文中「仟伯」在选本写作「阡陌」，「亡」「臧」「责」等保留所据录文字形并随文释读。</p><p>尧、禹的洪水、商汤的旱灾及神农之训是晁错用以说理的古代传统。三年足边粮及农商分别所受的利益，是他据方案所作的推断。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7024%E4%B8%8A#上_食">《汉书》卷二十四《食货志上》</a>：工作底本与纳粟授爵的后续</li><li><a href="https://zh.wikisource.org/wiki/%E5%8F%A4%E6%96%87%E8%A7%80%E6%AD%A2/%E5%8D%B76#鼂錯論貴粟疏">《古文观止》卷六《鼂错论贵粟疏》</a>：参校独立篇范围及异文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

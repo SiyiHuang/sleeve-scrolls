@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="龚自珍"/>
+<title>古史钩沉论四 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAATAAA8AAAAACdQAAARsAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYN3GyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGG8oIEZWceUl+JMbGyh4zsU7sSrzssDpNPnAO4rGuvl4y417xi8KJOqqz7AYYgKB/OVcHyuycYlIAKHPpJuXtJOmB0C+k/Ks1tbdzKgqFwvEvbJSNcHHZC+1vgAsMCsGzbowqWWYNKEyV7qKbiHgJHiyU6anXXggBfPSlJy68NWtvLomCPcYpP1G5z3D0EpX7dgtloqAuHDFAsAsP7GbCRGU8AChcZCY7uVlbCvpmFuFEM5s4p4mujjhzuYjF1a+HeElbzzgWkqIgHNV9fhFvoLA4/zBAGCu4FCIS23iIoTML9Xi11rz0gyZk/paKJoPJuMDKbDKJyaxMFm3iXSn5Lb2nYnKHpDfuzPkpt26LlSUTOI6VsW+H2fesXCaHldN+GIFXxBPaY8Lf3ruv+AXf4RqxtXj10Qs9iahaWch790Ne17uVKt4pzlc4K8aZ8G+Qimp8jcP/Ok1NvcG8DMJ5EKh10KIGqGOyxl9stPSjsQnUqK/XE+nH919TJ+B3WRCUiGoeanolLYlJq+dNcR8cYkvmHXblBbsy/N1+xS68JsuopYPWjl3rS0mYMWNAc/s/z4LBGZpMXXM9i33Ka5/t8Nq096TqlM8x9oaS06ds8KaJKZo1gBLxR5isVu6lplykyZbuWjkyeWL0/xgjtTQK8uusGtkCdsbnKRntvt7QmJS+KaVq2gW8/VOy1UopWbP4uvFbhqwcdeXxpX/HbZcvtecr0857vOuFFlsHnXocP2p7ga8D9vj+BBEgQEYyI4fsIB8uAMcBgLi8JrUPoSwtS8vSsrQsPVfpfoD9tX4hS3GDmq/aAg3Sf5LOFJdaoIJuAmMADXWa7OeJqs6r6MiZC9dcyQoIgMqi3gJZ8SCghwKgABcQjSYgmi2wZoQWQZV46D8VBAGUeGZ1ub+yS1jFfz6tfwC8Obq4lPhPZHSOdUfXBTQKAAHX3PQPoH+QkWz6DkJAwqSe+kVpCgrwMxyNuPxAS8i7hJy0dClCGTtTs2a6RJebnsx2ecjKL1eIWi2Bs4RSUm9lH4+s6qpqmkoa1cWbgCELeUEgy2YYkb5KKD8VZQz2u8o4EqjIKTvzIfSGwBmnEJ9PAwtM6ARJMR+j3CBFc5AQFZV1Ud3DgI0YnElvXdaonC6q6UJ6BhgPAvsK6At7oZZI7VReW1UD2RhaQGu5sDkozTPEBn9PIhgfpNi3H/Rwn4NDIQ1ZQCxkQQow7MUPX9oAexF8dO+zN72I4tjbADWMlw7QsZU2G6rtJWYwApUA5mgzhs7AsiUDjMpQg+Led0sXC3tXF1E7dHIytCtZmrbfe+8EjO3tTFrBMrpjwwydnk9gbQnD/kuQs0FqqxRdHC2AtcbEMDuCEp/jcHm5G49wa/OBQLSwbtfCOQQY6cSN6SvFGEmHjCCIa1KiegujFg8gYLPBGL1FIu/2EGLPWvBDYioa40Ly0JkksXOVLz7WvGtzRAyX8ZX4ysssliqb32IjLfDozFBcT5nk060bk7dZua4A8aX0vAAAAA==) format("woff2");unicode-range:U+233CC;font-display:swap;}
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAANYAA0AAAAABeQAAAMKAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYNCHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhv7BBEVlDyYHwnZKeZdHGrlSadjVeVkGk2d1iKEFFI8vO33du5MkSRBfHUVkyWQZcW2TgApWyE3P36B38/v7/267w5v8yfbEuT2ltQER8hNSmBeWig692Pb1dr2hcaQiRcxlWz7bpnQGDgnb20JEnnbga8S0dYB9NuAD3Th0wLfFCl+PdCX2h1ZXvIr61CWWBFs65jMgszE7IIwb+BFpETWSyuInE0UHPNoLhHx3uJM/sZbpOjh/tNKOfgIozUQ7ABhtJ6E0zqIdGKVB5uyd494fOwW/JppYSzePTWaPx/3l0p1UdZTmsBvDfaOfa6msKBQlbjxu6vJsMlJufV7LosVOQsp2ByjvfFjlN/T2N3Q2dje2Nrc3Eoinc2mPWgFR46i0Uc8TA31DfYnD9kdDWPzEjB8cxtOzkcwi72oKfwODMW13dRNPgIOeFzYPNpc14LMwi+8Mn+eVlKJzOEjeHVzLwtVepkZHcZ8QzIGBv+mkzU+dEFKAWQtd+No3JilyeOqMrDDb9Caw0FKAcAsyzEzwOn6AsPXsLkvyjIO673AHq4PwQHAN2a/rj5OlLRhmKQ4m+pcySe/HIUag1LosYndDRJH25oISSwUBck+5y+REyM9pFRgtqYHsaHSYQ0ok4jEyfrs8wBQfCAbRRf5wh8B8S39QjdakI+hgbJBG0YNpeIw7WAQ0vJE6VIQAlWVj/fzP1fpDr1vVTmX4PMoKuH9tsVJXsoeQJZAMDnhUmfceIWQItEpQu4LSyChygFGlFVjBTRIod9FShpc6nMHfRmWyl35SRW6g12DkSAqSkqa8uLRZS3EkiJkEDyJZKICYkyhIC5EPIHD9tsiG7J40FfBlQKhjBA8+LDowF6AwcqLBtbjuRRKWR4Rq3NFpIvtiJaCkqqSLoHO8REDD1HG9gVlJQ1dqhcZ9ubIQQEEKkD9/w11dW1VxMzcw9zO0cne3MFtcpdFQFQETuYMHcUUv2gwP6IDUbwiJ/rAgQ0VQH+qUjBA8WFImo4m1Nf/tP5qLhnWzC+IDaOeDT0AAA==) format("woff2");unicode-range:U+25146;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">古史钩沉论四</h1>
+  <p class="book-meta">清　龚自珍</p>
+  <p class="book-intro">龚自珍讨论夏、商、周君主如何以礼待有学问、有官守的异姓之臣。他称这类人为“宾”，逐一说明宾在国家政事、王室私事之间应守的界限，又追问易姓之后古代礼乐、学术与技艺如何延续。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>王者为什么尊宾</span></a></li><li><a href="#section-002"><span>开国与承平时的分际</span></a></li><li><a href="#section-003"><span>外臣如何自处</span></a></li><li><a href="#section-004"><span>道艺不可随改朝换代而并吞</span></a></li><li><a href="#section-005"><span>缺少宾籍会失去什么</span></a></li><li><a href="#section-006"><span>宾以何种姿态求仕</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">王者为什么尊宾</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>王者，正朔用三代，乐备六代，礼备四代，书体载籍备百代，夫是以宾宾。宾也者，三代共尊之而不遗也。夫五行不再当令，一姓不再产圣。兴王圣智矣，其开国同姓魁杰寿者易尽也。宾也者，异姓之圣智魁杰寿耇也。其言曰：臣之籍，外臣也。燕私之游不从，宫库之藏不问，世及之恩不预，同姓之狱不鞫。北面事人主而不任叱咄奔走，捍难御侮而不死私雠。是故进中礼，退中道，长子孙中儒，学中史。王者于是芳香其情以下之，玲珑其诰令以求之，虚位以位之。书曰：今予其敷心，优贤扬历。诗曰：毋金玉尔音，而有遐心。用此道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">正朔：</span>历法规定的一年之始和一月之始，又指王朝颁行的历法制度。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">宾宾：</span>前一个“宾”是动词，后一个是名词，意为把有资格的外臣作为宾客礼待。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">五行不再当令：</span>按五行轮流主宰时运解释王朝兴替，本文借此说明开国时同姓人才盛极难继。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">魁杰寿耇：</span>德才突出且年高望重之人。耇指年长。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">北面：</span>臣下面向北方行礼，与君主面南相对。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">今予其敷心，优贤扬历：</span>前半见今传《尚书·盘庚中》，后半见古书引今文《尚书·盘庚》佚文。“历”指历试，考察后选用。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">毋金玉尔音：</span>《诗经·小雅·白驹》诗句，以金玉之贵比喻吝惜音问，挽留或思念将远去的贤人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>做天子的，历法制度承袭三代，乐制兼备六代，礼仪兼备四代，书写体式和文献典籍兼蓄百代，所以能以宾客之礼待宾。所谓宾，是夏、商、周三代都加以尊敬、从未废弃的。按五行代运之说，同一行不会两次主宰时运，同一姓也不会再次产生开国的圣人。兴起的君主固然圣明睿智，跟随他开国的同姓人物中，出众而高寿的也很快就会凋零。宾就是异姓中明智、有才干、资望高的人。他们自己说，我在官籍上属于外臣。君主私下宴游，我不随从。宫禁财库所藏，我不过问。传给子弟的恩宠，我不参与。王室同姓人的案件，我不审理。我面向北方侍奉君主，却不听任呼喝，供他驱使奔走。我抵御祸患和外来欺侮，却不为他泄私愤、报私仇而死。这样，出仕合于礼，退处合于道，教育后代合于儒家的准则，所学合于史官的学业。于是天子以美善的情意降尊礼待他们，用恳切得体的诏令征求他们，并空出职位等待他们就任。《尚书》说，如今我要敞开心怀，优礼贤者，考察擢用。《诗经》说，请别把音信当作金玉那样珍惜，心里想要远离。用的就是待宾之道。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">开国与承平时的分际</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>商法盟先异姓，周法盟先同姓；质家尊贤先异姓，文家亲亲先同姓。古者开国之年，异姓未附，据乱而作，故外臣之未可以共天位也，在人主则不暇，在宾则当避疑忌。是故箕子朝授武王书，而夕投袂于东海之外，易世而升平矣，又易世而太平矣，宾且进而与人主之骨肉齿。然而祖宗之兵谋，有不尽欲宾知者矣；燕私之禄，有不尽欲与宾共者矣；宿卫之武勇，有不欲受宾之节制者矣；一姓之家法，有不欲受宾之论议者矣。四者，三代之异姓所深自审也。是故周祚四百，其大政之名氏，姜、嬴、任、芉、姒、子之材不与焉。征伐之事，受顾命之事，共和摄王政之事，皆姬姓也。其异姓之闻人，则史材也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">质家、文家：</span>作者以尚质、尚文分别概括商、周的政礼取向。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">箕子朝授武王书：</span>箕子是商末王室人物。《尚书·洪范》写周武王向其问治国之道。此处以“朝”“夕”凸显授道即去，东海之外用箕子赴朝鲜的传统叙事。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">齿：</span>依次并列，指取得可以和王族并居朝班的地位。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">周祚四百：</span>龚自珍对周代国运的说法，本文关注谁主持征伐等大政。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">芉：</span>底本文字因形近而录作“秆”，参校本作“芉”。古姓，“芉”与楚姓“芈”有关联，此处正文依参校本留其写法。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">顾命、共和：</span>顾命是王临终托付后事。共和指周厉王离开王都后暂代王政的一段时期。古书对主持者有周公、召公与共伯和等说法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>按商代的做法，会盟先列异姓。按周代的做法，会盟先列同姓。尚质的王朝尊贤，优先外姓。尚文的王朝亲亲，优先本族。古代开国的时候，异姓还未归附，君主乘着乱世兴起，外臣还无法参与共掌王权。君主此刻顾不上请他们参与，宾也应回避嫌疑。所以箕子早晨把《尚书》所载的治道传给周武王，晚上便拂袖前往东海之外。经过一世，天下渐趋升平。再过一世，天下臻于太平，宾便可以进入朝廷，与君主的亲族并列。不过，对于祖宗传下的军事谋划，有些内容君主并不想让宾尽知。私宴亲近之人所得的俸禄，有些不愿拿来与宾共享。担负宫禁守卫的武士，有些不愿听命于宾。王室同姓遵守的家法，有些不愿让宾参与评议。这四点，三代的异姓之臣都须仔细分辨。所以，龚自珍说周朝国运四百年，主持大政的人物之中，姜、嬴、任、芉、姒、子这些异姓的人才未列在内。出兵征伐、受领君主临终托付、在共和期间代行王政，担任这些事的人都是姬姓。其中有名望的异姓人士，则是掌管文献典章的史官人才。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">外臣如何自处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且夫史𥅆之训曰：知足不辱，知止不殆。知所以自位，则不辱矣；知所以不论议，则不殆矣。不辱不殆，则不憔顇悲忧矣。孔子曰：非天子，不议礼，不制度，不考文，吾从周。从周，宾法也。又曰：出则事公卿。事公卿，宾分也。孟轲论卿，贵戚之卿异异姓之卿。夫异姓之卿，固宾籍也，故谏而不行则去。史之材，识其大掌故，主其记载，不吝其情，上不欺其所委贽，下不鄙夷其贵游，不自卑所闻，不自易所守，不自反所学，以荣其国家，以华其祖宗，以教训其王公大人，下亦以崇高其身，真宾之所处矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">史𥅆：</span>读作史聃，即传统上担任周守藏室之史的老聃。引语见《老子》第四十四章。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">非天子、不议礼：</span>见《礼记·中庸》，“吾从周”亦见《论语·八佾》。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">出则事公卿：</span>见《论语·子罕》。原章还包括入则事父兄等语。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">贵戚之卿：</span>与君主有亲族关系的卿。《孟子·万章下》说，反复进谏而君主不听，贵戚之卿可以更换君主，异姓之卿则离去。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">委贽：</span>呈上见面礼，表示以某人为自己效力的对象。贽是初次拜见所执的礼物。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">贵游：</span>王公贵族的子弟。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>史聃留下的训诫说，知道满足就不会遭受羞辱，知道适可而止就不会遇到危险。懂得如何安守自己的身份，就不致受辱。知道什么事不宜置议，就不致遭险。没有羞辱和危险，也就不至于困顿憔悴、悲哀忧愁。孔子说，只有天子能议定礼仪、制定法度、考正文字，我遵从周礼。遵从周礼，是外臣守的法则。他又说，出门办事要侍奉公卿。侍奉公卿，是外臣守的职分。孟子谈到卿，区分君主的亲族与异姓之臣。异姓的卿本来列在宾籍，所以进谏不被采纳就可以离去。具备史官才学的人，懂得国家重要的典章掌故，主持文献的记载，也不吝于据实陈述。他在上不欺瞒自己奉礼效力的君主，在下不鄙薄贵族子弟。他不轻视自己有师承的见闻，不擅改自己职守的原则，也不背弃自己素来的学业。他凭这些使国家光荣，使祖宗显扬，教导王公大臣，也用来提高自身的品格，这就是真正尽到了宾的职责。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">道艺不可随改朝换代而并吞</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何也？古之世，有抱祭器而降者矣，有抱乐器而降者矣，有抱国之图籍而降者矣，无籍其道以降者，道不可以籍也。下至百工之艺，医卜之法，其姓氏也古，其官守也古，皆不能以其艺降。夫非王者卑其我法，又非王者不屑籍古之道也，又非王者敢灭前古之人民，独不敢灭其礼乐与道艺也。道诚异，不可降；礼乐诚神灵，不可灭也。礼乐三而迁，文质再而复，百工之官，不待易世而修明。微夫储而抱之者乎，则弊何以救？废何以修？穷何以革？易曰：穷则变，变则通，通则久。恃前古之礼乐道艺在也。故夫宾也者，生乎本朝，仕乎本朝，上天有不专为其本朝而生是人者在也。是故人主不敢骄。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">国之图籍：</span>疆域图、户口册等记录土著和政区的国家文书。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">籍其道以降：</span>把学统和实践技艺像物资、户口一样列册交给征服者。作者强调道要靠人传承，无法靠交割取得。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">卑其我法：</span>旧本连作文义略涩。依“前古之人民”“前古之礼乐道艺”及上下两句，姑解作新王轻视旧人原有的法度。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">文质再而复：</span>文饰与朴素会交替，已有的礼乐资源能供后来制度调整时采用。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">穷则变：</span>引《周易·系辞下》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么呢？古代有抱着祭器投降的，有抱着乐器投降的，也有抱着国家地图和户籍投降的，却没有把自己所传的道登记交给胜者而投降的。道无法像财物那样清点归入册籍。就连工匠的技艺、医者和卜者的方法，持有者的姓氏古老，世守的职分也由来已久，都无法带着本门技艺归降。并非新王轻视我们原有的法度，也并非他不愿将前代的道收为己有，更不是因为他敢灭绝前代人民，却唯独不敢废掉他们的礼乐、道和技艺。传习的道实在各有来历，不能作为降服的东西交出去。礼乐实在有神妙的作用，无法灭绝。礼乐多次转变，文饰与质朴经过交替又回到原来的方向，掌管百工的官职不必等到换一代就能修治彰明。如果没有先行储存、抱持这些知识的人，遇到弊病该用什么补救？荒废了该用什么修整？到了穷途又凭什么变革？《易》说，走到了尽头就会变化，变化才能通达，通达才能持久。所依靠的正是前代遗留的礼乐、道和技艺。所以宾虽然出生在当朝，又在当朝做官，上天却不是专为本朝生下这些人。君主因此不敢对他们骄慢。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">缺少宾籍会失去什么</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫嬴、刘之主，骄于三代者，何也？宾籍阙也。汉之宾籍阙，不于其季，于其初。汉初，伏生老，窦公耄，申公胥靡，故汉初已无有宾。若夫子与姬之交也，姒与子之交也，其学或有续绝矣，其得姓受氏者或有续绝矣，官或有续绝矣，礼或有续绝矣，则以三代之季，或能宾宾而尊显之，或不能宾宾而穷、而晦、而行遁。职此之由，杞不能征夏，宋不能征殷，孔子于杞、宋思献。周初，武王举逸民，其衰也，有柳下惠、少连。禽也渊雅博物，少连躬至行，孔子皆谓之降志之民。孔子述六经，则本之史。史也，献也，逸民也，皆于周为宾也，异名而同实者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">伏生、窦公、申公：</span>伏生传授《尚书》，窦公相传是汉初进献古乐文献的前代乐官，申公是讲授《诗》的鲁地经师，曾因事在楚国服劳役。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">胥靡：</span>被拘系而服劳役的刑徒。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">子与姬、姒与子：</span>分别指殷与周、夏与殷的交替。子是商王族之姓，姬是周王族之姓，姒是夏王族之姓。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">杞、宋思献：</span>杞是夏后裔封国，宋是殷后裔封国。《论语·八佾》载孔子说两国不足以证成夏、殷之礼，因为文献不足。献在这里指通晓旧礼、可以印证的贤人。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">举逸民：</span>举荐有才德而不在朝廷任职的人。语见《论语·尧曰》。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">柳下惠、少连：</span>《论语·微子》并列二人，说他们“降志辱身”而言行仍合于道理。柳下惠名获，一作名禽，字季。少连生平少有确载。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦代嬴氏和汉代刘氏的君主，比三代的君主更骄慢，为什么？因为没有宾籍。汉代宾籍的缺失，并不发生在末年，从建朝时就已经如此。汉初，伏生老了，窦公也已年迈，申公则服着刑徒的劳役，所以汉初就没有宾。至于殷商子姓和周朝姬姓交替、夏朝姒姓和殷商子姓交替的时候，各门学问有延续的、有断绝的，那些有姓并获授氏号的宗族，有延续的、有断绝的，官守与礼制也有延续的、有断绝的。这是由于三代末世，有的尚能以礼待宾，使宾得到尊重和显扬，有的不能礼待宾，使他们困顿、埋没、逃隐。也正因此，凭杞国不能证明夏礼，凭宋国不能证明殷礼，孔子在杞、宋两国思念能证明礼制的贤者。周初武王举用了隐退的贤人。周的政治衰微之后，有柳下惠和少连。柳下惠深厚文雅、博识多闻，少连亲身实践完美的德行，孔子说他们都是放低自己志向的人。孔子传述六经，依据的是史官的文献与传统。史官、能证明礼制的贤者和隐退的贤人，都是周代的宾，只是名称有别，实际作用相同。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">宾以何种姿态求仕</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若夫其姓宾也，其籍外臣也，其进非世及也，其地非闺闼燕私也，而仆妾色以求容，而俳优狗马行以求禄，小者丧其仪，次者丧其学，大者丧其祖，徒乐厕于仆妾俳优狗马之伦，孤根之君子，必无取焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">闺闼燕私：</span>闺闼指内门、内室，燕私指君王的私宴和私生活。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">俳优：</span>以滑稽、表演取乐的人。这里比喻以献媚迎合换取禄位。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">孤根：</span>独立自守、无所攀附。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>还有一些人，凭姓氏应当被列为宾，官籍也算外臣。他们并非靠世代继承来升进，地位也不属于围着内廷私生活打转的人，却摆出奴仆婢妾的脸色去讨欢心，像取乐的演员、逢迎的狗马那样做事，去求得俸禄。轻一点的是丧失应有的礼仪风度，再严重一点是背弃本门所学，最严重的是折辱自己的先祖。他们得到的快乐，不过是混在奴仆婢妾、俳优狗马的行列之中。独立自守的君子对此决不会赏取。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据四部丛刊本《定盦文集》续集卷二识典古籍录文，参校维基文库及中国哲学书电子化计划同卷。“秆”据参校本改为“芉”，作古姓解。“耜”据参校本“𣏌”作“杞”。史𥅆读作史聃。孟轲论二卿一句保留“异”字，将它读作区别两类卿的动词。“卑其我法”几本同文，今译从上下文推求，详见随文注。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK295/chapter/SBCK295_85">《定盦文集》四部丛刊本·古史钩沈论四</a>：识典古籍分篇录文。</li><li><a href="https://zh.wikisource.org/zh-hans/定盦文集_%28四部叢刊本%29/續集卷二">《定盦文集》四部丛刊本·续集卷二</a>：比对吴氏刊本录文和四篇篇界。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

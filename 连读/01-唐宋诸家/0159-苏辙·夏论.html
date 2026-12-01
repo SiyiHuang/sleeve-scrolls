@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>夏论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">夏论</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《栾城应诏集》进论</span></p>
+  <p class="book-intro">为什么尧、舜让位给贤人，禹却将天下传给儿子？苏辙从承继者的能力和风俗约束出发，说明圣人何以作不同安排。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>禅让与传子的条件</span></a></li><li><a href="#section-002"><span>启与益的安排</span></a></li><li><a href="#section-003"><span>赎人和丧礼</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">禅让与传子的条件</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣人之道，苟可以安于天下，不求夫为异也。尧、舜传之贤，而禹传之子。天下以为禹无圣人而传之，而后授之其子孙也。夫圣人之于天下，不从其所安而为之，而求异夫天下之人，何其用心之浅邪？</p><p>昔者汤有伊尹，武王有周公。而周公，文王之子，武王之弟也。汤之太甲，武之成王，皆可以为天下，而汤不以与其臣，武王不以与其弟，诚以为其子之才不至于乱天下者，则无事乎授之他人而以为异也。而天下之人何独疑夫禹哉？</p><p>今夫人之爱其子，是天下之通义也。有得焉而思以与其子孙，人情之所皆然也。圣人以是为不可易，故从而听之，使之父子相继而无相乱。以至于尧，尧举其天下而授之舜，舜得尧之天下而又授之禹。举天下而授之人，此圣人之所以大过人，而天下后世之所不能也。天下后世之所不能，而圣人独为之，岂以为异哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">汤之太甲：</span>太甲是商汤之孙。作者着眼于其继承商汤的事业。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">为天下：</span>治理天下。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">无事乎：</span>犯不着，无须。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">举：</span>以整个事物或局面。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人的道，只要能使天下安定，就不追求做出与常规不同的事。尧、舜传位给贤人，禹却传给自己的儿子。天下人以为禹没有可以传位的圣人，这才把天下传给自己的子孙。圣人治理天下，假如不顺着能使天下安定的事去做，却只求跟天下的人不一样，用心何等浅薄啊。</p><p>从前商汤有伊尹，武王有周公。周公是文王的儿子、武王的弟弟。继汤的太甲、继武王的成王，都足以治理天下。汤不把天下交给自己的臣子，武王不把天下交给自己的弟弟，确实是认为继承人的才干不至于使天下陷入混乱，便没有必要把天下授给旁人来求不凡。天下人为什么单单对禹的做法生疑呢？</p><p>人爱自己的孩子，是天下普遍认同的道理。有了收获就想到把它留给子孙，这是人之常情。圣人认为这不可轻易改变，于是顺应这种人情，让父子相承而没有纷乱。到了尧，尧把自己的天下全交给舜；舜得到尧的天下，又把它授给禹。把整个天下授给他人，这是圣人大大超过常人的地方，也是天下后世的人所做不到的。后世的人做不到而圣人独能做到，难道只是为求异于众人吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">启与益的安排</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫天下之人不能皆贤，而有异人焉，为异而震之，则天下皆将喜其名而失其真。故夫尧、舜之传贤者，是不得已而然也。使尧之丹朱、舜之商均，仅可以守天下，而尧肯传之舜，而舜肯传之禹，以为异而疑天下哉？</p><p>然则禹之不以天下授益，非益为不足授也。使天下复有禹，而愚知禹不以天下授之矣。何者？启足以为天下故也。启为天下，而益为之佐，是益不失为伊尹、周公，而其功犹可以及天下也。盖圣人之不喜异也如此。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">为异而震之：</span>以异乎寻常的行为震动世人。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">丹朱、商均：</span>传说中尧的儿子、舜的儿子。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">益、启：</span>益是辅佐禹的贤臣，启是禹之子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下的人不可能个个贤明。若有出众的人故作不凡之举来惊动世人，天下人都会竞相喜爱这种名声，却失去了实质。因此尧、舜传给贤人，是不得已才如此。假如尧的儿子丹朱、舜的儿子商均，勉强也能守住天下，尧难道肯传给舜、舜肯传给禹，只为做一件特异的事而使天下疑惑吗？</p><p>那么禹没有把天下授给益，不是因为益不配受授。就算天下再有一位像禹一样的人，我也知道禹不会把天下交给他。为什么呢？因为启足以治理天下。启治理天下，益辅佐他，这样益仍不失为伊尹、周公一类的贤臣，他的功业依然能够造福天下。圣人不喜欢求异，就是这样。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">赎人和丧礼</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者尝闻之，鲁人之法，赎人者受金于府。子贡赎人而不受赏，夫子叹曰：「嗟夫！使鲁之不复赎人者，赐也。」夫赎人而不以为功，此君子之所异于众人者，而其弊乃至于不赎。是故圣人不喜为异，以其有时而穷也。</p><p>闵子终三年之丧，见于夫子，援琴而歌，戚戚而不乐；子夏取琴而鼓之，其乐衎衎然。作而曰：「先王制礼，不敢不及也。」而夫子皆以为贤。由此观之，圣人之行，岂求胜夫天下之人哉？亦有所守而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">赎人受金：</span>将流落他国为奴的鲁人赎回，可以向鲁国官府领钱。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">赐：</span>子贡名端木赐。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">援琴、鼓之：</span>取琴、弹琴。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">衎衎：</span>和乐自得的样子。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">作：</span>起身。按意义是子夏起身说话。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>以前听说，鲁国的法律规定，赎回他国为奴的鲁人，可以向官府领钱。子贡赎了人却不肯接受给付，孔子叹道：「唉，让鲁国人以后不再赎人的，就是端木赐啊！」赎回人却不拿这件事当自己的功劳，本来是君子不同于一般人的地方，它造成的弊病却可能是人们以后不再赎人。因此圣人不喜欢做出与众人不同的事，因为这种作法有时会走到行不通的地步。</p><p>闵子服完三年之丧，来见孔子，取琴唱歌，心里悲伤，没有快乐；子夏拿起琴弹奏，乐音和悦。他起身说：「先王制定的礼，我不敢做得不够。」孔子认为两人都很贤德。由此看来，圣人的行动，难道是为了胜过天下的人吗？也只是各有持守罢了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以四库全书本《栾城应诏集》卷一为底本，依该卷《夏论》的起讫排入全文。维基文库据《颍滨文钞》录入的《夏论》末附一大段虞、夏祭祀论，并补出闵子的台词；四库本在「亦有所守而已矣」收束，本册依卷本范围。「舜、禹」等古史细节是苏辙展开推论的前提，传世叙事另有不同说法。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E6%87%89%E8%A9%94%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B701">《栾城应诏集》卷1</a>：四库全书本</li><li><a href="https://zh.wikisource.org/wiki/%E5%A4%8F%E8%AB%96">《夏论》标点录文</a>：《颍滨文钞》系统，校读异文及篇末范围</li><li><a href="https://ctext.org/liji/tan-gong-i/zhs">《礼记·檀弓》</a>：子夏、闵子服丧毕见孔子</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>
