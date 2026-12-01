@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>司马迁二大罪 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">司马迁二大罪</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《东坡志林》卷五 · 论古</span></p>
+  <p class="book-intro">苏轼批评《史记》把秦国强盛归功于商鞅，又称许桑弘羊使朝廷在不增赋的情况下富足。他追问，为何君主明知这两人的名声不好，却乐于采纳他们的做法。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>先复述商鞅之功</span></a></li><li><a href="#section-002"><span>两大过失与秦国强弱</span></a></li><li><a href="#section-003"><span>桑弘羊之术与君主的喜好</span></a></li><li><a href="#section-004"><span>纵欲又服药为何是警戒</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">先复述商鞅之功</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>商鞅用于秦，变法定令，行之十年，秦民大悦，道不拾遗，山无盗贼，家给人足，民勇于公战，怯于私斗。秦人富强，天子致胙于孝公，诸侯毕贺。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">家给人足：</span>家家供给充裕，人人衣食足用。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">胙：</span>音 zuò，祭肉。周天子赐祭肉，是对诸侯的一种礼遇。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>商鞅被秦任用，改变法制，确立政令，推行十年，秦国百姓十分高兴，路上遗物无人捡取，山里没有强盗，家家人足，百姓勇于为国打仗，怕作私斗。秦国富强起来，周天子赐祭肉给秦孝公，诸侯都来庆贺。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">两大过失与秦国强弱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>苏子曰：此皆战国之游士邪说诡论，而司马迁阇于大道，取以为史。吾尝以为迁有大罪二，其先黄、老，后《六经》，退处士，进奸雄，盖其小小者耳。所谓大罪二，则论商鞅、桑弘羊之功也。自汉以来，学者耻言商鞅、桑弘羊，而世主独甘心焉，皆阳讳其名而阴用其实，甚者则名实皆宗之，庶几其成功，此则司马迁之罪也。秦固天下之强国，而孝公亦有志之君也，修其政刑十年，不为声色畋游之所败，虽微商鞅，有不富强乎？秦之所以富强者，孝公务本力穑之效，非鞅流血刻骨之功也。而秦之所以见疾于民，如豺虎毒药，一夫作难而子孙无遗种，则鞅实使之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">阇：</span>此处据语境理解为昧塞、不明，保留底本字形。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">先黄、老，后《六经》：</span>指司马迁的学术倾向。黄老指托名于黄帝、老子的学说，《六经》指儒家六部经典。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">务本力穑：</span>务于农业根本，勤于稼穑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>苏子说：这些都是战国游士的偏邪说辞。司马迁不明大道，把它采入史书。我曾认为司马迁有两条大罪。把黄老放在前面、把六经放在后面，贬低在野的士人、抬高奸雄，不过是轻一些的过错。所谓两条大罪，是称颂商鞅、桑弘羊的功劳。汉代以来，读书人以谈商鞅、桑弘羊为耻，可君主偏偏甘心用他们，公开避讳他们的名号，私下实行他们的做法。更有甚者，名义、实政都奉他们为宗，希望这样能取得成功。这就是司马迁造成的过错。秦本是天下的强国，孝公也是有志向的君主。他整治政治和刑法十年，没有被声色游猎所败坏，即使没有商鞅，难道不能富强？秦之所以富强，是孝公重视农业、勤于耕作的成效，不是商鞅让人流血、刻害入骨的功劳。秦之所以被百姓痛恨如虎狼毒药，一人刚发难就落得子孙无存，实是商鞅造成的。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">桑弘羊之术与君主的喜好</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至于桑弘羊，斗筲之才，穿窬之智，无足言者，而迁称之，曰：“不加赋而上用足。”善乎，司马光之言也！曰：“天下安有此理？天地所生财货百物，止有此数，不在民则在官，譬如雨泽，夏涝则秋旱。不加赋而上用足，不过设法侵夺民利，其害甚于加赋也。”二子之名在天下者，如蛆蝇粪秽也，言之则污口舌，书之则污简牍。二子之术用于世者，灭国残民覆族亡躯者相踵也，而世主独甘心焉，何哉？乐其言之便己也。夫尧、舜、禹，世主之父师也；谏臣拂士，世主之药石也；恭敬慈俭、勤劳忧畏，世主之绳约也。今使世主日临父师而亲药石、履绳约，非其所乐也。故为商鞅、桑弘羊之术者，必先鄙尧笑舜而陋禹也，曰：“所谓贤主，专以天下适己而已。”此世主之所以人人甘心而不悟也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">斗筲：</span>斗及容量比斗小的竹器，比喻度量、才器狭小。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">穿窬：</span>穿墙爬洞，喻为盗。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">谏臣拂士：</span>敢提出反对意见的臣士。拂同“弼”之训用于辅佐，本文兼含纠正和规谏。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">绳约：</span>约束、约束行为的准则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>至于桑弘羊，才器狭小，智谋不过如穿墙翻洞的盗贼，不值得称说。司马迁却称许他，说：“不增加赋税，而朝廷的用度就够了。”司马光说得好：“天下哪有这个道理？天地所产财货万物，只有这么多。财货不在百姓手里，就在官府手里，好比雨水，夏天多雨积涝，秋天就会干旱。不增加赋税而使上面的用度够了，不过是想办法侵夺百姓的利益，其害处比增加赋税还大。”二人的名字，在天下人看来如同蛆蝇粪秽，说出来污了口舌，写下来污了简牍。二人的办法拿来施行，灭国、残民、覆族、亡身的一个接一个，君主却偏偏愿意用，为什么？因为喜欢他们的话让自己行事方便。尧、舜、禹是世间君主应当尊奉的父亲和老师；进谏纠错的人，是君主治病的药；恭敬、仁慈、节俭、勤劳和忧惧，是约束君主的准则。如今若要君主日日面对父师、亲近药石、遵守约束，绝非他们所喜欢的。所以提倡商鞅、桑弘羊的法子，一定先要看不起尧、嘲笑舜、贬低禹，说：“所谓贤明君主，就是专用整个天下来满足自己罢了。”这就是君主人人甘心接受而不觉悟的缘故。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">纵欲又服药为何是警戒</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>世有食钟乳乌喙而纵酒色，所以求长年者，盖始于何晏。晏少而富贵，故服寒食散以济其欲，无足怪者。彼其所为，足以杀身灭族者日相继也，得死于寒食散，岂不幸哉！而吾独何为效之？世之服寒食散，疽背呕血者相踵也，用商鞅、桑弘羊之术，破国亡宗者皆是也。然而终不悟者，乐其言之美便，而忘其祸之惨烈也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">钟乳、乌喙：</span>旧时用作药物的石钟乳和乌头类毒性药材。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">何晏：</span>三国魏人，古籍有其服药散的记述。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">寒食散：</span>古代散剂，服药与饮食有相应禁忌。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人服用钟乳、乌喙，却放纵酒色，还求延年，大概从何晏开始。何晏年轻便富贵，于是服寒食散来助长欲望，这也不奇怪。他所做的足以招来杀身灭族的事，一日接着一日，若只死于寒食散，难道不是幸运吗？我们为什么偏要学他？世人服寒食散，背上生疽、口中呕血的接连不断。采用商鞅、桑弘羊的办法，亡国灭宗的人也都是这样。终究不醒悟，是因为只喜欢他们的话好听又方便，把可能招致的惨烈祸患抛在脑后。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《东坡志林》卷五录文，参校明焦竑评本。指南题作《司马迁三大罪》，焦评本和《东坡志林》卷五录文均题《司马迁二大罪》，正文亦两称“大罪二”，据此定题。末段“得死于寒食散”是反语式假设，何晏实际在高平陵之变后被杀。</p><p>宋刊《经进东坡文集事略》卷十四载本文，题作《商鞅论》。两本的起句、商鞅与桑弘羊两论以及寒食散收尾相同。宋本作“暗于大道”“破国亡家”，《东坡志林》本作“阇于大道”“破国亡宗”。郎晔题下注联系王安石称许商鞅之诗，属注家对写作缘由的判断。指南《韩非论》所列对读篇《商鞅论》即指此文。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%9D%B1%E5%9D%A1%E5%BF%97%E6%9E%97/%E5%8D%B7%E4%BA%94#%E5%8F%B8%E9%A6%AC%E9%81%B7%E4%BA%8C%E5%A4%A7%E7%BD%AA">维基文库录文｜《东坡志林·司马迁二大罪》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902079142293/chapter/1ln2dzvvaemnm">明焦竑评本｜《东坡先生志林》卷五</a>：参校影印录文及篇名</li><li><a href="https://zh.wikisource.org/wiki/史記/卷068">《史记·商君列传》</a>：商鞅变法后“秦民大说”等叙述</li><li><a href="https://zh.wikisource.org/wiki/史記/卷030">《史记·平准书》</a>：桑弘羊“不益赋而天下用饶”之说</li><li><a href="https://zh.wikisource.org/wiki/漢書/卷024下">《汉书·食货志下》</a>：盐铁、均输和平准等制度的相关记载</li><li><a href="https://ctext.org/wiki.pl?chapter=409789&amp;if=gb&amp;remap=gb">南宋王称《东都事略》卷八十七·司马光传</a>：载王安石与司马光论“不加赋而上用足”</li><li><a href="https://zh.wikisource.org/zh-hant/%E7%B6%93%E9%80%B2%E6%9D%B1%E5%9D%A1%E6%96%87%E9%9B%86%E4%BA%8B%E7%95%A5_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%8D%81%E5%9B%9B">《经进东坡文集事略》卷十四 · 《商鞅论》</a>：宋刊本本文异题，有郎晔题下注与正文夹注，可参校“暗于大道”等字句。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

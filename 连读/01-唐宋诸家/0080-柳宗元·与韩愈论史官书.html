@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>与韩愈论史官书 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">与韩愈论史官书</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">韩愈任史馆修撰，在书信中谈到修史难成、秉笔致祸。柳宗元逐条回应，主张任史职就尽责直书，也提出由同事和后继者共同积累记录。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>读完韩愈书稿</span></a></li><li><a href="#section-002"><span>能领史官的俸禄而不修史吗</span></a></li><li><a href="#section-003"><span>借避祸辞责，御史宰相也无从履职</span></a></li><li><a href="#section-004"><span>史家的遭遇各有原因</span></a></li><li><a href="#section-005"><span>修史靠先后任共同记载</span></a></li><li><a href="#section-006"><span>当修则修，不能修则离任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">读完韩愈书稿</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>正月二十一日，某顿首十八丈退之侍者：前获书言史事，云具《与刘秀才书》，及今乃见书稿，私心甚不喜，与退之往年言史事甚大谬。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">十八丈：</span>以排行「十八」加尊称「丈」称呼韩愈。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">退之：</span>韩愈的字。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">侍者：</span>信首敬称，此处用于指请侍者转呈。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">《与刘秀才书》：</span>韩愈《答刘秀才论史书》。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">谬：</span>此处指不同、相差很远。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>正月二十一日，我叩首请十八丈退之的侍者转呈：前次收到你的信，谈到修史的事，说详细意见在给刘秀才的信里。直到现在才见到那封信的草稿，我心里很不快。它和你从前谈修史的话差得太远了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">能领史官的俸禄而不修史吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若书中言退之不宜一日在馆下，安有探宰相意，以为苟以史荣一韩退之耶？若果尔，退之岂宜虚受宰相荣己，而冒居馆下，近密地，食奉养，役使掌故，利纸笔为私书，取以供子弟费？古之志于道者不宜若是。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">馆下：</span>史馆。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">苟以史荣：</span>只用史官职位给一个人增添体面。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">掌故：</span>史馆掌管典籍、故事等事务的人。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">利纸笔：</span>取用公家的纸笔等物供己所用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>信上说你一天也不宜留在史馆。你怎么能揣度宰相的心意，认为他给你史官职位，只为让韩愈一个人有个体面的官衔？真是这样，你难道应该白受宰相给的荣宠，却占着史馆这个接近机密的地位，享用公家的供养，役使掌故，把公家的纸笔拿来写私人书信，把所得拿去供给家里子弟开销？古代立志奉行道义的人，不应这样做。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">借避祸辞责，御史宰相也无从履职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且退之以为纪录者有刑祸，避不肯就，尤非也。史以名为褒贬，犹且恐惧不敢为；设使退之为御史中丞大夫，其褒贬成败人愈益显，其宜恐惧尤大也，则又将扬扬入台府，美食安坐，行呼唱于朝廷而已耶？在御史犹尔，设使退之为宰相，生杀出入升黜天下士，其敌益众，则又将扬扬入政事堂，美食安坐，行呼唱于内庭外衢而已耶？又何以异不为史而荣其号、利其禄也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">以名为褒贬：</span>史书以记载人物事迹、留名后世的方式表达评价。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">御史中丞大夫：</span>御史中丞和御史大夫，为台官，掌监察。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">台府：</span>御史台官署。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">升黜：</span>擢升和黜退。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">政事堂：</span>唐代宰相议政的所在。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">外衢：</span>宫外的通衢大道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再说，你认为据实记录的人会招来刑祸，因此回避，不肯去做，这就更错了。史官通过记下姓名事迹，表达褒贬，你还害怕得不敢做。假使做了御史中丞或御史大夫，褒扬、贬抑更明显地左右人物的成败，照你的想法更该害怕，难道只会得意洋洋进入御史台，吃好饭、安稳坐着，在朝廷出行时让人高声传呼吗？做御史尚且如此，假使当了宰相，决定人的生死及进退升降，所树立的仇敌越发多，难道又只会得意洋洋进入政事堂，吃好饭、安稳坐着，在内廷外街出行时让人高声传呼吗？这样做，和不修史却以官衔为荣、以俸禄自利，有什么分别？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">史家的遭遇各有原因</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又言：“不有人祸，则有天刑。”若以罪夫前古之为史者，然亦甚惑。凡居其位，思直其道。道苟直，虽死不可回也；如回也，莫若亟去其位。孔子之困于鲁、卫、陈、宋、齐、楚者，其时暗，诸侯不能以也。其不遇而死，不以作《春秋》故也。当其时，虽不作《春秋》，孔子犹不遇而死也。若周公、史佚，虽纪言书事，犹遇且显也。又不得以《春秋》为孔子累。范晔悖乱，虽不为史，其族亦诛。司马迁触天子喜怒，班固不检下，崔浩沽其直以斗暴虏，皆非中道。左丘明以疾盲，出于不幸。子夏不为史亦盲，不可以是为戒。其馀皆不出此。是退之宜守中道，不忘其直，无以他事自恐。退之之恐，唯在不直、不得中道，刑祸非所恐也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">直其道：</span>以正直的方式履行职位所当行的道义。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">回：</span>转曲，改变正直的操守。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">亟：</span>jí，赶快。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">诸侯不能以：</span>各国诸侯不能任用孔子。以，用。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">史佚：</span>周初史官，又名尹佚。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">范晔：</span>南朝宋史家，著《后汉书》。其遭诛缘于当时被认定卷入谋反。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">班固不检下：</span>柳宗元将班固获罪归于没有约束家人、仆从。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">崔浩：</span>北魏史官，国史之狱中被杀。「沽其直」指炫示自己的直率。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">中道：</span>正直而得其分寸的处事之道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>你又说：「即使不招来人祸，也会遭天罚。」拿这说法来解释前代史官的获罪，也太迷惑了。人居其位，就要想到端直地履行这个职位的职责。合乎正道，即使要死也不能改节。如果要改节，最好赶快离开这个职位。孔子困顿于鲁、卫、陈、宋、齐、楚，是因为当时黑暗，各国诸侯不能任用他。他没有遇到愿意任用他的人而去世，并非因为写了《春秋》。在那时，即使不写《春秋》，孔子也会不得遇而死。至于周公和史佚，虽然记录言行，同样能得任用，有显达的地位。所以不能说《春秋》连累了孔子。范晔参与悖逆之事，即使不写史，也会被诛族。司马迁触了天子的喜怒，班固没有约束下人，崔浩炫示自己的直率以触怒北魏统治者，都失了中道。左丘明因病失明，是出于不幸。子夏没有修史，也一样失明，不能用这个来警戒修史的人。其余各人的情况也不出这些类型。因此，你应持守中道，记得保持正直，不要拿别的事情吓自己。你应该害怕的是失去正直、行事不合中道，刑祸并不是应当害怕的东西。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">修史靠先后任共同记载</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡言二百年文武事多有诚如此者。今退之曰：我一人也，何能明？则同职者又所云若是，后来继今者又所云若者，人人皆曰我一人，则卒谁能纪传之耶？如退之但以所闻知孜孜不敢怠，同职者及后来继今者，亦各以所闻知孜孜不敢怠，则庶几不坠，使卒有明也。不然，徒信人口语，每每异辞，日以滋多，则所云“磊磊轩天地”者决必沉没，且乱杂无可考，非有志者所忍恣也。果有志，岂当待人督责迫蹙然后为官守耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">文武事：</span>唐朝文臣武将的功业。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">纪传：</span>记载并传给后世。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">磊磊轩天地：</span>韩愈形容唐代功业众多、盛大显著的用语。磊磊，众多而不平凡。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">迫蹙：</span>催逼、督迫。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">官守：</span>官员的职责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>说唐朝二百年来文臣武将的事迹很多，的确如此。现在你说：「我只有一个人，怎么记得清楚？」同职的人也这样说，以后接任的人仍然这样说，人人都说自己只有一个人，最后谁来记载它们、把它们传下去？你只需就自己所知所闻勤记不懈，同职者和后继者也分别尽力记自己的所知所闻，这些事就有望不至散失，最终得以显明。不然，只凭口耳相传，同一件事常常有不同说法，时间越久，歧异越多，所谓盛大而显扬于天地间的事迹便一定会埋没，而且说法纷杂，无从查考。有志于修史的人不会忍心放任事情变成这样。真有志，难道还要等人督促催逼，才履行本职吗？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">当修则修，不能修则离任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又凡鬼神事，渺茫荒惑无可准，明者所不道。退之之智，而犹惧于此。今学如退之，辞如退之，好议论如退之，慷慨自谓正直行行焉如退之，犹所云若是，则唐之史述其卒无可托乎？明天子贤宰相得史才如此，而又不果，甚可痛哉！退之宜更思，可为速为；果卒以为恐惧不敢，则一日可引去，又何以云“行且谋”也？今当为而不为，又诱馆中他人及后生者，此大惑已。不勉己而欲勉人，难矣哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">行行：</span>刚强的样子。行在这里读 hàng。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">无可托：</span>找不到足以托付的人。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">引去：</span>引身退去，辞职。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">行且谋：</span>引用韩愈「行且谋引去」，意谓将谋划辞去史职。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>还有，鬼神之事渺茫荒诞，没有可靠的根据，明白人不谈这些。以你的智慧，竟然还对此畏惧。如今像你一样有学问、有文才、好议论，慷慨自许正直而刚强的人，尚且说出这一番话，那么唐朝的历史最终便无从托付了吗？明智的天子和贤能的宰相找到了你这样的史才，却还是没能把史修成，实在令人痛心。你应再想一想，可以做就赶快做。假使到底怕得不敢做，一天之内就可以辞去，何必还说「将作打算」？你如今应该做而不做，还把馆中其他人和后辈也引向同样的态度，这太糊涂了。自己不肯尽力却想劝别人尽力，很难啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库本，参校四库本《诂训柳先生文集》卷三一。「范煜」据四库本改「范晔」；「则一作『必』有」的异文夹注移出主文。底本「决必沉没」同四库本《诂训柳先生文集》，《古今图书集成》另作「决必不沉没」。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%88%87%E9%9F%93%E6%84%88%E8%AB%96%E5%8F%B2%E5%AE%98%E6%9B%B8">《与韩愈论史官书》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://zh.wikisource.org/wiki/詁訓栁先生文集_%28四庫全書本%29/卷31">《诂训柳先生文集》卷三一</a>：校核范晔之名、天刑异文及「决必沉没」。</li><li><a href="https://zh.wikisource.org/zh-hans/答劉秀才論史書">韩愈《答刘秀才论史书》</a>：柳宗元所回应的韩愈书信，方便对读。</li><li><a href="https://zh.wikisource.org/wiki/Page:Gujin_Tushu_Jicheng,_Volume_589_%281700-1725%29.djvu/92">《古今图书集成》所录《与韩愈论官史书》</a>：「决必不沉没」异文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

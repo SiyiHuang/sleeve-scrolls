@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="严复"/>
+<title>天演论·自序 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">天演论·自序</h1>
+  <p class="book-meta">清　严复</p>
+  <p class="book-intro">严复在译序中比较《易》《春秋》的研读方法与西方逻辑、自然科学，并批评用古人的零星相合处替代后人的实际研究。篇末交代赫胥黎怎样回应把自然演进直接用来治理社会的主张。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　从其他语言反观自己的语言</span></a></li><li><a href="#section-002"><span>二　用异国所学证读古书</span></a></li><li><a href="#section-003"><span>三　以归纳、演绎重读《易》与《春秋》</span></a></li><li><a href="#section-004"><span>四　《易》与西学可以互相阐明</span></a></li><li><a href="#section-005"><span>五　古人提示过的道理仍待研究</span></a></li><li><a href="#section-006"><span>六　为何翻译赫胥黎的书</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　从其他语言反观自己的语言</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>英国名学家穆勒约翰有言：“欲考一国之文字语言，而能见其理极，非谙晓数国之言语文字者不能也。”斯言也，吾始疑之，乃今深喻笃信，而叹其说之无以易也。岂徒言语文字之散者而已，即至大义微言，古之人殚毕生之精力，以从事于一学。当其有得，藏之一心则为理，动之口舌、著之简策则为词。固皆有其所以得此理之由，亦有其所以载焉以传之故。呜呼！岂偶然哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">名学：</span>严复用来称逻辑学。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">穆勒约翰：</span>约翰·斯图亚特·穆勒，John Stuart Mill。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">理极：</span>事理所能达到的最高或最深处。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">简策：</span>编联起来的书写用简，代称书籍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>英国逻辑学家约翰·穆勒说，要考察一国的语言文字并看透其中的道理，须熟悉几个国家的语言文字。我起初怀疑这句话，如今才深深体会并且相信它，也感叹这见解很难替代。要比较的岂止是日常散见的语言文字，还有简微的表达与重大的义理。古人用尽毕生精力从事一门学问。有所领悟，藏于心中就是道理，说出口或写成书就是文字。他为何领会这个道理，又为何用这样的表达把它传下来，都自有缘故。唉，这哪里是偶然的呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　用异国所学证读古书</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自后人读古人之书，而未尝为古人之学，则于古人所得以为理者，已有切肤精怃之异矣。又况历时久远，简牍沿讹，声音代变，则通段难明；风俗殊尚，则事意参差。夫如是，则虽有故训疏义之勤，而于古人诏示来学之旨，愈益晦矣。故曰：读古书难。虽然，彼所以托焉而传之理，固自若也，使其理诚精，其事诚信，则年代国俗，无以隔之。是故不传于兹，或见于彼，事不相谋而各有合。考道之士，以其所得于彼者，反以证诸吾古人之所传，乃澄湛精莹，如寐初觉。其亲切有味，较之觇毕为学者，万万有加焉。此真治异国语言文字者之至乐也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">切肤精怃：</span>旧印本即此字形。本段写亲历其学与隔世读书的人理解深浅有别，译文依此大意。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">故训疏义：</span>训释旧字旧语，疏通句篇的义理。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">托焉：</span>托付于所写的言语文字。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">觇毕：</span>觇为窥看，毕指古代写字的简册，这里指拘守书本用功。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后人读古人的书，却没有做古人做过的学问，所以一触及古人认作道理的东西，体会的亲切和理解的精深就已经不同了。何况年代久远，文书传写会积下错字，语音一代代变化，于是整段文意都难懂。各地各代风俗推重的事物不同，所记事实和用意也会有出入。到了这个地步，尽管有人勤勉地训解古字、疏通文义，古人要教给后来求学者的意思仍愈加晦暗。因此说，读古书难。尽管如此，古人托付给文字传下去的道理本来还在那里。只要道理真精确，所说的事实真可靠，时代和各国习俗就隔不断它。有的东西在这里失传，也许在那里还能见到。彼此未曾谋议，所说却各有合处。求道的人拿在他国学到的东西反过来印证古人传下的话，顿时像刚睡醒一样，看得清楚通透。这样理解古书的亲切与趣味，比只盯着书本作学问多出不知多少倍。这正是研究别国语言文字的人最大的乐趣。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三　以归纳、演绎重读《易》与《春秋》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今夫六艺之于中国也，所谓日月经天，江河行地者尔。而仲尼之于六艺也，《易》、《春秋》最严。司马迁曰：“《易》本隐而之显。《春秋》推见至隐。”此天下至精之言也。始吾以谓本隐之显者，观〈象〉〈系辞〉以定吉凶而已；推见至隐者，诛意褒贬而已。及观西人名学，则见其于格物致知之事，有内籀之术焉，有外籀之术焉。内籀云者，察其曲而知其全者也，执其微以会其通者也。外籀云者，据公理以断众事者也，设定数以逆未然者也。乃推卷起曰：有是哉，是固吾《易》、《春秋》之学也。迁所谓本隐之显者，外籀也；所谓推见至隐者，内籀也。其言若诏之矣。二者即物穷理之最要涂术也。而后人不知广而用之者，未尝事其事，则亦未尝咨其术而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">六艺：</span>这里指六经。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">诛意：</span>追究行为人内在的意图。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">内籀：</span>音 zhòu，严复以「内籀」称由个别事例推求一般规律的方法，对应归纳。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">外籀：</span>严复以「外籀」称由一般原理推出特定判断的方法，对应演绎。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">涂术：</span>途径与方法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>六经对中国的意义，就像日月运行在天上，江河流动在地上。孔子对待六经，对《易》和《春秋》最严肃。司马迁说，《易》依据隐微的道理说明显明的现象，《春秋》推究能见到的事迹以至于显出最隐微的用意。这是天下最精到的话。我起先以为，所谓根据隐微说到显明，只是看《象》《系辞》来判定吉凶，所谓从可见推到隐微，只是追究人的意图、给予褒贬。等读了西人的逻辑学，才看出在考察事物、获得知识这件事上，有内籀和外籀两种方法。内籀是察看一部分而知道全体，抓住细微处领会通则。外籀是依据一般原理判断许多事情，定出参数和法则来推知未发生的事情。我放下书起身说，原来如此，这原是我们用来读《易》《春秋》的学问。司马迁说从隐微推到显明，是外籀，从可见推至隐微，是内籀。他的话仿佛早就把这些告诉我们了。这两种方法是就事物本身推究其道理最重要的途径。后人没有广泛运用，只因没有去做实际研究，也就没去思考研究的方法。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四　《易》与西学可以互相阐明</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>近二百年，欧洲学术之盛，远迈古初。其所得以为名理公例者，在在见极，不可复摇。顾吾古人之所得，往往先之，此非傅会扬己之言也。吾将试举其灼然不诬者，以质天下。夫西学之最为切实而执其例可以御蕃变者，名、数、质、力四者之学是已。而吾《易》则名、数以为经，质、力以为纬，而合而名之曰《易》。大宇之内，质力相推，非质无以见力，非力无以呈质。凡力皆乾也，凡质皆坤也。奈端动之例三，其一曰：“静者不自动，动者不自止；动路必直，速率必均”。此所谓旷古之虑。自其例出，而后天学明，人事利者也。而《易》则曰：“乾其静也专，其动也直。”后二百年，有斯宾塞尔者，以天演自然言化，著书造论，贯天地人而一理之。此亦晚近之绝作也。其为天演界说曰：“翕以合质，辟以出力，始简易而终杂糅。”而《易》则曰：“坤其静也翕，其动也辟。”至于全力不增减之说，则有自彊不息为之先；凡动必复之说，则有消息之义居其始。而“易不可见，乾坤或几乎息”之旨，尤与“热力平均，天地乃毁”之言相发明也。此岂可悉谓之偶合也耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">名、数、质、力：</span>名学、数学及有关物质、力的学问。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">奈端：</span>艾萨克·牛顿。此处用《易》的说法比较牛顿第一运动定律。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">斯宾塞尔：</span>赫伯特·斯宾塞，试图以进化原理统摄自然与社会等现象。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">翕、辟：</span>翕为收合，辟为打开。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">热力平均：</span>这里指作者理解的热力趋于平衡的状态。严复将它与《易》学概念对读。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>近两百年欧洲学术的兴盛，远远超过古时。它所得到的一般法则与共同原理，常常深达事物的究竟，难以再动摇。回看我国古人所得，往往有启示在先。我这样说有清楚、可以查考的例子，愿拿出来让天下人核验。西学中最切合实事、掌握准则便能应对万般变化的，是逻辑、数学和研究物质、力的四类学问。我们有《易》，以名与数为经，以质与力为纬，合在一起名为《易》。整个宇宙中，物质与力相互作用。力须借物质才看得见，物质也须借力才能显现。凡力可视为乾，凡质可视为坤。牛顿提出三条运动定律，其中一条说，静止的物体不会自己动起来，运动的物体不会自己停下来，它会沿直线以不变的速率运动。这是古往今来少有的创见。这个法则一出，人们才更懂天体的运行，实际生活也受益。《易》却早有这样的话，说乾静止时专一，运动时方向直。两百年后，斯宾塞用自然演化来讲变化，写书立说，贯通天地人与之相关的现象，用一个道理来解释。这也是近世的杰作。他给天演下定义，说物质聚合，力由此发散，初始简单，最后繁复。《易》说坤静止时合拢，运动时张开。所谓总的力不增不减，《易》早有自强不息的表述。所谓运动必有返回，《易》早谈到消长。尤其是《易》说，易的作用不能显现，乾坤怕就近于止息了，这与热力达到均衡以后天地将毁的说法，可以彼此阐明。这难道都能解释成碰巧相合吗？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">五　古人提示过的道理仍待研究</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，由斯之说，必谓彼之所明，皆吾中土所前有，甚者或谓其学皆得于东来，则又不关事实适用自蔽之说也。夫古人发其端，而后人莫能竟其绪；古人拟其大，而后人未能议其精，则犹之不学无术未化之民而已。祖父虽圣，何救子孙之童昏也哉！</p><p>大抵古书难读，中国为尤。二千年来，士徇利禄，守阙残，无独辟之虑。是以生今日者，乃转于西学，得识古之用焉。此可为知者道，难与不知者言也。风气渐通，士知弇陋为耻。西学之事，问涂日多。然亦有一二巨子，訑然谓彼之所精，不外象数形下之末；彼之所务，不越功利之间。逞肊为谈，不咨其实。讨论国闻，审敌自镜之道，又断断乎不如是也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">竟其绪：</span>完成先人开了头的事情。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">童昏：</span>像年幼无知那样蒙昧。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">弇陋：</span>弇音 yǎn，见识狭窄浅陋。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">訑然：</span>这里指自得而不愿听取他人意见的样子。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">象数形下：</span>具有形象、可以计数的具体事物，「形而下」与「形而上」相对。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">审敌自镜：</span>了解对方的真实情况，据此反观自己。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>尽管如此，如果根据以上说法便断定，西人明白的事情我们中国早已有过，甚至认定他们的学问都来自中国，这又成了不合事实的自我蒙蔽。古人开启了一个头，后人没能完成他们开创的工作。古人描摹了一个大概，后人没能研究其中的精细处，那就仍旧是没学问、没方法、未经教化的人。祖辈即便是圣人，又怎能补救子孙的幼稚蒙昧？</p><p>一般来说古书难读，中国的古书尤其如此。两千年来，士人追求功名俸禄，死守残篇缺卷，少有独开一途的考虑。因此，今天的人倒可以通过西学认识古学的用途。这可以说给明白的人听，难向不明白的人解释。风气渐渐开通，士人已知道闭塞浅陋可耻，寻问西学门径的人一天天增多。可是还有一两个名家，洋洋自得地断言，外国人所擅长的不过是研究具体事物的枝节，所追求的不过是实际的功利。他们任性发议论，没有去查考实情。讨论一国的见闻、详审对方情形并照见自己，万不可用这样的做法。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">六　为何翻译赫胥黎的书</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>赫胥黎氏此书之恉，本以救斯宾塞任天为治之末流，其中所论，与吾古人有甚合者。且于自强保种之事，反复三致意焉。夏日如年，聊为移译。有以多符空言，无裨实政相稽者，则固不佞所不恤也。</p><p>光绪丙申重九　严复序。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">赫胥黎：</span>托马斯·亨利·赫胥黎。所译以他的 Evolution and Ethics 为基础。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">任天为治：</span>无所作为地任由自然演变支配社会治理。赫胥黎强调伦理实践可抗衡自然竞争。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">保种：</span>晚清民族国家讨论中的保全族群之说。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">相稽：</span>这里指质疑、诘问。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">不佞：</span>旧时对自己的谦称。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">丙申重九：</span>光绪丙申年为1896年，重九为农历九月九日。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>赫胥黎这本书的本意，是纠正斯宾塞任由自然规律自行支配社会治理所造成的偏向。书中有些议论，与我们古人的见解很相合。而且对于怎样自强、保全这一群体，他也反复表达关切。夏日漫长如年，我便试着把它译出来。若有人诘问，说这译作离空谈太近，对实政没有益处，那是我本来就不放在心上的事。</p><p>光绪丙申年重阳日，严复作序。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《天演论·自序》录文，参校中国国家图书馆藏商务印书馆1947年四版影像第11—13页。依影像正「考道之上」为「考道之士」，「两人名学」为「西人名学」，「贯大地人」为「贯天地人」，「童婚」为「童昏」，并恢复八卦义的「乾」及「訑」字。卷中别有吴汝纶序和严复《译例言》，本篇按指南只收严复自序及署记。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%A4%A9%E6%BC%94%E8%AB%96/%E8%87%AA%E5%BA%8F">《天演论·自序》</a>：底本录文，核对自序篇界和署记。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC511-023031404036977-39210_%E5%A4%A9%E6%BC%94%E8%AB%96.pdf">《天演论》商务印书馆四版影像</a>：初版1930年，四版1947年，影像第11—13页校字。</li><li><a href="https://ci.nii.ac.jp/ncid/BD02493108">《天演论》石印本书目</a>：核对自序的题名和丙申重九署日。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7130">《史记·太史公自序》</a>：比较「推见至隐」及《易》的引文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

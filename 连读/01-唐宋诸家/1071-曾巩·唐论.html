@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="曾巩"/>
+<title>唐论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">唐论</h1>
+  <p class="book-meta">北宋　曾巩<span class="book-subtitle">《元丰类稿》卷九</span></p>
+  <p class="book-intro">曾巩从汉秦因革说到贞观之治，以治天下的志向、才具和成效衡量唐太宗。他又从礼乐、田制、学校及用兵四端，说明贞观何以仍未达到其所理解的先王之治。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>秦汉以来的制治得失</span></a></li><li><a href="#section-002"><span>贞观的志、才与成效</span></a></li><li><a href="#section-003"><span>贞观何以未及先王</span></a></li><li><a href="#section-004"><span>治世难遇</span></a></li><li><a href="#section-005"><span>士人怎样从唐事取鉴</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">秦汉以来的制治得失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>成康殁而民生不见先王之治，日入于乱，以至于秦，尽除前圣数千载之法。天下既攻秦而亡之，以归于汉。汉之为汉，更二十四君，东西再有天下，垂四百年。然大抵多用秦法，其改更秦事，亦多附己意，非放先王之法而有天下之志也。有天下之志者，文帝而已。然而天下之材不足，故仁闻虽美矣，而当世之法度，亦不能放于三代。汉之亡，而强者遂分天下之地。晋与隋虽能合天下于一，然而合之未久而已亡，其为不足议也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">成、康：</span>西周周成王和周康王。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">东西再有天下：</span>指西汉都长安，东汉都洛阳，汉朝在两地先后统治天下。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">放：</span>在“放先王之法”“放于三代”均读 fǎng，取法、仿效。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">天下之材：</span>足以治理天下的才具，亦可包括所需人才。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周成王、康王去世后，新生的百姓没有见过先王的治理，天下一天比一天混乱。到秦朝，把前代圣人留下几千年的制度全废掉了。天下人攻灭秦朝，归入汉朝。汉朝前后历经二十四君，西汉、东汉两次拥有天下，将近四百年。大体上沿用秦法，改变秦代办法时也大多凭自己的意见，少有取法先王、以治理天下为志的人。汉代真有治理整个天下志向的，只有文帝。然而治理天下的人才和才具还不够，所以文帝虽有仁德的美名，当时的法度仍不能取法夏、商、周三代。汉朝灭亡，强者分据天下土地。晋和隋虽然能够一统天下，合并不久就亡了，也就不必详论。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">贞观的志、才与成效</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>代隋者唐，更十八君，垂三百年，而其治莫盛于太宗之为君也。诎己从谏，仁心爱人，可谓有天下之志。以租庸任民，以府卫任兵，以职事任官，以材能任职，以兴义任俗，以尊本任众，赋役有定制，兵农有定业，官无虚名，职无废事，人习于善行，离于末作，使之操于上者，要而不烦，取于下者，寡而易供，民有农之实，而兵之备存，有兵之名，而农之利在，事之分有归，而禄之出不浮，材之品不遗，而治之体相承，其廉耻日以笃，其田野日以辟，以其法修则安且治，废则危且乱，可谓有天下之材。行之数岁，粟米之贱，斗至数钱，居者有馀蓄，行者有馀资，人人自厚，几致刑措，可谓有治天下之效。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">诎己从谏：</span>诎读 qū，通“屈”，指放下个人意见、接受谏言。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">租庸：</span>唐代赋役制度。租主要纳谷物，庸为以绢、布等折代徭役，文章用以概举赋役。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">府卫：</span>这里指以军府及朝廷诸卫组织兵员的制度，可联系唐代府兵制。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">尊本、末作：</span>本指作为民生根本的农业，“末作”指古人置于农业之后的工商业等生业。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">刑措：</span>将刑罚搁置。指政教有效，几乎无须用刑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>取代隋朝的唐朝，前后经过十八位君主，将近三百年，治理最盛的时期是在唐太宗当政时。他能放下自己的意见而听从劝谏，以仁厚之心爱人，可以说有治理天下的志向。用租庸制度规定百姓的赋役，用府卫制度组织兵员，按职事设置官员，按才干授予职任，以兴扬道义来整饬风俗，以重视农业来组织民众的生产。赋役有定制，士兵和农人有固定的生业，官没有虚设的名号，职掌没有废弛的事情，人习于善行，远离被视为末务的生产。朝廷所掌握的事项简要而不烦乱，向百姓取用的物资不多，容易供应。民众实际务农，军备仍然具备。有服兵役的名分，农事的收益也还在。各项事务的分工有明确的归属，发出去的俸禄不浮滥，不同等次的人才不被遗漏，施政的各部分衔接得当。人们的廉耻意识一天天厚重，田野一天天得到开辟。这样的制度，修明就能安定有序，废弃就会危险混乱，可以说是有治理天下的才具。实行几年，粮食便宜到一斗只值几文钱。居家的人有多余的储蓄，出行的人有宽裕的盘缠，人人能过上富足的日子，差不多可以把刑罚搁置不用，可以说得到了治理天下的效果。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">贞观何以未及先王</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫有天下之志，有天下之材，又有治天下之效，然而不得与先王并者，法度之行，拟之先王未备也；礼乐之具，田畴之制，庠序之教，拟之先王未备也；躬亲行阵之间，战必胜，攻必克，天下莫不以为武，而非先王之所尚也；四夷万里，古所未及以政者，莫不服从，天下莫不以为盛，而非先王之所务也。太宗之为政于天下者，得失如此。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">拟之：</span>比拟、与之相比。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">田畴：</span>田地，“田畴之制”指关于田地的制度。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">庠序：</span>古代学校，合称可以泛指学校教育。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">四夷：</span>古代用以泛称四方族群。文中涉及唐朝的边疆和远方势力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有治理天下的志向、治理天下的才具，又有治理天下的效果，却仍不能与先王并称，是因为推行法度，比起先王来尚不完备。礼乐的设置、田地的制度和学校的教化，比起先王来也尚不完备。他亲自在行军作战之间，打仗必胜、攻城必克，天下无人不称道他的武功，可这不是先王所推重的。遥远万里的各方族群，古时政令不曾达到的地方，无不服从，天下人没有不认为这是盛大的，可这不是先王致力的事情。唐太宗治理天下的所得与所失就是如此。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">治世难遇</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>由唐虞之治五百馀年而有汤之治，由汤之治五百馀年而有文武之治，由文武之治千有馀年而始有太宗之为君。有天下之志，有天下之材，又有治天下之效，然而又以其未备也，不得与先王并而称极治之时。是则人生于文武之前者，率五百馀年而一遇治世，生于文武之后者，千有馀年而未遇极治之世也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">唐、虞：</span>指上古传说中的唐尧与虞舜，与后文唐朝有别。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">极治：</span>政治治理达到极盛。下列年代是曾巩立论所用的概数。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从唐尧、虞舜的治理经过五百多年，有了商汤的治理；从商汤的治理经过五百多年，有了周文王、周武王的治理；从文王、武王的治理经过一千多年，才开始有唐太宗这样的君主。他有治理天下的志向，有治理天下的才具，也有治理天下的成效，却又因治理未够完备，不能与先王并称，不能算天下最好的治世。这样，在文王、武王以前出生的人，大抵五百多年遇到一次治世。在文王、武王以后出生的人，一千多年都没遇到治理到最高程度的时代。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">士人怎样从唐事取鉴</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>非独民之生于是时者之不幸也，士之生于文武之前者，如舜禹之于唐，八元八凯之于舜，伊尹之于汤，太公之于文武，率五百馀年而一遇。生于文武之后千有馀年，虽孔子之圣、孟轲之贤而不遇，虽太宗之为君而未可以必得志于其时也，是亦士民之生于是时者之不幸也。故述其是非得失之迹，非独为人君者可以考焉，士之有志于道而欲仕于上者可以鉴矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">八元、八凯：</span>传说中两组贤才，为舜所用，事见《左传》文公十八年。凯通恺。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">太公：</span>姜尚，相传为辅佐周文王和周武王建立周朝的重臣。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">得志：</span>实现政治抱负。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>生在这样的时世，百姓固然不幸，士人也是如此。在周文王、武王以前出生的士人，有如在唐尧时受用的舜和禹，在虞舜时受用的八元和八凯，在商汤时受用的伊尹，在文王、武王时受用的太公，大抵五百多年能有一次施展才能的机会。在周文王、武王以后一千多年间，即使有孔子那样的圣德、孟轲那样的贤能，也没有得到合适的际遇。即使遇到唐太宗这样的君主，也未必一定能在他那时施展自己的抱负。这是生在这个时世的士人与百姓的不幸。所以，我叙述这段历史里可以看出的对错得失，做君主的人可以考察，有志于道、想入朝出仕的士人也可以借鉴。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《元丰类稿》卷九为底本，收《唐论》全篇。四库本电子录文“仿先王之法”“仿于三代”两处，底本和识典明曾氏刻本均作“放”，读 fǎng，保留。“太宗之为君也”依底本连读，明曾氏刻本电子录文在“太宗”后断开。小标题为编者所加。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%85%83%E8%B1%90%E9%A1%9E%E7%A8%BF/%E5%8D%B7%E4%B9%9D#%E5%94%90%E8%AE%BA">维基文库《元丰类稿》卷九</a>：本篇全文底本及前后篇章边界。</li><li><a href="https://www.shidianguji.com/book/SK2356/chapter/1k06l6go9f1uu">识典古籍四库本《元丰类稿》卷九</a>：参校同篇正文及句读。</li><li><a href="https://www.shidianguji.com/book/NA13111/chapter/1m8pedrk9uof6">识典古籍《南丰先生元丰类稿》明曾氏刻本卷九</a>：参校“放”、太宗句读及全篇边界。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>扬雄论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">扬雄论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">苏轼把人共有的「性」与各有差异的「才」分开，再用这一区分重评孟子、荀子、扬雄和韩愈。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>韩愈怎样统合三家</span></a></li><li><a href="#section-002"><span>用木材辨别性与才</span></a></li><li><a href="#section-003"><span>性可以趋善恶，性中并无善恶</span></a></li><li><a href="#section-004"><span>共同安乐是辨别善恶的依据</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">韩愈怎样统合三家</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔之为性论者多矣，而不能定于一。始孟子以为善，而荀子以为恶，扬子以为善恶混。而韩愈者又取夫三子之说，而折之以孔子之论，离性以为三品，曰：“中人可以上下，而上智与下愚不移。”以为三子者，皆出乎其中，而遗其上下。而天下之所是者，于愈之说为多焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">扬子：</span>西汉思想家扬雄。引文见《法言·修身》。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">离性以为三品：</span>把人性分为上、中、下三等，见韩愈《原性》。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">是：</span>认为正确，认可。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前研究人性的人多了，却不能取得一致的结论。起初孟子认为人性善，荀子认为人性恶，扬雄认为善恶混杂。韩愈又取这三人的学说，用孔子的话判别，把人性分为三等，说：「中等的人可以上进也可以下移，而最有智慧和最愚昧的人不能改变。」他认为三人的说法都只从中等的人得出，把上等下等都遗漏了。天下认可的主张中，韩愈的说法最得人心。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">用木材辨别性与才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>嗟夫，是未知乎所谓性者，而以夫才者言之。夫性与才相近而不同，其别不啻若白黑之异也。圣人之所与小人共之，而皆不能逃焉，是真所谓性也。而其才固将有所不同。今夫木，得土而后生，雨露风气之所养，畅然而遂茂者，是木之所同也，性也。而至于坚者为毂，柔者为轮，大者为楹，小者为桷。桷之不可以为楹，轮之不可以为毂，是岂其性之罪耶？天下之言性者，皆杂乎才而言之，是以纷纷而不能一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">不啻：</span>不止，如同。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">毂：</span>读 gǔ，车轮中央安轴的部件。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">楹、桷：</span>楹是柱，桷读 jué，指椽子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，这些人不懂所谓性，却用才来说性。性和才相近，却并不相同，差别就像白与黑。圣人与小人共同具备、谁也逃不掉的，才是真正的性。他们的才能原本就会有所不同。树木依靠土壤生长，受雨露风气滋养，舒展而茂盛。这些是树木的共同点，属于性。至于木头坚硬的用作车毂，柔韧的用作车轮，粗大的用作柱子，细小的用作椽子。椽材不能作柱，车轮材不能作毂，哪里是它们的性有错呢？天下谈性的人都把才混在里面讲，因此说法纷乱而不能一致。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">性可以趋善恶，性中并无善恶</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子所谓中人可以上下，而上智与下愚不移者，是论其才也。而至于言性，则未尝断其善恶，曰“性相近也，习相远也”而已。韩愈之说，则又有甚者，离性以为情，而合才以为性。是故其论终莫能通。彼以为性者，果泊然而无为耶？则不当复有善恶之说。苟性而有善恶也，则夫所谓情者，乃吾所谓性也。人生而莫不有饥寒之患，牝牡之欲，今告乎人曰：饥而食，渴而饮，男女之欲，不出于人之性也，可乎？是天下知其不可也。圣人无是，无由以为圣；而小人无是，无由以为恶。圣人以其喜怒哀惧爱恶欲七者御之，而之乎善；小人以是七者御之，而之乎恶。由此观之，则夫善恶者，性之所能之，而非性之所能有也。且夫言性者，安以其善恶为哉！虽然，扬雄之论，则固已近之。曰：“人之性善恶混。修其善则为善人，修其恶则为恶人。”此其所以为异者，唯其不知性之不能以有夫善恶，而以为善恶之皆出乎性也而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">习相远：</span>后天习染使人产生差距。见《论语·阳货》。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">泊然无为：</span>淡泊静止，没有主动作为。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">之：</span>往、趋向。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">牝牡：</span>雌雄；此处指人的两性欲望。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">七者：</span>喜、怒、哀、惧、爱、恶、欲七种自然感情；可参《礼记·礼运》。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">修其善、修其恶：</span>培育自身的善行或恶行。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子所谓中等的人可以向上或向下，最聪明和最愚昧的人不能改变，谈的是才。到谈性时，他不曾判定它是善还是恶，只说「人的本性相近，习染使人相差很远」。韩愈的说法就更过分了：把性的一部分割出来叫情，却把才并进性里。因此他的论说最终无法说通。他所认作的性，果真是淡泊静止而无所作为的吗？这样就不该再有善恶的说法。假如性有善恶，他所谓的情，就正是我所谓的性。人自出生，无不有饥寒之忧和两性之欲。如今告诉人说，饿了吃饭、渴了喝水以及男女的欲望都不出于人的本性，行吗？天下人都明白这不能成立。圣人没有这些，便无从成为圣人；小人没有这些，也无从作恶。圣人运用喜、怒、哀、惧、爱、恶、欲这七种感情而走向善，小人运用这七种感情而走向恶。由此看来，善恶是性能够趋向的，不是性自身就有的东西。那么，谈性的人何必给性加上善恶呢？即便如此，扬雄的说法原已接近这一点。他说：「人的性是善恶混杂的。培育其中的善就成为善人，培育其中的恶就成为恶人。」他的不同处，只在于没明白性本身不能含有善恶，以为善恶全从性的内部发出罢了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">共同安乐是辨别善恶的依据</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫太古之初，本非有善恶之论，唯天下之所同安者，圣人指以为善，而一人之所独乐者，则名以为恶。天下之人，固将即其所乐而行之，孰知夫圣人唯其一人之独乐不能胜天下之所同安，是以有善恶之辨。而诸子之意将以善恶为圣人之私说，不已疏乎！而韩愈又欲以书传之所闻昔人之事迹，而折夫三子之论，区区乎以后稷之岐嶷，文王之不勤，瞽、鲧、管、蔡之迹而明之！圣人之论性也，将以尽万物之天理，与众人之所共知者，以折天下之疑。而韩愈欲以一人之才，定天下之性，且其言曰：“今之言性者，皆杂乎佛、老。”愈之说，以为性之无与乎情，而喜怒哀乐皆非性者，是愈流入于佛、老而不自知也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">即其所乐：</span>趋向自己喜欢的事物。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">折：</span>驳斥，裁断。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">岐嶷：</span>读 qí yí，年幼而聪慧。语本《诗经·大雅·生民》。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">瞽、鲧、管、蔡：</span>舜父瞽叟、禹父鲧、周代管叔和蔡叔。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">无与乎情：</span>与情毫无关联。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>远古之初，本来没有善恶的说法。天下人为之共同安适的，圣人指出它叫善；只有一人独自以之为乐的，命名为恶。天下人本来会各自追求自己喜欢的事而去做，谁知道圣人正因为一人的独乐不足以胜过天下人的共同安适，才作善恶的区别呢？诸子却把善恶看作圣人的私说，不是太疏阔了吗？韩愈还要用经书史传所载古人往事驳倒三家学说、小心翼翼地拿后稷的早慧、文王的不劳督促和瞽叟、鲧、管叔、蔡叔的事迹来证明自己。圣人讲性，意在说尽万物的自然道理以及众人都懂的道理，来裁断天下的疑问。韩愈却想拿个别人的才质裁定天下人的性。还说：「现在讲性的人，都混入了佛老的说法。」按韩愈的主张，性与情无关，喜怒哀乐都不属于性。这样看，是韩愈自己流入佛老而不自知啊。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文底本为维基文库《东坡全集·扬雄论》。与识典古籍《东坡全集》对校，识典录文题作「杨雄论」，文中称「杨子」。本册依底本作「扬」，也与其《法言》所用称谓相合。底本「茍性」改为表示假设的通行字「苟性」。</p><p>「中人可以上下」是苏轼转述韩愈对《论语》的合读，《论语·阳货》作「唯上知与下愚不移」。「善恶混」亦可对读扬雄《法言·修身》，善恶之规范源于「天下之所同安」是苏轼自己的主张。分节为今编，注释与今译本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%8F%9A%E9%9B%84%E8%AB%96">维基文库录文｜《扬雄论》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/HY0641/chapter/1mb8i5d2jijwf">《东坡全集·杨雄论》</a>：对校录文</li><li><a href="https://zh.wikisource.org/wiki/揚子法言/卷三">扬雄《法言·修身》</a>：核对善恶混原文</li><li><a href="https://ctext.org/analects/yang-huo/zhs">《论语·阳货》</a>：核对孔子语</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

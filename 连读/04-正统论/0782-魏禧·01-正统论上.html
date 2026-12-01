@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="魏禧"/>
+<title>正统论上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">正统论上</h1>
+  <p class="book-meta">明末清初　魏禧<span class="book-subtitle">《正统论》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《正统论》。从「欧阳修、苏轼和郑思肖」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上 · 欧阳修、苏轼和郑思肖</span></a></li><li><a href="#section-002"><span>上 · 区分统治事实和名分</span></a></li><li><a href="#section-003"><span>上 · 辨郑思肖的取舍</span></a></li><li><a href="#section-004"><span>上 · 正统、偏统与窃统</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上 · 欧阳修、苏轼和郑思肖</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古今正统之论，纷纭而不决，其说之近是者有三，欧阳修、苏轼、郑思肖是也。欧阳子之说，曰正统有时而绝。故曰正统之序，自唐虞、三代历秦、汉而绝，晋得之又绝，隋、唐得之又绝。苏氏之说，曰正统之为言，犹曰有天下云尔。无其实而得其名者，圣人亦以名与之，名轻而后实重，故曰正统听其自得者十，曰尧、舜、夏、商、周、秦、汉、晋、隋、唐，序其可得者以存教，曰魏、梁、后唐、晋、汉、周。郑氏之说，曰以正得国，则篡之者为逆，不以正得国，则夺之者为非逆。故曰正统三皇，五帝，三王，东、西、蜀汉，宋而已。三者之说皆近于理，而郑氏为尤正。然各有其偏见，不可以不辨也。辨其非，则是者出矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">唐虞：</span>尧、舜的时代，分别指陶唐氏和有虞氏。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">三代：</span>夏、商、周。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">后唐、晋、汉、周：</span>五代的后唐、后晋、后汉、后周。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">东、西、蜀汉：</span>东汉、西汉与蜀汉。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古今的正统之说众说纷纭，一直没有定论。其中较为近理的有三家，即欧阳修、苏轼、郑思肖。欧阳修说，正统有时会断绝，所以说正统的承继从尧、舜及夏、商、周，经过秦、汉而中断，晋取得以后又断，隋、唐取得以后再次断绝。苏轼认为，「正统」的意思不过就是拥有天下。有人没有合乎正统的实质却得了它的名，圣人也依名承认。看轻这名分，才能使实质显得重要。因此他列出顺其实际而自行获得正统的十个时期，称尧、舜、夏、商、周、秦、汉、晋、隋、唐；又为保留教化，把可以按次序列入的曹魏、南朝梁、后唐、后晋、后汉、后周列入。郑思肖说，正当地取得国家，篡夺它的人便是逆臣；若得国不正，后来夺取它的人便无所谓叛逆。所以他只把三皇、五帝、三王、西汉、东汉、蜀汉和宋列为正统。三家的说法都近于情理，郑氏尤其得其正。不过各有偏见，不可不辨。辨明错处，对的说法便会显现。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上 · 区分统治事实和名分</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下不能一日无君，故正统有时绝而统无绝。绝其统，则彼天下将何属乎？而其予西晋而不与东晋，等后唐、后汉于朱梁、石晋，尤为非是。此欧阳子之蔽也。偏安之主、篡窃之人，吾予之以正统，彼正统者孰肯与之？苏氏曰：犹夫大夫士与民也，而或为盗，势不得不与之偕坐。夫吾非有诛赏进退之权，则隐忍而偕坐，固其势也。旁观之君子，则必别其为盗，而不齿之大夫士与民，且以为举天下而授之魏晋，汉魏之过，与之统者何罪。犹舅以妾为妻，而妇奈何不以为姑，则大不然矣。生于篡君之子孙，亲为其臣子，谓之姑可也，然君子有微辞焉，《春秋》于桓公元年书“春王正月”，于三年书“春正月”之义是也。至于后世之公论，则是人以妾为妻，而国人则妾之耳。使当时之名一定而后不可更，则公议无权，乱臣贼子不畏身后之诛，以为吾固可与二帝三王俨肰而并列也，孔子之《春秋》可无作矣。故以为欧阳子重与之而吾轻与之者，此苏氏之蔽也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">石晋：</span>五代的后晋，创立者石敬瑭。朱梁，五代的后梁，创立者朱温。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">舅、姑、妇：</span>这里分别指丈夫的父亲、丈夫的母亲和儿媳。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">桓公元年、三年：</span>《春秋》记鲁桓公元年有「王」字，三年无「王」字。魏禧据此说明暗寓裁断的「微辞」。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">二帝三王：</span>二帝指尧、舜，三王多指夏禹、商汤与周文王或武王。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下不能一天没有君主，所以正统有时会断，而统属不会断。断了统属，天下又该归属谁？况且欧阳修把正统给西晋，却不给东晋，又把后唐、后汉等同于朱梁、石晋，尤其不妥。这是欧阳修的局限。给偏居一隅的国君、篡夺权位的人正统的名分，真正居于正统的人谁肯把名分给他？苏轼说，就像大夫、士和平民中有人做了盗贼，形势所迫，不得不和他同坐。倘若我没有施行奖惩和进退人物的权力，忍耐而同坐，固然是形势所迫；旁观的君子却一定会把他辨为盗贼，不把他和大夫、士、百姓列在一起。苏轼还说，把天下交给魏和晋，是汉和魏的过失，认定他们所承之统的人又有什么罪？就像公公把妾立为妻，儿媳怎能不把她当婆母？那就大错了。生作篡君的子孙，亲身做他的臣子，称她为婆母，未尝不可，不过君子的笔下会有委婉的裁断。譬如《春秋》在鲁桓公元年写「春王正月」，三年只写「春正月」，便是这个道理。到后世作公共评判，则是这个人把妾当妻，国人仍把她看作妾罢了。若当时名分一旦定了就不能再改，公论就丧失权力，乱臣贼子不怕死后遭批判，还以为自己本来可以堂而皇之地跟尧舜及三代圣王并列，那孔子也无须作《春秋》了。因此说欧阳修慎重授予正统，我则轻易授予，这正是苏轼的局限。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上 · 辨郑思肖的取舍</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>郑氏身当宋亡，发愤于《心史》，虽元魏之修礼乐、兴制度亦所不取，其尊宋之极至于黜唐。夫以为不正而得国，则陈桥之变与隋禅唐何异？而唐除隋暴，尤正于宋之取周。故以为三皇、五帝、三王、汉、宋者，忠臣之心，义士之见，非古今之公论，此郑氏之蔽也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">《心史》：</span>题为郑思肖所撰的文集，魏禧据其中有关正统的议论立说。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">元魏：</span>北魏，北魏皇室后来改拓跋姓为元。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">陈桥之变：</span>赵匡胤在陈桥驿为将士拥立，随后受后周禅让。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>郑思肖身逢宋亡，在《心史》中抒发悲愤，连北魏修订礼乐、创立制度的功绩也不承认。他推尊宋到了极处，竟排斥唐。可是，若说唐得天下不正，陈桥兵变同隋朝把帝位禅给唐朝又有什么分别？况且唐朝除去隋的暴政，较宋朝取代后周更为正当。所以只给三皇、五帝、三王、汉、宋正统，是忠臣的心意、义士的见识，终究还不是通论古今的公议。这是郑思肖的局限。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">上 · 正统、偏统与窃统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则正统之说恶乎定？魏子曰：古今之统有三，别其三统而正统之说全矣。曰正统，曰偏统，曰窃统。正统者，以圣人得天下，德不及圣人，而得之不至于甚不正，功加天下者亦与焉。偏统者，不能使天下归于一统，则择其非篡弑居中国而彊大者属焉。窃统者，身弑其君而篡其位，纵能一统乎天下，终不与之以正统，而著之曰窃统。是故因其实而归之以其名者，正统也，唐、虞、夏、商、周、西汉、东汉、蜀汉、东晋、唐、南宋是也。正统绝而其子孙无足以系天下之望，而后归之偏统，后唐、后汉是也。天下之偏统绝，虽乱贼固已正乎其为天子有天下，则不得不归之窃统，秦、魏、西晋、宋、齐、梁、陈、隋、后梁、后晋、后周、北宋是也。吾故折衷欧阳子正统有时绝，郑氏篡正为逆，夺不正非逆之说，以明三统。三统明然后天下之统不绝，偏安之主，篡弑之人，亦终不得以干正统，而正统之论定矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">恶乎：</span>如何，从何处。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">中国：</span>此处指中原。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">偏安：</span>只统治部分地域。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">干：</span>冒求，谋求不当取得的名分。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>那么，正统该怎样判定？魏子说，古今的统有三种，分别这三种，正统之说就完整了。这三种叫正统、偏统、窃统。正统是圣人取得天下；德行达不到圣人的程度，但得国并非极不正当、又对天下有功，也可以列入。偏统是无力使天下归一，就从未靠篡位弑君上台、居在中原而又强大的人中，选一个让天下之统归属于他。窃统是亲自弑杀自己的君主、篡夺君位；即使统一天下，也始终不给正统的名分，明载为窃统。因此，根据实际归给应有的名分，叫正统。尧、舜、夏、商、周、西汉、东汉、蜀汉、东晋、唐、南宋皆在其中。正统一脉断绝，其子孙没有人能维系天下的期望，然后让统归偏统，后唐、后汉便是。偏统断绝，乱臣贼子即便已经坐稳天子之位、拥有天下，也只能把他列为窃统。秦、曹魏、西晋、刘宋、南齐、梁、陈、隋、后梁、后晋、后周、北宋都是。因此我折取欧阳修所说正统有时断绝，以及郑思肖所说篡夺正统是逆、取代非正统未必是逆，来说明三种统。三统分明，天下的统便不会断绝，偏居的君主与篡位弑君的人也始终不能冒求正统，这样正统的争论就可以定下来了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《正统论上》。</p><p>组篇导读　魏禧从欧阳修、苏轼、郑思肖的争论入手，提出正统、偏统、窃统。上篇立判准，中篇用秦唐、五代、东晋和南宋检验，下篇讨论如何记述篡权、子孙继位以及君主暴行。</p><p>组篇校读　收入《魏叔子文集外篇》卷一《正统论》上、中、下全文，保留中篇魏禧自记和下篇魏禧自识。上、中据维基文库标点录文，与《宁都三魏全集》第八册卷一影像对看；下篇据同一影像叶十三至十五手工转录并标点。中篇引欧阳修「李氏因之」处，参照欧阳修原议，将底本引号后的裁断归回魏禧。文集另载丘邦士等人附评，属他人评论。分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://upload.wikimedia.org/wikipedia/commons/7/73/NLC892-GBZX0301015700-298073_%E5%AF%A7%E9%83%BD%E4%B8%89%E9%AD%8F%E5%85%A8%E9%9B%86_%E7%AC%AC8%E5%86%8A.pdf#page=24">《宁都三魏全集》第八册《魏叔子文集外篇》卷一</a>：国家图书馆古籍影像。上篇始于 PDF 第24页；下篇正文及自识见第31—33页。</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%AD%A3%E7%B5%B1%E8%AB%96%E4%B8%8A_%28%E9%AD%8F%E7%A6%A7%29">维基文库《正统论上》</a>：上篇标点录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%AD%A3%E7%B5%B1%E8%AB%96%E4%B8%AD">维基文库《正统论中》</a>：中篇标点录文及作者自记。</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_1214">欧阳修《正统论》附论</a>：参看对后唐的原议。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>高祖 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">高祖</h1>
+  <p class="book-meta">北宋　苏洵</p>
+  <p class="book-intro">苏洵认定刘邦有谋一时之短，也有筹画身后之长。他从周勃、吕后、樊哙三人的任免，推求刘邦为后世所作的安排。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一时之智与身后之计</span></a></li><li><a href="#section-002"><span>为何任用周勃而保留吕后</span></a></li><li><a href="#section-003"><span>樊哙为何被看作更大的危险</span></a></li><li><a href="#section-004"><span>假如樊哙仍在世</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一时之智与身后之计</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉高祖挟数用术，以制一时之利害，不如陈平，揣摩天下之势，举指摇目以劫制项羽，不如张良。微此二人，则天下不归汉，而高帝乃木强之人而止耳。然天下已定，后世子孙之计，陈平、张良智之所不及，则高帝常先为之规画处置，以中后世之所为，晓然如目见其事而为之者。盖高帝之智，明于大而暗于小，至于此而后见也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">挟数用术：</span>凭持谋略、运用权术。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">木强：</span>质直倔强。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">陈平、张良：</span>辅佐刘邦的谋臣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉高祖施展权术，驾驭一时利害，比不上陈平。揣度天下形势，动一根手指、使一个眼色便能制住项羽，比不上张良。没有这两个人，天下就不归汉，高帝不过是个刚直倔强的人罢了。然而天下平定之后，关系后代子孙的计划，陈平、张良的智谋达不到，高帝却常常先规划处置，使安排正合乎后世要办的事，明白得好像亲眼看见那些事才去办的。高帝的智慧对大事看得明，对小事看不清，到这里才显露出来。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">为何任用周勃而保留吕后</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>帝尝语吕后曰：“周勃厚重少文，然安刘氏必勃也。可令为太尉。”方是时，刘氏既安矣，勃又将谁安耶？故吾之意曰：高帝之以太尉属勃也，知有吕氏之祸也。虽然，其不去吕后，何也？势不可也。昔者武王没，成王幼，而三监叛。帝意百岁后，将相大臣及诸侯王有武庚禄父者，而无有以制之也。独计以为家有主母，而豪奴悍婢不敢与弱子抗。吕后佐帝定天下，为大臣素所畏服，独此可以镇压其邪心，以待嗣子之壮。故不去吕氏者，为惠帝计也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">安刘氏：</span>使刘氏皇族政权安定。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">三监：</span>周初设置以监治殷遗民者，相关人物参与叛乱。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">百岁后：</span>君主逝世以后。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">武庚禄父：</span>商纣之子，周初被封以续商祀，后参与叛乱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>高帝曾告诉吕后，周勃忠厚稳重，少有文饰，但使刘家安定的定是周勃，可以让他做太尉。那时刘家已经安定，周勃还要安定谁？所以我的看法是，高帝让周勃当太尉，是预见了吕氏可能造成的祸患。即便这样，他为什么不除掉吕后？情势不允许。以前武王死后，成王年幼，三监反叛。高帝想到自己死后，将相大臣和诸侯王里也会有武庚禄父这样的人，没有人能控制。他独自盘算，家有主母，强横仆婢不敢同年幼的儿子对抗。吕后曾帮助他平定天下，大臣向来对她畏服，唯有她足以镇住他们不轨的念头，等到继承人长大。因此不去掉吕后，是替惠帝打算。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">樊哙为何被看作更大的危险</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吕后既不可去，故削其党以损其权，使虽有变而天下不摇。是故以樊哙之功，一旦遂欲斩之而无疑。呜呼！彼岂独于哙不仁耶！且哙与帝偕起，拔城陷阵，功不为少矣，方亚父嗾项庄时，微哙诮让羽，则汉之为汉，未可知也。一旦人有恶哙欲灭戚氏者，时哙出伐燕，立命平、勃即斩之。夫哙之罪未形也，恶之者诚伪，未必也，且高帝之不以一女子斩天下之功臣，亦明矣。彼其娶于吕氏，吕氏之族若产、禄辈皆庸才不足恤，独哙豪健，诸将所不能制，后世之患，无大于此矣。夫高帝之视吕后也，犹医者之视堇也，使其毒可以治病，而无至于杀人而已矣。樊哙死，则吕氏之毒将不至于杀人，高帝以为是足以死而无忧矣。彼平、勃者，遗其忧者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">亚父：</span>项羽之谋士范增，曾示意项庄在鸿门宴上行刺。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">诮让：</span>责备。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">戚氏：</span>刘邦宠爱的戚夫人及其家族。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">产、禄：</span>吕产、吕禄，吕后亲属。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">堇：</span>可入药的有毒植物，语境侧重以毒治病的比方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>既然不可除掉吕后，便要削弱她的党羽以减少她的权力，使有变故也不至于动摇天下。因此，樊哙有这么大的功劳，一旦要杀他时，高帝毫不犹豫。唉，高帝难道只对樊哙不仁吗？樊哙跟高帝一道起兵，攻城陷阵，立功不少。当范增指使项庄时，要没有樊哙责斥项羽，汉能不能建国，还很难说。忽然有人说坏话，称樊哙要灭戚氏，恰好樊哙出征燕地，高帝便立即令陈平、周勃当场斩掉他。樊哙的罪还没有显露，告他的人所说是真是假也未必可知。况且高帝不会为一个女子杀天下的功臣，本来也很明白。樊哙娶了吕家的女子，吕氏的吕产、吕禄都是庸人，不值得忧虑，唯独樊哙豪勇强健，众将制不住他，后世的祸患再没有比这更大的。高帝看吕后，好像医生看待有毒的堇，用它的毒可以治病，又不至于害人性命，如此而已。樊哙死后，吕氏的毒就不至于致命，高帝觉得这样足可放心死去。陈平和周勃却把这个忧患留了下来。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">假如樊哙仍在世</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>哙之死于惠之六年也，天也。使其尚在，则吕禄不可绐，太尉不得入北军矣。或谓哙于帝最亲，使之尚在，未必与产、禄叛。夫韩信、黥布、卢绾皆南面称孤，而绾又最为亲幸，然及高祖之未崩也，皆相继以逆诛。谁谓百岁之后，椎埋屠狗之人，见其亲戚乘势为帝王而不欣然从之邪？吾故曰：彼平、勃者，遗其忧者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">惠之六年：</span>汉惠帝六年。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">绐：</span>欺骗。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">北军：</span>汉初驻长安的军队之一，诛吕过程中是关键兵权。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">椎埋屠狗：</span>椎埋拈出亡命暴力之徒，屠狗切樊哙早年职业。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>樊哙死在汉惠帝六年，这真是天意。要是他还活着，吕禄就不容易受骗，周勃便进不了北军。有人说樊哙与高帝最亲近，要是还在世，未必同吕产、吕禄一道谋反。韩信、黥布、卢绾都曾南面称王，卢绾尤其亲近受宠，可是等到高祖还没去世，就一个接一个因谋逆而被诛除。谁说高帝死后，曾经宰狗、以暴力谋生的人，看见自己的亲戚趁势做皇帝，会不欢欢喜喜地追随呢？所以我说，陈平、周勃是把这个忧患留到后世的人。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷三《权书下》。参校《四库全书》本卷三，据其校「援城陷阵」为「拔城陷阵」。高帝为何欲杀樊哙、樊哙若在将会如何均为苏洵推断。篇末把韩信、黥布、卢绾概括为「相继以逆诛」。按《史记·韩信卢绾列传》，卢绾逃入匈奴，后死于那里，并非与前二人一样已被处死，今译将「诛」按讨罪解。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%B8%89%C2%B7%E6%AC%8A%E6%9B%B8%E4%B8%8B">维基文库《嘉祐集》卷三·权书下</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

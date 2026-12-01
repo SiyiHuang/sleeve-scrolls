@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="吴兢"/>
+<title>贞观政要·纳谏 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">贞观政要·纳谏</h1>
+  <p class="book-meta">唐　吴兢</p>
+  <p class="book-intro">十则记事叙述唐太宗怎样面对当面反驳、越级上疏和尖锐批评。书里记录他如何撤回决定、奖赏直言，也写刘洎如何指出逼问进言者会使人却步。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　王珪劝太宗把女子送还族人</span></a></li><li><a href="#section-002"><span>二　张玄素上疏反对修乾元殿</span></a></li><li><a href="#section-003"><span>三　太宗听谏，停建乾元殿</span></a></li><li><a href="#section-004"><span>四　长孙皇后借晏子故事劝止杀人</span></a></li><li><a href="#section-005"><span>五　姚思廉劝勿以百姓供一人欲望</span></a></li><li><a href="#section-006"><span>六　李大亮拒绝借使者献鹰</span></a></li><li><a href="#section-007"><span>七　魏征为皇甫德参的直言辩护</span></a></li><li><a href="#section-008"><span>八　魏征劝停止派人往西域买马</span></a></li><li><a href="#section-009"><span>九　用药石回赠有益的批评</span></a></li><li><a href="#section-010"><span>十　刘洎指出穷诘会使进谏者退缩</span></a></li><li><a href="#section-011"><span>十一　太子进谏，太宗解释耳濡目染</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　王珪劝太宗把女子送还族人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观初，太宗与黄门侍郎王珪宴语，时有美人侍侧，本庐江王瑗之姬也，瑗败，籍没入宫。太宗指示珪曰：「庐江不道，贼杀其夫而纳其室。暴虐之甚，何有不亡者乎！」珪避席曰：「陛下以庐江取之为是邪，为非邪？」太宗曰：「安有杀人而取其妻，卿乃问朕是非，何也？」珪对曰：「臣闻于《管子》曰：『齐桓公之郭国，问其父老曰：“郭何故亡？”父老曰：“以其善善而恶恶也。”桓公曰：“若子之言，乃贤君也，何至于亡？”父老曰：“不然，郭君善善而不能用，恶恶而不能去，所以亡也。”』今此妇人尚在左右，臣窃以为圣心是之，陛下若以为非，所谓知恶而不去也。」太宗大悦，称为至善，遽令以美人还其亲族。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">王珪：</span>珪读 guī。曾给李建成任职，唐太宗即位后召用，官至侍中。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">籍没：</span>登记后由官府没收，古时有时涉及家属与从属人口。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">避席：</span>从席上起身，表示敬意。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">善善而恶恶：</span>善用作动词时指认为好，恶用作动词时读 wù，厌恶。此故事另见《新序·杂事》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观初年，太宗与黄门侍郎王珪一同饮宴交谈，有位女子在身边侍奉。她原是庐江王李瑗的妾，李瑗败亡后，被官府登记没收，送进了宫中。太宗指给王珪看，说：「庐江王行为无道，杀了她的丈夫，把她纳为己有。这样凶暴，怎么会不败亡呢！」王珪离开座位，说：「陛下认为庐江王纳这女子，是对还是错？」太宗说：「哪有杀人再夺其妻的道理？你竟问我这件事是非何在，为什么？」王珪说：「我从《管子》里听到这样一件事。齐桓公到郭国，问当地老人：『郭国怎么会亡国？』老人说：『因为他们的国君敬爱好人，厌恶坏人。』桓公说：『照你说的，便是贤君，怎么会亡国？』老人说：『并非如此。他知道亲爱好人，却不能任用他们；知道厌恶坏人，却不能罢黜他们，因此亡了国。』如今这个女子还在陛下身边，我私下以为陛下心中认同这种做法。如果陛下认为这事错了，眼下就是知道错处却没有改掉。」太宗听了很高兴，说这话极好，马上命人把女子送还给她的亲族。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　张玄素上疏反对修乾元殿</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观四年，诏发卒修洛阳之乾元殿以备巡狩。给事中张玄素上书谏曰：</p><p>陛下智周万物，囊括四海。令之所行，何往不应？志之所欲，何事不从？微臣窃思秦始皇之为君也，藉周室之余，因六国之盛，将贻之万叶，及其子而亡，谅由逞嗜奔欲，逆天害人者也。是知天下不可以力胜，神祇不可以亲恃。惟当弘俭约，薄赋敛，慎终始，可以永固。</p><p>方今承百王之末，属雕弊之余，必欲节以礼制，陛下宜以身为先。东都未有幸期，即令补葺；诸王今并出藩，又须营构。兴发数多，岂疲人之所望？其不可一也。陛下初平东都之始，层楼广殿，皆令撤毁，天下翕然，同心倾仰。岂有初则恶其侈靡，今乃袭其雕丽？其不可二也。每承音旨，未即巡幸，此乃事不急之务，成虚费之劳。国无兼年之积，何用两都之好？劳役过度，怨讟将起。其不可三也。百姓承乱离之后，财力雕尽，天恩含育，粗见存立，饥寒犹切，生计未安，三五年间，未能复旧。奈何营未幸之都，而夺疲人之力？其不可四也。昔汉高祖将都洛阳，娄敬一言，即日西驾。岂不知地惟土中，贡赋所均，但以形胜不如关内也。伏惟陛下化凋弊之人，革浇漓之俗，为日尚浅，未甚淳和，斟酌事宜，讵可东幸？其不可五也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">给事中：</span>唐门下省官，掌审读和封驳诏敕等事务。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">东都、出藩：</span>东都即洛阳。出藩指诸王离京前往封地。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">雕丽、兼年：</span>雕丽指雕饰华美。兼年指数年，译文按至少两年理解。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">娄敬、西驾：</span>娄敬劝刘邦定都关中而不都洛阳，见《史记·刘敬叔孙通列传》。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">浇漓：</span>风俗浮薄。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观四年，太宗下令征发人力修葺洛阳乾元殿，准备日后到那里巡视。给事中张玄素上书规劝道：</p><p>陛下的才智和权力足以管到天下各处。政令颁行，哪里会没有回应？心里想做的事，哪一件会没人遵行？我私下想到秦始皇为君的时候，借周室留下的基础，凭六国的财富，本想将帝业传之后世，传到儿子手中便亡了，实在是因为奔逐嗜好、放纵欲望，违逆天意，害了人民。由此可知，天下不可以靠武力征服后便永远保持，神明也不能指望亲近后就得到庇佑。惟有大力提倡节俭，减轻赋税，行事从头到尾谨慎，才能长久巩固。</p><p>如今在历代帝王之后承接天下，正遇上凋敝未复的年月。要用礼制来约束人，陛下应该自己先做给人看。东都还未定下什么时候前往，就命人修整；诸王又都要到封国，也得为他们建造宫室。接连兴发这么多工程，哪里是疲困百姓所盼望的？这是第一处不可。陛下刚平定东都时，下令拆掉层楼大殿，天下同声称善，一心敬仰。怎么起初厌恶它奢侈，如今反而要沿用那些雕饰之美？这是第二处不可。每次承奉陛下的旨意，都知道近期并不巡幸，这就是做一件不急的事，白费人力。国中连供两年的储备都没有，何必让两座都城都装饰精美？劳役过多，百姓会抱怨咒骂。这是第三处不可。人民刚熬过离乱，财力已经耗尽，靠陛下的抚育，才勉强立足。饥寒仍迫切，生计未安，三五年间还恢复不到旧日情形，为什么要营建眼下不会去的地方，夺走困民的气力？这是第四处不可。从前汉高祖打算定都洛阳，听了娄敬一番话，当天就转车向西。他岂会不知道洛阳居天下之中、各方运送贡赋远近相当？只因为这里的地势险固不及关内。陛下教养凋敝后的百姓、扭转浇薄的风气，时日还浅，人心风俗还没有大为淳和。衡量这些情况，怎么合适向东巡幸？这是第五处不可。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三　太宗听谏，停建乾元殿</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣尝见隋室初造此殿，楹栋宏壮，大木非近道所有，多自豫章采来，二千人拽一柱，其下施毂，皆以生铁为之，中间若用木轮，动即火出。略计一柱，已用数十万，则余费又过倍于此。臣闻阿房成，秦人散；章华就，楚众离；乾元毕工，隋人解体。且以陛下今时功力，何如隋日？承雕残之后，役疮痍之人，费亿万之功，袭百王之弊，以此言之，恐甚于炀帝远矣。深愿陛下思之，无为由余所笑，则天下幸甚矣。</p><p>太宗谓玄素曰：「卿以我不如炀帝，何如桀、纣？」对曰：「若此殿卒兴，所谓同归于乱。」太宗叹曰：「我不思量，遂至于此。」顾谓房玄龄曰：「今玄素上表，洛阳实亦未宜修造，后必事理须行，露坐亦复何苦？所有作役，宜即停之。然以卑干尊，古来不易，非其忠直，安能如此？且众人之唯唯，不如一士之谔谔。可赐绢二百匹。」魏征叹曰：「张公遂有回天之力，可谓仁人之言，其利溥哉！」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">楹、毂：</span>楹是厅堂前的柱子。毂读 gǔ，固定车轴的轮心。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">阿房、章华：</span>秦的阿房宫、楚灵王建的章华台。此处为以大兴宫室致失民心的例证。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">由余：</span>曾批评秦穆公宫室奢华，见《史记·秦本纪》。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">唯唯、谔谔：</span>前者指恭顺地连声答应，后者指直言争辩。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">溥：</span>读 pǔ，广大。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我曾见隋朝初建这座殿，柱梁大得惊人。附近没有那么大的木材，多从豫章采来。两千人拉运一根柱子，下面装上生铁制的车毂。如果里面用木轮，一动就会擦出火来。粗算一根柱子已耗费数十万钱，其余费用还比这多一倍以上。听说阿房宫建成，秦人离散；章华台建成，楚人离心；乾元殿完工，隋朝民心也就散了。只说陛下现在能动用的人力物力，和隋朝相比如何？国家遭受了凋残之后，征用仍负战争创痛的人民，花费亿万工力，重走历代君王的弊路。由此看，恐怕比隋炀帝做得还要过分。深望陛下考虑此事，莫让由余那样的人耻笑，天下便很幸运了。</p><p>太宗对张玄素说：「你说我不如隋炀帝，那么与桀、纣相比如何？」张玄素回答：「如果最终还是把殿修成，便是同他们一样归于乱亡。」太宗叹道：「我没考虑周详，竟到了这种地步。」他回头对房玄龄说：「张玄素上了这道表，洛阳确实还不宜修造。日后实在需要去，坐在露天又有何妨？这次用到的役工立即停止。以位卑者触犯至尊，从古就很不容易；没有忠心和正直，怎么能做到这样？再说，许多人的唯唯应承，比不上一个人的直言进谏。可以赏他绢二百匹。」魏征感叹道：「张公竟有回转君意的力量，可以说是仁者的言论。给人的好处多么广大！」</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四　长孙皇后借晏子故事劝止杀人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太宗有一骏马，特爱之，恒于宫中养饲，无病而暴死。太宗怒养马宫人，将杀之。皇后谏曰：「昔齐景公以马死杀人，晏子请数其罪云：『尔养马而死，尔罪一也。使公以马杀人，百姓闻之，必怨吾君，尔罪二也。诸侯闻之，必轻吾国，尔罪三也。』公乃释罪。陛下尝读书见此事，岂忘之邪？」太宗意乃解。又谓房玄龄曰：「皇后庶事相启沃，极有利益尔。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">齐景公、晏子：</span>晏子即晏婴，春秋齐景公时大臣。这则故事见《晏子春秋·内篇谏上》。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">数其罪：</span>数读 shǔ，逐一列举其罪。晏子把杀人可能造成的后果也算作罪状。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">启沃：</span>开导并补益，此处指皇后提醒和规劝太宗。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太宗有一匹骏马，非常喜爱，经常放在宫里养着。马没有患过病，忽然死了。太宗对养马的宫人大发脾气，要杀了他。皇后劝道：「从前齐景公因为马死了要杀人，晏子请求先数说他的罪状：『你养的马死了，这是第一条罪。使国君为了马杀人，百姓听说了，必会怨恨我们的国君，这是第二条罪。诸侯听说了，必会轻看我们国家，这是第三条罪。』齐景公于是免了那人的罪。陛下曾在读书时看见过这件事，难道忘了吗？」太宗怒意这才消解，又对房玄龄说：「皇后对许多事情都能给我指点，益处很大。」</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">五　姚思廉劝勿以百姓供一人欲望</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观七年，太宗将幸九成宫，散骑常侍姚思廉进谏曰：「陛下高居紫极，宁济苍生，应须以欲从人，不可以人从欲。然则离宫游幸，此秦皇、汉武之事，故非尧、舜、禹、汤之所为也。」言甚切至。太宗谕之曰：「朕有气疾，热便顿剧，故非情好游幸，甚嘉卿意。」因赐帛五十段。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">九成宫：</span>位于今陕西麟游，原为隋仁寿宫，唐太宗时重修更名。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">散骑常侍：</span>帝王近侍官，参与顾问、规谏。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">紫极：</span>借帝星和天宫指皇帝所处之尊位。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">气疾：</span>古代宽泛的病名，病状不能据这一词确诊。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观七年，太宗将去九成宫。散骑常侍姚思廉进谏说：「陛下身居帝位，安抚救助百姓，应让自己的欲望顺应百姓的需要，不能让百姓顺从个人的欲望。到离宫巡游，是秦始皇、汉武帝所做的事，并非尧、舜、禹、汤所做的事。」这话说得直切。太宗告诉他：「我有气疾，天热就发作厉害，所以不是出于爱好巡游。不过很赞赏你进言的心意。」于是赏给他帛五十段。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">六　李大亮拒绝借使者献鹰</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观三年，李大亮为凉州都督，尝有台使至州境，见有名鹰，讽大亮献之。大亮密表曰：「陛下久绝畋猎，而使者求鹰。若是陛下之意，深乖昔旨；如其自擅，便是使非其人。」太宗下书曰：「以卿兼资文武，志怀贞确，故委藩牧，当兹重寄。比在州镇，声绩远彰，念此忠勤，岂忘寤寐？使遣献鹰，遂不曲顺，论今引古，远献直言。披露腹心，非常恳到，览用嘉叹，不能已已。有臣若此，朕复何忧！宜守此诚，终始若一。《诗》云：『靖恭尔位，好是正直。神之听之，介尔景福。』古人称一言之重，侔于千金，卿之所言，深足贵矣。今赐卿金壶瓶、金碗各一枚，虽无千镒之重，是朕自用之物，卿立志方直，竭节至公，处职当官，每副所委，方大任使，以申重寄。公事之闲，宜观典籍。兼赐卿荀悦《汉纪》一部，此书叙致简要，论议深博，极为政之体，尽君臣之义，今以赐卿，宜加寻阅。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">台使、藩牧：</span>台使是朝廷派出的使者。藩牧指主管边地的长官。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">讽：</span>暗示，用委婉言辞劝说。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">靖恭尔位：</span>引《诗经·小雅·小明》。介是给予，景福是大福。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">侔、镒：</span>侔读 móu，相等。镒读 yì，古代重量单位，换算随时代而异。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">荀悦《汉纪》：</span>东汉荀悦编撰的西汉编年史。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观三年，李大亮任凉州都督。曾有朝廷使者到凉州，见一只名鹰，暗示李大亮献上去。李大亮秘密上奏说：「陛下早已停止打猎，使者却在找鹰。若是陛下的意思，同从前的旨意差得很远；若是他自作主张，就是选错了出使的人。」太宗降书说：「你兼有文武才干，志向坚贞正直，因此让你主管边地，接受重托。近来你在州镇，声誉政绩传到远方。我想着你的忠诚勤勉，岂会日夜忘怀？使者要你献鹰，你没有曲意顺从，而是论述眼下的事，引用古时的道理，从远方进献直言。你剖露心意，极其恳切，我看了赞叹不已。有这样的大臣，我还忧虑什么！应当守住这份诚心，自始至终一致。《诗经》说：『恭敬对待自己的职位，喜爱这里的正直之人。神明听见了，将给你很大的福祉。』古人说，一句重话可以相当于千金，你的话很可贵。今天赏你金壶瓶和金碗各一件，虽没有千镒那么重，却是我自己用的东西。你立志方正，恪守节操，出以至公，立身本职，每次都不负委托，今后正要委你大任，再托付重责。公务之余，宜读典籍。另赐荀悦的《汉纪》一部；这部书叙事简要，议论深广，深得施政之体，也讲透了君臣之义，现在赐给你，你要细读。」</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">七　魏征为皇甫德参的直言辩护</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观八年，陕县丞皇甫德参上书忤旨，太宗以为讪谤。侍中魏征进言曰：「昔贾谊当汉文帝上书云：『可为痛哭者一，可为长叹息者六。』自古上书，率多激切。若不激切，则不能起人主之心。激切即似讪谤，惟陛下详其可否。」太宗曰：「非公无能道此者。」令赐德参帛二十段。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">县丞：</span>县令副职。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">贾谊上书：</span>见《汉书·贾谊传》。《纳谏》节引其语，中间还有「流涕者二」。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">讪谤：</span>讪读 shàn，讥刺诽谤。本文区别语气激烈和意见本身是否可取。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观八年，陕县县丞皇甫德参上书冒犯上意，太宗认为那是讥刺诽谤。侍中魏征进言说：「过去贾谊在汉文帝时上书，说有一件事值得痛哭，六件事值得长声叹息。自古上书，大多言辞激切。不激切，就不足以触动君主的心；一激切，又近似讥讽。只望陛下详察其意见可取与否。」太宗说：「不是你，没有人能说出这番话。」于是命赏给皇甫德参帛二十段。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">八　魏征劝停止派人往西域买马</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观十五年，遣使诣西域立叶护可汗，未还，又令人多赍金帛，历诸国市马。魏征谏曰：「今发使以立可汗为名，可汗未定立，即诣诸国市马，彼必以为意在市马，不为专立可汗。可汗得立，则不甚怀恩，不得立，则生深怨。诸蕃闻之，且不重中国。但使彼国安宁，则诸国之马，不求自至。昔汉文帝有献千里马者，曰：『吾吉行日三十，凶行日五十，鸾舆在前，属车在后，吾独乘千里马，将安之乎？』乃偿其道里所费而返之。又光武有献千里马及宝剑者，马以驾鼓车，剑以赐骑士。今陛下凡所施为，皆邈过三王之上，奈何至此欲为孝文、光武之下乎？又魏文帝求市西域大珠，苏则曰：『若陛下惠及四海，则不求自至，求而得之，不足贵也。』陛下纵不能慕汉文之高行，可不畏苏则之正言耶？」太宗遽令止之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">叶护可汗：</span>本篇所说册立对象，涉及唐初西突厥的可汗政局。可汗读 kè hán。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">赍、市：</span>赍读 jī，携带。市在此用作动词，买。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">吉行、凶行：</span>分别指行吉礼和凶礼时的出行。鸾舆是帝王车驾，属车是随行车。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">苏则：</span>曹魏臣，曾劝魏文帝勿特求西域珍珠，见《三国志·魏书·苏则传》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观十五年，朝廷派使者往西域册立叶护可汗。使者未回，又要派人带很多金帛，往各国买马。魏征规劝说：「现在出使是以册立可汗为名，可汗尚未立定，就到各国买马，他们准会以为本意是买到马，不是专为册立可汗。可汗即使能立，也不大感戴恩德；立不成，就会生出深怨。各藩国听说此事，也会不看重朝廷。只须使他的国家安定，各国的马不去求也会自行来到。从前有人给汉文帝献一匹日行千里的马。文帝说：『我行吉礼，一天行三十里，行凶礼，一天行五十里。帝王车驾在前，随从的车辆在后，我独自跨着千里马，要到哪里去？』于是补偿献马人路上的开销，让他回去了。又有人向光武帝进献千里马和宝剑，马用来拉鼓车，剑赏给骑士。如今陛下所做的事都远远超过三代君王，怎么到了这里却甘居汉文帝、光武帝之下呢？从前魏文帝想购买西域的大珠，苏则说：『陛下恩惠及于四海，珠不求自来。求取而得，便不足可贵。』陛下纵不能仰慕汉文帝的高尚行事，难道也不敬畏苏则这样正直的话吗？」太宗马上命令停止买马。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">九　用药石回赠有益的批评</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观十七年，太子右庶子高季辅上疏陈得失。特赐钟乳一剂，谓曰：「卿进药石之言，故以药石相报。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">太子右庶子：</span>东宫官，负责侍从、规谏等。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">钟乳、药石：</span>钟乳是古时所用的矿物药材。药石泛指药物和针石，也比喻能纠正过失、如能治病的忠言。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观十七年，太子右庶子高季辅上疏陈说政务得失。太宗特意赐给他一剂钟乳药，说：「你进了可以当作药石的话，所以我用药石回报你。」</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">十　刘洎指出穷诘会使进谏者退缩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贞观十八年，太宗谓长孙无忌等曰：「夫人臣之对帝王，多顺从而不逆，甘言以取容。朕今发问，不得有隐，宜以次言朕过失。」长孙无忌、唐俭等皆曰：「陛下圣化道致太平，以臣观之，不见其失。」黄门侍郎刘洎对曰：「陛下拨乱创业，实功高万古，诚如无忌等言。然顷有人上书，辞理不称者，或对面穷诘，无不惭退。恐非奖进言者。」太宗曰：「此言是也，当为卿改之。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">取容：</span>用顺从的话取悦对方，保住自己的位置。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">刘洎：</span>洎读 jì。唐太宗朝官至侍中。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">辞理不称：</span>辞义和道理不合要求。称在这里读 chèn。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贞观十八年，太宗对长孙无忌等人说：「臣下面对君主，大多顺从不肯逆言，说好听的话讨得欢心。现在我来发问，不得隐瞒。请一个个说我的过失。」长孙无忌、唐俭等都说：「陛下行圣明的教化，使天下太平。照臣等看来，没有什么过失。」黄门侍郎刘洎答说：「陛下平定乱世，开创基业，功绩确实很高，正如无忌等所言。不过近来有人上书，辞意不很妥当，有时陛下当面究问不休，使人无不羞惭退下。这恐怕不合鼓励进言的本意。」太宗说：「这话对。我会因你的意见而改变这一点。」</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">十一　太子进谏，太宗解释耳濡目染</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太宗尝怒苑西监穆裕，命于朝堂斩之，时高宗为皇太子，遽犯颜进谏，太宗意乃解。司徒长孙无忌曰：「自古太子之谏，或乘间从容而言。今陛下发天威之怒，太子申犯颜之谏，诚古今未有。」太宗曰：「夫人久相与处，自然染习。自朕御天下，虚心正直，即有魏征朝夕进谏，自征云亡，刘洎、岑文本、马周、褚遂良等继之。皇太子幼在朕膝前，每见朕心说谏者，因染以成性，故有今日之谏。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">苑西监：</span>掌宫苑事务的官，穆裕为人名。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">犯颜：</span>不顾触犯尊长的脸色或怒意，当面直言。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">云亡、说：</span>云为语助，云亡即去世。说读 yuè，喜欢、喜悦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太宗曾对苑西监穆裕动怒，下令在朝堂斩他。当时后来的唐高宗还是皇太子，急忙冒着忤怒的风险进谏，太宗的怒气才消解。司徒长孙无忌说：「从古太子进谏，有时等找到合适的时机才从容地说。现在陛下正在盛怒中，太子就当面顶着怒意劝谏，实在是过去没有的事。」太宗说：「人在一起待得久了，自然耳濡目染。自我治理天下以来，虚心接受正直之言，魏征便早晚进谏。魏征去世后，刘洎、岑文本、马周、褚遂良等人继之。皇太子小时候就在我膝前，常看我内心喜爱进谏的人，受习染而养成性情，因此今天会这样进谏。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《贞观政要》卷二《纳谏第五》为底本，对校四部丛刊续编影明成化本。原书次序有先记贞观七年、再记贞观三年的情况，照原次第。全文自「贞观初，太宗与黄门侍郎王珪宴语」至「故有今日之谏」，随后另篇《直谏》不在本篇边界内。修洛阳乾元殿事底本作赐绢二百匹，明成化本作五百匹，保留底本。底本「化雕飏之人」据明成化本取「化凋弊之人」。依今式标点分层处理引语。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E8%B2%9E%E8%A7%80%E6%94%BF%E8%A6%81/%E5%8D%B702">《贞观政要》卷二《纳谏》</a>：底本，按本篇正文边界收录</li><li><a href="https://www.shidianguji.com/book/SBCK343/chapter/1j713loqartic_12">四部丛刊续编本《贞观政要·纳谏》</a>：核正文边界、凋弊及赏绢数的异文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

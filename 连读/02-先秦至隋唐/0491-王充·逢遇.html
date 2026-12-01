@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王充"/>
+<title>逢遇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">逢遇</h1>
+  <p class="book-meta">东汉　王充</p>
+  <p class="book-intro">王充从历代用人、君臣相合和臣士求仕的故事入手，讨论为什么得到重用的人和真正有德有才的人常常对不上。他最后给「遇」定了一个严格的含义，指出不能从仕途成败倒推一个人的品行和才具。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>人的才行与仕途的遇合</span></a></li><li><a href="#section-002"><span>君臣异操、同操与才具悬殊</span></a></li><li><a href="#section-003"><span>才具相当，道志仍有异同</span></a></li><li><a href="#section-004"><span>说辞和技艺怎样合于所好</span></a></li><li><a href="#section-005"><span>受宠的途径不按贤愚排列</span></a></li><li><a href="#section-006"><span>为什么不能靠揣摩君主改变际遇</span></a></li><li><a href="#section-007"><span>无意相合才是严格意义上的「遇」</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">人的才行与仕途的遇合</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>操行有常贤，仕宦无常遇。贤不贤，才也；遇不遇，时也。才高行洁，不可保以必尊贵；能薄操浊，不可保以必卑贱。或高才洁行，不遇退在下流；薄能浊操，遇在众上。世各自有以取士，士亦各自得以进。进在遇，退在不遇。处尊居显，未必贤，遇也；位卑在下，未必愚，不遇也。故遇，或抱污行，尊于桀之朝；不遇，或持洁节，卑于尧之廷。所以遇不遇，非一也：或时贤而辅恶；或以大才从于小才；或俱大才，道有清浊；或无道德而以技合；或无技能而以色幸。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">遇：</span>君臣偶然相合，此处指获得赏识和任用。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">桀、尧：</span>桀为传统所称夏末暴君，尧为上古圣王。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">下流：</span>地位低下的处境。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">以色幸：</span>因容貌而受到君主的宠幸。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人的操守和行为有可一贯称贤的，入仕做官却没有必定受知重用的。贤不贤，取决于才具；得到重用与否，取决于时机。才具高、行为清白的人，不能保证一定显贵；能力低、操守污浊的人，也不能保证一定低贱。有的人高才洁行却不获赏识，退处下位；有人才能低、操守差，反而碰到用他的人，居于众人之上。各个时代自有选拔士人的标准，士人也各有进身途径。进是因为碰到机会，退是因为没碰到机会。处在显贵之位未必是因为贤能，只是碰到了机会；身居低位未必是因为愚昧，只是没碰到机会。所以有的人操行污浊，却因遇合而在夏桀朝中享受尊位；有人持守清白的节操，却因得不到赏识而在尧的朝廷上地位低下。能不能碰到机会，缘由不止一种：有贤士辅佐昏暴的君主，有才大的服事才小的，有君臣都才高而所行之道有清浊之分，有德行不足却以技艺合上意的，还有没有技艺却以容貌受宠的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">君臣异操、同操与才具悬殊</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>伍员、伯嚭，俱事夫差，伯嚭尊重，伍员诛死，此异操而同主也。或操同而主异，亦有遇不遇，伊尹、箕子是也。伊尹、箕子才俱也，伊尹为相，箕子为奴，伊尹遇成汤，箕子遇商纣也。夫以贤事贤君，君欲为治，臣以贤才辅之，趋舍偶合，其遇固宜。以贤事恶君，君不欲为治，臣以忠行佐之，操志乖忤，不遇固宜。</p><p>或以贤圣之臣，遭欲为治之君，而终有不遇，孔子、孟轲是也。孔子绝粮陈、蔡，孟轲困于齐、梁，非时君主不用善也，才下知浅，不能用大才也。夫能御骥者，必王良也；能臣禹、稷、皋陶者，必尧、舜也。御百里之手，而以调千里之足，必摧衡折轭之患。有接具臣之才，而以御大臣之知，必有闭心塞意之变。故至言弃捐，圣贤距逆，非憎圣贤，不甘至言也。圣贤务高，至言难行也。夫以大才干小才，小才不能受，不遇固宜。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">伍员、伯嚭：</span>伍员的员读 yún，即伍子胥。嚭读 pǐ。两人均曾服事吴王夫差。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">趋舍偶合：</span>所取与所弃、所赞成与所拒绝的方向恰巧相合。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">王良：</span>春秋时以驾车见称。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">衡、轭：</span>衡是车辕前的横木，轭是驾车时套在牲畜颈部的用具。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">具臣：</span>仅凑职位数目的一般臣下。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">干：</span>求、求用于。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>伍员和伯嚭都服事吴王夫差。伯嚭受到尊重，伍员被赐死。两人的操守不同，君主相同。还有品行相近却服事不同的君主，际遇也不同的，伊尹和箕子就是这样。伊尹和箕子的才具相当，伊尹做了宰相，箕子沦为奴隶，因为伊尹遇到商汤，箕子遇到商纣。贤人服事贤君，君主想把国家治好，大臣发挥贤才来辅佐，取舍恰好相合，臣下自然能获任用。贤人服事恶君，君主不求善治，臣下却以忠直的行为辅佐，操守志向互相抵触，得不到任用也自然。</p><p>还有贤圣之臣碰到想治理好国家的君主，却终究得不到重用的，孔子和孟轲就是这样。孔子在陈、蔡之间断了粮，孟轲在齐国、梁国也遭到困阻。这并非当时君主不要好主意，而是本领低、见识浅，无法任用才具高的人。能驾驭良马的必是王良这样的御者；能让禹、后稷、皋陶当臣子的人，必是尧舜这样的君主。用驾驭日行百里之马的本领驾驭日行千里之马，必有车辕横木和牛马颈轭被折断的祸患。只有接待普通臣属的本领，却要驾驭杰出大臣的智慧，必有心思闭塞、意见隔绝的事发生。这样，最好的意见会被抛弃，圣贤会受到拒斥。这并非君主憎恨圣贤，或不喜欢高明的意见，而是圣贤追求太高，高明的主张难以实行。才具高的人求用于才具低的人，才具低的人无法接纳，得不到任用也自然。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">才具相当，道志仍有异同</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或以大才之臣，遇大才之主，乃有遇不遇，虞舜、许由、太公、伯夷是也。虞舜、许由俱圣人也，并生唐世，俱面于尧。虞舜绍帝统，许由入山林。太公、伯夷俱贤也，并出周国，皆见武王。太公受封，伯夷饿死。夫贤圣道同、志合、趋齐，虞舜、太公行偶，许由、伯夷操违者，生非其世，出非其时也。道虽同，同中有异；志虽合，合中有离。何则？道有精粗，志有清浊也。许由，皇者之辅也，生于帝者之时；伯夷，帝者之佐也，出于王者之世。并由道德，俱发仁义。主行道德不清，不留；主为仁义不高，不止，此其所以不遇也。尧混舜浊，武王诛残，太公讨暴，同浊皆粗，举措均齐，此其所以为遇者也。故舜王天下，皋陶佐政，北人无择深隐不见；禹王天下，伯益辅治，伯成子高委位而耕。非皋陶才愈无择，伯益能出子高也，然而皋陶、伯益进用，无择、子高退隐，进用行偶，退隐操违也。退隐势异，身虽屈，不愿进；人主不须其言，废之意亦不恨，是两不相慕也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">许由：</span>上古传说中的隐士，传说尧拟让位而许由拒受。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">皇、帝、王：</span>本段借传说时代分尊卑，三皇高于五帝，五帝高于夏商周三代之王。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">北人无择、伯成子高：</span>《庄子》中的隐士人物。无择见《让王》，子高见《天地》。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">委位：</span>舍弃原有的职位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>即使大才之臣碰到大才之君，也有得遇和不遇之分，舜、许由、太公、伯夷就是例子。舜和许由都是圣人，同生在唐尧的时代，都见过尧。舜继承帝位，许由却避入山林。太公和伯夷都是贤人，同在周室兴起的时候出现，都见过周武王。太公受封，伯夷却饿死了。圣贤的大道相同、志向相合、追求一致；舜和太公的行事与君主相合，许由与伯夷的操守却与之有别，是因为后二人生错时代，出仕的时机也不合适。大道虽同，同中有异；志向虽合，合中有分。为什么？所行之道有精粗，心志有清浊。许由足以辅佐三皇那样的君主，却生在五帝的时代；伯夷足以辅佐五帝那样的君主，却生在三王的时代。他们同样依循道德，以仁义为出发点。君主行道德不够清正，便不肯留下；君主推行仁义而境界不够高，也不肯留下。两人不遇的缘故在此。尧和舜的施为在这种尺度下同有混浊之处，武王诛讨残虐者，太公讨伐暴君，所行都属粗浊一边，举措相合。这就是他们能相遇合的缘故。所以舜君临天下，皋陶辅佐政事，北人无择却深深隐居，避不露面；禹君临天下，伯益辅佐治理，伯成子高却放下职位去种田。这不是说皋陶的才具胜过无择，伯益的能力超过子高。皋陶、伯益之所以受用，是因为行为相合；无择、子高退隐，是因为操守相背。退隐者与在位者处境不同，虽屈居下位，也不愿进身。君主用不着他们的话，放弃任用他们，心里也没有遗憾。这是双方都无意求取对方。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">说辞和技艺怎样合于所好</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>商鞅三说秦孝公，前二说不听，后一说用者：前二，帝王之论；后一，霸者之议也。夫持帝王之论，说霸者之主，虽精见距；更调霸说，虽粗见受。何则？精遇孝公所不得，粗遇孝公所欲行也。故说者不在善，在所说者善之；才不待贤，在所事者贤之。马圄之说无方，而野人说之；子贡之说有义，野人不听。</p><p>吹籁工为善声，因越王不喜，更为野声，越王大说。故为善于不欲得善之主，虽善不见爱；为不善于欲得不善之主，虽不善不见憎。此以曲伎合，合则遇，不合则不遇。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">说秦孝公：</span>说读 shuì，游说。详情与《史记·商君列传》所载次数有出入，此处依王充的叙述。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">见距：</span>被拒绝。距通「拒」。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">马圄：</span>圄通「圉」，指养马的人。《淮南子·人间训》有孔子马食人禾、子贡与马夫先后索马的故事。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">籁、野声：</span>籁读 lài，吹奏乐器。野声指民间曲调。末「说」读 yuè，喜悦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>商鞅三次游说秦孝公，前两次的主张没被听取，最后一回被采纳。前两次讲的是成就帝业、王业的主张，最后一次讲的是霸者的主张。拿古代帝王的道理去说服想称霸的君主，主张精深也会遭拒；换成霸者的说辞，即使粗浅也能被接受。为什么？精深的恰是孝公不愿采用的一套，粗浅的恰是孝公想实行的一套。所以游说能否成功，要看听的人觉得你说得好不好；有才的人能否重用，要看所事奉的人觉得你贤不贤。马夫的话没有什么章法，乡人却乐于听取；子贡的话有义理，乡人却不听。</p><p>吹籁的乐工吹合乎乐律的声音，越王不喜欢，改为吹民间的调子，越王就非常高兴。在不想得到好东西的君主面前表现得好，即便做得好也不会受到喜爱；在爱好坏东西的君主面前表现得不好，即便做得不好也不会受到厌恶。这便是凭一门技艺去适合君王，合意就遇，不合意就无所遇。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">受宠的途径不按贤愚排列</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或无伎，妄以奸巧合上志，亦有以遇者，窃簪之臣，鸡鸣之客是。窃簪之臣，亲于子反；鸡鸣之客，幸于孟尝。子反好偷臣，孟尝爱伪客也。以有补于人君，人君赖之，其遇固宜。或无补益，为上所好，籍孺、邓通是也。籍孺幸于孝惠，邓通爱于孝文。无细简之才，微薄之能，偶以形佳骨娴，皮媚色称。夫好容，人所好也，其遇固宜。或以丑面恶色，称媚于上，嫫母、无盐是也。嫫母进于黄帝，无盐纳于齐王。故贤不肖可豫知，遇难先图。何则？人主好恶无常，人臣所进无豫，偶合为是，适可为上。进者未必贤，退者未必愚，合幸得进，不幸失之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">窃簪之臣：</span>《淮南子·道应训》有相似故事，楚将子发礼遇善盗者。齐兵攻楚时，此人盗齐将发簪，再令楚使送还，以震慑齐师。子发与本篇的子反不同。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">鸡鸣之客：</span>《史记·孟尝君列传》载门客学鸡叫使函谷关提早开门，助孟尝君逃离秦国。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">籍孺、邓通：</span>邓通受汉文帝宠幸。籍孺在本文为惠帝幸臣，《史记·佞幸列传》则作高祖幸臣，惠帝所幸为闳孺。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">嫫母、无盐：</span>嫫母为传说中的黄帝妃。无盐指无盐邑女子钟离春，传说被齐宣王纳为王后。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>还有人没什么正当技艺，靠诡诈机巧偶然合乎上意，竟也得到重用。偷簪子的臣下、会学鸡叫的门客就是例子。盗簪的臣下受到子反亲近，学鸡叫的门客得到孟尝君赏识。子反喜爱会偷盗的臣下，孟尝君爱能装假的门客。这些人对主君有用，主君依赖他们，得到重用自然也就可理解了。还有人并无贡献，却为上位者喜欢，籍孺、邓通就是这样。汉惠帝宠幸籍孺，汉文帝喜爱邓通。他们连少许可取的才具和微薄的技能都没有，偶然凭着相貌佳、体态好，肤色动人、风姿称意而受到喜爱。好容貌一般人都喜欢，他们因此受宠也自然。也有面容丑陋、气色平常却受到上位者喜爱的，嫫母、无盐就是这样。嫫母进到黄帝身边，无盐被齐王纳入宫中。所以一个人贤与不贤可以预先知道，是否遇合却难以事先筹划。为什么？君主的喜好和厌恶随时变化，臣下的进身之路无法预先规定，碰巧相合就好，合适便可能居上位。因此进身者未必贤，退下者未必愚；能遇合是侥幸得进，不幸就失去了机会。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">为什么不能靠揣摩君主改变际遇</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>世俗之议曰：「贤人可遇，不遇亦自其咎也。生不希世准主，观鉴治内，调能定说，审词际会，能进有补赡主，何不遇之有？今则不然，作无益之能，纳无补之说，以夏进炉，以冬奏扇，为所不欲得之事，献所不欲闻之语，其不遇祸幸矣，何福佑之有乎？」进能有益，纳说有补，人之所知也。或以不补而得佑，或以有益而获罪；且夏时炉以炙湿，冬时扇以翣火，世可希，主不可准也。说可转，能不可易也。世主好文，己为文则遇；主好武，己则不遇。主好辩，有口则遇；主不好辩，己则不遇。文主不好武，武主不好文，辩主不好行，行主不好辩。文与言，尚可暴习；行与能，不可卒成。学不宿习，无以明名。名不素著，无以遇主。仓猝之业，须臾之名，日力不足，不预闻，何以准主而纳其说，进身而托其能哉？</p><p>昔周人有仕数不遇，年老白首，泣涕于涂者，人或问之：「何为泣乎？」对曰：「吾仕数不遇，自伤年老失时，是以泣也。」人曰：「仕奈何不一遇也？」对曰：「吾年少之时，学为文。文德成就，始欲仕宦，人君好用老。用老主亡，后主又用武，吾更为武。武节始就，武主又亡。少主始立，好用少年，吾年又老。是以未尝一遇。」仕宦有时，不可求也。夫希世准主，尚不可为；况节高志妙，不为利动，性定质成，不为主顾者乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">希世准主：</span>希为迎合，准为估量。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">翣火：</span>翣读 shà，这里作动词，用扇类器物扇火。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">暴习、卒成：</span>暴习指骤然练习。卒读 cù，同「猝」。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">涂：</span>同「途」，道路。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">武节：</span>武艺及相应的操守、本领。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>一般人议论说：「贤人本可以得到赏识，得不到也是他自己的过失。活在世上，如果迎合世情、揣度君主，考察实际政务，调整本领、拟好说辞，让措辞符合特定情境，拿出的本领能补益君主，又怎么会不受任用？然而他们发挥的本领没有用，进献的主张没有帮助，夏天献火炉，冬天献扇子，做君主不想要的事，说君主不想听的话。没遭祸就已经侥幸，还有什么福佑呢？」施展才具能有益，进献主张能有补，人人都懂。现实里却有人没带来益处反得到庇护，也有人做了有益的事反而获罪。何况夏天还可以用火炉驱潮，冬天还可以用扇子催旺炉火。世情可以试着迎合，君主的心意却不能准确揣度。说辞可以改，才具却不容易换。君主爱好文事，自己擅长文事，就能得到赏识；君主爱好武事，就不能受知。君主喜好雄辩，善谈的人就能得遇；君主不好雄辩，能谈的人也不会受赏识。偏好文事的君主不爱武事，偏好武事的君主不爱文事，重辩说的君主不喜欢躬行的人，重躬行的君主不喜欢辩说的人。文章和言辞还可以短期突击练习，品行和本领却不能速成。学问没有平日的积累，就不能让声名显扬；声名平日不显，就无从得到君主赏识。仓促习得的本领、一时冒出的声名，既无足够工夫，又未事先让人听说，怎么揣度君主而把主张进给他，又怎么进身而托付自己的才具呢？</p><p>从前有个周人，多次求仕都没得到任用。年老头发白了，他在路上哭泣。有人问：「你为什么哭？」他答：「我屡次求仕，屡屡不遇，为自己年老错过了时机悲伤，因此哭泣。」那人问：「你求仕怎么会一次也没有遇合？」他答：「我年轻时学习文事，才学德行已有成就，刚想入仕，君主却喜欢任用老人。那位君主去世，后继的君主又喜欢任用武士，我就转习武艺。习武刚有成就，这位君主又去世了。新即位的少主喜欢用年轻人，我的年纪又大了，因此一次也没碰上机会。」仕宦有它的时机，不能强求。迎合世情、揣度君主尚且难以做到，何况那些节操高、志向远，不为利益动摇，性情品格已定，不为君主回顾垂青而改变的人呢？</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">无意相合才是严格意义上的「遇」</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且夫遇也，能不预设，说不宿具，邂逅逢喜，遭触上意，故谓之遇。如推主调说，以取尊贵，是名为揣，不名曰遇。春种谷生，秋刈谷收。求物得物，作事事成，不名为遇。不求自至，不作自成，是名为遇。犹拾遗于涂，摭弃于野，若天授地生，鬼助神辅，禽息之精阴庆，鲍叔之魂默举。若是者，乃遇耳。今俗人即不能定遇不遇之论，又就遇而誉之，因不遇而毁之。是据见效案成事，不能量操审才能也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">宿具：</span>预先备妥。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">摭：</span>读 zhí，拾取。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">禽息、鲍叔：</span>禽息曾荐百里奚，鲍叔牙曾荐管仲。下文写他们的精魂相助，用以形容暗中得到援引。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">案：</span>查验、考察。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓遇，是本领没有为某位君主预先设计，说辞没有特意事先备下，偶然碰到赏识自己的人，恰好合乎上意，才称为「遇」。如果揣度君主、调整说辞，以取得尊贵地位，那叫揣摩，谈不上「遇」。春天种下谷物，谷物生长，秋天割下谷物，收到粮食。求东西得到东西，做事情做成事情，这都不叫遇。不去求，机会自己来；没刻意去做，事情自然成了，这叫遇。就像路上捡到遗落之物、田野捡到别人弃下的东西，仿佛是天赐地生、鬼神相助，禽息的精灵私下来施惠，鲍叔牙的魂魄暗中荐举。像这样的情形才是遇。现在世人本就没有说清楚何为遇、何为不遇，又因为别人受到重用就赞美他，因为他得不到重用就诋毁他。这是根据显露的效果、查看已经发生的事来评判，做不到衡量一个人的操行和审察一个人的才能。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《论衡·逢遇篇第一》，取自「操行有常贤」至「不能量操审才能也」的全文，对校四部丛刊影明通津草堂刊本。《逢遇》为该卷首篇，后接《累害》。录文「或抱行」「主行道德不清，留」「冬时扇以火」据四部丛刊本补为「或抱污行」「主行道德不清，不留」「冬时扇以翣火」。四部丛刊本「帛喜」下校语辨为伯嚭，正文依其人名通行写法作「伯嚭」。底本括补的「所不〔欲〕得」依四部丛刊本取「所不得」。</p><p>篇中人物故事主要用于说明君臣相合的类型。「许由，皇者之辅」以下以皇、帝、王区划清浊、精粗，属于该段特有的议论。吹籁、马圄、周人求仕等故事的叙事成分依底本保持。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E8%AB%96%E8%A1%A1/01">《论衡·逢遇篇第一》</a>：通行标点录文，底本</li><li><a href="https://zh.wikisource.org/wiki/%E8%AB%96%E8%A1%A1_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B8%80">四部丛刊本《论衡》卷一</a>：影明通津草堂刊本录文，用于核篇章边界及缺字异文</li><li><a href="https://ctext.org/library.pl?if=gb&amp;remap=gb&amp;res=77436">《四部丛刊初编》本《论衡》影印</a>：有影印可对读</li><li><a href="https://ctext.org/text.pl?if=gb&amp;node=3250&amp;show=parallel">《淮南子·道应训》</a>：楚将子发与窃簪者故事，用于核实子反一名的异说</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

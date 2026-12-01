@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="梁启超"/>
+<title>新史学·论书法 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">新史学·论书法</h1>
+  <p class="book-meta">清末　梁启超<span class="book-subtitle">《新史学》组篇之 5／6</span></p>
+  <p class="book-intro">本篇属于指南所列《新史学》。从「论书法 ·怎样理解《春秋》的笔法」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>论书法 ·怎样理解《春秋》的笔法</span></a></li><li><a href="#section-002"><span>论书法 ·个人功罪与团体责任</span></a></li><li><a href="#section-003"><span>论书法 ·忠臣、贰臣与逆臣</span></a></li><li><a href="#section-004"><span>论书法 ·叙事文章与民族评价</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">论书法 ·怎样理解《春秋》的笔法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>新史氏曰：吾壹不解夫中国之史家，何以以书法为独一无二之天职也？吾壹不解夫中国之史家，何以以书法为独一无二之能事也？吾壹不解夫中国之史家，果据何主义以衡量天下古今事物，而敢嚣嚣然以书法自鸣也？史家之言曰：书法者，本《春秋》之义．所以明正邪，别善恶，操斧钺柄，褒贬百代者也。书法善，则为良史；反是，则为秽史。嘻！此瞽言也。《春秋》之书法，非所以褒贬也。夫古人往矣，其人与骨皆已朽矣，孔子岂其为惮烦，而一一取而褒贬之？《春秋》之作，孔子所以改制而自发表其政见也，生于言论不自由时代，政见不可以直接发表，故为之符号标识焉以代之。书尹氏卒，非贬尹氏也，借尹氏以识世卿也。书仲孙忌帅师围郓，非贬仲孙忌也，借仲孙忌以识二名也。此等符号标识，后世谓之书法。惟《春秋》可以有书法。《春秋》，经也，非史也，明义也，非记事也。使《春秋》而史也，而记事也，则天下不完全、无条理之史，孰有过于《春秋》者乎？后人初不解《春秋》之为何物，胸中曾无一主义，掇拾一二断烂朝报，而规规然学《春秋》，天下之不自量，孰此甚也！吾敢断言曰：有《春秋》之志者，可以言书法，无《春秋》之志者，不可以言书法。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">书法：</span>此处指史家采用特定字词和叙法以表达评价。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">尹氏卒：</span>《春秋》隐公三年。《公羊传》由称氏释为讥世卿，梁借以说明其为改制而发政见。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">仲孙忌帅师围郓：</span>《公羊传》定公十二年有此文，由仲孙何忌略称仲孙忌，释其贬抑二字名。郓，读 yùn。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>新史氏说，我实在不明白，中国史家为什么把书法当作独一无二的天职？为什么把它当作自己唯一的能事？他们依据什么原则来评判古今万事，又怎么敢大言不惭地拿书法自夸？史家说，书法取义于《春秋》，用来明辨正邪善恶，执掌赏罚，褒贬百世。书法好就是好史，反过来就是坏史。唉，这是什么话！《春秋》的书法原不是为了褒贬。古人早已逝去，人和骨头都腐朽了，孔子难道还不嫌烦，把他们一一取来评说？孔子作《春秋》，是借它主张改制，自己发表政见。生在言论不自由的时代，政见无法直接发表，才用符号和标识代替。写“尹氏卒”不是为贬尹氏，而是借尹氏标出世袭卿位的问题；写“仲孙忌帅师围郓”不是为贬仲孙忌，而是借他标出使用两个字的名字的问题。后世把这些符号标识称为书法。只有《春秋》有这样用书法的理由。《春秋》是经，用来阐明义理。若当它是叙事的史书，天下有比《春秋》更残缺凌乱的史书吗？后人本不懂《春秋》是什么，心中没有一种自己的主张，捡来几张残破的朝廷公报，规规矩矩地效法《春秋》，再没有比这更不自量力的了。我敢断言，有《春秋》那样志向的人，可以谈书法；没有这志向，就没资格谈。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">论书法 ·个人功罪与团体责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问者曰：书法以明功罪，别君子小人，亦使后人有所鉴焉，子何绝之甚？曰：是固然也，虽然，史也者，非纪一人一姓之事也，将以述一民族之运动、变迁、进化、堕落，而明其原因结果也。故善为史者，心无暇龂龂焉褒贬一二人，亦决不肯龂龂焉褒贬一二人。何也？褒贬一二人，是专科功罪于此一二人，而为众人卸其责任也。上之启枭雄私天下之心，下之堕齐民尊人格之念，非史家所宜出也。吾以为一民族之进化堕落，其原因决不在一二人。以为可褒则宜俱褒，以为可贬则宜俱贬。而中国史家，只知有一私人之善焉恶焉功焉罪焉，而不知有一团体之善焉恶焉功焉罪焉。以此牖民，此群治所以终不进也。吾非谓书法褒贬之必可厌，吾特厌夫作史者以为舍书法褒贬外，无天职无能事也。</p><p>今之谈国事者，辄曰恨某枢臣病国，恨某疆臣殃民。推其意，若以为但能屏逐此一二人，而吾国之治即可与欧美最文明国相等者然，此实为旧史家谬说所迷也。吾见夫今日举国之官吏士民，其见识与彼一二人者相伯仲也，其意气相伯仲也，其道德相伯仲也，其才能相伯仲也。先有无量数病国殃民之人物，而彼一二人乃乘时而出焉，偶为其同类之代表而已。一二人之代表去，而百千万亿之代表者，方且比肩而立，接踵而来，不植其本，不清其源，而惟视进退于一二人，其有济乎？其无济乎？乃举国之人，莫或自讥自贬，而惟讥贬以一二人，吾不能不为一二人呼冤也。史者也，求有益于群治也，以此为天职为能事，问能于群治有丝毫之影响焉否也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">枭雄：</span>强悍有野心的人。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">牖民：</span>启发、教导人民。牖本义为窗。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">枢臣、疆臣：</span>分别指朝廷中枢大臣和在地方掌军政的大员。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，书法可以判明功罪，区分君子小人，也让后世得到借鉴，你何必反对得这样绝？我说，这些道理并不错，不过历史要讲的是一民族的活动、变化、进步、衰落，说明其中的因果，范围超出了一人一姓。好的史家既没有空为一两个人争执褒贬，也决不肯这么做。把功罪全归到一两个人身上，就替大众卸去了责任。在上助长野心家私占天下的心思，在下损害普通人尊重自身人格的念头，史家不该做这种事。一个民族的进步或衰落，原因决不限于一两人；要褒扬，应当褒扬全体，要贬斥，也应当由全体承担。中国史家只看见一个人的善恶功罪，看不见一个团体的善恶功罪，用这种观点教民众，社会治理便一直不能进步。我厌恶的是史家以为除了拿书法褒贬，再无别的天职与本领。</p><p>今天谈国事的人，总恨某个中枢大臣害国、某个地方大员害民。照他们的意思，只要驱逐这一两个人，我国治理就能赶上欧美最先进的国家。这是被旧史家的错误说法迷住了。依我看，如今举国官吏士民的见识、抱负、道德、才能，都和那一两人差不多。先有无数危害国家百姓的人物，那一两人才能乘时而出，偶然成了同类的代表。去掉这一两人，千万万亿的代表还并肩站着，接连跟过来。不培育根本、不清理源头，只看一两人的升降去留，能有用吗？全国的人没有谁检讨自己，只指责那一两人，我不能不为他们叫屈。史家的天职和本领在于改善社会治理。用前面那种写法，能给社会治理带来丝毫影响吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">论书法 ·忠臣、贰臣与逆臣</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且旧史家所谓功罪善恶，亦何足以为功罪善恶？其所纪载，不外君主与其臣妾交涉之事。大率一切行谊，有利于时君者，则谓之功，谓之善，反是者则谓之罪，谓之恶。其最所表彰者，则死节之臣也，其最所痛绝者，叛逆及事二姓者也，夫君子何尝不贵死节？虽然，古人亦有言，君为社稷死则死之，为社稷亡则亡之，苟为己死而为己亡，非其亲昵，谁敢任之？若是乎，死节之所以可贵者，在死国，非在死君也。试观二十四史所谓忠臣，其能合此资格者几何人也。事二姓者，一奴隶之不足，而再奴隶焉，其无廉耻不待论也。虽然，亦有辩焉：使其有救天下之志，而欲凭借以行其道也，则佛肸召而子欲往矣，公山召而子欲往矣。伊尹且五就汤而五就桀矣，未见其足以为圣人病也。苟不尔者，则持禄保位富贵骄人以终身于一姓之朝，安用此斗量车载之忠臣为也！《纲目》书莽大夫扬雄死，后世言书法者所最津津乐道也。吾以为扬雄之为人，自无足取耳，若其人格之价值，固不得以事莽不事莽为优劣也。新莽之治，与季汉之治，则何择焉？等是民贼也，而必大为鸿沟以划之曰：事此贼者忠义也，事彼贼者奸佞也，吾不知其何据也。雄之在汉，未尝得政，未尝立朝，即以旧史家之论理律之，其视魏征之事唐，罪固可未减焉矣。而雄独蒙此大不韪之名，岂有他哉？李世民幸而王莽不幸，故魏征幸而扬雄不幸而己。吾非欲为懁薄卑靡之扬雄讼冤，顾吾见夫操斧钺权之最有名者，其衡量人物之论据，不过如是，吾有以见史家之于人群渺不相涉也。至于叛逆云者，吾不知泗上之亭长，何以异于渔阳之戍卒；晋阳之唐公，何以异于宸濠之亲藩；陈桥之检点，何以异于离石之校尉。乃一则夷三族而复被大憝之名，一则履九五而遂享神圣之号，天下岂有正义哉！惟权力是视而已。其间稍有公论者，则犯颜死谏之臣时或表彰之是已。虽然，然所谓敢谏者，亦大率为一姓私事十之九，而为国民公义者十之一。即有一二，而史家之表彰之者，亦必不能如是其力也。嘻！吾知其故矣。霸者之所最欲者，则臣妾之为之死节也。其次则匡正其子孙之失德而保其作也。所最恶者，臣妾之背之而事他人也。其尤甚者，则发难而与己为敌也。故其一赏一罚，皆以此为衡。汉高岂有德于雍齿而封之？岂有感于丁公而杀之？所谓为人妇则欲其和我，为我妇则欲其为我詈人耳。而彼等又知夫人类有尚名誉之性质，仅以及身之赏罚而不足以惩劝也，于是鼎革之后，辄命其臣妾修前代之史，持此衡准以赏罚前代之人，固以示彼群臣群妾曰：尔其效此，尔其毋效彼。此霸者最险最黠之术也。当崇祯、顺治之交，使无一洪承畴，则本朝何以有今日？使多一史可法，则本朝又何以有今日？而洪则为《国史·贰臣传》之首，史则为《明史·忠烈传》之魁矣。夫以此两途判别洪、史之人格，夫谁曰不宜？顾吾独不许夫霸者之利用此以自固而愚民也。问二千年来史家之书法，其有一字非为霸者效死力乎？无有也。霸者固有所为而为之，吾无责焉，独不解乎以名山大业自期者，果何德于彼，而必以全力为之拥护？也故使克林威尔生于中国，吾知其必与赵高、董卓同诛；使梅特涅生于中国，吾知其必与武乡、汾阳齐名。何也？中国史家书法之性质则然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">佛肸、公山：</span>《论语·阳货》记佛肸和公山弗扰皆召孔子，孔子欲往。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">雍齿、丁公：</span>雍齿先前负刘邦，刘邦称帝后仍封雍齿；丁公曾放走刘邦，后来刘邦以丁公对项羽不忠而处死他。参《史记·留侯世家》《季布栾布列传》。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">黥卒与九五：</span>黥卒是面部受黥刑的军卒。九五指君位，借自《周易》乾卦。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">名山大业：</span>传世的著作。正文作名山大业，取意于《报任安书》“藏之名山”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再说旧史家所谓功罪善恶，凭什么作准？他们所记的，无非君主与臣属之间的事。凡行为有利于在位的君主，就称为功、为善，反过来便称为罪、为恶。最表扬的是殉节的臣子，最痛恨的是起兵反叛的和事奉二姓的。君子何尝不看重守节而死？可是古人说，君为国家社稷而死，我随他死；为国家而出亡，我随他出亡。如果君为自己而死、为自己而逃，除了他的亲昵，又有谁会承担？这样看来，殉节可贵处在为国家而死。试看二十四史的忠臣，够这个条件的有几个？事奉二姓，做一次奴仆不够还做第二次，其缺少廉耻不待言。但也有要辨清的地方。如果有人要救天下，想借某个人实行自己的道，佛肸来召，孔子本想去，公山氏来召，孔子也想去；伊尹甚至五次就汤、五次就桀，看不出有损圣人。如果毫无这样的意图，只保有俸禄地位，靠富贵向人自夸，一辈子供职于一姓朝廷，这种多得可用斗量用车载的忠臣，又有什么用？《通鉴纲目》写“莽大夫扬雄死”，后世谈书法的人最喜欢讲这个例子。扬雄为人本无可取处，但其人格高下不能凭是否事奉王莽来定。新莽的统治跟西汉末年有什么可选？照我的看法，同是害民者，却一定划一道鸿沟，说服事这个是忠义，服事那个是奸佞，不知有什么根据。扬雄在汉朝没掌权，也不曾立于朝廷。即便按旧史家的逻辑评判，他的罪也未必比事唐的魏征更轻。何以他独受这个大恶名？只是李世民幸而成功、王莽不幸，魏征便幸运而扬雄不幸。我并不想替轻薄卑弱的扬雄申冤，只看见最著名的、执掌褒贬权的人拿这种依据评量人物，由此可见旧史家跟人群全不相关。再说叛逆，泗上的亭长刘邦和渔阳的戍卒陈胜有何不同？晋阳起兵的唐国公李渊和宗藩朱宸濠有何不同？陈桥的都点检赵匡胤和离石的校尉刘渊有何不同？可一方族诛又背负大恶名，另一方登帝位而享受圣神称号，哪还有公理，听凭权力决定罢了。有一点公论的地方，只是偶尔表彰冒犯君主而死谏的臣子。但所谓敢谏的人，十之九是为一姓的私事，十之一才为国民公义；即使个别人为国民公义，史家表达赞扬也未必同样用力。我明白其中缘故。霸主最想臣属为他死节，其次希望有人纠正他子孙的失德以保住事业；最厌恶臣属背弃他去事奉别人，更厌恶有人起事与自己为敌。每一奖一罚都以此为尺度。汉高祖难道因为雍齿对他有恩而封他，因为丁公使他感动而杀他？这好比说，给别人做妻子的，我希望她对我温和；给我做妻子的，我便希望她替我骂别人。霸主知道人重视名誉，单凭在世时的赏罚不足以惩劝，于是改朝换代后就命臣属修前朝史，拿这把尺子赏罚前人，等于给当世臣属示范该学谁、别学谁。这是霸主最险最狡猾的手段。崇祯、顺治之交，如果没有洪承畴，清朝怎么有今日？如果再多一个史可法，清朝又怎么有今日？可洪承畴列在《国史·贰臣传》首位，史可法是《明史·忠烈传》最突出的一个。按两人的选择评价人格，有谁说不合适？我反对的是霸主借这个办法巩固自己、愚弄百姓。两千年来史家的书法，有一个字不替霸主尽力吗？没有。霸主自有他的目的，我不责备他；我只是不懂，以为自己做的是传世大事业的史家，到底与霸主有什么恩德，非要尽力拥护他们？所以克伦威尔生在中国，我知道他必同赵高、董卓并列；梅特涅若生在中国，必和武乡侯诸葛亮、汾阳王郭子仪齐名。中国史家书法的性质就是这样。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">论书法 ·叙事文章与民族评价</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾非谓史之可以废书法，顾吾以为书法者，当如布尔特奇之《英雄传》，以悲壮淋漓之笔，写古人之性行事业，使百世之下，闻其风者，赞叹舞蹈，顽廉懦立，刺激其精神血泪，以养成活气之人物。而必不可妄学《春秋》，侈衮钺于一字二字之间，使之后读者，加注释数千言，犹不能识其命意之所在。吾以为书法者，当如吉朋之《罗马史》，以伟大高尚之理想，褒贬一民族全体之性质，若者为优，若者为劣，某时代以何原因而获强盛，某时代以何原因而致衰亡。使后起之民族读焉，而因以自鉴曰：吾侪宜尔，吾侪宜毋尔。而必不可专奖励一姓之家奴走狗，与夫一二矫情畸行，陷后人于狭隘偏枯的道德之域，而无复发扬蹈厉之气。君不读龙门《史记》乎，史公虽非作史之极轨，至其为中国史家之鼻祖，尽人所同认矣。《史记》之书法也，岂尝有如庐陵之《新五代史》，晦庵之《通鉴纲目》，咬文嚼字，矜愚饰智，龂龂于缌小功之察而问无齿决者哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">布尔特奇：</span>Plutarch，即普鲁塔克。《英雄传》为其希腊罗马人物合传的旧称。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">吉朋：</span>Edward Gibbon，即爱德华·吉本。《罗马史》指《罗马帝国衰亡史》。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">缌小功之察、无齿决：</span>缌、小功都是较轻的丧服等级。以小礼讥大史，如追究是否用牙咬断食物一样烦琐。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>历史可以讲书法。我认为应该像布尔特奇《英雄传》那样，用悲壮淋漓的文字写古人的品性、行为和事业，让百代之后闻其事迹的人赞叹振奋，让贪顽者变廉洁、怯弱者挺立，激发读者的精神与感情，养成有生气的人。切不可妄学《春秋》，用一两个字大发赏罚，使后世读者加上几千字注释，也弄不懂命意何在。我认为应该像吉本的《罗马史》那样，以开阔高尚的思想衡量一个民族的整体性质，指出哪些是长处、哪些是短处，某个时代因何强盛、因何衰亡。让后起民族读了以后以此自我省察，知道我们应该怎样，不该怎样。切不可专门奖励一姓的家奴走狗和一两件矫情怪异的事，把后代人陷入狭窄偏枯的道德领域，失去振奋进取的气概。你不读龙门司马迁的《史记》吗？司马迁的写法虽然并非修史的最高准则，他是中国史家的鼻祖，却是所有人都承认的。《史记》的书法，何曾像欧阳修的《新五代史》、朱熹的《通鉴纲目》那样咬文嚼字，自饰聪明，拿细小的礼制来作烦琐挑剔？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《新史学·论书法》。</p><p>组篇导读　梁启超在1902年分期刊出《新史学》。他先批评传统史书围绕朝廷、个人和历代征战来写，提出史学应追究人群发展的动力和因果。随后他按当时流行的人种理论议论世界史，再讨论王朝正统、褒贬笔法和年号纪年。六章合读，可以看见他如何把史学变革与晚清国家、国民的议题联系起来。</p><p>组篇校读　全录中华书局1936年《饮冰室合集·饮冰室文集之九》卷页1—32的六章。国立中央图书馆影像 PDF 第3—34页。前三章参校维基文库、集海阁电子录文，后三章据集海阁录文参考影本，已核对六章边界、两幅分类图和一张沿革表，订正部分讹字。正文用简体字，标点和分段为阅读所加，保留作者括注及分期、纪年的原有判断。两幅树图、一张横表按手机屏幕改列为文字，个别层级据影本明示。</p><p>《中国之旧史》底本作“厥有二端”实际有三条，照录。人种图原有三、四两个欧洲分组序号、Iranic、Teutonic、Slavonic 等外文标签，电子录文有错漏，按图补正。通行文字录本可见个别异文，仍可据影印本逐页对勘。</p><p>原文中的人种分类、民族性格比较、殖民地比例和纪年提议保留为梁启超的历史论述。导读和今译在必要处标明时代语境。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://commons.wikimedia.org/wiki/File:NCL-000007150_飲冰室合集_v.4.pdf">《饮冰室合集》第四册影像，中华书局1936年本</a>：国立中央图书馆藏。影像第3—34页对应《文集之九》卷页1—32，核查全篇边界及分类图表。</li><li><a href="https://zh.wikisource.org/zh-hans/新史學">维基文库《新史学》</a>：前三章电子对校本。</li><li><a href="https://jihaige.com/xueshuzaji-9yfvhn0s.html">集海阁《新史学》六章目录</a>：六章电子录文，和影像核对篇次、章界、部分字句。</li><li><a href="https://www.cp.com.cn/book/7e8b4939-9.html">商务印书馆《梁启超中国上古史》目录</a>：六章篇名及次序的现代出版目录。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

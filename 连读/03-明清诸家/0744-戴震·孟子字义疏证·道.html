@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="戴震"/>
+<title>孟子字义疏证·道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">孟子字义疏证·道</h1>
+  <p class="book-meta">清　戴震<span class="book-subtitle">卷下 · 道四条</span></p>
+  <p class="book-intro">戴震把居处、饮食、言动和人与人的交往都纳入道，继而追问这些事怎样做才合乎仁、义、礼。四条分别讨论天道与人道、修身与修道、知与行，以及日用之道何以难尽。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第一条 · 从气化到人伦日用</span></a></li><li><a href="#section-002"><span>第二条 · 修身以道，修道以仁</span></a></li><li><a href="#section-003"><span>第三条 · 知味与实践</span></a></li><li><a href="#section-004"><span>第四条 · 日用易知，尽道难及</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第一条 · 从气化到人伦日用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人道，人伦日用身之所行皆是也。在天地，则气化流行，生生不息，是谓道；在人物，则凡生生所有事，亦如气化之不可已，是谓道。《易》曰：“一阴一阳之谓道。继之者，善也；成之者，性也。”言由天道以有人物也。《大戴礼记》曰：“分于道谓之命，形于一谓之性。”言人物分于天道，是以不齐也。《中庸》曰：“天命之谓性，率性之谓道。”言日用事为，皆由性起，无非本于天道然也。《中庸》又曰：“君臣也，父子也，夫妇也，昆弟也，朋友之交也，五者，天下之达道也。”言身之所行，举凡日用事为，其大经不出乎五者也。孟子称“契为司徒，教以人伦：父子有亲，君臣有义，夫妇有别，长幼有序，朋友有信”，此即《中庸》所言“修道之谓教”也。曰性，曰道，指其实体实事之名；曰仁，曰礼，曰义，称其纯粹中正之名。</p><p>人道本于性，而性原于天道。天地之气化流行不已，生生不息。然而生于陆者，入水而死；生于水者，离水而死；生于南者，习于温而不耐寒；生于北者，习于寒而不耐温；此资之以为养者，彼受之以害生。“天地之大德曰生”，物之不以生而以杀者，岂天地之失德哉！故语道于天地，举其实体实事而道自见，“一阴一阳之谓道”，“立天之道曰阴与阳，立地之道曰柔与刚”是也。人之心知有明暗，当其明则不失，当其暗则有差谬之失。故语道于人，人伦日用，咸道之实事，“率性之谓道”，“修身以道”，“天下之达道五”是也。此所谓道，不可不修者也，“修道以仁”及“圣人修之以为教”是也。其纯粹中正，则所谓“立人之道曰仁与义”，所谓“中节之为达道”是也。中节之为达道，纯粹中正，推之天下而准也；君臣、父子、夫妇、昆弟、朋友之交，五者为达道，但举实事而已。智仁勇以行之，而后纯粹中正。然而即谓之达道者，达诸天下而不可废也。</p><p>易言天道而下及人物，不徒曰“成之者性”，而先曰“继之者善”，继谓人物于天地其善固继承不隔者也；善者，称其纯粹中正之名；性者，指其实体实事之名。一事之善，则一事合于天；成性虽殊而其善也则一，善，其必然也；性，其自然也；归于必然，适完其自然，此之谓自然之极致，天地人物之道于是乎尽。在天道不分言，而在人物，分言之始明。易又曰：“仁者见之谓之仁，智者见之谓之智，百姓日用而不知，故君子之道鲜矣。”言限于成性而后，不能尽斯道者众也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">气化：</span>阴阳诸气的运行、变化与化生。戴震从这一过程解释生命受生以及人与万物的差异。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">达道：</span>普遍通行的道。本条区分五伦是通行的实际关系，以及行为合乎节度而可通行天下两层。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">契：</span>读 xiè。传说舜命契任司徒，掌教化，事见《孟子·滕文公上》。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">自然与必然：</span>自然指人的禀赋与活动的现实所由，必然指这些活动充分发展时应当达到的合宜。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓人道，就是人在人伦和日常生活中的一切行事。就天地说，阴阳诸气不断流转变化，生生不息，这叫作道。就人和万物说，生命延续、生长所需的各种活动也像气化一样不能停息，这也叫作道。《易》说：“一阴一阳叫作道。承接它的是善，禀受而成的是性。”这就是说，有了天道才有人和万物。《大戴礼记》说：“从道中分得的，叫作命，具体成形为一物的，叫作性。”这说的是人和万物各从天道分得一份，所以彼此各不相同。《中庸》说：“天所赋予的叫作性，顺性而行叫作道。”日常的行动都由性而起，因此都可以追溯到天道。《中庸》又说，君臣、父子、夫妇、兄弟和朋友交往是天下五种通行的道。人平日所做的事，其主要关系离不开这五种。孟子说，契任司徒，教百姓懂得人伦，父子亲爱，君臣讲义，夫妇有别，长幼有序，朋友有信。这就是《中庸》所说的“修道叫作教”。性与道指实际存在的事物与活动。仁、礼、义，则是对这些活动达到纯正适当时的称呼。</p><p>人道以性为本，性出自天道。天地间气化不断流行，生命生生不息。然而陆生的进了水会死，水生的离开水会死，南方的习于暖而不耐寒，北方的习于寒而不耐暖。这个物种赖以为生的条件，另一个遇到它反而受害。《易》说“天地的大德是生”，有的事物遇到某些条件反而死亡，哪里就是天地失德呢？所以讲天地之道，举出气化实际如何进行，道便自然显出。《易》称“一阴一阳为道”，又说立天之道为阴阳，立地之道为柔刚，都是此意。人的认识有清明和昏暗之分，明辨时可以不失当，糊涂时就可能犯错。因此谈人道，人伦日用都属于道的实际内容。《中庸》说率性为道、用道修身、天下有五种通行的道，所指都是这些事。这些实际行事有待修治，所以又说拿仁来修道，圣人修治它而立教。做到纯正合宜，就是《易》所谓“立人之道为仁与义”，也是《中庸》所说的合乎节度的通行之道。符合节度的通行之道纯正合宜，放到天下都可以作为准则。至于把五种关系叫作通行之道，只是列出实际关系，须凭智、仁、勇去实践，方能纯正合宜。这些关系遍及天下、不可废除，所以也叫作达道。</p><p>《易》从天道说到人和万物，先说“承接它的是善”，再说“成就于各物的是性”。所谓承接，是说人和万物的善本与天地的生化相续。善是纯正合宜的称呼，性是实际存在的事物与活动的称呼。一件事合乎善，就是这件事合乎天道。万物成就的性各有不同，善的道理却贯通一致。善说的是理应达到的，性说的是自然禀成的。达到理应达到的，恰好成全其自然禀得的，这就是自然能够达到的极致，天地与人物之道也都体现于此。在天道上不分说这两层，到人和万物这里分说才清楚。《易》还说：“仁者看到它所体现的仁，就称它为仁，智者看到它所体现的智，就称它为智，百姓日日在其中生活而不知，所以君子能够尽的道少有人掌握。”这是说，人各受其已成之性的限制，多不能充分实现这条道。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第二条 · 修身以道，修道以仁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问：宋儒于命、于性、于道，皆以理当之，故云“道者，日用事物当行之理”。既为当行之理，则于修道不可通，故云“修，品节之也”；而于“修身以道，修道以仁”两修字不得有异，但云“能仁其身”而不置解。于“达道五”，举孟子所称“教以人伦”者实之，其失《中庸》之本指甚明。《中庸》又言“道也者，不可须臾离也”，朱子以此为存理之说，“不使离于须臾之顷”。王文成云：“养德养身，止是一事。果能戒慎不睹，恐惧不闻，而专志于是，则神住，气住，精住，而仙家所谓‘长生久视’之说，亦在其中矣。”又云：“佛氏之‘常惺惺’，亦是‘常存他本来面目’耳。”程子、朱子皆求之于释氏有年，如王文成之言，乃其初所从事，后转其说，以“常存本来面目”者为“常存天理”，故于“常惺惺”之云无所改，反以“戒慎恐惧”四字为失之重。〔原注：朱子云：“心既常惺惺，而以规矩绳检之，此内外相养之道也。”又云：“著‘戒慎恐惧’四字，已是压得重了，要之止略绰提撕，今自省觉便是。”〕然则《中庸》言“道不可离”者，其解可得闻欤？</p><p>曰：出于身者，无非道也，故曰“不可须臾离，可离非道”；“可”如“体物而不可遗”之可。凡有所接于目而睹，人亦知戒慎其仪容也；有所接于耳而闻，人亦知恐惧夫愆失也。无接于目接于耳之时，或惰慢矣；惰慢之身，即不得谓之非失道。道者，居处、饮食、言动，自身而周于身之所亲，无不该焉也，故曰“修身以道”；道之责诸身，往往易致差谬，故又曰“修道以仁”。</p><p>此由修身而推言修道之方，故举仁义礼以为之准则；下言达道而归责行之之人，故举智、仁、勇以见其能行。“修道以仁”，因及义，因又及礼，而不言智，非遗智也，明乎礼义即智也。“智仁勇三者，天下之达德”，而不言义礼，非遗义遗礼也，智所以知义，所以知礼也。仁义礼者，道于是乎尽也；智仁勇者，所以能尽道也。故仁义礼无等差，而智仁勇存乎其人，有“生知安行”、“学知利行”、“困知勉行”之殊。古贤圣之所谓道，人伦日用而已矣，于是而求其无失，则仁义礼之名因之而生。非仁义礼有加于道也，于人伦日用行之无失，如是之谓仁，如是之谓义，如是之谓礼而已矣。</p><p>宋儒合仁义礼而统谓之理，视之“如有物焉，得于天而具于心”，因以此为“形而上”，为“冲漠无朕”；以人伦日用为“形而下”，为“万象纷罗”。盖由老、庄、释氏之舍人伦日用而别有所谓道，遂转之以言夫理。在天地，则以阴阳不得谓之道，在人物，则以气禀不得谓之性，以人伦日用之事不得谓之道。六经、孔、孟之言，无与之合者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">戒慎不睹，恐惧不闻：</span>《中庸》首章言君子在未见未闻处也保持警觉。性命、修持与言行的关系，是此条诸解分歧的焦点。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">程子、朱子：</span>程子指程氏兄弟，在宋儒语脉中也可能专指某一人。朱子指朱熹。王文成指王阳明，文成是其谥号。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">提撕：</span>提醒、警策。略绰，稍稍、约略。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">形而上与形而下：</span>戴震在这里举出宋儒的两层解释，加以批评。冲漠无朕指空寂无形迹，万象纷罗指万种形象并陈。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：宋儒以理解释命、性和道，说道是日常事物所应遵行的道理。既然那个理已经是应当遵行的，便很难说明它还要如何“修”，于是他们把“修”解释为分类和定节度。碰到“用道修身，用仁修道”，两个“修”又不能作两样解，便只说能让自己的行为合乎仁，也不再解释。说到五种通行的道，他们拿孟子说的“教以人伦”具体说明，这与《中庸》的本意相差得很明白。《中庸》还说“道一刻都不能离”，朱熹把它说成存理，不能让理离开心头哪怕片刻。王阳明说：“养德和养身只是一事。果真能在无人看见处戒慎、无人听见处警惕，把心力集中在这里，神、气、精就会安住，仙家所谓长生久视也就在这当中。”他又说：“佛家的‘常惺惺’，也就是始终保存本来面目罢了。”程子、朱子在佛学上用过多年功夫。按王阳明的说法，他们最初就是这样，后来把保存本来面目改说成常存天理。“始终清醒”一说保留下来，却反倒觉得“戒慎恐惧”四个字说得过重。〔原注今译：朱熹说，心既一直清醒，再用规矩检束它，就是内外相互涵养。他又说，用“戒慎恐惧”四字表述，分量已太重了，只要略加提醒，自己当下觉察就行了。〕那么，《中庸》说的道不可离，该作何解释？</p><p>答：由人自身发出的行动无不在道的范围里，所以说一刻也不可离，可以离的就不是道。这里的“可”与“体现于万物而无所遗漏”里的“可”一样，强调事理无法有例外。眼前有人事可看见，人往往还懂得谨慎端正自己的仪容。有声音传到耳中，人也会警惕自己的过错。耳目无所接触时，有人便会懈怠轻慢。人既懈怠轻慢，就已经偏离道了。居处、饮食、言语、行动，由自己到所亲近的人，都是道所涵盖的事，所以说“用道修身”。同样这些事，由自己做来往往容易出差错，所以又说“用仁修道”。</p><p>这是从修身往前推，讲怎样修治自己的行事，所以举仁、义、礼作准绳。下文讲普遍实行的道，把要求落到实行的人身上，就举智、仁、勇说明人的实践能力。“用仁修道”由仁谈及义、礼，明白礼义已经是智。说智、仁、勇为天下通行的德，智已经包含辨明义、礼的能力。仁、义、礼说的是道达到充分合宜的样子，智、仁、勇说的是使行事达到那个程度的个人德能。所以仁、义、礼作为准则没有等级差别，至于智、仁、勇则随各人的情况，有生来就明白而能安然实行的，有学习后明白而能顺利实行的，有碰到困难才懂得而需勉力实行的。古代圣贤说的道，就在人伦日用中。要求这些事做得没有偏失，就有了仁、义、礼的名称。人伦日用做得恰如其分，就分别称为仁、义、礼，这些名称并未在道外添出什么。</p><p>宋儒把仁、义、礼总结为理，把它看得仿佛是一个从天所得、存于人心的东西，把它称作“形而上”，称作空寂而无可见的迹象。人伦日用则被放在“形而下”，被看作万物纷然陈列的世界。大概是老子、庄子和佛家离开人伦日用另有所谓的道，宋儒转过来拿它说理。这样一来，说天地时阴阳不能叫作道，说人物时气所禀受的不能叫作性，人与人交往的日常之事不能叫作道。六经、孔子和孟子的言论，没有与这种说法相合的。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第三条 · 知味与实践</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问：《中庸》曰：“道之不行也，我知之矣，智者过之，愚者不及也；道之不明也，我知之矣，贤者过之，不肖者不及也。”朱子于“智者”云，“知之过，以道为不足行”；“贤者”云，“行之过，以道为不足知”。既谓之道矣，以为不足行，不足知，必无其人。彼智者之所知，贤者之所行，又何指乎？《中庸》以道之不行属智愚，不属贤不肖；以道之不明属贤不肖，不属智愚；其意安在？</p><p>曰：智者自负其不惑也，往往行之多谬；愚者之心惑暗，宜乎动辄愆失。贤者自信其出于正不出于邪，往往执而鲜通；不肖者陷溺其心，虽睹夫事之宜，而长恶遂非与不知等。然智愚贤不肖，岂能越人伦日用之外者哉？故曰：“人莫不饮食也，鲜能知味也。”饮食，喻人伦日用；知味，喻行之无失；使舍人伦日用以为道，是求知味于饮食之外矣。就人伦日用，举凡出于身者求其不易之则，斯仁至义尽而合于天。人伦日用，其物也；曰仁，曰义，曰礼，其则也。专以人伦日用，举凡出于身者谓之道，故曰“修身以道，修道以仁”，分物与则言之也；中节之为达道，中庸之为道，合物与则言也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">长恶遂非：</span>助长已有的坏处，一错到底。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">知味：</span>《中庸》以知道饮食的滋味为喻。戴震用它说明掌握行事分寸须以实际生活为基础。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">物与则：</span>物指行事本身，则指它合宜时具备的准则。本条的“物”不专指有形物品。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：《中庸》说：“道不能实行，我知道原因了，聪明人做过了头，愚昧的人又赶不上。道不能显明，我知道原因了，贤人做过了头，不肖的人又赶不上。”朱熹说，聪明人知道得太多，觉得这条道不值得践行，贤人做得太过，觉得这条道不值得了解。既然已称它为道，怎么还会有人以为它不值得行、不值得知呢？那么，所谓聪明人知道的和贤人所行的，又是什么？《中庸》把道不能实行归因于聪明人与愚昧者，把道不能显明归因于贤良与不肖，为什么这样分别？</p><p>答：聪明人自信不受迷惑，行事往往反而出错。愚昧的人心里迷惑不明，自然动不动就犯错。贤良的人相信自己所为都出于正心、不出于邪念，往往坚持己见而难以通达。不肖的人任其心沉溺，纵使看见事情怎样才算恰当，也纵容错误、不肯改正，与不知道一样。然而无论聪明愚昧、贤良不肖，谁能离开人伦日用呢？所以《中庸》说：“人人都要饮食，能辨得出滋味的却很少。”饮食比喻人伦日用，懂得滋味比喻日常行事没有偏差。离开人伦日用找道，等于要离开饮食去辨味。应当就在一切亲身所做的事上，求得其中经得起检验的常则。这样才能尽到仁义，与天道相合。人伦日用是实际之事，仁、义、礼是这些事的准则。把人伦日用中亲身所行的事专称为道，所以说“用道修身，用仁修道”，这里把事和准则分开说。把行为合乎节度称作达道，谈到中庸的道，则把事与准则合在一起说。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">第四条 · 日用易知，尽道难及</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问：颜渊喟然叹曰：“仰之弥高，钻之弥坚，瞻之在前，忽焉在后。”公孙丑曰：“道则高矣美矣，宜若登天然，似不可及也；何不使彼为可几及而日孳孳也？”今谓人伦日用举凡出于身者谓之道，但就此求之，得其不易之则可矣，何以茫然无据又若是欤？</p><p>曰：孟子言“夫道若大路然，岂难知哉”，谓人人由之。如为君而行君之事，为臣而行臣之事，为父为子而行父之事，行子之事，皆所谓道也。君不止于仁，则君道失；臣不止于敬，则臣道失；父不止于慈，则父道失；子不止于孝，则子道失；然则尽君道、臣道、父道、子道，非智仁勇不能也。质言之，曰“达道”，曰“达德”；精言之，则全乎智仁勇者，其尽君道、臣道、父道、子道，举其事而亦不过谓之道。</p><p>故《中庸》曰：“大哉圣人之道！洋洋乎，发育万物，峻极于天！优优大哉！礼仪三百，威仪三千，待其人而后行。”极言乎道之大如是，岂出人伦日用之外哉！以至道归之至德之人，岂下学所易窥测哉！今以学于圣人者，视圣人之语言行事，犹学弈于弈秋者，莫能测弈秋之巧也，莫能遽几及之也。</p><p>颜子之言又曰：“夫子循循然善诱人，博我以文，约我以礼。”《中庸》详举其目，曰博学、审问、慎思、明辨、笃行，而终之曰：“果能此道矣，虽愚必明，虽柔必强。”盖循此道以至乎圣人之道，实循此道以日增其智，日增其仁，日增其勇也，将使智仁勇齐乎圣人。其日增也，有难有易，譬之学一技一能，其始日异而月不同；久之，人不见其进矣；又久之，己亦觉不复能进矣；人虽以国工许之，而自知未至也。颜子所以言“欲罢不能，既竭吾才，如有所立。卓尔，虽欲从之，末由也已”，此颜子之所至也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">颜渊之叹：</span>见《论语·子罕》。颜渊由仰望、钻研的譬喻说到循序学习和难以企及。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">可几及、孳孳：</span>几，接近。孳孳，同“孜孜”，勤勉不懈。公孙丑之问见《孟子·尽心上》。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">优优：</span>宽裕、盛大。此处《中庸》称圣人之道丰足广阔。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">弈秋：</span>《孟子·告子上》举古代下棋名手弈秋教人为例。国工，一国技术精绝的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：颜渊感叹说：“仰望它越发高，钻研它越发坚，望着在前，忽然又到了后面。”公孙丑说：“道确实高而且美，要达到它好像登天。为什么不让它可以逐渐接近，使人每天尽力去做呢？”如今您说，人伦日用中凡由身体力行的事都叫作道，只须就这些事找到不变的准则就可以了。那为什么颜渊、公孙丑还会感到这样难以捉摸呢？</p><p>答：孟子说道就像大路，难道会难以知道吗？意思是人人都走在这条路上。君做君该做的事，臣做臣该做的事，做父亲或儿子的各做各该做的事，这些都是道。然而，君不能做到仁，便有失君道。臣不能做到恭敬，便有失臣道。父亲不能做到慈爱，便有失父道。子女不能做到孝，便有失子道。所以要把君道、臣道、父道、子道都做得很充分，少不了智、仁、勇。大体说来，有普遍实行的道和普遍适用的德。细说来，具备完整的智、仁、勇的人，把君臣父子的义务做到最好，举出他所做的事，仍然也只是道。</p><p>所以《中庸》说：“圣人的道真广大！广阔盛大，生养万物，高极于天！丰足宽广多么伟大！礼仪三百条，行动仪节三千条，等相宜的人来才能实行。”把道说到广大如此，也仍在人伦日用之中。至善的道要由至德之人实行，刚入门的学人当然不容易看清。跟圣人学习的人，看圣人的言行，就好像跟弈秋学棋的人一样，不能一下子测知他的精妙，也不能立刻接近他的水平。</p><p>颜渊又说：“老师有条理地善于引导我，用各种文献和学问使我开阔，用礼来约束我。”《中庸》详细列举学习的环节，广泛地学，详细地问，审慎地想，明白地辨，踏实地做。最后说：“果真能按这条路走，即使愚昧也会明达，即使柔弱也会坚强。”循着这条路径走向圣人的道，就是每天增长自己的智、仁、勇，使三项德能达到圣人的水平。每天有所增长有难有易，好比学一门技能，起初每天每月都见不同。久了，旁人看不到有什么进步。再久些，自己也觉得已经很难进益。即使旁人称他为全国高手，他还知道自己没有达到最高境界。颜渊因此说：“想停也停不了，已经用尽我的才力，仿佛有个高高挺立的境界在眼前，想再追随，却还没有门径。”这就是颜渊达到的境界。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《孟子字义疏证》卷下《道》四条，参校识典古籍同篇及中华典藏卷下转录。保留第二条朱子语原注。卷中另有《天道》四条，篇名、条目及起讫各自独立。本篇首句“人道，人伦日用身之所行皆是也”，终句“此颜子之所至也”。</p><p>维基及中华典藏“有朋阊”“当其阊”，识典“有朋暗”“当其暗”。据前后“明”“暗”相对，将前一处订作“有明暗”。第三条“惑阊”（识典作“惑阊”）据义读作“惑暗”。第二条用维基“别有所谓道”，中华典藏将“谓”标为校改字，识典作“别有所贵，道遂转之”。同条“王文成于”据文例作“王文成云”，原注“或慎恐惧”据上下文作“戒慎恐惧”。末条取维基“颜渊”，并据“臣道失”等排比改“君道夫”为“君道失”。“学奕于奕秋”依《孟子·告子上》写作“学弈于弈秋”。以上为电子本间校读及据文订误。分段和标点为本阅读版所定。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%AD%9F%E5%AD%90%E5%AD%97%E7%BE%A9%E7%96%8F%E8%AD%89#卷下">《孟子字义疏证》维基文库通行转录</a>：卷下原文、篇名、条数和原有括注。</li><li><a href="https://www.shidianguji.com/book/CZH116/chapter/1kxsfpqa844ka">《孟子字义疏证·道四条》识典古籍录文</a>：核对正文与篇目边界。</li><li><a href="https://www.diancangwang.cn/rulizhexue/733df578b6e4/215b86bd9518.html">《孟子字义疏证》卷下中华典藏录本</a>：核对《道》四条和第二条原注。</li><li><a href="https://www.shidianguji.com/book/CZH116/chapter/1kxsfpqa82pzu">《孟子字义疏证·天道四条》识典古籍</a>：卷中另篇，对读天道概念及两篇题名。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

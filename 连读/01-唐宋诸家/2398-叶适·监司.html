@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="叶适"/>
+<title>监司 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">监司</h1>
+  <p class="book-meta">南宋　叶适<span class="book-subtitle">《水心先生文集》卷三 · 奏议</span></p>
+  <p class="book-intro">叶适分析地方监司在朝廷限制下偏重财赋细务，难以履行纠察职责。他分别考察转运、提举和提刑三司的权责与实绩。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>设置监司的用意</span></a></li><li><a href="#section-002"><span>第一失　重细禁而轻大责</span></a></li><li><a href="#section-003"><span>第二失　三司偏务财赋</span></a></li><li><a href="#section-004"><span>第三失　所办之事没有实效</span></a></li><li><a href="#section-005"><span>归并事权与审慎任人</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">设置监司的用意</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓“监司之害”？朝廷之设官也，必知其所以设官之意；其用是人也，必先知其所以用是人之说。州郡众而监司寡，谓州郡之事难尽察也，故置监司以察之；谓州郡之官难尽择也，故止于择监司亦足以寄之。自汉以后，所谓监司者，亦若是而已，未暇及于岳牧相维之义也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">监司：</span>宋代置于诸路，负有察访州县、考核官员等职责的官署或官员，常指转运司、提举常平司、提点刑狱司等。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">州郡：</span>宋代州级政区的泛称。文中与按路辖察的监司相对。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">岳牧：</span>古代对地方首长的合称。岳可指四岳，牧为一州首长。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>什么叫“监司的弊害”？朝廷设置官职，必得知道为什么设；任用某人，必得先知道任用他的道理。州郡多、监司少，这是考虑州郡的事务难以一一查察，于是设置监司去查察；州郡官员也难以一一亲自选拔，所以上面只须审慎选好监司，就足以托付这项责任。汉代以来所谓监司，只做到这些。从更早的岳牧、大臣相互维系的深意来说，这里还谈不上。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第一失　重细禁而轻大责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且其若是，则奉行法度者，州郡也；治其不奉行法度者，监司也。故监司者，操制州郡者也。使之操制州郡，则必无又从而操制之，此则今世所以置监司之体统，当如是矣。今也上之操制监司，又甚于监司之操制州郡，紧紧恐其擅权而自用，或非时不得巡历，或巡历不得过三日，所从之吏卒，所批之券食，所受之礼馈，皆有明禁。然则朝廷防监司之不暇，而监司何足以防州郡哉？且不责其大而姑禁其细，何哉？是谓不知设官之意、用人之说，而沿微文以立法，一失也。故监司弛惰，人反以为宽大，上亦以为知体；监司之举职，人反以为侵权，上亦以为生事。此真大谬戾者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">操制：</span>掌握权柄加以节制。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">巡历：</span>按所辖各地巡行查察。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">券食：</span>凭券支领或供给的饮食。批券是核准、签给券凭。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">礼馈：</span>馈赠的礼物。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">微文：</span>繁琐细小的条文。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">举职：</span>尽到职分。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>既然如此，奉行法令的是州郡，查处不奉行法令的是监司。监司应节制州郡。既让监司去节制州郡，便不应又事事从上面节制监司。今世设置监司的体制本当如此。可现在上面管监司，比监司管州郡还严，紧紧防着监司擅权和自行决定。或是规定时候不对便不得巡察，或是巡察不得超过三天，随行吏卒的数量、签发的伙食券、收受的礼物，都有限制。朝廷只顾防范监司，监司还有什么力量防范州郡？况且不要求监司办好大事，只去禁细节，是什么道理？这就是不明白设官和用人的用意，沿袭繁琐细则立法，是第一项失误。因此监司松懈怠慢，人们反而以为他宽大，朝廷也以为他懂得大体；监司履行职责，人们反而以为他侵权，朝廷也以为他惹事。这实在是极大的偏差。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第二失　三司偏务财赋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫监司者，以法治下，以义举事者也。今转运司则以刬刷州县之财赋，候伺其余羡，衮杂其逋欠，为一司岁计之常。提举司则督责茶盐，用法苛惨，至常平义仓、水利民田，则置而不顾。提刑司则以催趣经总制钱，印给僧道免丁由子为职，而刑狱冤滥，词诉繁滞，则或莫之省焉。是监司之不法不义，反甚于州县。故今之为州县者，相与聚而嗤笑监司之所为，岂监司之本然哉？是谓不以法治、不以义举之权付之，而使监司之所操者在州郡之下矣，二失也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">刬刷：</span>清理、搜索、收取，常用于财赋。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">余羡：</span>超出常额或支用后剩余的钱物。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">衮杂：</span>混合编入、并计。衮有混裹之意。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">常平义仓：</span>常平主要用于平抑粮价、调节储粮，义仓用于备荒救济。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">经总制钱：</span>宋代经制钱、总制钱两项附加收入的合称。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">免丁由子：</span>僧、道免除丁役或相应征收的证明文书。由子是宋代公文、凭照的名目。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>监司应依法律治理下属，依合宜的原则兴办事务。如今转运司以清理、收取各州县财赋为事，盯着它们有无结余，把各地拖欠的税入混合归并，当作一司每年核算的惯例。提举司一味催责茶盐业务，用法苛严，常平、义仓、水利和民田却被置之不顾。提点刑狱司以催缴经总制钱、印发僧道免丁的凭证为职责，至于刑狱冤枉滥判、词讼繁杂积滞，有时无人过问。这是监司违反法度和义理，反而比州县更严重。所以州县官员相聚嗤笑监司的作为，监司原本应当这样吗？这就是说，没有把依法律治理、按义理办事的权力赋予监司，竟使监司所掌的权柄低到州郡之下。这是第二项失误。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">第三失　所办之事没有实效</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且不以法，不以义，则所为付之事功者，固宜得其实焉。今也，转运司徒报上供之数于户部，而转输运致之实则无之，则其所以总一路之财计者，将何所用也？茶盐则已受其剩利于榷务都场，而提举司受其掯留，掌其住卖，督其煎煮，为之索逋理债而已。经总制钱，州郡各已趁办上供，而提刑者徒文移知通，收索季帐，稽考纲解，以报户部而已。是三司者以此为职，徒养资考多人，徒凭意气作声势，以便其私可也，国纪民命何赖于此！是谓既无法无义，而事功又不得实，三失也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">榷务都场：</span>办理国家专卖收税、收购、仓储或交易的机构，此处指主管茶盐收入者。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">掯留：</span>扣住、延留，此处指专卖货物或输纳手续中的扣留事务。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">住卖：</span>此处指茶盐的收存及依定处售卖，承上文专卖而言。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">知通：</span>知州与通判，州一级的主要官员。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">季帐：</span>按季度报送的账册。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">纲解：</span>成批、编组解送应上缴的钱物。纲指成组的运输，解指押送交纳。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">资考：</span>任官所积资历和考核次数。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>即使不能依法律和义理行事，那么具体托付给它的事务，总该取得实际成效。如今转运司只是把上缴的钱物数额报给户部，没有实际转输运送，于是说它总管一路财赋，又有什么真正用处？茶盐的剩余收益已经由榷务、都场征收，提举司只接手其控制、滞留等事务，管它的收存售卖，督促煎制，替官府查索拖欠和处理债务。经总制钱，各州郡已自行筹办上缴，提刑司只发公文给知州、通判，索取每季的账册，稽核成批解运的钱物，再报告户部罢了。这三司靠这些活计当作职务，只够养出一批人的任官资历和考绩，或凭逞一时意气张大声势，好给自己行方便。国家纲纪、百姓的身家性命，能从这些事情得到什么？这就叫既没有法和义，办事又没有实绩，是第三项失误。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">归并事权与审慎任人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至于还转运之权以清户部之务，罢提举之事以一转运之权，又皆今日之甚急者。昔人谓“止择十道使，犹患不得人”，则监司者盖甚重矣，岂以为例差循致之用哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">十道使：</span>按十道路分设的巡察官。唐以十道分天下，本文借旧制考论今之监司。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">例差循致：</span>按通例差遣、循资历自然升到这个职任。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>至于把本属转运司的权力还给转运司以理清户部职务，罢去提举司的事以统一转运司的事权，也都是当今十分紧迫的事。前人说，只选十道使，尚且担心所用非人。可见监司的职位十分重要，怎能按照例行差遣、顺资递补来任用呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册完整收录《监司》。底本为《四部丛刊》影印明正统戊辰刊本《水心先生文集》卷三的识典古籍转录，参校同版总录及《四库全书》本《水心集》卷三。统一常用简体与部分异体，按文意安排分段和标点。</p><p>“又甚于监司之操制州郡”，四库本后一个“制”字作“置”。“免丁由子”，四库本作“免丁繇子”。正文沿底本。卷末卷题按刊记处理。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK228/chapter/SBCK228_53">《水心先生文集》卷三·监司</a>：识典古籍四部丛刊本单篇录文。</li><li><a href="https://zh.wikisource.org/wiki/水心先生文集_%28四部叢刊本%29/卷第三">《水心先生文集》卷三总录</a>：四部丛刊影乌程刘氏嘉业堂藏明正统戊辰刊本。</li><li><a href="https://www.shidianguji.com/zh/book/SK2566/chapter/1lyf3d2j58ie3">《水心集》卷三·监司</a>：四库全书本，核对篇章边界及主要异文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

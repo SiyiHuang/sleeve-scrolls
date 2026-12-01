@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>孙武论下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">孙武论下</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《孙武论》组篇之 2／2</span></p>
+  <p class="book-intro">本篇属于指南所列《孙武论》。从「孙武讨论将领的职责」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下篇 · 孙武讨论将领的职责</span></a></li><li><a href="#section-002"><span>下篇 · 将领可能留着隐患要价</span></a></li><li><a href="#section-003"><span>下篇 · 使将帅尽力的方法</span></a></li><li><a href="#section-004"><span>下篇 · 肯应战，也肯休战</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下篇 · 孙武讨论将领的职责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫武，战国之将也，知为吴虑而已矣。是故以将用之则可，以君用之则不可。今其书十三篇，小至部曲营垒刍粮器械之间，而大不过于攻城拔国用间之际，盖亦尽于此矣。天子之兵，天下之势，武未及也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">战国之将：</span>原文这样称孙武。传统史传把他放在吴王阖闾时，时代属春秋末。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">十三篇：</span>今传《孙子》篇数。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">部曲、刍粮、用间：</span>部曲是军队编组，刍粮是饲料军粮，用间是使用间谍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孙武是当时列国的将领，只知道为吴国筹划。所以作将领使用他的书是可以的，作君主使用则还不够。现在他的书有十三篇，小到军队营垒、草料粮食和兵器，大到攻城灭国、派遣间谍，所论大抵都在其中。至于天子如何用兵，天下的力量如何调动，他没有说到。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">下篇 · 将领可能留着隐患要价</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其书曰：“将能而君不御者胜。”为君而言者，有此而已。窃以为天子之兵，莫大于御将。天下之势，莫大于使天下乐战而不好战。夫天下之患，不在于寇贼，亦不在于敌国，患在于将帅之不力，而以寇贼敌国之势内邀其君。是故将帅多，而敌国愈强，兵加，而寇贼愈坚。敌国愈强，而寇贼愈坚，则将帅之权愈重。将帅之权愈重，则爵赏不得不加。夫如此，则是盗贼为君之患，而将帅利之；敌国为君之仇，而将帅幸之。举百倍之势，而立毫芒之功，以藉其口，而邀利于其上，如此而天下不亡者，特有所待耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">将能而君不御：</span>《孙子·谋攻》列举取胜条件之一，将领有能力而国君不胡乱牵制。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">内邀其君：</span>借外敌或叛乱向本国国君索求利益。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">以藉其口：</span>拿一点战功当说辞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>他的书说：“将领有才能，君主又不掣肘，便能取胜。”从君主角度说的，仅有这一点。我私下以为，天子用兵，头等大事是驾驭将帅；驾驭天下的力量，头等大事是使人愿意作战但不嗜好战争。天下的祸患不在盗贼，也不在敌国，在于统军者不肯竭力，倒拿盗贼和敌国的势力来对国君要价。于是将领越多，敌国越强；增添军队，盗贼反而越牢固。敌国强，盗贼势力牢固，将帅的权力便越来越重。将帅权力越重，官爵赏赐不能不加。这样一来，盗贼是君主的祸患，将帅却从中获利；敌国是君主的仇敌，将帅却庆幸有它。调动百倍的力量，立针尖大小的功，拿它当借口向上索利。如此而国家还没有灭亡，只是时机未到。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">下篇 · 使将帅尽力的方法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔唐之乱，始于明皇。自肃宗复两京，而不能乘胜并力尽取河北之盗。德宗收潞博，几定魏地，而不能斩田悦于孤穷之中。至于宪宗，天下略平矣，而其馀孽之存者，终不能尽去。夫唐之所以屡兴而终莫之振者，何者？将帅之臣，养寇以自封也。故曰：天子之兵，莫大于御将。御将之术，开之以其所利，而授之以其所忌。如良医之用药，乌喙蝮蝎，皆得自效于前，而不敢肆其毒。何者？授之以其所畏也。宪宗将讨刘辟，以为非高崇文则莫可用，而刘澭者崇文之所忌也，故告之曰：“辟之不克，将澭实汝代。”是以崇文决战，不旋踵擒刘辟，此天子御将之法也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">两京：</span>唐都长安与东都洛阳，肃宗时收复。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">潞、博、田悦：</span>潞州、博州；田悦是魏博镇割据者。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">乌喙蝮蝎：</span>乌喙是有毒草药，蝮与蝎为毒虫。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">刘辟、高崇文、刘澭：</span>刘辟在西川反抗朝廷，高崇文奉命平叛，刘澭是他忌惮的另一名将领。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>以前唐朝的动乱始于唐明皇。肃宗收复两京以后，没有乘胜合力除尽河北的叛军。德宗收复潞州、博州，几乎平定魏地，却没能趁魏博田悦孤立困窘时杀他。到宪宗的时候，天下大体平定了，余下的势力终究未能扫清。唐朝几度复兴，最终还是振作不起来，为什么？因为将帅纵容敌人来提高自己的地位。所以说天子用兵最重要的是驾驭将帅。其办法是给他们可以获得的好处，又用他们所忌惮的东西制约他们。好比良医用药，乌喙、毒蛇、蝎子都能发挥药效，却不能让它们任意发作毒性。为什么？因为配了能压住它们的药物。宪宗要讨伐刘辟，认为只能用高崇文；刘澭是高崇文所忌惮的，所以告诉他：“刘辟打不下来，就真叫刘澭代你。”因此高崇文果断出战，很快就擒了刘辟。这是天子驾驭将领的办法。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">下篇 · 肯应战，也肯休战</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫使天下乐战而不好战者，何也？天下不乐战，则不可与从事于危；好战，则不可与从事于安。昔秦人之法，使吏士自为战，战胜而利归于民，所得于敌者，即以有之。使民之所以养生送死者，非杀敌无由取也。故其民以好战并天下，而亦以亡。夫始皇虽已坠名城，杀豪杰，销锋镝，而民之好战之心，嚣然其未已也，是故不可与休息而至于亡。若夫王者之兵，要在于使之知爱其上而仇其敌，使之知其上之所以驱之于战者，凡皆以为我也。是以乐其战而甘其死。至于其战也，务胜敌而不务得财。其赏也，发公室而行之于庙，使其利不在于杀人。是故其民不志于好战。夫然后可以作之于安居之中，而休之于争夺之际。可与安，可与危，而不可与乱。此天下之势也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">自为战：</span>军民服从作战安排，却可从杀敌、缴获中直接得利。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">销锋镝：</span>熔毁兵器；锋、镝分别指刃锋与箭镞。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">发公室而行之于庙：</span>赏赐由国君公家发出，在宗庙按礼实行。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>让天下人愿意作战而不嗜好战争，是怎么回事？不愿作战，就不能同他们共渡危难；嗜好战争，又不能和他们一同安居。从前秦的办法，让官兵各自为自己的利益作战，战胜的好处归给百姓，从敌人处得到的就归他们所有。百姓养生送死所用的东西，不杀敌便无从获得。所以秦人靠嗜战兼并天下，也因嗜战走向灭亡。秦始皇虽已毁掉名城，杀掉豪杰，熔销兵器，百姓喜好战争的心仍然嚣然不息。这样就不能让他们休养，终至灭亡。施行王道的人用兵，要让百姓知道爱戴君上、仇视来犯者，明白君上让他们出战的缘故，全是为他们自身。这样，他们肯打仗，甚至甘愿牺牲。出战时，只求胜敌，不以获得财物为务。赏赐由公家发出，在宗庙举行，让人的利益不系于杀人。这样民众就没有嗜战的志向。于是可以在安居中动员他们，也可以在争夺之际让他们停下来。可以一同过安日子，可以一同面对危险，却不能利用他们作乱。这就是天下的力量。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《孙武论下》。</p><p>组篇导读　苏轼承认孙武已经说尽许多战术，也追问读《孙子》的人有没有能力在临事时取舍。上篇从贪、勇、诈倒推廉、静、信，认为见利而不受其支配，才可能看清利害。下篇移到君主的位置，讨论将领为何可能留寇自重，国家又如何使民众肯在危急时作战，平时却可以休养。</p><p>组篇校读　两篇均据《东坡全集》录文，整篇收录。下篇“乌喙”依《东坡先生全集录》校，原底本简化页作“鸟喙”。“坠名城”保留底本，古本作“堕名城”，均指拆毁城防。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%AD%AB%E6%AD%A6%E8%AB%96%E4%B8%8A">维基文库录文｜《孙武论上》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%AD%AB%E6%AD%A6%E8%AB%96%E4%B8%8B">维基文库录文｜《孙武论下》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/HY5088/chapter/1ksgv9c01kw0r">《东坡先生全集录》卷一</a>：对照古本上、下篇。</li><li><a href="https://ctext.org/book-of-changes/yu/zh">《周易·豫》</a>：核上篇所引六二爻辞。</li><li><a href="https://ctext.org/art-of-war/attack-by-stratagem/zh">《孙子·谋攻》</a>：参下篇所引“将能而君不御”句。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

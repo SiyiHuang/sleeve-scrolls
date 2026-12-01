@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王符"/>
+<title>潜夫论·贤难 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">潜夫论·贤难</h1>
+  <p class="book-meta">东汉　王符</p>
+  <p class="book-intro">《潜夫论》卷一第五篇。王符用史事、反诘和司原误认家猪的寓言，追论贤者因嫉妒而受困的缘由，并指出君主只听举荐声势会误判人才。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>贤者何以遇难</span></a></li><li><a href="#section-002"><span>邓通因称善获罪</span></a></li><li><a href="#section-003"><span>同列和异国皆有嫉害</span></a></li><li><a href="#section-004"><span>深得君知也难免祸</span></a></li><li><a href="#section-005"><span>名人尚难保全，隐士更难显达</span></a></li><li><a href="#section-006"><span>司原听声误认祥兽</span></a></li><li><a href="#section-007"><span>跟随举荐会错失真才</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">贤者何以遇难</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>世之所以不治者，由贤难也。所谓贤难者，非直体聪明服德义之谓也。此则求贤之难得尔，非贤者之所难也。故所谓贤难者，乃将言乎循善则见妒，行贤则见嫉，而必遇患难者也。虞舜之所以放殛，子胥之所以被诛，上圣大贤，犹不能自免于嫉妒，则又况乎中世之人哉？此秀士所以虽有贤材美质，然犹不得直道而行，遂成其志者也。处士不得直其行，朝臣不得直其言，此俗化之所以败，暗君之所以孤也。齐侯之以夺国，鲁公之以放逐，皆败绩厌覆于不暇，而用及治乎？故德薄者恶闻美行，政乱者恶闻治言，此亡秦之所以诛偶语而坑术士也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">体聪明服德义：</span>天资明敏，躬行德义。“体”指体现，“服”指践行。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">虞舜之所以放殛：</span>舜遭流放的异闻。彭铎以《史通》所引古代禅让异说解释，汪继培则联系《孟子》舜受家人迫害的故事。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">子胥：</span>伍子胥，吴国大臣，屡谏吴王夫差，后被赐死。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">齐侯之以夺国：</span>汪笺联系齐简公被陈恒所杀。下文“鲁公”联系鲁昭公出奔及鲁哀公出走的事。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">厌覆：</span>遭倾覆。“厌”音yā，通“压”。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">偶语：</span>两人相对私议。《史记·秦始皇本纪》记有对私议《诗》《书》者的禁令。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下得不到治理，因为贤者常遭难。所谓“贤难”，这里并非只说生性聪慧、乐行德义的人难以找到。那是求贤的人遇到的困难，不是贤者处境的困难。这里说的是，遵循善道就被人妒忌，行事贤明就被人嫉恨，以至招来灾祸。虞舜相传遭流放，伍子胥遭诛杀；这样的圣贤尚且逃不过嫉妒，何况后世的人？优秀之士即使品性才华出众，也难以按正道行事而实现志向。在野的人无法端正自己的行为，朝臣不能直言，风俗教化因此败坏，昏君因此孤立。齐君被夺国，鲁君遭放逐，挽救败局尚且来不及，哪里还能治理国家？德行浅薄的人厌听善行，政事已乱的人厌听治国直言，这正是走向灭亡的秦朝惩处私下议论的人、坑杀术士的缘故。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">邓通因称善获罪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今世俗之人，自慢其亲而憎人敬之，自简其亲而憎人爱之者不少也，岂独品庶，贤材时有焉。邓通幸于文帝，尽心而不违，吮痈而无吝色。帝病不乐，从容曰：“天下谁最爱朕者乎？”邓通欲称太子之孝，则因对曰：“莫若太子之最爱陛下也。”及太子问疾，帝令吮痈，有难之色，帝不悦而遣太子。既而闻邓通之常吮痈也，乃惭而怨之。及嗣帝位，遂致通罪而使至于饿死。故邓通其行所以尽心力而无害人，其言所以誉太子而昭孝慈也。太子自不能尽其称，则反结怨而归咎焉。称人之长，欲彰其孝，且犹为罪；又况明人之短，矫世者哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">自简其亲：</span>自己怠慢父母。“简”有轻视、疏慢之意。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">吮痈：</span>用嘴吸脓疮。下文“吝色”指迟疑、不愿的神色。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">致通罪：</span>设法治邓通的罪。“通”指邓通。详《史记·佞幸列传》。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">尽其称：</span>把别人称赞的美德完全付诸行动，意即配得上赞誉。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>当世有人自己怠慢父母，却讨厌别人敬重父母；自己不关爱父母，却讨厌别人爱护父母。这种人不少，何止平民，有才具的人中也时常遇得到。邓通受汉文帝宠爱，尽心侍奉，替文帝吸脓疮，脸上毫无不情愿的神色。文帝生病心情不佳，从容问道：“天下谁最爱我？”邓通想称赞太子的孝心，就答道：“没有谁比太子更爱陛下。”等太子来探病，文帝叫他吸脓疮，太子面露为难，文帝很不高兴，把他打发走了。太子后来听说邓通常常替文帝吸脓疮，便羞惭而怨恨他。等他继承帝位，竟治邓通的罪，使邓通最终饿死。邓通的行为在于竭尽心力，并没有伤害别人；他的话在于称赞太子，显扬父子的孝爱。太子自己做不到别人称赞的那样，反倒记恨邓通，把过错归到他身上。称赞别人的长处、打算彰显他的孝心，尚且因此获罪，何况指出别人的缺点、矫正世风？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">同列和异国皆有嫉害</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且凡士之所以为贤者，且以其言与行也。忠正之言，非徒誉人而已也，必有触焉。孝子之行，非徒吮痈而已也，必有驳焉。然则循行论议之士，得不遇于嫉妒之名，免于刑戮之咎者，盖其幸者也。比干之所以剖心，箕子之所以为奴，伯宗之以死，郤宛之以亡，夫国不乏于妒男也，犹家不乏于妒女也。近古以来，自外及内，其争功名妒过己者，岂希也！予以唯两贤为宜，不相害乎？然也，范雎绌白起，公孙弘抑董仲舒，此同朝共君，宠禄争故邪。唯殊邦异途，利害不干者，为可以免乎？然也，孙膑修能于楚，庞涓自魏变色，诱以刖之。韩非明治于韩，李斯自秦作相，致而杀之。嗟士之相妒，岂若此甚乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">必有驳焉：</span>实际孝行不可能处处顺承，总有与他人意愿相抵牾的地方。“驳”也可训为不纯、不周全。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">循行论议：</span>修养品行、议论政事。旧笺认为“循”可读如“修”。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">伯宗：</span>晋国大夫，因直言被谗杀。“郤宛”为楚国大夫，遭费无极构陷而死。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">绌白起：</span>压制秦将白起。“绌”通“黜”。公孙弘排抑董仲舒的记载见《史记·儒林列传》。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">孙膑修能于楚：</span>说孙膑在楚学习。《史记》说他生于齐地阿、鄄间，高诱《吕氏春秋》注则说他是楚人，各书说法有别。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">诱以刖之：</span>把孙膑诱来，施以刖刑。刖是损伤或断除足部的古代刑罚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>士人称得上贤良，是由于他们的言论和品行。忠诚正直的言论不会只是称誉别人，总有触犯别人之处；孝子的行为也不止替人吸脓疮，处处行孝总有难以周全之处。这样说来，修养品行、议论政事的人，如果没有因遭人嫉妒而背上罪名，得免刑罚和杀戮，都算侥幸。比干被剖心，箕子沦为奴，伯宗被杀，郤宛身亡。国家不乏善妒的男子，如同家庭中不乏善妒的女子。近世以来，朝廷内外，争夺功名、嫉妒胜过自己的人哪里少见！我原以为，同样贤能的人应该不会互相伤害吧？偏有范雎压制白起、公孙弘排抑董仲舒。难道是因为同朝事君，要争宠爱和俸禄？分处不同国家、道路不同、利害无关的人，应该可以免祸吧？偏有孙膑在楚练成才艺，魏国的庞涓假装和悦，把他诱来施以刖刑；韩非在韩国阐明治国之道，李斯却从秦国任相的位置设法把他弄来杀掉。唉，士人相妒，竟到了这种程度！</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">深得君知也难免祸</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>此未达于君，故受祸邪。唯见知为可以将信乎？然也，京房数与元帝论难，使制考功而选守。晁错雅为景帝所知，使条汉法而不乱。夫二子之于君也，可谓见知深而宠爱殊矣。然京房冤死，而上曾不知；晁错既斩，而帝乃悔。此材明未足卫身，故及难邪。唯大圣为能无累乎？然也，帝乙以义故囚，文王以仁故拘。夫体至行仁义，据南面师尹卿士，且犹不能无难，然则夫子削迹，叔向缧绁，屈原放沈，贾谊贬黜，钟离废替，何敞束缚，王章抵罪，平阿斥逐，盖其轻士者也。诗云：“无罪无辜，谗口敖敖。彼人之心，于何不臻？”由此观之，妒媚之攻击也，亦诚工矣。贤圣之居世也，亦诚危矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">见知：</span>被君主赏识。下文“将信”指有望获信。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">考功：</span>考核官员成效的制度。“选守”指选任郡守。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">帝乙：</span>旧笺据《易纬·乾凿度》，认为这里的帝乙指商汤。汤为夏桀囚于夏台，见《史记》。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">夫子削迹：</span>孔子遭迫害、行迹被削。《庄子·盗跖》有“削迹于卫”。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">叔向缧绁：</span>晋大夫叔向入狱。“缧绁”本指缚人的绳索，这里指拘禁。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">钟离废替：</span>东汉钟离意因直谏而出任鲁相。“何敞”因指斥豪贵受排挤，又曾获罪。“王章”遭王凤构陷死于狱中。“平阿”即平阿侯王仁。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">谗口敖敖：</span>诋毁人的声音喧嚣不绝。见《诗经·小雅·十月之交》，今本作“嚣嚣”。后两句另出《诗经·小雅·菀柳》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>是因为还没得到君主赏识，才遭祸吗？君主熟知的人，应该可以得到信任吧？京房屡次与汉元帝辩论，元帝派他制定考核成效的办法、选任郡守。晁错一向深得景帝赏识，景帝让他整理汉朝法令，使之井然有序。两人可算是深受君主赏识，得到特殊宠爱了。可是京房冤死，皇帝竟没察觉其中的冤情；晁错被斩，皇帝事后才悔恨。这难道是才智不足以保全自身，才蒙难的吗？最圣明的人总可以没有祸患吧？偏有帝乙因义被囚，文王因仁被拘。身体力行仁义的人，或居君位，或居卿相的高位，也难以免祸。那么孔子在一国被排挤得无处立足，叔向被拘禁，屈原流放投水，贾谊遭贬，钟离意被斥，何敞受拘，王章获罪，平阿侯被放逐，都算影响较小一些的例子了。《诗经》说：“原无罪过，毁谤声却纷纷而起。”又说：“那人的心思，哪里不会到呢？”看来，出于嫉妒而攻讦别人的人，手段的确高明；贤圣在世上的处境，的确危险。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">名人尚难保全，隐士更难显达</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故所谓贤难也者，非贤难也，免则难也。彼大圣群贤，功成名遂，或爵侯伯，或位公卿。尹据天官，柬在帝心，宿夜侍宴，名达而犹有若此，则又况乎畎亩佚民，山谷隐士，因人乃达，时论乃信者乎？此智士所以钳口结舌，括囊共默而已者也。且闾阎凡品，何独识哉，苟望尘剽声而已矣。观其论也，非能本闺合之行迹，察臧否之虚实也。直以面誉我者为智，谄谀己者为仁，处奸利者为行，窃禄位者为贤尔；岂复知孝悌之原，忠正之直，纲纪之化，本途之归哉？此鲍焦所以立枯于道左，徐衍所以自沉于沧海者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">柬在帝心：</span>君主已经留意简拔。柬同“简”，见《论语·尧曰》。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">畎亩佚民：</span>藏身田野的无名百姓。畎亩本指田间垄沟与田地。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">时论乃信：</span>要看世俗的舆论才会有人相信。“时”可读为“待”。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">括囊共默：</span>如扎住袋口一样闭口，拱手沉默。“括囊”见《周易·坤》六四，“共”通“拱”。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">望尘剽声：</span>凭尘迹远望，道听途说。“剽声”意为听取浮泛传闻。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">闺合之行迹：</span>小门以内、别人不易看见的实际品行。“合”是旧笺所拟读法。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">鲍焦：</span>古代介士，相传抱木立枯。下文徐衍也是古代节士，相传负石投海。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以所谓“贤难”，是做了贤者之后，难在免于灾祸。那些大圣大贤已经功成名就，有的爵至侯伯，有的官至公卿，身居要职，受皇帝赏识，早晚侍候宴饮，声名显达，尚且有这样的遭遇。何况躬耕田亩的隐士、藏身山谷的高士，还要靠人引荐才能显达，等舆论认可才为人信服呢？因此有智慧的人只得闭上嘴，拱手沉默。再说乡里一般人又能独自辨认谁贤谁不贤呢？不过是随风望尘、道听途说罢了。看他们议论，哪里能根据别人私下真实的行为考察善恶真伪？他们只把当面称赞自己的人当作有智，把阿谀自己的人当作有仁，把以奸诈牟利当作本领，把窃据禄位的人当作贤良罢了。他们又哪里知道孝悌的根本、忠正的坦直、纲纪教化的功效和正道的归宿？这就是鲍焦枯死路旁、徐衍投海自尽的缘故。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">司原听声误认祥兽</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>谚曰：“一犬吠形，百犬吠声。”世之疾此，固久矣哉！吾伤世之不察贞伪之情也，故设虚义以喻其心，曰：今观宰司之取士也，有似于司原之佃也。昔有司原氏者，燎猎中野，鹿斯东奔，司原纵噪之。西方之众，有逐狶者，闻司原之噪也，竞举音而和之。司原闻音之众，则反辍己之逐而往伏焉。遇夫浴垩之狶，司原喜而自以获白瑞珍禽也。尽刍豢，单囷仓以养之，豕俯仰嚘咿，为作容声，司原愈益珍之。居无何，烈风兴而泽雨作，灌巨豕而垩涂渝。豕骇惧，真声出，乃知是家之艾猳尔。此随声逐响之过也，众遇之未赴信焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">一犬吠形，百犬吠声：</span>一条狗看到形迹而叫，许多狗只听见叫声便跟着叫，比喻人云亦云。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">司原之佃：</span>主管原野狩猎者的打猎。“佃”音tián，指田猎。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">燎猎：</span>持火夜猎。“噪”指一齐呼喊。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">浴垩之狶：</span>沾满白土的猪。“垩”音è，白色泥土；“狶”音xī，猪。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">单囷仓：</span>把粮仓用尽。“单”通“殚”，尽；圆形的粮仓称“囷”。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">嚘咿：</span>低声鸣叫，形容猪装出驯顺的声态。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">艾猳：</span>成年的公猪。“猳”音jiā，同“豭”。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">赴信：</span>彭铎据“赴”为“趋”、趋可通取，释为取信；旧笺也有“赴”可能是“足”的说法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>谚语说：“一条狗看见形迹叫了起来，一百条狗只听到叫声就跟着叫。”世人厌恶这样的事已经很久了。我痛惜当世不辨真伪，便虚构一个故事说明其中的道理。如今主管官员选拔士人，好像管山野的人打猎。过去有个司原，举火在野外打猎，一头鹿朝东逃，他放声呼喊着追赶。西边有人在追一头猪，听到他的喊声，也争相放声附和。司原听到那边人声多，便丢下自己正在追逐的鹿，转过去埋伏，遇上一头沾满白土的猪。他十分高兴，以为捉到了象征祥瑞的白色珍兽，用尽饲料、耗空粮仓养它。猪俯首抬头，发出低声，装出驯顺的样子，司原越发珍爱它。不久狂风暴雨，淋透了大猪，冲坏了涂在皮上的白泥。猪受到惊吓，发出本来的叫声，司原这才知道它原来是只家养的公猪。这便是随着声音追逐回响的过错，众人的声势不足以取信。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">跟随举荐会错失真才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今世主之于士也，目见贤则不敢用，耳闻贤则恨不及，虽自有知也，犹不能取，必更待群司之所举，则亦惧失麟鹿而获艾猳，奈何其不分者也？未遇风雨之变者故也。俾使一朝奇政雨集，则险隘之徒，阘茸之质，亦将别矣。夫众小朋党而固位，谗妒群吠啮贤，为祸败也岂希？三代之以覆，列国之以灭，后人犹不能革。此万官所以屡失守，而天命数靡常者也。诗云：“国既卒斩，何用不监？”呜呼，时君俗主，不此察也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">群司：</span>众多主管官员。这里指负有举荐职责的群臣。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">奇政雨集：</span>非常的政事像急雨一样密集而来，比喻突然遇上需要应对的变局。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">阘茸：</span>音tà rǒng，猥劣庸碌。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">天命数靡常：</span>天命屡次转移而无固定归属。“靡”是无。语出《诗经·大雅·文王》。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">国既卒斩，何用不监：</span>语出《诗经·小雅·节南山》。国家已尽被摧折，怎么还不以此为鉴？监通“鉴”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今的君主对待士人，亲眼看见贤者却不敢用，从别人那里听说有贤者又唯恐来不及延揽。即使自己有所了解，仍不肯自己作决定，一定要等群臣举荐。这样恐怕也会丢了麟鹿，得到一头大公猪。他们怎么竟辨别不出？因为还没有经历风雨般的考验。假使一朝非常的政事纷至沓来，阴险狭隘和庸碌卑劣的人自然就区分出来了。小人结党保住自己的地位，群起谗毁、攻击贤者，所引发的祸乱败亡难道还少吗？夏、商、周由此倾覆，各诸侯国由此灭亡，后世的人却依旧无法改正。这就是百官屡次失职、天命屡次转移的缘故。《诗经》说：“国家已尽被摧折，怎么还不以此为鉴？”唉，当今的君主竟不察看这些事！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《潜夫论》卷一所载《贤难第五》为底，核以四部丛刊本、文渊阁四库全书本及彭铎《潜夫论笺校正》。据笺校正补“贤难”“又况乎”“其行”“条汉法”以及“风雨”脱字，正“变免”“望尘僄声”为“变色”“望尘剽声”。“作相”据四库本，“豕骇惧”“阘茸”据四部丛刊本，“雨集”据四库本，均与部分旧写或电子转录有别。旧笺疑改“闺蒨”为“闺合”、“俗恶”“恶涂”为“浴垩”“垩涂”，寓意由白土遇雨脱落显明，正文采用其释读。保留“赴信”“尹据”等可见异说。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%BD%9B%E5%A4%AB%E8%AB%96/%E5%8D%B7%E4%B8%80">《潜夫论》卷一·贤难第五</a>：全文底本。</li><li><a href="https://www.shidianguji.com/zh/book/SBCK059/chapter/SBCK059_6">四部丛刊本《潜夫论》卷一</a>：古籍版本对读，核“豕骇惧”“阘茸”等字。</li><li><a href="https://zh.wikisource.org/wiki/%E6%BD%9B%E5%A4%AB%E8%AB%96_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B701">文渊阁四库全书本《潜夫论》卷一</a>：古籍版本对读，核“作相”“雨集”等字。</li><li><a href="https://book.pans.cn/%E5%AD%90%E9%83%A8/%E5%85%B6%E4%BB%96/%E6%BD%9C%E5%A4%AB%E8%AE%BA/cf1.htm">彭铎《潜夫论笺校正》卷一·贤难第五</a>：核订历代异文及旧笺，调 725–978 行。</li><li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7125">《史记》卷一百二十五·佞幸列传</a>：邓通事与本文对读。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

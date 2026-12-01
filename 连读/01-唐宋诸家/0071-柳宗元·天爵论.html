@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>天爵论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">天爵论</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">《孟子》把仁、义、忠、信和乐善不倦叫作天爵。柳宗元进一步追问，人以什么能力看清可行的善，又凭什么持久付诸行动。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>人的「天爵」在明与志</span></a></li><li><a href="#section-002"><span>有明可辨，有志可行</span></a></li><li><a href="#section-003"><span>明和志也有程度之别</span></a></li><li><a href="#section-004"><span>「天赋」就是自然</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">人的「天爵」在明与志</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>柳子曰：仁义忠信，先儒名以为天爵，未之尽也。夫天之贵斯人也，则付刚健、纯粹于其躬，倬为至灵，大者圣神，其次贤能，所谓贵也。刚健之气，锺于人也为志，得之者，运行而可大，悠久而不息，拳拳于得善，孜孜于嗜学，则志者其一端耳。纯粹之气，注于人也为明，得之者，爽达而先觉，鉴照而无隐，盹盹于独见，渊渊于默识，则明者又其一端耳。明离为天之用，恒久为天之道，举斯二者，人伦之要尽是焉。故善言天爵者，不必在道德忠信，明与志而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">天爵：</span>与人赋的官爵相对，指人内在可贵的品质。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">刚健、纯粹：</span>指强健持久和纯一清明两类禀赋。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">倬：</span>zhuō，显著、卓异。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">锺：</span>聚集。此处说人所禀聚的气。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">拳拳：</span>真挚恳切、持守不舍。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">盹盹：</span>盹在宋注音同「谆」。此处依与「渊渊」相对的文意，读作看得专注而明审。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">默识：</span>识读 zhì，默默记识、领会。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">明离：</span>用《周易》离卦的光明之象，指天能照临。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">恒久：</span>可联系《周易》恒卦，指天道运行持久不息。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>柳先生说：先儒把仁义忠信称作天爵，还没有把它说尽。上天使一个人可贵，将刚健、纯粹的气赋在他身上，使他显得特别有灵性。禀赋最卓越的成为圣神，稍次的是贤能之人。这就是所谓可贵。刚健之气聚在人身上，就是志。有这种禀赋的人，能力推展而能广大，持久而不停息，恳切地求得善道，勤勉地喜爱学习，这只是志的一种表现。纯粹之气注在人身上，就是明。有这种禀赋的人，心里通达而能先见，像镜子照物，隐微也藏不住。他专注地观察，能有自己的见解，深入地思索，默默领会。这只是明的一种表现。光明照临是天的功用，不断运行是天的道理。举出这两者，关于人伦的要点便都包括在内了。因此懂得谈天爵的人，未必一定从道德忠信说起，举出明和志就够了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">有明可辨，有志可行</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>道德之于人，犹阴阳之于天也，仁义忠信，犹春秋冬夏也。举明离之用，运恒久之道，所以成四时而行阴阳也。宣无隐之明，著不息之志，所以备四美而富道德也。故人有好学不倦，而迷其道挠其志者，明之不至耳；有照物无遗，而荡其性脱其守者，志之不至耳。明以鉴之，志以取之，役用其道德之本，舒布其五常之质，充之而弥六合，播之而奋百代，圣贤之事也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">四美：</span>本段所说的仁、义、忠、信。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">挠：</span>扰乱、动摇。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">五常：</span>古代通常指仁、义、礼、智、信。此处泛指所举道德品格。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">六合：</span>上下四方，即天地之间。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>道德之于人，好比阴阳之于天。仁义忠信，好比春夏秋冬。以光明照临，让持久不息的天道运行，就此形成四时而行布阴阳。发挥无所隐蔽的明，表现长保不息的志，人才能兼具仁义忠信四种美德，充实自身的道德。有的人喜好学习、不知疲倦，却迷失方向、动摇志向，那是明还没有达到应有的程度。有的人观察事物无所遗漏，却放纵性情、丢掉操守，那是志还没有达到应有的程度。用明来鉴察，用志来实践所取的善道，再发挥道德的根本和五常的本性，把它充实到遍及天地，传播到能振起百代之人。这是圣贤所做的事。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">明和志也有程度之别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则圣贤之异愚也，职此而已。使仲尼之志之明，可得而夺，则庸夫矣；授之于庸夫，则仲尼矣。若乃明之远迩，志之恒久，庸非天爵之有级哉？故圣人曰“敏以求之”，明之谓也；“为之不厌”，志之谓也。道德与五常，存乎人者也；克明而有恒，受于天者也。呜呼！后之学者，尽力于斯所及焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">职此：</span>只由于这一点。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">仲尼：</span>孔子的字。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">庸非：</span>岂不是。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">敏以求之：</span>见《论语·述而》「我非生而知之者，好古，敏以求之者也」。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">为之不厌：</span>与上引语并用，说明持续践行而不倦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这样看来，圣贤和愚者的分别只在这里。假使孔子的志与明能被夺去，他就成了平常人。能把这些赋给平常人，他也就成为孔子了。明能看得远还是近，志能持续得长还是短，这岂不是天爵也有等次吗？所以圣人说「勤勉地去求取」，说的是明。又说「践行而不厌倦」，说的是志。道德和五常是人自身所有的，能够明察并保持恒心，则受之于天。唉！后来的学习者，要在自己所能达到的地方努力。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">「天赋」就是自然</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：“子所谓天付之者，若开府库焉，量而与之耶？”曰：否。其各合乎气者也。庄周言天曰自然，吾取之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">府库：</span>储存财物的府藏。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">各合乎气：</span>各人自然禀合其气。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">自然：</span>自然而然，事物依其自身禀赋而成。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：你说上天赋给人的东西，仿佛打开仓库，量好分量依次发给大家吗？我说，并非如此。各人不过自然禀合他所受的气罢了。庄周谈天，把它叫作「自然」。我赞同这一点。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《天爵论》所录《全唐文》卷五八二，参校四库本《诂训柳先生文集》卷三。正文保留底本「尽力于斯所及焉」的「斯」字。四库本无「斯」。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%A4%A9%E7%88%B5%E8%AB%96">《天爵论》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://zh.wikisource.org/zh-hans/詁訓栁先生文集_%28四庫全書本%29/卷03">《诂训柳先生文集》卷三</a>：核查全篇及「盹音谆」「尽力于所及焉」。</li><li><a href="https://zh.wikisource.org/zh-hans/孟子/告子上">《孟子·告子上》</a>：所论「天爵」的原始语境，见与「人爵」相对的章句。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

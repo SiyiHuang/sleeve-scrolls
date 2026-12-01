@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="方孝孺"/>
+<title>后正统论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">后正统论</h1>
+  <p class="book-meta">明　方孝孺</p>
+  <p class="book-intro">方孝孺以《春秋》书法说明正统，列举王朝的起讫，并追问实际统一、士民习惯和史家褒贬怎样相处。与《释统》对读时，可留意他在本篇开始承认秦、晋、隋曾有一统，随后又主张依名分区别书写，文中标准有张力。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>《春秋》的正名</span></a></li><li><a href="#section-002"><span>势弱仍可承统</span></a></li><li><a href="#section-003"><span>现实风俗与记史准则</span></a></li><li><a href="#section-004"><span>三类统治者何以不得正统</span></a></li><li><a href="#section-005"><span>篡夺与夺位的书法</span></a></li><li><a href="#section-006"><span>华夷之辨与习礼</span></a></li><li><a href="#section-007"><span>附记｜同道与后世读者</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">《春秋》的正名</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>正统之名，何所本也？曰：本于春秋。何以知其然也？春秋之旨虽微，而其大要不过辨君臣之等，严华夷之分，扶天理，遏人欲而已。春秋之世，周室衰，诸侯盛，以地不及于齐、晋、吴、楚，以兵以粟则不远于鲁、卫、曹、郑，然而必曰天王、天王。齐、晋虽大国，一有逾分奸礼，则必贬之。楚与吴固已称王，与周无异矣，而斥之曰子、曰人，岂非君臣之等、华夷之分不可废乎？传曰“春秋大居正”，又曰“王者大一统”。此正统之名所由本也。于乎！后之言正统者，其可戾春秋以为说乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">华夷：</span>华夏与夷狄。方孝孺把华夷之辨作为正统判断，反映其时代和立场。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">奸礼：</span>干犯礼制，奸读 gān。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">大居正：</span>以居位合于名分、合于正道为重。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">大一统：</span>重视政令与统绪归一。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>正统这一名称根据什么？答说，根据《春秋》。怎样知道？《春秋》的意旨虽然微妙，要领是辨明君臣等级，严明华夏与夷狄之分，扶持天理，遏止人欲。春秋时周室衰弱，诸侯强盛，土地比不上齐、晋、吴、楚，兵员和粮食也不比鲁、卫、曹、郑多出多少，但史书总要称周君为天王。齐、晋虽是大国，一旦越分犯礼，就受到贬抑。楚、吴本已称王，与周无异，书中却把他们降称为“子”、直称为“人”，岂不是说君臣之分、华夷之别不能废除？传记说《春秋》重在居正，又说施王道者重视天下归于同一统绪。这便是正统一名所本。唉，后世说正统的人，怎能背着《春秋》的义旨另立说法？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">势弱仍可承统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>由周以来，秦、汉、晋、隋、唐、宋皆尝一天下，主中国而朝四夷矣，正统必归焉。秦起始皇二十六年，而止于二世之三年。隋起开皇九年，而尽大业十三年。唐起武德元年，而尽天祐四年。汉始高祖五年，晋始太康元年，宋始太平兴国四年。然汉自建安而分为三，晋自惠帝以后，夷狄横炽，而中原陷没；宋自高宗播迁江表。是三代者，或与篡贼势同地丑，或为夷狄所虏辱，甚者或屈而臣之，其微甚矣。然君臣之等、华夷之分之不可废，犹周也。故汉必至于炎兴元年而止，晋必至于元兴三年而止，宋必至于祥兴二年而后天命绝。此百世不易之道，春秋之大法也。而或者见其微，欲断自剖分之岁，废统而具主之。呜呼！其亦不察乎春秋之义，而甘为篡贼之归也！夫中国之为贵者，以有君臣之等，礼义之教，异乎夷狄也。无君臣则入于夷狄，入夷狄则与禽兽几矣。当周之衰，诸侯或射王中肩，或天子出狩，圣人岂不知周之无异于齐、晋、呉、楚之属哉？然而常抑彼尊此者，为天下后世虑也。苟以其迹，则周当与鲁、卫同列矣，何有于王乎？如此，则何以为圣人之春秋乎？夫汉、晋、宋之事，奚异于此？而今之横议者，犹啜啜不置。呜呼！其亦不察乎春秋之义，而甘为篡贼夷狄之归也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">势同地丑：</span>势力、地域不相上下。丑在此通“俦”，同类，相比。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">炎兴元年：</span>263年，蜀汉灭亡。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">元兴三年：</span>404年，东晋因桓玄篡位一度失统，405年晋安帝复位。作者此处所取终点与通常以420年为晋亡不同。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">祥兴二年：</span>1279年，南宋在崖山覆亡。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">射王中肩：</span>《左传·桓公五年》记郑将祝聃在繻葛射中王肩。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">天子出狩：</span>《春秋》称周襄王因王子带之乱避居郑地为“天王出居于郑”，传文有“天王出狩于河阳”述晋文公召周王的另一事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周以来，秦、汉、晋、隋、唐、宋，都曾统一天下，主宰中原并接受四方来朝，正统因此归在它们那里。秦自始皇二十六年开始，至二世三年结束；隋自开皇九年至大业十三年；唐自武德元年至天祐四年；汉始于高祖五年，晋始于太康元年，宋始于太平兴国四年。汉从建安年间开始分为三国，晋惠帝以后夷狄势力猖獗而中原沦陷，宋自高宗起迁到江南。这三个王朝，有的与篡位者势力相当、地盘相近，有的遭外来势力俘虏凌辱，甚至向对方称臣，衰微得厉害。但是君臣等级、华夷之别仍不可废，正如周室衰微时也不废一样。所以汉必须到炎兴元年才止，晋到元兴三年才止，宋到祥兴二年天命才终绝。这是百世不变的道理，也是《春秋》的大法。</p><p>有些人见它们衰弱，想从分裂那年截断正统，让诸国并列为主。唉，他们也太不明察《春秋》的义理，而甘愿给篡位者作归依了。中原可贵，在于有君臣等级和礼义教化，区别于所谓夷狄。没有君臣之分，就落到夷狄，落到夷狄，便近于禽兽了。周室衰时，有诸侯射中周王肩膀，也有天子被迫出行。在圣人眼里，周的实际力量岂能与齐、晋、吴、楚有什么不同？但他始终抑制诸侯而尊崇周王，是为后世天下着想。若只看事情表面，周恐怕要跟鲁、卫同列，哪里还有周王可言？那么又怎算得上是圣人的《春秋》？汉、晋、宋的情形，和周室有什么差别？今日那些妄加议论的人却还絮叨不止。唉，他们也太不懂《春秋》的义理，而甘愿站到篡贼和所谓夷狄那一边。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">现实风俗与记史准则</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且圣人之作春秋，以其操至公之道，故建之天地而不谬，前乎百王而有徴，后俟来者而无惑也。苟亦随俗之好恶，待时而重轻，岂足以为圣人哉！俗之相成，岁薰月染，使人化而不知。在宋之时，见胡服、闻胡语者，犹以为怪，主其帝而虏之，或羞称其事。至于元，百年之间，四海之内，起居饮食，声音器用，皆化而同之。斯民长子育孙，于其土地，习熟已久，以为当尔。昔既为其民矣，而斥之以为夷狄，岂不骇俗而惊世哉！然顾嫌者，乃一时之私，非百世不易之道也。贤者之虑事，当先于众人，而预忧于后世，使其可继。假使后世有圣人者出，则将俨然当之，如昔之正统乎？抑亦有所裁制损益，如处呉楚者乎？苟以夷狄之主而进之于中国，则无厌之虏何以惩畏，安知其不复为中国害乎？如是，则生民之祸大矣，斯固仁者之所不忍也。然则当何为？曰：“其始一天下也，不得已以正统之法书其国号而名其君。于制诏号令变更之法稍异其文。崩、殂、薨、卒之称递降之，继世改元之礼如无统，一传以后分注之。凡所当书者，皆不得与中国之正统比，以深致不幸之意，使有天下者惩其害而保守不敢忽，使夷狄知大义之严，正统之不可以非类得，以消弭其侥觊之心，则亦庶乎圣人之意耳。”呜呼！俗之移人也久矣，吾欲扬斯言于今之世，宁能免啜啜者之躁怒哉！此非予之言也，乃圣人之言也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">制诏号令：</span>君主下达的各类政令。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">一传：</span>帝位向下一代传了一次。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">啜啜：</span>形容议论纷纷，读 chuò。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">僥觊：</span>侥幸觊觎，希图得到本不当得到的地位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人作《春秋》时，掌握最公正的道理，所以拿到天地间确立也不荒谬，前验于历代君王有所证实，后等未来之人也没有疑问。如果随世俗的好恶，视一时风向确定轻重，哪里配称圣人？风俗经过年月积累，使人渐渐变化而不自觉。宋代时，见到北方民族服饰、听到他们的话，人们还觉得奇怪，有人因中原帝王被俘而羞于提起。到了元代，百年之间，天下起居饮食、语言音调、日常器用都在相互影响下趋同。百姓在原来的土地上养儿育孙，习惯已久，觉得理所当然。先前已做过这个王朝的百姓，再斥它为夷狄，岂不使世人震惊？但顾虑避嫌，是一时的私情，无法当作百世不变的制度。</p><p>贤者想事情要在众人之前，预先为后世担忧，使原则能够传下去。倘若后世出了圣人，他会堂堂正正地承认它，就像以往的正统吗？还是会像处置吴、楚那样，有所裁量增减？如果把所谓夷狄的君主提升到统治中国的正位，贪求无厌的人何所惩惧，怎知不会再为害中原？这样便会给百姓造成大祸，仁者不能忍心。该怎样办？他们刚统一天下时，迫不得已，按记正统那样写国号，但直书君主名。在制诏号令和变革制度的记载上，稍改用语；对去世的称谓“崩”“殂”“薨”“卒”，依次降等；继位改元依正统中断时的体例，传位一次之后用分注。凡应当记的，都不得与中国正统同等，以深表遭此世局的不幸，让据有天下者从中明白祸害，谨慎持守，也使被称为夷狄的人知道大义之严，明白正统无从靠越过身份界限取得，从而消除非分企望，这也许可接近圣人本心。唉，风俗潜移人的看法已有很久，我要在如今普扬这样的话，怎能免去议论不休之人的激愤？这些并非我自创，是我所理解的圣人之言。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">三类统治者何以不得正统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>向之所陈，春秋之义也。春秋之义苟废，三代以降，得天下者亦异矣。吾尝妄论之曰：“有天下而不可比于正统者三：篡臣也，贼后也，夷狄也。”何也？夷狄恶其乱华，篡臣、贼后恶其乱伦也。夫天之生此民，好恶嗜欲之不齐，不有以主之，则纷争而靡定。故简圣贤之人，授之命，为之主，同其好恶，节其嗜欲，明君臣、父子、夫妇、长幼之伦以教之，为衣服、等杀、交际、吉凶之礼以文之，拨洪水、猛兽、蛇虫、夷狄之害以安之。夫所贵乎中国者，以其有人伦也，以其有礼文之美，衣冠之制，可以入先王之道也。彼篡臣贼后者，乘其君之间，弑而夺其位，人伦亡矣，而可以主天下乎？苟从而主之，是率天下之民无父无君也。是犹可说也。彼夷狄者，侄母烝杂，父子相攘，无人伦上下之等也，无衣冠礼文之美也，故先王以禽兽畜之，不与中国之人齿。苟举而加诸中国之民之上，是率天下为禽兽也。夫犬马一旦据人之位，虽三尺之童，皆能愤怒号呼，持挺而逐之。悍婢奸隶，杀其主而夺其家，虽犬马犹能为之不平而噬啮之。是何者？为其乱常也。三者之乱常，无异此矣。士大夫诵先王之道者，乃不知怪，又或为之辞，其亦可悲矣乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">简：</span>选取。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">等杀：</span>按照身份确定礼仪、服饰等差。杀读 shài。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">侄母烝杂：</span>作者用婚亲伦理判别华夷。烝，指古语中与尊长配偶发生性关系。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">挺：</span>棍棒。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刚才说的，是《春秋》的大义。如果《春秋》大义被废，夏商周三代以下，哪些人可以算作得了天下，就不同了。我曾试着论说：据有天下却不能和正统相比的有三类，篡臣、被说成有罪的皇后、被视为夷狄的统治者。为什么？对第三类，厌恶其搅乱华夏秩序；对前两类，厌恶其颠倒伦理。天生百姓，好恶欲望不齐，没有人主持便会争执不定。于是选择圣贤，授以天命，让他做人民的主，使人们好恶趋同，欲望知所节制，教人明白君臣、父子、夫妇、长幼关系，确立衣服和等级、交际和吉凶的礼仪使其完备，排除洪水、猛兽、蛇虫和所谓夷狄的危害，使百姓得以安定。</p><p>中原可贵，在本篇看来，是因人伦清楚，礼文美好，衣冠有制度，可以合于先王之道。篡臣与夺位皇后，趁君主有空隙便弑君夺位，丢掉了人伦，怎么能主宰天下？若顺从而承认他们为主，等于带天下人目无君父。这还不难说明。至于所谓夷狄，作者认为他们违背亲属间的婚姻伦理、父子互相夺位，无上下伦常、无礼文衣冠之美，故称先王如待禽兽看待，不与中原人同等。如果把他们置于中原百姓之上，等于带着天下人做禽兽。狗马一旦占了人的位置，即便幼童也会气得大声叫喊，举棍赶走。凶悍的婢女、奸邪的奴仆杀害主人，强夺家产，连犬马也愤愤不平，要去咬他们。为什么？因为他们破坏常道。那三类人破坏常道，在我看来与此无异。诵读先王之道的士大夫，竟不知道奇怪，有的还为他们辩护，也太可悲了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">篡夺与夺位的书法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：史以记事者，欲其实，乃所以彰其恶也。故春秋于篡弑之君，未尝去其号。圣人且不敢，况后之人乎？曰：何为其然也？春秋之时，非后世可比也。当是时，闻有臣弑君者矣，未闻弑而夺其位者也。且鲁者，圣人之父母国，而时君固在也，故或为之讳。若他国，则据其赴告之辞而书之，圣人固有不知其详者矣。然崔杼之弑齐简公，孔子沐浴而请讨之。季氏之逐鲁昭公，孔子一则曰“公在干侯”，二则曰“公在干侯”。使季氏而主鲁，圣人其忍以鲁国君礼与之乎？其黜之无疑矣。然则吾之言固圣人意也，复何僭乎？又况己徃之迹，而欲曲为之讳，其亦不逹于义乎？曰：篡臣之事则既然矣，贼后曷为而不得为主也？圣人之作易，其于此言之备矣。阳者，君之道也，夫道也；阴者，臣之道也，妻道也。易之六爻，凡阴之得中，阴乘阳位，必谆谆为之戒。坤，阴之纯卦也。于其始，则戒曰：“履霜坚冰至”，恐阳之忘备也；于其终，恐疑于无阳也，曰“龙战于野”。五恐其居尊位也，则曰“黄裳元吉”。黄中色而裳下饰，臣之事也，妇之道也，戒其居上则不吉也。其他曰“括囊”，曰“含章”，曰“从王事”，未尝予其专也。推之六十四卦之中，莫不皆然，则圣人之意可知矣。春秋无其事，故不书。使有之，圣人其肯一日主之乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">赴告：</span>诸侯或大夫去世等大事，由一国正式通知别国。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">崔杼之弑齐简公：</span>底本和参校本同文。按《左传·襄公二十五年》，崔杼所弑是齐庄公。齐简公被陈恒所弑，孔子沐浴而请讨，见《论语·宪问》。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">公在乾侯：</span>《春秋·昭公二十九年》等记被季氏逐出的鲁昭公身在乾侯。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">疑于无阳：</span>阴盛至极，近乎与阳抗衡。疑读 nǐ，通拟的一种解法。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">黄裳：</span>黄色的下衣。作者以“黄”象征居中、以“裳”象征处下，解《周易·坤》。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">括囊、含章、从王事：</span>均出自《周易·坤》爻辞。括囊为收束袋口，含章为内藏文采，从王事为跟从君王行事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说，史书叙事要写实，正是为彰明恶行。所以《春秋》写弑君的国君，仍未去掉他的君号。圣人尚且不敢，后人怎能更改？回答说，怎么可以这样理解？春秋时的事，不能和后世相比。那时听说有臣子弑君，还未听说弑君之后自己夺他的君位。鲁国是圣人的父母国，当时的国君又仍在位，所以有时替他们避讳。别国的事按通告记载，圣人也会不知道详情。可是原文说崔杼弑齐简公，孔子沐浴请求讨伐；季氏逐鲁昭公，孔子一再写“公在乾侯”。若季氏真的主宰鲁国，圣人怎忍心以鲁君之礼对待他？必然贬黜他。所以我的说法本是圣人的意思，有什么僭越？更何况已经过去的事，还曲意遮掩，恐怕是不懂大义。</p><p>又问：篡臣既已说明，夺位的皇后为什么不能做君主？回答说：圣人作《易》，这点说得详细。阳是君主、丈夫之道，阴是臣下、妻子之道。六爻中，凡阴处中位、阴爻居阳位之上，必反复告诫。坤是纯阴之卦。起首说“践霜，坚冰将至”，担心阳忘记戒备；到最后担心阴盛得近乎看不见阳的地位，便说“龙在野外交战”。第五爻怕它占了尊位，说“黄裳，大吉”。黄是居中的颜色，裳是下身的服饰，意味着臣下、妻子应处在恰当的地位，告诫居在上位就不吉。还有“束住袋口”“把文采蕴藏在内”“跟随君王从事政务”等语，都未许其独掌权力。推及六十四卦皆可如此读，圣人的意思就可知道。《春秋》没有此类事，所以没有写。若有，圣人岂肯让其主宰一天？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">华夷之辨与习礼</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：夷狄之不可为统，何所本也？曰：书曰“蛮夷猾夏，寇贼奸宄”，以蛮夷与寇贼并言之。诗曰“戎狄是膺”，孟子曰“禹遏洪水，驱蛇龙，周公膺戎狄”，以戎狄与蛇虫、洪水并言之。礼之言戎狄详矣。异服异言之人，恶其类夷狄，则察而诛之，况夷狄乎？孔子大管仲之功，曰：“微管仲，吾其被发左衽矣，如其仁。”管仲之得为仁者，圣人美其攘夷狄也。然则进夷狄而不攘，又从而助之者，其不仁亦甚矣。曽谓圣人而肯主之乎？学圣人之学，治先王之道，而昧乎此，又何足论哉！曰：“荆舒以南，春秋之所夷狄，独可为正统乎？”曰：“非也。自秦以来，袭礼义而为中国者，二千年矣，人伦明而风俗美，乌得与夷狄比乎？先正大儒，知夷狄之不可长也，故虽强如苻坚，盛如德光，不与之以中国之礼；知贼后之不可主也，故吕氏之强，武氏之才，不与之以天子之位；知篡臣之不可训也，故王莽、侯景之徒，一以盗贼待之。其为法至公，其为道至明，其为虑至远也。其于圣人之意，春秋之分，至得也，所谓万世而不可易者也。”曰：“是则三者皆废之而不书乎？”曰：“不也。吾固曰不比之于正统而已，非废之也。不废其迹而异其辞，则其为戒也深矣。”呜呼！天下后世之心，吾不敢必也。苟有贤者，其将信吾言也夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">猾夏：</span>扰乱华夏。猾，扰乱。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">戎狄是膺：</span>抵挡戎狄。“是”使宾语前置，“膺”指拒御。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">被发左衽：</span>散发，将衣襟朝左掩，是古代文献用来指称非中原服饰的说法。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">荆舒：</span>荆楚与舒地诸国，约在长江中游和今安徽部分地区。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">德光：</span>契丹辽太宗耶律德光。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">训：</span>作为后人应效法的准则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问：不让所谓夷狄成为正统，有什么依据？答：《尚书》把所谓蛮夷扰乱华夏和寇贼奸宄并提，《诗经》说抵御戎狄，《孟子》写大禹遏洪水、驱逐蛇龙，周公挡开戎狄，拿戎狄与蛇虫、洪水并说。礼书对戎狄写得详细，嫌恶服饰、语言与中原不同的人像戎狄，便加审察、惩处，对戎狄本身更是如此。孔子称许管仲大功，说没有管仲，如今我们大概披散头发、衣襟向左了，又称道他的仁。管仲之所以得到仁名，是由于圣人赞赏他抗拒所谓夷狄。进用夷狄而不加抗拒，反过来帮助他们，在本篇看来极不仁，怎能说圣人肯认他们为君？学圣人、讲先王道理，却看不清这一点，还有什么可议论的？</p><p>问：《春秋》把荆、舒以南看作夷狄，难道那些地方倒可以承继正统？答：情形有别。自秦以来，这些地方沿习礼义，成为中国之地，两千年了，人伦清楚，风俗美好，怎能与所说的夷狄相比？先世的大儒知道所谓夷狄不可使其居人之上，所以即使强如苻坚、盛如耶律德光，也不给他们中原天子之礼；知道夺位的皇后不可做主，所以吕后威权虽大、武后虽有才干，也不承认她们的天子地位；明白篡位不可效法，王莽、侯景之流一概视为盗贼。这样的规则至公，这样的道理至明，考虑也极深远，充分领会圣人的旨意和《春秋》的分别，是万世不能改变的办法。</p><p>问：那三类都要废弃不写吗？答：我说的是不让他们与正统并列，他们的事迹依旧要记。记下行迹，改变记述用词，就能深切地留下警戒。唉，天下后世的人怎么想，我实在没有把握。若有贤者，也许会信我的话。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">附记｜同道与后世读者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自予为此文，未尝出以示人，人之闻此言者，咸訾笑予以为狂，或阴诋诟之。其谓然者，独予师太史公与金华胡公翰而已。天下之人，若二公者少，而执偏私之见者常多，予之言何恃而立于世哉？然二公者，天下之贤而知道者也。文章言论，惟知道之人能传，而偏私者无闻焉。二公既信予，则后世之贤者，其有不信者乎？吾之言其有所恃矣。或称古今人不同，所见亦异，又安知其果足恃哉？抑吾闻道之在人，不以古今而有二。后有同予所得者，必将有取于斯也。有取无取不足较，予拳拳之心，为天下生民虑尔。有志乎生民者，果以予言为狂者乎？抑狂者固自有其人乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">訾笑：</span>非议、讥笑。訾，zǐ。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">太史公：</span>指方孝孺的老师宋濂，曾任明初总修国史，时人称太史。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">金华胡公翰：</span>明初学者胡翰，金华人，与宋濂交游。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>写成此文以来，我没有把全文拿给人看。听说过这些话的人，都讥笑我发狂，有的暗中辱骂。觉得说得对的，只有我的老师太史公和金华胡翰。天下如二公的人少，执守偏见私见的人多，我的话凭什么立在世上？但二公是天下贤人，懂得道理。文章言论，能懂其道的人才可传述，偏私的人无从真正了解。二公已经信我，后世贤人岂有不信的？这样，我的话也有可凭之处。</p><p>有人说，古今的人不同，所见也异，怎知那真值得凭信？我听说人所守的道，不因古今而有两样。后世有与我所得相同的人，必将从这些话里有所取。是否取用，不值得计较，我拳拳的心意，只是为天下百姓谋虑。有志关心百姓的人，果真会以为我的话狂妄吗？还是说，狂妄的本另有其人？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据识典古籍《四部丛刊》本《逊志斋集》卷二《后正统论》，篇末自述并收。校唐尧臣校订本同卷，采用其“裳下饰”“奸宄”等字，并订“符坚”为苻坚。两本均作“崔杼之弑齐简公”，据原文保留，在注文标明所涉史实。文中的华夷判断、以阴阳论女性政权均为作者的历史观点。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK264/chapter/SBCK264_28">识典古籍《逊志斋集》卷二·后正统论</a>：四部丛刊本文及篇末自述</li><li><a href="https://www.shidianguji.com/book/NGJ892411999029265160735/chapter/1lvo6bo47zimh">识典古籍《逊志斋集》卷二（唐尧臣校订本）</a>：异本校对，篇末自述同存</li><li><a href="https://zh.wikisource.org/wiki/論語/憲問第十四">维基文库《论语·宪问》</a>：校陈恒弑简公、孔子请讨事</li><li><a href="https://zh.wikisource.org/wiki/春秋左氏傳/襄公">维基文库《春秋左氏传·襄公》</a>：校崔杼弑齐庄公事</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

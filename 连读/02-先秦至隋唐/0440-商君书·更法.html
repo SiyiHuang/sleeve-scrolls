@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="传统题商鞅撰"/>
+<title>商君书·更法 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">商君书·更法</h1>
+  <p class="book-meta">先秦　传统题商鞅撰<span class="book-subtitle">第一篇</span></p>
+  <p class="book-intro">秦孝公想改法更礼，却担心舆论。甘龙与杜挚从旧法的可预期性和变革成本提出质疑，公孙鞅则追问古代制度何以能够一贯适用于后世。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>孝公问变，公孙鞅陈说立法宗旨</span></a></li><li><a href="#section-002"><span>甘龙与杜挚以旧制为据</span></a></li><li><a href="#section-003"><span>因时定礼与颁行垦令</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">孝公问变，公孙鞅陈说立法宗旨</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孝公平画，公孙鞅、甘龙、杜挚三大夫御于君，虑世事之变，讨正法之本，求使民之道。</p><p>君曰：「代立不忘社稷，君之道也；错法务明主长，臣之行也。今吾欲变法以治，更礼以教百姓，恐天下之议我也。」</p><p>公孙鞅曰：「臣闻之，『疑行无成，疑事无功，』君亟定变法之虑，殆无顾天下之议之也。且夫有高人之行者，固见负于世；有独知之虑者，必见訾于民。语曰：『愚者暗于成事，知者见于未萌。民不可与虑始，而可与乐成。』郭偃之法曰：『论至德者，不和于俗；成大功者，不谋于众。』法者，所以爱民也；礼者，所以便事也。是以圣人苟可以强国，不法其故；苟可以利民，不循其礼。」</p><p>孝公曰：「善。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">平画：</span>本句旧读不一，今译取筹划政事之意。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">错法：</span>设置法令。「错」通「措」。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">见负：</span>被非议、辜负。与下文「见訾」同为被动式。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">郭偃：</span>春秋晋国大夫，传与晋文公的施政相关。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦孝公安定筹划政事，公孙鞅、甘龙、杜挚三位大夫侍立君前，考虑世事的变化，讨论整饬法令的根本，寻找役使百姓的方法。</p><p>孝公说：「世代相继居位而不忘国家，是君主应遵行的原则；设置法令，务求彰显君主的长处，是臣子应做的事。现在我想改法整顿治理，变更礼制来教导百姓，只怕天下非议我。」</p><p>公孙鞅说：「我听说，行动犹豫，就办不成事；临事迟疑，就立不了功。请您赶快拿定变法的主意，大可不必顾虑天下的非议。凡是行为高过世人的，本来就会被世人辜负；见解独到的，一定会受到百姓指责。俗语说：『愚人对已经成了的事尚且不明白，聪明人却能在它还没有萌芽时就看见。百姓不宜参加起初的谋划，可以同他们共享成功的欢乐。』郭偃的法言说：『谈论至高的德行，难免与世俗相左；要建立大功，不必向众人求取主意。』法是用来爱护百姓的，礼是用来便利行事的。所以圣人只要能使国家强盛，就不必效法旧制；只要能使百姓得利，就不必沿袭旧礼。」</p><p>孝公说：「好。」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">甘龙与杜挚以旧制为据</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>甘龙曰：「不然。臣闻之，圣人不易民而教，知者不变法而治。因民而教者，不劳而功成；据法而治者，吏习而民安。今若变法，不循秦国之故，更礼以教民，臣恐天下之议君，愿孰察之。」</p><p>公孙鞅曰：「子之所言，世俗之言也。夫常人安于故习，学者溺于所闻。此两者所以居官守法，非所与论于法之外也。三代不同礼而王，五霸不同法而霸，故知者作法，而愚者制焉；贤者更礼，而不肖者拘焉。拘礼之人，不足与言事；制法之人，不足与论变。君无疑矣。」</p><p>杜挚曰：「臣闻之，利不百，不变法；功不十，不易器。臣闻法古无过，循礼无邪。君其图之。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">孰察：</span>仔细考察。「孰」通「熟」。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">三代：</span>夏、商、周。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">制焉：</span>受法度限制。一说照既定法度处事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>甘龙说：「不是这样。我听说，圣人不必改变百姓的习惯就能教化他们，聪明人不必改动法令就能把国家治好。顺着百姓的习惯加以教化，不费力而能成功；依照现有的法令治理，官吏熟悉做法，百姓生活安稳。如今要是不依秦国的旧制而改法，又改动礼制来教化百姓，我怕天下会非议您，请您仔细考虑。」</p><p>公孙鞅说：「您说的是世俗的见解。平常人安于旧习，读书人沉溺在已有的见闻中。这两类人可以任官守法，却不能跟他们讨论现有法令以外的事。夏商周三代所行的礼不同，却都成就王业；春秋五霸的法各不相同，却都成了霸主。所以聪明人创立法令，愚人受它管束；贤人更改礼制，平庸的人受它拘束。拘守礼制的人不值得跟他商量新事，受成法管束的人不值得跟他讨论变革。请您不要迟疑。」</p><p>杜挚说：「我听说，收益没有原来的一百倍，就不改法；功效没有原来的十倍，就不换器具。我听说效法古代不致犯错，依循礼制不会走入歧途。请您仔细谋划。」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">因时定礼与颁行垦令</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公孙鞅曰：「前世不同教，何古之法？帝王不相复，何礼之循？伏羲神农教而不诛，黄帝尧舜诛而不怒，及至文武，各当时而立法，因事而制礼。礼法以时而定，制令各顺其宜，兵甲器备各便其用。臣故曰：『治世不一道，便国不必法古。』汤武之王也，不循古而兴；殷夏之灭也，不易礼而亡。然则反古者未可必非，循礼者未足多是也。君无疑矣。」</p><p>孝公曰：「善。吾闻穷巷多怪，曲学多辨。愚者之笑，智者哀焉；狂夫之乐，贤者忧焉。拘世以议，寡人不之疑矣。」</p><p>于是遂出垦草令。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">故：</span>前两节指旧制；本节「臣故曰」中的「故」意为因此。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">多是：</span>推许为正确。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">垦草令：</span>鼓励或督促开垦荒地的法令。卷一下一篇题作《垦令》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公孙鞅说：「从前各代的教化都不一样，哪一个古代可作准则呢？帝王的制度不彼此重复，哪一代的礼可照着办呢？伏羲、神农以教化为主而不施诛罚，黄帝、尧、舜施行诛罚而不因私人愤怒用刑。到了周文王和周武王，都是配合各自的时代制定法令，根据政事的需要创设礼制。礼法随时代确立，制度和政令各按当时所宜而定，兵器、铠甲和各样器械各求使用方便。所以我说：『治理世道的方法不只一种，便利国家不一定要效法古代。』商汤、周武王之所以建立王业，是因为他们不沿袭旧制而兴起；商、夏之所以灭亡，是因为它们不更改旧礼而衰亡。这样看来，反对旧制的人未必错，遵循旧礼也未必值得称道。请您不要迟疑。」</p><p>孝公说：「好。我听说，住在偏僻小巷的人常把见到的事看作怪事，见识偏狭的读书人好争论。愚人发笑的事，智者会感到悲哀；狂人觉得高兴的事，贤者会感到忧虑。对于拘泥世俗的议论，我不再为它迟疑了。」</p><p>于是便颁布了开垦荒地的法令。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《商君书》卷一第一篇，录至「于是遂出垦草令」，与次篇《垦令》分开。对读中国哲学书电子化计划的《更法》及《史记·商君列传》同题叙事。《史记》相应句作「固见非于世」，《索隐》明注明《商君书》异文「负」。本册依本篇保留「负」。</p><p>《史记》的对话较短，篇末作「卒定变法之令」，不能用来删改《更法》。本篇以论辩形式归纳变法理由，其中对伏羲以下政治的叙述兼有传说及论证功能。</p><p>分节标题为编者所加。本册词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%95%86%E5%90%9B%E6%9B%B8/%E5%8D%B7%E4%B8%80">维基文库《商君书》卷一</a>：卷首《更法第一》</li><li><a href="https://ctext.org/shang-jun-shu/reform-of-the-law/zh">中国哲学书电子化计划《商君书·更法》</a>：对校录文</li><li><a href="https://ctext.org/wiki.pl?chapter=594322&amp;if=en&amp;remap=gb">《史记·商君列传》及三家注</a>：平行叙事及「非／负」说明</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

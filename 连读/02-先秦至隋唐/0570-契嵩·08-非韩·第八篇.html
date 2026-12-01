@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="契嵩"/>
+<title>非韩·第八篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">非韩·第八篇</h1>
+  <p class="book-meta">北宋　契嵩<span class="book-subtitle">《非韩》组篇之 8／30</span></p>
+  <p class="book-intro">本篇属于指南所列《非韩》。从「三上宰相书与士人进退」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>中卷 · 第八 · 三上宰相书与士人进退</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">中卷 · 第八 · 三上宰相书与士人进退</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩子以三书自荐，求用于宰相。吾读之，未始不为叹息。世谓韩子若继圣之贤之出也，余谓圣贤进退语默，动有师法，不宜与常士相浮沈也。古之士皆欲用，非其礼不与之用。三代之士仕，以天下自任，无如伊尹。周之末，忧天下无如孔子。战国之时，欲行其道，无如孟轲。虽然，皆以礼聘而为政，不闻以书自举而求其用也。礼曰：儒有席上之珍以待聘，夙夜强学以待问，怀忠信以待举，力行以待取。语曰：夫子温、良、恭、俭、让以得之。夫子之求之也，其诸异乎人之求之欤？陈子谓孟子曰：古之君子何如则仕？孟子曰：所就三，所去三。迎之致敬以有礼，言将行其言也，则就之。礼貌未衰，言弗行也，则去之。云云。夫古之圣贤，待而不求也如此。待而不求，盖贵义而守道也，此其所以为圣贤也。</p><p>韩子既不能守道而贵义如古之圣贤也，又以书而自举于其上，固宜恭其言，平其气，自道可也，乌得躁以忿，遽非人之政治耶？孔子曰：言未及之而言，谓之躁。又曰：今之矜者忿戾。韩子推周公之事，而较其时之政治，非其不至。夫身未及居位而辄诮其政，非躁乎？自举不得而责人，非矜乎？忿耶？儒行曰：澡身而浴德，陈言而伏，静而正之，上弗知也。麁而翘之，又不急为也。陈言而伏也者，谓儒有所陈说，必伏而待上之命也。静而正之也者，谓虽不得命，必静而守之正，不以倾躁也。上弗知麁而翘之，又不急为也者，谓已虽有善言正行，上弗之知，则同其颜色粗略而发之，不必急暴而为也。圣人如此之谓，盖欲人遵理而远辱也。遵礼所以为儒也。韩子慕孔子，谓为纯儒，而其所为反圣人之法，如此可谓真儒乎？不唯不至于儒，亦恐误后世之人，失礼而招辱也。</p><p>韩子之书，欲其朝廷因己爵禄以诱致天下遗逸之士。韩子以此言待天下，何其浅且谬也！天下固亦有不陨获于贫贱，不充诎于富贵，大能守道抱节，而贤过韩子者，如傅说、诸葛亮辈。傅说、诸葛亮岂止因人而遽来，徉徉然以趋禄利耶？此犹略举其世之闻见之盛者，时主可以礼义诚聘而致之有为者也。况有沈名绝迹，逃越世网者耶。盖有视分国如锱铢，而不臣不仕，若泰伯、伯夷者，虽爵命百返蔑如也。韩子亦何能诱而致之乎？吾恐韩子之策，未必能为国家取其至贤者也。韩子曰：古之人三月不仕则相吊。此引孟子滕文公下章初答周霄之问也。韩子徒略孟子之言〔略或作掠〕而不能以尽其意。其卒章孟子乃曰：古之人未尝不欲仕也，又恶不由其道。不由其道而往者，与钻穴隙之类也。其意正谓士虽急于仕也，亦待其命而用，不可苟进而求用也。苟进而求用者，固如男女不待父母之命、媒妁之言，钻穴隙相窥，逾墙相从，为人之所贱者也。今韩子自荐而求用，乃援孟子此章为谕，何忽自彰其失礼亡义也哉？</p><p>吾闻古者欲有所见，唯以其所贽而前。天子则贽鬯，诸侯则贽玉。卿则贽羔，大夫则贽雁，士则贽雉。故孟子曰：孔子出疆必载质。不闻以书而见其上者，盖后世者之苟为也。汉孝武时，四方之士如东方朔之徒，矜诞衒鬻，盖以书而自荐，天下乃相效，靡然而成风。孟子谓自鬻以成君，乡党自好者不为，而谓贤者为之乎？然而孰尝以此而为愧也？呜呼！后世益衰，风教浮薄愈甚，学者以艺相夸，以能相胜，傲诞自大，孰不然也？温良恭俭让，其道殆废。当是时，韩子固宜力行圣人之道，以身率先天下而正其风俗可也。又从事其事，而矜夸忿躁愈盛。后生者学不知根本，徒见韩子之书，乃相谓曰：韩子大儒，吾辈宜傚其所为也。如此，不唯益损其风教，抑又害其臣之节，辱其人之身。故曰：韩子之书不法，吾无所取也。或曰：韩子之时，其取士之道异乎古也，韩子盖因其时而为之也。必若守古之道，待其聘而后用，士君子之道必至死而不得其行也。曰：不然。韩子尚以周公之道而责其时之宰相，当是，何不念今之时与古异矣，不可以古道而求今也。岂谋身即谓随时，而责人即谓必如古道，君子果如是为意耶？然聘士之礼，何世无之？唐之时亦尚闻以礼而诏其隐者也，岂有遗圣贤而不聘耶？语曰：不患无位，患所以立。不患莫己知，求为可知也。此韩子之徒亦宜思之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">三书：</span>韩愈在求仕时先后三次上宰相的书。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">贽：</span>读 zhì，古人初次拜见所持的礼物，不同身份所持不同。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">太伯、伯夷：</span>古代让位或不出仕的典型。底本“泰伯”即太伯。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈三次上书自荐，求宰相任用。我每次读都叹息。世人把韩愈看成继承圣人的贤者。我认为圣贤进退、言默都有可师法的规范，不该与一般士人一样随俗浮沉。古代士人都愿被用，但任用不合礼就不接受。三代出仕而以天下为己任的，没人及得上伊尹。周末忧心天下的，没人及得上孔子。战国想推行其道的，没人及得上孟子。他们都受礼聘而参与政事，没有听说通过上书自举来求用的。《礼记》说，儒者像将珍品放在席上一样准备好自己，等待礼聘，日夜勤学等待人来问，心怀忠信等待人来举荐，努力实行等待人来选取。《论语》说，孔子是凭温、良、恭、俭、让获得的，他的求问大约与别人不同。《孟子》中陈子问古代君子在什么情形下出仕，孟子说有三种可以出仕、三种应当离去，来迎接的人礼数和敬意都充分，又说要照他的话去做，便可出仕，若礼貌还没有衰减却不采纳他的意见，就应离去。古代圣贤等待聘用，不主动去求。这样做，是看重义而能够守道，所以是圣贤。</p><p>韩愈既不能像古代圣贤那样守道贵义，还向上位者写信自荐，即便如此，也该言辞谦恭、心平气和地说说自己，怎能急躁愤激，仓促指责别人的政治？孔子说，还没轮到自己发言就说，是急躁。他又说，如今那些矜持自负的人易发怒而乖戾。韩愈推举周公的事来比较当时政治，责怪时政做不到。自己还没任职就讥评其政，不是躁进吗？自荐得不到回应便责怪别人，不是自负而愤怒吗？《儒行》说，洁净自己的身心和德行，陈述意见后俯伏等待，安静地守正，上位者不了解时就略加提示，仍不急切行事。也就是说，有话先说出，然后恭敬地等待命令，即使没得到任用，也要安静守正，不急躁偏斜。上位者不知道自己的善言和正行，就和颜悦色地略作提示，不急暴行事。圣人这么说，是要人遵理而远离羞辱。遵礼正是为儒的方法。韩愈仰慕孔子，自称纯儒，所作所为却这样违背圣人的法度，算得上真儒吗？他自己没有达到儒的要求，还可能误导后人失礼受辱。</p><p>韩愈想让朝廷先给自己爵禄，用来吸引天下失去机会的隐逸之士。以这种说法看待天下人，何等浅薄而荒谬！世上也有人不因贫贱失意，不为富贵所动，能守道持节，贤于韩愈，如傅说、诸葛亮之辈。难道他们会因见别人得官，就匆匆出来悠然逐取俸禄吗？这才只举了当时最有名、国君可以诚心按礼聘请来做事的人。何况还有隐姓埋名、遁离世网的，有人像泰伯、伯夷，看受封一个国家也和一丁点小东西一样，不肯为臣出仕，即便反复颁下爵命也不理会。韩愈怎么能把他们引来？我看他的办法未必能为国家找到至贤。韩愈说，古人三个月不做官便相互慰问。这节引自《孟子·滕文公下》回答周霄的开头。韩愈只摘取了孟子这句话，没有说全他的意思。孟子在一章的结尾说，古人也都想做官，只是厌恶不走正道求仕。不走正道而去求官，和男女钻孔偷看是一类做法。本意是，士人即使急于出仕，也要等到任命，不能贸然进身求用。贸然求用，就像男女不等父母之命、媒妁之言，钻孔窥望、翻墙私会，为人所鄙视。如今韩愈自荐求用，反拿《孟子》这章来比喻，为什么忽然把自己失礼无义的地方正好显露出来？</p><p>我听说古时求见，都拿着合于身份的礼物前往。天子用香酒，诸侯用玉，卿用小羊，大夫用雁，士用雉。所以孟子说，孔子出国境必带见面礼。没有听说靠书信去见上位者的，那是后人随便行事。汉武帝时，各地有东方朔之类的士人骄矜放诞，用上书的办法自我炫售，天下竞相仿效而成风。孟子说自我出卖以成全君主，即便乡里自爱的人也不去做，所以不能说贤者会做。可是曾有谁为此感到羞愧？唉，后世日益衰颓，风俗越来越浅薄。读书人拿技艺互相夸耀，拿能力互相争胜，傲慢自大。他们谁不是这样？温良恭俭让的作风差不多废了。这时韩愈理应力行圣人之道，以身作则以端正风俗。他自己却做了同样的事，自负愤躁之气更盛。还没有学懂根本的后生，看见韩愈写了这些信，就说韩愈是大儒，我们该学他的做法。这样做既进一步败坏风俗教化，也伤害为臣的节操，给自己招来羞辱。所以韩愈的这些信不能用作法则，我无可取的地方。有人说，韩愈时代选拔人才的办法与古代不同，他不过是顺应时势。真要依古道等待礼聘才出仕，士君子的道到死也得不到推行。我说，韩愈还拿周公的道来责当时宰相，这时怎么不想到今古不同，不能用古代的道来苛求今人？难道自己打算时就要随时势，而指责旁人却非要他像古人？君子会怀这样的心吗？何况什么时代没有礼聘士人的做法？唐代也还降诏礼聘隐士，哪会有人遗漏圣贤而不聘？《论语》说，不担忧没有职位，要担忧自己凭什么立足。不担忧人不知己，要使自己有值得人知道的地方。韩愈的追随者也宜想想这些话。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《非韩·第八篇》。</p><p>组篇导读　北宋僧人契嵩以经史为据，逐篇评议韩愈《原道》《原性》《原人》等论说，也评到书信、表奏、碑志及仕宦行事。第一篇专辩《原道》，涉及道德与仁义的次序、道的传授及儒释道对人伦和治理的作用。全书为上、中、下三卷，本册收自序和三十篇全篇。</p><p>组篇校读　以 CBETA《大正藏》T52 no. 2115《镡津文集》卷十四至十六为文字底本，与《钦定四库全书》本《镡津集》卷十七至十九逐篇核定范围、对齐正文和参照标点。上卷包含自序及第一篇，中卷第二至第十三篇，下卷第十四至第三十篇。</p><p>古籍原以数字编号。组篇按议题为各篇补题，第一篇另分小节。原文繁转简，个别底本夹注加〔〕，移除电子版脚注回指标记。保留底本用字及分歧。如第一篇《说卦》前有“昧或作衰”夹注，第六篇“杀或救字”，第十四篇“马遂”，第十五篇“汉孝景”，第二十五篇“晋泰熙之五载”，相关疑义见各篇注释。引文按契嵩书录。今译按组篇原文编写，书中宗教论述和史例均依作者论证语境理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2115/14">CBETA《大正藏》T52 no. 2115 卷十四</a>：《非韩上》，含自序及第一篇。</li><li><a href="https://deerpark.app/cbeta/T2115/15">CBETA《大正藏》T52 no. 2115 卷十五</a>：《非韩中》，第二至第十三篇。</li><li><a href="https://deerpark.app/cbeta/T2115/16">CBETA《大正藏》T52 no. 2115 卷十六</a>：《非韩下》，第十四至第三十篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1k05yw3cdzeau">《钦定四库全书》本《镡津集》卷十七</a>：异本对照，自序及第一篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m1ff2j685j5a">《钦定四库全书》本《镡津集》卷十八</a>：异本对照，第二至第十三篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m12r1dei30oe">《钦定四库全书》本《镡津集》卷十九</a>：异本对照，第十四至第三十篇。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

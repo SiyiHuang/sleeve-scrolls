@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="贾谊"/>
+<title>过秦论上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">过秦论上</h1>
+  <p class="book-meta">西汉　贾谊<span class="book-subtitle">《过秦论（上、中、下）》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《过秦论（上、中、下）》。从「孝公据险变法」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇　孝公据险变法</span></a></li><li><a href="#section-002"><span>上篇　列国合纵受挫</span></a></li><li><a href="#section-003"><span>上篇　始皇以为江山可传万世</span></a></li><li><a href="#section-004"><span>上篇　陈涉出身低微而天下响应</span></a></li><li><a href="#section-005"><span>上篇　攻取与守成形势不同</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇　孝公据险变法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦孝公据崤函之固，拥雍州之地，君臣固守而窥周室，有席卷天下，包举宇内，囊括四海之意，并吞八荒之心。当是时，商君佐之，内立法度，务耕织，修守战之备，外连衡而斗诸侯，于是秦人拱手而取西河之外。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">崤函：</span>崤山、函谷关。合指由中原进入秦地的险要门户。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">雍州：</span>古九州之一，这里指秦国所在的关中一带。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">商君：</span>商鞅，受秦孝公支持施行变法，封于商。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">连衡：</span>也作“连横”。文中指秦分别与诸侯联络，使其不能合力抗秦。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">西河：</span>黄河在今晋、陕之间南流的一段。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦孝公凭借崤山、函谷关的险固，占有雍州，君臣坚守其地，伺机谋取周室，已有卷席一般席卷天下、包取宇内、囊括四海、吞并八方的意图。当时商鞅辅佐孝公，在国内建立法令，着力发展耕织，修备防守、作战的器具；在国外推行连横，使诸侯彼此相斗。于是秦人轻而易举地得到西河以西的土地。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇　列国合纵受挫</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孝公既没，惠文、武、昭襄蒙故业，因遗册，南兼汉中，西举巴、蜀，东割膏腴之地，收要害之郡。诸侯恐惧，会盟而谋弱秦，不爱珍器重宝肥美之地，以致天下之士，合从缔交，相与为一。当是时，齐有孟尝，赵有平原，楚有春申，魏有信陵。此四君者，皆明知而忠信，宽厚而爱人，尊贤重士，约从离衡，并韩、魏、燕、楚、齐、赵、宋、卫、中山之众。于是六国之士有宁越、徐尚、苏秦、杜赫之属为之谋，齐明、周最、陈轸、昭滑、楼缓、翟景、苏厉、乐毅之徒通其意，吴起、孙膑、带佗、儿良、王廖、田忌、廉颇、赵奢之朋制其兵。常以十倍之地，百万之众，叩关而攻秦。秦人开关延敌，九国之师逡巡遁逃而不敢进。秦无亡矢遗镞之费，而天下诸侯已困矣。于是从散约解，争割地而奉秦。秦有馀力而制其敝，追亡逐北，伏尸百万，流血漂橹。因利乘便，宰割天下，分裂河山，强国请服，弱国入朝。延及孝文王、庄襄王，享国日浅，国家无事。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">惠文、武、昭襄：</span>秦惠文王、武王、昭襄王。三人承继孝公之后的秦国。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">合从：</span>合纵，诸侯联合抗秦。“从”通“纵”。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">孟尝：</span>孟尝君田文。平原君为赵胜，春申君为黄歇，信陵君为魏无忌；这里把不同时期人物汇在一起写。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">逡巡：</span>徘徊、退缩。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">遗镞：</span>失落箭头。“镞”音zú。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">追亡逐北：</span>追击逃跑和败退的人。“北”指败逃者。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">橹：</span>大盾；“流血漂橹”形容流血之多。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">享国：</span>在位执掌国政。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孝公死后，惠文王、武王、昭襄王继承已有基业，沿用留下的方略，向南取得汉中，向西拿下巴、蜀，在东边割取肥饶的地方，收取要害郡县。诸侯惊恐，相会结盟谋求削弱秦国，不吝贵重器物、珍宝和肥美土地来招揽天下士人，合纵相交，结为一体。当时齐有孟尝君、赵有平原君、楚有春申君、魏有信陵君。四人都明智忠信，宽厚爱人，敬贤重士，约成合纵、拆散秦的连横，合并韩、魏、燕、楚、齐、赵、宋、卫、中山之众。于是宁越、徐尚、苏秦、杜赫等人出谋，齐明、周最、陈轸、昭滑、楼缓、翟景、苏厉、乐毅等人互通意向，吴起、孙膑、带佗、儿良、王廖、田忌、廉颇、赵奢等人掌军。他们曾凭借十倍的土地、百万的军众，叩关攻秦。秦人敞开关口迎敌，九国的军队却退缩逃走，不敢前进。秦没损失一支箭，天下诸侯已经陷入困境。合纵瓦解，约定解除，诸侯争着割地奉献秦国。秦还有余力，乘对方疲困制伏他们，追击逃兵，死者遍地，血多得漂起大盾。秦乘有利形势分割山河，支配天下，强国请求臣服，弱国入朝。到了孝文王、庄襄王时，他们在位日子很短，国家并无大事。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上篇　始皇以为江山可传万世</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及至秦王，续六世之馀烈，振长策而御宇内，吞二周而亡诸侯，履至尊而制六合，执棰拊以鞭笞天下，威振四海。南取百越之地，以为桂林、象郡，百越之君俛首系颈，委命下吏。乃使蒙恬北筑长城而守藩篱，却匈奴七百馀里，胡人不敢南下而牧马，士不敢弯弓而报怨。于是废先王之道，焚百家之言，以愚黔首。堕名城，杀豪俊，收天下之兵聚之咸阳，销锋镝，铸以为金人十二，以弱黔首之民。然后斩华为城，因河为津，据亿丈之城，临不测之溪以为固。良将劲弩守要害之处，信臣精卒陈利兵而谁何，天下以定。秦王之心，自以为关中之固，金城千里，子孙帝王万世之业也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">六世：</span>孝公、惠文王、武王、昭襄王、孝文王、庄襄王。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">二周：</span>战国时的东周、西周两个小国。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">棰拊：</span>也写作“敲朴”，指鞭打用的刑具，此处比喻以强力统治天下。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">委命：</span>把性命和处置权交给对方。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">黔首：</span>秦对普通百姓的称呼。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">锋镝：</span>兵器的锋刃和箭镞，泛指兵器。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">斩华为城：</span>以华山为屏障。“斩”状其峭直如削。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">谁何：</span>盘问来人的身份。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">金城：</span>坚固如金属的城防。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到秦始皇时，他延续六代君主的功业，挥舞长鞭驾驭天下，吞并东周、西周，消灭各国诸侯，登皇帝位控制六合，拿着鞭杖役使天下，威势震动四海。他向南取得百越之地，设置桂林郡、象郡。百越的君长低头系颈表示投降，把性命交给秦的官吏。秦始皇又派蒙恬在北方筑长城守边界，将匈奴驱退七百多里，胡人不敢南来放马，士兵不敢拉弓报仇。于是他废弃先王之道，焚烧诸子百家的著作，使百姓愚昧；毁坏著名城池，杀掉有才势的人，收缴天下的兵器聚到咸阳，熔化锋刃和箭头，铸作十二个金属人像，借此削弱民间抵抗的能力。然后拿华山作城墙，倚黄河为渡口屏障，凭极高的险地，俯临深不可测的溪谷作为防固。精良的将领和强弩守着要害，可信的臣子和精锐士卒摆开利兵，盘查过往的人。天下已经安定，始皇心中认为，关中险固，有千里坚城，子孙称帝称王的基业可保万世。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">上篇　陈涉出身低微而天下响应</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦王既没，馀威振于殊俗。陈涉，瓮牖绳枢之子，氓隶之人，而迁徙之徒，才能不及中人，非有仲尼、墨翟之贤，陶朱、猗顿之富，蹑足行伍之闲，而倔起什伯之中，率罢散之卒，将数百之众，而转攻秦。斩木为兵，揭竿为旗，天下云集响应，赢粮而景从，山东豪俊遂并起而亡秦族矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">殊俗：</span>与中原风俗不同的地方。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">瓮牖绳枢：</span>以破瓮作窗、绳系门轴，形容居室贫陋。牖音yǒu，窗。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">氓隶：</span>社会地位低微的百姓。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">迁徙之徒：</span>被征发或谪派迁往别处的人。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">陶朱、猗顿：</span>陶朱公范蠡和猗顿，以富有著称。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">倔起什伯：</span>从基层行伍中突然兴起。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">赢粮而景从：</span>担负粮食，如影随形般相从。“景”同“影”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦始皇死后，余威仍震慑远地。然而陈涉出自用破瓮作窗、绳系门轴的人家，是地位低微的百姓，又在被征发迁戍的人之列。他的才智不及一般人，没有孔子、墨子的贤能，也没有陶朱公、猗顿的财富，却从戍卒队伍中突然兴起，领着疲散的士卒和几百人的队伍回头攻秦。他们砍树作兵器，举竹竿作旗，天下人像云一样聚来、像回声一样应和，担着粮食如影随形般追随。崤山以东的豪杰于是纷纷起事，灭了秦的王室。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">上篇　攻取与守成形势不同</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且夫天下非小弱也，雍州之地，崤函之固自若也。陈涉之位，非尊于齐、楚、燕、赵、韩、魏、宋、卫、中山之君；锄耰棘矜，非铦于钩戟长铩也；谪戍之众，非抗于九国之师；深谋远虑，行军用兵之道，非及乡时之士也。然而成败异变，功业相反也。试使山东之国与陈涉度长絜大，比权量力，则不可同年而语矣。然秦以区区之地，千乘之权，招八州而朝同列，百有馀年矣。然后以六合为家，崤函为宫，一夫作难而七庙堕，身死人手，为天下笑者，何也？仁义不施而攻守之势异也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">锄耰棘矜：</span>锄头、平土器、用作武器的木杖。耰音yōu；矜音qín，原指矛柄。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">非铦于钩戟长铩：</span>比不上钩戟、长矛锋利。铦音xiān，锋利；铩音shā。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">乡时：</span>从前。“乡”通“向”。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">度长絜大：</span>衡量长短大小，引申为比较各自的实力。“絜”音xié，量周围。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">千乘之权：</span>拥有千辆战车的诸侯国实力。乘音shèng。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">七庙：</span>天子的宗庙，代指王统。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再说，并非天下已经变小变弱，雍州的地盘和崤函的险固依旧如故。陈涉的地位不比齐、楚、燕、赵、韩、魏、宋、卫、中山之君尊贵；锄头、农具、木棍不比钩戟长矛锋利；谪戍军众不比九国军队强；说到深谋远虑、行军作战的办法，他也赶不上先前各国的士人。但成功与失败却调换了方向，成就截然相反。试把崤山以东各国拿来与陈涉比较大小、衡量力量，根本无法相提并论。秦却以一小片土地和千乘诸侯的权势，招致八州，使同列诸侯来朝百余年。后来它把天下当作家、崤山函谷关当作宫城，一个普通人发难，王室宗庙就倾毁，统治者死在别人手里，被天下人耻笑。为什么？因为秦没有施行仁义，而攻取天下与保守天下的形势已经不同。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《过秦论上》。</p><p>组篇导读　三篇完整同册。上篇对比秦之积强与陈涉起兵，点出攻守不同；中篇考察从始皇统一到二世即位时施政的选择；下篇从关中形势和忠言受禁进一步追究秦亡。</p><p>组篇校读　以《史记·秦始皇本纪》太史公论所载贾生文为主，按指南要求重排为通行的上、中、下顺序。《史记》卷六原次序为下、上、中。四部丛刊本《贾太傅新书》卷一另有版本差别，卷内题“过秦下”后连续收有今称中、下的两段。上篇“惠文、武、昭襄”“销锋镝，铸以为金人十二”据四部丛刊本补正，锄耰、铦等兼参《史记·陈涉世家》所引。中篇“者无异也”的“无”是底本以括号补出的文字，此处连排。其余常用通写如“殽函”作“崤函”。三篇均从各自开头收至末句。</p><p>分节标题为编者所加。今译与词句注释为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7006">《史记》卷六·秦始皇本纪</a>：太史公论后所载三篇为主底本。</li><li><a href="https://www.shidianguji.com/zh/book/SBCK054/chapter/1j7446pnc9p9z_3">四部丛刊本《贾太傅新书》卷一</a>：古籍版本核异文，注意与通行分篇有别。</li><li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7048">《史记》卷四十八·陈涉世家</a>：褚少孙所引上篇，参校“铦”“长铩”等。</li><li><a href="https://ctext.org/wiki.pl?chapter=858845&amp;if=gb&amp;remap=gb">《文选》李善注·论一</a>：上篇旧注，可核崤函、商鞅等典实。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

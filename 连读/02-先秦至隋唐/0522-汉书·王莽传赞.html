@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="班固"/>
+<title>汉书·王莽传赞 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">汉书·王莽传赞</h1>
+  <p class="book-meta">东汉　班固<span class="book-subtitle">《汉书》卷九十九下·王莽传第六十九下</span></p>
+  <p class="book-intro">班固先追问一个以孝仁闻名的人如何取得权力，再用礼乐和历法的比喻判定新朝的地位。可留意文中怎样把个人行为与汉室继承的处境相连。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>声誉、权势与篡位条件</span></a></li><li><a href="#section-002"><span>篡位之后与正统断语</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">声誉、权势与篡位条件</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>赞曰：王莽始起外戚，折节力行，以要名誉，宗族称孝，师友归仁。及其居位辅政，成、哀之际，勤劳国家，直道而行，动见称述。岂所谓「在家必闻，在国必闻」，「色取仁而行违」者邪？莽既不仁而有佞邪之材，又乘四父历世之权，遭汉中微，国统三绝，而太后寿考为之宗主，故得肆其奸慝，以成篡盗之祸。推是言之，亦天时，非人力之致矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">外戚：</span>皇室母族或妻族。王莽的姑母王政君是汉元帝皇后、汉成帝之母。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">折节：</span>降下身份、改易通常的行止。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">要：</span>求取，读 yāo。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">在家必闻，在国必闻：</span>语出《论语·颜渊》子张问达。国为诸侯之国，家为卿大夫之家。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">四父：</span>王莽有权势的四位伯叔，颜师古注为王凤、王音、王商、王根。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">国统三绝：</span>汉成帝、哀帝、平帝先后无子直接接继帝位，一些继位人选来自旁支。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">奸慝：</span>邪恶的心思和行为。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>赞文说：王莽起初凭外戚身份出仕，降下身段，努力表现出可称道的德行，以求取得名誉。宗族都称他孝顺，师友都认为他仁厚。到成帝、哀帝前后，他身居高位、辅佐国政，为国家勤勉操劳，举止看起来正直，所作所为每每受到称赞。难道他就是那种「在卿大夫家一定有名声，在诸侯国也一定有名声」，却「外貌装出仁厚而实际行为背离仁」的人吗？王莽既无仁德，又有谄媚行诈的本领，还凭借四位伯叔跨朝积累的权势，遇上汉室衰微，皇位三次没有由直系后嗣承继，太后长期在世，身为王氏宗族的主心骨。因此王莽可以放肆作恶，造成篡夺帝位的大祸。这样推究，也是时势给了他机会，并非单凭人力就能造成。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">篡位之后与正统断语</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及其窃位南面，处非所据，颠覆之势险于桀纣，而莽晏然自以黄、虞复出也。乃始恣睢，奋其威诈，滔天虐民，穷凶恶极，毒流诸夏，乱延蛮貉，犹未足逞其欲焉。是以四海之内，嚣然丧其乐生之心，中外愤怨，远近俱发，城池不守，支体分裂，遂令天下城邑为虚，丘垄发掘，害遍生民，辜及朽骨，自书传所载乱臣贼子无道之人，考其祸败，未有如莽之甚者也。昔秦燔诗书以立私议，莽诵六艺以文奸言，同归诛涂，俱用灭亡，皆炕龙绝气，非命之运，紫色麴声，余分闰位，圣王之驱除云尔！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">南面：</span>君主面南而坐，引申为称帝。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">晏然：</span>安定自若的样子。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">黄、虞：</span>黄帝、有虞氏舜。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">恣睢：</span>放纵凶暴。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">诸夏／蛮貉：</span>古人对中原诸邦及四方族群的称谓，「蛮貉」带有史家立场。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">六艺：</span>此处指《诗》《书》《礼》《乐》《易》《春秋》六经。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">文奸言：</span>粉饰邪曲的言论。「文」读 wèn。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">炕龙：</span>「炕」同「亢」，参见《周易·乾》上九「亢龙有悔」。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">紫色麴声：</span>紫色夺正色之朱，曲声乱正乐。参见《论语·阳货》「恶紫之夺朱也，恶郑声之乱雅乐也」。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">余分闰位：</span>以历法余数和闰位喻介于两段统序之间的政权。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">驱除：</span>为随后建立秩序的圣王清除障碍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到了他窃取帝位，南面称帝，坐在本不该占据的位置上，政权倾覆的形势比桀、纣时还危险，他却安然自得，以为黄帝和虞舜又降世了。这才开始横暴放纵，施展威势和诈术，百般虐待百姓，极尽凶恶，祸害遍及华夏各地，战乱延至边远族群，仍然不能满足他的欲望。于是四海之内一片纷扰，人们失去了乐于生存的心，朝内朝外都愤怒怨恨，远近的人同时举事，城池守不住，国土四分五裂。以致天下城邑成为废墟，坟冢遭到掘毁，祸害遍及活着的百姓，连死者枯朽的遗骨也遭殃。考察史籍所载乱臣贼子及无道之人造成的祸害和遭遇的败亡，没有哪一个比王莽更严重。从前秦朝焚烧《诗》《书》来确立自己的私说，王莽则诵说六经来文饰邪说，最终走上了同一条遭诛的道路，都因此灭亡了。他们都是飞到极高处而气数断绝的龙，遭遇的并非天命正当的传运；像夺正色的紫、扰正乐的曲声，又像历法所余的零数和补入的闰位，到头来都只是替圣王扫清道路罢了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《汉书》卷九十九下，收正文「赞曰」全段。对读中国哲学书电子化计划的附颜师古注录文，确认「在家必闻」等出于《论语·颜渊》，引语次序从《汉书》，《论语》原章先国后家。传赞评价王莽为「闰位」，表达东汉史家的正统判断。</p><p>本册保留「炕龙」「麴声」等字形。「炕龙」和《周易·乾》的「亢龙」相关。「麴声」的「麴」，颜师古以曲解释，联系放郑声的礼乐立场。此组比喻着重区分正统与僭越。</p><p>分节标题、注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/漢書/卷099下">《汉书》卷九十九下《王莽传下》</a>：录文底本，篇末〖赞〗</li><li><a href="https://ctext.org/dictionary.pl?chapter=754141&amp;if=en&amp;sid=10380&amp;trid=4388689">《汉书·王莽传下》颜师古注录文</a>：参校开头及颜注</li><li><a href="https://zh.wikisource.org/wiki/論語/顏淵第十二">《论语·颜渊》</a>：子张问达章</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

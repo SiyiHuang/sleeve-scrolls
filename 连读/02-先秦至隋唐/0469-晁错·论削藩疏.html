@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="晁错"/>
+<title>论削藩疏 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论削藩疏</h1>
+  <p class="book-meta">西汉　晁错</p>
+  <p class="book-intro">景帝即位后，晁错以吴王为例分析封国过大所造成的风险。他认为反叛迟早会发生，必须比较立刻削地和继续拖延的后果。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>大封同姓三王</span></a></li><li><a href="#section-002"><span>文帝宽贷后的吴国</span></a></li><li><a href="#section-003"><span>早反与迟反的代价</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">大封同姓三王</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔高帝初定天下，昆弟少，诸子弱，大封同姓，故王孽子悼惠王王齐七十馀城，庶弟元王王楚四十馀城，兄子濞王吴五十馀城：封三庶孽，分天下半。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">昆弟：</span>兄弟。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">王孽子：</span>封妾所生的儿子为王。「王」读 wàng，作动词。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">悼惠王：</span>刘肥，高祖刘邦的庶长子，封齐王。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">元王：</span>刘交，高祖刘邦的弟弟，封楚王。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">濞：</span>刘濞，刘邦兄刘仲之子，封吴王。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">庶孽：</span>旧称非嫡出者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前高帝刚平定天下时，自己的兄弟少，儿子们年纪又小，就给刘姓宗亲很大的封地。因此庶出的儿子悼惠王被封为齐王，领七十多座城，庶弟元王被封为楚王，领四十多座城，哥哥的儿子刘濞被封为吴王，领五十多座城。封了这三个非嫡出的宗亲，天下几乎一半分出去了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">文帝宽贷后的吴国</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今吴王前有太子之郄，诈称病不朝，于古法当诛，文帝弗忍，因赐几杖。德至厚，当改过自新。乃益骄溢，即山铸钱，煮海水为盐，诱天下亡人，谋作乱。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">太子之郄：</span>吴王之子入朝，与当时的皇太子下棋起争执，被击杀，吴王由此怀恨。「郄」通「隙」。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">几杖：</span>倚几与手杖，文帝以吴王年老相尊礼，免其朝见。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">即山铸钱：</span>就铜山采矿铸钱。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">亡人：</span>逃亡的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今吴王先前因太子之事有怨隙，诈称有病而不来朝见，按古法应当处死。文帝不忍心，反而赐他几杖。恩德已经极厚，他本该改过自新，却更加骄横放纵，就近利用铜山铸钱，煮海水制盐，又招诱天下逃亡的人，谋划作乱。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">早反与迟反的代价</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今削之亦反，不削之亦反。削之，其反亟，祸小；不削，反迟，祸大。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">削：</span>削减吴国的封地。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">亟：</span>读 jí，急，指反叛很快发生。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在削减他的封地，他也会反叛。不削减他的封地，他也会反叛。削减封地，他反叛得快，祸患小。不削减封地，他反叛得迟，祸患大。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>这里收录景帝时晁错「说上曰」以下的全部传世引语，以《史记》卷一百零六《吴王濞列传》为工作底本。书名沿用指南的通称。史传称「说上曰」，并未保存独立奏疏的原始题名和文书形态。此前晁错曾多次上书文帝，此后涉及削吴、楚等国的叙事，均在此番进言的边界之外。</p><p>《汉书》卷三十五的同段记齐「七十二城」、楚「四十城」，《史记》录文作「七十馀城」「四十馀城」，今译从工作底本。《汉书》称「谋作乱逆」，《史记》作「谋作乱」。这些话是晁错论证吴王有反意的陈述，读时可与史传前后不同人物的行动相互参看。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7106">《史记》卷一百零六《吴王濞列传》</a>：工作底本，晁错出任御史大夫后对景帝的进言</li><li><a href="https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7035">《汉书》卷三十五《荆燕吴传》</a>：对校吴王刘濞段落</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

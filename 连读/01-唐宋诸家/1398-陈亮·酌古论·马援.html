@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·马援 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·马援</h1>
+  <p class="book-meta">南宋　陈亮<span class="book-subtitle">冒险与事先筹划</span></p>
+  <p class="book-intro">陈亮借马援晚年进军武陵失败的经过，讨论冒险的成败取决于什么。他给马援与耿舒的两种主张另提一解，篇末转而追问采纳方案的光武帝应负何责。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>辨冒险之成败</span></a></li><li><a href="#section-002"><span>壶头进兵的失利</span></a></li><li><a href="#section-003"><span>另拟一解与前例</span></a></li><li><a href="#section-004"><span>光武帝的责任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">辨冒险之成败</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>用兵之道，不可以常律论也。履险者，兵家之危事，智将常用之而胜，他将常以之而败。胜非险也，以有术胜也；败非不险也，以无术败也。胜败在人而不在险，唯险而后可以见人之能否也。且不探虎穴，安得虎子？冒大险而后能立奇功，险之不冒，虽曰有功，吾未见其奇也。故夫智者不恶夫履险，而恶乎无术。多方以误之，此兵家之至术也。声东而击西，形此而出彼，虽在坦地，犹然，而况于险乎！险者，人所易拒也。吾欲出此而明以告之，则敌一分兵拒险，而吾固将不战而自沮矣。乃若智者之制事也，声其所必意，形其所必趋，而忽焉乘险而进，则敌人惊沮而不知其所从来，智者不及谋，勇者不及斗，一举而败其党与，覆其巢穴，而后可以为不世之奇功也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">探虎穴：</span>借用《后汉书·班超传》「不入虎穴，不得虎子」之意。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">形此而出彼：</span>使意向看似在此，实际动作出于彼。形，示形。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">所必意：</span>对方必定会预计到的去处。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">不世：</span>世所少见。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>用兵的道理不能按固定的规则来判断。进入险地是军中的危险之举，有智谋的将领常能因此取胜，别的将领却常因之失败。获胜靠的是谋划，险地本身给不了胜利；失败缘于缺少谋划，即使同样走了险路。胜败取决于人，走险路尤其能看出人的能力。再说，不探虎穴，哪能捉到虎崽？肯冒大险才可能建立奇功。没冒险，即使有功，我也看不出有什么奇特。明智的人不怕遇险，怕的是没有应付的办法。用多种手段使对手作出错误判断，是兵家的高明之处。声称向东而实际向西，在一处显露动向却从别处出兵，即使在平地也这样，何况险地！险地容易为人阻截。我要从这里出来，却明白告诉敌人，他只要分兵把守，我就会未战先受挫。明智的人处置这等事，先声称要走对方本就料到的路，又在他必赶去之处显露动向，忽然越过险地进军。对方惊骇沮丧，不知道军队从哪里来；善谋的来不及谋，勇敢的来不及战，便可一举打败其党众，攻陷其据点，建立少见的功业。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">壶头进兵的失利</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者马援率景舒进击武陵溪蛮，军次下隽。其道有二，一曰壶头，一曰充。壶头则路近而水险，充则涂夷而运远。舒欲从充，将以正合也；援欲从壶头，将以奇胜也。故援力言之，弃日费粮，不如径进搤其咽喉，帝遂舍舒而从援。援既进兵，贼乘高守险，欲前不可，欲退不能。已而暑甚，士卒多疫，卒不战而自败。嗟夫，若援者可谓不明乎履险之术矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">景舒：</span>《后汉书·马援列传》作耿舒，耿弇之弟。《龙川文集》传本文字作景舒。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">溪蛮：</span>古史对武陵五溪一带当地人群的称呼。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">充、壶头：</span>东汉通入武陵的进军地名。壶头山濒沅水，其水道险急。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">下隽：</span>也作下雋，汉县，治所在今湖北通城附近。隽，juàn。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">搤其咽喉：</span>扼住关键的通道。搤，音义同「扼」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前马援率领耿舒攻打武陵五溪人，军队驻扎下隽。可走的路有两条，一是壶头，一是充。壶头路近，水道险；充地道路平坦，运粮却要走远路。耿舒想走充地，堂堂正正与对方交战；马援想走壶头，出奇取胜。因此马援力争说，与其耗费时日军粮，不如径直进军扼住对方的咽喉。光武帝于是放下耿舒的主张，采纳了马援的意见。马援进兵后，对方占据高处把守险地，马援的部队既不能前进，也不能后退。不久天气酷热，许多士卒染疫，还没交战便自行失败。唉，像马援这样，可以说没有弄懂进入险地的办法！</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">另拟一解与前例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾以为当声言从充，纵其降口，使归以告，多张疑兵，鸣鼓鼙，盛旗帜。若从充进，贼必悉众出拒。吾密遣轻兵乘舟急进，径自壶头以掩其无备，出其不意，则贼气丧胆沮，不知所以为御者矣，五溪诸蛮可以一战而擒也。不知出此，而明明履险，其败也固宜然。援则失矣，而议者方以景舒之计为得，是所谓见牛而未见羊也。故从援则必败，从舒则未必胜，从吾之计则发必中，攻必克。是以韩信之击魏豹也，盛兵临晋，而伏兵从夏阳袭安邑，卒以擒豹；曹公之攻马超也，盛兵潼关，而潜兵渡蒲阪取西河，卒以破超。此则兵家之妙术，而非吾臆说也。惜乎，援之不出于此！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">降口：</span>投降者。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">鼓鼙：</span>军中所用的大鼓和小鼓。鼙，pí。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">见牛而未见羊：</span>《孟子·梁惠王上》所载齐宣王见牛而以羊易之。此处借言只见已显的一面，未察未显的一面。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">临晋、夏阳、安邑：</span>见《史记·淮阴侯列传》韩信击魏豹事，临晋与夏阳在黄河以西，安邑在今山西夏县。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">蒲阪：</span>一作蒲坂，今山西永济附近。此处为古黄河渡口。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我认为，应当宣称走充地，让投降的人回去报信，多布疑兵，击响大小军鼓，多竖旗帜，作出要沿充道前进的样子。敌人必定全军出迎。我方暗遣轻装部队乘船急进，径出壶头，趁敌人无备而出其意料。对方就会丧失胆气，不知怎样抵御，五溪各部便可以一战擒获。马援没有想到这个办法，明摆着进入险地，失败是必然的。马援固然有失策，议论者却便断定耿舒的办法对，这就是只看见牛还未看见羊。用马援的办法必败，用耿舒的办法未必赢；用我所说的办法，出手必能命中，进攻必可取胜。所以韩信攻魏豹时，在临晋陈列重兵，却从夏阳出伏兵袭击安邑，终于擒住魏豹；曹操攻马超时，在潼关布下重兵，暗中渡过蒲阪夺取西河，终于打败马超。这些是兵家巧妙的用兵实例，有前事可据。可惜马援没有想到这样做。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">光武帝的责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>始援谋隗嚣于掌握之间，击诸羌于指顾之顷，破交趾，平峤南，出奇制胜，前无坚敌，不可谓非一时之杰也。然至此而失，岂其终老而智耄耶？光武尝言：“伏波论兵与我意合，每有所谋，未尝不用援。”援此议而光武从之，光武亦以为可胜矣。已而援败，复重加罪。始不能料其不可而遽从之，终不能少贷其法而重责之。呜呼，光武亦不得为无罪也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">隗嚣：</span>wěi xiāo，东汉初据陇右。马援曾投隗嚣，后归光武帝刘秀。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">峤南：</span>南岭以南。峤，qiáo。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">伏波：</span>马援曾任伏波将军。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">重加罪：</span>马援在军中病卒。其后监军梁松上奏责其旧事，光武帝收回新息侯印绶。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">贷其法：</span>宽免法律处分。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>当初马援筹划制伏隗嚣，如在掌握之中；攻打各羌部，决策不过瞬息之间；又打破交趾，平定岭南，出奇取胜，面前不曾遇到能阻挡的强敌，不能说他不是一时的豪杰。但到这里出了错，难道年纪大了，便糊涂了吗？光武帝曾说：“马伏波论兵与我的想法相合，每有谋划，没有不用马援的。”马援提出这个计策，光武帝采纳了，也就是光武帝自己也认为能取胜。后来马援失败，光武帝反又从重论罪。开始不能料到此计不可行，就贸然听从；到最后不能稍加宽宥，反倒重责其人。唉，这件事光武帝也有罪责。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>《龙川文集》卷六《酌古论二》单列《马援》。据四库本录文、维基文库点校互校，全文自「用兵之道不可以常律论也」至「光武亦不得为无罪也」。两本均作「景舒」，《后汉书》姓名为耿舒，存本文并出注。维基文库所转录误断「从夏，阳袭」，据夏阳地名连读。假定马援改走的方案为陈亮所设想。</p><p>小节标题、词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.qiwentop.com/ji-zang/si-ku-bie-ji/long-chuan-ji/6/">《龙川集》卷六《马援》四库本录文</a>：网页导航误作卷五，正文卷题为卷六。</li><li><a href="https://zh.wikisource.org/wiki/酌古論/酌古論二#馬援">《酌古论二·马援》</a>：全文与句读互校。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/e/e6/SSID-12915146_%E5%9C%8B%E5%AD%B8%E5%9F%BA%E6%9C%AC%E5%8F%A2%E6%9B%B8_%E9%BE%8D%E5%B7%9D%E6%96%87%E9%9B%86_%E9%99%84%E8%BE%A8%E5%81%BD%E8%80%83%E7%95%B0_%E4%B8%8A.pdf">邓氏本《龙川文集》目录影印</a>：核原题与卷次。</li><li><a href="https://zh.wikisource.org/wiki/後漢書/卷24">《后汉书》卷二十四《马援列传》</a>：核耿舒姓名、两道之争与马援身后追责。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

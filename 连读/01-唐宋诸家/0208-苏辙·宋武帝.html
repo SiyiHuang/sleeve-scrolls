@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>宋武帝 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">宋武帝</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第三十一篇</span></p>
+  <p class="book-intro">以曹操、司马氏和刘裕相参，考察刘裕攻取关中之后为何放弃经营，并以《论语》区分取胜所需的智与守成所需的仁。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>曹操、司马氏与刘裕称霸的道路</span></a></li><li><a href="#section-002"><span>关中为何得而复失</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">曹操、司马氏与刘裕称霸的道路</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>东汉之衰，曹公始践五伯之迹，挟天子以令诸侯，其志本欲尽扫群雄而后取汉耳。既灭二袁、吕布、刘表，欲遂取江东而不克，既破马超、韩遂，欲并举巴蜀而不果，再屈于吴、蜀，而公亦老矣。于是董昭进九锡之议，幡然听之，而桓、文之业，至此尽矣。然方是时，公在河朔，而汉都许昌，虽使主盟诸夏，而不废旧君，上可以为周文王，下亦不失为桓、文，公不能忍，而甘心王莽九锡之事，此荀文若之所以为恨也。至司马仲达父子，其势盖与公异矣。拥兵天子之侧，固已不顺，既杀王凌，害诸葛诞，非人臣矣。又降刘禅，服曹氏之所不能服，非贪其土地，而利其民人也，志亦在九锡耳。虽欲复为桓、文，尚可得乎？宋武既诛桓氏，收遗晋而封植之，又克谯纵，执慕容超，逐卢循，擒姚泓，立四大功，天下莫能抗。然其志不在桓、文，而在九锡，亦已卑矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">二袁：</span>袁绍及袁术。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">九锡：</span>古代授予权臣的九种礼物和特权，魏晋后常成为篡代的前兆。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">昏姻：</span>婚姻关系。昏通婚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>东汉衰弱时，曹操踏上五霸的旧路，挟天子使令诸侯，本想扫平群雄再取代汉朝。去掉二袁、吕布、刘表后，想取江东没能成功；击破马超、韩遂，又想夺巴蜀也没结果。两次受挫于吴、蜀，自己也老了。于是董昭提出加九锡，他转而采纳，能与齐桓、晋文相比的事业到此完结。那时曹操在河朔，汉都许昌，即使他主持各诸侯的联盟，仍可不废旧君，上能成为周文王，下也还可为齐桓、晋文。他没能忍住，甘愿做王莽受九锡那样的事，这便是荀彧痛惜的原因。到司马懿父子，形势不同。他们在天子身边拥兵，已不合臣道，又杀王凌、害诸葛诞，失去臣子的分义。后来使刘禅降服，拿下曹家不能使它屈服的蜀汉，看重其人口过于土地，志向也在取得九锡。即使还想像齐桓、晋文，还可能吗？宋武帝杀桓玄，收拾并扶植残余的晋室，又攻破谯纵、擒获慕容超、驱逐卢循、活捉姚泓，立四大功，天下没人能抗衡。可是他志不在做齐桓、晋文，而在九锡，已显得浅陋。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">关中为何得而复失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>方帝之克长安也，中原震恐，元魏虽姚氏之昏姻，而不敢救，羌氏虽关中之唇齿，而不敢争。此其智力有馀，足以有为之时也。若能因其兵势，据秦、陇之形胜，引吴、越之饶富，以经略中夏，成曹公河朔之势，则王伯之功可冀，顾所以用之何如耳。然其兵未入秦，而使傅亮南走建业，发九锡之议。刘穆之死，南方无复可托，虽已入秦，而无留秦之意，举千里之地，付一孺子而去。赫连勃勃乘之，兵将死者过半，狼狈而反，仅乃得脱。以帝之明，非不知诸将之不足以保秦，而志有所在，不暇他虑矣。悲夫！以目前之利，而弃百世之功，有曹公削平之业，而俯从司马父子攘窃之陋，此君子之所追恨也。孔子曰：「知及之，仁不能守之，虽得之，必失之。知及之，仁能守之，不庄以莅之，则民不敬。知及之，仁能守之，庄以莅之，动之不以礼，未善也。」古之为国，必具此四者，而后能成大功，如武帝之用兵，无敌于天下，可以言智矣。至其弃秦而归，以求九锡之淫名，尚可以为仁乎？惟其仁智不具，故其功业止于是也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">刘穆：</span>刘穆之，主持后方政务，去世后刘裕担心后方无人可托。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">莅：</span>面临、治理。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刘裕攻下长安时，中原震动。北魏虽与姚氏有姻亲而不敢救，羌人虽与关中唇齿相依而不敢争。这时他的智谋和兵力都有余，足可大有作为。若乘军队势头，占据秦陇险要，调动吴越的富庶资源经营中原，使自己如曹操得河朔之势，王霸之业都可以期待，只看他怎样运用。他的军队还没进入关中，就让傅亮南返建业，发起加九锡的议论。刘穆之死后，南方没有可以托付的人。他虽已入秦，也无意久留，把千里之地交给一个孩子便走了。赫连勃勃乘虚进攻，将士死了一半以上，败兵狼狈而还，勉强脱身。凭刘裕的才智，他知道留守将领不足以保秦，可是志向已有所在，无暇他顾。为眼前利益舍百世功业，有曹操扫平群雄的事业，却俯从司马氏父子夺位的旧路，正是君子所追悔的。孔子说，凭智取来，不能以仁守住，虽得也必失；能用仁守，不庄重地治理，民众不敬；既仁且庄，动员却不合礼，仍不够好。古人治国，四者要齐全才能成就大功。武帝用兵举世无敌，可以说有智；他放弃秦地回来，求九锡的虚名，又怎能说仁？仁和智未能兼备，功业也就停在这里。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>“狼狼而反”据四库本改“狼狈而反”。底本“擒姚泓”四库电子本漏“泓”，依《宋书·武帝纪》所记保留人名。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B704#%E5%AE%8B%E6%AD%A6%E5%B8%9D">《历代论》卷4·宋武帝</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B710">《栾城后集》卷10</a>：四库全书本，参校篇目及正文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

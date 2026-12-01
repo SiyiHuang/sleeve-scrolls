@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="顾炎武"/>
+<title>日知录·大臣 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">日知录·大臣</h1>
+  <p class="book-meta">明末清初　顾炎武<span class="book-subtitle">《日知录》卷十三</span></p>
+  <p class="book-intro">顾炎武为何既反对从衣用断定大臣廉贪，又把大臣的家产当作察相的线索？</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>考察实际操守要看一生</span></a></li><li><a href="#section-002"><span>季文子与诸葛亮的身后情形</span></a></li><li><a href="#section-003"><span>家产与政治教化</span></a></li><li><a href="#section-004"><span>择相与不苟取</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">考察实际操守要看一生</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>记曰，大臣法，小臣廉，官职相序，君臣相正，国之肥也。故欲正君而序百官，必自大臣始。然而王阳黄金之论，时人既怪其奢。公孙布被之名，直士复讥其诈。则所以考其生平而定其实行者，惟观之于终，斯得之矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">大臣法，小臣廉：</span>语见《礼记·礼运》。法，依法度行事；廉，廉洁。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">国之肥：</span>国家的充盛。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">王阳黄金：</span>王吉字子阳。《汉书·王吉传》记王氏以明经显名，归里辎车载物而无金银帛。时人误以为车中载金。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">公孙布被：</span>西汉丞相公孙弘俭用布被，汲黯却批评他善于借俭省邀名，见《史记·平津侯主父列传》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《礼记》说：大臣守法度，小臣持廉洁，各项官职安排有序，君臣彼此纠正，这是国家的充盛。因此要匡正君主、理顺百官，必须从大臣开始。然而王子阳车中载金的议论，当时人误以为奢侈；公孙弘用布被博得名声，正直之士又讥评他作伪。可见要考察一生而断定他的实际行为，只能看他到终身如何，这才弄得明白。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">季文子与诸葛亮的身后情形</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>季文子卒，大夫入敛，公在位。宰庀家器为葬备，无衣帛之妾，无食粟之马，无藏金玉，无重器备，君子是以知季文子之忠于公室也。相三君矣，而无私积，可不谓忠乎？诸葛亮自表后主曰，成都有桑八百株，薄田十五顷，子孙衣食悉仰于家，自有馀饶。至于臣在外任，无别调度，随身衣食悉仰于官，不别治生以长尺寸。若臣死之日，不使内有馀帛，外有赢财，以负陛下。及卒，如其所言。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">季文子：</span>春秋鲁国大夫季孙行父。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">入敛：</span>进入办理收殓。庀（pǐ），准备、具办。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">公室：</span>鲁君及其政权。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">薄田：</span>产出少的田。治生，另办产业谋生。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>季文子去世，大夫入内参加收殓，鲁君位于礼仪所定的位置。家宰清点家用器物准备葬礼，只见家中没有穿丝帛的姬妾，没有喂粟米的马，没有金玉储藏，也没有贵重器具。君子因此知道季文子对鲁国公室忠诚。他已经辅佐了三位鲁君，自己却没有私下积蓄，能不说是忠吗？诸葛亮向后主上表说：成都家里有八百株桑树、十五顷薄田，子孙的衣食都靠家里的产业，自有富余。至于臣在外任职，并无别的财物调度，随身衣食全由官府供应，并不另办营生去增添一尺一寸的私产。我去世时，不会让家中有多余的布帛，外边有富余的钱财，以至于辜负陛下。到了他去世，果如所言。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">家产与政治教化</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫廉不过人臣之一节，而左氏称之为忠，孔明以为无负者，诚以人臣之欺君误国，必自其贪于货赂也。夫居尊席腆，润屋华身，亦人之常分尔，岂知高后降之弗祥，民人生其怨诅，其究也乃与国而同败邪？诚知夫大臣家事之丰约，关于政化之隆污，则可以审择相之方，而亦得富民之道矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">席腆：</span>享受丰厚供奉。腆，丰厚。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">润屋华身：</span>用财富装饰住宅，修饰自己的衣食排场。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">高后：</span>居高位的君主。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">政化之隆污：</span>政教风气兴盛或低下。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>廉洁本不过是臣子的一项操守，左氏却把它称为忠，孔明也说这样才没有辜负君主。实是因为臣子欺骗君主、贻误国家，必定从贪取财货和贿赂开始。身居高位，享用丰厚，让屋子富丽、自己华贵，也是人认为平常的份例。他们哪里知道，高位的君主会给他降下灾祸，百姓会因此生出怨恨咒诅，事情到了末了，他竟和国家一同败亡呢？确知大臣家境的奢俭关乎政治教化的兴衰，便懂得审慎选择宰相的办法，也找到了使百姓富足的道路。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">择相与不苟取</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>杜黄裳，元和之名相，而以富厚蒙讥。卢怀慎，开元之庸臣，而以清贫见奖。是故贫则观其所不取，此卜相之要言。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">杜黄裳：</span>唐宪宗元和初年的宰相，以富厚遭讥是文中用作对照的史例。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">卢怀慎：</span>唐玄宗开元初年的宰相，身后以清贫著称。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">贫则观其所不取：</span>观察人贫穷时坚持不接受什么，近于《吕氏春秋·论人》「贫则观其所不取」。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">卜相：</span>慎重搜求、选择宰相。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>杜黄裳是元和年间的名相，却因家产丰厚受人讥评；卢怀慎是开元年间才干平常的大臣，却因清廉贫俭受到称道。所以考察一个贫穷的人，应看他有哪些东西坚持不拿，这是选择宰相的要诀。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《日知录集释》卷十三「大臣」条。取顾炎武正文，保留卷内标为「原注」的文字；后出集释各家按语不在本册正文范围。以识典古籍《四库全书》本对读。「大夫人敛」难通，四库本作「大夫入敛」，当指大夫入内参加收敛，据改。「富民之道」四库识典录作「审民之道」，本册从底本，「富民」承上文贪赂对百姓的影响。顾炎武取用王阳与公孙弘的是不同性质的议论，故不据传言判定二人。</p><p>分节小标题为编者所拟；各篇原题另行保留。词句注释与今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%97%A5%E7%9F%A5%E9%8C%84%E9%9B%86%E9%87%8B/13#%E5%A4%A7%E8%87%A3">《日知录集释》卷十三·大臣（维基文库）</a>：底本。读本取顾炎武正文，保留标为「原注」的文字。</li><li><a href="https://www.shidianguji.com/book/SK1826/chapter/1m1dulu0w2t56">《日知录》·大臣（识典古籍）</a>：《四库全书》本对读录文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

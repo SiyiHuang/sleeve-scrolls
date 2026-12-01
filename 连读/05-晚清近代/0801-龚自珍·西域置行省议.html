@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="龚自珍"/>
+<title>西域置行省议 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">西域置行省议</h1>
+  <p class="book-meta">清　龚自珍<span class="book-subtitle">从移民与屯田到府州县的西域建省方案</span></p>
+  <p class="book-intro">龚自珍从内地人口拥挤、西域屯田规模有限入手，提出「人则损中益西，财则损西益中」。他的建省方案涉及移民安置、州县设置、税粮、文教、改屯为私田和极边驻防，具体列举拟设州县和行政安排。文中地名、官制、人口田亩与边疆称谓依当时史料和作者用语。作者自记附篇末。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>四海与西域</span></a></li><li><a href="#section-002"><span>开边与继其功</span></a></li><li><a href="#section-003"><span>损益之道与内地困局</span></a></li><li><a href="#section-004"><span>招募内地人口西迁</span></a></li><li><a href="#section-005"><span>旗人西迁及安置赋税</span></a></li><li><a href="#section-006"><span>建省官额与十四府州</span></a></li><li><a href="#section-007"><span>北路州县细目</span></a></li><li><a href="#section-008"><span>南路州县细目 · 辟、沙、苏</span></a></li><li><a href="#section-009"><span>南路州县细目 · 羌、和、吐蕃、砖房</span></a></li><li><a href="#section-010"><span>省官驻地与南北节制</span></a></li><li><a href="#section-011"><span>关税、铜务与本地官职</span></a></li><li><a href="#section-012"><span>省界、学政与戈壁治理</span></a></li><li><a href="#section-013"><span>改屯田为世业与旗户属地</span></a></li><li><a href="#section-014"><span>极边驻防与藩务</span></a></li><li><a href="#section-015"><span>二十年之效</span></a></li><li><a href="#section-016"><span>龚自珍自记</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">四海与西域</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下有大物，浑员曰海，四边见之曰四海。四海之国无算数，莫大于我大清。大清国，尧以来所谓中国也。其实居地之东，东南临海，西北不临海，书契所能言，无有言西北海状者。今西极徼，至爱乌罕而止；北极徼，至乌梁海总管治而止。若乾路，若水路，若大山小山，大川小川，若平地，皆非盛京、山东、闽、粤版图尽处即是海比。西域者，释典以为地中央，而古近谓之为西域矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">浑员：</span>员同圆，形容浑然周回。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">徼：</span>边境。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">爱乌罕：</span>清代文献对阿富汗一带的译名。‘至……而止’是作者描述的边境与域外地名关系。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">乌梁海：</span>清代因地域和族群而有不同所指，此处是北部边区及其总管辖地。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">释典：</span>佛经。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下最大的水域是海。海在四边出现，所以称为四海。四海之内的国家无数，没有比大清更大的。大清就是尧以来所称的中国。它的位置其实偏东，东、南临海，西、北并不临海。现存文字记载，没有描述过西海、北海形貌的。如今西尽边界到爱乌罕为止，北尽边界到乌梁海总管所辖之处为止。无论陆路、水路、大小山川还是平地，这些区域都不同于盛京、山东、福建、广东，那里版图一到尽头便是大海。佛典认为西域处在地的中央，从古到近世却称它为西域。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">开边与继其功</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>我大清肇祖以来，宅长白之山，天以东海畀大清最先。世祖入关，尽有唐、尧以来南海、东南西北，设行省者十有八，方计二万里，积二百万里。古之有天下者，号称有天下，尚不能以有一海。博闻之士，言廓恢者摈勿信，于北则小隃，望见之；于西北正西则大隃，望而不见。今圣朝既全有东、南二海，又控制蒙古喀尔喀部落，于北不可谓隃。高宗皇帝又应天运而生，应天运而用武，则遂能以承祖宗之兵力，兼用东南北之众，开拓西边，远者距京师一万七千里，西藩属国尚不预，则是天遂将通西海乎？未可测矣。然而用帑数千万，不可谓费；然而积两朝西顾之焦劳，军书百尺，不可谓劳；八旗子弟，绿旗疏贱，感遇而捐躯，不可谓折。然而微夫天章圣训之示不得已，浅见愚儒，下里鄙生，几几以耗中事边，疑上之智；翦人之国，灭人之嗣，赤地千里，疑上之仁。否否。有天下之道，则贵乎因之而已矣。假如鄙儒言，劳者不可复息，费者不可复收，灭者不可复续，绝者不可复苏，则亦莫如以因之以为功，况乎断非如鄙儒言。因功而加续之，所凭者益厚，所藉者益大，所加者益密，则岂非天之志与高宗之志所必欲遂者哉？欲因功而续加之，则莫如酌损益之道。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">畀：</span>给予。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">世祖：</span>顺治帝。下文高宗是乾隆帝。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">隃：</span>越过、隔越。此处意近阻隔。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">用帑：</span>动用国库钱财。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">绿旗：</span>绿营兵。清以绿旗为标识，与八旗兵为两套兵制。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">微夫：</span>如无、若非。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">因之：</span>顺着既成形势继续经营。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>大清自开国先祖以来就居于长白山，最先得到上天所赐的东海。世祖入关，尽有唐尧以来所属的南海，在东南西北设置十八行省，按方域计为二万里，总积为二百万里。古代有天下的人虽号称拥有天下，连一海之地也未必能全部据有。博闻之人谈及这般广大之境，意见反被排斥，不受相信。往北隔得近些，还能遥望。往西北与正西隔着更远，遥望也看不见。</p><p>如今本朝已有东海、南海，又控制北方蒙古喀尔喀部落，北方原有的阻隔已不复存在。高宗皇帝秉天运而生、顺天运用兵，继承祖宗兵力，调动东、南、北各方人众，向西开拓。最远处距京师一万七千里，还未计入西边的藩属国。天意莫非要由此通到西海？这还难以预料。</p><p>其间用了数千万国帑，作者认为不应只计耗费。两朝为西事苦心筹划，军报堆积百尺，不应只计劳苦。八旗子弟和地位较低的绿营兵感念知遇而献出生命，不应只计折损。若没有皇帝亲笔训示其中的不得已，见识浅薄的读书人几乎就要借 ‘耗损中原去经营边疆’ 怀疑君主的智慧，又借灭人国家、断人后嗣、造成千里焦土怀疑君主的仁德。</p><p>作者回答，治天下贵在借已有的形势推进事情。即使如那些人所说，辛劳不能收回，钱财不能收回，灭掉的不能再延续，断绝的不能再恢复，也还是应把既成事实转成可后续经营的功业。何况情形并非仅如他们所说。就已有的功业接着推进，凭靠会愈加厚实，可以借助的条件会愈加广大，治理会愈加周密。这大概是天意与高宗志愿都要实现的。若要使已有功业再进一层，最好的办法就是斟酌何处应减、何处应增。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">损益之道与内地困局</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓损益之道？曰：人则损中益西，财则损西益中，两言而已矣。今中国生齿日益繁，气象日益隘，黄河日益为患，大官非不忧，主上非不谘，而不外乎开捐例、加赋、加盐价之议。譬如割臀以肥脑，自啖自肉，无受代者。自乾隆末年以来，官吏士民，狼艰狈蹶，不士、不农、不工、不商之人，十将五六；又或飧烟草，习邪教，取诛戮，或冻馁以死；终不肯治一寸之丝、一粒之饭以益人。承乾隆六十载太平之盛，人心惯于泰侈，风俗习于游荡，京师其尤甚者。自京师始，概乎四方，大抵富户变贫户，贫户变饿者，四民之首，奔走下贱，各省大局，岌岌乎皆不可以支月日，奚暇问年岁？嘉峪关以外，镇将如此其相望也，戍卒如此其伙也，燧堡如此其密也。地纵数千里，部落数十支，除沙碛外，屯田总计，北才二十三万八千六百三十二亩，南才四万九千四百七十六亩，合计才二十八万八千一百零八亩；田丁，南北合计才十万三千九百零五名，加遣犯有名无实者，二百零四名。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">损中益西：</span>减少内地人口压力，增加西域人口，与财力方向相反。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">捐例：</span>以纳捐取得官职、功名等资格的成例。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">狼艰狈蹶：</span>形容陷于艰难而处处受挫。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">四民之首：</span>士为士农工商四民之首。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">燧堡：</span>用于瞭望、燃烽传警的堡垒。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">遣犯：</span>被发遣到边地的犯人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如何酌情减增？人口由内地减出而补充西部，财用由西部拿出而补充内地，就这两句话。</p><p>如今内地人口越来越多，生计日渐逼仄，黄河灾害也日益严重。大臣并非没有忧虑，君主也曾询问，商议却总离不开开捐例、加赋、提高盐价。这就像割下臀肉去滋养脑部，自吃其肉，再没有人可以代为承担。自乾隆末年以来，官吏士民都陷入困境。不能以士、农、工、商任何一种营生立身的人，十个约有五六个。有些人吸食烟草、习当时被称为邪教的宗教，因而遭到诛戮，也有人冻饿而死。他们终不肯经营一寸丝、一粒饭以增益他人。乾隆六十年承平，养成奢侈的习惯和放荡游闲的风气，京师最严重。自京师漫延四方，大抵富户衰为贫户，贫户沦为饥民，连列四民之首的士也奔走从事卑微差役。各省大局都危险得几乎连几个月、几天也难以支持，哪里还顾得上以年计？</p><p>嘉峪关以外，镇守的将领彼此相望，戍卒这样多，烽燧堡寨这样密。西部从南到北长几千里，有几十支部落。撇开沙漠，屯田北路仅二十三万八千六百三十二亩，南路仅四万九千四百七十六亩，一共二十八万八千一百零八亩。南北田丁合计不过十万三千九百零五人，另有名册在而实际上不能充数的遣犯二百零四人。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">招募内地人口西迁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若云以西域治西域，则言之胡易易？今内地贵州一省，每岁广东、四川，皆解饷以给。贵州无重兵，官糈兵粮，入不偿出，每岁国家赔出五六万两至八九万两不等，未尝食贵州之利。内地如此，新疆尚何论耶？应请大募京师游食非土著之民，及直隶、山东、河南之民，陕西、甘肃之民，令西徙。除大江而南，筋力柔弱，道路险远，易以生怨，毋庸议。云南、贵州、两湖、两广，相距亦远，四川地广人希，不宜再徙。山西号称海内最富，土著者不愿徙，毋庸议；虽毋庸议，而愿往者皆往。其馀若江南省凤、颍、淮、徐之民，及山西大同、朔平之民，亦皆性情强武，敢于行路，未骄惯于食稻衣蚕，地尚不绝远，募之往，必愿往。江西、福建两省，种烟草之奸民最多，大为害中国，宜尽行之无遗类。与其为内地无产之民，孰若为西边有产之民，以耕以牧，得长其子孙哉！当行者，官给每户盘费若干，每丁盘费若干。议闻。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">解饷：</span>押送、交付军需经费。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">官糈：</span>供官员等按规定支领的米粮或费用，随语境也可指军粮。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">直隶：</span>清代环绕京师的省级行政区。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">江南省凤、颍、淮、徐：</span>沿用江南旧省地理来指凤阳、颍州、淮安、徐州各府一带。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">行之无遗类：</span>将这些人全部迁走。此处是龚自珍对指定群体的强制迁移主张。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">盘费：</span>路费。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如果说要靠西域的财力与人口来经营西域，这怎么能想得那么容易？内地的贵州一省，每年都有广东、四川解送钱粮供给。贵州没有重兵，官员薪粮、士兵军粮仍入不敷出，国家每年要贴补五六万至八九万两不等，从未靠贵州的钱粮获利。内地尚且如此，何况新疆？</p><p>请大规模招募居京师而非土著、没有固定生计的人，以及直隶、山东、河南、陕西、甘肃的民众，使其向西迁移。长江以南的人体力较弱、路险又远，容易生出怨意，不必列作招募对象。云南、贵州、两湖、两广也相距太远，四川地广人稀，不宜再往外迁。山西号称天下最富，土著不愿迁的也不必纳入。这些地方如有人愿意前往，都可自愿去。原江南省的凤阳、颍州、淮安、徐州以及山西大同、朔平一带，民众性情强健勇武，敢走远路，还没娇惯到非吃稻米、穿丝绸不可，地方又不至于太远，招募他们，必有人愿往。</p><p>江西、福建两省种烟草而被视为奸民的人最多，龚自珍认为他们危害内地，主张全数迁走。与其在内地做无产业的人，何如到西边成为拥有产业的居民，从事耕种畜牧，养大子孙？对应该西迁的人，官府按户给一定路费，再按丁给一定路费。请把这一方案报告朝廷。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">旗人西迁及安置赋税</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又各省驻防旗人，生齿日繁，南漕不给，大率买米而食，买缎而衣，若遣令回旗，京师内城不能容，若再生育数年，本省费又无所底。驻防者，所以卫天朝也。八旗子弟受恩久，忠义其所性成，苟有利于天朝者，必无异心，无异议也。各将军议酌，每大省行若干丁，中、下省行若干丁，盘费宜视民人加重，以示优厚。议闻。其迁政，暂设大臣料理之，七年停止。议闻。先期斩危崖，划仄岭，引淙泉，泻漫壑；到西，分插南北两路后，官给蒙古帐房一间，牛犁具，籽种备，先给大户如干丈，中户如干丈，下户如干丈，不得自占。旗民同例。除沙碛不报垦外，每年，一奏开垦之数，十年，再奏总数，二十年，汇查大数。每年粟面稞蔬，皆入其十分之一，贮于本地仓，以给粮俸；其地丁钱赋，应暂行免纳，俟二十年后，再如内地交谷外，另有丁赋例。有丁赋后，再定解部额。现在交粟面，暂勿折收银钱，亦俟二十年后，再如内地折银钱例。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">南漕：</span>由南方经漕运转输而来、用以发放的粮米。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">回旗：</span>调返京师的旗人编驻地。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">七年停止：</span>迁移事务专设大臣，七年后撤销。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">分插：</span>分配安插。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">地丁钱赋：</span>按地亩、丁口制度征收的赋款，此处与拟先行实物交纳对举。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">解部额：</span>定额解送中央主管部院的税款。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>各省驻防旗人的人口日益繁多，南方运来的漕粮不足，大都要买米吃、买缎子穿。若调他们回到原属旗分，京城内城容不下。若再繁衍几年，所在省份的费用也难以维持。设置驻防是为了保卫朝廷。八旗子弟久受国家恩养，忠义已成天性，凡有利于朝廷之事，必无异心异议。各地将军应酌定大省和中、小省分别迁出多少人。路费应比平民多给，表示优待。请把意见上报。迁移之政，应暂设大臣经管，七年后停止，也请上报。</p><p>事前要凿开陡崖、削平险岭，把流动的泉水引入广阔沟谷。到了西域分配到南北两路之后，官府每户发蒙古帐房一间，备牛、犁与籽种。先按大户、中户、小户等分别给定尺丈的土地，不能自行占地。旗人与民户同例。沙碛地不列入开垦，其余每年奏报垦田数，十年再奏报累计，二十年作一次全面核查。每年收成的粟、面粉、青稞、蔬菜都纳十分之一，存当地仓，用作粮食俸给。地丁钱赋应暂免，二十年以后再仿内地在交谷之外另纳丁赋的制度。立丁赋之后，再定向中央主管部院解送的数额。现在缴纳的粮和面，暂不折算成银钱。二十年以后，再仿内地折缴银钱的例。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">建省官额与十四府州</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>设兵部尚书、右都御史、准回等处地方总督一员，兵部侍郎、右副都御史、准回等处地方巡抚一员（或如直隶四川例以督兼抚，不立抚似亦可），布政使一员，按察使一员，巡道三员，提督一员，总兵官三员，知府十一员，知直隶州三员，知州二员，知县四十员。府州之目十有四：曰伊东府，曰伊西府，伊犁东西路也；曰库州府，库尔喀喇乌苏也；曰迪化府，乌鲁木齐也（原设州）；曰镇西府，巴尔库勒也（原设）；曰瓜州府，哈密也；曰塔州直隶州，塔尔巴噶台也。以上北路。曰辟州府，辟展也；曰沙州府，哈拉沙拉及库车、沙雅尔也；曰苏州府，阿克苏及赛喇木也；曰羌州府，叶尔羌也；曰和州府，和阗也；曰吐蕃直隶州，乌什也；曰砖房直隶州，喀什噶尔也。以上南路。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">准回：</span>准噶尔与回部的合称。本文以‘准回’指拟建行省辖区，为清代历史称谓。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">以督兼抚：</span>由总督兼行巡抚职务。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">知直隶州：</span>治理直属省的州。下文另外两名知州对应府属州。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">知县四十员：</span>此为总案所列官额。下文按每府、州所报拟设县数合计四十六，依县名逐一计为四十七，且镇西、迪化另依旧例。原文数字均照录。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">吐蕃直隶州：</span>这里是作者拟给乌什的州名。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">砖房直隶州：</span>这里是作者拟给喀什噶尔的州名。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>设准回等处地方总督一名，兼兵部尚书、右都御史衔。设准回等处地方巡抚一名，兼兵部侍郎、右副都御史衔。也可仿直隶、四川，让总督兼任巡抚，不另外设置巡抚。布政使、按察使、提督各一人，巡道和总兵各三人，知府十一人，直隶州知州三人，府属州知州两人，知县四十人。</p><p>拟设十四个府州。北路七个，伊东府与伊西府分管伊犁东、西两路，库州府设在库尔喀喇乌苏，迪化府设在乌鲁木齐（原已有州），镇西府设在巴尔库勒（原已有建置），瓜州府设在哈密，塔州直隶州设在塔尔巴噶台。</p><p>南路七个，辟州府设在辟展，沙州府辖哈拉沙拉与库车、沙雅尔，苏州府辖阿克苏与赛喇木，羌州府设在叶尔羌，和州府设在和阗，吐蕃直隶州设在乌什，砖房直隶州设在喀什噶尔。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">北路州县细目</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>伊东府设县四：以府城为伊东县；以乌哈尔里克为绥定县；以博罗塔拉为博县；以干珠罕为珠县。四至核议。</p><p>伊西府设县四：以府城为伊西县；以库尔图为图县；以古尔班萨里为絜县；以烘郭尔鄂笼为鄂县。四至核议。</p><p>库州府设县三：以府为库县；以乌里雅苏图为旧营县；以晶河为丰润县。四至核议。</p><p>瓜州府设县四：以府城为瓜县；以苏木哈喇垓为旧堡县；以赛巴什达里雅为湖县；以塔勒纳沁为土城县。四至核议。</p><p>塔州设县二：以州为塔县；以雅尔为肇丰县。四至核议。其镇西、迪化两府，现在章程已善，毋庸改议。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">37　</span><span class="note-term">府城：</span>府治所在的城池。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">博罗塔拉：</span>北路地名。本文拟在此置博县。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">四至核议：</span>东、西、南、北的辖界还须核实商议。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>伊东府设四县。府城置伊东县，乌哈尔里克置绥定县，博罗塔拉置博县，干珠罕置珠县。各县四界待核定。</p><p>伊西府设四县。府城置伊西县，库尔图置图县，古尔班萨里置絜县，烘郭尔鄂笼置鄂县。各县四界待核定。</p><p>库州府设三县。府城置库县，乌里雅苏图置旧营县，晶河置丰润县。各县四界待核定。</p><p>瓜州府设四县。府城置瓜县，苏木哈喇垓置旧堡县，赛巴什达里雅置湖县，塔勒纳沁置土城县。各县四界待核定。</p><p>塔州设两县。州城置塔县，雅尔置肇丰县。各县四界待核定。镇西、迪化两府现行建置已经妥善，无须另议。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">南路州县细目 · 辟、沙、苏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>南路辟州府设六县：以府城为辟县；以纳呼为东辟县；以洪城为洪县；以鲁克察克为柳中县；以哈喇和卓为高昌县；以吐尔番为安乐县。四至核议。</p><p>沙州府设州一县四：以府为沙县；以库车为龟兹县；以硕尔楚克为旧城县；以托和鼐为鼐县；以沙雅尔为沙城县。四至核议。</p><p>苏州府设州一县五：以府为苏县；以赛喇木为毗罗州；以帕尔满为帕县；以托克三为四村县；以拜城为拜县；以库什塔木为小城县。四至核议。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">龟兹县：</span>龟兹为古国名，龟读 qiū、兹读 cí。作者用它为拟设库车一带州县命名。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">毗罗州：</span>苏州府属州，拟设于赛喇木。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>南路的辟州府设六县。府城置辟县，纳呼置东辟县，洪城置洪县，鲁克察克置柳中县，哈喇和卓置高昌县，吐尔番置安乐县。各县四界待核定。</p><p>沙州府设一州四县。府城置沙县，库车置龟兹县，硕尔楚克置旧城县，托和鼐置鼐县，沙雅尔置沙城县。各县四界待核定。此处虽说有一州，所列五处均写作县。</p><p>苏州府设一州五县。府城置苏县，赛喇木置毗罗州，帕尔满置帕县，托克三置四村县，拜城置拜县，库什塔木置小城县。各县四界待核定。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">南路州县细目 · 羌、和、吐蕃、砖房</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>羌州府设五县：以府为羌县；以巴尔楚克为新迁县；以呼拉玛为玛平县；以哈喇古哲什为哲县；以裕勒里雅克为西夜县。四至核议。</p><p>和州府设四县：以府城为球县；以皮什雅为琳县；以玉陇哈什为琅县；以博罗齐为玕县。四至核议。</p><p>吐蕃州设县二：以州为明定县；以森尼木为森县。</p><p>砖房州设县三：以州为砖房县；以塞尔门为塞门县；以英噶萨尔为依耐县。四至核议。武官副将以下，文官同知以下，应如干员，另议。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">西夜县：</span>借用西域古国西夜之名所拟的县名。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">同知：</span>府、直隶州等属官，这里主要指知府的副职。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>羌州府设五县。府城置羌县，巴尔楚克置新迁县，呼拉玛置玛平县，哈喇古哲什置哲县，裕勒里雅克置西夜县。各县四界待核定。</p><p>和州府设四县。府城置球县，皮什雅置琳县，玉陇哈什置琅县，博罗齐置玕县。各县四界待核定。</p><p>吐蕃州设两县。州城置明定县，森尼木置森县。</p><p>砖房州设三县。州城置砖房县，塞尔门置塞门县，英噶萨尔置依耐县。各县四界待核定。武职自副将以下，文职自同知以下，需要设置多少官员，应再商定。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">省官驻地与南北节制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>总督驻扎伊东府，巡抚驻扎迪化府，提督驻扎迪化府。分巡安西北兵备道一员，分镇安西北镇总兵官一员，同驻扎镇西府；分巡天山北兵备道一员，驻扎伊东府；分镇天山北镇总兵官一员，驻扎塔州；分巡天山南兵备道一员，驻羌州府；分镇天山南镇总兵官一员，驻吐蕃州（非辟州属之安乐县）。督抚必皆驻北路者，北可制南，南不可制北。昔者回部未隶天朝，无不甘心为准夷役者，亦国势然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">兵备道：</span>掌管一道兵备等事务的文官。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">回部：</span>清代文献中的历史地理称谓，此处主要指天山以南的绿洲城镇及其居民。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">准夷：</span>作者对准噶尔的旧称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>总督驻伊东府，巡抚与提督都驻迪化府。分巡安西北兵备道和分镇安西北镇总兵各一名，同驻镇西府。分巡天山北兵备道一名，驻伊东府。分镇天山北镇总兵一名，驻塔州。分巡天山南兵备道一名，驻羌州府。分镇天山南镇总兵一名，驻吐蕃州，不驻辟州所属的安乐县。</p><p>总督和巡抚都须驻北路，因为北路能节制南路，南路不能反过来节制北路。从前回部还没归清朝管辖时，都甘愿为准噶尔所役使，也是形势使然。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">关税、铜务与本地官职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>设采办红铜事务监督一员，用内务府人员，三年更调，驻扎吐蕃州。其甘肃省嘉峪关设监督一员，专司内地往准、回贩易之税。除稻米、盐茶、大黄、布绸外，一切中国奇淫之物，不许出关，以厚其俗；除皮货、西瓜外，不许入关，以丰其聚。铜务关务，皆所以剂官俸，给兵糈也。其哈密、辟展两郡王，皆赏给协办府事官名号，朔望祭祀，及大礼排班，在道府之下，同知之上；各回城伯克中，皆遴选一员，赏给协办县事名号，朔望祭祀，及大礼排班，在知县之下，县丞之上。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">47　</span><span class="note-term">大黄：</span>此处是贸易药材。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">奇淫：</span>奇巧奢侈。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">兵糈：</span>供应士兵的粮饷。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">朔望：</span>农历每月初一与十五。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">伯克：</span>清代新疆绿洲城镇地方管理职官称谓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>设采办红铜的监督一名，由内务府人员担任，三年调换，驻吐蕃州。在甘肃嘉峪关设监督一名，专管内地与准噶尔、回部交易的税收。除了稻米、盐、茶、大黄药材、布和绸之外，内地各类奇巧奢侈货物一概不准出关，使那里的风俗保持淳朴。除了皮货、西瓜之外，其余货物都不准入关，使货物多留聚在当地。采铜和关税的收入用来调剂官员俸禄、供给士兵粮饷。</p><p>哈密、辟展两处郡王，都赐给‘协办府事官’名号。朔望举行祭祀及大礼列班时，位次在道员、知府之下、同知之上。每处回城的伯克中，也各选一人赐给‘协办县事’名号。朔望祭祀和举行大礼时，位次在知县之下、县丞之上。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">省界、学政与戈壁治理</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>甘肃省以安西南路为尽境，准、回省以安西北路为首境，立界石。新迁人等，及旗人回人等，未能知书，应请于三十年后，立学宫，设生员，举乡试，现在毋庸议；其镇西、迪化，现已设立，姑仍旧交巡抚考试。戈壁无水草处，地方官踏看，有可簸采金屑之地，酌立条规奏闻。官缺在北路者，及临戈壁者，设风沙边缺，如内地烟瘴边缺之例，速其升调。凡近碛之郊，处处设立风神祠、泉神祠，岁时致祭，仰祝上帝，地出其泉，风息于天，以宜蔬宜稞，颁祝文焉。大郭勒之在祀典者应几处，核议；大达巴之在祀典者应几处，核议。文移官事，往来经戈壁，皆带泉水，应颁制西洋奇器，物小受多利行者；又宜颁设高广护风之具，田中可用者（详萧山民人王锡议），令仿造。夫然，而屯田可尽撤矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">52　</span><span class="note-term">学宫：</span>地方官学。入学者称生员，乡试是省级科举考试。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">风沙边缺：</span>风沙边地的官职缺额，可比照烟瘴地区官职缩短任期、加快升调。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">郭勒：</span>蒙古语译名，意为河流。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">达巴：</span>蒙古语译名，通常指山岭或山口。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">文移：</span>公文移送。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">王锡议：</span>文中提到萧山人王锡的意见，此处没有收撮所引的具体器具方案。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>以安西南路为甘肃省最西的尽界，安西北路为准回省最东的起界，树立界石。新迁去的人、旗人、回人等还不熟悉经书，应在三十年后设立学宫，录取生员，举行乡试，目前无须商议。镇西、迪化已有官学，暂照旧交由巡抚主持考试。</p><p>戈壁上缺水草的地方，由地方官员实地勘查。如有可以淘取金屑处，斟酌订立办法，请皇帝知悉。北路和临戈壁的官职设为风沙边缺，如内地烟瘴地区官缺那样，可较快升迁调任。靠近沙碛的所在分别设风神、泉神祠庙，依时祭祀，向上帝祝祷泉水涌于地、风息于天，使蔬菜与青稞适宜生长，为此颁布祝文。哪些大河、山岭应纳入祭祀典制，各设多少处，另行核议。</p><p>传送文书、办理公务而须往来穿过戈壁时，都要携带泉水。应颁发依西洋办法制成的器物，体积小、容水多，便于旅行。还应颁发高大宽阔的护风用具。田间合用的器具，详见萧山人王锡的建议，可以令当地仿制。这样，就能撤销原有的全部屯田。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">改屯田为世业与旗户属地</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>屯田者，有屯之名，不尽田之力。三代既远，欲兵与农之合，欲以私力治公田，盖其难也。应将见在屯田二十八万亩零，即给与见在之屯丁十万馀人，作为世业，公田变为私田，客丁变为编户，戍边变为土著；其遣犯毋庸释回，亦量予瘠地，一体耕种交纳。既撤绿旗之屯，当撤八旗之戍。中国驻防旗人，往者别立册籍，以别于民户回户，既有旗户名目，与回民有田籍者同，故撤之而不患无所归也，应请将将军、副都统、办事大臣、领队大臣、印房章京等一概裁撤。其驻防之满洲、索伦、锡伯、蒙古弁丁等，戍安西北路者，作为安西北路旗户；在天山北路者，作为天山北路旗户；南路者，作为南路旗户。伊犁将军所领兵最多，伊东、伊西地亦最大，出之行陈，散之原野，势便令顺，无不给之患，应与自内地驻防旗人新移到者，一体归地方官管辖。但有事不得受知县以下杖责，交纳时，应比民户回户，酌减十分之二，以偿世仆之劳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">58　</span><span class="note-term">世业：</span>可以由子孙继承的产业。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">编户：</span>编入地方户籍的居民。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">印房章京：</span>印房办理印信、文书等事务。章京是清代官名。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">索伦：</span>清代史料中的族群称谓，主要涉及鄂温克等人群，具体所指随史料而变。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">弁丁：</span>低级武官及士兵。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">行陈：</span>军事行列，陈同阵。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">世仆：</span>清代旗人对皇室世代承担效力义务的身份用语。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>屯田有屯垦的名，却没能充分发挥土地的产力。夏商周三代已远，现在想把士兵与农民的职责合起来，用私人劳力经营公田，很难做到。应把现有二十八万多亩屯田直接给现有十万多名屯丁，作为世代产业。公田变成私田，从外地调来的屯丁编入户籍，戍边者变成当地居民。遣犯不用放还，量给他们一些贫瘠土地，一样耕种纳税。</p><p>既然撤销绿营的屯垦，就应撤销八旗在各处的戍守办法。过去从内地来的驻防旗人另立册籍，与民户、回户区分。既有旗户名目，就与登记有田产的回民一样有着落，不必担心撤戍后无处归属。按此办理，将军、副都统、办事大臣、领队大臣、印房章京等职可以一概裁撤。在安西北路戍守的满洲、索伦、锡伯、蒙古各族官兵，编作安西北路旗户，在天山北路的列为天山北路旗户，在南路的列为南路旗户。</p><p>伊犁将军所属兵最多，伊东、伊西土地也最大。让这些士兵离开军阵，散居乡野，形势便利，政令也容易推行，不必忧虑无法供养。他们和从内地新迁来的驻防旗人一同归地方官管辖。若牵涉官司，知县及以下官员不得对他们施以杖刑。缴纳赋税时，比普通民户、回户酌减两成，以补偿旗人世代为皇室效力的辛劳。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">极边驻防与藩务</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>如是，则又虑其单也，应请设立办事大臣一员，驻南路极边羌、和二州之地，统领满洲兵九百名，蒙古索伦兵七百名，锡伯兵四十名，绿旗兵六百名，共计二千二百四十名，以控藩部之布鲁特、哈萨克、那木千、爱乌罕各国。掌各国之朝贡之务，铸总统西边办事大臣印一，敕文一，秩正二品，受准、回总督节制，与提督、巡抚互相节制。布政使以下，具申文，总兵官以下，带刀见，以昭威重。其驻防兵丁，于现在议裁彻者，遴留至锐者，其军装器械月饷，应照内地江宁、荆州例。岁一阅，三岁总督一阅，十岁请旨派威重大臣来西一大阅。布鲁特、哈萨克之人咸侍，是为天朝中外大疆界处。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">65　</span><span class="note-term">布鲁特：</span>清代文献对柯尔克孜相关部众的历史称谓。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">那木千：</span>清代对中亚纳曼干一带的译称。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">申文：</span>下级对上级申报的公文。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">岁一阅：</span>每年检阅一次。三年和十年的检阅另由不同官员主持。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如此办理，又要防边防力量分散薄弱。应设一名办事大臣，驻在南路最边远的羌、和二州一带，统领满洲兵九百名、蒙古与索伦兵七百名、锡伯兵四十名、绿营兵六百名，共二千二百四十名，管理与布鲁特、哈萨克、那木千、爱乌罕等边外各方的事务。这位大臣掌各地朝贡事务，铸一方‘总统西边办事大臣’印，给敕令一道，官阶正二品，受准回总督统辖，与提督、巡抚相互制约。布政使以下官员有事须具文申报，总兵以下将官佩刀晋见，用来昭示其威严地位。</p><p>现拟裁撤的戍防兵员中，挑选最精锐者留下驻防。军服、器械、月饷依内地江宁、荆州成例。每年检阅一次，每三年总督检阅一次，每十年请求皇帝派位有威望的大臣到西域作一次大检阅。布鲁特、哈萨克的人都前来观礼。这将是朝廷所设的内外大边界所在。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">二十年之效</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>以上各议，现在所费极厚，所建极繁，所更张极大，所收之效在二十年以后，利且万倍。夫二十年，非朝廷必不肯待之事，又非四海臣民望治者不及待之事，然则一损一益之道，一出一入之政，国运盛益盛，国基固益固，民生风俗厚益厚，官事办益办，必由是也，无其次也。其非顺天心，究祖烈，剂大造之力，以统利夫东、西、南、北四海之民，不在此议。谨议。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">69　</span><span class="note-term">更张：</span>调整制度、改变现状。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">祖烈：</span>祖辈创立的功业。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">剂大造之力：</span>调剂天地造化所成的有利条件。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">谨议：</span>议体文收束的敬语。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>以上各项建议，当下开销很大，设置的机构和设施很多，制度改动也很大。效果要到二十年后才会见到，届时收益将远远超过支出。二十年，朝廷未必不肯等，四海期望天下治理得好的臣民也等得及。由此调剂减增，安排人口外迁和财力转入，国运才能愈发兴盛，国基愈发稳固，民生风俗愈发丰厚，官事更加办得起来。一定要走这条路，没有同等可取的第二条。至于如何顺天意、完成祖先开创的功业、调剂天地造化之力，让东、西、南、北四海的人民共同受益，那是此议未展开的范围。谨陈此议。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">龚自珍自记</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>（议自珍筹之两年而成，恐尚有小疏略及小窒碍处，刻之以呈教于当代大人长者，幸随句签驳为感。自记。）</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">73　</span><span class="note-term">窒碍：</span>难以推行的障碍。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">签驳：</span>在文句旁逐条作签批，指出问题。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这篇议论，我筹画两年才写成。恐怕还有小的疏漏和施行上的阻碍，所以刻印出来，呈请当世前辈指教。若肯逐句批评指正，我将感激。龚自珍自记。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《西域置行省议》简体录文为底本，参照《四部丛刊》景印同治刊本《定盦文集》卷中识典古籍录文及中国哲学书电子化计划同卷 OCR。底本「若干路」依同治刊本录文订作「若乾路」，对应下句「若水路」。屯军地亩、原则官额及下文逐项拟县数字俱保留原文，所在节注明核算异同。「非辟州属之安乐县」参照同治刊本文字连读，指明南路总兵驻地不用辟州下辖的安乐县。作者自记据底本附录，参校同治刊本两种录文均止「谨议」。西域、准回、回部等保留原文历史称谓。分节、注释和今译为本阅读版所编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%A5%BF%E5%9F%9F%E7%BD%AE%E8%A1%8C%E7%9C%81%E8%AD%B0">《西域置行省议》</a>：正文底本，含作者自记。</li><li><a href="https://www.shidianguji.com/book/SBCK295/chapter/SBCK295_38">《定盦文集》卷中 · 西域置行省议</a>：《四部丛刊》景印同治刊本录文，校核乾路、职官、拟设府州县及篇末。</li><li><a href="https://ctext.org/wiki.pl?chapter=77341&amp;if=gb&amp;remap=gb">《定盦文集》卷中 · 中国哲学书电子化计划</a>：同治刊本的 OCR，用于参校小字、官署驻地及字句。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

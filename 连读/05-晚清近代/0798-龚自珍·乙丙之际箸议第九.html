@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="龚自珍"/>
+<title>乙丙之际箸议第九 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">乙丙之际箸议第九</h1>
+  <p class="book-meta">清　龚自珍</p>
+  <p class="book-intro">龚自珍将治世、乱世与衰世分开，着重辨认衰世何以看起来像治世。他从朝廷写到街巷，追问各行各业的才能怎样消磨，以及被压制者何以由求治转向求乱。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　衰世仍有治世的外观</span></a></li><li><a href="#section-002"><span>二　衰世怎样磨灭人的才能</span></a></li><li><a href="#section-003"><span>三　衰世的人才怎样转而求乱</span></a></li><li><a href="#section-004"><span>四　在局势转坏之前察觉征兆</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　衰世仍有治世的外观</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾闻深于《春秋》者，其论史也，曰：书契以降，世有三等，三等之世，皆观其才。才之差，治世为一等，乱世为一等，衰世别为一等。衰世者，文类治世，名类治世，声音笑貌类治世。黑白杂而五色可废也，似治世之太素；宫羽淆而五声可铄也，似治世之希声；道路荒而畔岸隳也，似治世之荡荡便便；人心混混而无口过也，似治世之不议。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">书契：</span>文字和文书。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">太素、希声：</span>质朴和无声。两种面貌分别令人想到《老子》所称的素朴和「大音希声」，龚氏借来写治世与衰世外观相似、成因有别。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">宫羽：</span>古代五音中的两音，这里代指声律。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">畔岸隳：</span>田界坍坏。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">不议：</span>此处与「无口过」对举，谓衰世人人避祸，外观像治世没有人非议。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我听说一位深通《春秋》的人谈论历史时这样讲：自从有了文字记载，世道可分三种，判断每一种都要看它如何对待人才。按人才的境遇，治世是一种，乱世是一种，衰世另是一种。衰世的典章、名号和人们的声音笑貌都像治世。连黑白也混在一起，五色都可以抹去，看着像治世的质朴。宫羽都乱了，五音便可以消尽，看着像治世那样少有声响。道路荒芜、田界坍塌，看着像治世那样宽广平易。人心麻木，说话都避免触犯谁，看着像治世无人议论朝政。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　衰世怎样磨灭人的才能</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>左无才相，右无才史，阃无才将，庠序无才士，陇无才民，廛无才工，衢无才商，抑巷无才偷，市无才驵，薮泽无才盗，则非但尟君子也，抑小人甚尟。当彼其世也，而才士与才民出，则百不才督之缚之，以至于僇之。僇之非刀，非锯，非水火，文亦僇之，名亦僇之，声音笑貌亦僇之。僇之权，不告于君，不告于大夫，不宣于司市。君大夫亦不任受，其法亦不及要领，徒僇其心。僇其能忧心，能愤心，能思虑心，能作为心，能有廉耻心，能无渣滓心。又非一日而僇之，乃以渐，或三岁而僇之，十年而僇之，百年而僇之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">阃：</span>门槛，引申为国门之外的军事指挥权，这里指军中。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">庠序：</span>古代学校。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">廛：</span>市井居民所居或经商之处。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">驵：</span>音 zǎng，本指马匹经纪，这里指交易中介。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">尟：</span>音 xiǎn，同「鲜」，少。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">僇：</span>音 lù，可指羞辱或杀戮，此处用作摧折精神。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">要领：</span>「要」通「腰」，领是颈。此处关涉腰斩、砍头等有形刑罚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>朝廷左侧没有能干的宰相，右侧没有能干的史官。军中没有能干的将帅，学校没有出色的读书人，田里没有能干的农民，街坊没有出色的工匠，通衢没有能干的商人。就连里巷没有有本事的窃贼，市场没有高明的交易中介，湖沼草泽也没有有本事的强盗。这一来，连有能耐的小人物也和君子一样稀少了。在那样的世道，有才能的读书人和平民一旦冒头，一大群庸人就来管束他们、捆住他们，直到把他们摧折了。用来摧折人的手段遍布典章、名号乃至声音笑貌，用不着刀锯水火。这种摧折人的权力，用不着向国君或大夫申明，也不向管市场的官员宣告。国君和大夫也不会承担责任。这套办法用不着动人身体，只要损害他的心。让他不能忧虑，不能愤慨，不能思考，不能行动，没有羞耻心，也守不住清明纯正的心。这些变化是逐步发生的，有的三年，有的十年，有的上百年。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三　衰世的人才怎样转而求乱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>才者自度将见僇，则蚤夜号以求治。求治而不得，誖悍者则蚤夜号以求乱。夫悖且悍，且睊然眮然以思世之一便己，才不可问矣，曏之伦聒有辞矣。然而起视其世，乱亦竟不远矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">蚤夜：</span>从早到晚。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">誖悍：</span>乖戾强悍。下文的「悖」与「誖」义同。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">睊然眮然：</span>睊读 juàn，眮读 tóng，写侧目怒视、张目观望的样子。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">曏之伦：</span>先前那一群人，指压制人才的庸人。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">聒有辞：</span>喧嚷着提出借口或辩辞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有才能的人料想自己会遭到摧折，就日夜呼喊，想把世道整治好。盼不到好的治理，性情暴烈的人就日夜呼喊，盼望动乱。到了乖戾强悍、怒目四顾，只盼世道出现一次对自己有利的变化的地步，他的才干如何已无须追问，先前压制他的那一群人又能拿出一套说辞喧嚷了。可起身看看那时的世道，天下大乱也终究近了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">四　在局势转坏之前察觉征兆</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故智者受三千年史氏之书，则能以良史之忧忧天下。忧不才而庸，如其忧才而悖；忧不才而众怜，如其忧才而众畏。履霜之屩，寒于坚冰；未雨之鸟，戚于漂摇；痺痨之疾，殆于痈疽；将萎之华，惨于槁木。三代神圣，不忍薄谲士勇夫，而厚豢驽羸，探世变也，圣之至也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">履霜之屩：</span>屩音 juē，草鞋。化用《周易·坤》「履霜，坚冰至」，由初霜预见严寒。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">未雨之鸟：</span>用《诗经·鸱鸮》鸟在风雨前修巢的意象。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">痺痨：</span>麻痹、虚劳一类不易骤见的病症，与外露的痈疽相对。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">谲士：</span>能审势机变之士。这里着眼于能打破庸常的人。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">驽羸：</span>驽马和弱畜，这里比喻庸弱无能之人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此，有识之士读到史家留下的三千年记录，就能有良史的忧患意识，替天下担忧。他们担心无才又平庸的人，就像担心有才而走向乖戾的人。他们担心众人怜惜无才者，就像担心众人畏惧有才者。穿草鞋踏上初霜，比踩到坚冰更让人感到寒意。鸟在雨前为巢担忧，比风雨中亲见巢摇更急切。麻痹虚劳的病根，比外露的痈疽更危险。渐渐枯萎的花，比已经干枯的木头更令人难受。夏商周三代的圣人不肯轻慢能应变、有勇气的人，也不愿优待那些庸弱的人。他们察见世道变化的迹象，这才是圣明到了极处。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据识典古籍《四部丛刊》本《定盦文集》录文，转简并分节。维基文库《龚自珍集》卷一的若干字形有误，本篇采底本「睊然眮然」「曏之伦聒有辞」「履霜之屩」「痺痨」。「僇」「尟」「箸」保留原字。原文「誖悍」和下文「悖且悍」从底本各保留。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK295/chapter/SBCK295_13">《定盦文集·乙丙之际箸议第九》</a>：《四部丛刊》本录文，原文及篇界。</li><li><a href="https://zh.wikisource.org/zh-hans/%E9%BE%94%E8%87%AA%E7%8F%8D%E9%9B%86/%E5%8D%B71">《龚自珍集》卷一</a>：乙丙之际箸议第九，对校录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%91%A8%E6%98%93/%E5%9D%A4">《周易·坤》</a>：核对霜与坚冰的原始语境。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%A9%A9%E7%B6%93/%E9%B4%9F%E9%B4%9E">《诗经·鸱鸮》</a>：核对鸟修巢御风雨的典故。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

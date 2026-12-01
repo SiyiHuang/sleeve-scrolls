@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="桓宽"/>
+<title>盐铁论·力耕 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+2B62A,U+2B62C;font-display:swap;}
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAQUAA0AAAAABnAAAAPFAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYRNHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhuGBRGFzEL8OMhNWXdoK3PootEQH8uiinB23GVZXUyhiiji4Ws/9ufuohZNEonpIlZNIp4IiRKZDl9L+t2rdrP3o3/5Dtmu7QplLKV8+GCOlZa18679vu2GHGIeIYm7huivE7ev+M/fO+1S2QQaE3O7veZp8tPsdWvztE+Y6A/X1HBiYGlAgVm22ZADo4cws/TYiEUQe7U4lCRKBJXfMUq622KlBXutEVbAii2kMlaiYmUaVqZjWcaTC8uauQ2Um+n/pIritiapjsxEkCWphd9JTWQjRkFBJYQNbf0Xu+VWM030op7UYtf7uLGSaleYrzTZ3xqseu9zyJKM3SY/R1Wb4dS6qu8I1N5RkBIlpKgRxreII/XgH64qDSBb2BgWvPHduYmNMQl6STKyVtoVLS5Nz836CyYWRpYGVvrWujfbt8EeRDZ/1D3YGO6kIa7KsVRze3Nnc1tTj9vQ1dzR1Ana4UI3QF+w2G4XXgwNdgCs61xK46TjNxXMsyGWZq+vs62I3Z74Bw9BbDd4Tyyv7ySiArY02xmu9K33r/dt9HdUp9g4O+dknSvSsv7UHrZ7KqjkXmrEU/8PmNtoSip31PRsebG+2z8cX64f919gEbgQlWmmM/mSu6Hv76hrNlzY2lnfW9qfO5g6HD/pGAJs7QlkQHSO9J13X6VWkqIousnZ3KZQL9zt3enddrT1rht9G/3r/WsDbbUn0WmXpeSJ0gESpIKPYX00Go6qvFyHqAkZw7OzhzNQwI6Fw4Uvhifjs/nF+mx/cb66X72v/vny/SvEOcb2UmwbdiayIYQnzs2xCqndhavvxFk3LfiLFBWq9GulnpjaPITqk12JhVpaKApkec7vYwAi3aZTYD40EFv6UzNAieZOkmzOn2wDFDfIStFIvuIAAuJb+oVOakE+5VOJtNCogleHvxVISE9fHK4lBCrK71cd6mNvaia/VeT8GV6euT/kvKHiMt/nZiBLIBhQ4XOBy7iy6YZIwhaAFZB0hSMMR0kl1sBpJPTajyR1rq05ZS2RSKkboUiZzrCszlhg/Xr1GtGl+/cZha0Q2CkYJ1g8VneC5pYJsH0sGsPEeAEkNISBBYmPuh0QGGQBhjwwkOmKIqvuSERDMxPgNTiGoUCzZD0OG9Wt14BeExgykwcVC6xP0B2yYrhkUHSHRwoTKYQNoX4aYsOQ++WYAdiiJceWbNqxa8uSbYcDntasaoYJAcW4nhp9c5xWyDQvrSfAekDEiOgmf1Uk0ADFc4NadzRQff1P7h/Nn60ZzY8QU6OeT+0DAAAA) format("woff2");unicode-range:U+2B3CB;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">盐铁论·力耕</h1>
+  <p class="book-meta">西汉　桓宽</p>
+  <p class="book-intro">大夫以丰歉调剂、货物流通和边地交换为例，维护均输等措施。文学从农业储备谈起，追问贸易与奢好会不会耗掉百姓的衣食。全篇保留双方三轮应答。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>大夫｜储积可以兼备灾与兵</span></a></li><li><a href="#section-002"><span>文学｜仓储须靠耕种充实</span></a></li><li><a href="#section-003"><span>大夫｜富国有多种路径</span></a></li><li><a href="#section-004"><span>文学｜珍异物的代价</span></a></li><li><a href="#section-005"><span>大夫｜都市富在交通会聚</span></a></li><li><a href="#section-006"><span>文学｜治世仍须靠劳动</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">大夫｜储积可以兼备灾与兵</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>大夫曰：“王者塞天财，禁关市，执准守时，以轻重御民。丰年岁登，则储积以备乏绝；凶年恶岁，则行币物；流有馀而调不足也。昔禹水汤旱，百姓匮乏，或相假以接衣食。禹以历山之金，汤以庄山之铜，铸币以赎其民，而天下称仁。往者财用不足，战士或不得禄，而山东被灾，齐、赵大饥，赖均输之畜，仓廪之积，战士以奉，饥民以赈。故均输之物，府库之财，非所以贾万民而专奉兵师之用，亦所以赈困乏而备水旱之灾也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">塞天财：</span>把山泽所生资源置于管制之下。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">关市：</span>市场及出入关卡。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">轻重：</span>根据物资多寡、价格贵贱调剂。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">岁登：</span>年成好，「登」指成熟。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">相假：</span>彼此借贷。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">赎其民：</span>为百姓赎困。另一录文作「赠其民」。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">山东：</span>此处泛指汉代关东地区。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">均输：</span>在郡国组织实物输纳和转运，亦可调货运销。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>大夫说，王者管控天然物产，规制关卡和市场，拿准物价，掌握时机，用货物的轻重贵贱治理百姓。丰年庄稼收成好，就积储起来以防匮乏断绝。灾荒年岁，就使钱币和物资流通，从有余的地方补助不足的地方。从前禹时有大水，汤时有大旱，百姓匮乏，有人彼此借贷以接济衣食。禹用历山的金属，汤用庄山的铜，铸钱为百姓解困，天下称他们仁德。前些时候国库财用不足，有的士兵得不到俸给，关东又受灾，齐、赵闹大饥荒，靠均输的储备和粮仓的积存，战士才有给养，饥民才得到赈济。所以均输的货物、府库的资财，并非用来和天下人做买卖，专给军队使用，也可以救济匮乏，防备水旱灾害。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">文学｜仓储须靠耕种充实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文学曰：“古者，十一而税，泽梁以时入而无禁，黎民咸被南亩而不失其务。故三年耕而余一年之蓄，九年耕有三年之蓄。此禹、汤所以备水旱而安百姓也。草莱不辟，田畴不治，虽擅山海之财，通百末之利，犹不能赡也。是以古者尚力务本而种树繁，躬耕趣时而衣食足，虽累凶年而人不病也。故衣食者民之本，稼穑者民之务也。二者修，则国富而民安也。诗云：‘百室盈止，妇子宁止’也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">十一而税：</span>取十分之一为税。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">泽梁：</span>湖泽和捕捞处所。「梁」为捕鱼的堰。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">被南亩：</span>遍布田亩，从事耕作。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">草莱：</span>荒草地。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">百末：</span>各种末业，识典《四部丛刊》录文作「百味」。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">趣时：</span>赶着农时，「趣」通「趋」。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">百室盈止：</span>形容各家仓廪充实。出《诗经·周颂·良耜》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文学说，从前十份收一份税，到了合适时节，百姓可以进入湖泽捕鱼，并无禁令。他们遍布田间耕作，都没有荒废正业。所以耕种三年还剩下一年的储备，耕种九年就有三年的储备。这便是禹、汤用来防备水旱、安定百姓的办法。如果草地没开垦，田畴没整治，即使独占山海里的财货，通行各种末业所获利益，还是养不起百姓。所以古人看重劳动，努力从事根本产业，种植便繁盛，亲自耕种又赶上时节，衣食便充足，即使接连遇到坏年成，人也不会陷于困苦。因此衣食是百姓生活的根本，耕种收获是百姓的正业。这两件事办好了，国家富足、百姓安定。《诗》说：「众多家庭收成充盈，妇女儿童都安宁。」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">大夫｜富国有多种路径</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>大夫曰：“贤圣治家非一宝，富国非一道。昔管仲以权谲霸，而纪氏以强本亡。使治家养生必于农，则舜不甄陶而伊尹不为庖。故善为国者，天下之下我高，天下之轻我重。以末易其本，以虚荡其实。今山泽之财，均输之藏，所以御轻重而役诸侯也。汝、汉之金，纤微之贡，所以诱外国而钓胡、羌之宝也。夫中国一端之缦，得匈奴累金之物，而损敌国之用。是以骡驴馲驼，衔尾入塞，驒𫘬𫘪马，尽为我畜，鼲貂狐貉，采旃文罽，充于内府，而璧玉珊瑚琉璃，咸为国之宝。是则外国之物内流，而利不外泄也。异物内流则国用饶，利不外泄则民用给矣。诗曰：‘百室盈止，妇子宁止。’”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">权谲：</span>权变谋略。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">纪氏：</span>纪国。传为因其他国侵逼而亡，另有版本作「范氏」。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">甄陶：</span>烧制陶器。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">以虚荡其实：</span>以看起来不关生活根本的物资，交换对方的实在资财。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">汝、汉：</span>汝水、汉水流域。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">一端之缦：</span>一段没有花纹的丝织物。「端」是布帛计量单位。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">馲驼：</span>骆驼。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">驒𫘬𫘪马：</span>古称野马与骏马，后两字也写作「騱驊」。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">鼲：</span>读 hún，一种鼠类，其皮可为裘。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">采旃文罽：</span>有颜色的毛毡和带纹饰的毛织物。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>大夫说，圣贤治理一家不靠一种财货，使国家富足也不靠一种办法。从前管仲用权变谋略使齐称霸，纪氏致力农业却亡国。假如治理家庭、养活自己必须只靠农业，舜便不会做陶器，伊尹也不会做厨师。善于治理国家的人，别人看轻的东西，我们抬高它的价值，别人不看重的东西，我们看重。用我们经营的末业产品换取对方的生活资料，用我们看来不实用的货物换取对方实际有用之物。如今山泽的财货、均输的积藏，用来调控贵贱，使诸侯受我们支配。汝、汉地方的金属、细小的贡物，可以招引外国人，换得胡、羌的贵重财物。中原一段无纹的丝织品，能换来匈奴价值几金的东西，并减少对方国家的可用物资。这样一来，骡驴和骆驼接连走进边塞，野马与健马都成为我们畜养的牲口，鼠貂狐貉的皮、有色毛毡和带纹饰的毛织品填满内府，璧玉、珊瑚、琉璃都成了国家的宝物。外国物资流入本国，利益不往外流。外物入内，国家用度就宽裕，利益不向外流，百姓用度就充足。《诗》说：「众多家庭收成充盈，妇女儿童都安宁。」</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">文学｜珍异物的代价</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文学曰：“古者，商通物而不豫，工致牢而不伪。故君子耕稼田鱼，其实一也。商则长诈，工则饰骂，内怀窥窬而心不怍，是以薄夫欺而敦夫薄。昔桀女乐充宫室，文绣衣裳，故伊尹高逝游薄，而女乐终废其国。今骡驴之用，不中牛马之功，鼲貂旃罽，不益锦绨之实。美玉珊瑚出于昆山，珠玑犀象出于桂林，此距汉万有馀里。计耕桑之功，资财之费，是一物而售百倍其价也，一揖而中万钟之粟也。夫上好珍怪，则淫服下流，贵远方之物，则货财外充。是以王者不珍无用以节其民，不爱奇货以富其国。故理民之道，在于节用尚本，分土井田而已。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">豫：</span>此处义近欺诈、作伪。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">饰骂：</span>掩饰次劣工艺，文中与「长诈」对举。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">窥窬：</span>暗自窥觊。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">薄：</span>通「亳」，商汤相关的地名。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">不中：</span>比不上，不抵。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">一揖：</span>一番拱手交接，指一次交易。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">万钟：</span>钟是容量单位，万钟极言粮食之多。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">井田：</span>以井字形地界分区的古制说。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文学说，从前商人使货物相通而不耍欺诈，工人把器物做得牢靠而不造假。在君子看来，耕种、打猎、捕鱼，同样都能提供实际有用的东西。后来商人滋长欺诈，工人用表面装饰掩盖劣质，暗中窥取别人利益，心里并不惭愧。浅薄者于是欺诈，敦厚者也变得刻薄。从前桀的宫室里满是女乐，她们穿着绣衣，伊尹于是远走到亳，女乐最终使桀废亡了国家。如今骡驴的功用比不上牛马，鼠貂皮、毛毡和花纹毛织物也不能增加锦绢厚丝的实用。美玉、珊瑚出于昆山，珠子、犀角、象牙出于桂林，那些地方距离汉地一万多里。算上耕蚕的劳动、资财的费用，一件物品就要付出超过它百倍的代价，一拱手成交，就抵得上万钟粮食。上面的人喜好奇珍异物，奢侈的穿戴风气就传到下面。看重远方的物品，本国财货便流到国外。所以王者不把无用之物当宝物，以约束百姓的消费。不爱惜奇货，把财力留给国家。所以治理民众的方法，在于节用、看重农业，分定土地，实行井田罢了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">大夫｜都市富在交通会聚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>大夫曰：“自京师东西南北，历山川，经郡国，诸殷富大都，无非街衢五通，商贾之所凑，万物之所殖者。故圣人因天时，智者因地财，上士取诸人，中士劳其形。长沮、桀溺，无百金之积，跖𫏋之徒，无猗顿之富，宛、周、齐、鲁，商遍天下。故乃商贾之富，或累万金，追利乘羡之所致也。富国何必用本农，足民何必井田也？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">街衢五通：</span>交通四通八达，「五」形容通达方向多。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">凑：</span>汇聚。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">上士取诸人：</span>高明的人从别人的生产和交换取得利益。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">长沮、桀溺：</span>《论语·微子》所载并耕的隐者。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">跖𫏋：</span>盗跖、庄蹻，古书以其为强横聚众者。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">猗顿：</span>战国时代的著名富商。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">乘羡：</span>利用富余物资及地域价差。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>大夫说，从京城往东南西北，经过山河、郡国，那些富庶的大城市，无一不是道路通达、商贾会聚、各种货物增多的地方。所以圣人顺着天时，智者利用地方物产，上等人从别人的活动获利，中等人亲自劳作。长沮、桀溺这样的耕者没有百金积蓄，盗跖、庄蹻那类人没有猗顿那么富有，宛、周、齐、鲁的商人却遍布天下。所以商人的财富，有的累到万金，这是追逐利润、借助物资盈余造成的。要使国家富裕，何必一定只靠务农？要使百姓用度充足，何必一定实行井田？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">文学｜治世仍须靠劳动</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文学曰：“洪水滔天，而有禹之绩，河水泛滥，而有宣房之功。商纣暴虐，而有孟津之谋，天下烦扰，而有乘羡之富。夫上古至治，民朴而贵本、安愉而寡求。当此之时，道路罕行，市朝生草。故耕不强者无以充虚，织不强者无以掩形。虽有凑会之要，陶、宛之术，无所施其巧。自古及今，不施而得报，不劳而有功者，未之有也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">41　</span><span class="note-term">宣房：</span>汉武帝时黄河瓠子决口堵合后所筑之宫，代指其治河工程。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">孟津：</span>黄河渡口，周武王会师之地。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">乘羡之富：</span>利用时局动荡、物资盈缺而获得的财富。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">市朝生草：</span>街市和聚集场所因少有人到而长草。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">陶、宛之术：</span>陶地和宛地商贾经营之术。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文学说，洪水漫天，才有大禹的治水功绩。黄河泛滥，才有宣房的堵河工程。商纣暴虐，才有在孟津会合讨伐的谋划。天下纷乱，才有依靠物资盈余牟利的富裕。上古治理得最好的时候，民风朴实，看重农业，安然自得，很少向外求取。当时道路上少人来往，市场和集会场所都长了草。不努力耕种就没粮食填饱肚子，不努力织布就没衣服遮住身体。即使有容易聚货的要地，有陶、宛商人的经营办法，也没地方施展。从古到今，没有出力就得到报偿，没有劳动就有功效的，还从未有过。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《盐铁论》卷一《力耕第二》为工作底本，保留三轮问答。对校识典古籍《四部丛刊》录文，底本「庄山」「赎其民」「百末」分别作「严山」「赠其民」「百味」。本册依底本，按支援百姓的语境译「赎」，按文学重本抑末的讨论译「百末」。本篇《诗》句可核《周颂·良耜》。</p><p>本书由桓宽整理、推衍昭帝时盐铁会议的辩论文字。大夫与文学是发言者身份，「纪氏以强本亡」等例证和边贸利害分别由双方提出。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E9%B9%BD%E9%90%B5%E8%AB%96/%E5%8D%B701#力耕第二">《盐铁论》卷一·力耕第二</a>：工作底本</li><li><a href="https://www.shidianguji.com/book/SBCK055/chapter/SBCK055_5">《盐铁论》力耕第二，识典古籍</a>：《四部丛刊》录文，参校文字</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>强兵策第十 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">强兵策第十</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">读兵法与临事应变</span></p>
+  <p class="book-intro">本篇以儒者读六经比将领读兵书，用韩信和赵括的不同经历说明，读过兵法、善于论兵和能在实际变化中作判断是三件事。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>兵书与将才</span></a></li><li><a href="#section-002"><span>成说不能尽当世之变</span></a></li><li><a href="#section-003"><span>潍水和井陉的两例</span></a></li><li><a href="#section-004"><span>赵括与纸上读法</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">兵书与将才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>将之有兵法，犹儒之有六经也。儒莫不读六经而知道者鲜矣；将莫不读兵法而适变者鲜矣。世一贤士，犹为踵武，国一贤将，犹为比肩。其故何也？性生于内，而学成于外，非学问之能移性也。水之湍者，决之也，而聚郑白之工，不能以流涸泽；刃之芒者，礲之也，而尽南山之石，不能以利铅刀。本之不善，末无及也。然值承平之世，言尧、舜者皆可以为善；当有事之际，学孙、吴者未必能应敌，缓急之势异也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">踵武：</span>踏着前人的足印，这里说接踵而来。武指足迹。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">郑白：</span>郑国渠、白公渠，分别由郑国、白公主持开凿。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">礲：</span>读 lóng，磨砺。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>将领有兵法，如同儒者有六经。儒者都读六经，懂得道的却少；将领都读兵法，能适应变化的也少。一世出一个贤士，已经算贤士接踵出现；一国有一个贤将，已经算贤将并肩而立。原因是什么？才性生在内，学问成在外，学问不能把一个人的天性改变。湍流只需放开就能奔涌，集齐开郑国渠、白公渠的工匠，也不能使干涸的水泽流动；利刃只要磨一磨就锋利，用尽南山的磨石，也不能使铅刀变利。根本不好，单治枝末便无济于事。然而太平之世，谈论尧舜的人都可以被认为好；战事起来，学过孙武、吴起的人未必能应敌。只因事态的缓急不同。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">成说不能尽当世之变</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫兵者诡道，有形或不可视，有声或不可听，合散如雷电，隐见如鬼神，而欲以昔人之余论，既往之陈迹，拟议于其间，不亦难乎？苟非有高世之识，出类之才，动如循环，一步百变者，其孰能与于此哉？楚、汉之时，诸将多矣，唯韩信起于饿隶，战而必胜，攻而必取，未尝败北者，何也？岂其兵法皆众人之所未学者乎？盖其用之非众人之所及也。是谓反兵法而用兵法也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">饿隶：</span>对韩信早年困饿卑微处境的形容。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">反兵法而用兵法：</span>韩信所取战法有时违背兵书成文规例，仍合于兵书讲的因势用兵。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>用兵多有诡变，有形却可能无法看见，有声却可能无法听见，聚散如同雷电，隐现如同鬼神。要拿从前的人留下的议论和已经过去的旧迹，在其中揣测比量，岂不困难？如果没有超出世人的识见、出类拔萃的才能，不能运转如循环、每迈一步就应对百种变化，谁能参与其事？楚汉相争时将领很多，唯独韩信从困饿地位低微的人中崛起，战必胜、攻必取，不曾败逃，为什么？难道他所学的兵法别人都没有学过吗？是他运用兵法的功力别人赶不上。这就叫看似违反兵法，而实际是在运用兵法。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">潍水和井陉的两例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>兵法曰：绝水必远水，客绝水而来，迎之于水内，令敌半渡而击之，利。欲战，无附于水而迎客也。及信与龙且夹潍水阵，乃夜令人为万余囊，盛沙壅水上流，引军半渡，击龙且，佯不胜，还走，龙且果喜，曰：固知信怯也。此反半渡之文也，而卒以胜者，杂于利而务可伸，杂于害而患可解也。兵法右背山陵，前左水泽。而信攻赵，未至井陉口，乃使万人先行，出背水阵，赵军望见大笑之。此反前左之文，而卒以胜者，陷之死地而后生，投之亡地而后存也。反其显而用其微，人以为拙，已以为工，智者不能与其谋，巧者不能同其伎。用兵若此，可以言学矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">绝水：</span>横渡河流。参《孙子·行军》，该篇「迎之于水内」前有「勿」字，李觏所引的两个版本均无此字。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">龙且：</span>项羽部将，且读 jū。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">井陉：</span>古关隘，陉读 xíng。井陉之战为韩信击赵之役。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>兵法说：过了河必须离开河边。敌从对岸渡河来，在水中迎击，不如等对方渡到一半再打，这样有利。自己要打仗，也不要贴着水边去迎敌。到韩信和龙且隔潍水列阵时，他却在夜间令人备了一万多个袋子，装沙堵住上游，引兵渡到一半去攻龙且，假装不胜，掉头便跑。龙且果然高兴，说早知道韩信胆怯。韩信这一做法和半渡而击的成文规则相反，最后却胜了。就像兵法说的，考虑不利时兼看有利条件，事情可以开展；考虑有利时兼看不利因素，祸患可以解开。兵法说，右翼和背后依山丘，前方和左翼临水泽。韩信打赵国，还没到井陉口，就派一万人先出列成背水阵。赵军远见，大笑。这又是反过来用前左有水的成文规定而取胜，因为把人放到死地才会奋起求生，把人投入将亡之地才有机会生存。反着用明面的文句，实际取它隐微的义理。别人以为笨拙，他却知道这是巧法。机智的人猜不透他的谋划，善于用技巧的人也未必掌握他这种方法。这样用兵，才谈得上学懂了兵法。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">赵括与纸上读法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今以众人之识，读众人之书，而求以胜彼，亦已疏矣。昔赵奢之子括，自少时学兵法，言兵事以天下莫能当。尝与其父言兵事，奢不能难，然不谓善。括母问奢其故。奢曰：兵，死地也，而括易言之。使赵不将括则已，若必将之，破赵军者，必括也。及孝成王使括为将，蔺相如曰：王以名使括，若胶柱而鼓瑟耳。括徒能读其父书传，不知合变也。赵王弗听，故有长平之败。乃知有将才者必习兵法，习兵法者不必有将才，况以言取人，孔子病诸。兵战之场，立尸之地，固明主所宜留意也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">胶柱而鼓瑟：</span>把可移动的瑟柱粘牢，便不能调音，用以比喻拘守成法、不知变通。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">长平：</span>秦赵长平之战，赵括率领的赵军战败。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">病诸：</span>以此为弊病。此处讥只凭言辞选任其人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今拿普通人的见识去读人人都能读的书，便想凭此打败对方，也太疏阔了。从前赵奢的儿子赵括从小学习兵法，谈起兵事，好像天下没人辩得过他。他曾同父亲谈兵，赵奢驳不倒他，却不认为他好。赵括的母亲问赵奢原因，赵奢说：军事是置人于死地的事，赵括却说得轻易。赵国不让他当将领便罢，若一定要他领兵，使赵军覆败的必定是他。等孝成王果然要用赵括为将，蔺相如说：王凭名声任用赵括，好比用胶粘住瑟柱来弹瑟。赵括只会读他父亲传下的兵书，不知道如何随现实变化。赵王不听，以致长平兵败。于是知道，有将才的人必定学习兵法，学习兵法的人并不一定有将才。何况只凭言辞来取人，就连孔子也认为这是弊病。战场是人陈尸之地，的确是明主应当留心的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文取《旴江集》四库本卷十七，参校四部丛刊明刊录文和识典所列标点。按文意分节，字形以简体通行字为主。「半渡而击之利欲战」依《孙子·行军》意断作「半渡而击之，利。欲战」。李觏文两本的「迎之于水内」均无「勿」，依底本保留，今译参照所引兵书解其句意。尾句「以言取人，孔子病诸」参《史记·仲尼弟子列传》断句。今译和随文注为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/旴江集_%28四庫全書本%29/卷17">《旴江集》四库全书本卷十七</a>：底本，四库本录文</li><li><a href="https://wk.100ke.info/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十七">四部丛刊景明刊《直讲李先生文集》卷十七</a>：参校旧本录文</li><li><a href="https://www.shidianguji.com/book/NA13087/chapter/1m8pdxfuon6di">明刊《直讲李先生文集》卷十七</a>：识典古籍所收原版及标点录文</li><li><a href="https://www.shidianguji.com/book/SBCK063/chapter/SBCK063_18">《孙子兵法·行军篇》</a>：关于渡水的原引与异文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

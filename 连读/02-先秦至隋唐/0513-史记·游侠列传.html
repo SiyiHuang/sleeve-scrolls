@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="司马迁"/>
+<title>史记·游侠列传 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">史记·游侠列传</h1>
+  <p class="book-meta">西汉　司马迁<span class="book-subtitle">《史记》卷一百二十四·全篇</span></p>
+  <p class="book-intro">篇首引用韩非对游侠的指责。司马迁随后转向受助者的处境，区分守诺救急的人与侵凌弱者的豪强。读到郭解案，可比较史家、地方豪士和执法者怎样判断同一人的影响与责任。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>守信救急与法度</span></a></li><li><a href="#section-002"><span>布衣之侠如何得名</span></a></li><li><a href="#section-003"><span>朱家、田仲与剧孟</span></a></li><li><a href="#section-004"><span>郭解早年与外甥之死</span></a></li><li><a href="#section-005"><span>乡里的声望与权力</span></a></li><li><a href="#section-006"><span>迁徙、追捕与定罪</span></a></li><li><a href="#section-007"><span>后起游侠与太史公评</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">守信救急与法度</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩子曰：「儒以文乱法，而侠以武犯禁。」二者皆讥，而学士多称于世云。至如以术取宰相卿大夫，辅翼其世主，功名俱著于春秋，固无可言者。及若季次、原宪，闾巷人也，读书怀独行君子之德，义不苟合当世，当世亦笑之。故季次、原宪终身空室蓬户，褐衣疏食不厌。死而已四百余年，而弟子志之不倦。今游侠，其行虽不轨于正义，然其言必信，其行必果，已诺必诚，不爱其躯，赴士之阨困，既已存亡死生矣，而不矜其能，羞伐其德，盖亦有足多者焉。</p><p>且缓急，人之所时有也。太史公曰：昔者虞舜窘于井廪，伊尹负于鼎俎，傅说匿于傅险，吕尚困于棘津，夷吾桎梏，百里饭牛，仲尼畏匡，菜色陈、蔡。此皆学士所谓有道仁人也，犹然遭此菑，况以中材而涉乱世之末流乎？其遇害何可胜道哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">儒以文乱法：</span>语见《韩非子·五蠹》，该段以法令是否能有效施行为衡量标准。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">褐衣疏食不厌：</span>「厌」读 yàn，通「餍」，吃饱。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">不爱其躯：</span>不吝惜自身的性命。「爱」为吝惜。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">存亡死生：</span>使将亡的人存活，让将死的人得生。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">足多：</span>值得称道。「多」是赞美。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">缓急：</span>此处偏指紧急、危难。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">傅说：</span>商代人物。「说」读 yuè。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩非说：「儒者用文辞与学说扰乱法令，游侠凭武力触犯禁令。」两者都受了讥评，可是有学问的人在世上多受称誉。至于有人凭学问才术做了宰相、卿大夫，辅佐当世的君主，功绩声名一齐载入史册，自然无需再说。季次、原宪一类人，出身平民，读书而有独守操行的君子之德，坚持道义，不随便迎合时俗，当世的人也取笑他们。所以季次、原宪一生住着空屋，门用蓬草编成，穿粗衣，吃粗食也难得饱。两人去世已经四百多年，后学还不断记述他们。如今的游侠，所作所为虽不合公认的正道，可是说话一定守信，办事一定果决，答应了就一定兑现，不吝惜自己的性命，奔赴别人的危困。救了将死的人，护住了将亡的人，却不夸耀自己的本领，以表白自己的恩德为耻。他们也有值得称道的地方。</p><p>人遇到急难，也是时有的事。太史公说：从前虞舜在井里、粮仓中受困，伊尹曾背着炊具，傅说隐没在傅险，吕尚在棘津困顿，管夷吾戴过脚镣手铐，百里奚喂过牛，孔子在匡地受惊，在陈、蔡之间饥饿得面黄。他们都是读书人所说的有道的仁人，尚且遇上这些灾难，何况是平常才具的人，落在乱世的末流之中呢？他们碰上的祸害怎么说得完呢！</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">布衣之侠如何得名</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>鄙人有言曰：「何知仁义，已飨其利者为有德。」故伯夷丑周，饿死首阳山，而文武不以其故贬王；跖、蹻暴戾，其徒诵义无穷。由此观之，「窃钩者诛，窃国者侯，侯之门仁义存」，非虚言也。</p><p>今拘学或抱咫尺之义，久孤于世，岂若卑论侪俗，与世沈浮而取荣名哉！而布衣之徒，设取予然诺，千里诵义，为死不顾世，此亦有所长，非苟而已也。故士穷窘而得委命，此岂非人之所谓贤豪间者邪？诚使乡曲之侠，予季次、原宪比权量力，效功于当世，不同日而论矣。要以功见言信，侠客之义又曷可少哉！</p><p>古布衣之侠，靡得而闻已。近世延陵、孟尝、春申、平原、信陵之徒，皆因王者亲属，借于有土卿相之富厚，招天下贤者，显名诸侯，不可谓不贤者矣。比如顺风而呼，声非加疾，其埶激也。至如闾巷之侠，修行砥名，声施于天下，莫不称贤，是为难耳。然儒、墨皆排摈不载。自秦以前，匹夫之侠，湮灭不见，余甚恨之。以余所闻，汉兴有朱家、田仲、王公、剧孟、郭解之徒，虽时扞当世之文罔，然其私义廉絜退让，有足称者。名不虚立，士不虚附。至如朋党宗彊比周，设财役贫，豪暴侵凌孤弱，恣欲自快，游侠亦丑之。余悲世俗不察其意，而猥以朱家、郭解等令与暴豪之徒同类而共笑之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">钩：</span>衣带上的钩，用作所窃之物的例子。这段引语又见《庄子·胠箧》。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">侪俗：</span>与时俗为伍。「侪」读 chái。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">予：</span>此处据上下文按「与」理解。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">延陵：</span>通常指延陵季子；《集解》引有「延陵生」的材料，并说明尚难定为同一人。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">声施：</span>名声传播。「施」依《索隐》读 yì。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">文罔：</span>法网。罔通「网」。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">比周：</span>结党而互相勾连。「比」读 bì。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>乡野有句话说：「谁管什么仁义？自己从他那里得到好处，就说他有德。」伯夷鄙视周朝，在首阳山饿死，周文王、武王却并没有因此失去王的称号。盗跖、庄蹻凶暴，他们的追随者却没完没了地颂扬他们讲义气。由此看来，「偷个带钩就要被处死，窃取一国却能成为诸侯，诸侯家中倒聚集着讲仁义的人」，这话并非凭空说的。</p><p>眼下拘守旧学的人，有的抱住一点小节，长久不见容于世，哪里比得上放低自己的主张、合于时俗，跟着世道浮沉而取得好名声呢！至于平民中的游侠，处理取舍往来，郑重作出承诺，义气传到千里之外，愿意为人而死，不顾世俗怎么看。他们也有自己的长处，并不是随便这样做的。所以士人走投无路，还能找到人托付性命，对方不就是人们所说的贤能豪杰吗？真要把乡里游侠与季次、原宪放在一起，比较影响力和能力，看他们给当世带来的实际效用，二者便不能相提并论。总之，要从做成的事看他的话是否可信，侠客的道义又怎能轻视呢！</p><p>古代平民游侠的事，已经无法得知。距今较近的延陵、孟尝、春申、平原、信陵等人，倚靠王族亲属的身份或关系，凭借拥有封地的卿相所享的丰厚财力，招纳天下贤士，名扬诸侯，当然也是有才德的。这好比顺风呼喊，嗓门没有变大，是风势把声音传得更远了。街巷里的游侠磨炼操守、砥砺声誉，名声传到天下，人们都称赞他们贤良，这才难得。然而儒家和墨家都把他们排斥在外，不加记载。秦朝以前，平民游侠的事迹泯灭无闻，我很遗憾。据我听说，汉朝兴起以后，有朱家、田仲、王公、剧孟、郭解这一类人。他们虽然有时触犯当世的法网，但在私人交往中讲道义，持身廉洁，能够退让，有可称许之处。名誉并不凭空建立，士人也不会无缘无故归附于他们。至于结成私党、依附强宗、互相勾连，拿钱财役使穷人，凭豪横欺凌孤弱，放纵欲望只图快意，游侠也鄙视这种行径。我感叹世俗看不出他们的用意，竟随意把朱家、郭解等与横暴的权势之徒归到一类，一起嘲笑。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">朱家、田仲与剧孟</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>鲁朱家者，与高祖同时。鲁人皆以儒教，而朱家用侠闻。所藏活豪士以百数，其余庸人不可胜言。然终不伐其能，歆其德，诸所尝施，唯恐见之。振人不赡，先从贫贱始。家无余财，衣不完采，食不重味，乘不过軥牛。专趋人之急，甚己之私。既阴脱季布将军之阸，及布尊贵，终身不见也。自关以东，莫不延颈愿交焉。</p><p>楚田仲以侠闻，喜剑，父事朱家，自以为行弗及。田仲已死，而雒阳有剧孟。周人以商贾为资，而剧孟以任侠显诸侯。吴楚反时，条侯为太尉，乘传车将至河南，得剧孟，喜曰：「吴楚举大事而不求孟，吾知其无能为已矣。」天下骚动，宰相得之若得一敌国云。剧孟行大类朱家，而好博，多少年之戏。然剧孟母死，自远方送丧盖千乘。及剧孟死，家无余十金之财。而符离人王孟亦以侠称江淮之间。</p><p>是时济南瞷氏、陈周庸亦以豪闻，景帝闻之，使使尽诛此属。其后代诸白、梁韩无辟、阳翟薛兄、陕韩孺纷纷复出焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">朱家：</span>姓朱名家。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">振人不赡：</span>救助生计不够的人。「振」通「赈」。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">軥牛：</span>小牛。「軥」读 gòu 或 qú，此处旧注引徐广音「雊」。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">条侯：</span>名周亚夫，曾以太尉平定吴楚七国之乱。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">传车：</span>驿传所用的车。「传」读 zhuàn。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">博：</span>此处指六博等博戏。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">瞷：</span>读 jiàn，姓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>鲁地的朱家与汉高祖同时。鲁人普遍奉行儒者的教化，朱家却凭行侠闻名。他藏匿保护的豪杰有数百人，其余获救的普通人更是说不过来。但他始终不夸耀自己的能力，不自美其德，曾经施与的恩惠只怕被人看见。他救济生活不够的人，从贫贱的人先做起。自己家中没有余财，衣服没有完整的彩饰，吃饭不用多样菜肴，出门坐的车不过是小牛拉的。专心赶去应别人的急难，比处理自己的私事还上心。他暗中帮季布将军摆脱危难，等季布地位尊贵了，一辈子都没有去见他。关以东的人，个个都翘首盼望与他结交。</p><p>楚地的田仲凭行侠闻名，喜好剑术，把朱家当父亲一样侍奉，自认为操行比不上他。田仲死后，洛阳出了剧孟。旧周地的人多靠经商为生，剧孟却凭行侠扬名于诸侯。吴、楚反叛时，条侯担任太尉，坐驿车快到河南郡，得到了剧孟，高兴地说：「吴、楚干这样的大事却没来找剧孟，我知道他们成不了事了。」当时天下动荡，朝廷的重臣得到剧孟，相当于得到了一国之力。剧孟的行事总体很像朱家，但他喜欢博戏，颇有些少年的玩乐习气。可是他母亲去世时，从远方赶来送葬的车大约有一千辆。等剧孟去世，他家连十金的余财都没有。符离的王孟也凭行侠在江淮一带受到称扬。</p><p>那时济南瞷氏和陈地周庸也因豪强而出名，景帝听说以后，派使者把这一类人都杀了。后来代地的诸白、梁地的韩无辟、阳翟的薛兄和陕地的韩孺等人又相继出现。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">郭解早年与外甥之死</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>郭解，轵人也，字翁伯，善相人者许负外孙也。解父以任侠，孝文时诛死。解为人短小精悍，不饮酒。少时阴贼，慨不快意，身所杀甚众。以躯借交报仇，藏命作奸剽攻，不休及铸钱掘冢，固不可胜数。适有天幸，窘急常得脱，若遇赦。及解年长，更折节为俭，以德报怨，厚施而薄望。然其自喜为侠益甚。既已振人之命，不矜其功，其阴贼著于心，卒发于睚眦如故云。而少年慕其行，亦辄为报仇，不使知也。解姊子负解之势，与人饮，使之嚼。非其任，彊必灌之。人怒，拔刀刺杀解姊子，亡去。解姊怒曰：「以翁伯之义，人杀吾子，贼不得。」弃其尸于道，弗葬，欲以辱解。解使人微知贼处。贼窘自归，具以实告解。解曰：「公杀之固当，吾儿不直。」遂去其贼，罪其姊子，乃收而葬之。诸公闻之，皆多解之义，益附焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">轵：</span>读 zhǐ，汉代河内郡县名。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">相人：</span>看人的相貌以判断其命运。「相」读 xiàng。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">阴贼：</span>心性阴狠、凶残。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">睚眦：</span>读 yá zì，怒目而视，引申为细小的嫌怨。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">嚼：</span>同席饮酒时干杯。徐广以「尽酒」释之。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">非其任：</span>超过那个人所能承受的酒量。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">去其贼：</span>让杀人者离去。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>郭解是轵县人，字翁伯，是善于给人看相的许负的外孙。郭解的父亲因行侠在汉文帝时被处死。郭解身材矮小，精明强悍，不饮酒。年轻时他内心阴狠，稍有不如意便愤激，亲手杀过很多人。他肯为朋友拿性命报仇，也藏匿逃犯，干过奸恶劫掠的事，不停手，甚至还私铸钱币、盗掘坟墓，件数多得无法计算。他偏有一些运气，遇到危急常能脱身，有时碰上赦免。年纪渐长以后，郭解改变操行，生活俭约，以德报怨，厚待别人而少求回报。但他越来越喜欢行侠。他救济了别人的性命，不夸耀自己的功劳，阴狠的一面却始终藏在心里，时常还会因一点怨隙突然发作。少年人仰慕他的行事，也常常替他报仇，不让他知道。郭解的外甥倚仗郭解的权势，同人喝酒，要人家一口喝尽。对方实在喝不了，他还强灌。对方发怒，抽刀刺死了郭解的外甥，逃走了。郭解的姐姐愤怒地说：「凭翁伯的侠义，人家杀了我的儿子，竟抓不到凶手！」她把尸首扔在路上，不肯安葬，想让郭解受辱。郭解派人暗中查到了凶手的去处。那人走投无路，自己来投，向郭解说了全部实情。郭解说：「你杀他，是有缘由的，我家这孩子不占理。」便放那人走，认定外甥有过错，这才收尸安葬。众人听说以后，都称赞郭解的义气，更加归附他了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">乡里的声望与权力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>解出入，人皆避之。有一人独箕倨视之，解遣人问其名姓。客欲杀之。解曰：「居邑屋至不见敬，是吾德不修也，彼何罪！」乃阴属尉史曰：「是人，吾所急也，至践更时脱之。」每至践更，数过，吏弗求。怪之，问其故，乃解使脱之。箕踞者乃肉袒谢罪。少年闻之，愈益慕解之行。</p><p>雒阳人有相仇者，邑中贤豪居间者以十数，终不听。客乃见郭解。解夜见仇家，仇家曲听解。解乃谓仇家曰：「吾闻雒阳诸公在此间，多不听者。今子幸而听解，解奈何乃从他县夺人邑中贤大夫权乎！」乃夜去，不使人知，曰：「且无用，待我去，令雒阳豪居其间，乃听之。」</p><p>解执恭敬，不敢乘车入其县廷。之旁郡国，为人请求事，事可出，出之；不可者，各厌其意，然后乃敢尝酒食。诸公以故严重之，争为用。邑中少年及旁近县贤豪，夜半过门常十余车，请得解客舍养之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">箕倨：</span>也作「箕踞」，伸开两腿坐着，形状像簸箕。以这种姿势待人，有轻慢之意。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">尉史：</span>县尉属吏。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">践更：</span>汉代更役的一种。旧注有受雇代役及按次轮值等解释。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">肉袒：</span>袒露上身，表示谢罪。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">厌其意：</span>使对方心满意足。「厌」通「餍」。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">严重之：</span>郑重而尊敬地待他。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>郭解出入，人们都给他让路，只有一个人叉开双腿坐着看他。郭解派人去问此人的姓名。他的门客想杀掉那人。郭解说：「我住在这座城里，竟不能得到人的敬重，这是我修养不够，他有什么罪！」他私下托尉史说：「这个人是我关切的，等到他要服践更之役时，替他免掉。」每到轮值服役的时候，接连几次，官吏都不来找他。那人觉得奇怪，一问才知道是郭解替他免了役。先前叉腿坐着的人于是裸露上身，上门请罪。少年人听说以后，更仰慕郭解的行事。</p><p>洛阳有人彼此结仇，城中做调解的贤达豪杰有十多人，仇家始终不听劝。有门客便去见郭解。郭解夜里去见仇家，对方委曲顺从，接受郭解劝解。郭解便对仇家说：「我听说洛阳各位先生来调解过，你们大多没有接受。现在你肯听我劝，我怎能从别的县来抢占这城里贤达作为中间人的权威呢！」于是他当夜离去，不让人知晓，走前说：「先别按我说的做。等我走后，再请洛阳的豪杰调解，然后接受他们的话。」</p><p>郭解一贯以恭敬行事，不敢乘车进入本县官署。他到附近的郡国，为人求办事情，能办成的就办成；不能的，也一定让对方心意得到抚慰，然后才敢尝一点人家招待的酒食。这些人因此非常敬重他，争相为他所用。本县少年和附近各县的贤达豪杰，半夜常有十余辆车到郭解门前，请求把郭解的客人接到自家安置、奉养。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">迁徙、追捕与定罪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及徙豪富茂陵也，解家贫，不中訾，吏恐，不敢不徙。卫将军为言：「郭解家贫不中徙。」上曰：「布衣权至使将军为言，此其家不贫。」解家遂徙。诸公送者出千余万。轵人杨季主子为县掾，举徙解。解兄子断杨掾头。由此杨氏与郭氏为仇。</p><p>解入关，关中贤豪知与不知，闻其声，争交驩解。解为人短小，不饮酒，出未尝有骑。已又杀杨季主。杨季主家上书，人又杀之阙下。上闻，乃下吏捕解。解亡，置其母家室夏阳，身至临晋。临晋籍少公素不知解，解冒，因求出关。籍少公已出解，解转入太原，所过辄告主人家。吏逐之，迹至籍少公。少公自杀，口绝。久之，乃得解。穷治所犯，为解所杀，皆在赦前。轵有儒生侍使者坐，客誉郭解，生曰：「郭解专以奸犯公法，何谓贤！」解客闻，杀此生，断其舌。吏以此责解，解实不知杀者。杀者亦竟绝，莫知为谁。吏奏解无罪。御史大夫公孙弘议曰：「解布衣为任侠行权，以睚眦杀人，解虽弗知，此罪甚于解杀之。当大逆无道。」遂族郭解翁伯。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">中訾：</span>达到规定的财产数额。「中」读 zhòng；「訾」同「赀」，指财产。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">卫将军：</span>指卫青。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">县掾：</span>县级官署的属吏。「掾」读 yuàn。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">关：</span>此处指由东方入关中的关塞。郭解后来所求出的关在临晋一带。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">阙下：</span>此处指宫门附近。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">族：</span>古代刑法中诛杀罪人宗族的处罚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>朝廷把豪强富户迁往茂陵时，郭解家贫，财产达不到规定数额，官吏却害怕，不敢不把他迁走。卫将军替他说情：「郭解家贫，达不到迁徙的标准。」皇帝说：「一个平民竟有这样大的权势，能使将军替他说话，这样的人家算不得贫。」郭解家就被迁走了。来为他送行的人总共拿出一千多万钱。轵县人杨季主的儿子做了县吏，举荐把郭解迁走。郭解哥哥的儿子砍下了杨县吏的头。杨氏与郭氏从此结仇。</p><p>郭解进了关中。当地贤达豪杰，无论认识不认识他，听了他的声名，都争着与他结交。他身材矮小，不饮酒，出门从来没有骑士随行。后来又有人杀了杨季主。杨季主家有人到宫门上书，又被人在宫阙下杀死。皇帝听说，便下令官吏抓捕郭解。郭解逃亡，把母亲、家人安置在夏阳，自己到了临晋。临晋的籍少公一向不认识郭解，郭解冒名去找他，求他帮助出关。籍少公让郭解出了关，郭解转入太原，每经过一处便把自己的来历告诉接待他的人。官吏追查，顺着踪迹查到籍少公。籍少公自杀，断了口供。这以后过了许久，才抓到郭解。官府彻查他犯的罪，凡由郭解亲手杀死的人，都是在赦免以前杀的。轵县有个儒生陪使者坐着，有客人夸赞郭解。这个儒生说：「郭解净是干奸恶的事、触犯法令，怎么称得上贤人！」郭解的门客听说，杀了儒生，割了他的舌头。官吏拿这件事追究郭解，郭解确实不知道动手的是谁。凶手也最终没有留下线索，无人知道是谁。官吏上奏说郭解无罪。御史大夫公孙弘议论说：「郭解是个平民，却以行侠操弄权势，为一点怨隙就杀人。即使郭解不知情，这罪也比郭解自己杀人更重。应以大逆无道论处。」于是郭解翁伯被诛族。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">后起游侠与太史公评</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自是之后，为侠者极众，敖而无足数者。然关中长安樊仲子，槐里赵王孙，长陵高公子，西河郭公仲，太原卤公孺，临淮儿长卿，东阳田君孺，虽为侠而逡逡有退让君子之风。至若北道姚氏，西道诸杜，南道仇景，东道赵他、羽公子，南阳赵调之徒，此盗跖居民间者耳，曷足道哉！此乃乡者朱家之羞也。</p><p>太史公曰：吾视郭解，状貌不及中人，言语不足采者。然天下无贤与不肖，知与不知，皆慕其声，言侠者皆引以为名。谚曰：「人貌荣名，岂有既乎！」于戏，惜哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">41　</span><span class="note-term">逡逡：</span>读 qūn qūn，行事谦逊退让的样子。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">乡者：</span>从前。「乡」通「向」，读 xiàng。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">人貌荣名：</span>《集解》引徐广说，以美名装饰自身，称誉无穷。「既」为尽。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">于戏：</span>叹词，同「呜呼」，读 wū hū。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从那以后，行侠的人很多，有些十分傲慢，不值得列举。不过关中长安的樊仲子、槐里的赵王孙、长陵的高公子，以及西河的郭公仲、太原的卤公孺、临淮的儿长卿、东阳的田君孺，虽然行侠，却谦逊守分，有退让的君子之风。至于北道的姚氏、西道的杜氏诸人、南道的仇景、东道的赵他和羽公子、南阳的赵调一班人，只不过是住在民间的盗跖罢了，哪里值得谈论！这是从前的朱家也要引以为耻的人。</p><p>太史公说：我见过郭解，容貌赶不上中等的人，言谈也没有什么值得采纳的地方。可是天下的人，不管有才德还是没有才德，认识还是不认识他的，都仰慕他的声望。一说到侠，都把他举作有名的代表。俗话说：「人以美名为外表，美名哪里有穷尽的时候呢！」唉，可惜啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库点校录文《史记》卷一百二十四为底本，收韩非之语至末段「太史公曰」全文。对照《史记三家注》本，保留底本「不休及铸钱掘冢」的读法。「郭解不知」并未免除公孙弘所认定的罪责，译文保留两种叙述声音。地名「陕」在《集解》《索隐》中有改作「郏」之说。「东道赵他、羽公子」底本作二人，《索隐》另释为一人，名他羽，字公子。篇末《索隐述赞》是司马贞的后出评注。</p><p>分节标题、注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/史記/卷124">《史记》卷一百二十四《游侠列传》</a>：录文底本</li><li><a href="https://zh.wikisource.org/wiki/史記三家註/卷124">《史记三家注》卷一百二十四</a>：对校并参照旧注</li><li><a href="https://zh.wikisource.org/wiki/漢書/卷092">《汉书》卷九十二《游侠传》</a>：郭解事迹的史传对照</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

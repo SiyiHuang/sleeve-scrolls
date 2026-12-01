@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="司马迁"/>
+<title>史记·淮阴侯列传 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAVMAA8AAAAACiAAAAT5AAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYRBGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGGxQJEZWc8wm+TOA29+CqhXD6tLSsNxY+zre7om6eYMko6DEte5NNJnOTPtBwaI7n6+/Lc/v92XVwNci6cTwWwakghjjlEeu/H3Pvz8zShqknEc0kaRCJ4pY8cyTa7Pq13wMP5Udmlp/EFbPE2Z7YngOheImETki0QmgMrLO95/R2tdwBqh/EA881/0UuGvXeiS8SbESjAWgWtOSgLWC+LfMk8Ef6qZu/VmtgHFnKZWkcaBR1voUSGcu+9lN7b05FoVA4/gsbZSNc5F7o8gKKsAwewbNujCpJAFAdX8lKVyjZRTcRseCphTI99dorCbDURLKLeFFtrllm3OeZrDdvR4P1FtW2wjK+0MRa8JfeVAc26yEAFBwFDYP5Hhq3o2HhmcbSxTJibDXYCeC+xrJgbb1Ak5A8suyNvVuEyMQhdh8HRG8YrgAFCWxbArribX+8Wvti9idNALyXMFh6ymqaKCyHHgXyKLFHRPwWg32rbm9kNBFVZMG7BbqYCIPuZhx6cKBnIwMvNaWhNw8xiMCo3X717r7mF3qPa4R8cQWKZp9G1MAUyN8Boe/qxqD0J6+QA5wz4f8gFd14lSPwSk2jRbOYA4IVDW4zOMWCO2b/+BzHsz8bm8CgFos6pJ/fv7TPtoLwfpyp8O8jMEGY5zb8fPyMJkrmzVr8N4b5U9e9jgIHMpSq33fipCmlhry9Tv6ME789aCPjfTmx7CTKR/T9o9Hp4GXXf+MpuaPjwcYy3bbuL/HyfT8ICTfKtJnY6qwaMkagygxxEwW9QgETZV1i0FiGxcK80XdGt2Z10UETf/5h7F3iRIZzSnnS87AZU/ybnvbvjF8NHJAJ92H0ccdP9xDe4Fi0WQzCfWh29H9y6jzYT37/4djc+zmqvdR7i9DzcXaE/xWHCfbMmYAJIrNhlTGUepb7sLref8N/DXKD/KBWyiUh2LkUTW56WiEaIGBNRgEd2cMO4QDdgLk8zuxIy5qsyZqsydpctaXIwWO8BaWAA9QPcsfc13+VT6UgHqsNHgrmYnD9fDZng36DyPmDNJ2hOAkEUEfWb5wQIDC+Z6GpcwuLYllpwL4DnYH5HcvPJRBQIZS3j5UfmR2AJOwv/C0Xq5h/RFIv2o2ESWDAAARM5/8VGP9qEF0LFHQAeuJflr1gBay024EmMoAPrM2D6OR5MBh6Z2L7Z+JMD16dVw+Byp+HXrOQeh4GZ7QI+jiBkoKiiqynS+aJwJCECBBIUAVKDkdLXj5VcnjoR8gREUteUs4VE0IRBK6IPMRk8oEFnu0SUoRMPM8t5PFpiA2U5BQUVLSpSEAEdEZA0de5+t5FDW0WngHBw2XoGS6kq6au1epqCsroxvCCXuc1lYbUOkMc8DCYyAJPaLF8APh4k0aEbD4kASGbBHlAQJVAbmlTL5xxpozaYPZmIZEZWxZURHnpACFLdWvA6xaEApxEBcAnxrihK2DZGQdG7fAos/edpWsLZ25cm8ahS5eGTgtL0yX2O3MJjJ05NbEEoC2Q0gzTBj8Aa0sotiggTUpKXooydrhg32PqtWqsgklLOMfzxiOUbz2QETXsT+0UaeQJoBTSGa4I8RRKpENW0icm7ssxLukBQJsDvMDvVJBoCbKxuBG8ICEvHmIDgUgmSe5cuQuQff11aBwB5zAWTDle84o8AZ02dhR8dqlkcLq2Lj/t5uTvtXLUY4LbEAAA) format("woff2");unicode-range:U+2BAC7;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">史记·淮阴侯列传</h1>
+  <p class="book-meta">西汉　司马迁<span class="book-subtitle">《史记》卷九十二·列传第三十二</span></p>
+  <p class="book-intro">本传从韩信未遇时写到他平定魏、赵、齐，继而叙及封王、失兵、获罪和身死。对读陈亮《酌古论·韩信》时，可留意刘邦如何用将、韩信如何应对与汉王的关系，以及两位作者怎样评判韩信所作的选择。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>贫困、受食与胯下之辱</span></a></li><li><a href="#section-002"><span>去楚归汉</span></a></li><li><a href="#section-003"><span>萧何举韩信</span></a></li><li><a href="#section-004"><span>拜大将与楚汉之势</span></a></li><li><a href="#section-005"><span>出关、彭城与破魏</span></a></li><li><a href="#section-006"><span>井陉赵军拒计</span></a></li><li><a href="#section-007"><span>背水列阵与拔赵帜</span></a></li><li><a href="#section-008"><span>以李左车为师</span></a></li><li><a href="#section-009"><span>先声而后实</span></a></li><li><a href="#section-010"><span>修武夺军</span></a></li><li><a href="#section-011"><span>蒯通劝韩信击齐</span></a></li><li><a href="#section-012"><span>潍水之战</span></a></li><li><a href="#section-013"><span>由假王而封齐王</span></a></li><li><a href="#section-014"><span>武涉劝齐联楚</span></a></li><li><a href="#section-015"><span>蒯通说三分天下</span></a></li><li><a href="#section-016"><span>交情与功高震主</span></a></li><li><a href="#section-017"><span>蒯通再劝决断</span></a></li><li><a href="#section-018"><span>垓下、徙封与报恩</span></a></li><li><a href="#section-019"><span>云梦之会与改封</span></a></li><li><a href="#section-020"><span>多多益善与善将将</span></a></li><li><a href="#section-021"><span>陈豨反与韩信之死</span></a></li><li><a href="#section-022"><span>蒯通自辩</span></a></li><li><a href="#section-023"><span>太史公论赞</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">贫困、受食与胯下之辱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>淮阴侯韩信者，淮阴人也。始为布衣时，贫无行，不得推择为吏，又不能治生商贾，常从人寄食饮，人多厌之者，常数从其下乡南昌亭长寄食，数月，亭长妻患之，乃晨炊蓐食。食时信往，不为具食。信亦知其意，怒，竟绝去。</p><p>信钓于城下，诸母漂，有一母见信饥，饭信，竟漂数十日。信喜，谓漂母曰：‘吾必有以重报母。’母怒曰：‘大丈夫不能自食，吾哀王孙而进食，岂望报乎！’</p><p>淮阴屠中少年有侮信者，曰：‘若虽长大，好带刀剑，中情怯耳。’众辱之曰：‘信能死，刺我；不能死，出我袴下。’于是信孰视之，俛出袴下，蒲伏。一市人皆笑信，以为怯。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">布衣：</span>未任官职的平民。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">贫无行：</span>贫穷而缺少当时可获举荐的名行或操守。下句说他未能经推选出任小吏。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">下乡南昌亭长：</span>下乡所属南昌亭的亭长。亭是秦汉基层的治安、传递单位。这里的南昌与今江西南昌市无关。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">晨炊蓐食：</span>一早做饭，在卧席上就吃了。蓐（rù），草席、铺垫。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">诸母漂：</span>几位年长妇人在水中漂洗丝絮。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">饭信：</span>给韩信饭吃。饭在这里作动词。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">王孙：</span>尊称这个年轻人。漂母此话无需理解为韩信是王族后裔。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">中情怯：</span>内心胆怯。中情，内心实情。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">孰视：</span>仔细端详。孰通熟。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">俛出袴下：</span>低头从胯下钻过去。俛（fǔ）同俯，袴（kù）同裤。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">蒲伏：</span>伏地爬行，同匍匐。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>淮阴侯韩信是淮阴人。早年仍是平民时，家里穷，又没有足以让人称许的品行，未能经推举选任做官，也不会营生经商，常到别人家里吃饭，很多人厌烦他。他常在下乡南昌亭长家吃白饭，一连几个月。亭长的妻子厌烦了，就早早做好饭，在床上便吃完了。到了平常的吃饭时候，韩信去，已没人为他准备饭食。他也懂得对方的意思，生了气，从此绝交走了。</p><p>韩信在城下钓鱼，有几个妇人在水边漂洗丝絮。一个妇人见他饿了，拿饭给他吃，在那里漂絮几十天，都给他饭吃。韩信欢喜，对她说：“我一定想办法重重报答您。”她生气说：“大丈夫不能自己养活自己，我看你这年轻人可怜才给你饭吃，难道是盼你报答！”</p><p>淮阴屠户中有个年轻人侮辱韩信，说：“你虽然长得人高马大，喜欢佩刀带剑，心里却是胆怯的。”他又当众羞辱韩信说：“你不怕死，就刺我。怕死，就从我裤裆下钻过去。”韩信仔细看了他一阵，低身从他裤裆下爬了过去。整个集市的人都笑他，以为他胆小。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">去楚归汉</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及项梁渡淮，信杖剑从之，居戏下，无所知名。项梁败，又属项羽，羽以为郎中。数以策干项羽，羽不用。汉王之入蜀，信亡楚归汉，未得知名，为连敖。坐法当斩，其辈十三人皆已斩，次至信，信乃仰视，适见滕公，曰：‘上不欲就天下乎？何为斩壮士！’滕公奇其言，壮其貌，释而不斩。与语，大说之。言于上，上拜以为治粟都尉，上未之奇也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">杖剑：</span>持剑。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">戏下：</span>主帅的旗下、军中。戏（huī）通麾。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">郎中：</span>君主身边的侍卫官。后文用执戟说明其地位。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">连敖：</span>秦汉之际沿用的楚系官名，具体职掌难以确证。楚简、印铭也有此称号写作「连嚣」。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">滕公：</span>夏侯婴，刘邦的部将，曾封滕公。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">治粟都尉：</span>主管军粮的武职。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>等到项梁渡过淮水，韩信就佩剑跟随他，在军中还没有名声。项梁战败后，他归属项羽，项羽让他做郎中。他屡次向项羽进献计策，项羽不采用。汉王进入蜀地时，韩信逃离楚军归汉，仍不出名，做了连敖。因触法要处斩，他那一批人已有十三个被杀，轮到他时，他仰头恰好看见滕公，说：“汉王难道不想成就天下大业吗？为什么要斩壮士！”滕公觉得他的话出奇、相貌雄壮，放了他，没有处斩。与他交谈，又很欣赏他，便向汉王推荐。汉王任命他为治粟都尉，却还不觉得他有什么出众。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">萧何举韩信</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>信数与萧何语，何奇之。至南郑，诸将行道亡者数十人，信度何等已数言上，上不我用，即亡。何闻信亡，不及以闻，自追之。人有言上曰：‘丞相何亡。’上大怒，如失左右手。居一二日，何来谒上，上且怒且喜，骂何曰：‘若亡，何也？’何曰：‘臣不敢亡也，臣追亡者。’上曰：‘若所追者谁？’何曰：‘韩信也。’上复骂曰：‘诸将亡者以十数，公无所追；追信，诈也。’何曰：‘诸将易得耳。至如信者，国士无双。王必欲长王汉中，无所事信；必欲争天下，非信无所与计事者。顾王策安所决耳。’王曰：‘吾亦欲东耳，安能郁郁久居此乎？’何曰：‘王计必欲东，能用信，信即留；不能用，信终亡耳。’王曰：‘吾为公以为将。’何曰：‘虽为将，信必不留。’王曰：‘以为大将。’何曰：‘幸甚。’于是王欲召信拜之。何曰：‘王素慢无礼，今拜大将如呼小儿耳，此乃信所以去也。王必欲拜之，择良日，斋戒，设坛场，具礼，乃可耳。’王许之。诸将皆喜，人人各自以为得大将。至拜大将，乃韩信也，一军皆惊。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">南郑：</span>汉王刘邦刚受封时的都城，在今陕西汉中一带。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">国士无双：</span>国中才智出众而独一无二的人。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">设坛场：</span>筑坛设场举行拜将礼。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩信屡次与萧何交谈，萧何觉得他非同寻常。到南郑时，诸将已有几十人在路上逃走。韩信估计萧何等人已多次向汉王说过自己，汉王还不用他，于是也逃了。萧何听说韩信逃走，来不及禀报，亲自去追。有人对汉王说：“丞相萧何逃了。”汉王很生气，如同失去了左右手。过了一两天，萧何来见，他又怒又喜，骂道：“你为什么逃跑？”萧何说：“臣不敢逃，是追逃走的人去了。”汉王问：“你追的是谁？”萧何说：“韩信。”汉王又骂：“逃走的将领以十数，你谁都不追，却说追韩信，是骗我。”萧何说：“别的将领容易找到。像韩信这样的国之俊杰，没有第二个。大王若只想长久在汉中做王，就无需韩信。若一定要争天下，除了韩信就没有可一起商议大事的人。这只看大王作哪种决断。”汉王说：“我也想向东去，怎么能闷在此地久住？”萧何说：“大王打定主意向东，能用韩信，他就留下。不能用，终究会走。”汉王说：“看在你的份上，我让他做将领。”萧何说：“即使做一般将领，他也肯定不留。”汉王说：“让他做大将。”萧何说：“那太好了。”汉王就想叫韩信来授职。萧何说：“大王一向轻慢而不讲礼，现在任命大将像招呼小儿，这正是韩信离去的缘故。大王真要拜他，就选吉日，斋戒，设坛，备齐仪礼，才行。”汉王答应。诸将都高兴，人人以为自己将被任作大将。等授职时，竟是韩信，全军皆惊。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">拜大将与楚汉之势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>信拜礼毕，上坐。王曰：‘丞相数言将军，将军何以教寡人计策？’信谢，因问王曰：‘今东乡争权天下，岂非项王邪？’汉王曰：‘然。’曰：‘大王自料勇悍仁彊孰与项王？’汉王默然良久，曰：‘不如也。’信再拜贺曰：‘惟信亦为大王不如也。然臣尝事之，请言项王之为人也。项王喑𫫇叱咤，千人皆废，然不能任属贤将，此特匹夫之勇耳。项王见人恭敬慈爱，言语呕呕，人有疾病，涕泣分食饮，至使人有功当封爵者，印刓敝，忍不能予，此所谓妇人之仁也。项王虽霸天下而臣诸侯，不居关中而都彭城。有背义帝之约，而以亲爱王，诸侯不平。诸侯之见项王迁逐义帝置江南，亦皆归逐其主而自王善地。项王所过无不残灭者，天下多怨，百姓不亲附，特劫于威彊耳。名虽为霸，实失天下心。故曰其彊易弱。今大王诚能反其道：任天下武勇，何所不诛！以天下城邑封功臣，何所不服！以义兵从思东归之士，何所不散！且三秦王为秦将，将秦子弟数岁矣，所杀亡不可胜计，又欺其众降诸侯，至新安，项王诈坑秦降卒二十馀万，唯独邯、欣、翳得脱，秦父兄怨此三人，痛入骨髓。今楚彊以威王此三人，秦民莫爱也。大王之入武关，秋豪无所害，除秦苛法，与秦民约，法三章耳，秦民无不欲得大王王秦者。于诸侯之约，大王当王关中，关中民咸知之。大王失职入汉中，秦民无不恨者。今大王举而东，三秦可传檄而定也。’于是汉王大喜，自以为得信晚。遂听信计，部署诸将所击。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">东乡：</span>面向东方。乡通向。汉王此时据汉中，向东争天下。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">喑𫫇叱咤：</span>高声喝斥。喑𫫇（yīn wū），发怒喝斥之声，𫫇也写作「噁」。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">呕呕：</span>和悦温厚的样子，读作 xū xū。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">印刓敝：</span>封爵的印信磨损。刓（wán），磨损边角。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">义帝：</span>楚怀王熊心。项羽尊其为义帝，后迁逐至南方。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">以亲爱王：</span>让自己亲近、喜爱的人称王。王在这里是动词。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">三秦王：</span>项羽所封的雍王章邯、塞王司马欣、翟王董翳，分领原秦之地。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">新安：</span>秦汉新安县，在今河南义马、新安一带。传文说项羽在此坑杀秦降卒。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">秋豪：</span>秋毫，秋天鸟兽新生的细毛，比喻极细小的事物。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">法三章：</span>参《史记·高祖本纪》，指「杀人者死，伤人及盗抵罪」。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">传檄：</span>传发告示。这里形容无需苦战就可平定。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩信受拜完毕，坐在上席。汉王说：“丞相屡次向我提起将军，将军有什么计策教我？”韩信谢礼，问：“如今向东争夺天下大权的，岂不是项王？”汉王说是。韩信问：“大王估量自己的勇猛、仁爱和强盛，比项王怎么样？”汉王沉默了许久，说不如他。韩信再拜道贺，说：“我也以为大王不如他。不过我曾侍奉他，请让我说说他的为人。项王厉声呵叱，千人都吓得动弹不得，却不能委任贤将，这只是一人血气之勇。他待人恭敬和善，说话柔和，有人患病，他流泪分给那人自己的饮食。可是部属立功该封爵时，他把官印在手里磨出了缺角，还舍不得给人。这就是当时所讥称的‘妇人之仁’。项王虽然称霸天下、使诸侯向他称臣，却不留在关中，定都彭城。他背弃义帝的约定，封他亲爱的人为王，诸侯不平。诸侯见他把义帝放逐到江南，回去也都放逐原来的国君，自己占好地方称王。项王所经之地无不遭毁灭，天下多有怨恨，百姓并不亲近归附，只是受其强威逼迫。他名为霸主，实际上失掉了天下人心。所以说他的强大很容易变成衰弱。如今大王真能反其道而行，任用天下勇猛的人，有谁不能讨伐？把天下城邑封给功臣，有谁不会服从？凭合义的军队顺应士卒回归东方的愿望，有哪股敌军不能打散？况且三秦王原做秦将，带领秦地青年已有几年，死伤和逃亡无法尽数，又把部众骗去向诸侯投降。到了新安，项王设诈活埋了二十多万投降的秦卒，只有章邯、司马欣、董翳脱身。秦地父老对三人恨入骨髓。如今楚凭威势硬让三人称王，秦民没有爱戴他们的。大王进入武关时，丝毫不侵犯秦人，废除秦的苛法，只同秦民约法三章。秦民没有不想让大王在秦地称王的。按诸侯的约定，大王本该在关中称王，关中百姓都知道。大王失去应得的位置，进了汉中，秦民没有不遗憾的。如今大王举兵向东，一纸檄文传到，三秦便可平定。”汉王大喜，只恨得到韩信太晚，从了他的计策，部署诸将攻取的目标。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">出关、彭城与破魏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>八月，汉王举兵东出陈仓，定三秦。汉二年，出关，收魏、河南，韩、殷王皆降。合齐、赵共击楚。四月，至彭城，汉兵败散而还。信复收兵与汉王会荥阳，复击破楚京、索之间，以故楚兵卒不能西。</p><p>汉之败却彭城，塞王欣、翟王翳亡汉降楚，齐、赵亦反汉与楚和。六月，魏王豹谒归视亲疾，至国，即绝河关反汉，与楚约和。汉王使郦生说豹，不下。其八月，以信为左丞相，击魏。魏王盛兵蒲阪，塞临晋，信乃益为疑兵，陈船欲度临晋，而伏兵从夏阳以木罂缻渡军，袭安邑。魏王豹惊，引兵迎信，信遂虏豹，定魏为河东郡。汉王遣张耳与信俱，引兵东，北击赵、代。后九月，破代兵，禽夏说阏与。信之下魏破代，汉辄使人收其精兵，诣荥阳以距楚。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">收魏、河南：</span>魏指此时归附汉的西魏，河南指都雒阳的河南国，二者为诸侯国。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">韩、殷王：</span>韩王信与殷王司马卬。这里的韩王信是韩国国君，与本传传主韩信是两个人。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">京、索：</span>今河南荥阳附近的二地，索指索亭。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">郦生：</span>郦食其（lì yì jī），刘邦的说客。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">蒲阪：</span>地名，也作蒲坂，在今山西永济附近。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">临晋：</span>黄河渡口的关隘，在今陕西大荔东一带。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">木罂缻：</span>渡河用具。罂缻是口小身大的陶器，可束缚在木架上浮渡。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">夏说：</span>代国将领。说读 yuè。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">阏与：</span>地名，读 yù yǔ，约在今山西和顺一带。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>八月，汉王出兵向东，从陈仓出来，平定三秦。汉二年出关，收服西魏国、河南国，韩王、殷王都投降了。汉联合齐、赵共同攻楚。四月到了彭城，汉军溃败而返。韩信重新收拢部队，和汉王在荥阳会合，又在京、索之间打败楚军，因此楚军终于不能向西推进。</p><p>汉从彭城败退后，塞王司马欣、翟王董翳离汉降楚，齐、赵也背汉与楚讲和。六月，魏王豹请求回国探望患病的亲人，一回到国内就封锁黄河渡口，反叛汉朝，与楚约和。汉王派郦先生去劝说魏豹，不能使他归顺。八月任韩信为左丞相，进攻魏国。魏王在蒲阪集重兵，堵住临晋。韩信大张声势作疑兵，排列船只，佯装要从临晋渡河，暗派伏兵自夏阳用木架和大瓮渡过黄河，袭击安邑。魏豹吃惊，领军来迎战，韩信便俘虏了他，平定魏国，将其设为河东郡。汉王遣张耳与韩信同去，带兵向东，再北击赵、代。后九月，汉军打败代军，在阏与捉住夏说。韩信攻下魏、破代，汉王每次都派人征收其精兵，到荥阳抗御楚军。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">井陉赵军拒计</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>信与张耳以兵数万，欲东下井陉击赵。赵王、成安君陈馀闻汉且袭之也，聚兵井陉口，号称二十万。广武君李左车说成安君曰：‘闻汉将韩信涉西河，虏魏王，禽夏说，新喋血阏与，今乃辅以张耳，议欲下赵，此乘胜而去国远斗，其锋不可当。臣闻千里馈粮，士有饥色，樵苏后爨，师不宿饱。今井陉之道，车不得方轨，骑不得成列，行数百里，其势粮食必在其后。愿足下假臣奇兵三万人，从闲道绝其辎重；足下深沟高垒，坚营勿与战。彼前不得斗，退不得还，吾奇兵绝其后，使野无所掠，不至十日，而两将之头可致於戏下。愿君留意臣之计。否，必为二子所禽矣。’成安君，儒者也，常称义兵不用诈谋奇计，曰：‘吾闻兵法十则围之，倍则战。今韩信兵号数万，其实不过数千。能千里而袭我，亦已罢极。今如此避而不击，后有大者，何以加之！则诸侯谓吾怯，而轻来伐我。’不听广武君策，广武君策不用。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">41　</span><span class="note-term">井陉：</span>太行山通道，在今河北井陉一带。陉（xíng）是山间通道。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">成安君：</span>赵国大将陈馀的封号。赵王为赵歇。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">广武君：</span>赵将李左车的封号。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">喋血：</span>大战杀伤之意，也写作蹀血。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">千里馈粮：</span>从很远的地方向军队转运粮食。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">樵苏后爨：</span>先打柴割草，才能起火做饭。爨（cuàn），烧火做饭。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">车不得方轨：</span>道路狭窄，车辆无法并行。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">奇兵：</span>出其不意投入战斗的部队。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">罢极：</span>疲劳到极点。罢读 pí，通疲。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩信与张耳带数万人，要向东出井陉攻赵。赵王和成安君陈馀听说汉军将来袭，集兵井陉口，号称二十万。广武君李左车劝陈馀说：“听说汉将韩信渡过西河，俘魏王，在阏与擒了夏说，新近又在那儿血战取胜。如今还有张耳相助，打算攻取赵国。这是乘胜远离本国作战，锐势难当。我听说千里运粮，军中士卒难免饥饿。走到一处才砍柴烧火做饭，军中无法顿顿吃饱。井陉的路，两辆车无法并行，骑兵不能列队，走上数百里，粮食必在后面。请拨给我三万出奇制胜的兵，从小道切断运输粮草的队伍。您深挖沟、高筑垒，牢守军营，不和他们交战。他们进不能打，退不能回，我率部断他们后路，使他们在野外也无从掳掠，不出十日，就能把两名主将的首级送到您麾下。请您留意我的计策，否则一定会被这两人捉住。”陈馀是儒者，向来声称出师合义就不用诈谋奇计，说：“我听兵法说兵力十倍则包围，两倍便出战。韩信号称有数万人，实不过数千。他们能从千里外来袭，已经疲劳到极点。如今这样避而不打，以后敌人更多，拿什么应付？诸侯就要说我胆怯，轻易发兵攻我。”不听李左车，他的计策也没被采用。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">背水列阵与拔赵帜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩信使人闲视，知其不用，还报，则大喜，乃敢引兵遂下。未至井陉口三十里，止舍。夜半传发，选轻骑二千人，人持一赤帜，从闲道萆山而望赵军，诫曰：‘赵见我走，必空壁逐我，若疾入赵壁，拔赵帜，立汉赤帜。’令其裨将传飧，曰：‘今日破赵会食！’诸将皆莫信，详应曰：‘诺。’谓军吏曰：‘赵已先据便地为壁，且彼未见吾大将旗鼓，未肯击前行，恐吾至阻险而还。’信乃使万人先行，出，背水陈。赵军望见而大笑。平旦，信建大将之旗鼓，鼓行出井陉口，赵开壁击之，大战良久。于是信、张耳详弃鼓旗，走水上军。水上军开入之，复疾战。赵果空壁争汉鼓旗，逐韩信、张耳。韩信、张耳已入水上军，军皆殊死战，不可败。信所出奇兵二千骑，共候赵空壁逐利，则驰入赵壁，皆拔赵旗，立汉赤帜二千。赵军已不胜，不能得信等，欲还归壁，壁皆汉赤帜，而大惊，以为汉皆已得赵王将矣，兵遂乱，遁走，赵将虽斩之，不能禁也。于是汉兵夹击，大破虏赵军，斩成安君泜水上，禽赵王歇。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">萆山：</span>靠山隐蔽。萆（bì）通蔽。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">空壁：</span>尽出营兵，使营垒空虚。壁指军营壁垒。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">裨将：</span>副将。裨读 pí。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">传飧：</span>传令分给军食。飧（sūn）为熟食或简餐。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">详应：</span>假意应答。详通佯。下文「详弃」「详不胜」「详狂」同。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">背水陈：</span>背靠河水布阵。陈通阵、陈列队伍。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">平旦：</span>天刚亮。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">泜水：</span>水名。《集解》徐广读如「迟」（chí），《索隐》也记有读如「脂」（zhī）的说法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩信暗中遣人侦察，探知陈馀不用李左车的办法，报告回来。他十分高兴，才敢带兵深入。距井陉口三十里停下住宿。半夜传令，挑选两千轻骑，每人拿一面红旗，从小路借山势遮蔽，窥望赵军。嘱咐说：“赵军见我逃走，必倾营追我。你们赶紧冲进赵营，拔下赵旗，插上汉军红旗。”又让副将传令吃简单的饭，说：“今天打败赵军，再来会餐！”众将不相信，假意答应。韩信对军吏说：“赵军已占便利地势设营，又还没见我大将的旗鼓，不肯攻击先行部队，怕我看到险阻便返回。”于是让一万人先走，出去后背水列阵。赵军望见大笑。破晓时，韩信树起大将旗鼓，擂鼓出井陉，赵军从营垒杀出，打了很久。韩信、张耳佯装抛下军旗战鼓，退到水边的部队那里。水边的汉军打开阵势让他们进去，又迅速出战。赵军果然全营争抢汉军旗鼓，追赶韩信、张耳。两人已进了水边的军阵，汉军人人拼死，赵军不能击败他们。韩信先派出的两千轻骑，等赵军全出来争利，便驰进营寨，拔掉赵旗，竖起两千面汉军红旗。赵军已经不能取胜，又捉不到韩信等人，想退回营寨，见遍地都是汉旗，大为惊恐，以为汉军已经捉住了赵王和赵将，部队乱了，四散逃跑，赵将斩杀逃兵也禁止不住。汉军两面夹击，大破赵军，在泜水边斩杀陈馀，捉住赵王歇。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">以李左车为师</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>信乃令军中毋杀广武君，有能生得者购千金。于是有缚广武君而致戏下者，信乃解其缚，东乡坐，西乡对，师事之。诸将效首虏，（休）毕贺，因问信曰：‘兵法右倍山陵，前左水泽，今者将军令臣等反背水陈，曰破赵会食，臣等不服。然竟以胜，此何术也？’信曰：‘此在兵法，顾诸君不察耳。兵法不曰“陷之死地而后生，置之亡地而后存”？且信非得素拊循士大夫也，此所谓“驱市人而战之”，其势非置之死地，使人人自为战；今予之生地，皆走，宁尚可得而用之乎！’诸将皆服曰：‘善。非臣所及也。’</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">58　</span><span class="note-term">购千金：</span>以千金作悬赏。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">东乡坐，西乡对：</span>李左车坐而面东，韩信面西相对，把李左车奉为师长。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">诸将效首虏，（休）毕贺：</span>效是献纳，首虏指敌军首级和俘虏。电子底本将「休」置于括号，今译依「毕贺」连读。《史记半解》断作「诸将效首虏，休毕，贺」，即军队休息完才庆贺。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">右倍山陵，前左水泽：</span>按此处所述的常法，右面靠山，前面和左面有水。倍通背。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">陷之死地而后生：</span>语近《孙子·九地》「投之亡地然后存，陷之死地然后生」。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">拊循：</span>抚慰、安抚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩信下令不得杀李左车，谁能活捉，就赏千金。有人捆着李左车送到帐下。韩信解开他的绑绳，请他面东坐，自己面西相对，待他如师。诸将献上首级、俘虏，一起庆贺完，问韩信：“兵法说右面靠山丘，前方和左面靠水泽。如今将军反叫我们背水列阵，说打败赵军再会餐，我们本不信，最后竟获胜，这是什么道理？”韩信说：“这就在兵法里，只是诸位没留心。兵法不是说把人陷入必死之地而后能生，置于必亡之地而后能存吗？何况我不能平素就安抚士卒、与他们亲近，这些军队像是赶着刚从市集聚来的人去作战。不把他们置于死地，使人人为自保拼死打，若给他们逃生的去路，他们就都跑了，哪里还能用他们？”诸将都服气，说：“好，我们赶不上。”</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">先声而后实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>于是信问广武君曰：‘仆欲北攻燕，东伐齐，何若而有功？’广武君辞谢曰：‘臣闻败军之将，不可以言勇，亡国之大夫，不可以图存。今臣败亡之虏，何足以权大事乎！’信曰：‘仆闻之，百里奚居虞而虞亡，在秦而秦霸，非愚于虞而智于秦也，用与不用，听与不听也。诚令成安君听足下计，若信者亦已为禽矣。以不用足下，故信得侍耳。’因固问曰：‘仆委心归计，愿足下勿辞。’广武君曰：‘臣闻智者千虑，必有一失；愚者千虑，必有一得。故曰“狂夫之言，圣人择焉”。顾恐臣计未必足用，愿效愚忠。夫成安君有百战百胜之计，一旦而失之，军败鄗下，身死泜上。今将军涉西河，虏魏王，禽夏说阏与，一举而下井陉，不终朝破赵二十万众，诛成安君。名闻海内，威震天下，农夫莫不辍耕释耒，褕衣甘食，倾耳以待命者。若此，将军之所长也。然而众劳卒罢，其实难用。今将军欲举倦毙之兵，顿之燕坚城之下，欲战恐久力不能拔，情见势屈，旷日粮竭，而弱燕不服，齐必距境以自彊也。燕齐相持而不下，则刘项之权未有所分也。若此者，将军所短也。臣愚，窃以为亦过矣。故善用兵者不以短击长，而以长击短。’韩信曰：‘然则何由？’广武君对曰：‘方今为将军计，莫如案甲休兵，镇赵抚其孤，百里之内，牛酒日至，以飨士大夫醳兵，北首燕路，而后遣辩士奉咫尺之书，暴其所长于燕，燕必不敢不听从。燕已从，使諠言者东告齐，齐必从风而服，虽有智者，亦不知为齐计矣。如是，则天下事皆可图也。兵固有先声而后实者，此之谓也。’韩信曰：‘善。’从其策，发使使燕，燕从风而靡。乃遣使报汉，因请立张耳为赵王，以镇抚其国。汉王许之，乃立张耳为赵王。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">64　</span><span class="note-term">百里奚：</span>春秋时先居虞国，后来为秦穆公所用。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">不终朝：</span>不到一早晨。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">褕衣甘食：</span>穿美好的衣服，吃甘美的饭食。此处李左车借此形容沿途百姓企盼新局。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">情见势屈：</span>军情暴露，形势转弱。见读 xiàn。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">案甲：</span>放下铠甲，停止战事。案通按。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">飨士大夫醳兵：</span>醳（yì）有酒义，也可通释。此处据宴饮士卒、使军队休息解。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">北首燕路：</span>把军势朝向北方通燕的道路。首作动词，面向。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">咫尺之书：</span>篇幅很短的书信。咫是古代长度单位，八寸。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">先声而后实：</span>先使对方听到威名，实际进军可以在后。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩信请问李左车：“我想北攻燕、东伐齐，怎样才有成效？”李左车推辞说：“我听说败军之将不能谈勇，亡国大夫不能谋求保全国家。我是兵败国亡的俘虏，哪里够得上权衡大事？”韩信说：“我听说百里奚在虞国，虞国灭亡，到了秦国，秦国称霸。并非他在虞国愚蠢，在秦国就聪明，只是君主有肯用、不肯用，肯听、不肯听的不同。成安君若听了您的计策，我这样的人也早成俘虏了。他没有用您，我才有幸侍立在您身旁。”他坚持问下去，说：“我把心里的谋划交给先生，愿您不要推辞。”李左车说：“我听说聪明人考虑千次必有一失，愚人考虑千次必有一得。所以说，狂人的话，圣人也加以选择。只怕我的计策未必可用，愿尽一点愚诚。陈馀有百战百胜的计策，忽然失了一着，全军便败在鄗下，他死在泜水。将军如今过西河，俘虏魏王，在阏与生擒夏说，一举出了井陉，一个上午还没过去就打败赵军二十万人，杀了陈馀。声名传遍海内，威势震动天下，连农人都放下犁具、穿起好衣、吃上甘美之食，专心等候您的命令。这是将军的长处。但是部众劳顿、士卒疲惫，实际难用。如果将军带疲惫之军，受阻在燕国坚城下，进攻怕旷日持久、力量不足以攻克。真实情形一暴露，形势屈弱，拖到口粮用尽，连弱小的燕也不服，齐必然抵抗、自保。燕、齐相持攻不下来，刘、项的势力也就还不能分出高下。这是将军的短处。我以为那样处置也难免失当。善于用兵的人不会拿自己的短处打敌人的长处，而用长处打对方的短处。”韩信说：“那么该从何着手？”李左车说：“如今为将军考虑，不如收甲休兵，镇抚赵地，安抚孤弱，让方圆百里每天送来牛酒，犒劳将士、解兵休整。把兵锋向北朝着燕国的道路，再派善辩的人带尺书到燕国，告诉他们将军的长处，燕国必不敢不从。燕已归从，再派人传播这个消息，向东告知齐国，齐国也必望风归服，就算有聪明人，也不知怎样替齐谋计了。这样，天下大事都可以谋取。用兵本有先张声势、随后才有实际行动的说法，讲的就是这个。”韩信称好，取了他的计策，遣使去燕，燕望风归顺。韩信派人向汉报信，顺便请立张耳为赵王，来镇抚赵国。汉王准许，立张耳为赵王。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">修武夺军</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>楚数使奇兵渡河击赵，赵王耳、韩信往来救赵，因行定赵城邑，发兵诣汉。楚方急围汉王于荥阳，汉王南出，之宛、叶闲，得黥布，走入成皋，楚又复急围之。六月，汉王出成皋，东渡河，独与滕公俱，从张耳军修武。至，宿传舍。晨自称汉使，驰入赵壁。张耳、韩信未起，即其卧内上夺其印符，以麾召诸将，易置之。信、耳起，乃知汉王来，大惊。汉王夺两人军，即令张耳备守赵地。拜韩信为相国，收赵兵未发者击齐。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">73　</span><span class="note-term">黥布：</span>英布。曾受黥刑，故亦称黥布。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">传舍：</span>供公差、来往使者投宿的馆舍。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">印符：</span>官印和调兵用的符节。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>楚国多次派奇兵渡过黄河攻赵，赵王张耳和韩信往来救赵，所经之处顺势安定赵国城邑，又调兵赴汉。楚军正紧围汉王于荥阳，汉王突围南行，到了宛、叶之间，收得黥布，进了成皋。楚军又紧紧围攻。六月，汉王离开成皋，东渡黄河，只同滕公一道，到修武张耳的军中。到了以后住在驿舍，次日清晨自称汉王使者，骑马直闯赵营。张耳、韩信还未起床，汉王就在他们卧室里取走印信、兵符，用指挥旗召来诸将，重新调整他们的职位。两人起来才知道汉王来了，大为吃惊。汉王接管两人的部队，立即命张耳防守赵地，任韩信为相国，召集赵地未征调的军队攻齐。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">蒯通劝韩信击齐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>信引兵东，未渡平原，闻汉王使郦食其已说下齐，韩信欲止。范阳辩士蒯通说信曰：‘将军受诏击齐，而汉独发闲使下齐，宁有诏止将军乎？何以得毋行也！且郦生一士，伏轼掉三寸之舌，下齐七十馀城，将军将数万众，岁馀乃下赵五十馀，为将数岁，反不如一竖儒之功乎？’于是信然之，从其计，遂渡河。齐已听郦生，即留纵酒，罢备汉守御。信因袭齐历下军，遂至临菑。齐王田广以郦生卖己，乃亨之，而走高密，使使之楚请救。韩信已定临菑，遂东追广至高密西。楚亦使龙且将，号称二十万，救齐。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">76　</span><span class="note-term">掉三寸之舌：</span>凭言辞游说。掉，摇动。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">历下：</span>齐军屯驻之地，在今山东济南一带。</p>
+      <p class="note"><span class="note-index">78　</span><span class="note-term">临菑：</span>即临淄，齐国都城。菑在此读 zī。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">亨之：</span>对其施烹刑。亨（pēng）同烹。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">龙且：</span>项羽部将。人名中的且读 jū。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩信领军东行，还没到平原渡河，听说汉王派郦食其说服了齐国，想停止进兵。范阳辩士蒯通劝道：“将军奉诏进攻齐国，汉王另派秘密使者说降了齐国，难道有诏命让将军停兵？怎么能不行动呢？郦先生一个士人，车轼上一伏，运用三寸舌头，就使齐国七十多座城归降。将军统领数万人，一年多才打下赵国五十多座城。为将数年，反不如一个小儒的功劳吗？”韩信认为他说得对，接受了他的意见，就渡过黄河。齐国已听从郦食其，留他纵饮，撤掉防御汉军的戒备。韩信趁机袭击齐国驻在历下的军队，进抵临菑。齐王田广以为郦生出卖了自己，就把他烹杀，逃到高密，派使者向楚求援。韩信平定临菑，东追田广到高密西面。楚派龙且率兵来救齐，号称二十万。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">潍水之战</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐王广、龙且并军与信战，未合。人或说龙且曰：‘汉兵远斗穷战，其锋不可当。齐、楚自居其地战，兵易败散。不如深壁，令齐王使其信臣招所亡城，亡城闻其王在，楚来救，必反汉。汉兵二千里客居，齐城皆反之，其势无所得食，可无战而降也。’龙且曰：‘吾平生知韩信为人，易与耳。且夫救齐不战而降之，吾何功？今战而胜之，齐之半可得，何为止！’遂战，与信夹潍水陈。韩信乃夜令人为万馀囊，满盛沙，壅水上流，引军半渡，击龙且，详不胜，还走。龙且果喜曰：‘固知信怯也。’遂追信渡水。信使人决壅囊，水大至。龙且军大半不得渡，即急击，杀龙且。龙且水东军散走，齐王广亡去。信遂追北至城阳，皆虏楚卒。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">81　</span><span class="note-term">深壁：</span>深沟固垒，坚守营垒。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">夹潍水陈：</span>双方隔潍水列阵。潍水即今山东潍河。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">追北：</span>追击败逃的军队。北指败逃者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐王田广和龙且合兵准备与韩信交战，两军尚未交锋，有人劝龙且：“汉军从远方来，已没有退路，他们的锋芒难当。齐、楚都在本国地面作战，士卒容易溃散。不如深筑营垒，请齐王派亲信去招抚失去的城池。这些城池听说齐王仍在，楚国又来救，一定会背离汉军。汉军离故地两千里，身处异国，齐城全都背叛，他们就无法得到粮食，不必开战就可使其投降。”龙且说：“我向来了解韩信，对付他容易。救齐却不打仗，就使汉军投降，我有何功？一战胜了，可以拿到一半齐国，为什么不打！”于是出战，与韩信沿潍水两岸列阵。韩信夜里命人做了一万多个口袋，装满沙土，堵住上游，带领部队一部分渡河攻龙且，假装不胜，撤了回来。龙且欣喜，说：“我原就知道韩信胆小。”便追韩信过河。韩信命人撤开堵水的沙袋，大水冲下，龙且大半部队没能过河。韩信便猛攻过河的人，杀了龙且。龙且留在水东的军队溃散，齐王田广逃了。韩信追击败军到城阳，把楚兵都捉了。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">由假王而封齐王</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉四年，遂皆降平齐。使人言汉王曰：‘齐伪诈多变，反复之国也，南边楚，不为假王以镇之，其势不定。愿为假王便。’当是时，楚方急围汉王于荥阳，韩信使者至，发书，汉王大怒，骂曰：‘吾困于此，旦暮望若来佐我，乃欲自立为王！’张良、陈平蹑汉王足，因附耳语曰：‘汉方不利，宁能禁信之王乎？不如因而立，善遇之，使自为守。不然，变生。’汉王亦悟，因复骂曰：‘大丈夫定诸侯，即为真王耳，何以假为！’乃遣张良往立信为齐王，征其兵击楚。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">84　</span><span class="note-term">假王：</span>代理或暂摄王位。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">蹑汉王足：</span>踩汉王的脚，暗中示意他收回怒语。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉四年，齐地各处都投降，韩信平定齐国。他遣人对汉王称：“齐国多诈、易变、反复，南边接壤楚国，若不立个代理的王镇抚，局势难定。希望准我代理齐王，以便行事。”当时楚军正紧围荥阳。韩信的使者来到，汉王打开书信，怒骂：“我被围困在此，日夜望你来帮助我，你竟想自立为王！”张良、陈平踩了汉王的脚，凑到耳边说：“汉正不利，能禁止韩信称王吗？不如顺势立他为王，优待他，让他自行镇守。否则便会生变。”汉王明白了，就接着骂道：“大丈夫平定诸侯，要做就做正式的王，做什么代理！”于是派张良立韩信为齐王，征其军队攻楚。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">武涉劝齐联楚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>楚已亡龙且，项王恐，使盱眙人武涉往说齐王信曰：‘天下共苦秦久矣，相与勠力击秦。秦已破，计功割地，分土而王之，以休士卒。今汉王复兴兵而东，侵人之分，夺人之地，已破三秦，引兵出关，收诸侯之兵以东击楚，其意非尽吞天下者不休，其不知厌足如是甚也。且汉王不可必，身居项王掌握中数矣，项王怜而活之，然得脱，辄倍约，复击项王，其不可亲信如此。今足下虽自以与汉王为厚交，为之尽力用兵，终为之所禽矣。足下所以得须臾至今者，以项王尚存也。当今二王之事，权在足下。足下右投则汉王胜，左投则项王胜。项王今日亡，则次取足下。足下与项王有故，何不反汉与楚连和，参分天下王之？今释此时，而自必于汉以击楚，且为智者固若此乎！’韩信谢曰：‘臣事项王，官不过郎中，位不过执戟，言不听，画不用，故倍楚而归汉。汉王授我上将军印，予我数万众，解衣衣我，推食食我，言听计用，故吾得以至于此。夫人深亲信我，我倍之不祥，虽死不易。幸为信谢项王！’</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">86　</span><span class="note-term">盱眙：</span>楚地，读 xū yí，今属江苏。</p>
+      <p class="note"><span class="note-index">87　</span><span class="note-term">不可必：</span>不能将他的守信视为一定之事。</p>
+      <p class="note"><span class="note-index">88　</span><span class="note-term">参分天下：</span>把天下分为三方，参通三。</p>
+      <p class="note"><span class="note-index">89　</span><span class="note-term">画不用：</span>谋划未获采用。画，策划。</p>
+      <p class="note"><span class="note-index">90　</span><span class="note-term">解衣衣我，推食食我：</span>把自己的衣服给我穿，把自己的食物给我吃。第二个衣读 yì，第二个食读 sì。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>楚失去龙且后，项王害怕，派盱眙人武涉去劝说齐王韩信：“天下苦于秦已久，大家同心合力打秦。秦已被灭，就应计功割地，让人各得其土为王，也让士卒休息。现在汉王又起兵东进，侵犯别人应得的封土，夺取别人的地方。他已破三秦，又率兵出关，收合诸侯军队东攻楚国，不把天下全部吞下誓不收兵，竟如此不知满足。况且汉王靠不住，已几次落在项王手中，蒙项王怜悯才活下来，可一旦得脱就背约，再打项王。他不可亲信便是如此。你自以为和汉王交情深，尽力替他用兵，最终也会被他抓住。你之所以暂能保全到现在，是因项王还在。如今两王相争的权柄，在你手里。你右投汉，汉王胜，左投楚，项王胜。项王今日灭亡，下面就轮到你。你同项王本有旧交，为什么不背离汉、和楚联合，三分天下，各自称王？当下放掉这时机，偏认定要为汉攻楚，智者难道真会这样做？”韩信辞谢：“我事奉项王时，官不过郎中，所担任的不过是持戟宿卫。话不听，计不用，因此离楚归汉。汉王把上将军印给我，给我数万军众，脱下他的衣服给我穿，将他的食物让给我吃。听我的话，用我的计，所以我得到今天。别人亲我信我如此之深，我背弃他不吉，死也不能改变。请替我向项王辞谢！”</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">蒯通说三分天下</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>武涉已去，齐人蒯通知天下权在韩信，欲为奇策而感动之，以相人说韩信曰：‘仆尝受相人之术。’韩信曰：‘先生相人何如？’对曰：‘贵贱在于骨法，忧喜在于容色，成败在于决断，以此参之，万不失一。’韩信曰：‘善。先生相寡人何如？’对曰：‘愿少闲。’信曰：‘左右去矣。’通曰：‘相君之面，不过封侯，又危不安。相君之背，贵乃不可言。’韩信曰：‘何谓也？’蒯通曰：‘天下初发难也，俊雄豪桀建号壹呼，天下之士云合雾集，鱼鳞杂遝，熛至风起。当此之时，忧在亡秦而已。今楚汉分争，使天下无罪之人肝胆涂地，父子暴骸骨于中野，不可胜数。楚人起彭城，转斗逐北，至于荥阳，乘利席卷，威震天下。然兵困于京、索之闲，迫西山而不能进者，三年于此矣。汉王将数十万之众，距巩、雒，阻山河之险，一日数战，无尺寸之功，折北不救，败荥阳，伤成皋，遂走宛、叶之闲，此所谓智勇俱困者也。夫锐气挫于险塞，而粮食竭于内府，百姓罢极怨望，容容无所倚。以臣料之，其势非天下之贤圣固不能息天下之祸。当今两主之命县于足下。足下为汉则汉胜，与楚则楚胜。臣愿披腹心，输肝胆，效愚计，恐足下不能用也。诚能听臣之计，莫若两利而俱存之，参分天下，鼎足而居，其势莫敢先动。夫以足下之贤圣，有甲兵之众，据彊齐，从燕、赵，出空虚之地而制其后，因民之欲，西乡为百姓请命，则天下风走而响应矣，孰敢不听！割大弱彊，以立诸侯，诸侯已立，天下服听而归德于齐。案齐之故，有胶、泗之地，怀诸侯以德，深拱揖让，则天下之君王相率而朝于齐矣。盖闻天与弗取，反受其咎；时至不行，反受其殃。愿足下孰虑之。’</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">91　</span><span class="note-term">骨法：</span>相术所说的骨骼形貌。</p>
+      <p class="note"><span class="note-index">92　</span><span class="note-term">相君之背：</span>表面是看背部的相，结合后文也可读出背离汉王的暗示。</p>
+      <p class="note"><span class="note-index">93　</span><span class="note-term">鱼鳞杂遝，熛至风起：</span>形容人群像鱼鳞交错般急速聚来，声势如火如风。遝（tà），繁多、相叠。熛（biāo），飞起的火焰。</p>
+      <p class="note"><span class="note-index">94　</span><span class="note-term">巩、雒：</span>巩县和雒阳，约在今河南巩义和洛阳一带。</p>
+      <p class="note"><span class="note-index">95　</span><span class="note-term">罢极怨望：</span>疲惫之极而怨恨。怨望是心怀不满。</p>
+      <p class="note"><span class="note-index">96　</span><span class="note-term">县于足下：</span>悬在您的手中。县通悬。</p>
+      <p class="note"><span class="note-index">97　</span><span class="note-term">鼎足而居：</span>像鼎的三足那样三方并立。</p>
+      <p class="note"><span class="note-index">98　</span><span class="note-term">胶、泗：</span>胶水、泗水流域，蒯通用以指齐地势力所及。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>武涉走后，齐人蒯通知道天下的权势取决于韩信，想提出非同寻常的计策来打动他，便先用相面为由劝道：“我曾学过相人之术。”韩信问：“先生怎么相人？”蒯通说：“看骨相知贵贱，看容色知忧喜，成败看有无决断。把这些参合起来判断，万次也不会失误一次。”韩信说：“好。请先生给我相一相。”蒯通说：“请让旁人稍避。”韩信说：“左右退下。”蒯通说：“看您的正面，最多封侯，还会有危险、难安稳。看您的背面，那富贵是说不尽的。”韩信问是什么意思。蒯通说：“天下刚起兵时，英雄豪杰树立名号，一声呼唤，天下人如云雾聚合，像鱼鳞交错叠集，像火星飞来、骤风刮起。那时考虑的只是灭秦。现在楚汉分争，让天下无罪的人肝胆涂地，父子暴露尸骨在野外，多得数不清。楚军从彭城起兵，转战追逐败兵，直到荥阳，乘着有利形势席卷而来，威震天下。可兵困在京、索间，被西面的山挡住不能前进，已有三年。汉王统数十万人，在巩、雒抗敌，借山河的险阻，一天几次出战，毫无进展。军队败退，已无力挽救，先败在荥阳，又受创于成皋，终于退走宛、叶之间，这是智谋和勇力都已用尽。军队的锐气在险阻中受挫，粮食从内府耗尽，百姓极其疲惫，心有怨恨，随势浮沉，无所依靠。我估量，若无天下的贤圣，就不能平息天下的灾祸。如今楚汉两主的命运悬在您手中。您替汉，汉就胜。您助楚，楚就胜。我愿掏心掏胆，献一点拙计，只怕您不能用。如果真能听我的计策，最好使楚汉两边都保全，三分天下，鼎足而立，谁也不敢先动。凭您的贤能，有军队，占强齐，让燕、赵相从，从空虚处出兵制其后方，顺应百姓意愿，面西为百姓请求活路，天下就会如风奔来相应，有谁敢不从？分割大的势力，削弱强的势力，以立诸侯。诸侯既立，天下会服从，把恩德归于齐。依着齐国旧有的疆域，占据胶、泗之地，以恩德怀服诸侯，端坐拱手、行礼谦让，天下诸侯就会一个接一个来朝齐。我听说上天给了却不取，反而会承受过咎。时机到了却不行动，反会承受灾殃。请您好好考虑。”</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">交情与功高震主</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩信曰：‘汉王遇我甚厚，载我以其车，衣我以其衣，食我以其食。吾闻之，乘人之车者载人之患，衣人之衣者怀人之忧，食人之食者死人之事，吾岂可以乡利倍义乎！’蒯生曰：‘足下自以为善汉王，欲建万世之业，臣窃以为误矣。始常山王、成安君为布衣时，相与为刎颈之交，后争张黡、陈泽之事，二人相怨。常山王背项王，奉项婴头而窜，逃归于汉王。汉王借兵而东下，杀成安君泜水之南，头足异处，卒为天下笑。此二人相与，天下至驩也。然而卒相禽者，何也？患生于多欲而人心难测也。今足下欲行忠信以交于汉王，必不能固于二君之相与也，而事多大于张黡、陈泽。故臣以为足下必汉王之不危己，亦误矣。大夫种、范蠡存亡越，霸句践，立功成名而身死亡。野兽已尽而猎狗亨。夫以交友言之，则不如张耳之与成安君者也；以忠信言之，则不过大夫种、范蠡之于句践也。此二人者，足以观矣。愿足下深虑之。且臣闻勇略震主者身危，而功盖天下者不赏。臣请言大王功略：足下涉西河，虏魏王，禽夏说，引兵下井陉，诛成安君，徇赵，胁燕，定齐，南摧楚人之兵二十万，东杀龙且，西乡以报，此所谓功无二于天下，而略不世出者也。今足下戴震主之威，挟不赏之功，归楚，楚人不信；归汉，汉人震恐：足下欲持是安归乎？夫势在人臣之位而有震主之威，名高天下，窃为足下危之。’韩信谢曰：‘先生且休矣，吾将念之。’</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">99　</span><span class="note-term">常山王：</span>张耳曾由项羽封为常山王，后来改归刘邦。</p>
+      <p class="note"><span class="note-index">100　</span><span class="note-term">刎颈之交：</span>可以为对方舍命的交情。</p>
+      <p class="note"><span class="note-index">101　</span><span class="note-term">张黡、陈泽：</span>张耳部下。参《史记·张耳陈馀列传》，秦军围钜鹿时，二人到陈馀军中请求救援，后来战死。</p>
+      <p class="note"><span class="note-index">102　</span><span class="note-term">存亡越，霸句践：</span>使濒亡的越国得以保存，让越王勾践（句读 gōu）称霸。文种后来被赐死，范蠡离越远走。</p>
+      <p class="note"><span class="note-index">103　</span><span class="note-term">挟不赏之功：</span>有大到君主无法给出相应赏赐的功劳。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩信说：“汉王待我很厚，让我坐他的车，穿他的衣，吃他的饭。我听说坐别人的车，就应承担那个人的祸患。穿别人的衣，就应体念他的忧虑。吃别人的饭，就应为他的事业效死。我怎么能趋利背义呢？”蒯通说：“您以为自己对汉王忠善，想由此建立万世不改的事业，我以为错了。当初常山王张耳、成安君陈馀都是平民，结成以颈相许的交情。后来为张黡、陈泽之事争执，彼此怨恨。常山王背弃项王，带着项婴的首级逃走，归于汉王。借得汉王的兵东进，在泜水南杀了成安君，使他身首异处，终被天下人耻笑。两人的交情，可以说天下最好，最终还是互相攻杀。原因何在？祸从欲求太多生起，人心也不可测。您想用忠信和汉王相交，关系不可能比两人更牢固，事情却比张黡、陈泽之事大多了。所以您认定汉王不会危害您，也是错的。大夫文种和范蠡保存了将亡的越国，使勾践称霸，立功成名之后，一个身死，一个远走。野兽捕尽，猎狗就被烹杀。讲朋友，不如张耳和陈馀的交情。讲忠信，不超过文种、范蠡对勾践的忠信。这两组事情，足以看出道理，请您深思。我又听说勇略震动君主的，自身危险，功盖天下的，不能得到赏赐。我来说说大王的功与谋略。您渡西河，俘魏王，捉夏说，率军下井陉，杀陈馀，占赵地，迫燕降，平定齐国，向南挫败楚军二十万，向东杀了龙且，如今回头朝西以报汉王。这可以说是功在天下无二，谋略世所罕见。如今您有使君主畏惧的威势，有无法另加赏赐的功劳。投向楚，楚人不信。归顺汉，汉人震恐。您带着这样的功势，要到哪里安身？处在人臣位置，有震动君主的威势，声名高于天下，我以为这给您带来危险。”韩信辞谢：“先生且歇吧，我会考虑。”</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">蒯通再劝决断</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后数日，蒯通复说曰：‘夫听者事之候也，计者事之机也，听过计失而能久安者，鲜矣。听不失一二者，不可乱以言；计不失本末者，不可纷以辞。夫随厮养之役者，失万乘之权；守儋石之禄者，阙卿相之位。故知者决之断也，疑者事之害也，审豪牦之小计，遗天下之大数，智诚知之，决弗敢行者，百事之祸也。故曰“猛虎之犹豫，不若蜂虿之致螫；骐骥之跼躅，不如驽马之安步；孟贲之狐疑，不如庸夫之必至也；虽有舜禹之智，吟而不言，不如喑聋之指麾也”。此言贵能行之。夫功者难成而易败，时者难得而易失也。时乎时，不再来。愿足下详察之。’韩信犹豫不忍倍汉，又自以为功多，汉终不夺我齐，遂谢蒯通。蒯通说不听，已详狂为巫。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">104　</span><span class="note-term">儋石之禄：</span>微薄的俸禄。儋（dān）相当于一担，石为粮食容量或重量单位。</p>
+      <p class="note"><span class="note-index">105　</span><span class="note-term">豪牦：</span>同毫厘，形容极小。</p>
+      <p class="note"><span class="note-index">106　</span><span class="note-term">蜂虿之致螫：</span>蜂与蝎一类毒虫能够用刺蜇人。虿（chài），有毒的虫。螫（shì），蜇。</p>
+      <p class="note"><span class="note-index">107　</span><span class="note-term">跼躅：</span>徘徊停步，读 jú zhú。</p>
+      <p class="note"><span class="note-index">108　</span><span class="note-term">孟贲：</span>古代著名勇士。贲读 bēn。</p>
+      <p class="note"><span class="note-index">109　</span><span class="note-term">指麾：</span>用手指比画示意。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>几天后，蒯通再劝他说：“听取意见是观察事态的征候，谋划是办事的关键。听了错的话、失了对的计，还能久安的，很少。听得正确而不失细节，就不能被话语扰乱。筹谋不失本末，就不能被辞令搅混。只顾跟随厮役去办小事，就失去万乘之国的权。只守几石粮俸，就会失去卿相的地位。智者贵在决断，迟疑有害于事。仔细计较毫厘小事，却漏掉天下大势，即使知道了又不敢果断做，这是百事的祸根。猛虎迟疑，还不如蜂蝎敢蜇。好马停步不前，还不如劣马安步徐行。孟贲犹疑，还不如普通人能坚决到达。即使有舜、禹的智慧，沉吟不开口，也不如不能言听的人还用手势示意。这都说以行动为贵。功业难成而易败，时机难得而易失。时机啊时机，不会再来。愿您好好察看。”韩信徘徊不定，不忍背汉，又自认功劳多，汉终不会夺去他的齐国，于是谢绝蒯通。蒯通进言不被采纳，便装疯，做了巫师。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">垓下、徙封与报恩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉王之困固陵，用张良计，召齐王信，遂将兵会垓下。项羽已破，高祖袭夺齐王军。汉五年正月，徙齐王信为楚王，都下邳。</p><p>信至国，召所从食漂母，赐千金。及下乡南昌亭长，赐百钱，曰：‘公，小人也，为德不卒。’召辱己之少年令出胯下者以为楚中尉。告诸将相曰：‘此壮士也。方辱我时，我宁不能杀之邪？杀之无名，故忍而就于此。’</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">110　</span><span class="note-term">固陵：</span>汉楚交战地，在今河南太康附近。</p>
+      <p class="note"><span class="note-index">111　</span><span class="note-term">垓下：</span>项羽最后被围的大营所在，约在今安徽灵璧、固镇一带。垓读 gāi。</p>
+      <p class="note"><span class="note-index">112　</span><span class="note-term">下邳：</span>汉初楚国都城，在今江苏睢宁附近。邳读 pī。</p>
+      <p class="note"><span class="note-index">113　</span><span class="note-term">为德不卒：</span>给人恩惠，却不能坚持到底。卒，终。</p>
+      <p class="note"><span class="note-index">114　</span><span class="note-term">楚中尉：</span>楚王国中掌军事的官。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉王在固陵受困，采纳张良的计策，召齐王韩信出兵。韩信于是率军到垓下会师。项羽兵败后，高祖出其不意夺取了齐王的军队。汉五年正月，改封齐王韩信为楚王，在下邳建都。</p><p>韩信到了封国，召来从前给过他饭吃的漂母，赏千金。又给下乡南昌亭长一百钱，说：“您是个小人，给人恩惠却不能有始有终。”韩信把那个当众羞辱他、让他钻过胯下的年轻人召来，任为楚国中尉。他告诉众将和国相：“这是个壮士。当初他羞辱我时，我难道不能杀他吗？杀他没有正当理由，所以我忍下来，才有今天。”</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">云梦之会与改封</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>项王亡将钟离眛家在伊庐，素与信善。项王死后，亡归信。汉王怨眛，闻其在楚，诏楚捕眛。信初之国，行县邑，陈兵出入。汉六年，人有上书告楚王信反。高帝以陈平计，天子巡狩会诸侯，南方有云梦，发使告诸侯会陈：‘吾将游云梦。’实欲袭信，信弗知。高祖且至楚，信欲发兵反，自度无罪，欲谒上，恐见禽。人或说信曰：‘斩眛谒上，上必喜，无患。’信见眛计事。眛曰：‘汉所以不击取楚，以眛在公所。若欲捕我以自媚于汉，吾今日死，公亦随手亡矣。’乃骂信曰：‘公非长者！’卒自刭。信持其首，谒高祖于陈。上令武士缚信，载后车。信曰：‘果若人言，“狡兔死，良狗亨；高鸟尽，良弓藏；敌国破，谋臣亡。”天下已定，我固当亨！’上曰：‘人告公反。’遂械系信。至雒阳，赦信罪，以为淮阴侯。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">115　</span><span class="note-term">钟离眛：</span>项羽旧将。钟离是复姓，眛（mèi）也有版本作昧。</p>
+      <p class="note"><span class="note-index">116　</span><span class="note-term">伊庐：</span>钟离眛的居住地。古注多把它放在海州一带。</p>
+      <p class="note"><span class="note-index">117　</span><span class="note-term">陈：</span>陈地，在今河南周口淮阳。会面的地点与名义上游览的云梦有别。</p>
+      <p class="note"><span class="note-index">118　</span><span class="note-term">巡狩：</span>天子巡视疆域、召见诸侯的制度。</p>
+      <p class="note"><span class="note-index">119　</span><span class="note-term">云梦：</span>楚地著名泽薮，汉代所指范围约在今湖北中部一带。</p>
+      <p class="note"><span class="note-index">120　</span><span class="note-term">械系：</span>戴上刑具拘禁。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>项王逃亡的部将钟离眛家在伊庐，素来与韩信交好。项王死后，他逃到韩信那里。汉王怨恨钟离眛，听说他在楚国，下诏命楚国抓他。韩信刚到封国时，巡视各县邑，出入都列兵护卫。汉六年，有人上书告发楚王韩信谋反。高帝采用陈平的计策，借天子巡视、召集诸侯的礼仪，派使者通知诸侯在陈地会合，说：“我要去南方的云梦游览。”实际想出其不意拿下韩信，韩信并不知道。高祖将到楚国时，韩信想发兵反抗，又自认为没有罪。他想去朝见，又怕被擒。有人劝他说：“斩了钟离眛再去见皇上，皇上必定高兴，您就可以免祸了。”韩信去见钟离眛，商量这个办法。钟离眛说：“汉朝没有出兵吞并楚国，是因为有我在您这里。如果您要抓我来取悦汉朝，我今天一死，您也马上会完。”他又骂韩信：“您算不得一位厚道的人！”随即自刎。韩信拿着他的首级，到陈地谒见高祖。高祖命卫士绑住韩信，把他押上随从的车辆。韩信说：“果然如人所说，狡猾的兔子死了，善猎的狗就要被煮杀。高飞的鸟打尽了，好弓就会收起来。敌国破灭后，谋臣也要丧命。天下已经平定，我本该被煮杀了！”高祖说：“有人告发你谋反。”于是给韩信加上刑具，拘禁起来。到洛阳以后，高祖赦免了韩信的罪，改封为淮阴侯。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">多多益善与善将将</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>信知汉王畏恶其能，常称病不朝从。信由此日夜怨望，居常鞅鞅，羞与绛、灌等列。信尝过樊将军哙，哙跪拜送迎，言称臣，曰：‘大王乃肯临臣！’信出门，笑曰：‘生乃与哙等为伍！’上常从容与信言诸将能不，各有差。上问曰：‘如我能将几何？’信曰：‘陛下不过能将十万。’上曰：‘于君何如？’曰：‘臣多多而益善耳。’上笑曰：‘多多益善，何为为我禽？’信曰：‘陛下不能将兵，而善将将，此乃言之所以为陛下禽也。且陛下所谓天授，非人力也。’</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">121　</span><span class="note-term">鞅鞅：</span>怏怏，闷闷不乐。</p>
+      <p class="note"><span class="note-index">122　</span><span class="note-term">绛、灌：</span>绛侯周勃和灌婴，均为汉初将领。</p>
+      <p class="note"><span class="note-index">123　</span><span class="note-term">善将将：</span>擅长统率将领。前一个将作动词，读 jiàng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩信知道汉王忌惮他的才能，经常称病，既不上朝，也不随驾。从此他日夜怨恨，平日郁郁不乐，以和绛侯周勃、灌婴等人同列为耻。他曾拜访樊哙将军，樊哙跪拜迎送，自称臣子，说：“大王竟肯屈尊来到臣这里！”韩信走出门，笑道：“我这辈子竟然和樊哙这样的人同列！”皇上曾从容地与韩信品评诸将的才能，说各有高下。皇上问：“像我这样，能带多少兵？”韩信说：“陛下最多能带十万人。”皇上问：“那你呢？”韩信说：“臣是越多越好。”皇上笑道：“越多越好，为何却被我捉住？”韩信说：“陛下不擅长直接统带军队，擅长驾驭将领，臣因此被陛下捉住。况且陛下所具有的权势是上天授予的，人力无法取得。”</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">陈豨反与韩信之死</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陈豨拜为钜鹿守，辞于淮阴侯。淮阴侯挈其手，辟左右与之步于庭，仰天叹曰：‘子可与言乎？欲与子有言也。’豨曰：‘唯将军令之。’淮阴侯曰：‘公之所居，天下精兵处也；而公，陛下之信幸臣也。人言公之畔，陛下必不信；再至，陛下乃疑矣；三至，必怒而自将。吾为公从中起，天下可图也。’陈豨素知其能也，信之，曰：‘谨奉教！’汉十年，陈豨果反。上自将而往，信病不从。阴使人至豨所，曰：‘弟举兵，吾从此助公。’信乃谋与家臣夜诈诏赦诸官徒奴，欲发以袭吕后、太子。部署已定，待豨报。其舍人得罪于信，信囚，欲杀之。舍人弟上变，告信欲反状于吕后。吕后欲召，恐其党不就，乃与萧相国谋，诈令人从上所来，言豨已得死，列侯群臣皆贺。相国绐信曰：‘虽疾，彊入贺。’信入，吕后使武士缚信，斩之长乐钟室。信方斩，曰：‘吾悔不用蒯通之计，乃为儿女子所诈，岂非天哉！’遂夷信三族。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">124　</span><span class="note-term">陈豨：</span>汉初将领，豨读 xī。</p>
+      <p class="note"><span class="note-index">125　</span><span class="note-term">钜鹿守：</span>钜鹿郡郡守。钜鹿也作巨鹿。</p>
+      <p class="note"><span class="note-index">126　</span><span class="note-term">弟举兵：</span>只管起兵。弟通第。</p>
+      <p class="note"><span class="note-index">127　</span><span class="note-term">官徒奴：</span>官府管辖的刑徒与奴隶。</p>
+      <p class="note"><span class="note-index">128　</span><span class="note-term">舍人：</span>门客、随侍。</p>
+      <p class="note"><span class="note-index">129　</span><span class="note-term">上变：</span>向朝廷奏报突发的重大变故。</p>
+      <p class="note"><span class="note-index">130　</span><span class="note-term">绐信：</span>欺骗韩信。绐读 dài。</p>
+      <p class="note"><span class="note-index">131　</span><span class="note-term">长乐钟室：</span>长乐宫中悬钟的厅室，为本传所载韩信遇害之处。</p>
+      <p class="note"><span class="note-index">132　</span><span class="note-term">夷信三族：</span>诛灭韩信的三族。古籍对三族范围有不同解释，本句未一一指明。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陈豨被任命为钜鹿郡守，来向淮阴侯辞行。淮阴侯拉着他的手，叫侍从退下，同他在院中散步，仰天叹气说：“有些话可以同您讲吗？我有话想跟您说。”陈豨说：“请将军吩咐。”淮阴侯说：“您要去的是天下精兵聚集的地方。您又是陛下信任宠爱的大臣。头一回有人说您造反，陛下一定不信。再有人来报，陛下就起疑了。第三回告发，陛下一定发怒，亲自领兵去攻打您。我为您从朝廷内部发动，天下就可以设法夺取。”陈豨一向知道韩信的才能，相信这番话，说：“谨领教！”汉十年，陈豨果然谋反。皇上亲自领兵前去，韩信称病，没有随行。他暗中派人到陈豨那里说：“您只管举兵，我在这边助您。”韩信打算同家臣在夜里冒用诏书，释放各官署的刑徒、奴隶，调动这些人袭击吕后和太子。部署已定，只等陈豨回信。韩信的一名侍从得罪了他，被关起来，打算处死。这名侍从的弟弟向宫中告发紧急变故，把韩信准备反叛的情形告诉吕后。吕后想召韩信进宫，又怕他和党羽不肯就范，就同萧相国商量，佯称有人从皇上那里回来，报告说陈豨已经被杀，列侯和群臣都来庆贺。萧相国骗韩信说：“即使有病，也勉强进宫道贺吧。”韩信进宫后，吕后命卫士绑住他，把他斩于长乐宫钟室。韩信临刑时说：“我后悔没有采用蒯通的计策，竟被这等小儿妇人所欺骗，难道这不是天意吗！”韩信的三族于是都被诛灭。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">蒯通自辩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>高祖已从豨军来，至，见信死，且喜且怜之，问：‘信死亦何言？’吕后曰：‘信言恨不用蒯通计。’高祖曰：‘是齐辩士也。’乃诏齐捕蒯通。蒯通至，上曰：‘若教淮阴侯反乎？’对曰：‘然，臣固教之。竖子不用臣之策，故令自夷于此。如彼竖子用臣之计，陛下安得而夷之乎！’上怒曰：‘亨之。’通曰：‘嗟乎，冤哉亨也！’上曰：‘若教韩信反，何冤？’对曰：‘秦之纲绝而维弛，山东大扰，异姓并起，英俊乌集。秦失其鹿，天下共逐之，于是高材疾足者先得焉。跖之狗吠尧，尧非不仁，狗因吠非其主。当是时，臣唯独知韩信，非知陛下也。且天下锐精持锋欲为陛下所为者甚众，顾力不能耳。又可尽亨之邪？’高帝曰：‘置之。’乃释通之罪。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">133　</span><span class="note-term">山东：</span>这里泛指崤山以东的地区。</p>
+      <p class="note"><span class="note-index">134　</span><span class="note-term">英俊乌集：</span>才俊如群鸟一般迅速聚集。</p>
+      <p class="note"><span class="note-index">135　</span><span class="note-term">秦失其鹿：</span>以秦失去逐猎之鹿来比喻秦失天下。</p>
+      <p class="note"><span class="note-index">136　</span><span class="note-term">跖之狗吠尧：</span>跖是传说中的大盗。蒯通借狗为自己的主人尽责作比。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>高祖从征讨陈豨的军中归来，得知韩信已死，既欢喜又怜惜，问：“韩信临死说了什么？”吕后说：“他说后悔没有采用蒯通的计策。”高祖说：“那是齐地一个善辩的人。”于是下诏叫齐地逮捕蒯通。蒯通被带到，高祖说：“是你教淮阴侯谋反吗？”蒯通回答：“是的，我确实劝过他。那小子不听我的计策，所以自己落到被灭族的地步。如果他听了我的计策，陛下怎么能灭他的族呢！”高祖发怒说：“把他煮了。”蒯通说：“唉，我受这烹刑冤枉啊！”高祖说：“你教韩信谋反，有什么冤枉？”蒯通回答：“秦朝的统治纲纪断裂松弛，崤山以东大乱，异姓势力一齐崛起，英杰纷纷聚集。秦国丢了它的鹿，天下人共同追赶，有才智、腿脚快的人先赶上。盗跖的狗朝尧吠叫，尧并非不仁，狗见到不是自己主人的人便叫。在那时，我只知道韩信，不知道陛下。况且天下精心备战、手执兵刃，想做陛下所做之事的，为数甚多，只是力量不足罢了。难道还能全都把他们煮了吗？”高帝说：“把他放了。”于是免了蒯通的罪。</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">太史公论赞</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太史公曰：吾如淮阴，淮阴人为余言，韩信虽为布衣时，其志与众异。其母死，贫无以葬，然乃行营高敞地，令其旁可置万家。余视其母冢，良然。假令韩信学道谦让，不伐己功，不矜其能，则庶几哉，于汉家勋可以比周、召、太公之徒，后世血食矣。不务出此，而天下已集，乃谋畔逆，夷灭宗族，不亦宜乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">137　</span><span class="note-term">行营高敞地：</span>走访寻找开阔高爽的墓地。</p>
+      <p class="note"><span class="note-index">138　</span><span class="note-term">良然：</span>确实如此。司马迁句中明言亲见的是墓地。</p>
+      <p class="note"><span class="note-index">139　</span><span class="note-term">不伐己功，不矜其能：</span>不夸耀自己的功绩，不以才能自负。</p>
+      <p class="note"><span class="note-index">140　</span><span class="note-term">周、召、太公：</span>周公旦、召公奭、姜太公，三人皆为周初功臣。</p>
+      <p class="note"><span class="note-index">141　</span><span class="note-term">血食：</span>享受后世以牲畜为祭品的祭祀。</p>
+      <p class="note"><span class="note-index">142　</span><span class="note-term">天下已集：</span>天下已经平定。集，安定、成定。</p>
+      <p class="note"><span class="note-index">143　</span><span class="note-term">畔逆：</span>谋反。畔通叛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太史公说：“我到过淮阴，淮阴人告诉我，韩信在平民时，志向就同众人不同。母亲死了，他穷得无力安葬，仍四处寻找开阔高敞的地势，使墓旁有足够的地方容纳万户人家。我看过他母亲的坟墓，果然如此。假如韩信学道而懂得谦让，不夸耀自己的功劳，不自负才干，就近于理想了。他对汉家的功勋可以与周公、召公、太公相比，子孙后世也能祭祀他。他却不努力走这条路，等天下已经安定了，还图谋反叛，宗族为此夷灭，难道不也是应该的吗！”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《史记》卷九十二简体点校录文，收从「淮阴侯韩信者」至「不亦宜乎」的完整传文，共二十七个原文段，含篇末「太史公曰」。原段顺序保留，节题据叙事进程新拟。四库全书本和百衲本供参看旧本文字与版式，本册所收为司马迁传文。</p><p>底本的「连敖」有一条现代电子注，其主要信息已移入本册同词注释。底本在「诸将效首虏，（休）毕贺」中用括号标记「休」字，本册保留该字及括号，并在注释记录《史记半解》的断句。</p><p>今译与注释为本册新编。告发韩信谋反等语句依司马迁所载叙译。末段墓地见闻、对韩信的反事实设想和结尾评断，均保留原有叙事层次。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/史記/卷092">《史记》卷九十二《淮阴侯列传》</a>：维基文库简体点校录文，全文底本。</li><li><a href="https://www.shidianguji.com/book/SK0698/chapter/1l9z60celmxih">四库全书本《史记》卷九十二</a>：识典古籍，旧本文字与三家注参看。</li><li><a href="https://www.shidianguji.com/book/HY2295/chapter/1kw42sa9s1el6">百衲本《史记》卷九十二</a>：识典古籍，旧本文字与版式参看。</li><li><a href="https://www.shidianguji.com/zh/book/CADAL02040536/chapter/1l7l8e96v5ekv">《史记半解·淮阴侯列传》</a>：「诸将效首虏，休毕，贺」断句对读。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

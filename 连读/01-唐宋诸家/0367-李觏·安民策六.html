@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>安民策第六 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">安民策第六</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">《直讲李先生文集》卷十八 · 十首之六</span></p>
+  <p class="book-intro">李觏从百姓如何响应号令出发，论证朝令夕改怎样伤害赏罚的信用，并用郑国子产和四时的比喻说明审议与稳定的重要。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第六首 · 慎出号令</span></a></li><li><a href="#section-002"><span>第六首 · 续1</span></a></li><li><a href="#section-003"><span>第六首 · 续2</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第六首 · 慎出号令</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>民之所从，非从君也，从其令也。君之所守，非守国也，守其令也。君端冕乎奥阼之位，而民被坚执锐，履肠涉血，赴死万里者，令使之也。君夙驾乎囿游之中，而民居处笑语如不知者，令不及故也。是民从令，非从君也。封疆有固，山川有险，人犹逾之。比闾小吏，执三尺之法，则老奸大豪无敢违者，是君守国不如守令也。君以令用民，民以令事君。令之所取，民亦取之；令之所去，民亦去之。故令可一而不可变也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">端冕：</span>端为礼服，冕为礼冠。这里合指所穿戴的礼服礼冠。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">奥阼：</span>室内尊位和主人阶位，借指君位。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">被坚执锐：</span>被通“披”。披坚甲、持锐兵。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">比闾：</span>古代基层编户单位，此处泛指乡里。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">三尺之法：</span>指法令。古以约三尺长的竹简书写法律，故有这个说法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>百姓所追随的，是君主的号令。君主所要把守的，其实是号令。君主戴礼冠、穿礼服坐在王位上，百姓却披坚甲、执利刃，踩着死者肚肠、踏着鲜血，到万里之外去拼死，这是号令的作用。君主清晨驾车到苑囿游玩，百姓仍在家安坐谈笑，好像不知道这事，因为他们未接到号令。可见他们遵从的是号令。封疆有坚固的防守，山川有险峻的阻隔，人们照样会越过；乡里的小吏掌握法令，横行乡里的老奸巨豪却不敢公然违反。所以君主守住号令比守住国境还重要。君主靠号令役使百姓，百姓依号令服事君主。号令所赞许的，百姓也赞许；号令所排斥的，百姓也排斥。号令因此必须前后一致，不能随意改变。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第六首 · 续1</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是万物之四时也。天之于物也，春夏以出，秋冬以内，兹四时之常也。如使柔风既扇，疾雷既奋，植者向荣，动者起蛰，而革之以沈阴，乱之以繁霜，则句萌者伤，而蠉蝡者死矣。唯其钝而晚出者，相贺得计也。至秋冬则亦然。是则句芒再至，而品物不以为春，黄落在兹，而智者不以为秋也。是故令之于民也，与其出而中废，不若勿出之愈也。善人见劝而莫肯进，惧其令变而不必赏也。恶人见禁而莫肯改，幸其令变而不必罚也。朝一命焉，夕一命焉，群吏奉承之弗暇，愚民惶惑而失图，出令如此，不若勿出之愈也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">句萌：</span>句读 gōu，弯曲。植物初萌未舒展的嫩芽。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">蠉蝡：</span>蠉指飞动的虫，蝡为“蠕”的异体，指爬动的虫。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">句芒：</span>句读 gōu。古代传说中的春神。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">失图：</span>失去主意，不知怎样应对。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这就像万物所受的四时秩序。上天使万物春夏生长、秋冬收敛，这是四时的常道。如果和风已经吹拂，迅雷已经震动，草木正要繁茂，蛰虫将要出来，却忽然改作阴沉寒冷，再降下许多霜，初萌的草木就受伤，飞虫爬虫就会死。唯有迟钝、出得晚的才会相互庆幸。秋冬也是这样。如果这样扰乱季节，即便春神再次来到，万物也不会当成春天；即便树叶变黄落下，明白人也不会信那就是秋天。政令对百姓也是一样：与其颁出而中途废止，倒不如不颁。良善者看到勉励也不愿向前，怕号令改了、赏赐未必兑现。恶人看到禁令也不肯改过，侥幸盼着号令改了、未必受罚。朝一个命令、晚一个命令，官吏忙于承办、没有片刻空闲，平民却惊慌困惑、不知怎么办。如此出令，倒不如不出。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第六首 · 续2</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>先王慎乃出令，谓审之于内，而后行之于外也。其不可乎，虽稷契之言，皋陶之谟，不宜于时，不足试也。其可乎，虽士传言焉，庶人谤焉，志之先定，不足疑也。夫民可与乐成，难与虑始。昔子产治郑，其始也，民疾之曰：“孰杀子产，吾其与之。”及其久也，民爱之曰：“子产而死，谁其嗣之？”载使子产闻谤，遽改小国之政，将何如哉？洪范曰：“庶民惟星，星有好风，星有好雨。日月之行，则有冬有夏。月之从星，则以风雨。”谓众民所好不同，而君臣政治各有常法，不可失政教之常，以从民欲也。何者？善人少而恶人多也。明明后诚能谨令之所以出，则群心洗濯，知所适从矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">慎乃出令：</span>意出《尚书·蔡仲之命》。“乃”在引语中指你的。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">稷契：</span>后稷与契（xiè），传说中舜的臣子。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">乐成：</span>文字常见于《史记·商君列传》“民不可与虑始，而可与乐成”。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">庶民惟星：</span>引《尚书·洪范》“庶征”一节，以群星好风雨比况民意多端。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>先王告诫，谨慎颁布号令。要在朝廷内部审议后，才施行于外。事不可行时，即使是后稷、契的意见和皋陶的谋议，不合时宜也不值得试行。事若可行，纵有士人传议或百姓公开批评，方针早已有定见，就不必迟疑。百姓可以同他们一起享受成功的结果，难同他们一起谋划初始。子产治理郑国，起初百姓怨恨他，说：“谁去杀子产，我就帮谁！”时间一久，百姓又爱戴他，问：“子产死了，谁可以接替他？”假若子产一听到批评就急着改变小国的政令，结果又会怎样？《洪范》说：“百姓像群星，有的星喜风，有的星喜雨。日月运行，有冬有夏。月亮与星宿相遇，就会有风有雨。”这是说民众的爱好各不一样，君臣施政各有常法，不能为了满足百姓的欲望而丢掉常法。为什么？因为善人少、恶人多。明察的君主如果真能谨慎审视号令产生的缘由和实行的条件，众人心里的犹疑就会洗去，知道该依从什么。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册完整收录卷十八《安民策》第六首。底本采用《四部丛刊》影江南图书馆藏明刊本《直讲李先生文集》，取识典古籍录文，参照卷十八另一录本及《四库全书》本《旴江集》。统一常用简体与部分异体，标点、分段、今译与注释由本稿编订。</p><p>“出令如此”后，四部丛刊电子录文有两个缺字符，四库本无相应字，正文从后者。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK196/chapter/SBCK196_134">《安民策》第六首底本</a>：识典古籍所录四部丛刊本单篇。</li><li><a href="https://zh.wikisource.org/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十八">《直讲李先生文集》卷十八</a>：四部丛刊影江南图书馆藏明刊本录文，检核全卷与十首次序。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第3册书影</a>：中国国家图书馆藏明刊本书影，卷十八至十九在此册。</li><li><a href="https://www.shidianguji.com/zh/book/SK2344/chapter/1kfojx1j2h7vf">《旴江集》卷十八</a>：《四库全书》本对校。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

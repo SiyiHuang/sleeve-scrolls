@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘基"/>
+<title>郁离子·千里马 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAZEAA8AAAAAC1wAAAXxAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYZzGyAcSAZgDggAPAE2AiQDCAQGBYhGByAXJBgIG1YKUVRsakQ/D2xj6kNFERmCD5rruwgBhoWLwIRoZB3/5JlJ8F+Mtfd3zzBNpokEjSQiyawxpOvg08mUpJl0lQrRoubb/52zfwQS1V6OaEQgC2mbbkv6mnQgzPTJE/a0PQLb/Tb3EgjqrsA13gFbEwyeD22MrFpEx+HOXa2p3UtYZV5GAtkTNspGuKhkN9DNFhRdAVAYBM+6NSpkC6jKquPjqqp0hbNdVhvMjlk4uN5VP62XX4SADAdUh6QHh5tD+FpbewHpbeM5pI9EdfiaAIEL0rOfJCikHQNgJGjw4MWvQnm5Yspd2dmLO/B4f1xcckit/3Bbk0tPEBUzmy2pj4k/4M5LNzy9DRDZIGFIqh1MsIFE+ZPeQcHV2aY/Z0KiXlxYZVZlWKDGqpKsmhCrLswqiKCRQHiD/b+06ceiakaE44JlAnVVgogQPMA9CXgs0J3eL9CB51IERyQlnt08vP78633597eWJSvWPEXTXghptGoYtHxYzKlBoGLTaWimwW+7xn9BUjbjKxzZV2mGAsuyzQwwDKwxGtGI9tYYrapeO6JNpj8ZW8fT0cCc3PKf3v+7qwkXKcwV4/DnjCwfVuIjRfGJ78vfrxEkwo0Qxruuim8GXWZR8O3lr9e8XKvYc8a40qQioEVxehu0MFqqo9tHdmxXAmEQ5mAg9DDoisY+YIzCnLyh3IE8NfTzBXeqHqUTkIeMyZKONdXzmkH+y0mQWAnye9DkOsr+9Jm3bNW6pQt0L/iAeC5o05B0IwQOoi+4UjMsRjG9SLSjQZs1DRupdsxodqytpTu7OoYalRsSR8Zj1ec1zi4brT86cGR47eimsaWTS5dv2rLo00KY0uI5UIuAtwRC54IajXeCYJDqQulmNGjVpVGKmv10zt+JF7T4BjBkFobcXfZ29evVij1nDKuMK/1aFdklbDwDW5xwCwWlIhfVdHisNTzl/N+OKqz8rWjYXnkZ1YbZLU51dXRHV6cINKWMTCTdcapypOHQwMGh1aMbRpdOLV5Gb9y84MOiUXlNnis1H8iFEDAHlAWc+LHNVDeKtaJWmzGNAg0ePJ4hmRZUK0Seh4c2b/eBDWdWXqWRf/59FUgpgzY1vmT2pjmL6KESJIfrlMsrRsar1EENYi9hrIYq0FB/eWZxENTgEU7yytw9lXdmbZnYOrGdFidMJFeK1RDoTUxflWY1ceEt6X8tsn+Z6f0nZAhRkXxJBXV9avaz2UBOvqT59Iimqnj5nJEVw0r8RV3r6+d18KlAUGXwKd86EFBIHZe90n3dKQmACADQRweVS789bA/bw/awPbxb2A3F1e4v+uEI7NpWASbwV1rDH0OAFSXZ+gyNkdmpQLa/wa24BBKXagIIwBrzDWhyjMCPLKvEVLUDCsG6hJ4uQHfZXf3BAALpkqh+mwBTKhZXrV2X6Pu0+xfA6/axXgB/hKs3e86rAI4BIEhc5p/Dv2jgqhxiyyLMjnsyALPATQHH6FFiBhbBdUS0GUaMUrLbXb09ISNJduwiKZr8R0rsRoWPKaWnbvmD+Hn5BH2P2S9fiuSoGBmGvDEIgiXOw2O963OTTNKgK5glj/cqAwsYtmKbB1Q92JiFBQ6pklB9mM6xILGNYTaOYCjEz83LKyjBwAjKmFfS7mM3Gp8ovXRJMoeNWIOeDewCh8CEhQ5HvAKsVhnnxlNDBsLQKmMiuKevlCZrluguGWRsBQgFrs1hKsRBqZGYQQQj4qamiV0dlukKl3c2XYCv1ZMAfHQ4PMRMVLQEe0bmEPwU60Kkpf4gZwCpTT1A8vc4Vl/lJmqGqjpGSKDn9PXltLtqSna5ozBIAafaimoEXmcpKJM5z7CroWaCbndhJHEomSirxGIvfCxMaRHLrgWyFHdUzx/DyXoZ0bAsEW5nSkFohoIKoNCi2CPRs8JuqWULz5AmnnyNavYTeVGQiMmUjlnZBUqu6sgW47AbHU6ZsV3bYKbu5q54wottgLAIcXPrWnBHkXUaE36o6YBt0jjBb6nK7f3nBc1S6l2e6hkQQxWHAAA=) format("woff2");unicode-range:U+2B61D,U+2B628;font-display:swap;}
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAS4AA0AAAAAB2wAAARpAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYZKHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhuDBlGUS04F8MWBbUxr6CJYzCCDsZyJd7ujCFvffhqKIrILnu/3a+e+t6JKImkS0wSNIeKJ6ZYIVSJDIzTxyhASsxn9i/793N6s7cjEHzGVPBHNhAbi4HaWMEkoEQ7637VS/YlrWWj0NZYc09zxAicZzIOhQ2Kh6yuXrivsUHXb92uriLU7IBF1OqkSKqV8Hrp4tCTJJGsjRUq8Iak281hoLOqVSDXq2nDBpBARe/+azFkxF75Pk5E0UvuujJEWI6PMpbURMz2MfbVXL82ZPf1PZ9MAZ5104bPN+9npKlfvXKXPHj+UiMVT3/353s39QVPLiGhn9ZVPydmtntjygxrXnw2mCahKLdNCI9s/y4Y6pyhc7jwDwFE8o0cpRPgEqRv5q1n5QTElBJVpGR2bachbaSYEg+hBEzT9Rz5HIk8lXF66DuMvhfHYfZubEjgypOFoLvUcz2lwW50u2SeH+QTwab4AbLq4rHz58mp1cBByt9C+CpeK7JbI/LLe65K1og5chtz6jbK6RLXBmIYp4jMEe7E8FYHsE2WwZ+t9RQIwYr+YykrtcrvaDlkxK24kTQFMwQ6P6KIMjdzA5lhqUgaiXjaJVtHBu4H38UE+DD2omC6+ZJeHOTevZG/ZJ/ub/ctUjXKjioZJFPuMOyGwOVxXZQP3jXYkYLJfmV/4N/lD0dzwR/urqTqxaSzdwCRIxDzgiGfFLgmq1AgkRQJOV3Ya4+D6Hs3crW0abR5pGoY6aBxq2L+mE4oPlPZsgFZX919BuDiO+uO18Yitp+Nq7G9URf0grIb/htRQaYcYksMO0o/IUWfs0yAUJmgH6cAdmc50Z6rL99qjbdGWcFOkMdQQqgvVhoJqv8qsjqSqnVQbFE/Of8mt6B7kn24Z5ZwvqD2roX/ZA9sZaT2jYUqwRr2ZipSVtlMbgfhZFO0rDC5UOUIkxQ7zX3t8wqo16ox6WkfqcV2qPtUQr5VBm9aqt2jNpAk34Pp0XaomGSTsqmiiWiZaoCji46cweu8FS8xZPbvNvxlZV81B9SnwtR0yXsNggIMaOXh3n16QWV5TgSwS4P8fMF7rZ6mFArWn5gFD+aQsaLR1AZggnMKCmfleAP4foFd+B3rTHxAAeVdVkIMjoFcGIDblQggcVE2DNgVygjrsTKl8iAA26+mxmrtFb/O7TesK4HE1rZHNFn+uT3QdgEYBIDBF3koXKiPy7QDSClIP40DFbCzRejHZgUlQNgslD7PCw1anbus0YbOZbT+zhVwY5aEzORpqarrK4tJ1PciWLmGTfSk0igpkTqdDHhQSmc/zEFxG4AoJ+K7xFBAg1QEJcO1+q3/qJ7fDMPvMSAJ6jdr1gdtFTGGJ1ZCeipqmmiGZxccJhFhaRyXPBDrd1BoYGqFLiNQfjxkNIm6jk2P0l31NyMrax9rJ1c3Z2sVrituFS8RkPtTbBqphaekoI1j9qSVVvYIj0DLxV/quMegIgM3/M3XKxQf29ufSaV2htg2rICm9YgIAAAA=) format("woff2");unicode-range:U+2A242;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">郁离子·千里马</h1>
+  <p class="book-meta">元末明初　刘基<span class="book-subtitle">《郁离子·政治寓言三篇》组篇之 3／3</span></p>
+  <p class="book-intro">本篇属于指南所列《郁离子·政治寓言三篇》。从「太仆评马」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>千里马｜太仆评马</span></a></li><li><a href="#section-002"><span>千里马｜喜鹊学凤</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">千里马｜太仆评马</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>郁离子之马，孳得𫘝𫘨焉。人曰：“是千里马也，必致诸内厩。”郁离子说，从之。至京师，天子使太仆阅方贡，曰：“马则良矣，然非冀产也。”置之于外牧。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">孳：</span>繁殖。孳，zī。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">𫘝𫘨：</span>读 jué tí，骏马。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">内厩／外牧：</span>宫廷内部的马厩／外部牧养场。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">太仆：</span>掌管车马及相关政令的官。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">冀产：</span>冀地所产。国务官以地域来决定马的等第。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>郁离子的马产下一匹骏马。有人说：“这可是千里马，一定要送进宫廷的马厩。”郁离子很高兴，就听从了。到了京城，天子命太仆查验各地进贡的马。太仆说：“马确实好，可惜并非冀地所产。”于是把它安置在宫廷以外的牧场。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">千里马｜喜鹊学凤</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>南宫子朝谓郁离子曰：“熹华之山，实维帝之明都，爰有绀羽之鹊，菢而弗朋，惟天下之鸟，惟凤为能屣其形，于是道凤之道，志凤之志，思以凤之鸣鸣天下，奭鸠见而谓之曰：‘子亦知夫木主之与土偶乎？上古圣人以木主事神，后世乃易以土偶。非先王之念虑不周于今之人也，苟求诸心诚，不以貌肖，而今反之矣，今子又以古反之。弗鸣则已，鸣必有戾。’卒鸣之，咬然而成音，拂梧桐之枝，入于青云，激空穴而殷岩屺，松、杉、柏、枫莫不振柯而和之，横体竖目之听之者，亦莫不蠢蠢焉，熙熙焉。骜闻而大惕，畏其挻己也，使鹨谗之于王母之使曰：‘是鹊而奇其音，不祥。’使𪉂日逐之，进幽旻焉。鹊委羽于海滨，鹂鹜遇而射之，中脰几死。今天下之不内，吾子之不为幽旻，而为鹊也，我知之矣。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">菢：</span>孵卵，这里写鹊自行孵卵而不与别鸟结伴。菢，bào。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">木主／土偶：</span>祭祀用的木牌／泥塑的人神像。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">咬然：</span>形容鸟声，咬读 jiāo。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">殷：</span>震响。读 yǐn。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">幽旻：</span>寓言中的鸟名，所据各本名称有异文。旻，mín。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">脰：</span>颈项。脰，dòu。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">内：</span>纳用，音义同“纳”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>南宫子朝对郁离子说：“熹华山是天帝光明的都城。那里有一只青紫羽翼的喜鹊，孵卵独居，不与群鸟为友。它认为天下的鸟里只有凤凰真正出色，就仿效凤凰的样子，走凤凰走的路，立凤凰立的志，想学着凤凰鸣叫，让天下都听到。有只鸠看见，对它说：‘你知道木主和泥像的区别吗？古代圣人用木主祭神，后世才改用泥像。并非古人的考虑不如现在的人周到，关键是内心诚敬，哪里在于外貌相像？现在的人反了过来，你现在想效法古人，再把这种做法倒转回去。你默不作声也就罢了，一开口必有灾祸。’喜鹊终于开口，声音清亮，拂过梧桐树枝直入青云，激荡山洞，震响山岩。松、杉、柏、枫纷纷摇枝应和，凡能听到的鸟兽都蠢蠢欲动，兴致勃勃。有只鸟听后十分惊恐，怕这会动摇自己的地位，就派鹨去向王母的使者进谗，说：‘明明是鹊，叫声却格外奇异，不吉利。’于是叫别的鸟天天追逐它，另举荐了幽旻。喜鹊飞落在海边，又碰上有鸟向它发射，伤中脖颈，险些死掉。如今世上不能容纳您，我懂了，因为您做的是这只鹊，做不来幽旻。”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《郁离子·千里马》。</p><p>组篇导读　《郁离子》以郁离子为主要人物，借问答、直论和寓言讨论人事与政治。这里按指南次序收《楚人养狙》《九难》《千里马》，分别关乎役使与服从、士人所愿和按产地判断才能。</p><p>组篇校读　本合编完整收录指南明确点名的三篇。《楚人养狙》据明刊《太师诚意伯刘文成公集》卷二“瞽聩第五”中对应段落标点，篇名从指南，转录“众徂”“与日”校作“众狙”“与？曰”。《九难》据维基文库独立条目，参照《四部丛刊》影明刊本，将“闾阖”“辟署”“白书如荼”分别校作“阊阖”“辟暑”“白羽如荼”，以“馩”排录原转录以组件说明的香旁字。《千里马》据维基文库独立条目收马与鹊两段，明刊“千里马第一”为包含更多故事的上位分类。独立条目以对读本校“志峭”为“志凤”、“乃以”为“乃易以”、“敬”为“苟”、末句“幽”为“幽旻”。《九难》及《千里马》有若干僻见物名和异文，今译在难以确定具体物种处保留旧名或译其类别。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/HY1167/chapter/1mb91n0qbsox5">明刊《太师诚意伯刘文成公集》卷二｜识典古籍</a>：《楚人养狙》排录底本，亦供《千里马》参校。</li><li><a href="https://zh.wikisource.org/zh-hans/郁離子/九難">《郁离子·九难》｜维基文库</a>：《九难》排录本。</li><li><a href="https://www.shidianguji.com/book/SBCK259/chapter/SBCK259_50">《四部丛刊》影明刊《诚意伯文集》卷四｜识典古籍</a>：对校《九难》。</li><li><a href="https://zh.wikisource.org/zh-hans/郁離子/千里馬">《郁离子·千里马》｜维基文库</a>：《千里马》排录本。</li><li><a href="https://zh.wikisource.org/zh-hans/劉基集/02卷">《刘基集》卷二｜维基文库</a>：对校《千里马》。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

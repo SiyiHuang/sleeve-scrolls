@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>王导 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">王导</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第二十八篇</span></p>
+  <p class="book-intro">王导善于弥缝，却怎样面对王敦、苏峻等掌兵重臣？苏辙以鲁国季氏、齐国田氏和郑国强族为例，分析强宗与国家纠结难分时的治理。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>东晋的两次内战</span></a></li><li><a href="#section-002"><span>强宗与国家如何相处</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">东晋的两次内战</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>西晋之士，借通达以济淫欲，风俗既败，夷狄乘之，遂丧中国。相随渡江，而此风不改，贤者知厌之矣，而不胜其众，俗乱于下，政弊于上，而莫能正也。东晋之不竞，由此故耳。是时王导为相，达于为国之体，性本宽厚容众，众人安之。然生于衍、澄之间，不能免习俗之累，喜通而疾介，能弥缝一时之阙，而无百年长久之计也。更二大变，几至亡国。元帝之世，王敦拥兵上流，有无君之心。刘隗、刁协刚介狷浅，见信于帝，专以法绳公卿，而深疾王氏恣横。敦遂起兵，以诛君侧为词，兵再犯阙。幸而敦死。元、明既没，成帝幼弱，庾亮辅政，任法以裁物，复失人心。苏峻擅兵历阳，多纳亡命，专用威刑。亮知峻必为乱，以大司农召之，众人皆知不可，而亮不听，遂与祖约连兵内向，涂炭京邑。此二衅者，皆导之所不欲，而隗、亮不忍以速其变。以隗、亮为是耶，敦、峻之祸发不旋踵；以导为是耶，使人主终身含垢，何以为国？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">衍、澄：</span>王衍、王澄，同出琅琊王氏。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">刚介狷浅：</span>刚直而急切，缺少回旋。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">不旋踵：</span>来不及转身，形容极迅速。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>西晋士大夫借通达来满足淫欲，风气败坏，外族乘此机会使他们丧失中原。众人渡江到了南方，风气没有改变。贤人厌恶，却敌不过众人，下面风俗乱，上面政事坏，无人能纠正。东晋衰弱，正是这个缘故。当时宰相王导通晓治国大体，性情宽厚兼容，人们安于他的治理。不过他与王衍、王澄同长于一种环境，也逃不脱习俗的影响，喜通达而厌刚直，能弥补一时缺失，却没有百年大计。经过两次大变，几乎亡国。晋元帝时，王敦在长江上游拥兵，眼里没有君主。帝所信任的刘隗、刁协刚直急切，专用法度约束公卿，深恶王氏恣横。王敦便借口诛除君侧之人，起兵两犯京城。幸而王敦死了。晋元帝、明帝去世后，成帝幼弱，庾亮辅政，也依靠法令裁制人事，又失去人心。历阳的苏峻掌兵，收了许多亡命之人，用严刑慑服部下。庾亮知道苏峻要作乱，想以大司农召他进京，众人都知道不行，庾亮不听。苏峻便联合祖约发兵内攻，使京城遭难。两场祸乱，都是王导不想见到的。刘隗、庾亮却因不能忍耐而加快了变乱。说他们对，王敦、苏峻的祸事顷刻发生；说王导对，让君主一生忍辱，又怎能治国？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">强宗与国家如何相处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>鲁自宣公，政在季氏，更三世至昭公，不能忍，将攻之，子家羁曰：「舍民数世，求以克事，不可必也。」公不从而出。隗、亮之败，则昭公之举也。齐景公以贪暴失民，田氏以宽惠得众。公问于晏婴，求所以救之。婴曰：「惟礼可以已之。在礼，家施不及国，民不迁，农不移，工贾不变，士不滥，官不滔，大夫不收公利。」公叹曰：「善哉！吾今而后知礼之可以为国。」婴曰：「礼之可以为国也久矣，与天地并。」晏子知之，而景公不能用，田氏遂代吕氏。盖大家世族为患于其国，当若心腹之疾，必与人命相持为一，攻之以毒药，劫之以针石，病若不去，命辄随尽，非良医贤臣，未易处也。</p><p>子产为郑，国小而逼，族大多宠。子产患之，有事伯石，赂以其邑。子太叔曰：「国皆其国也，何独赂焉？」子产曰：「无欲实难，皆得其欲，以从其事，而要其成，非我有成，其在人乎！邑将焉往！」子太叔曰：「若四国何？」子产曰：「非相违也，而相从也，四国何尤？《郑书》有之曰：&#39;安定国家，必大焉先。&#39;姑先安大，以待所归。」既伯石惧而归邑，卒以予之，又使为卿，以次己位，郑乃少安。及其久而政成，大夫之忠俭者，从而予之，泰侈者因而毙之。逐丰卷，戮子晰，郑乃大治。如导所为，知赂伯石以全其始矣，未知予忠俭，毙泰侈，以成其终也。以为贤于隗、亮则可，以论晏子、子产则远也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">家施不及国：</span>卿大夫的私家施惠，不能替代国家公权。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">伯石：</span>郑国强宗中有势力的大夫。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">四国：</span>指其他诸侯国。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>鲁国自宣公以后政权在季氏手里，三世到昭公，昭公不能忍，要进攻季氏。子家羁劝道，民心已经离开您几代了，想取胜没有把握。昭公不听，因此出奔。刘隗、庾亮的失败正像昭公。齐景公贪暴而失去人心，田氏宽惠而得到民众。景公问晏婴怎样补救，晏婴说，只有礼可以止住它。依礼，卿大夫的私人恩惠不能遍及全国，百姓、农人各安其业，工匠商人不擅改职业，士人不越分，官员不滥权，大夫不私取公利。景公感叹今日才知道礼可以治国。晏婴说，礼能治国由来已久，与天地并存。晏子知道办法，景公不能采用，结果田氏取代吕氏。强大的家族危害国家，犹如腹心之病，跟人的性命纠缠到一起。用猛药攻它、以针石刺它，如果病去不掉，人的命也可能同时完结，只有良医、贤臣能处置。</p><p>子产治郑，国小而窘迫，强宗多受恩宠。子产担忧，有事需要伯石合作，便用城邑取悦他。子太叔说，国家都是他们的国家，偏给他好处做什么？子产说，让人没有欲求难做到，让他们先满足欲求，跟随我们做事，再求事成；如果我做不成，还能指望谁？城邑能去哪儿？子太叔问，别国会怎么看？子产答，国中彼此配合，不相抵触，别国能指责什么？《郑书》说，国家要安定，必须先安抚势力大的。暂且先安顿强宗，看看最后的归向。后来伯石害怕，交回城邑，子产却把城邑给了他，又让他做位次仅在自己之下的卿，郑国才暂时安定。日久政绩已成，子产便扶持忠诚俭约的大夫，打击骄奢的大夫，赶走丰卷，杀掉子晰，郑国大治。王导的行为，就像懂得给伯石好处、保全开始时的局面，却还不知道扶持忠俭、打击奢侈、把事情办到底。可以说他胜过刘隗、庾亮，和晏婴、子产相比就差得很远。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>“元、明既同”据四库本修为“元、明既没”；“子晰”四库本作“子晢”，底本保留。“夷狄乘之”四库录文作“寇乱乘之”。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B704#%E7%8E%8B%E5%B0%8E">《历代论》卷4·王導</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B710">《栾城后集》卷10</a>：四库全书本，参校篇目及正文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

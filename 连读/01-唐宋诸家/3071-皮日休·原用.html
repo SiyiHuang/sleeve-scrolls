@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="皮日休"/>
+<title>原用 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原用</h1>
+  <p class="book-meta">唐　皮日休<span class="book-subtitle">《皮子文薮》卷三 · 十原</span></p>
+  <p class="book-intro">皮日休以尧舜被拥立和孔子在鲁的两组故事，讨论圣人怎样得到民众拥戴，以及施行教化为什么需要任用。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>百姓推举与圣人见用</span></a></li><li><a href="#section-002"><span>孔子与鲁国</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">百姓推举与圣人见用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>尧为诸侯，非求为天子也，挚之民用之。舜为鳏民，非求为天子也，尧之民用之。或曰：“挚善亦尧乎？”曰：“亦尧而已矣。”曰：“挚与尧，其民俱舍之，则善恶奚分邪？”曰：“挚固不仁矣，尧固仁矣。尧仁如是，民尚慕舜，况有君恶于挚、君道不如尧，焉得民性哉？故曰：圣人不求用而民用之，求用而圣人不用之。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">挚：</span>帝挚，传说承帝喾之位，尧继其后。旧说见《史记·五帝本纪》。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">鳏民：</span>平民中的鳏者，指当时尚未娶妻的舜。《尚书·尧典》载尧听荐时，舜尚“在下”。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">民性：</span>这里指民众的心性和向背。《全唐文》作“民用”，即得到百姓拥戴。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>尧做诸侯时，并没有求当天子，是帝挚治下的百姓推举他。舜当初只是平民，也没有求当天子，是尧治下的百姓推举他。有人问：“假如帝挚行善，也能和尧一样吗？”回答说：“也就会像尧那样罢了。”又问：“帝挚和尧都被其治下的百姓舍下了，这又怎样分别他们的善恶呢？”回答说：“帝挚固然不仁，尧固然仁德。尧这样仁，百姓尚且仰慕舜，何况有些君主比帝挚还恶，治国之道又不如尧，怎么能合乎百姓心性呢？所以说，圣人不求见用，百姓会推举他；有人主动来求进用，圣人却不任用这样的人。”</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">孔子与鲁国</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：“若是，则孔子奚不用鲁？”曰：“用之则鲁化，不用之，天下奚化？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">孔子奚不用鲁：</span>即孔子为何不能在鲁国见用、推行其道。孔子曾在鲁任官，此处着眼于他未能长久得到任用以施行教化。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>又问：“照这样说，孔子为什么不能在鲁国得到任用呢？”回答说：“任用他，鲁国就会受到教化；不任用他，天下又怎么能受到教化呢？”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以四部丛刊景湘潭袁氏藏明刊本《皮子文薮》卷三为底本，校以四库本和《全唐文》。原文保留全篇，分段并加现代标点，采用简体字。</p><p>四部丛刊本电子录文有一讹字，据四库本和《全唐文》校作“鳏民”。保留四部丛刊本“焉得民性哉”，《全唐文》作“焉得民用哉”。篇末“用之则鲁化，不用之天下奚化”按两层推问断句。</p><p>小标题、随文注与今译为本阅读版所加。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E7%9A%AE%E5%AD%90%E6%96%87%E8%97%AA_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B8%89">四部丛刊本《皮子文薮》卷三</a>：景湘潭袁氏藏明刊本，本篇底本。</li><li><a href="https://zh.wikisource.org/wiki/%E7%9A%AE%E5%AD%90%E6%96%87%E8%97%AA_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B703">四库全书本《皮子文薮》卷三</a>：据相应篇题核对首尾和关键字句。</li><li><a href="https://zh.wikisource.org/wiki/%E5%85%A8%E5%94%90%E6%96%87/%E5%8D%B70798">《全唐文》卷七九八·十原</a>：参校录文与句读。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

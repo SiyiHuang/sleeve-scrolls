@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·先主 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·先主</h1>
+  <p class="book-meta">南宋　陈亮</p>
+  <p class="book-intro">陈亮以刘备出兵东吴为题，先问国事和私怨应如何取舍，再评估蜀军何以失败。篇中出使魏国的长篇说辞，是陈亮用来检验另一种决策的设想。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>关羽之死与伐吴的起因</span></a></li><li><a href="#section-002"><span>攻守方法不可机械套用</span></a></li><li><a href="#section-003"><span>设想一｜由夷陵争取主动</span></a></li><li><a href="#section-004"><span>设想二｜使者对曹丕的说辞</span></a></li><li><a href="#section-005"><span>使者辨「两虎相斗」</span></a></li><li><a href="#section-006"><span>结论｜国事不可让私愤主导</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">关羽之死与伐吴的起因</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>英雄之主，所为置私忿而未尝求复者，非以私忿之不当复，而义有大于私忿者也。当理而后进，审势而后动，有所不为，为无不成，是以英雄之主，常无敌于天下。夫刘备之荆州，孙权假之也。权不假之，其曲在权；备不复之，其曲在备。备既得益州，权遣使请荆，备不以复，而天下皆不直备矣。权一举而袭破三郡，再举而遂枭关羽。何者？师直为壮也。然备之于羽，义则君臣，恩犹父子。羽既就戮，备不胜忿，遂大举以求复其雠，而不知魏者，国家之深雠，非特一关羽之比；吴者，一家之私忿，犹有唇齿之援也。此吾所谓义有大于私忿者，如斯而已矣。备既举兵，权遣使求和，而盛怒不许，是怒敌也；兵向西界，平地立营，而无他奇变，是轻敌也。怒敌者危，轻敌者败，备之丧师，有自来矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">假、复：</span>假指借给，复指归还，后文「复其仇」的「复」则是报复。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">枭：</span>斩首，亦可指悬首示众。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">师直为壮：</span>语出《左传》僖公二十八年，此处指有理的一方士气强盛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>英明的君主把个人愤恨放在一边，从不一心求报，并非私仇一概不该报，而是还有比私仇更大的道义。行事合乎道理才前进，审明形势才行动。有些事决意不做，选定要做的事便没有不成功的，所以这样的君主常能无敌于天下。刘备占有荆州，是孙权借给他的。孙权若不借，理亏在孙权。刘备若不还，理亏在刘备。刘备已经得到益州，孙权派使者来索要荆州，刘备不归还，天下人都认为刘备理亏。孙权一出兵就攻破三郡，再出兵就斩了关羽。为什么？掌握道义的军队有气势。可是刘备与关羽，名分上是君臣，恩义却犹如父子。关羽被杀以后，刘备忍不住愤恨，大举出兵报仇。他不知道魏国是国家的大敌，这份仇怨远非关羽个人之仇可比。与吴国只有自家私怨，两国在大局上仍可如唇齿般相互依托。我所谓有比私愤更大的道义，指的就是这件事。刘备已经出兵，孙权派使者求和，刘备正在盛怒之时不答应，这就激怒了对手。部队到了吴国西境，在平地扎营，没有其他变通，这又是轻视对手。激怒对手就危险，轻视对手就会失败。刘备军队的溃败，自有来由。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">攻守方法不可机械套用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且吾又闻之，用兵之道，有攻法，有守法，此兵之常也；以攻为守，以守为攻，此兵之变也。攻专用攻法，守专用守法，其败也固宜。然守专用攻法，攻专用守法，亦焉得而不败哉！备之攻吴，可谓专用守法矣。备自秭归列立数十屯，亘七百里，将以攻人，而计出于此，虽曹丕之庸，犹得而笑之；而备不知避者，岂其果暗于用兵耶？备之意，欲示拙以诱吴师，待其贪利，一举荡之；而不知陆逊之持重，可以速压，而不可以巧胜也。形之而彼不从，予之而彼不取，固将制奇合变，求为不可败，而全军以返，乃难于举动，计不复生，此固逊之所轻为也。夫善用兵者，常避敌之所轻，而出敌之所忌，是以进而不可御。何者？敌气沮而吾志得也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">秭归：</span>今湖北秭归一带，长江三峡东段。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">形之、予之：</span>使对手看到预设的部署，再拿利益引诱对手。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我还听说，用兵有进攻的方法，也有防守的方法，这是常规。用进攻达到防守的目的，用防守达到进攻的目的，则是变化。进攻一味用进攻手段，防守一味用防守手段，自然有败的道理。但防守时一味用进攻的办法，进攻时一味用防守的办法，又怎么会不败呢？刘备进攻吴国，正可说成是一味按防守的办法行事。刘备从秭归起设几十处营寨，绵延七百里。他将进攻对方，却拿出这种计策，就连资质平常的曹丕也能笑话他。刘备并不避开这一做法，难道真是不懂用兵吗？他的意思是故意显出笨拙来引诱吴军，等对方贪图利益，再一下子扫灭他们。他不懂陆逊为人稳重，可以迅速给他施加压力，却难以用计巧取。示之以形势，对方不如预期行事，送出诱饵，对方也不接受。这时本该再谋新计，随机应变，求得不败，把军队完好地带回来，刘备竟然行动受阻，再想不出办法，陆逊自然能轻易对付。善于用兵的人，总会避开敌人并不在意的地方，出现在敌人最顾忌的地方，所以进兵时难以被阻挡。为什么？敌人士气受挫，自己的意图便得以实现。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">设想一｜由夷陵争取主动</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且夷陵者，荆州之咽喉也，得夷陵则荆州可有。使备能遣黄权率水军以为先驱，顺流而下，掩其未备，而备率步兵分进，疾趋夷陵，扇动诸蛮，招诱大姓，按兵而不动，命水军急攻之，临机设变，奋力死斗。彼方支吾未暇，而吾率步兵乘高而进，声东而击西，形此而出彼，乘卒初锐而用之，彼亦疲于奔命矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">夷陵：</span>古地名，在今湖北宜昌一带，为三峡东出的通道。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">扇动诸蛮、招诱大姓：</span>「蛮」是古人对部分南方族群的称呼，「大姓」是地方有势力的宗族。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>夷陵是荆州的咽喉，要是得到夷陵，便有机会占有荆州。假使刘备能派黄权率领水军打头阵，沿江而下，趁吴国没有准备时突进，再亲自率步兵分路急赴夷陵，发动各地部族、招徕地方大姓，先按住步兵不动，命水军急攻，临机变化，奋力死战。吴军还无暇招架，我方率步兵从高处进击，声称要向东，却攻向西，在这里显露动向，却从另一处出现，乘士卒初起时的锐气加以使用，吴军也会疲于各处应援了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">设想二｜使者对曹丕的说辞</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>如其能随机拒守，则驻军而相持，固垒而不懈，多张疑兵，断绝险要，而实未尝分。乃密遣一辩士间行至魏，以金币结其贵幸，自谓有谋，求见魏主。魏主知，必召之。既入见，则泛论天下之事，语及吴、蜀，然后徐言曰：臣尝私贺陛下，窃笑陛下。已而又私喜陛下。彼必问曰：何以贺朕？则对曰：武皇帝所以不能吞并吴、蜀者，非力不足而智不逮，以吴有长江之阻，蜀有崇山之险，而又相为唇齿之援也。今天相魏，两雄相斗，以资陛下进取之机，此臣所以贺陛下。曰：何以笑朕？则曰：臣闻敌人开门，必亟入之。今陛下不亟图进取，而猥信吴人之和，彼急则和，缓则去矣。投机之会，间不容发，此臣所以笑陛下。曰：何以喜朕？则曰：陛下天资神武，圣断易回，苟见其利，罔有不从，此臣所以喜陛下。彼必曰：计将安出？则曰：蜀地僻险，未易卒图，不若遣夏侯尚、曹仁出信陵，贾逵、满宠出东关，或出皖城，或出广陵，东西弥亘，直造长江，因蜀之势，大举攻吴。吴亡则蜀失援，然后徐举而图蜀，天下可一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">武皇帝：</span>曹操，曹丕称帝后追尊为武皇帝。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">亟：</span>急速，读 jí。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">投机之会：</span>能抓住并利用形势的机会。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如果对方能够随机应变守住，就驻军与它相持，巩固营垒而不懈怠，多设疑兵，切断要隘，实际兵力并未分散。再秘密派一位说客走小路到魏国，用金帛结交受宠的贵臣，自称有谋略，请求见魏主。魏主知道后一定召见。入见之后，先泛论天下大势，谈到吴、蜀时，再慢慢说：“我私下曾向陛下道贺，又暗中笑过陛下，随后又私下为陛下高兴。”曹丕一定问：“为什么道贺？”回答说：“武皇帝没能吞并吴、蜀，在于吴有长江天险，蜀有崇山险阻，两国又像唇齿一样互为援助，并不由于力量不足或智谋不及。现在上天助魏，让两雄争斗，给陛下进取的机会，所以我要道贺。”问：“为什么笑我？”答：“我听说敌人把大门打开，就必须迅速进入。现在陛下不赶快寻求进取，却贸然相信吴人求和。他们情况紧急就求和，形势一缓就会放弃和好。抓住时机，全在片刻之间，所以我要笑陛下。”问：“又为什么为我高兴？”答：“陛下天生神明威武，能够灵活改变决定，只要看明白利益，就没有不肯听从的，所以我要为您高兴。”曹丕一定问：“有什么计策？”答：“蜀地偏僻险阻，一时不容易谋取。不如派夏侯尚、曹仁从信陵出兵，贾逵、满宠从东关出兵，另有部队从皖城或广陵出兵，东西绵延，直抵长江，利用蜀军已占的态势大举攻吴。吴一灭亡，蜀便失去援助，随后可从容出军谋取蜀地，天下就能统一了。”</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">使者辨「两虎相斗」</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>议者必曰：两虎方斗，当收卞庄子之功。臣以为庄子之术，可以刺野走之虎，若夫阻穴之虎，则当及其方斗而急刺其一，待其斗已，则毙者犹能阻穴，尚何收功之有哉？吴、蜀，阻穴之虎也。臣恐既解之后，胜者张势，败者阻险，桀骜不逊，以拒陛下。陛下虽愤怒，无所逞其锋矣。机不可失，愿陛下熟虑之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">卞庄子：</span>《史记·张仪列传》载卞庄子等待两虎相斗，再刺伤虎而得两虎。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">桀骜不逊：</span>桀骜，强悍而不驯。这里指坚决抗拒。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>议论这件事的人一定会说：“两只老虎正在搏斗，该像卞庄子一样坐收其利。”我认为卞庄子的办法可以对付在野外跑动的老虎。对于依托洞穴的老虎，应趁它们搏斗时，马上杀其中一只。等它们打完，死伤的一只还能堵住洞口，又哪里有便宜可捡？吴、蜀就是据守洞穴的两只老虎。我担心等它们罢兵以后，胜的一方声势壮大，败的一方扼守险阻，两国都会强硬不屈地抵抗陛下。到时陛下即使发怒，也无处施展兵锋。这样的时机不能丢失，希望陛下仔细考虑。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">结论｜国事不可让私愤主导</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>彼曹丕素贪功，而刘晔亦尝言此。丕既得闻此计，必深以为然，而大举攻吴。吴力不能两拒，固将弃夷陵而与我和，以并力拒魏，是吾不战而得夷陵也。夷陵得，则荆州可图矣。不知出此，而怒敌取危，轻敌取败，谁谓刘备为识大计也？故夫以私忿兴师，而又怒之又轻之者，可屡为哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">刘晔：</span>魏臣。《三国志·刘晔传》记其认为蜀将为关羽起兵，并劝曹丕趁吴遭攻击时伐吴。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>曹丕历来贪图功业，刘晔也曾说过同样的主意。曹丕听到这个计策，一定深以为然，大举攻吴。吴国的力量不能两面抵抗，势必放弃夷陵，与我们讲和，好集中力量抵御魏国。这样我方不用打仗便能拿下夷陵。有了夷陵，就可以谋取荆州。刘备没有想到这样做，反而激怒敌手，自取危险，又轻视敌手，自取失败，谁能说他懂得大计呢？所以，为了私仇发动战争，又激怒对手，又轻视对手，这样的事怎么能一再做呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据识典古籍四库本《龙川集》卷五《先主》，正文从「英雄之主」至「可屡为哉」。参校维基文库《酌古论一》，「以为先，驱顺流而下」与底本「以为先驱，顺流而下」仅断句不同，从底本。文中的出使场景和具体部署是作者的历史推演，参读《三国志》可分辨哪些事实际曾发生。本册段题为编者所加。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SK2596/chapter/1k0aua6v60c9x">《龙川集》卷五《先主》</a>：四库底本</li><li><a href="https://zh.wikisource.org/zh-hant/%E9%85%8C%E5%8F%A4%E8%AB%96/%E9%85%8C%E5%8F%A4%E8%AB%96%E4%B8%80#%E5%85%88%E4%B8%BB">《酌古论一·先主》</a>：断句对照</li><li><a href="https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732">《三国志》卷三十二《先主传》</a>：历史叙事对读</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

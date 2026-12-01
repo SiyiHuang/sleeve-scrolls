@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>晋论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">晋论</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《栾城应诏集》进论</span></p>
+  <p class="book-intro">以晋代名士和割据豪杰的对抗说明，士大夫若习于清谈、厌惧劳苦，临到实务便难发挥才德。篇末也以秦的过劳为反例。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>承平时怎样准备应变</span></a></li><li><a href="#section-002"><span>怎样在安逸里保存能力</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">承平时怎样准备应变</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>御天下有道，休之以安，动之以劳，使之安居而能勤，逸处而能忧，其君子周旋揖让不失其节，而能耕田射御，以自致其力，平居习为勉强而去其惰傲，厉精而日坚，勤劳苦而日强，冠冕佩玉之人而不惮执天下之大劳。夫是以天下之事，举皆无足为者，而天下之匹夫，亦无以求胜其上。何者？天下之乱，盖尝起于上之所惮而不敢为，天下之小人，知其上之有所惮而不敢为，则有以乘其间而致其上之所难。</p><p>夫其上之所难者，岂非死伤战斗之患，匹夫之所轻而士大夫之所不忍以其身试之者邪？彼以死伤战斗之患邀我，而我不能应，则无怪乎天下之至于乱也。故夫君子之于天下，不见其所畏，求使其所畏之不见，是故事有所不辞，而劳苦有所不惮。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">周旋揖让：</span>周备地行交接、揖让的礼节。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">见其所畏：</span>把自己的畏惧显露出来。此处见读 xiàn。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>治理天下有方法，以安定使人休息，用劳作使人振作，使人安居仍能勤勉、安逸仍能忧患。君子交接揖让不失礼节，也能耕田、射箭、驾车，尽自己的能力。平日习于克服困难，去掉懒惰傲慢，振作精神日益坚定，在辛劳中日益强健。身穿礼服、佩戴玉饰的人也不怕做天下最辛劳的事。这样，天下事情便没有难办的，普通人也不能乘机压倒上位者。因为天下大乱常起于掌权者有所惧怕、不敢处理，小人知道他们怕什么，便可乘隙，把他们不敢面对的难事推到眼前。</p><p>上位者难于应付的，不就是战斗、死伤的危险吗？普通人看得轻，士大夫不忍亲身经受。对方拿死伤战争要挟我，我不能应对，天下陷入混乱就不足怪。君子处理天下事务，不暴露自己的畏惧，用心使畏惧不表露，因此有些事不能推辞，有些辛劳不能怕。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">怎样在安逸里保存能力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者晋室之败，非天下之无君子也。其君子皆有好善之心，高谈揖让，泊然冲虚，而无慷慨感激之操，大言无当，不适于用，而畏兵革之事。天下之英雄，知其所忌而窃乘之，是以颠沛陨越，而不能以自存。且夫刘聪、石勒、王敦、祖约，此其奸诈雄武，亦一世之豪也。譬如山林之人，生于草木之间，大风烈日之所咻，而霜雪饥馑之劳苦，其筋力骨节之所尝试者，亦已至矣。而使王衍、王导之伦，清淡而当其冲，此譬如千金之家，居于高堂之上，食肉饮酒，不习寒暑之劳，而欲以之捍御山林之勇夫，而求其成功，此固奸雄之所乐攻而无难者也。是以虽有贤人君子之才，而无益于世；虽有尽忠致命之意，而不救于患难。此其病起于自处太高，而不习天下之辱事，故富而不能劳，贵而不能治。</p><p>盖古之君子，其治天下，为其甚劳而不失其高；食其甚美而不弃其粝。使匹夫小人，不知所以用其勇，而其上不失为君子。至于后世，为其甚劳而不知以自复，而为秦之强；食其甚美而无以自实，而为晋之败。夫甚劳者，固非所以为安；而甚美者，亦非所以自固。此其所以丧天下之故也哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">陨越：</span>困顿败亡。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">咻：</span>喧扰、逼迫。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">粝：</span>未经精磨的粗粮。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>晋室失败，并非天下没有君子。这些君子有向善的心，喜欢高论、谦让，平静虚淡，却没有慷慨振作的操守，大话无所当，不适于应用，又畏惧战事。天下豪杰知道他们所忌，便暗中乘虚，使他们颠沛覆败，不能自保。刘聪、石勒、王敦、祖约这些奸诈勇武的人，也是当世豪杰。好比山林中人，生在草木间，受大风烈日侵逼，也受霜雪饥荒折磨，筋骨力气已充分锻炼。拿王衍、王导这样长于清谈的人抵挡，好比家财千金、住高堂吃肉饮酒的人，不习寒暑劳苦，竟要拿来抵御山林壮士，期望成功。这正是奸雄喜欢攻取、不费力的人。所以他们虽有贤人的资质，却无益于世；虽有忠诚献身的想法，却救不了患难。弊病来自自处太高，没做惯被认为低下的事，所以富而不能劳，贵而不能治。</p><p>古时君子治理天下，做很劳苦的事而不失高尚，吃好的也不舍弃粗粝。普通人无处施展勇力，上位者仍不失君子风度。后世只知极劳却不知恢复，成了秦的强；只食极美却不充实自身，成了晋的败。极其劳苦并不能致安，极其丰美也不能自固，这就是他们失天下的缘故。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>单篇标点录文“周旅”“清淡”，四库本《栾城应诏集》作“周旋”“清谈”。据四库修“周旅”为“周旋”，“清淡”按魏晋清谈一并释为清言。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E6%87%89%E8%A9%94%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B702">《栾城应诏集》卷2</a>：四库全书本</li><li><a href="https://zh.wikisource.org/wiki/%E6%99%89%E8%AB%96">《晋论》标点录文</a>：并参校篇章边界和异文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

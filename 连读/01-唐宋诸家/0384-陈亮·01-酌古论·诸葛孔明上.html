@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·诸葛孔明上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·诸葛孔明上</h1>
+  <p class="book-meta">南宋　陈亮<span class="book-subtitle">《酌古论·诸葛孔明》组篇之 1／2</span></p>
+  <p class="book-intro">本篇属于指南所列《酌古论·诸葛孔明》。从「用良马说明有所不为」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇｜用良马说明有所不为</span></a></li><li><a href="#section-002"><span>上篇｜以正义和智勇交锋</span></a></li><li><a href="#section-003"><span>上篇｜八阵使对手难以用计</span></a></li><li><a href="#section-004"><span>上篇｜制军之长与不用奇谋</span></a></li><li><a href="#section-005"><span>上篇｜推演司马懿失势与关中得失</span></a></li><li><a href="#section-006"><span>上篇｜由魏国内变推演吴亡</span></a></li><li><a href="#section-007"><span>上篇｜从治蜀推知可以兴礼乐</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇｜用良马说明有所不为</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>英雄之士，能为智者之所不能为，则其未及为者，盖不可以常理论矣。骐骥之马，足如奔风，升高不轩，履湿不濡，度山越堑，瞬息千里，而适值一马，盖亦能然，则虽有此骏，而不足以胜之也。于是驾以轻车，鸣以和鸾，步骤中度，缓急中节，锵锵乎道路之间，能行千里而能不行，虽无一时之骏，而久则有万全之功。何者？吾乖其所能，而出其所不能，可以扼其喉而夺之气也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">不轩：</span>轩，向上举起。此处说骏马登高很从容。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">和鸾：</span>车铃的合称。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">乖：</span>背离。此处指有意错开对手的长处，使其无从施展。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>英雄能做智谋之士做不到的事。那些他还没有做的事，也很难用寻常道理来评断。骏马举足如疾风，登高头不仰，踏湿身不沾，跨山越沟，顷刻奔行千里。可恰巧遇到一匹同样能做到的马，纵有这般骏马也无法取胜。于是给它套上轻车，装上和铃、鸾铃，让它慢走快跑都合乎标准，缓急都有节奏，在道路上铃声锵锵。它能跑千里，也能选择不跑千里。纵然一时不显出快马的本领，长久却有万全之功。为什么？我避开对方擅长的本领，施展他不具备的本领，便能扼住他的喉咙，夺掉他的气势。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇｜以正义和智勇交锋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且谲诈无方，术略横出，智者之能也。去诡诈而示之以大义，置术略而临之以正兵，此英雄之事，而智者之所不能为矣。故夫谲诈者，司马仲达之所长也。使孔明而出于此，则是以智攻智，以勇击勇，而胜负之数未可判。孰若以正而攻智，以义而击勇，此孔明之志也，而何敢以求近效哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">正兵：</span>此处兼有法度严整、堂堂出师两意。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">司马仲达：</span>司马懿，字仲达。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>诡诈没有定式，计谋横生，这是有智谋的人的本事。除去诡诈，拿大义给人看，放下计谋，带阵列严整的军队来应敌，这是英雄做的事，也是有智谋的人做不到的。诡诈是司马仲达的长处。倘若孔明也走这条路，就是拿智谋打智谋，拿勇力打勇力，胜负难以判断。用正道攻击智谋，用道义抗击勇力，何等高明！这是孔明的志向，他怎么肯只求眼前的成效呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上篇｜八阵使对手难以用计</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故仲达以奸，孔明以忠；仲达以私，孔明以公；仲达以残，孔明以仁；仲达以诈，孔明以信：兵未至而仲达之气已沮矣。八阵列于前，四头八尾，触处为首；进无速奔，退无遽走；突兵不能触其膺，奇兵不能缭其背；伏兵不能冲其胁，追兵不能袭其后；谍间无所窥，诈谋无所用；当之则破，触之则靡。锋未交而仲达之能已乖矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">八阵：</span>相传诸葛亮整编军阵所用阵法。《三国志·诸葛亮传》记载他推演兵法，作八阵图。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">膺、胁：</span>膺指胸前，胁指腋下肋部，此处分别比喻军阵前沿和侧翼。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">靡：</span>披靡，溃退。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>仲达用奸谋，孔明用忠诚。仲达为私，孔明为公。仲达以残酷行事，孔明用仁德行事。仲达施诈，孔明守信。军队还没到，仲达的气势就已经受挫。八阵布在前面，四头八尾，接敌之处都能成为阵首。前进不狂奔，撤退不仓皇。突击部队无法猛撞阵前，奇兵无法绕到阵背，伏兵无法冲击它的侧翼，追兵无法袭击它的后队。间谍无处窥探，诈谋无从施展。迎着它便被击破，碰上它便会溃败。双方还未交锋，仲达的本领已经使不上了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">上篇｜制军之长与不用奇谋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫仲达出奇制胜，变化如神，天下莫不惮之。虽孙权亦以为可惮，而仲达亦自负其能也。孔明以步卒十余万，西行千里，行行然求与之战。而仲达以劲骑三十万，仅能自守，来不敢敌，去不敢追。贾诩等常逼之战矣，兵交即败，不敢复出，姑以待毙为名。而其为计者，不过日夕望其死，而无他术也。彼岂孔明敌哉！论者以孔明制戎为长，奇谋为短，虽知者亦止以为知其短而不用。吾独谓其能为而能不为，将以乖仲达之所能，而出其所不能也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">行行然：</span>刚强自信的样子，读 hàng hàng。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">贾诩：</span>四库本原字如此。裴松之注引《汉晋春秋》在祁山战事中有作「贾栩」的本子，姓名有异文。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">制戎：</span>整治军队。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>仲达出奇制胜，变化如神，天下人无不畏惧他。就连孙权也认为他可怕，他自己也很自负。孔明带着十多万步兵向西行军千里，刚强自信地求与他交战。仲达有三十万劲骑，只能保守营垒，孔明来不敢招架，走不敢追。贾诩等竟曾逼他出战，可一交兵便败，再也不敢出来。他姑且说是等着对手败亡，真正的办法却无非日夜盼着孔明死，别无他策。那人哪里是孔明的对手！评论者认为孔明长于治军，短于出奇谋。即使明白人也只说他知道短处而不用。唯有我认为，他有这种本领却能克制不用，目的就在于使仲达的本领无法施展，而自己用出仲达不具备的本领。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">上篇｜推演司马懿失势与关中得失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故吾尝论孔明而无死，则仲达败，关中平，魏可举，吴可并，礼乐可兴。请遂言之。夫仲达以所能要其君，压其同列，而夸其国人。今敛重兵而自守，姑曰待其毙。然孔明始试其兵，或以饥退；晚年杂耕渭滨，为久住之基，木牛流马，日运而至，则其毙不可待矣。迟之一二年，仲达将何辞哉？不战则君疑之，同列议之，国人轻之，其身不安，其英气无所骋，固不免于战，战则败耳。败则魏人破胆，郡县响震。引兵略地，关中可有。分慰居民，彰明汉德，然后举兵而临关东，势如破竹，所攻者下。关东平，则谕以信义，燕赵可指麾而定矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">要：</span>读 yāo，邀求。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">木牛流马：</span>《三国志·诸葛亮传》所记运输军粮的器具。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">指麾：</span>挥动指示。麾，此处与「挥」义近。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此我曾论断，孔明如果没有死，仲达便会失败，关中便能平定，魏可以攻取，吴可以兼并，礼乐可以兴复。请让我接着说。仲达靠自己的本领向君上邀求信任，压过同僚，并向国人夸示。现在他聚集重兵自守，姑且说要等对方陷入困境。可是孔明早先试着用兵，有时因缺粮而退，晚年已经在渭水岸边与百姓杂居耕种，为长久驻扎打下基础，木牛流马每天运粮到军中，已经等不到他的失败了。拖一两年，仲达拿什么说辞应付？不出战，国君就怀疑他，同僚就议论他，国人就轻视他，他自身不得安宁，一股锐气没处施展，自然免不了出战，出战就会失败。一旦失败，魏人胆破，郡县震动，便可以带兵夺取土地，占据关中。分头抚慰居民，彰明汉朝的德政，再举兵到关东，势如破竹，攻哪里哪里就能拿下。关东平定以后，再以信用和义理晓谕各地，燕、赵指挥之间便可平定。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">上篇｜由魏国内变推演吴亡</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至五六年而魏明即世，齐王践位，上下相疑，萧墙衅起。引兵合进，可以一举而覆其巢穴，俘其君臣，分定州县，安集流亡。魏既举，则吴人胆破矣。况权之末年，猜疑益甚，果于杀戮，虽陆逊不能自明。至十年而逊没，其后步骘、朱然、全琮之徒，复相继云亡。权之勇决之气亦已就衰。适庶分争，内不能制。于是使蜀汉之师顺流而下，荆襄之师乘势而进，一军出夏口，一军出皖城，一军出广陵。吴之群臣无亮敌也。攻城略地，孰能御之？尽一年之力，而吴可举。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">魏明、齐王：</span>分别指魏明帝曹叡和继位的齐王曹芳。即世，去世。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">萧墙：</span>堂门内的屏墙。这里比喻朝廷内部。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">适庶：</span>适通「嫡」，指嫡庶身份。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到了五六年后，魏明帝去世，齐王即位，朝廷上下互相猜疑，内部的裂痕显现。这时各路合兵前进，便可以一举摧毁魏的统治中心，俘获君臣，分头平定州县，安置离散的人。魏被攻取，吴人也就胆破了。何况孙权晚年猜疑更甚，动辄杀戮，即使陆逊也无法表明自己并无过失。到了十年后，陆逊去世，随后步骘、朱然、全琮等人也相继去世。孙权勇猛决断的锐气也已衰退，嫡庶为继承而争斗，内部无法制止。这时让蜀汉的军队顺江而下，从荆州、襄阳来的部队乘势推进，一路出夏口，一路出皖城，一路出广陵。吴国的臣子没有谁是诸葛亮的对手。攻城夺地，谁能抵挡？用足一年的力量，便可攻取吴国。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">上篇｜从治蜀推知可以兴礼乐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>江东既平，天下既一，偃武修文，彰善瘅恶，崇教化，移风俗，数年之间，天下略治。然后兴典礼，修正乐，斯民复见太平之盛矣。且孔明之治蜀，王者之治也。治者，实也；礼乐者，文也。焉有为其实而不能为其文者乎？人能捐千金之璧而不能辞逊者，天下未之有。吾固知其必能兴礼乐也。不幸而天不相蜀，孔明早丧，天下犹未能一，而况礼乐乎！使后世妄儒得各肆所见以议孔明者，天也，非人之所能为也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">偃武修文：</span>停止用兵，转而修明文教。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">彰善瘅恶：</span>表扬善行，警戒恶行。「瘅」这里读 dàn。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">相蜀：</span>扶助蜀汉。相，读 xiàng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>江东平定，天下统一，便可停用武力，修明文治，表彰善行，惩戒恶行，推崇教化，改变风俗。几年之间，天下大体治理好了。然后修明典礼，整饬正乐，百姓便会再见太平盛世。况且孔明治理蜀地，就是王者的治理。治理是实质，礼乐是文采。哪有人能做到根本实质，却做不到文采修饰？一个人能把价值千金的璧玉赠给别人，却说不出一句谦逊的话，天下还没有这种人。我本来就知道他能兴礼乐。不幸的是，天不助蜀，孔明早逝，天下都还不能统一，何况礼乐！使后世妄加议论的儒者各自按自己的见解评论孔明的，是天命，人力不能改变。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《酌古论·诸葛孔明上》。</p><p>组篇导读　上篇从诸葛亮与司马懿的比较推演蜀汉可能的前景，下篇从诸葛亮治蜀说到司马懿用语的语境。两篇合读，可以看到陈亮如何借战事追问成败与人物品格之间的关系。</p><p>组篇校读　两篇以四库本《龙川集》卷七所收同题正文为底本，采用指南所列的上下次序，段题为编者所加。明刊《龙川文集》卷七转录在上篇作「仲达之能巳垂矣」，四库本作「仲达之能已乖矣」，依后者与篇首「吾乖其所能」相照应。下篇明刊本电子录文断为「虽死不怨。杀者，王者之事也」，从四库断为「虽死不怨杀者，王者之事也」，与《孟子·尽心上》的语意相合。</p><p>上篇写诸葛亮若未去世而灭魏、吴，为陈亮的反事实推演。下篇对司马懿言语的解释也属于作者的史论。与《三国志》正文及裴松之所引异说分读。</p><p>注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SK2596/chapter/1k0aua946sl5x">《龙川集》卷七《诸葛孔明》上</a>：四库底本上篇</li><li><a href="https://www.shidianguji.com/zh/book/SK2596/chapter/1k0aua99ldzxv">《龙川集》卷七《诸葛孔明》下</a>：四库底本下篇</li><li><a href="https://www.shidianguji.com/zh/book/NGJ892411999029270160299/chapter/1lqcwdwa47u3t">明刊《龙川文集》卷七</a>：参校两篇文字和断句</li><li><a href="https://www.shidianguji.com/zh/book/NGJ8924119990125431003/chapter/1lq093i03mgii">《三国志》卷三十五《诸葛亮传》</a>：原传及裴松之注引《汉晋春秋》</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

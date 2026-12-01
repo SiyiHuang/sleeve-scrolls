@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>守戒 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAXIAA8AAAAACtQAAAV1AAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYV4GyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGG8sJI5IwzksJ/nlgN3wIo0bTyCWOhDiXiMBLHLf5apsKJxwRsBqhif33HA//v9+3fe55f8yTSZtmL40p5onkjUUiFE8kMpXVKW0aFaJlq9z53stmmSxapw4KyifqF/rT13myN30XAJtu/zYtOaavz3QS0bESoFiK2NVy2ts5hYKXyDr+hEVZhEPBHm1ZiiLtUkoRphbfdTAqpXZVZYRJlI2QMia5ieapaLDDg/lYm/pKAtCjRAE+7DAoIgFY5LfWVQCv4rrCcuBVkltVDCyUKBXlIvfSFbkNVcALCAEUfBTQA0ZgJQByNylFoAqGol6I9OONIw21R+fT/KK85ddQWlBYXVddWZWzfzOhYWMlrjwOEFoC8AvgBEctqrqhOj63qt4/LLw+3/InTQh8Fw9Wm9UZl1IsyWEpLkvzWA0+MpPyjrv/y5G9FlBmwHV1W0qTANQqNeBfBSiTGsrcpQZwRwlgwRHK57ePH3r0ml/sPa5ezYszUNJyN6JD5hiTFRCHu14Y9PApMbViZI5m/g9Sdze+yhF5paYmtCrfCsSyEGPXMfH+jN1v8MAVTlv+bGwQoepDCwqrf35/knqABweTU9YkdY2MR0Z6xygJg56dsF5dUrLatVE/3y5BBkIS9ntp9IwIJBLw/R4I3GL/G4SzvL64wiLJJip6uXW7aK4dP3nqxNXDt3BY9hIFG4qhFsrDcipqWnuolc7NypnW9Y3969D18+D6wKHRLcSN04CVemIMan9/iWaC3yNtDFYfInZSn8E17GzZxSN3r1y4rJlxqrQgNim7TBNqsUboLSMuG58ooBfaFhqm2u6MnZjYvYjvXZzZOKbFKmGoz9hAfKX4fuLBsrNnNaqPxVxPP4mjWKRJoMrbR2A6jMJQegYBDawNyHCZGXG840zL8SYcDcXCCmF4km2yT60+iX86/evFi6c4ksf6GbK3cnyylJ5vX2ieasOvHxtf2EPvnp9dPawFaSjFWsqbKloabjZqHD196tGR29m6YkOyY/HB8ZcXbp3TzDrTOSTYsYmHX4XlDcX1ZS2l24VbpSu4POAGR6TEMlKjGVmsMqvLuyYp/+tQ/UvoXz2jAoTBEYgUCE0TPbJHsm5ESqDkFZJIYLDsNSEhjEmJcO3w8pGlIziK2akigiQkgT7TKJyJdliPBmoF2MxDxxNRtrKVrWxlO16bFjg480u816G8K/dwkf8o7luNI0p/x529UJxcvXpit75B6jpC8ybmAQFlrnzDPKEgnyUCTcsEnj7DkpKdrpgpn4ce0csRXDO6Jn9/f5mtsPmvJ/MXfD011Tb/CL16Ks/zCKmAoHnz/xP5yyKdPBfuKAB6oAy4Ju5hvZ5L0fTiFl6+sCzBVwx5MTqDRze6r+OBV74u8775BsuH6DvPkPX86NM8OzZsObAkstPvy/D1QDtxBF/sJNEDVVX5Q0UFQ0OGKsiv+v7qi4eYIbiIiDwvBksWnNFKPRbdMYoVBcKookRtHUM2JQKgTMk6Vfj6dT1DPnMRJlMvKzAlahvUYXkdNU1x/VCUWq62EmrNiRIPuIDJuVhMX4Ph2C4lcP0YJUgDWZk2kNgN8PvVFhw0BjmM3aYk/vpvCqjj4/SBQJbcSqI2niYyI2kzY6phdAGrFgMYeyPB3/qP1XV5uF11dXQ+j/ZmNUtj/cMZTA77aUxYpfcIzPHc8wU2KxTzKEPVSBx5mkJXgmNiCrSUbzx15kqVFx+xefOBSV3DcdwWocwY2KXYODgky5jVJVKDn407Jh03Y1oOA4SWJixRLRZlaUCAqaugpDRKp9JCJM0hdu54lQnI8fB1KZ1wRaLxKlU1VrUDaraf7gLW/oaeMfL+9790cQp2xVfeIsIsuQIAAA==) format("woff2");unicode-range:U+2B50E;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">守戒</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">在韩愈看来，知道防范办法却觉得没有必要做，比没有足够的人力更危险。前后两段把日常防范的常识转用于诸侯和大邑。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>诸侯屏藩与居家设防</span></a></li><li><a href="#section-002"><span>最大的祸患是以为无事</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">诸侯屏藩与居家设防</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《诗》曰“大邦维翰”，《书》曰“以藩王室”，诸侯之于天子，不惟守土地奉职贡而已，固将有以翰藩之也。今人有宅于山者，知猛兽之为害，则必高其柴楥而外施陷阱以待之；宅于都者，知穿窬之为盗，则必峻其垣墙而内固扃鐍以防之。此野人鄙夫之所及，非有过人之智而后能也。今之通都大邑，介于倔强之间，而不知为之备，噫，亦惑矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">大邦维翰：</span>《诗经·大雅·板》句。翰，桢干，借指支柱。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">以藩王室：</span>与《左传·僖公二十四年》「以蕃屏周」可以对读，文内称引《书》。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">柴楥：</span>木枝或木料围成的栅栏。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">穿窬：</span>打洞越墙，指盗贼。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">扃鐍：</span>门闩与锁闭用的器件。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">倔强：</span>倚仗强力、不肯服从的势力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《诗》说，大国是王室的支柱。《书》说，用来屏护王室。诸侯对于天子，所负的责任还有担当王室的支柱和屏障，守土、贡奉之外还要做这一层。现在住在山里的人知道猛兽有害，一定加高木栅，在外面设置陷阱来防备。住在城里的人知道窃贼会钻洞翻墙，就一定加高围墙，从里面把门闩和锁具安牢。乡野之人都想得到这些，用不着有超人一等的智力。如今交通汇集的大城，处在强横势力之间，竟不知道设防，唉，真是糊涂！</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">最大的祸患是以为无事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>野人鄙夫能之，而王公大人反不能焉，岂材力为有不足欤？盖以谓不足为而不为耳！天下之祸，莫大于不足为，材力不足者次之。不足为者，敌至而不知，材力不足者，先事而思，则其于祸也有间矣。彼之倔强者，带甲荷戈，不知其多少，其绵地则千里，而与我壤地相错，无有丘陵、江河、洞庭、孟门之关其间，又自知其不得与天下齿，朝夕举踵引颈，冀天下之有事，以乘吾之便。此其暴于猛兽穿窬也甚矣。呜呼，胡知而不为之备乎哉！贲育之不戒，童子之不抗；鲁鸡之不期，蜀鸡之不支。今夫鹿之于豹，非不巍然大矣，然而卒为之禽者，爪牙之材不同，猛怯之资殊也。曰：然则如之何而备之？曰：在得人。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">有间：</span>程度有差别。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">洞庭、孟门：</span>借湖泊及山峡险道指可据守的天然阻隔。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">不得与天下齿：</span>不能跻身天下公认的政治秩序。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">贲育：</span>孟贲、夏育，传说中的勇士。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">不期、不支：</span>不预期对方来斗、不能抵挡。鲁鸡、蜀鸡为不同斗鸡，比喻强弱也取决于戒备。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">禽：</span>同「擒」，捕捉。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>乡野之人能做到的事，王公大人反而做不到，难道是能力和力量不足吗？大概是以为没必要做，便不做罢了。天下的祸患，再没有比认为没必要做更大的了，力量不足还在其次。以为不必做的人，敌人来了还不知道。力量不足的人，事前先去思考，遭遇的灾祸就会有所不同。那些强横的势力，披甲执戈的人不知有多少，所据的土地绵延千里，与我们的地界交错。其间没有丘陵、江河，也没有洞庭、孟门那样的险关。他们自知不能与天下诸侯并列，成天踮脚伸脖子，盼着天下有变，好乘我们有可乘之隙的时候动手。他们比猛兽和贼盗残暴得多。唉，怎能明知这些却不准备呢？孟贲、夏育这样的勇士毫无戒备，连儿童也防不住。鲁鸡不曾预料会遭袭，便挡不住蜀鸡。鹿比起豹来，身形不能说不大，结果仍被豹捕住，因为它们爪牙的本领不同，勇猛与怯弱的资质也不同。有人问，那么怎样防备呢？回答说，在于找到合适的人。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷559所收独立篇页，参校朱熹校《昌黎先生集》卷十二。底本「柴楦」「扃𫔎」取朱校本作「柴楥」「扃鐍」；所释都是栅栏与锁闭器具。校本两处写「屈强」，底本作「倔强」，保留通行写法。「以藩王室」以篇内引文为准，参阅所列《左传》类似论述。文章关于强邻的判断出于韩愈所描述的时势。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%AE%88%E6%88%92">《全唐文》卷559《守戒》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/SBCK147/chapter/SBCK147_346">朱熹校《昌黎先生集》卷十二</a>：识典古籍四部丛刊本录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%A9%A9%E7%B6%93/%E6%9D%BF">《诗经·大雅·板》</a>：「大邦维翰」的上下文</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%83%96%E5%85%AC">《左传·僖公二十四年》</a>：富辰谏曰「封建亲戚，以蕃屏周」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

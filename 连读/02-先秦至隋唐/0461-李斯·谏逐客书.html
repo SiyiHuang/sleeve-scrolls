@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李斯"/>
+<title>谏逐客书 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+2B61D,U+2B628;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">谏逐客书</h1>
+  <p class="book-meta">秦　李斯</p>
+  <p class="book-intro">秦王议逐诸侯之客，楚人李斯也在被逐之列。他先举秦国历代任用外来人才的成效，再比较秦王选择宝物和选择人才的两套标准，最后算逐客会使双方各得失什么。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>四君用客</span></a></li><li><a href="#section-002"><span>异国珍玩</span></a></li><li><a href="#section-003"><span>喜异国乐而逐外士</span></a></li><li><a href="#section-004"><span>纳众与资敌</span></a></li><li><a href="#section-005"><span>逐客危秦</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">四君用客</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻吏议逐客，窃以为过矣。昔穆公求士，西取由余于戎，东得百里奚于宛，迎蹇叔于宋，来邳豹、公孙支于晋；此五子者，不产于秦，而穆公用之，并国二十，遂霸西戎。孝公用商鞅之法，移风易俗，民以殷盛，国以富强，百姓乐用，诸侯亲服，获楚、魏之师，举地千里，至今治强。惠王用张仪之计，拔三川之地，西并巴、蜀，北收上郡，南取汉中，包九夷，制鄢、郢，东据成皋之险，割膏腴之壤，遂散六国之纵，使之西面事秦，功施到今。昭王得范雎，废穰侯，逐华阳，强公室，杜私门，蚕食诸侯，使秦成帝业。此四君者，皆以客之功。由此观之，客何负于秦哉？向使四君却客而不内，疏士而不用；是使国无富利之实，而秦无强大之名也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">由余：</span>曾在西戎任职，后入秦。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">并国二十：</span>兼并约二十个小国。这是李斯举述的功绩。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">乐用：</span>乐于为国家效力。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">三川：</span>一般指河、洛、伊三水流域。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">纵：</span>通「从」的合纵义，此处指六国联合抗秦。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">功施：</span>功效延续。「施」读 yì。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">穰侯：</span>秦昭王的舅父魏冉。华阳指华阳君芈戎。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">杜私门：</span>遏制权臣私家势力。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">内：</span>读 nà，接纳。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我听说官吏正在商议驱逐客卿，私下认为这样做错了。从前秦穆公访求人才，向西从西戎得到由余，向东从宛地得到百里奚，从宋国迎来蹇叔，又从晋国招来了邳豹和公孙支。这五个人都没有出生在秦国，穆公重用他们，兼并二十国，终于在西戎称霸。秦孝公采用商鞅的法令，改变了旧有社会风俗。人口从而兴盛，国家从而富强，百姓乐于效力，诸侯亲近归服。秦军击败楚、魏的军队，占领大片土地，秦国直到今天还保持着安定和强盛。秦惠王用张仪的计策，攻取三川，向西吞并巴、蜀，向北收取上郡，向南攻取汉中，包揽各部族之地，控制楚国的鄢和郢，向东凭据成皋险地，夺取肥沃的土地，终于瓦解了六国的合纵，使他们向西臣服于秦，这份功效延续到今天。秦昭王得到范雎，罢免穰侯、驱逐华阳君，增强王室的权力，封堵权臣私家的势力，逐步吞并诸侯的土地，使秦具备成就帝业的条件。这四位君主的成功，都借助了客卿的功劳。这样看来，客卿哪里辜负了秦国？假使四君拒绝宾客，不肯接纳，疏远人才，不加任用，就会使国家没有富裕的实际收益，秦国也不会有强大的名声。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">异国珍玩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今陛下致昆山之玉，有随、和之宝，垂明月之珠，服太阿之剑，乘纤离之马，建翠凤之旗，树灵鼍之鼓；此数宝者，秦不生一焉，而陛下说之，何也？必秦国之所生然后可；则是夜光之璧，不饰朝廷；犀象之器，不为玩好；郑、卫之女，不充后宫；而骏良𫘝𫘨，不实外厩；江南金锡不为用，西蜀丹青不为采。所以饰后宫，充下陈，娱心意，说耳目者，必出于秦然后可；则是宛珠之簪，傅玑之珥，阿缟之衣，锦绣之饰，不进于前，而随俗雅化。佳冶窈窕，赵女不立于侧也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">随、和：</span>随侯之珠和和氏之璧。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">服：</span>佩带。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">灵鼍：</span>鼍一类爬行动物，古人以其皮蒙鼓。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">说：</span>读 yuè，喜爱。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">𫘝𫘨：</span>良马名。《史记》卷八十七古字写作「駃騠」。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">丹青：</span>红色和青色的颜料。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">下陈：</span>堂下陈列物品或侍立的地方。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">傅玑之珥：</span>镶附珠饰的耳饰。「玑」指不圆的珠。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">阿缟：</span>阿地所产的细绢。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">佳冶窈窕：</span>艳丽又姿容美好的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今陛下取得昆山的玉，拥有随侯之珠、和氏之璧，垂挂明月珠，佩着太阿剑，骑着纤离马，竖立饰有翠凤的旗帜，设起鼍皮鼓。这几样宝物，秦国一件也不出产，陛下却喜欢它们，这是为什么？如果一定要秦国出产的才可以使用，那么夜光璧就不会装饰朝廷，犀角和象牙做的器具就不会成为赏玩之物，郑国、卫国的女子不会充实后宫，良马也不会养满宫外的马厩，江南的金锡不会取来使用，西蜀的丹砂和青色颜料也不会拿来着色。凡用来装饰后宫、摆满堂下陈设、使心意愉悦、让耳目享受的东西，如果一定要出自秦国，那么点缀宛珠的簪子、镶珠的耳饰、阿地细绢的衣裳以及锦绣的饰物，都不会呈到陛下面前。善随时尚、举止雅致、容貌艳丽苗条的赵国女子，也不会站在陛下身边。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">喜异国乐而逐外士</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫击瓮叩缶，弹筝搏髀，而歌呼呜呜快耳者，真秦之声也；郑、卫、桑间、《韶虞》、《武象》者，异国之乐也。今弃击瓮叩缶而就郑、卫，退弹筝而取《昭虞》，若是者何也？快意当前，适观而已矣。今取人则不然：不问可否，不论曲直，非秦者去，为客者逐。然则是所重者，在乎色、乐、珠、玉，而所轻者在乎人民也；此非所以跨海内，制诸侯之术也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">击瓮叩缶：</span>敲击陶罐、瓦器以打拍子。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">搏髀：</span>拍打大腿。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">桑间：</span>旧说为卫地，其音乐常与濮上连称。这里和郑、卫并列为地方乐。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">《昭虞》：</span>指传为舜乐的《韶》，和上文「《韶虞》」相应。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">跨海内：</span>统有四海之内。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>敲着陶瓮和瓦缶，弹着筝，拍着大腿，呜呜地唱和呼喊，听来令人畅快，那才是秦国本地的音乐。郑、卫、桑间的歌乐和《韶虞》《武象》，都是别国的音乐。如今舍弃敲击瓮缶而去听郑、卫之音，屏退弹筝而选用《昭虞》，为什么这样做呢？只为眼前高兴，听看起来合心意罢了。现在挑选人才却换了一套做法，既不问能不能用，也不论谁是谁非，不是秦国人就让走，是外来的宾客就驱逐。这样看来，所看重的是美色、音乐、珍珠和玉器，所轻视的却是人。用这一套办法，怎么能统有天下、控制诸侯呢？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">纳众与资敌</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻地广者粟多，国大者人众，兵强则士勇；是以泰山不让土壤，故能成其大；河海不择细流，故能就其深；王者不却众庶，故能明其德；是以地无四方，民无异国，四时充美，鬼神降福，此五帝、三王之所以无敌也。今乃弃黔首以资敌国，却宾客以业诸侯，使天下之士，退而不敢西向，裹足不入秦，此所谓藉寇兵而赍盗粮者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">不让：</span>不拒绝。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">明其德：</span>彰显统治者的德行。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">黔首：</span>百姓。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">业诸侯：</span>使诸侯成就事业。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">藉寇兵而赍盗粮：</span>把兵器借给敌寇，把粮食送给盗贼。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我听说土地广阔，粮食就多，国土广大，人口就多，兵器精良、军力强盛，士卒才勇敢。因此泰山不拒绝土壤，所以能形成它的高大。江河和海洋不挑拣细小水流，所以能汇成那样的深广。要成就王业的人不拒绝百姓，才能彰显自己的德行。因此土地不分东南西北，百姓不分所属国度，四季物产充足，鬼神赐福，这就是五帝、三王能无敌于天下的缘故。如今抛弃百姓去补助敌国，拒绝宾客去成就诸侯，使天下的人才从此退却，不敢向西，停住脚步，不进入秦国。这就是所谓把武器借给敌寇、把粮食送给盗贼。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">逐客危秦</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫物不产于秦，可宝者多；士不产于秦，而愿忠者众。今逐客以资敌国，损民以益仇，内自虚而外树怨于诸侯，求国无危，不可得也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">宝：</span>意动用法，视为珍宝。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">内自虚：</span>使本国力量因人才外流而空虚。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">树怨：</span>结下怨恨。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>东西虽不产在秦国，值得当做珍宝的很多。人才虽不出生在秦国，愿意为秦效忠的也很多。现在驱逐宾客来资助敌国，减损本国人民来增益仇敌，对内使自己空虚，对外又与诸侯结怨。在这种情形下想让国家不陷入危境，是不可能的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册以维基文库独立篇《谏逐客书》的简体录文为工作底本，取「臣闻吏议逐客」至「不可得也」的上书全文。其前郑国渠事件与其后秦王除逐客令均为史传叙事。 以同库《史记》卷八十七《李斯列传》对照。独立篇作「穆公」「范雎」「泰山」「𫘝𫘨」，列传录文作「繆公」「范睢」「太山」「駃騠」，均从所用录文。列传把「昭、虞、武、象」分列，独立篇标作「《韶虞》、《武象》」，本册保留独立篇标点。独立篇「《韶虞》」和下文「《昭虞》」写法有别，注释提示所指互通。</p><p>李斯把秦国四君成就归功于外来人才，是面向秦王的说服论证。郑国为韩修渠的史传背景与四君用客的例证，应分别阅读。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E8%AB%AB%E9%80%90%E5%AE%A2%E6%9B%B8">《谏逐客书》独立篇录文</a>：工作底本</li><li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7087">《史记》卷八十七《李斯列传》</a>：比对上书文字，并查逐客令前因后果</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

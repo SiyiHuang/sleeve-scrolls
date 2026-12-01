@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>庄周上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAQoAA0AAAAABngAAAPbAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYRYHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhuRBRGVnBMAviiwjRmjP8kVF1HJqDgXsekVzNbdRujfbf79KoiDfxtBtYb17AZJEggTloyWQIZVhEKjo+hf+RcKy6P6G7SrmJ0DWbED3MEVyJVzIp5o3zWTvTyu1rZvjSETj2aq9UU0czQ3tHSNoyQybaa43ysikqATEolEBPY+OlXzlNgEGtMSt8/uWFqtfa/bao2FsOJvDXbammLVAhXU+6ZDBkqHYCvVuWEEsavFoSSJiMq57IaXLjdS/N5BbIbNGeqW2EIeWypgS0VsrPQo+t5JtgUs6Yr/1a3MLwl1W+SrhQLUHfB7dXsUrCNXGlFWNxAi73ZLtjPNDBM8qpXyC7m7rUGr9Jkm/q/BwfATqNloRmKrH3cbwfk0k+Z/Cx+1Y3JISUjxrCl7gcPgRgM1xI+w4xHbi+pIaZaGeseuZ4ulbN3qaCORbW5H4zuTGzOL87NL46vDmwDuCA84G4DY00awC5VLvhs07zmLczhvIugQdUl6JH1SugTcdNGYPaxuVh+HzqXz6AAp016QDhDR2onOYIsEWgB4+K8l/mBwbpcPwwRTUDQkHekfgWMD4wOTA7zO2koYoCEaIcCIEEoYZTzMpIqLtf93DmAXYj2CrCn8n9QMni951JzvTJAOs9IYqqAQiW/uR6OHY3vjuxPbUzxO1WztvPMgzKaIZ+3mg1yHmw/pq03/DX2wo7ntkTwgovDR38VjlzUia3nD5pQx1ph8r82uzM/PcThgI4MNdedebbbuNYb8Nl+r2IL9ySR9BmnNyjXSIaxuH9RMdzdD+wbdsEvaCdthK2yBFBII0rNgtGOkfbhtsHXwNsNaYiypAujr1ZPegQyFNYvo7v+s1B15+IvufaM+/mHACkOVfjn41MzpBemzfUOGDBKK/0Bxzl9DQJHu8R+w2CcQOxq6OaCE4BOP7cXvBaC4Q7YKIN9IgID4nWTohAvyeQBUAi0IVU1MIbcCCOkzc94XhEBF+atKuHO0Rr8rFPNPwJc/HdabF+UbkQWyBIKMSj8tOO+As6IasWAcrPGjVzhBiJJKbHBwbYReDyOpc5vPunwJGKXu/I0ynaGozkQgDTU1XWU8d10PsqWJWSRfMpWsApnTaJAHmUjicXma5+I5AnByKp60Ks8EeWL1VdM/8IEdmuFJE/k0NMcnBnHJTP1ySE9FTVPNkMTkYRECSB3aFXUqd2hSR1Pxlh4CXoRHDdTGXG7LX/Y1IStrH2snVzdnaxevjLMYYzBXTMQyUJVNcXXYsGz6iaKqImPxwZpUK95f1WkIoNjSIEajAfbrv/rx0fzNVS+/A4ja6OSWKwA=) format("woff2");unicode-range:U+2B362;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">庄周上</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">《庄周》组篇之 1／2</span></p>
+  <p class="book-intro">本篇属于指南所列《庄周》。从「批评者与赞许者」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>庄周上 · 批评者与赞许者</span></a></li><li><a href="#section-002"><span>庄周上 · 矫治世弊与《天下》篇自解</span></a></li><li><a href="#section-003"><span>庄周上 · 矫枉过度与怎样读庄子</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">庄周上 · 批评者与赞许者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>世之论庄子者不一，而学儒者曰：“庄子之书，务诋孔子以信其邪说，要焚其书、废其徒而后可，其曲直固不足论也。”学儒者之言如此，而好庄子之道者曰：“庄子之德，不以万物干其虑而能信其道者也。彼非不知仁义也，以为仁义小而不足行已；彼非不知礼乐也，以为礼乐薄而不足化天下。故老子曰：‘道失后德，德失后仁，仁失后义，义失后礼。’是知庄子非不达于仁义礼乐之意也；彼以为仁义礼乐者，道之末也，故薄之云尔。”夫儒者之言善也，然未尝求庄子之意也。好庄子之言者固知读庄子之书也，然亦未尝求庄子之意也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">信其邪说、信其道：</span>信可读如伸，指使某一主张得以伸张。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">道失后德：</span>《老子》第三十八章相近文字为「失道而后德，失德而后仁」等，此处据底本。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">薄之：</span>看轻它，将它放在不重要的位置。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>世人对庄子的议论各不一样。学儒学的人说：「庄子的书力图诋毁孔子来伸张他的邪说，得烧毁他的书、废去他的学派才行，原也不屑讨论它是非曲直。」学儒学的人这样说，喜爱庄子学问的人却说：「庄子的德行，在于不让外在事物干扰思虑，能使自守的道理伸展。他并非不知仁义，而是以为仁义小，不足以用来修身；也非不知礼乐，而是以为礼乐浅薄，不能教化天下。所以老子说：『失去道以后才讲德，德失后才讲仁，仁失后才讲义，义失后才讲礼。』这样可知庄子并非不通晓仁义礼乐的用意，只因他认为仁义礼乐是道的末端，才对它们看得轻。」儒者这番话有可取之处，却没有寻究庄子的用意。喜爱庄子的人知道要读他的书，却也不曾寻究庄子的用意。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">庄周上 · 矫治世弊与《天下》篇自解</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔先王之泽，至庄子之时竭矣，天下之俗，谲诈大作，质朴并散，虽世之学士大夫，未有知贵己贱物之道者也。于是弃绝乎礼义之绪，夺攘乎利害之际，趋利而不以为辱，殒身而不以为怨，渐渍陷溺，以至乎不可救已。庄子病之，思其说以矫天下之弊而归之于正也。其心过虑，以为仁义礼乐皆不足以正之，故同是非，齐彼我，一利害，则以足乎心为得，此其所以矫天下之弊者也。既以其说矫弊矣，又惧来世之遂实吾说而不见天地之纯、古人之大体也，于是又伤其心于卒篇以自解。故其篇曰：“《诗》以道志，《书》以道事，《礼》以道行，《乐》以道和，《易》以道阴阳，《春秋》以道名分。”由此而视之，庄子岂不知圣人者哉？又曰：“譬如耳目鼻口皆有所明，不能相通，犹百家众技皆有所长，时有所用。”用是以明圣人之道，其全在彼而不在此，而亦自列其书于宋钘、慎到、墨翟、老聃之徒，俱为不该不遍一曲之士，盖欲明吾之言有为而作，非大道之全云尔。然则庄子岂非有意于天下之弊而存圣人之道乎？伯夷之清，柳下惠之和，皆有矫于天下者也。庄子用其心，亦二圣人之徒矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">贵己贱物：</span>看重自我性命，不让外在事物居于它之上。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">同是非，齐彼我，一利害：</span>等量看待是与非、物与我、利与害；这里概括庄子矫治世俗的方法。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">伤其心于卒篇：</span>在末篇苦心用意，说明自身着述的用意。卒篇指《天下》。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">宋钘、慎到、墨翟、老聃：</span>《天下》所论述的各家。钘读 xíng。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">不该不遍、一曲：</span>未能包举周全，只见到道术的一个局部。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前先王的恩泽到庄子的时代已用尽了。天下的风俗诡诈大兴，淳朴也已消散，就算当时的士大夫，也无人懂得看重自身、轻视外物的道理。于是人们抛弃礼义的端绪，在利害之间争夺，追逐利益不以为羞，赔上性命也不以为怨，渐渐浸染沉溺，到不可救治的地步。庄子忧虑这情形，想出自己的主张来矫治天下的弊病，使之归正。他忧虑过深，认为仁义礼乐不足以矫正世道，因而把是非等同，把彼此看齐，把利害合一，把自己内心充足看作真正的收获。这是他拿来矫治天下弊病的方法。已经用这说法矫治了弊病，又怕后世的人把他的说法当作全部实情，不再见得到天地间纯全的道理和古人的完整纲领，于是又在末篇苦心写作，解释自己的本意。所以该篇说：「《诗》用来说明志意，《书》用来说明政事，《礼》用来说明行为，《乐》用来说明和谐，《易》用来说明阴阳，《春秋》用来说明名分。」从这里看，庄子岂会不了解圣人？他又说：「好比眼、耳、鼻、口各有各的见识，却不相通，又像百家众艺各有所长，有时派得上用场。」他用这说明圣人之道的全体在那里，不在这些片面的学说里，又把自己的书与宋钘、慎到、墨翟和老聃等人并列，都是不够周全、各见一偏的人。大概是想表明，他的话为某种情形而作，原不是整个大道。这样说来，庄子岂不正是有意于矫治天下的弊病，存守圣人的道路吗？伯夷的清高、柳下惠的温和，都要矫治天下某一方面。庄子用心如此，也是这两位圣人一类的人。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">庄周上 · 矫枉过度与怎样读庄子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然而庄子之言不得不为邪说比者，盖其矫之过矣。夫矫枉者，欲其直也，矫之过，则归于枉矣。庄子亦曰：“墨子之心则是也，墨子之行则非也。”推庄子之心以求其行，则独何异于墨子哉？</p><p>后之读庄子者，善其为书之心，非其为书之说，则可谓善读矣，此亦庄子之所愿于后世之读其书者也。今之读者，挟庄以谩吾儒曰：“庄子之道大哉，非儒之所能及知也。”不知求其意，而以异于儒者为贵，悲夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">邪说比：</span>与偏离正道的议论相类。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">善其为书之心，非其为书之说：</span>认可写书的用心，批评书中过激的主张。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">谩：</span>轻慢、诋毁。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>然而庄子的话不得不被归入邪说一类，大概因为矫正过了头。矫正弯曲的目的，是要使它变直，矫正过了头，又会弯到另一边。庄子也说：「墨子的用心是对的，墨子的行事却不对。」拿庄子的用心来判断他的行为，又与墨子有什么不同呢？</p><p>后世读庄子的人，肯定他写书时的用心，否定他在书中说得过头的话，就可以说是善读者了。这也是庄子对后世读他书的人所期望的。今天的读者却依仗庄子来诋毁我们儒家，说「庄子的道广大啊，岂是儒者所能知道的」。他们不去寻求庄子的本意，只把与儒家不同当作可贵，悲哀啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《庄周上》。</p><p>组篇导读　上篇讨论庄子为何矫治世弊以及矫枉何以过正，下篇追问读者能否越过字面揣摩作者的用意。</p><p>组篇校读　同册完整收录《王临川集》卷六十八《庄周上》《庄周下》，四库本同卷总目题「庄周二」，正文亦分上、下。参校两本，上篇「由此而视之」四库本作「由此而观之」，义同，从底本。底本及四库简体录文均以罕用简化字「𫍢」写「譊」，组篇写作「譊」，取训为反复争辩。上篇摘引《庄子·天下》，下篇引《天道》与《列御寇》所见语意。王安石将《天下》视作庄周自叙之篇，他所作的作者意图推断建立在这个读法上，篇章归属仍有讨论空间。原有「上」「下」分篇保留在目录节名中。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7068#%E8%8E%8A%E5%91%A8%E4%B8%8A">《王临川集》卷68 · 庄周上、下</a>：上、下两篇相连。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7068">《临川文集》（四库全书本）卷68</a>：同卷对校录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%8E%8A%E5%AD%90">《庄子》</a>：《天下》《天道》《列御寇》中对应的议论、故事。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%AD%9F%E5%AD%90/%E8%90%AC%E7%AB%A0%E4%B8%8A">《孟子·万章上》</a>：言「以意逆志」。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

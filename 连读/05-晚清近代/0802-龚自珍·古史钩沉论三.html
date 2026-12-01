@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="龚自珍"/>
+<title>古史钩沉论三 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAWQAA8AAAAACowAAAU9AAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYUiGyAcSAZgDggAPAE2AiQDCAQGBYhGByAXJBgIG4UJUZRMTo7iiwLbPUUR66KFZRzUSScgFGwemrYuzw2wghGWhGVQ8fc6e/dSK7VKoQDWClg59MEg5PnfuSpdIPyLQK6UtillXpsBsodszwHqY0VszLwVdpevy8+MC1Cfvom8ijwib5tpl6jY7TtNEZqShKYLTREwBCUaoWVdIdr61X5qb+dUVObLSLrxX9goG+EiX3CzAQVcAJQInnUrZFRJoepUlXVdI8tCy5qmMwBsvU6RQzyWpr4SAkkfsgSJKXd9H7WvQcdEk5uDDTS5C7aK2k1F1KmEO18Cs9GkJAAmaKnV6EE5+UVZRQXO4f64zPrdiOqq6+hSxOPHiIypQy27Xf+tqsRhql4/DkhUEBqk4opKKaN7gu0uOre65kodv2hCfaOMs3JWsdjYlVVyrIpn1QIrEanVWHiaNHiieyO5BkLCxu3Gbi4Aer1xLX4yw+/GPuydsTf+tgBFXFKWNPPyoxsv+UXf4poxujh+EiFPkVCzLPhff1jtoXMhtHpKAaHuLFfC30GGZhsvcoRfqGkrGCN10tARBr0DqrJAn7N2/v6mOn41toAmnQXdmP76/v9zETAKpc8AJySIiyM/TPG8bpQNu07t2nI5A/fYUEznhzFFi9OybOZ3zVfmaKpWkcsMZZ4sAxLoSvvG8FZrVRA3n0E4PYfeTykGi6OR9N95uP3Qli3UtefM7nkRuqks74EWL686tvzE8tOq6asLNhty/+xB20Nofshhzk2yH0XOoyOnOTABJ9lgEUXJ1t0wN91QUM4vpKjij8SojBX3bNy4oXTLpODR8L0Qah6qe3wZvzU80VUoJOOAPFSmDXgavv76CoX7KFYcK5nW51O95Mzbw1C9PW2dtjyqmiJeXGouA2PfFeyxJauRR76wHIxY/y+0PsoKKxDFpdTFVcr4UUTDaJb95U+XUTj9t+BQSQ+Z5JPd5BF+LcRC59O9DHduOLoGD15etHHRvqXbaGZ7iZHNplV7VqL91uY8/jDg0xXX8V24PX2tvjxq5FQQSGuowu2Im1IEwF8PAEjb5xZ3jB7Ug3pQD+rBtQZBxPWe/3UDJNjL1wNil/uVFuitHEDWJaLImfTWrOatJTQ9KnND8eP0QHg4d0AIYAP/FtCRRPAbEGDAQVU8yVaCCcVLYjjwCyvttzafuQ18JiBglSQ+Uqy27OR/auJjAH4nlsXIN8B/IlezDAhnREeEZ/gDEKnvri5XcYhY9Y/r1gygM+Qg5Sue2lQEd6jEyMC+MXnRSvdWBtnEPJwzcR2nJtfc4wxvkzfLDjjIXa9uPfp1GNwr3xfMkFEiDDTTMIzHqC5d/HFTJ4E4spOEsgjnt+i0x4RhPgTvyY3goEwmF1gmsO3CVF4mgeMQ5nARlA306tStW78xGoqRDPbJuoc7c+f3GDbGIjBgKityewCG4QGl3qABg7r1cZvDiBh9+zSEp7WICuvBSErB+GnGgUHRRFTC57swGfCyyX0ZAIzW/7+vWAe2eGA2fvU6htrnHAnqQWrrgJ/IOYtxBkRejCXRMhA8e60Ze8BKXy0wWwqD2s8/smLfsi0H9mX7jF27ZmyWVywAeMvvBnO26hzmUY+SsE+LEBp7AqxZIaKFdowYI3HKSgGePpS4DKF1FmGVTcSTzh4fPIZH9yhQ0JkRV7BPQih0gXUo9opsF6hmRHvIyrjzknJHMSWvAlAOMwJm9qkoH4BsoO0giPJyUl5mmD94i5zbtTr3n7ir1014MOlkWDZ19rSk6hr/PuviRQH/s0Uaqx64b9j4dAreX3MuAIRTKNEMAAA=) format("woff2");unicode-range:U+3566,U+4337;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">古史钩沉论三</h1>
+  <p class="book-meta">清　龚自珍</p>
+  <p class="book-intro">同辈劝龚自珍校定《易》《书》《诗》《春秋》。他梳理口传、官学、隶书转写和刻本流通怎样累积异文，也坦言，即使搜全汉代诸师传本，仍不能直接复原孔子所用的文字。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　校定经典的愿望与文字分歧</span></a></li><li><a href="#section-002"><span>二　改字的限度与考订的方法</span></a></li><li><a href="#section-003"><span>三　面对存佚与同行的成果</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　校定经典的愿望与文字分歧</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>龚自珍曰：予大惧后世益不见易、书、诗、春秋。李锐、陈奂、江藩，友朋之贤者也，皆语自珍曰：曷不写定易、书、诗、春秋？方读百家，好杂家之言，未暇也。内阁先正姚先生语自珍曰：曷不写定易、书、诗、春秋？又有事天地东西南北之学，未暇也。呜呼！姬周之衰，七十子之三四传，或口称易、书、诗、春秋，不皆著竹帛，故易、书、诗、春秋之文多异。汉定天下，立群师，置群弟子，利禄之门，争以异文起其家，故易、书、诗、春秋之文多异。然而文、武之文，非史籀之孳也；史籀之孳，孔子之雅言，又非汉廷之竹帛也。汉之徒隶写官，译形借声，皆起而与圣者并有权。然而竹帛废，契木起，斠䌷者不作，凡契令、工匠、胥史、学徒，又皆起而与圣者并有权，圣人所雅言益微。悲夫！悲夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">内阁先正姚先生：</span>指曾任内阁学士的姚文田。「先正」为敬称。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">史籀：</span>传统以史籀为周宣王时太史，并以大篆或《史籀篇》系于其名。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">契木、斠䌷：</span>契木指刻木成版。斠指校正，䌷指抽绎、整理。契令即与刻版相关的管理者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>龚自珍说，我很担心后世越来越难看到《易》《书》《诗》《春秋》的旧貌。李锐、陈奂、江藩是我的贤明友人，都对我说，何不校定这四部经典？我当时正在读诸子百家，喜欢杂家的著作，还没有空。内阁先正姚先生也劝我校定这四部经书。我又在研究天地四方的学问，没抽出时间。唉，周朝衰亡时，孔门七十子的三传、四传弟子，有些只口传《易》《书》《诗》《春秋》，没有都写在竹帛上。所以这四经在文字上多有分歧。汉朝平定天下后，设置众多传经的老师，收立许多弟子。如今经学成了取得名利俸禄的门径，各家竞相凭异文成立自家学说，因此这四经的文字越发不同。然而周文王、武王时代的文字，并非史籀后来孳生的字。无论史籀孳生的字，还是孔子所用的标准音，都与汉廷后来写定的版本有别。汉代书写官用隶书转写版本，转换字形，用同音字借写，于是他们都能和圣人一样参与决定今天的经文字样。等到竹帛写本废弃、雕版刻书兴起，又没有人出来校勘汇整，掌管刻书者、工匠、吏员、学徒便也能像圣人一样左右经书文字，圣人的标准读音因而越来越难辨。真令人悲痛啊！</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　改字的限度与考订的方法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>将欲更定姬周之末之文章，不有考文之圣，其孰当之？将欲更汉氏也，群师互有短长，非深于义训、勇于割闻者不能也。无己，则我所欲紏虔，姑在夫引书变为徒书之际乎？以与汉写官争；姑在夫竹帛变契木之际乎？以与后世之契令工匠胥史争。所据者皆贱，所革者功不大，小贤勉而能为之，庶几其遂为之。勇改三百字，鬼不相予，乃又㕦言曰：是不足为。今夫易、诗、书、春秋之文，什五用叚借焉，其本字盖罕矣。我将尽求其本字，然而所肄者孤，汉师之汛见雅记者阙，孤则不乐从，阙则不具。以不乐从之心，采不具之储，聚而察之，能灼然知孰为正字，孰为叚借，固不能以富矣。诸师籍令完具，其于七十子之所请益，仓颉、史籀之故，孔子之所雅言，又不知果在否焉。则足以慰好学胪古者之志，终无以慰吾择于一之志。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">引书、徒书：</span>作者把二者置于书体转变的两端，此处分别按古文字与汉代书吏使用的书体理解，名称沿底本。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">写官：</span>承担确认、转写文本的书吏。原文关注其书写活动也能改变所传经文。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">叚借：</span>「叚」同「假」。假借是借用既有字记录同音或近音的词。什五即十分之五，约一半。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如果想重定周末的文章，除非有擅长考定文字的圣人，谁能胜任？如果想改定汉代经文，各家老师各有长短，没有精深的义理和训诂功夫，不能勇于割舍自己曾听信的说法，便做不到。实在没有别的办法，我暂且把校正的工作放在从古篆文字转换为隶书之际，与汉代书写官参校，再放在书籍从竹帛写本转为木刻之际，与后代掌刻的人、工匠和吏员参校。所依据的是地位低的人所写所刻，改正文字的功效又有限，但资质稍好的人努力些也能做，也许终究能做成。我就大胆改了三百字，鬼神仿佛不助我，我又大声说这种事不值得做。我看四部经书的文字，大约一半用了假借，本字很少。我想把本字都找出来，但独自研究，汉代诸师各种见闻的雅正记录也都残缺。孤身用功就难以欣然依从旁人的意见，留下的资料又不全。怀着不能取信于旁说的心思，搜集残缺的材料再仔细研究，真能明白分出哪些是正字、哪些是假借的地方，自然不会多。就是各家书籍真能完好齐全，也不知道里面是否仍保存孔门弟子请教所得的内容、仓颉和史籀的旧传统，以及孔子所用的标准音。这些材料足以安慰好学而求知古事的人，终究不能满足我求定一种确切文本的愿望。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三　面对存佚与同行的成果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且吾之始猖狂也，憾姬周之末多岐，憾汉博士师弟子之多岐。今也不然，憾汉写官之弗广，憾契木之初之不广，憾兵燹之不祐，憾俗士之疏而弗嗜古，无以俟予。予所憾日益下，恧如何！恧如何！龚自珍岁为此言且十稔，卒不能写定易、书、诗、春秋。生同世，又同志，写定者，王引之、顾广圻、李锐、江藩、陈奂、刘逢禄、庄绶甲。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">兵燹：</span>战争所致的焚毁。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">十稔：</span>十年，稔为谷物成熟一次。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>起初我心气盛，遗憾周末传经多有分岔，也遗憾汉博士和弟子的传本各行其是。如今我的心思变了，反而遗憾汉代书吏留下的文字不够多，遗憾刻书初期留下的版本不广，遗憾兵火不保书籍，也遗憾世俗读书人粗疏而不爱古，不能为我把旧本保存到今天。我的遗憾落到越来越低的层次，怎不惭愧，怎不惭愧！龚自珍每年都说这番话，快有十年了，终于没能校定《易》《书》《诗》《春秋》。与我同世、志趣相同，已经校定经籍的，有王引之、顾广圻、李锐、江藩、陈奂、刘逢禄、庄绶甲。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据《定盦文集》四部丛刊本续集卷二整理，篇名沿指南以「沉」代「沈」。识典点作「庶几其遂为之勇改三百字」，本稿据文意在「为之」处断句。「庄绶甲」在识典独立成句，与吴氏本末尾连书的七人名单对校，纳入前句。「契木」沿底本，指雕版刻书。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK295/chapter/SBCK295_84">《定盦文集》四部丛刊本·古史钩沈论三</a>：识典古籍分篇录文。</li><li><a href="https://zh.wikisource.org/zh-hans/定盦文集_%28四部叢刊本%29/續集卷二">《定盦文集》四部丛刊本·续集卷二</a>：比对吴氏刊本录文和四篇篇界。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

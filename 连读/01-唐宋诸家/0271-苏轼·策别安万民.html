@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>策别安万民 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">策别安万民</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《策别》第七至第十二篇全录</span></p>
+  <p class="book-intro">《策别》的第二组有六篇。苏轼从政府守信、乡族互助讲到人口与土地的配置、税役的分配，接着讨论平日怎样准备应对危难。他在末篇主张在恶行酿成大乱以前纠察。六篇所说的安民，既涉及日常生计，也涉及宋人对教化与秩序的理解。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>七 · 敦教化：什么使民众不愿作恶</span></a></li><li><a href="#section-002"><span>七 · 教化的名与实</span></a></li><li><a href="#section-003"><span>七 · 先有可见的德义，再有礼仪形式</span></a></li><li><a href="#section-004"><span>七 · 守信要兑现先前的承诺</span></a></li><li><a href="#section-005"><span>七 · 朝廷在可取之处有所不取</span></a></li><li><a href="#section-006"><span>八 · 劝亲睦：邻里有没有共担风险的关系</span></a></li><li><a href="#section-007"><span>八 · 大宗的世系</span></a></li><li><a href="#section-008"><span>八 · 五世而迁的小宗</span></a></li><li><a href="#section-009"><span>八 · 由宗子维系冠婚丧葬与互助</span></a></li><li><a href="#section-010"><span>八 · 亲睦要靠长期维系</span></a></li><li><a href="#section-011"><span>九 · 均户口：地没有变，人却聚散不均</span></a></li><li><a href="#section-012"><span>九 · 三代均民的估算</span></a></li><li><a href="#section-013"><span>九 · 井田废后，灾荒放大了人地不均</span></a></li><li><a href="#section-014"><span>九 · 重工商轻农业如何改变迁徙</span></a></li><li><a href="#section-015"><span>九 · 厚待重建地区，也要照料安居旧户</span></a></li><li><a href="#section-016"><span>九 · 顺有迁欲的人而迁</span></a></li><li><a href="#section-017"><span>九 · 灾荒中帮助自愿迁徙者</span></a></li><li><a href="#section-018"><span>九 · 迁到后如何立足</span></a></li><li><a href="#section-019"><span>十 · 较赋役：让土地、税与役相互对应</span></a></li><li><a href="#section-020"><span>十 · 田已经易手，账上的赋却留给旧户</span></a></li><li><a href="#section-021"><span>十 · 直接重丈量又会产生什么问题</span></a></li><li><a href="#section-022"><span>十 · 参考交易纳税记录核对赋役</span></a></li><li><a href="#section-023"><span>十一 · 教战守：安定已久的人怎样面对突变</span></a></li><li><a href="#section-024"><span>十一 · 用养身作比</span></a></li><li><a href="#section-025"><span>十一 · 给危急留出准备时间</span></a></li><li><a href="#section-026"><span>十一 · 府中有考验，地方有准备</span></a></li><li><a href="#section-027"><span>十二 · 去奸民：祸乱常从太平时酝酿</span></a></li><li><a href="#section-028"><span>十二 · 小奸可能成为大盗的依靠</span></a></li><li><a href="#section-029"><span>十二 · 苏轼怎样引述周代处置</span></a></li><li><a href="#section-030"><span>十二 · 对纵容与奖惩倒错的批评</span></a></li><li><a href="#section-031"><span>十二 · 三类内患怎样彼此牵制</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">七 · 敦教化：什么使民众不愿作恶</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>安万民者，其别有六。一曰敦教化。夫圣人之于天下，所恃以为牢固不拔者，在乎天下之民可与为善，而不可与为恶也。昔者三代之民，见危而授命，见利而不忘义。此非必有爵赏劝乎其前，而刑罚驱乎其后也。其心安于为善，而忸怩于不义，是故有所不为。夫民知有所不为，则天下不可以敌，甲兵不可以威，利禄不可以诱，可杀可辱、可饥可寒而不可与叛，此三代之所以享国长久而不拔也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">授命：</span>遇危险愿意交付性命、为义效命。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">忸怩：</span>以不义为羞。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">甲兵：</span>盔甲兵器，代指武力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>安定百姓有六项，第一是敦厚教化。圣人治理天下，所依赖以牢固不动的，是百姓乐于一同为善，不肯一同作恶。从前三代的百姓遇危肯献身，见利又不忘义。这不一定靠前面用爵赏勉励、后面用刑罚驱赶，是他们安心于善，对不义觉得惭愧，因而有些事决不肯做。百姓知道什么事不可做，没有人能与这样的天下为敌，动用武力不能吓住他们，利禄也不能引诱他们，可以杀害、辱骂他们，使他们受饥寒，却不能使他们背叛。这是三代传国长久、稳固不拔的缘故。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">七 · 教化的名与实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及至秦、汉之世，其民见利而忘义，见危而不能授命。法禁之所不及，则巧伪变诈，无所不为，疾视其长上而幸其灾。因之以水旱，加之以盗贼，则天下枵然无复天子之民矣。世之儒者常有言曰：“三代之时，其所以教民之具，甚详且密也。学校之制，射飨之节，冠婚丧祭之礼，粲然莫不有法。及至后世，教化之道衰，而尽废其具，是以若此无耻也。”然世之儒者，盖亦尝试以此等教天下之民矣，而卒以无效，使民好文而益偷，饰诈而相高，则有之矣，此亦儒者之过也。臣愚以为若此者，皆好古而无术，知有教化而不知名实之所存者也。实者所以信其名，而名者所以求其实也。有名而无实，则其名不行。有实而无名，则其实不长。凡今儒者之所论，皆其名也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">射飨、冠婚丧祭：</span>礼仪活动，包括习射、礼宴及成年、婚礼、丧葬、祭祀。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">枵然：</span>空虚的样子。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">好文而益偷：</span>喜欢外面的礼文，实际更加轻薄苟且。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到了秦汉，百姓见利忘义，遇险不能献身。法禁一管不到，巧伪欺诈，无所不做；看上司像看仇人，巴不得他有灾。再遇水旱和盗贼，天下就空得没有天子的子民了。儒者常说：“三代教化百姓的办法很详密，学校制度、射礼宴饮以及冠婚丧祭，明明白白，各有章法。后代教化衰落，把办法都废了，人才这样不知羞耻。”儒者其实也试过用这些教民，最终没有成效，反倒让人爱表面礼文，更加苟且，争着装饰虚伪来压过别人。这也是儒者自己的过失。臣认为，这些人只是好古而无办法，知道有教化，不知道名实各在何处。实情使名号可信，名号用来求得实情。有名无实，名无法流行；有实无名，实不能保全长久。现在儒者讨论的，都只是教化的名。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">七 · 先有可见的德义，再有礼仪形式</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔武王既克商，散财发粟，使天下知其不贪；礼下贤俊，使天下知其不骄；封先圣之后，使天下知其仁；诛飞廉、恶来，使天下知其义，如此，则其教化天下之实，固已立矣。天下耸然皆有忠信廉耻之心，然后文之以礼乐，教之以学校，观之以射飨，而谨之以冠婚丧祭，民是以目击而心谕，安行而知得也。及至秦、汉之世，专用法吏以督责其民，至于今千有馀年，而民日以贪冒嗜利而无耻。儒者乃始以三代之礼所谓名者而绳之！彼见其登降揖让盘辟俯偻之容，则掩口而窃笑；闻钟鼓管磬希夷啴缓之音，则惊顾而不乐。如此，而欲望其迁善远罪，不已难乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">散财发粟：</span>散发府库财物，开仓给粮。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">飞廉、恶来：</span>商末人物，苏轼以周武王诛罚二人说明义。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">盘辟俯偻、希夷啴缓：</span>曲身作揖的仪态；声音淡远、徐缓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>武王克商后，散发财物粮食，使天下知他不贪；礼待贤俊，使天下知他不骄；分封先圣之后，使天下知他有仁；诛飞廉、恶来，使天下知他能立义。这样，教化天下的实质已经立下。人人为之警醒，有忠信廉耻之心，然后用礼乐加以文饰，由学校教他们，用射礼宴饮使他们观习，用冠婚丧祭约束举止，他们便亲眼见而从心明白，安心实行并知道有所得。秦汉以后，专用法吏督责百姓，到了今天上千年，百姓一天比一天贪利、冒取、不知羞耻。儒者这才拿三代之礼的名来绳束他们，他们看到上下行礼、互相作揖、曲身俯伏的姿态，只会掩口偷笑；听钟鼓管磬舒缓幽远的声音，只会惊顾、不快乐。这样还想使他们改好、远离罪行，不难吗？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">七 · 守信要兑现先前的承诺</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣愚以为宜先其实而后其名，择其近于人情者而先之。今夫民不知信，则不可与久居于安。民不知义，则不要与同处于危。平居则欺其吏，而有急则叛其君。此教化之实不至，天下之所以无变者，幸也。欲民之知信，则莫若务实其言。欲民之知义，则莫若务去其贪。往者河西用兵，而家人子弟皆籍以为军。其始也，官告以权时之宜，非久役者，事已当复尔业。少焉皆刺其额，无一人得免。自宝元以来，诸道以兵兴为辞而增赋者，至今皆不为除去。夫如是，将何以禁小民之诈欺哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">权时之宜：</span>暂时应急的办法。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">刺其额：</span>黥刺作为长期列入军籍的标识。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">宝元：</span>宋仁宗年号，1038—1040年。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣认为宜先有教化之实，再有名，先选近于人情的事做。百姓不知信义，就不能同享长久安乐；百姓不知义，就不能共处于危难。平日欺骗官吏，有急背弃君主。教化之实未到，天下现在没有变乱只是侥幸。想使民众知信，最好自己兑现说过的话；想使民众知义，最好自己戒除贪欲。从前河西用兵，平民子弟都被登记为兵。开始官府说是临时应对，不是长期服役，事后各归旧业。不久人人额上刺字，无一能免。自宝元以来，各路以战事为名加赋，至今没有取消。这样拿什么禁止百姓欺诈？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">七 · 朝廷在可取之处有所不取</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫所贵乎县官之尊者，为其恃于四海之富，而不争于锥刀之末也。其与民也优，其取利也缓。古之圣人，不得已而取，则时有所置，以明其不贪。何者？小民不知其说，而惟贪之知。今鸡鸣而起，百工杂作，匹夫入市，操挟尺寸，吏且随而税之，扼吭拊背，以收丝毫之利。古之设官者，求以裕民，今之设官者，求以胜民。赋敛有常限，而以先期为贤。出纳有常数，而以羡息为能。天地之间，苟可以取者，莫不有禁。求利太广，而用法太密，故民日趋于贪。臣愚以为难行之言，当有所必行。而可取之利，当有所不取。以教民信，而示之义。若曰“国用不足而未可以行”，则臣恐其失之多于得也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">县官：</span>这里指朝廷。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">锥刀之末：</span>如锥尖刀尖般微小的利益。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">扼吭拊背：</span>扼喉按背，形容横加控制。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">羡息：</span>超过常额的收入。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>朝廷尊贵，在于拥有四海之富而不去争极小的利益。给百姓的宽厚，取利的缓慢。古代圣人迫不得已取财，也时有一些财利放着不取，明示不贪。为什么？百姓不一定明白解释，却能看出贪不贪。今天刚鸡鸣，百工开始劳作，百姓入市，带一点尺寸之货，吏员紧跟征税，扼喉按背，连丝毫之利也要收。古时设官，为使民生宽裕；现在设官，为与百姓相争而得胜。赋敛已有常限，却以提前征到为贤；出纳已有常额，却以多出盈余为能。天地之间凡可取者，没有不作管制的。取利太广，法用太密，所以百姓日益趋于贪。臣以为，难做到的承诺也该有一种必定实行，可搜取的财利也应有一些不取，以教百姓信、示以义。如果以为国家用度不足，不能这样做，臣恐怕失去的比得到的多。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">八 · 劝亲睦：邻里有没有共担风险的关系</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其二曰劝亲睦。夫民相与亲睦者，王道之始也。昔三代之制，画为井田，使其比闾族党，各相亲爱，有急相周，有喜相庆，死丧相恤，疾病相养。是故其民安居无事，则往来欢欣，而狱讼不生；有寇而战，则同心并力，而缓急不离。自秦、汉以来，法令峻急，使民乖其亲爱欢欣之心，而为邻里告讦之俗。富人子壮则出居，贫人子壮则出赘。一国之俗，而家各有法。一家之法，而人各有心。纷纷乎散乱而不相属，是以礼让之风息，而争斗之狱繁。天下无事，则务为欺诈相倾以自成。天下有变，则流徙涣散相弃以自存。嗟夫！秦、汉以下，天下何其多故而难治也！此无他，民不爱其身，则轻犯法。轻犯法，则王政不行。欲民之爱其身，则莫若使其父子亲、兄弟和、妻子相好。夫民仰以事父母，旁以睦兄弟，而俯以恤妻子。则其所赖于生者重，而不忍以其身轻犯法。三代之政，莫尚于此矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">比闾族党：</span>古代乡里组织名称。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">出居、出赘：</span>分家另居；男子到妻家居住。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">告讦：</span>揭发他人过失，尤指互相攻讦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第二是劝民相亲和睦。彼此亲睦是王道的起头。三代分划井田，使乡里各级组织的人相爱，有急便救济，有喜便庆贺，遭丧共同救助，有病照料养护。因而平时安居，人们高兴来往，不生诉讼；有敌寇而战，人人合力，有急难也不分散。秦汉以后，法令严苛，民间失去相亲之心，成了邻里互相揭发的风俗。富家孩子长大便另居，穷家儿子长大便入赘。一国风俗，家家各有规矩；一家规矩，人人各有心思。散乱不相连，于是礼让消失，争斗诉讼繁多。无事便欺诈倾轧以成其私，有变便奔走解散、彼此抛弃求生。唉，秦汉以后天下多事难治！没有别的缘故，百姓不顾惜自身，就轻易犯法；轻易犯法，王道政令就行不起来。要人爱惜自己，就让父子相亲、兄弟和睦、妻儿相好。对上侍父母，对旁和兄弟，对下顾妻儿，所依赖维系的生活义务重大，就不忍自己轻易犯法。三代施政最重这点。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">八 · 大宗的世系</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今欲教民和亲，则其道必始于宗族。臣欲复古之小宗，以收天下不相亲属之心。古者有大宗、有小宗。故《礼》曰：“别子为祖，继别为宗。继祢者为小宗。”有百世不迁之宗，有五世则迁之宗。百世不迁者，别子之后也。宗其继别子之所自出者，百世不迁者也。宗其继高祖者，五世则迁者也。古者诸侯之子弟，异姓之卿大夫，始有家者，不敢祢其父，而自使其嫡子后之，则为大宗。族人宗之，虽百世而宗子死，则为之服齐衰九月。故曰：“宗其继别子之所自出者，百世不迁者也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">别子：</span>不能继君位或父本宗而另立宗支的子。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">祢、不敢祢其父：</span>祢是对亡父之庙与祭的称谓；这里讨论哪些人可把父亲作为自己这一宗的祢。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">齐衰九月：</span>原文这样记丧服等第和时长，保留苏轼说法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>今天要教民和亲，得从宗族开始。臣想恢复古代小宗制，把疏不相属的人心收合起来。古时有大宗、小宗。《礼》说：“别子立为祖，承继别子的是大宗，承继父亲的是小宗。”有百世不迁的宗，有五世便改变的宗。百世不变的是别子的后代。奉继承别子所出血系的人为宗子，是百世不变；奉承继高祖的人为宗子，是五世一变。古时诸侯子弟、异姓卿大夫初次立家，不敢把自己父亲作本宗的祢，让自己的嫡子承继自己，就是大宗。族人以他为宗，虽历百世，宗子死，仍为他服齐衰九个月。所以说：“宗奉继承别子来处的人，是百世不迁的宗。”</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">八 · 五世而迁的小宗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>别子之庶子，又不得祢别子，而自使其嫡子为后，则为小宗。小宗五世之外则无服。其继祢者，亲兄弟为之服。其继祖者，从兄弟为之服。其继曾祖者，再从兄弟为之服。其高祖者，三从兄弟为之服。其服大功九月。而高祖以外亲尽则易宗。故曰：“宗其继高祖者，五世则迁者也。”小宗四，有继高祖者，有继曾祖者，有继祖者，有继祢者，与大宗为五，此所谓五宗也。古者立宗之道，嫡子既为宗，则其庶子之嫡子又各为其庶子之宗。其法止于四，而其实无穷。自秦、汉以来，天下无世卿。大宗之法，不可以复立。而其可以收合天下之亲者，有小宗之法存，而莫之行，此甚可惜也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">庶子、嫡子：</span>前者此处泛指无权承继大宗者，后者指按礼可承继宗支的人。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">从兄弟、再从、三从：</span>亲缘由近推远的同辈关系。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">大功九月：</span>五服中“大功”的服制和时长。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>别子的庶子不能把别子作自己这一宗的祢，并使自己的嫡子承继，就是小宗。小宗超过五世就没有丧服义务。承继父亲的，亲兄弟给他服丧；承继祖父的，从兄弟服丧；承继曾祖的，再从兄弟服丧；承继高祖的，三从兄弟服丧。原文说服大功九个月。超过高祖，亲缘尽了，就换宗。所以说：“奉承继高祖的人为宗子，五世便变。”小宗有四，以继高祖、继曾祖、继祖父、继父亲分别，加上大宗成五宗。古人立宗，嫡子既为宗子，庶子的嫡子也各为本支宗子。条理止于四，实际可以不断延伸。自秦汉以后，天下没有世代袭官的卿族，大宗办法不能重立。还可用来收合天下亲族的办法是小宗，却没人施行，实在可惜。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">八 · 由宗子维系冠婚丧葬与互助</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今夫天下所以不重族者，有族而无宗也。有族而无宗，则族不可合。族不可合，则虽欲亲之而无由也。族人而不相亲，则忘其祖矣。今世之公卿大臣贤人君子之后，所以不能世其家如古之久远者，其族散而忘其祖也。故莫若复小宗，使族人相率而尊其宗子。宗子死，则为之加服，犯之则以其服坐。贫贱不敢轻，而富贵不敢以加之。冠婚必告，丧葬必赴。此非有所难行也。今夫良民之家，士大夫之族，亦未必无孝弟相亲之心，而族无宗子，莫为之纠率，其势不得相亲。是以世之人，有亲未尽而不相往来，冠婚不相告，死不相赴，而无知之民，遂至于父子异居，而兄弟相讼，然则王道何从而兴乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">加服、以其服坐：</span>为宗子服较重的丧服；犯害时依五服亲疏追究。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">赴：</span>赴告死讯或前往助丧。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">纠率：</span>会聚、督促、率领。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>今天不重视家族，是有族而无宗；没有宗，族便聚不起来；聚不起来，想相亲也无由。族人不亲近，就忘了祖先。今天公卿大臣、贤人的后代，不能像古代那样世代维持其家，是因为宗族散开，忘了祖先。不如恢复小宗，使族人相率尊奉宗子。宗子死，加服；有人冒犯，按服制治罪。宗子贫贱不可轻看，他人富贵不可凌驾。成年、婚嫁一定相告，丧葬一定来帮。这并不难行。善良百姓、士大夫的家族也未必没有孝亲敬长的心，只是无宗子，没人纠合带领，自然不能相亲。所以亲缘还没出服就不来往，冠婚不相告，死丧也不来。无知的百姓竟至父子异居、兄弟对簿。王道从哪里兴起呢？</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">八 · 亲睦要靠长期维系</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>呜呼！世人之患，在于不务远见。古之圣人合族之法，近于迂阔，而行之期月，则望其有益。故夫小宗之法，非行之难，而在乎久而不怠也。天下之民，欲其忠厚和柔而易治，其必曰自小宗始矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">期月：</span>一段有起讫的时日，此处重在持续施行方可见益。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">和柔：</span>和顺而不相争。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉！世人的过失是不求长远眼光。古圣人联合亲族的办法，初看有点迂阔；做上一段日子，便能望见益处。所以小宗制度的难处，在持久而不懈怠。要使百姓忠厚和顺、容易治理，恐怕要从小宗开始。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">九 · 均户口：地没有变，人却聚散不均</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其三曰均户口。夫中国之地，足以食中国之民有馀也，而民常病于不足，何哉？地无变迁，而民有聚散。聚则争于不足之中，而散则弃于有馀之外。是故天下常有遗利，而民用不足。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">均户口：</span>使人口与土地资源相较为均匀。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">遗利：</span>闲置、没有被人利用的资源。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第三是均衡户口。中国的地足以养中国的百姓还有余，百姓却常患不够，为什么？土地不曾变迁，人口却有聚散。集聚便争原本不够的资源，过于分散便抛下有余的资源，所以天下常有资源浪费，百姓的用度仍不足。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">九 · 三代均民的估算</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者三代之制，度地以居民，民各以其夫家之众寡而受田于官，一夫而百亩，民不可以多得尺寸之地，而地亦不可以多得一介之民，故其民均而地有馀。当周之时，四海之内，地方千里者九，而京师居其一，有田百同，而为九百万夫之地，山陵林麓，川泽沟渎，城郭宫室涂巷，三分去一，为六百万夫之地。又以上中下田三等而通之，以再易为率，则王畿之内，足以食三百万之众。以九州言之，则是二千七百万夫之地也，而计之以下农夫一夫之地而食五人，则是万有三千五百万人可以仰给于其中。当成、康刑措之后，其民极盛之时，九州之籍，不过千三万四千有馀夫。地以十倍，而民居其一，故谷常有馀，而地力不耗。何者？均之有术也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">33　</span><span class="note-term">夫家：</span>古代授田按人户计算；“一夫”也用作一份田地的计量单位。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">畿、同：</span>王畿是王都直属区域，“同”在本文是面积计算单位。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">再易：</span>休耕与轮耕的旧制，此处作通算土地使用的比例。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>三代制度按土地数安置人，按各户人口多少授田，一夫百亩，民不得多占尺寸，地也不得多收一个百姓，所以人口均匀而地有余。周时四海内方圆千里的区域有九处，王都居一处，有田百同，可当九百万夫用地。山陵林野、江湖沟渠、城郭屋宇、道路巷陌去掉三分之一，成六百万夫地。把上中下田三等通算，以再易的办法折算，王畿内可养三百万众。通算九州，是二千七百万夫之地。按最下等一夫耕地养五人，可供一亿三千五百万人。到成王、康王时因太平可搁置刑罚，人口最盛，九州登记不过一千三百万四千余夫。地的容量是十倍，百姓才用十分之一，所以粮有余，地力不尽。为什么？均置有人力可行之法。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">九 · 井田废后，灾荒放大了人地不均</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自井田废，而天下之民转徙无常，惟其所乐，则聚以成市，侧肩蹑踵，以争寻常，挈妻负子，以分升合。虽有丰年，而民无馀蓄，一遇水旱，则弱者转于沟壑，而强者聚为盗贼。地非不足，而民非加多也，盖亦不得均民之术而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">侧肩蹑踵：</span>肩背相挨，前后人的脚步紧接。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">寻常、升合：</span>很小的土地、很少的粮食。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>井田废后，天下百姓迁动无定，喜欢某地就聚成市镇，摩肩接踵争一点土地，带妻背子分一点粮。即使逢丰年，各家也没有储蓄，一遇水旱，弱者倒毙沟壑，强者结团成盗。地没有少，民没有变多，只是缺少安置人口的办法。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">九 · 重工商轻农业如何改变迁徙</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫民之不均，其弊有二。上之人贱农而贵末，忽故而重新，则民不均。夫民之为农者，莫不重迁，其坟墓庐舍，桑麻果蔬，牛羊耒耜，皆为子孙百年之计。惟其百工技艺，无事种艺，游手浮食之民，然后可以怀轻资而极其所往。是故上之人贱农而贵末，则农人释其耒耜而游于四方，择其所乐而居之，其弊一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">故、末：</span>故指长期安居的旧户；末指当时视为农以外的工商业等。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">重迁：</span>看重乡土，不轻易迁居。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">耒耜、轻资：</span>耕作工具，便于带走的资财。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人口不均的弊病有两方面。居上者轻农业、重末业，忽略旧户、优待新来者，人口就不均。农家都不轻易迁移，坟墓、房屋、桑麻果蔬、牛羊农具，都是为儿孙做百年安排。工匠技艺人、无事耕作而四处谋生的人，才可带轻便资财走得很远。居上者轻农而重末，农民就会放下农具，游走四方，择自己喜欢处居住。这是第一种弊病。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">九 · 厚待重建地区，也要照料安居旧户</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡人之情，怠于久安，而谨于新集。水旱之后，盗贼之馀，则莫不轻刑罚，薄税敛，省力役，以怀逋逃之民。而其久安而无变者，则不肯无故而加恤。是故上之人忽故而重新，则其民稍稍引去，聚于其所重之地，以至于众多而不能容，其弊二也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">41　</span><span class="note-term">新集：</span>流散以后新召集、刚安顿下来的人。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">逋逃：</span>因灾患、税役等情形逃亡者。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">引去：</span>渐渐结伴或先后来离去。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人情在久安之地就松懈，对新安置的格外谨慎。水旱后、盗乱后，无不轻减刑罚、税赋、劳役，以招徕逃亡百姓。对一向安定没有变故的地方，却不愿无缘无故多加照顾。于是上面忽略原来的人，重视新来的，住得久的百姓便逐渐离开，聚到受重视之处，以至人多到容纳不了。这是第二种弊病。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">九 · 顺有迁欲的人而迁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣欲去其二弊，而开其二利，以均斯民。昔者圣人之兴作也，必因人之情，故易为功。必因时之势，故易为力。今欲无故而迁徙安居之民，分多而益寡，则怨谤之门，盗贼之端，必起于此，未享其利，而先被其害。臣愚以为民之情，莫不怀土而重去。惟士大夫出身而仕者，狃于迁徙之乐，而忘其乡。昔汉之制，吏二千石皆徙诸陵。为今之计，可使天下之吏仕至某者，皆徙荆、襄、唐、邓、许、汝、陈、蔡之间，今士大夫无不乐居于此者，顾恐独往而不能济，彼见其侪类等夷之人莫不在焉，则其去惟恐后耳。此所谓因人之情。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">狃：</span>习惯于某种情形。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">二千石、诸陵：</span>以俸秩称汉代高官；汉朝迁官员、富强之家到陵邑。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">荆、襄、唐、邓、许、汝、陈、蔡：</span>中原南部及与荆襄相接的地区。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣想去掉两弊，开两条有利的路，使人口均衡。圣人兴作，必顺人情，才容易收到成效；必顺时势，才容易下力。要无故搬迁已安居的人，从人口多处带走去填人少处，怨恨诽谤和盗乱会从这里开端，没享到利先受了害。百姓都念乡土，不愿离开，只有取得资格而做官的士大夫习惯迁居，不挂念故乡。汉朝二千石官员都迁去陵邑。现在可规定做官达到一定级别的，迁居荆襄等诸州之间。士大夫没有不喜欢住这片地方的，只怕独自去难以安顿；见同等朋友也都在那儿，反而生怕去晚。这就是顺人情。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">九 · 灾荒中帮助自愿迁徙者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫天下不能岁岁而丰也，则必有饥馑流亡之所，民方其困急时，父子且不能相顾，又安知去乡之为戚哉？当此之时，募其乐徙者，而使所过廪之，费不甚厚，而民乐行。此所谓因时之势。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">47　</span><span class="note-term">饥馑流亡：</span>欠收饥荒带来迁逃。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">使所过廪之：</span>由途经地方提供粮食。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下不可能年年丰收，总有地方饥荒流亡。百姓困急时，父子都不能照顾，还怎么计较离乡的悲伤？这时候招募愿迁的人，让沿途供粮，花费不很大，百姓也肯走。这就是顺时势。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">九 · 迁到后如何立足</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然此二者，皆授其田，贷其耕耘之具，而缓其租，然后可以固其意。夫如是，天下之民，其庶乎有息肩之渐也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">贷：</span>借给。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">缓租：</span>推缓租赋。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">息肩：</span>放下重担，得到休息。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这两条办法都应同时给迁来者田地，借农具给他们，缓收租赋，才能使人安下心。这样，天下百姓庶几可以渐渐减轻负担。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">十 · 较赋役：让土地、税与役相互对应</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其四曰较赋役。自两税之兴，因地之广狭瘠腴而制赋，因赋之多少而制役，其初盖甚均也。责之厚赋，则其财足以供。署之重役，则其力足以堪。何者？其轻重厚薄，一出于地，而不可易也。户无常赋，视地以为赋。人无常役，视赋以为役。是故贫者鬻田则赋轻，而富者加地则役重。此所以度民力之所胜，亦所以破兼并之门，而塞侥幸之源也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">52　</span><span class="note-term">两税：</span>唐代始行按夏秋两季征收的两税法，此处说其按土地与户等落实的一面。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">瘠腴：</span>贫瘠、肥沃。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">兼并：</span>富户兼收小户田地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第四是核较税赋和徭役。两税设立后，按土地多少、肥瘠定赋，按赋额定役，起初十分公平。要谁缴厚赋，他有财给付；派谁服重役，他的财力足以承担。因为轻重厚薄全由土地决定，难以随意改变。户没有不变的赋额，看各家的地定赋；人没有不变的徭役，看赋决定役。穷人卖地，赋随之减；富人买地，役随之增。这既能估计民力所能承受，又能阻止土地兼并，堵住侥幸逃责的源头。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">十 · 田已经易手，账上的赋却留给旧户</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及其后世，岁月既久，则小民稍稍为奸，度官吏耳目之所不及，则虽有法禁，公行而不忌。今夫一户之赋，官知其为赋之多少，而不知其为地之几何也。如此，则增损出入，惟其意之所为。官吏虽明，法禁虽严，而其势无由以止绝。且其为奸，常起于贸易之际。夫鬻田者，必穷迫之人，而所从鬻者，必富厚有馀之家。富者恃其有馀而邀之，贫者迫于饥寒，而欲其速售。是故多取其地，而少入其赋。有田者，方其贫困之中，苟可以缓一时之急，则不暇计其他日之利害。故富者地日以益，而赋不加多，贫者地日以削，而赋不加少。又其奸民欲以计免于赋役者，割数亩之地，加之以数倍之赋，而收其少半之直，或者亦贪其直之微而取焉。是以数十年来，天下之赋，大抵淆乱。有兼并之族而赋甚轻，有贫弱之家而不免于重役，以至于破败流移而不知其所往，其赋存而其人亡者，天下皆是也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">55　</span><span class="note-term">易田：</span>买卖转让土地。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">少半之直：</span>不足半数的价钱。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">直：</span>通“值”，价钱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后来年代久了，民间渐有欺诈。估计官吏看不见的，即使有法禁，也公开去做。官府知道一户赋额多少，却不知道其地究竟有多少，于是赋额如何增减、出入，全凭人的意思。吏再明，禁再严，也无从杜绝。弊端常在交易发生时。卖地的是处境困迫的人，从他手里买地的必是余财较多的富户。富者凭手中有余要挟，贫者被饥寒逼着想快售，于是富户多拿地，少承接赋役。卖地者在困急中，只要能缓过眼前，就顾不上日后利害。所以富人地增加而赋不多，穷人地减少而赋不少。也有人想耍手段免税免役，断出几亩地，把几倍的税额都压过去，只收少半田价；别人贪它便宜也买。数十年后，天下的赋大都乱了，有兼并大族而赋极轻，有贫弱家庭逃不掉重役，家破迁移不知去哪，赋还在而人已亡，这事遍地皆是。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">十 · 直接重丈量又会产生什么问题</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫天下不可以有侥幸也。天下有一人焉侥幸而免，则亦必有一人焉不幸而受其弊。今天下侥幸者如此之众，则其不幸而受其弊者从亦可知矣。三代之赋，以什一为轻。今之法，本不至于什一而取，然天下嗷嗷然以赋敛为病者，岂其岁久而奸生，偏重而不均，以至于此欤？虽然，天下皆知其为患而不能去。何者？势不可也。今欲按行其地之广狭瘠腴，而更制其赋之多寡，则奸吏因缘为贿赂之门，其广狭瘠腴，亦将一切出于其意之喜怒，则患益深，是故士大夫畏之而不敢议，而臣以为此最易见者，顾弗之察耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">58　</span><span class="note-term">什一：</span>十分之一。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">按行：</span>逐地查验。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">因缘：</span>凭借其事从中谋利。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下不能有人侥幸逃掉该承受的负担。一人侥幸逃掉，就有另一人不幸承受。如今侥幸者众，受弊者多少也就知道了。三代税赋十分之一算轻，今天法本来取不到十分之一，天下却叫苦于赋敛，恐怕是年代久而生欺诈，担子偏重不均，才到如此。人人知道有弊却去不掉，为什么？形势使然。现在若实地丈查大小肥瘠，再定赋额，奸吏会借机索贿，土地被记大记小、记肥记瘠，全出于他喜怒。这会使祸害更深，所以士大夫害怕而不议。臣以为极易看出办法，不过大家没有仔细考虑。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">十 · 参考交易纳税记录核对赋役</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫易田者必有契，契必有所直之数。具所直之数，必得其广狭瘠腴之实，而官必据其所直之数，而取其易田之税，是故欲知其地之广狭瘠腴，可以其税推也。久远者不可复知矣，其数十年之间，皆足以推较，求之故府，犹可得而见。苟其税多者则知其直多，其直多者则知其田多且美也。如此，而其赋少，其役轻，则夫人亡而赋存者可以有均矣。鬻田者皆以其直之多少而给其赋，重为之禁，而使不敢以不实之直而书之契，则夫自今以往者，贸易之际，为奸者其少息矣。要以知凡地之所直，与凡赋之所宜多少，而以税参之，如此，则一持筹之吏坐于帐中，足以周知四境之虚实，不过数月，而民得以少甦。不然，十数年之后，将不胜其弊，重者日以轻，而轻者日以重，而未知其所终也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">61　</span><span class="note-term">契：</span>交易契书。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">故府：</span>收藏旧文书的官署。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">持筹：</span>拿筹计数核算。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>买卖土地必有契书，契上必有价数。写下价数，往往反映土地大小肥瘠；官府又按价数收交易之税。因此要知道土地大略大小好坏，可以用相关税额推算。年代久远的不能再知道，但几十年内的，足以推算核对，向原官府找还可看到。交易税多，知道售价高，售价高便知道土地多而好。如果这样的户田赋少、徭役轻，人去而赋还留在旧户的情况，便可逐步调均。今后卖地一律按价值多少转移相应赋额，严禁在契书上报不实价数，以后交易欺诈会少些。总之把土地价值与应负的赋额弄清，拿成交交税数对照，一个吏员坐帐中用筹码，也能遍知辖境虚实。不过数月，百姓能稍得苏息。否则十几年后弊端不胜其多，该重的日轻，该轻的日重，不知会到哪里。</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">十一 · 教战守：安定已久的人怎样面对突变</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其五曰教战守。夫当今生民之患，果安在哉？在于知安而不知危，能逸而不能劳，此其患不见于今，将见于他日。今不为之计，其后将有所不可救者。昔者先王知兵之不可去也，是故天下虽平，不敢忘战。秋冬之隙，致民田猎以讲武，教之以进退作坐之方，使其耳目习于钟鼓旌旗之间而不乱，使其心志安于斩刈杀伐之际而不慑。是以虽有盗贼之变，而民不至于惊溃。及至后世，用迂儒之议，以去兵为王者之盛节，天下既定，则卷甲而藏之。数十年之后，甲兵顿弊，而人民日以安于太平之佚乐。卒有盗贼之警，则相与恐惧讹言，不战而走。开元、天宝之际，天下岂不大治？惟其民安于太平之乐，酣豢于游戏酒食之间，其刚心勇气，消耗钝眊，痿蹶而不复振，是以区区之禄山一出而乘之，四方之民，兽奔鸟窜，乞为囚虏之不暇，天下分裂，而唐室因以微矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">64　</span><span class="note-term">讲武：</span>通过田猎等操演军务。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">斩刈、钝眊、痿蹶：</span>斩削杀伐；迟钝昏愦；萎弱不能振起。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">开元、天宝、禄山：</span>唐玄宗先后年号；安禄山在天宝末起兵，开启安史之乱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第五是教民应战和防守。今日百姓真正的隐患在哪里？习惯安定而不知危急，能安逸而不能吃苦。当前还看不见这危险，日后会遇到；现在不筹措，到那时候就可能无法挽救。先王知道不能完全去掉军备，所以天下已平，也不忘战。秋冬空闲让百姓田猎演武，教进退坐作，使耳目熟悉旗鼓不乱，使心能安于斩杀而不畏惧。有盗贼突然出现，百姓也不至惊溃。后来照迂儒说法，把放弃军事当作王道最高节操，天下一稳就卷甲藏好。数十年后兵器坏了，百姓日益耽于太平的闲乐。有盗贼警报，大家惊恐传谣，不战逃走。开元天宝之际岂不太平？只因百姓安于太平、沉溺游乐酒食，勇气耗散迟钝，萎弱不振，安禄山一起兵便乘虚而入。四方百姓兽奔鸟窜，求做俘虏来不及，天下分裂，唐室由此衰微。</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">十一 · 用养身作比</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖尝试论之。天下之势，譬如一身。王公贵人所以养其身者，岂不至哉？而其平居常苦于多疾。至于农夫小民，终岁劳苦，而未尝告疾，此其故何也？夫风雨霜露寒暑之变，以疾之所由生也。农夫小民，盛夏力作，而穷冬暴露，其筋骸之所冲犯，肌肤之所浸渍，轻霜露而狎风雨，是故寒暑不能为之毒。今王公贵人处于重屋之下，出则乘舆，风则袭裘，雨则御盖，凡所以虑患之具，莫不备至。畏之太甚，而养之太过，小不如意，则寒暑入之矣。是故善养身者，使之能逸而能劳，步趋动作，使其四体狃于寒暑之变，然后可以刚健强力，涉险而不伤。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">67　</span><span class="note-term">筋骸：</span>筋骨。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">重屋、乘舆、御盖：</span>多重屋宇；乘坐车驾；用遮雨的盖。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">狃：</span>习惯，能够耐受。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣试论这局势，天下像一人身体。王公贵人养身哪有不周到的，平日却常多病。农夫百姓整年劳苦，反不常诉病，为什么？风雨霜露、寒暑变化，原是病的来处。农夫百姓在盛夏力作，在严冬露身，筋骨遭冲击，肌肤受浸润，不怕霜露，惯受风雨，所以寒暑不能伤害他们。王公贵人却住重屋，出门有车，起风加皮衣，下雨用遮盖，防患设备全到了。畏惧过分、保护太过，稍不如意，寒暑乘虚入身。所以善养身的让他能安逸也能劳作，能奔走活动，使身体习惯寒暑变化，便能刚健有力，涉险也不容易受伤。</p></div>
+  </section>
+  <section class="section" id="section-025">
+    <h2 class="section-heading">十一 · 给危急留出准备时间</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫民亦然。今者治平之日久，天下之人，骄惰脆弱，如妇人孺子不出于闺门，论战斗之事，则缩颈而股栗；闻盗贼之名，则掩耳而不愿听。而士大夫亦未尝言兵，以为生事扰民，渐不可长。此不亦畏之太甚而养之太过欤？且夫天下固有意外之患也。愚者见四方之无事，则以为变故无自而有，此亦不然矣。今国家所以奉西北之虏者，岁以百万计。奉之者有限，而求之者无厌，此其势必至于战。战者，必然之势也。不先于我，则先于彼，不出于西，则出于北。所不可知者，有迟速远近，而要以不能免也。天下苟不免于用兵，而用之不以渐，使民于安乐无事之中，一旦出身而蹈死地，则其为患必有所不测。故曰：天下之民知安而不知危，能逸而不能劳。此臣所谓大患也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">70　</span><span class="note-term">股栗：</span>大腿发抖。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">西北之虏：</span>原文对西夏、辽的称呼。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">以渐：</span>按阶段逐步准备。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>百姓也是这样。太平很久，天下人骄惰脆弱，好比妇孺未出闺门。一谈战斗就缩颈发抖，听到盗贼的名号就掩耳不听。士大夫也不谈兵，觉得会生事扰民，不能让这种风气延长。这不也是畏得太甚、护得太过吗？天下本有意料不到的祸患，糊涂人看四方无事，以为不会平地生变化，并非如此。国家给西夏与辽的财物每年以百万计，给者有限，求者无厌，势必到战争。不是我方先，就是对方先；不出西面，就出北面。不可确知的只是早晚远近，大体不能免。如果天下免不了用兵，却不给百姓逐步准备，让安乐无事的人突然走到死地，灾害可能无法预料。所以说，百姓知道安、不知危，能逸不能劳，是臣所说的重大祸患。</p></div>
+  </section>
+  <section class="section" id="section-026">
+    <h2 class="section-heading">十一 · 府中有考验，地方有准备</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣欲使士大夫尊尚武勇，讲习兵法。庶人之在官者，教以行阵之节。役民之司盗者，授以击刺之术。每岁终则聚之郡府，如古都试之法，有胜负，有赏罚，而行之既久，则又以军法从事。然议者必以为无故而动民，又悚以军法，则民将不安，而臣以为此所以安民也。天下果未能去兵，则其一旦将以不教之民而驱之战。夫无故而动民，虽有小恐，然孰与夫一旦之危哉？今天下屯聚之兵，骄豪而多怨，陵压百姓而邀其上者何故？此其心以为天下之知战者，惟我而已。如使平民皆习于兵，彼知有所敌，则固已破其奸谋，而折其骄气。利害之际，岂不亦甚明欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">73　</span><span class="note-term">司盗：</span>负责察盗的役民。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">都试：</span>古代在郡一级集合考核武事的制度。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">屯聚之兵：</span>集中驻扎的军队，可指吃官粮的常备军。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣想使士大夫尊尚勇武，研习兵法；在官署服差的平民，学军阵规节；负责缉盗的役民，学搏击自卫。年终集合到郡府，像古代都试，有胜负奖惩，施行久了，再用军法要求。一定有人说，平白动员百姓，再用军法威吓他们，百姓会不安。臣以为恰可用以安民。天下如果不能尽废兵，突然有事就要把没学习过的百姓赶去打仗。无事动员，虽有小担忧，同突遇危急相比怎样呢？现在聚屯的士兵骄横多怨，欺压百姓又向朝廷索取，为什么？他们以为天下能打的只有自己。若平民也习于兵事，他们知道有能对抗者，必破其奸谋，折其骄气。利害不是很清楚吗？</p></div>
+  </section>
+  <section class="section" id="section-027">
+    <h2 class="section-heading">十二 · 去奸民：祸乱常从太平时酝酿</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其六曰去奸民。自昔天下之乱，必生于治平之日，休养生息，而奸民得容于其间，蓄而不发，以待天下之衅。至于时有所激，势有所乘，则溃裂四出，不终朝而毒流于天下。圣人知其然，是故严法禁，督官吏，以司察天下之奸民而去之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">76　</span><span class="note-term">衅：</span>可乘的破绽、变乱由起的时机。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">不终朝：</span>不到一早上，极言蔓延快。</p>
+      <p class="note"><span class="note-index">78　</span><span class="note-term">司察：</span>主管侦察、纠举。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第六是去除奸民。自古天下大乱，从太平之日生出。人民休养生息，有奸恶者得以藏在其中，积蓄力量而不发，等待天下有可乘之衅。时势一有激动、出现可乘机会，就四面迸出，不到一个早上毒害遍天下。圣人知道如此，所以严明法禁、督促官员，察出奸恶者并加以铲除。</p></div>
+  </section>
+  <section class="section" id="section-028">
+    <h2 class="section-heading">十二 · 小奸可能成为大盗的依靠</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫大乱之本，必起于小奸。惟其小而不足畏，是故其发也常至于乱天下。今夫世人之所忧以为可畏者，必曰豪侠大盗。此不知变者之说也。天下无小奸，则豪侠大盗无以为资。且以治平无事之时，虽欲为大盗，将安所容其身？而其残忍贪暴之心无所发泄，则亦时出为盗贼，聚为博弈，群饮于市肆，而叫号于郊野。小者呼鸡逐狗，大者椎牛发冢，无所不至，捐父母，弃妻孥，而相与嬉游。凡此者，举非小盗也。天下有衅，锄耰棘矜相率而剽夺者，皆向之小盗也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">79　</span><span class="note-term">呼鸡逐狗、椎牛发冢：</span>偷盗鸡犬、杀牛掘墓，用以形容小盗活动不一。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">锄耰棘矜：</span>农具和粗制器械，借指聚众操用的东西。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">剽夺：</span>抢掠。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>大乱的根本总从小奸开始。正因小、不足畏，发作时常到搅乱天下。世人忧虑、以为可怕的是豪侠和大盗，这是不懂变化。天下没有小奸，豪侠大盗无从倚靠。太平无事时，想做大盗也安身无地；贪残之心没处发泄，就偶尔出来做小盗，聚着赌博，群聚市肆饮酒，到郊野呼叫。小则偷鸡逐狗，大则杀牛掘墓，什么都做，抛开父母、妻儿，一起游乐。这些人的志气已不止于小盗。天下有裂隙，拿锄头木棍相率抢掠的人，都是先前的小盗。</p></div>
+  </section>
+  <section class="section" id="section-029">
+    <h2 class="section-heading">十二 · 苏轼怎样引述周代处置</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔三代之圣王，果断而不疑，诛除击去，无有遗类，所以拥护良民而使安其居。及至后世，刑法日以深严，而去奸之法，乃不及于三代。何者？待其败露，自入于刑而后去也。夫为恶而不入于刑者，固已众矣。有终身为不义，而其罪不可指名以附于法者。有巧为规避，持吏短长而不可诘者。又有因缘幸会而免者。如必待其自入于刑，则其所去者盖无几耳。昔周之制，民有罪恶未丽于法而害于州里者，桎梏而坐诸嘉石，重罪役之期，以次轻之。其下罪三月役，使州里任之，然后宥而舍之。其化之不从，威之不格，患苦其乡之民，而未入于五刑者，谓之罢民。凡罢民，不使冠带而加明刑，任之以事，而不齿于乡党。由是观之，则周之盛时，日夜整齐其人民，而锄去其不善。譬如猎人，终日驰驱践蹂于草茅之中，搜求伏兔而搏之，不待其自投于网罗而后取也。夫然后小恶不容于乡，大恶不容于国，礼乐之所以易化，而法禁之所以易行者，由此之故也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">82　</span><span class="note-term">嘉石、罢民：</span>《周礼》所见，由官府把未入五刑的特定人约束于嘉石，并有对“罢民”的教转办法。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">期：</span>按传统年期，指一年。</p>
+      <p class="note"><span class="note-index">84　</span><span class="note-term">五刑、明刑：</span>正式刑罚的分类；通过可见标识施加惩戒。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>三代圣王果决无疑，诛除驱逐，不让同类留存，以保护善民安居。后世刑法日趋严厉，清除奸恶的办法却不及三代。为什么？后世等他们自己露出罪行、够上刑罚才去除。不义而够不上条文的人很多：有人终身不义，却不能指出某罪名依某法；有人巧妙规避，握着吏的短处无从追问；还有凑巧侥幸免去的。若非等他们自己够上刑罚才能治，实际去掉的没多少。周制，百姓作恶未到法定刑罚却害到州里，便加桎梏，坐在嘉石旁。较重的役满一年，依次减轻，最轻的三个月，责成州里负担、督促他们，再宽免释放。对教化不从、威令不理，给同乡带来祸害而尚不入五刑者，叫“罢民”。不许照常冠带，加显明的惩戒，派给差事，又不让和乡人并列。这样看，周代兴盛时，日夜整顿，剔除不善之人，好比猎人整天在草丛中驰逐践踏，找藏着的兔子捕捉，不必等兔子自己钻进网再抓。然后小恶无处存于乡，大恶无处存于国，礼乐易教化，法禁易实行，正因如此。</p></div>
+  </section>
+  <section class="section" id="section-030">
+    <h2 class="section-heading">十二 · 对纵容与奖惩倒错的批评</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今天下久安，天子以仁恕为心，而士大夫一切以宽厚为称上意，而懦夫庸人，又有所侥幸，务出罪人，外以邀雪冤之赏，而内以待阴德之报。臣是以知天下颇有不诛之奸，将为子孙忧。宜明敕天下之吏，使以岁时纠察凶民，而徙其尤无良者，不必待其自入于刑，而间则命使出按郡县，有子不孝、有弟不悌、好讼而数犯法者，皆诛无赦。诛一乡之奸，则一乡之人悦。诛一国之奸，则一国之人悦。要以诛寡而悦众，则虽尧舜亦如此而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">85　</span><span class="note-term">雪冤：</span>洗清冤屈，本为司法奖劝事由。</p>
+      <p class="note"><span class="note-index">86　</span><span class="note-term">阴德：</span>未公开的善行及传统相信由它带来的报偿。</p>
+      <p class="note"><span class="note-index">87　</span><span class="note-term">出按、悌：</span>出去巡视查问；敬爱兄长。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下安定已久，天子以仁恕为心。士大夫都拿宽厚来迎合上意，软弱庸碌的人又有侥幸之心，只求放走罪人，对外求平反冤狱的赏，对内求暗中行德的报。所以臣知道天下还有些未受处置的奸恶，将留给子孙忧患。臣主张明令各地官吏按时察纠，把格外不良者迁走，不必等他们触犯成刑；又不时派人巡察郡县，对不孝、不悌、好讼屡犯法的都严惩不赦。处置一乡奸恶者，一乡百姓喜悦；处置一国奸恶者，一国百姓喜悦。总之处置少数而安悦众人，即使尧舜也不过如此。</p></div>
+  </section>
+  <section class="section" id="section-031">
+    <h2 class="section-heading">十二 · 三类内患怎样彼此牵制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下有三患，而蛮夷之忧不与焉。有内大臣之变，有外诸侯之叛，有匹夫群起之祸，此三者其势常相持。内大臣有权，则外诸侯不叛。外诸侯强，则匹夫群起之祸不作。今者内无权臣，外无强诸侯，而万世之后，其尤可忧者，奸民也。臣故曰去奸民。以为安民之终云。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">88　</span><span class="note-term">蛮夷之忧：</span>原文把王朝之外的族群政权可能造成的风险另列。</p>
+      <p class="note"><span class="note-index">89　</span><span class="note-term">匹夫群起：</span>普通百姓大规模结集反抗。</p>
+      <p class="note"><span class="note-index">90　</span><span class="note-term">相持：</span>彼此对峙牵制。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下有三种内患，外部族群的忧患尚未算在内：在内有大臣作变，在外有诸侯叛乱，又有平民群起的祸。这三种常互相牵制。内有掌权的大臣，外诸侯不叛；外有强诸侯，平民群起的祸不发生。如今内无权臣、外无强侯，千秋万世最值得忧虑的是奸恶的百姓。臣所以说要去掉奸民，把它作安民之组六策的末篇。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>按《进策别一十七篇》序，“安万民”收第七至第十二篇。正文依《东坡全集》录文用“敦教化”“较赋役”，郎晔本序用“崇教化”“较赋税”，其余各题相同。六篇全文同收。</p><p>明显字形或重复字按常例处理：“茍”写“苟”，“纲罗”写“网罗”，“一国之之奸”去重为“一国之奸”。古户口数字、宗法服制及刑政主张仍照苏轼文义。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E4%B8%83">维基文库录文｜《策别七·敦教化》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E5%85%AB">维基文库录文｜《策别八·劝亲睦》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E4%B9%9D">维基文库录文｜《策别九·均户口》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E5%8D%81">维基文库录文｜《策别十·较赋役》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E5%8D%81%E4%B8%80">维基文库录文｜《策别十一·教战守》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E5%8D%81%E4%BA%8C">维基文库录文｜《策别十二·去奸民》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK205/chapter/1km9ymwf4rx2d">《经进东坡文集事略·进策别一十七篇》</a>：核安万民六篇边界，并对校第七、第十分题。</li><li><a href="https://ctext.org/liji/da-zhuan/zh">《礼记·大传》</a>：《劝亲睦》所引宗法规定。</li><li><a href="https://ctext.org/rites-of-zhou/qiu-guan-si-kou/zh">《周礼·秋官司寇》</a>：《去奸民》所谓嘉石、罢民的文献背景。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·二世·二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·二世·二</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">卷一·二世·二</span></p>
+  <p class="book-intro">李斯为何会公开劝秦二世摒除仁义和谏诤？王夫之从恐惧失势和死刑追溯其抉择，最后把论点落到及早约束自己的行为。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>保身之惧怎样迫出谀言</span></a></li><li><a href="#section-002"><span>及早辨明并约束自己</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">保身之惧怎样迫出谀言</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>李斯之对二世曰：“明主灭仁义之涂，绝谏争之辩，荦然行恣睢之心。”尽古今概贤不肖，无有忍言此者，而昌言之不忌。呜呼！亦何至此哉！斯亦尝学于荀卿氏矣，亦尝与始皇谋天下而天下并矣。岂其飞廉、恶来之所不忍言者而言之不忌，斯之心其固以为然乎？茍非二世之愚，即始皇之骄悖，能受此言而不谴乎？斯抑谓天下后世之不以己为戎首而无所恤乎？无他，畏死患失之心迫而有所不避耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">荦然、恣睢：</span>荦读 luò，这里指任意放手的样子。恣睢指放纵任性。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">飞廉、恶来：</span>商纣王的臣子，父子相承。王夫之用他们举例，层层推进对李斯言论的批评。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">戎首：</span>发动祸乱的人。此处指给二世的暴政开路者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李斯回答秦二世说：“英明的君主会断绝仁义之路，杜绝臣下的争辩劝谏，放手纵欲任性。”遍数古今，无论贤者还是不贤的人，都没有忍心说出这种话的，李斯却公开讲出来，毫不避忌。唉，为什么会到了这个地步！李斯曾经跟荀卿学过，也曾替秦始皇筹划吞并诸国，使天下归一。难道连飞廉、恶来都不忍说的话，他说起来毫无顾忌，心里当真认为那样对吗？倘若不是二世如此愚蠢，即使秦始皇那样骄横悖理，难道就肯听这话而不加斥责？难道李斯认为天下后世不会把他视为祸乱的带头人，因此毫无顾忌？原因无非是害怕被杀、担心失去地位的心逼迫着他，顾不得有所避忌。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">及早辨明并约束自己</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫死亦何不可畏也。失不可患，而亦何必于失也。前所以自进者非其道，继所以自效者非其功，后所以自保者非其术，退所以自置者无其方，则失果可患而死果可畏。欲无畏无患、以不言其所不忍言，又奚得乎！天下无必死之涂，而亦无可几幸之得。正志于早而后无所迫，则不忍不敢之心以全。早不能图度于正，迨其后失有形、死有机，虽欲不为此言而不得。不待上蔡东门之欢，肺肝先已自裂。斯岂果无人之心哉？易曰：“履霜坚冰至。”辨人于早，不若自辨于早也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">几幸：</span>即侥幸。几，寄望于可能出现的机会。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">上蔡东门：</span>李斯临刑时对儿子追忆，想再次牵黄犬从故乡上蔡的东门出去追逐狡兔，已经不能。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">履霜坚冰至：</span>《周易·坤》初六爻辞。由秋霜预见严冬，比喻及早察知后果。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>畏惧死亡，有什么不可以呢？丢掉地位原不值得担忧，又何必一定要把自己逼到失去地位的地步呢？起初没有用正道求取进身，后来没有凭真正的功业效力，此后用来保全自己的手段又不妥当，退下来也没有安身之法，失去一切确实越来越值得担忧，死亡也确实越来越可怕。到这时才想没有恐惧和忧患，不说自己不忍心说的话，怎么还能办到！天下没有一定会送命的道路，也没有可以靠侥幸获得的收益。趁早把志向摆正，后来就不会受形势逼迫，可以保全不忍心、不敢做坏事的那颗心。早先没有按正道筹划，等到失势已可预见、死亡也一触即发时，即使不愿说这种话也由不得自己。还没到刑场上追想在上蔡东门游猎的欢乐，他的心肝早已如同撕裂了。李斯当真没有人的良心吗？《易》说：“踩到霜，坚冰就要来了。”及早辨察别人，不如及早辨察自己。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册收王夫之《读通鉴论》卷一·二世·二全文。指南在专题二及第一批阅读计划点名卷一。原书以帝王名和数字编号定位，本册保留原有篇序。底本为维基文库简体录文。与中华典藏同篇逐段比对，底本「茍」作「苟」解，保留录文。「李斯之对二世」所引为王夫之撮述，和《史记》所载奏书措辞有别。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E9%80%9A%E9%91%92%E8%AB%96/%E5%8D%B701#%E4%BA%8C_2">维基文库《读通鉴论》卷一</a>：卷一·二世·二全文。</li><li><a href="https://www.diancangwang.cn/lishizhuanji/4f0e7b8678f1/4852f9a6b409.html">中华典藏《读通鉴论》卷一·二世</a>：参校分篇、段落及正文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7087">《史记·李斯列传》</a>：李斯奏书及其入狱被杀的史事。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

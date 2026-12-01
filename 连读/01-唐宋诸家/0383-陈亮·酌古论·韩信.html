@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·韩信 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·韩信</h1>
+  <p class="book-meta">南宋　陈亮</p>
+  <p class="book-intro">陈亮从井陉之战追问韩信是否倚赖赵将犯错。他分开李左车的谋略、陈余的决策和韩信获知敌情后的应变能力，并用曹操的另一场战争支持自己的判断。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>英雄不以对手无谋为幸</span></a></li><li><a href="#section-002"><span>李左车的提议和陈亮的反问</span></a></li><li><a href="#section-003"><span>推演｜死地有可能引出奇谋</span></a></li><li><a href="#section-004"><span>推演｜陈余为什么可能出击</span></a></li><li><a href="#section-005"><span>奇计要对手不知</span></a></li><li><a href="#section-006"><span>用另一场战争回应《史记》《汉书》</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">英雄不以对手无谋为幸</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>英雄之士，常以多筭胜少筭，而未常幸人之无筭也。敌人无算，凡天下之有筭者类能胜之，岂惟英雄哉！故夫以英雄之才，而临无筭之敌，俯首而取之，曾不足以关其思虑，而奇谋至计无所自发，此非英雄之所幸为也。至若敌人去己不远，筹筭时出，其势足以迫我，吾居其间，随机而应之，窘之而愈知，费之而愈新，愈出愈奇，而沛然常若有余，天下始知英雄之为不可当矣。且夫天下必有好强不可制之敌，而后天使英雄之士出佐其君，以制天下之变，以息天下之争。使敌无筭则少进，有筭则遂逡巡而不敢前，则是胜负之数未可判，而天下之患未可息也。是何足以辱英雄之名哉！天之所生，必不如是也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">筭：</span>同「算」，在这里指事先盘算筹谋。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">去己不远：</span>与自己的才智差距不大。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">沛然：</span>充足有余的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>英雄通常用盘算得多来战胜盘算得少的，可没有把对方毫无盘算当作幸事。对手毫无筹划，天下凡是有些计谋的人大都可以战胜他，哪里只有英雄做得到？凭英雄的才干，面对没有盘算的敌人，低一低头就能把对方拿下，根本不足以费心，也无从显露出奇特高明的计策。这并不是英雄盼望做的事。至于对手和自己相差不远，时常能拿出计谋，形成足以逼迫我方的形势。我处在这样的局面里，随机应付它，局势越窘迫越能显示才智，耗费越多越有新计，计策越出越奇，始终显得从容有余，这时天下人才知道英雄不可抵挡。天下必然出现逞强而难以制服的敌人，天才让英雄出来辅佐君主，以应付天下变故、止息天下纷争。如果敌人无谋，才稍加进取，一旦敌人有谋，就犹豫退缩而不敢向前，那么胜负无法判明，天下的祸患也无法平息。这样的人哪配得上英雄这个称号？上天生出的英雄必不如此。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">李左车的提议和陈亮的反问</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫项氏之患，蚩尤以来所未有也，故韩信出佐高祖而劫制之。彼其所以谋项氏者，可谓尽矣。不以其兵与之角，而欲先下诸国以孤其势，故一举而定三秦，再举而虏魏豹，三举而擒夏说。乃欲引兵遂下井陉。李左车说赵将陈余曰：韩信乘胜远斗，其锋不可当。赵地阻险，愿足下假臣奇兵三万人，从间道绝其辎重，足下深沟高垒勿与战，信必成擒矣。余不能用，信乃一举而破赵。世之议者皆曰：使左车之策遂行，则信必不敢下井陉，下则必为所擒矣。嗟夫！此何待信之薄哉！信而非英雄则可，若英雄也，则计必不出此矣。且赵不破则燕不服，燕不服则齐未可平，齐未可平则刘、项之权未有所分也。信之用兵，古今一人而已。今屈于左车之计，而不能决刘、项之雌雄，斯亦何取于信哉！故吾谓左车之策行，则信亦下井陉，赵亦破，余亦擒，左车亦就缚。请遂筹之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">蚩尤：</span>传说中与黄帝争战的人物，此处借来形容项羽之强。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">三秦：</span>秦亡后项羽分封关中的雍、塞、翟三地。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">井陉：</span>太行山通道，在今河北井陉一带。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">陈余、李左车：</span>陈余掌赵军，李左车为赵将，后文称广武君。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>项羽造成的祸患，自蚩尤以来还不曾有过，所以韩信出来辅佐汉高祖，以制服他。韩信谋划对付项羽，可谓考虑充分。他不想马上用兵与项羽争锋，要先攻下各国，使项羽失去助力。因此一举平定三秦，再一举俘虏魏豹，三举擒获夏说。于是要率兵攻下井陉。李左车劝赵将陈余说：“韩信乘胜远来相斗，锋锐不可抵挡。赵地险阻，希望您调给我三万奇兵，从小路截断他们的辎重。您深挖壕沟，高筑营垒，不和他打，韩信必会被擒。”陈余没有采纳，韩信便一举打败赵国。世上的评论者都说：“假使李左车的计策得以实施，韩信一定不敢下井陉，如果去了，一定被擒。”唉，这何等看轻韩信！如果韩信不是英雄，可以这样说。若是英雄，计策一定不会困于此。况且赵不能打破，燕就不归服，燕不归服，齐便不能平定，齐不能平定，刘邦、项羽之间的胜负也没法决定。论用兵，古往今来无人可与韩信并列。竟被李左车的计策困住，没法一决刘、项胜负，还有什么值得肯定他的呢？所以我说，李左车的计策就算施行，韩信也会下井陉，也会破赵，擒获陈余，李左车也会被绑缚。请让我详细推演。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">推演｜死地有可能引出奇谋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫善用兵者，不内人于死地。今余兵当其前，左车之兵绝其后，进退不可，可谓死地矣。内人于死地，而求人之不出奇谋，智者固如是乎？且信之精兵已诣荥阳，而所存者皆非素拊循之兵也。持是兵而与人战，犹将自置之死地以决死斗，而况敌内我于死地，吾何惮而不敢入哉？吾以是知信之必下也。余尝言：信兵虽号数万，其实不过数千人。知余兵虽强二十万，其实不过十万也。今分三万以与左车，则余所统者不过六七万耳。吾既下井陉，因留数千人扼险以为后拒，以防左车之奇兵。乃引兵压赵垒而阵，彼必不肯战；乃命挑斗，彼又不肯战；乃使辱之，彼必又不肯战。何者？左车亦尝告之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">内：</span>同「纳」，置入、使处于。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">荥阳：</span>今属河南，当时为楚汉对峙重地。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">拊循：</span>抚慰照料。这里还涉及将领平时与士兵建立的信任。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>善于用兵的人，不把敌人逼到绝路。现在陈余在前拦阻，李左车断其后路，不能进退，可以叫作死地。把人置于死地，却指望对方不出奇谋，有智慧的人难道会这样吗？何况韩信的精兵已经去了荥阳，留下来的并非平素受他抚循的部队。用这样的部队与人交战，原本就要让自己处于绝境，才可以拼死决战。何况敌人主动把我置于死地，我有什么可怕而不敢进入呢？由此我知道韩信一定会进军。陈余说过，韩信军队号称数万，实际不过数千人。照此推知，陈余的军队虽号称有二十万，其实不过十万。现在分三万给李左车，陈余亲率的兵不超过六七万。我下井陉后，便留数千人扼据险要，在后方阻拒李左车的奇兵。接着领兵直逼赵国营垒布阵，对方一定不肯出战。命人挑战，对方又不肯出战。再命人羞辱他们，仍不肯出战。为什么？李左车曾这样劝告过陈余。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">推演｜陈余为什么可能出击</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>迟之一二日，密遣数千人间往伏险，戒之曰：望赵军出而逐我，即起据其壁，击其背。处分既定，乃使人巡军大呼曰：贼兵断后，不如急归。乃引兵而反。彼必谓吾计已穷，士气已沮，而又知左车奇兵实已断后，欲使吾腹背受敌，始可全胜。此虽智者亦必举兵逐我，而况余贪得忘失之心，嚣然其未已乎！彼既举兵逐我，势将相迫，乃鼓噪反兵而战，兵在死地，人人死斗，而吾之伏兵又起，据其壁，击其背，彼腹背俱受敌，反不知所以为御者矣。余固可以一举而擒也。余既擒，则左车三万之兵可以传呼而溃矣。孰谓左车之计果能沮信之兵乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">壁：</span>军营的壁垒，借指营寨。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">处分：</span>安排与部署。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">传呼而溃：</span>形容消息一经传开，部队很快散乱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>等一两天，就秘密派数千人从小路埋伏在险处，嘱咐他们说：“等赵军出了营垒追我，就起兵占领它的营垒，并攻击它的后方。”布置停当，就使人在军中来回大喊：“敌兵截断了后路，不如赶快回去。”于是带兵撤退。敌人必会认为我们计策已尽，士气已经受挫，又明知李左车的奇兵已经断了我们的后路，必须乘势让我们腹背受敌，才能求得全胜。就算是智者，这时候也一定会带兵来追，何况陈余贪图收获而忘了可能有损失的念头，那样强烈还无休止！赵军出兵追赶，双方快接近时，我们就击鼓呐喊，调转兵锋迎战。部队在死地，人人拼死出力，我们的伏兵也已起来占据敌人营垒，并攻击敌人背后。这样一来，赵军反倒腹背受敌，不知如何防御，陈余自然一下子就能擒获。陈余被捉住，李左车的三万人只消一声传呼便会溃散。谁说李左车的计策果真能阻止韩信进军呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">奇计要对手不知</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且夫断后之兵，古之智将固尝以是而胜也，然其胜尝出于敌人之不意。今左车之计未行，而信已觇知之，此虽有天下之至计，犹得预为之备，而况左车之计乎？且善谋者，鬼神不能窥，使敌人得窥之，则不得为善谋矣。推此言之，左车之计可知矣。虽然，是计也，虽非天下之至计，亦一时之良策也。惟信为能可以当之，他人则愕然不敢进矣。计左车之为人，亦足以为军中之谋主，信欲就之以决疑，所以虚心委己而问之，岂真以为向者之计足以擒我哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">觇知：</span>侦察得知。觇读 chān。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">虚心委己：</span>放下自己的成见，把自己交付对方指教。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">向者：</span>此前。此处指井陉开战前。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>至于出兵截断对方后路，古代的智将固然曾用这个办法取胜，可胜因大多在于出乎敌人意料。现在李左车的谋划还没实行，韩信已经探知。就算是天下最高明的计策，也还能预作准备，何况只是李左车的计策？善于谋划的人，鬼神也窥测不到。让敌人窥知了，便不能叫作善谋。顺着这个道理去想，就能认清李左车这一计策。当然，这虽不是天下最好的计策，也是当时的一条好计。只有韩信能应付，别人早就惊愕退缩而不敢上前了。想来李左车的为人，足可在军中主持谋划，韩信想向他求教以解除疑问，所以放下自己的成见，虚心询问，难道当真以为他此前的计策足以捉住自己？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">用另一场战争回应《史记》《汉书》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>司马迁、班固不达兵机，以为信然，乃记于传曰：广武君策不用，信使人间视知之，乃敢引兵遂下。从迁、固之言，则信特幸人之无筭者尔，彼岂知广武君之策用，而信亦敢下兵哉？此殆可与晓机者道也。昔者曹操伐张绣，而刘表断其后，操随机应之，卒败绣、表。夫绣不下于余，表不下于左车，而操之用兵，特信之流亚也。以信之流亚，犹能败绣、表，信独不能破余、左车乎？从是观之，则吾之说有不妄者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">广武君：</span>李左车的封号。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">流亚：</span>同一流类中居次的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>司马迁、班固不通晓用兵的机变，以为事实确是如此，就在传里记道：“广武君的计策不被采用，韩信派人暗中探看，知道了这一情况，才敢带兵下来。”依照司马迁、班固的说法，韩信不过是侥幸碰上没有谋算的敌人罢了。他们哪里知道，即使广武君的计策被用，韩信也敢进军呢？这恐怕只可对通晓机变的人说。当初曹操进攻张绣，刘表截断了他的后路，曹操随机应变，最终打败张绣、刘表。张绣的本领不在陈余之下，刘表的本领不在李左车之下，而曹操的用兵，只可算稍逊韩信。同一流而略逊的人尚能打败张绣、刘表，难道韩信独不能打败陈余、李左车吗？由此看来，我的说法还是有其可信之处的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>识典古籍所载四库本《龙川集》卷六《韩信》为底本，首句「英雄之士」至末句「吾之说有不妄者矣」。参校维基文库《酌古论二》，该转录本「而求人之不出，奇谋智者固如是乎」的断句使「出奇谋」被分割，从底本断句。电子本「去已」「委已」按文义规范为「去己」「委己」。一般古今字仍可辨认。段题为编者所加，推演部分是陈亮设想。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SK2596/chapter/1k0aua841n9de">《龙川集》卷六《韩信》</a>：四库底本</li><li><a href="https://zh.wikisource.org/zh-hant/%E9%85%8C%E5%8F%A4%E8%AB%96/%E9%85%8C%E5%8F%A4%E8%AB%96%E4%BA%8C#%E9%9F%93%E4%BF%A1">《酌古论二·韩信》</a>：断句参校</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98/%E5%8D%B7092">《史记》卷九十二《淮阴侯列传》</a>：井陉之战记载</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

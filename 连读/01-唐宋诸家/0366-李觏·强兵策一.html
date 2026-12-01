@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>强兵策第一 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">强兵策第一</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">仁义为本，诈力为末</span></p>
+  <p class="book-intro">李觏从楚汉战争说起，区分国君安民的责任与将帅临敌用兵的职责，最后把强兵之议引回北宋西部用兵给百姓带来的负担。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>强兵的本末</span></a></li><li><a href="#section-002"><span>楚汉的得失</span></a></li><li><a href="#section-003"><span>什么算仁义</span></a></li><li><a href="#section-004"><span>西边用兵与安民</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">强兵的本末</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>兵之作尚矣，黄帝、尧、舜以来，未之有改也。故国之于兵，犹鹰隼之于羽翼，虎豹之于爪牙也。羽翼不劲，鸷鸟不能以死尺鴳；爪牙不锐，猛兽不能以肉食。兵不强，圣人不能以制褐夫矣。所谓强兵者，非曰日寻干戈，暴骨万里，逞一朝之忿，以求横行天下也，必有仁义存焉耳。仁义之说何如？曰：历观世俗之论兵者，多得其一体而未能具也。儒生曰：仁义而已矣，何必诈力？武夫曰：诈力而已矣，何必仁义？是皆知其一，未知其二也。愚以为仁义者，兵之本也；诈力者，兵之末也。本末相权，用之得所，则无敌矣。故君者，纯于本者也；将者，驳于末者也。孙子曰：主孰有道，将孰有能？道，道德也；能，智能也。又曰：将者，智也，信也，仁也，勇也，严也。乃知君则专用道德，将则智、信、仁、勇、严并用之矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">尺鴳：</span>尺许之小鸟。鴳读 yàn。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">褐夫：</span>穿粗布衣的人，代称地位低微的平民。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">诈力：</span>权谋手段和强力。李觏称其为用兵之末。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>军队产生得很早，从黄帝、尧、舜以来，这件事没有改变。军队对于国家，就像羽翼对于鹰隼、爪牙对于虎豹。羽翼不劲健，猛禽便杀不了小小的鴳鸟。爪牙不锋利，猛兽便吃不上肉。军队不强，圣明的君主也约束不了一个平民。所谓强兵，并不是天天寻衅动武，让尸骨暴露万里，逞一时之怒，求横行天下，其中必须有仁义。仁义怎么讲？历看世人谈兵，多数只掌握一个方面，不能兼顾全局。儒生说只要仁义，何必谋略和武力？武人说只要谋略和武力，何必仁义？两者都只知其一。我以为仁义是军事的根本，谋略和武力居于末端。权衡本末，各用得当，便没有敌手。国君专务根本，将领则兼顾末端的多种手段。孙子说：哪一方的君主有道，哪一方的将领有能？道是道德，能是智谋。又说，做将领要有智谋、信用、仁爱、勇气、严明。由此可见，国君专重道德，将领则并用这五种品格。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">楚汉的得失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔大道之行与三代之英，不敢远引，请以汉事明之。韩信言于汉王曰：项王所过，无不残灭者，天下多怨，百姓不亲附，名虽为霸，实失天下心。大王之入武关，秋毫无所害，除秦苛法，与秦约法三章，秦人无不欲得大王王秦者。今大王举而东，三秦可传檄而定也。此项王失仁义而汉王得之之谓也。及信为将，以木罂缶渡而虏魏王，背水阵，立赤帜而破成安君。成安君不听广武君策，以为义兵不用诈谋奇计，故身死泜水上。此成安君失诈力，而韩信得之之验也。然为将者多知诈力，而为君者或不通仁义，故虽百战百胜，而国愈不安，敌愈不服也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">三秦：</span>项羽将秦旧地分给三位降将所建的雍、塞、翟三国。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">木罂缶：</span>木架连缀瓮缶做成的渡具。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">成安君：</span>赵将陈余。广武君是李左车。泜读 chí。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古时大道流行以及夏、商、周的杰出人物，这里不敢引得太远，请以汉初的事说明。韩信对汉王说：项羽所到之处尽遭残害，天下多有怨恨，百姓不归附。名义上是霸王，实际上失了天下之心。大王进入武关，丝毫没有侵害百姓，废去秦朝严苛的法令，和秦人约定三条法律。秦人都愿大王做秦地之主。现在大王率兵东进，只需传一道文告，就能平定三秦。这就是项王失了仁义而汉王得了仁义。韩信做将领后，乘木器瓮缶渡水，俘虏魏王，又在背水列阵、立赤旗这两件事上出奇，打败成安君。成安君不听广武君的主意，以为仁义之师用不上诈谋奇计，自己死在泜水边。这正可验证成安君缺乏权谋武力，而韩信善于运用。做将领的人往往知道诈力，做国君的人却不一定通晓仁义，所以即使百战百胜，国家反而越来越不安定，敌方也越来越不肯服。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">什么算仁义</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>所谓仁义者，亦非朝肆赦、暮行赏，姑息于人之谓也。贤者兴，愚者废，善者劝，恶者惩，赋敛有法，繇役有时，人各有业而无乏用，乐其生而亲其上，此仁义之凡也。彼贫其民而我富之，彼劳其民而我逸之，彼虐其民而我宽之，则敌人望之，若赤子之号父母，将匍匐而至矣。彼虽有石城汤池，谁与守也？虽有坚甲利兵，谁与执也？是谓不战而屈人之兵矣。若彼贫其民，我亦贫之，彼劳其民，我亦劳之，彼虐其民，我亦虐之，而望敌人之来，是犹以鸩浆待渴者，以附子呼饥人，彼宁无聊必死而已，孰为来哉？敌无归心而誓必死，则我虽以太公为将，孟贲为卒，飞兔为骑，太阿为兵，未易可图也。而况吾民不附，自生他变，亦不可不慎也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">石城汤池：</span>坚如山石的城墙，险如沸水的护城河，形容防守严密。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">鸩浆：</span>毒酒，鸩读 zhèn。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">飞兔：</span>古代传说中的良马。太阿为著名古剑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓仁义，并不是早晨赦罪、傍晚颁赏，一味对人姑息。应举用贤能者，罢退愚昧者，劝勉向善的，惩戒作恶的，征收赋税有法度，征发徭役有时节，让人人各有生业，日用不匮乏，乐于生活而亲近在上位的人。这才是仁义的大要。对方使百姓贫困，我们使他们富足；对方使百姓劳苦，我们让他们休息；对方虐待百姓，我们宽待他们。敌境百姓仰望我们，如婴孩哭唤父母，会尽力向我们赶来。对方有坚城和险壕，谁跟他们守？有坚固铠甲和锋利兵器，谁替他们拿？这就叫作不打仗而使对方军队屈服。对方让百姓贫困、劳苦、受虐，我们也一样，却指望敌境百姓前来，如同拿毒酒等口渴的人，拿有毒的附子招呼饥饿的人。他们宁可陷于绝境，拼死一搏，谁愿来呢？敌人无归心而决意死战，即使用姜太公做将，孟贲做兵，飞兔做坐骑，太阿做武器，也不容易谋取胜利。何况本国百姓也可能离心，另生变故，更不能不慎。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">西边用兵与安民</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国家积德累仁，为之百年矣，黎民怀惠，且歌舞矣。不幸戎心怙乱，阻我王命，师兴三岁，未获振凯，虽天衷勤恤，而军事惟烦，或以财赋，或以力征，元元无知，颇或愁怨，而西方尤甚矣。伏惟发德音，为天下虑，内以纾吾民，外以诱来者，则边鄙可安，大功可立，有识之愿也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">天衷勤恤：</span>指皇帝心中勤劳忧恤。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">元元：</span>平民百姓。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">德音：</span>贤君仁惠的言命，此指诏令。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>本朝积德行仁，已有近百年。百姓感念恩惠，欢欣歌舞。不幸边外势力恃强生乱，阻抗本朝号令，发兵三年，尚无凯旋。陛下虽然为此勤劳忧念，军务依然烦重，有时征财赋，有时征劳力。平民不明白这些用兵事由，多有愁苦怨恨，西边尤其严重。伏望陛下下达仁惠的诏令，为天下考虑，对内纾解百姓困苦，对外招致愿来归附者。这样边境可安，大功可立，是明理之人共同的愿望。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文取《旴江集》四库本卷十七，参校四部丛刊明刊录文和识典所列标点。按文意分节，字形以简体通行字为主。「尺鴳」用小鸟名的常见旧字「鴳」。四部丛刊电子录文「善者观」，据四库本作「善者劝」。今译和随文注为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/旴江集_%28四庫全書本%29/卷17">《旴江集》四库全书本卷十七</a>：底本，四库本录文</li><li><a href="https://wk.100ke.info/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十七">四部丛刊景明刊《直讲李先生文集》卷十七</a>：参校旧本录文</li><li><a href="https://www.shidianguji.com/book/NA13087/chapter/1m8pdxfuon6di">明刊《直讲李先生文集》卷十七</a>：识典古籍所收原版及标点录文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

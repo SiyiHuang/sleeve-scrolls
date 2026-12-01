@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王阳明"/>
+<title>答罗整庵少宰书 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">答罗整庵少宰书</h1>
+  <p class="book-meta">明　王阳明</p>
+  <p class="book-intro">正德十五年（1520），罗钦顺写信质疑王阳明如何恢复《大学》古本、如何理解格物。王阳明回信以“理无内外，性无内外，故学无内外”回应，把格物解释为日用中切实用功之处，并说明自己何以不同意朱熹的经解。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>请益与讲学</span></a></li><li><a href="#section-002"><span>《大学》旧本</span></a></li><li><a href="#section-003"><span>格物贯穿修身</span></a></li><li><a href="#section-004"><span>格物并重讲习与人事</span></a></li><li><a href="#section-005"><span>争辩与忧患</span></a></li><li><a href="#section-006"><span>与朱熹有异与学问之公</span></a></li><li><a href="#section-007"><span>愿当面终请</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">请益与讲学</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>某顿首启：昨承教及《大学》，发舟匆匆，未能奉答。晓来江行稍暇，复取手教而读之。恐至赣后人事复纷沓，先具其略以请。</p><p>来教云：“见道固难，而体道尤难。道诚未易明，而学诚不可不讲，恐未可安于所见而遂以为极则也。”幸甚幸甚！何以得闻斯言乎？其敢自以为极则而安之乎？正思就天下之有道以讲明之耳，而数年以来，闻其说而非笑之者有矣，诟訾之者有矣，置之不足较量、辨议之者有矣，其肯遂以教我乎？其肯遂以教我，而反复晓谕，恻然惟恐不及救正之乎？然则天下之爱我者，固莫有如执事之心深且至矣。感激当何如哉？夫“德之不修，学之不讲”，孔子以为忧，而世之学者稍能传习训诂，即皆自以为知学，不复有所谓讲学之求，可悲矣！夫道必体而后见，非已见道而后加体道之功也；道必学而后明，非外讲学而复有所谓明道之事也。然世之讲学者有二：有讲之以身心者，有讲之以口耳者。讲之以口耳，揣摸测度，求之影响者也；讲之以身心，行著习察，实有诸己者也。知此，则知孔门之学矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">顿首：</span>书信起首的敬辞。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">极则：</span>最高、最后的准则。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">诟訾：</span>斥骂诋毁。訾，此处读 zǐ。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">执事：</span>书信中对收信人的敬称。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">训诂：</span>解释经典中的字词。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">行著习察：</span>在亲行中明其理，在习行中察其是非。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我恭敬致意。昨天承蒙您来信谈到《大学》，开船匆忙，未能奉答。清晨船行，稍有空闲，我又取出您的手书读了一遍。恐怕到了赣州，事务又会纷至沓来，先略陈大意，请您指教。</p><p>来信说：“见到道固然难，实践体认道更难。道确实不容易弄明白，学确实不可不讲，恐怕还不能满足于自己的见解，便拿它当最高准则。”能够听到这样的话，真是万幸，我怎敢把自己的见解当作最高准则而自安呢？我正想求教于天下的有道之士，借以把道讲明白。可是这几年，听到我这番说法就非议讥笑的有了，斥骂诋毁的有了，把它撇在一边、认为连讨论都不值得的也有了。他们肯就此教我吗？又肯反复启发，怀着关切之心，唯恐来不及帮助我、纠正我吗？天下关爱我的人，确实没有像您这样深切的，我该有多感激啊！孔子把“不修养德行，不研习学问”当作忧虑。如今的学者稍能承习经书字句的解释，便自以为懂得了学，再也没有讲学的追求，令人悲叹。道必须亲自体行才看得见，不能先看见道，事后再加上实践的功夫。必须认真学习才能明白道，讲学以外并无另一个明道的环节。世上谈学问的却有两种人，有的用身心讲习，有的用口耳讲习。仅用口耳，只凭揣度推测，从捉摸不定的回声与影子里找道；用身心，就会在行动中明白，在日常习行中觉察，真正在自己身上有所得。明白这一点，就懂得孔门之学了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">《大学》旧本</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>来教谓某“《大学》古本之复，以人之为学，但当求之于内，而程、朱‘格物’之说不免求之于外，遂去朱子之分章，而削其所补之传”。非敢然也。学岂有内外乎？《大学》古本乃孔门相传旧本耳。朱子疑其有所脱误而改正补缉之，在某则谓其本无脱误，悉从其旧而已矣。失在于过信孔子则有之，非故去朱子之分章而削其传也。夫学贵得之心。求之于心而非也，虽其言之出于孔子，不敢以为是也，而况其未及孔子者乎？求之于心而是也，虽其言之出于庸常，不敢以为非也，而况其出于孔子者乎？且旧本之传数千载矣，今读其文词，既明白而可通；论其工夫，又易简而可入。亦何所按据而断其此段之必在于彼，彼段之必在于此，与此之如何而缺，彼之如何而补？而遂改正补缉之，无乃重于背朱而轻于叛孔已乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">《大学》古本：</span>王阳明所恢复的《礼记·大学》旧次，以区别朱熹调整篇章的本子。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">程、朱：</span>北宋程颢、程颐与南宋朱熹，此处指其理学传统。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">传：</span>阐释经文的文字，朱熹补有解释格物致知的一段。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>您说，我恢复《大学》古本，是因为主张学问只在内心下功夫，认定二程和朱熹说的“格物”免不了向外求，所以舍弃了朱熹的分章和他补写的传文。我没有这样的意思。学问哪有内外之分？《大学》古本就是孔门传下来的旧本。朱熹怀疑有缺失错乱，于是改正和补缀；我以为旧本原无脱误，就都照旧读。说我过于信任孔子，倒有可能，故意去掉朱熹的分章和补传，却不是我的意思。为学贵在自己心里真有所得。在心里考察，发现某话不对，即使出自孔子，我也不敢以为对，又何况不及孔子的人？在心里考察，发现有道理，即使出自普通人，我也不敢以为不对，又何况出自孔子？况且旧本传了数千年，如今读它，文字明白可通，说到修养实践，方法平易可入。究竟有什么根据，可以断定这一段一定该在彼处，彼段一定该在此处，又可断定此处缺了多少、彼处该补什么？于是径行改补，岂不是把背离朱熹看得重，却把背离孔子看得轻吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">格物贯穿修身</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>来教谓：“如必以学不资于外求，但当反观、内省以为务，则‘正心诚意’四字亦何不尽之有？何必于入门之际，便困以‘格物’一段工夫也？”诚然诚然！若语其要，则“修身”二字亦足矣，何必又言“正心”？“正心”二字亦足矣，何必又言“诚意”？“诚意”二字亦足矣，何必又言“致知”、又言“格物”？惟其工夫之详密，而要之只是一事；此所以为“精一”之学，此正不可不思者也。夫理无内外，性无内外，故学无内外。讲习、讨论，未尝非内也；反观、内省，未尝遗外也。夫谓学必资于外求，是以己性为有外也，是“义外”也，用智者也；谓反观、内省为求之于内，是以己性为有内也，是有我也，自私者也；是皆不知性之无内外也。故曰：“精义入神，以致用也；利用安身，以崇德也。”“性之德也，合内外之道也。”此可以知“格物”之学矣。“格物”者，《大学》之实下手处，彻首彻尾，自始学至圣人，只此工夫而已。非但入门之际有此一段也。夫“正心”、“诚意”、“致知”、“格物”，皆所以“修身”，而“格物”者，其所用力，日可见之地。故“格物”者，格其心之物也，格其意之物也，格其知之物也；“正心”者，正其物之心也；“诚意”者，诚其物之意也；“致知”者，致其物之知也。此岂有内外、彼此之分哉？理一而已，以其理之凝聚而言则谓之“性”，以其凝聚之主宰而言则谓之“心”，以其主宰之发动而言则谓之“意”，以其发动之明觉而言则谓之“知”，以其明觉之感应而言则谓之“物”。故就物而言，谓之“格”；就知而言，谓之“致”；就意而言，谓之“诚”；就心而言，谓之“正”。正者，正此也；诚者，诚此也；致者，致此也；格者，格此也，皆所谓穷理以尽性也。天下无性外之理，无性外之物。学之不明，皆由世之儒者认理为外，认物为外；而不知“义外”之说，孟子盖尝辟之，乃至袭陷其中而不觉，岂非亦有似是而难明者欤？不可以不察也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">反观内省：</span>回头省察自己的心思及举动。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">精一：</span>精细用力，贯通为一。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">义外：</span>主张义出于心性之外。《孟子·告子上》有相关争论。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">精义入神：</span>《周易·系辞下》语，精研义理至于神妙，以便付诸施用。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">性之德也，合内外之道也：</span>《中庸》语，说明德性能够贯通内在与外在。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>来信说：“如果学问无须借助向外探求，只要致力于反观内省，那么‘正心诚意’四个字还有什么没包括？为什么入门便要用‘格物’这一套工夫来困住人？”确实如此！若只说要旨，“修身”二字也够了，还说“正心”做什么？只说“正心”也够了，还说“诚意”做什么？只说“诚意”也够了，还说“致知”和“格物”做什么？做工夫要精细周密，归根结底却只有一件事，这才是既精密又贯通的学问，正值得思考。</p><p>理没有内外，性没有内外，学也就没有内外。讲习讨论，未尝不是自身的修养；回观内省，也未尝遗漏外在事物。说求学必靠向外寻求，等于说本性有个外面，将道义置于心外，这是凭智巧行事。说反观内省只是向内求，等于划出一个所谓本性的里面，只执着于自己，流于私心。这两种说法都不懂性原无内外之分。所以说：“精研义理直至神妙，使它得以实行；施用得宜而自身安定，使德性得以提升。”又说：“这是性所具的德，贯通内外的道。”由此可以懂得格物的学问。</p><p>格物是《大学》实际下手处，从开头到结尾，从初学到成为圣人，始终都是这个功夫，哪里只是入门的一段？正心、诚意、致知、格物都是为了修身，其中格物是可以天天见到怎样用力的地方。格物，是格正心所应对的事情、意所指向的事情、知所感应的事情；正心，是端正应事时的心；诚意，是让对这件事的意念诚实；致知，是把足以判断这件事的知扩充到实处。这里怎么会有内外彼此的分别？理只是一个。就理凝聚于人而言，称它为性；就这凝聚起来的一切的主宰而言，称它为心；就主宰发出动念而言，称它为意；就动念里明白觉察而言，称它为知；就此明觉所感应的对象而言，称它为物。所以就物说是“格”，就知说是“致”，就意说是“诚”，就心说是“正”。正其心、诚其意、致其知、格其物，都是在这同一个理上用力，是穷究道理而充分实现本性。天下没有在本性之外的道理，也没有在本性之外的事物。学不明白，是世间有些儒者把理认成外在，把物认成外在，竟不知把义放在心外的说法早就被孟子驳斥过，自己反而陷在其中没有觉察。这难道不正是十分相似、难以分辨的地方吗？不可不察。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">格物并重讲习与人事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡执事所以致疑于“格物”之说者：必谓其是内而非外也；必谓其专事于反观、内省之为，而遗弃其讲习、讨论之功也；必谓其一意于纲领、本原之约，而脱略于支条、节目之详也；必谓其沈溺于枯、槁、虚、寂之偏，而不尽于物理、人事之变也。审如是，岂但获罪于圣门、获罪于朱子，是邪说诬民，叛道乱正，人得而诛之也，而况于执事之正直哉？审如是，世之稍明训诂，闻先哲之绪论者，皆知其非也，而况执事之高明哉？凡某之所谓“格物”，其于朱子九条之说，皆包罗统括于其中；但为之有要，作用不同，正所谓毫厘之差耳。然毫厘之差，而千里之缪，实起于此，不可不辨。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">纲领、本原／支条、节目：</span>总领与根本／分支和具体事项。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">枯、槁、虚、寂：</span>形容脱离实际，只求冷寂静空。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">毫厘之差，千里之缪：</span>起初细微的一点差异，最终会成为极大的偏差。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>您怀疑我说的格物，必以为它在内、不在外；以为它专做反观内省的工夫，抛开讲习讨论；以为它专注于纲领根本的简要，省略具体事理和细节；以为它沉溺在枯寂空虚的偏向，不充分体察事物条理和人情的变化。如果果真如此，何止是得罪孔门、得罪朱熹？那是用邪说欺骗百姓，背叛道理、扰乱正统，谁都可以声讨，何况您如此正直。如果果真如此，世间稍懂经书训诂、略知前贤言论的人也都知道错了，更何况您如此高明。我所说的格物，把朱熹九条论说所涉及的功夫都包括在内了，只是有个根本着力点，实际下手、发挥作用的方式不同。起初仿佛相差毫厘，千里的错谬却真正由此而起，所以不能不辨清。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">争辩与忧患</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟子辟杨、墨至于“无父、无君”。二子亦当时之贤者，使与孟子并世而生，未必不以之为贤。墨子兼爱，行仁而过耳；杨子为我，行义而过耳。此其为说亦岂灭理乱常之甚，而足以眩天下哉？而其流之弊，孟子则比于禽兽、夷狄，所谓以学术杀天下后世也。今世学术之弊，其谓之学仁而过者乎？谓之学义而过者乎？抑谓之学不仁、不义而过者乎？吾不知其于洪水、猛兽何如也。孟子云：“予岂好辩哉？予不得已也。”杨、墨之道塞天下，孟子之时，天下之尊信杨、墨，当不下于今日之崇尚朱之说；而孟子独以一人呶呶于其闲。噫，可哀矣！韩氏云：“佛、老之害甚于杨、墨。”韩愈之贤不及孟子，孟子不能救之于未坏之先，而韩愈乃欲全之于已坏之后，其亦不量其力，且见其身之危莫之救以死也。呜呼！若某者，其尤不量其力，果见其身之危莫之救以死也矣。夫众方嘻嘻之中，而独出涕嗟若；举世恬然以趋，而独疾首蹙额以为忧。此其非病狂丧心，殆必诚有大苦者隐于其中，而非天下之至仁，其孰能察之？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">兼爱／为我：</span>墨子的平等普爱主张／杨朱重己、不轻易损己的主张。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">呶呶：</span>说个不停，读 náo náo。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">疾首蹙额：</span>头痛皱眉，形容忧心。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子批评杨朱和墨翟，甚至说他们“无父无君”。这两人也是当时的贤者，倘若和孟子生在同一时代，孟子未必不认为他们是贤者。墨子主张兼爱，是把行仁推得过了头；杨朱提倡为我，是把行义推得过了头。他们的原说未必严重到泯灭常理、足以迷惑天下，可是学说流传所致的弊害，却被孟子比为禽兽和夷狄。这就是所谓用学术祸害天下后世。如今学术上的毛病，可以说是学仁过头吗？可以说是学义过头吗？还是说把不仁、不义学过了头？我不知道这样的害处与洪水猛兽相比如何。孟子说：“我难道喜欢辩论吗？我是出于不得已。”杨、墨之道充塞天下，孟子时代，天下尊信杨、墨的程度，不会低于今天推崇朱子之说的程度，而孟子独自一人在其间说个不休。唉，真可悲！</p><p>韩愈说，佛家、老氏的危害比杨、墨更大。韩愈的贤能比不上孟子；孟子尚不能在毁坏之前救治，韩愈却想在已经毁坏之后保全。他也太不自量了，眼见自己置身险境，不得援救，终至于死。唉，像我这个人，更不自量，果然眼见自己处在危险中也无人来救，终会因此而死吧。众人正在欢笑，我独自落泪叹息；举世安然趋从，我独自为之头痛皱眉。若非发狂失心，其中必隐藏着很深的痛楚，除了极有仁心的人，谁能体察？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">与朱熹有异与学问之公</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其为《朱子晚年定论》，盖亦不得已而然。中间年岁早晚，诚有所未考；虽不必尽出于晚年，固多出于晚年者矣。然大意在委曲调停，以明此学为重。平生于朱子之说，如神明蓍龟；一旦与之背驰，心诚有所未忍，故不得已而为此。“知我者，谓我心忧。不知我者，谓我何求？”盖不忍抵牾朱子者，其本心也；不得已而与之抵牾者，道固如是。“不直则道不见”也。</p><p>执事所谓“决与朱子异”者，仆敢自欺其心哉？夫道，天下之公道也；学，天下之公学也。非朱子可得而私也，非孔子可得而私也。天下之公也，公言之而已矣。故言之而是，虽异于己，乃益于己也；言之而非，虽同于己，适损于己也。益于己者，己必喜之；损于己者，己必恶之。然则某今日之论，虽或与朱子异，未必非其所喜也。“君子之过，如日月之食，其更也，人皆仰之”；而“小人之过也必文”。某虽不肖，固不敢以小人之心事朱子也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">《朱子晚年定论》：</span>王阳明辑录朱熹书信等而编，意在说明朱熹也有偏重切己实践的认识。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">蓍龟：</span>蓍草和龟甲，用于古代占卜，比喻深信其判断。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">知我者两句：</span>引《诗经·王风·黍离》。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">不直则道不见：</span>须如实直言，道理才能显明。“见”在这里可理解为显现。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">食：</span>日月的蚀。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">文：</span>文饰、掩饰。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我编《朱子晚年定论》，也是迫不得已。书中文章究竟写得早还是晚，有些还没考准；即使未必全是晚年文章，多数确是晚年所作。大意在辗转调和彼此的说法，以讲明这门学问为重。我从前对朱熹的话，信得如同神明和蓍龟的指示；一旦与他背离，心里实在不忍，才不得已做了这桩事。“了解我的人，说我心里忧愁；不了解我的人，问我究竟求什么？”不忍和朱子相冲突，是我的本心；不得已与他相冲突，是道理本来如此。因为“不直言，道理就显不出来”。</p><p>您说我的学问“决意与朱子不同”。我怎敢欺骗自己的心？道是天下共同的道，学是天下共同的学，朱熹不能据为己有，孔子也不能据为己有。它既为天下所共，就公开说出来罢了。说得对，即使和自己不同，对自己也有益处；说得错，即使和自己相同，对自己也有损害。对己有益的，自己必喜欢；对己有害的，自己必不喜欢。如此，我今天的议论即使与朱熹有不同，也未必不是他所乐于听到的。“君子的过错犹如日蚀月蚀，改正后人人都仰望他。”小人犯错却一定要掩饰。我虽然不贤，也决不敢用揣度小人的心去看待朱子。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">愿当面终请</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>执事所以教，反复数百言，皆以未悉鄙人“格物”之说。若鄙说一明，则此数百言皆可以不待辨说而释然无滞。故今不敢缕缕，以滋琐屑之渎。然鄙说非面陈口析，断亦未能了了于纸笔间也。</p><p>嗟乎！执事所以开导、启迪于我者，可谓恳到、详切矣。人之爱我，宁有如执事者乎？仆虽甚愚下，宁不知所感刻、佩服？然而不敢遽舍其中心之诚然而姑以听受云者，正不敢有负于深爱，亦思有以报之耳。秋尽东还，必求一面，以卒所请，千万终教。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">缕缕：</span>反复絮说。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">面陈口析：</span>当面陈述和辨析。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">恳到、详切：</span>诚恳周到，详明切实。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">终教：</span>将指教继续到底。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>您教我的话反复数百字，所论多由于还没完全明白我说的格物。若我的说法明白了，那数百字无须再一条条辩解，自然都会想通。所以此刻不敢絮说，免得琐碎冒犯。可是我的见解若不能当面陈述辨析，单凭这纸笔，恐怕也讲不明白。</p><p>唉，您对我的开导启发，真是诚恳周到、详明切实。关爱我的人，哪里还有像您这样的？我即使愚昧，怎会不知深深感念、敬服？我之所以不敢骤然舍弃内心真切认可的道理，姑且表示听从，正因为不敢辜负您的厚爱，也想报答您。秋末我向东回去，一定求见您，把这件事请教到底，还望您继续教导。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《传习录》中卷排录，参校识典古籍明刊《王文成公全书》卷二，校“就天下之道”“可人”“于朱子异”“囗析”等为“就天下之有道”“可入”“与朱子异”“口析”。按语意断句，删线上段号及注记标号。传世另有题作《复罗整庵太宰书》的墨迹、拓本，款署和个别文字有异，真伪有争议。本版采用《传习录》完整篇章，不从墨迹、拓本增补首尾。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/傳習錄/卷中#答羅整庵少宰書">《传习录》中卷｜维基文库</a>：所录答书的排录本。</li><li><a href="https://www.shidianguji.com/book/HY0502/chapter/1kcxuosj7xlwm">明刊《王文成公全书》卷二｜识典古籍</a>：同篇明刊文字，供对校。</li><li><a href="https://wsg.guizhou.gov.cn/gbqk/wsck/202308/P020230822399937143824.pdf">黄晓丹《王阳明〈复罗整庵太宰书〉手札考》</a>：《贵州文史丛刊》2023年第1期，第81—89页。说明书札传本与署款争议。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

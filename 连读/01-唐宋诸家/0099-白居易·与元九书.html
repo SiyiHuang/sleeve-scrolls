@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="白居易"/>
+<title>与元九书 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAATkAA0AAAAAB2gAAASWAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYZFHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBht+BlGUQ04D/EjI3PTRLO2QbWqyKB4WPGlxKK7tWPwx5Ywg2o/97B1q0SQFt2oS8URINFKhaSpEknaxL8+n3+ZDE0de/HGmVjGdWd1UXsVODuafQHYAdTziCv4e/Xgp2ctW3dWl/OlWgep4SAMakf3vm66t0OWSDpK3J4xgJlSrlcqPIQyZRWNt5NA+2uqX00NJEhGVY+u+NLP8T+5ux2T5ufw8fNwCfn4yvyClemwqPytt4PC/PcMdYAFM/S90zDu2bNwSbutEbse45cN945ZxuycngaB4MbPn3Ndu0udMfaPhdtXI+hNybf8TVfqDxzTifw3mRt+lxp5hi45u/eBM7J6e5PrkJIn6Pw6PlBBn/SbwQ/x0uk4BOAnS2tp/ESiEY6jjqu2M+VKwZc23WNGwNP4sjiVEmZJMWY48R5mnytdk6k7feJqBZYlyJHnyfEWBukhbYiy1FgMdYrwlPff44s2rZ27tf7ABc3neVAzUNNWW1oOcpkgzmweEewnuEUJQbDvZQdaCZYjLqZarupRCToZLlTYmlBvOAQXNwSxuC2Su68/0RBlv6yOPRgmB0DvSmN4lsRmtrM1ktpgsRm/KYeApqI+fWIhuDoPwe9RNsARD0CRHirTTNANah405R1wTa20uqfCzINt7DlTAG85bzjv2e/aH1keWp2bMJIIEcCEuQk6yUQAiTtJBmGkDY2BbvXgyPTnuPHchU0yX0hVkNVkDSlFhOXL79sXW4rwYV9KvDxm1NpWQAF+QfI4DwrkEdx4Rbo/8mg5JSAMCdbEuygl1CpBoZyANCadPQgwH6B0s4tNJkIoyCTbTk+cp8JX4ygO0+ZHyqTpdK9HJDSqTxmKxW6VA5wfKnunxU1gH4GfwE6eTKsgCEmVRSAD21HRIyy7oBwTKDBvEWRQ23VLopEjSmu0jogRJZhVk5WfmZeQmcmL0b8qOZgXijLvxLqtWEnabQiqXyaRAIpFIRRJMojdWU9xM9itVS4A6xBrQJjSZqmxFDsvmKrNVmcq4KqoKq0Mqv9qrdqsdUqVeRutiMOAI2iKWCLB7za6blpvWG7Yb1pv26zYhRWdWA/VEEVH53SH0X/w8b/o9a+HfpoNClX5B9NDIdAtxb923EMBCUSCzc36MdTjSeTqCSTdBrEjHDYASwp4EWZ48zIHiA/lcOCGf+IKA+Eg/6EQL8v4AmBLaglElnQLuVqAhXffanP+SQEX55V33v7/X66sfFTm/AvetugfRVSs6ckWeUneW8sEUKa8pbIpcqyYYsQjjwRykRRV2MKKkEgvgD4Re60BS51Sb47QlPFDqzD9QpjPMqjMQRFpSUkEMm6cUEQOujzPTgcVhiccwLeIi1ug1mO5uIai5iebqCVRT4waoUS4MCaji6pSfy0OHJH5OYnhwpfNqj9cUacsJuxFFcUkZSRWmkzsF+OTGFMbdAMyn6fVIHFpK1GX6TeNMmsml83L8lyUZRFfPXs/UwtJMz9x2itUQwc0rGHJWlqBJY+lYX3jK5zQkPBaFRm808dw9HheDhC2upLVHA+r9/7iyml91t42QEJWcrgsAAA==) format("woff2");unicode-range:U+2B624;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">与元九书</h1>
+  <p class="book-meta">唐　白居易</p>
+  <p class="book-intro">元和十年（815），白居易贬为江州司马，在浔阳写信给正在通州的元稹。他从诗歌如何感人谈到为什么要写讽谕诗，再回顾自己从幼时识字到因文章获名、受谤的经历。书信同时保存了白居易早年对自己诗作的分类，以及他与元稹酝酿合编诗集的经过。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>在浔阳续写一封旧信</span></a></li><li><a href="#section-002"><span>诗何以感人而通上下</span></a></li><li><a href="#section-003"><span>六义如何渐失</span></a></li><li><a href="#section-004"><span>以风雅比兴衡量唐诗</span></a></li><li><a href="#section-005"><span>从识字到入仕</span></a></li><li><a href="#section-006"><span>为时著文，为事作诗</span></a></li><li><a href="#section-007"><span>讽谕诗为何招谤</span></a></li><li><a href="#section-008"><span>因文得名，也因文获罪</span></a></li><li><a href="#section-009"><span>白诗从长安传到江西</span></a></li><li><a href="#section-010"><span>宽慰友人，也宽慰自己</span></a></li><li><a href="#section-011"><span>自编新旧诗十五卷</span></a></li><li><a href="#section-012"><span>兼济与独善</span></a></li><li><a href="#section-013"><span>诗人和读者各有所重</span></a></li><li><a href="#section-014"><span>唱和与诗仙、诗魔</span></a></li><li><a href="#section-015"><span>合编唱和诗集的计划</span></a></li><li><a href="#section-016"><span>请知己删削文章</span></a></li><li><a href="#section-017"><span>浔阳冬夜的结语</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">在浔阳续写一封旧信</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>月日，居易白。微之足下：自足下谪江陵至于今，凡所赠答诗仅百篇，每诗来，或辱序，或辱书，冠于卷首，皆所以陈古今歌诗之义，且自叙为文因缘与年月之远近也。仆既受足下诗，又谕足下此意，常欲承答来旨，粗论歌诗大端，并自述为文之意，总为一书，致足下前。累岁已来，牵故少暇，间有容隙，或欲为之，又自思所陈亦无足下之见，临纸复罢者数四，卒不能成就其志，以至于今。今俟罪浔阳，除盥栉食寝外无馀事，因览足下去通州日所留新旧文二十六轴，开卷得意，忽如会面，心所畜者，便欲快言，往往自疑不知相去万里也。既而愤悱之气，思有所泄，遂追就前志，勉为此书，足下幸试为仆留意一省。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">元九、微之：</span>元稹排行第九，字微之。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">俟罪：</span>以获罪受谪者自处的谦语。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">愤悱：</span>心中有所感悟、急于一吐。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>某月某日，居易奉告，微之足下：你被贬到江陵以来，我们相互赠答的诗近百篇。每次你寄诗来，承蒙你有时附序、有时附信，放在卷首，既说明古今歌诗的义理，也叙述作诗的缘由和相隔时日的长短。我收到诗，也明白你的意思，总想回信接续你的话，把歌诗的重要道理大略议一议，再说说自己为什么写作，合为一封信送到你面前。这些年杂事牵累，闲暇很少，偶尔有空想写，又想我所能陈说的也没有超出你的见识，几次提笔又放下，终于拖到如今。现在我获罪来到浔阳，除了梳洗、饮食和睡觉，没有别的事。翻阅你赴通州那天留给我的新旧诗文二十六卷，一打开就心领神会，忽如见面。心中积蓄的话顿时想痛快说出，常常忘了我们远隔万里。胸中有股憋闷之气要抒发，于是接续从前的心愿，勉力写成这封信，请你为我留意读一遍。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">诗何以感人而通上下</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫文尚矣。三才各有文：天之文，三光首之；地之文，五材首之；人之文，六经首之。就六经言，诗又首之。何者？圣人感人心而天下和平。感人心者，莫先乎情，莫始乎言，莫切乎声，莫深乎义。诗者：根情、苗言、华声、实义。上自贤圣，下至愚𫘤，微及豚鱼，幽及鬼神，群分而气同，形异而情一，未有声入而不应，情交而不感者。圣人知其然，因其言经之以六义，缘其声纬之以五音，音有韵，义有类，韵协则言顺，言顺则声易入，类举则情见，情见则感易交。于是乎孕大含深，贯微洞密，上下通而一气泰，忧乐合而百志熙。五帝三皇所以直道而行，垂拱而理者，揭此以为大柄，决此以为大宝也。故闻“元首明股肱良”之歌，则知虞道昌矣；闻“五子洛汭”之歌，则知夏政荒矣。言者无罪，闻者足戒，言者闻者，莫不两尽其心焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">三才、三光、五材：</span>三才是天、地、人；三光是日、月、星；五材指金、木、水、火、土。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">六义：</span>《毛诗序》列风、赋、比、兴、雅、颂。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">元首明、股肱良：</span>《尚书·皋陶谟》一系传本中的虞廷歌辞。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">五子洛汭：</span>《尚书·五子之歌》述夏太康失国，其弟五人待于洛水弯处而作歌。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文的地位很高。天、地、人各有其文，天以日月星为首，地以五种物材为首，人以六经为首。就六经说，又首推《诗》。为什么呢？圣人感动人心，使天下和平。凡感动人心，先在情，起于语言，最切近的是声音，最深入的是义理。诗以情为根，以语言为苗，以声律为花，以义理为果实。上至圣贤，下至愚钝之人，小到猪鱼，幽至鬼神，虽分属不同类群却同禀气，形体各异却有共同的情。凡声音入耳都会有所应和，感情相接都会有所感动。圣人知道这一点，就以六义为纲组织诗的语言，以五音相配组织诗的声音。声音有韵，义理有类别，押韵和谐，言语就顺畅，声音就容易进入人心。诗义条理可循，所寄的情便显现，彼此也易于相感。这样便能蕴育广大之情，含藏深厚之义，贯通幽微，透达细密。上情下情沟通，天下一气和顺，忧乐相通，众人的心志也各得安顿。五帝三皇循正道行事、垂衣拱手而天下治，是靠这办法作治理的重要把柄，作为最珍贵的依凭。听到称赞君主明、辅臣贤的歌，便知虞舜的治道昌盛。听到五子在洛水边的歌，便知夏朝政事荒废。说的人可以免罪，听的人足以警戒，两方都尽了自己的心。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">六义如何渐失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>洎周衰秦兴，采诗官废，上不以诗补察时政，下不以歌泄导人情，乃至于谄成之风动，救失之道缺，于时六义始刓矣。国风变为骚辞，五言始于苏李，苏李骚人皆不遇者，各系其志发而为文，故河梁之句止于伤别，泽畔之吟归于怨思，彷徨抑郁不暇及他耳。然去诗未远，梗概尚存，故兴离别则引双凫一雁为喻，讽君子小人则引香草恶鸟为比，虽义类不具犹得风人之什二三焉，于时六义始缺矣。晋宋已还得者盖寡：以康乐之奥博，多溺于山水，以渊明之高古，偏放于田园，江鲍之流又狭于此，如梁鸿五噫之例者，百无一二焉！于时六义寖微矣。陵夷至于梁陈间，率不过嘲风雪、弄花草而已。噫！风雪花草之物，三百篇中岂舍之乎！顾所用何如耳。设如“北风其凉”，假风以刺威虐也；“雨雪霏霏”，因雪以愍征役也；“棠棣之华”，感华以讽兄弟也；“采采芣苢”，美草以乐有子也。皆兴发于此而义归于彼。反是者可乎哉！然则“馀霞散成绮，澄江净如练”、“离花先委露，别叶乍辞风”之什，丽则丽矣，吾不知其所讽焉，故仆所谓嘲风雪、弄花草而已，于时六义尽去矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">刓、寖：</span>刓（wán）是磨损；寖（jìn）是渐渐。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">苏李：</span>传统上署为苏武、李陵的五言赠别诗，其实际作者另有争议。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">康乐、渊明、江鲍：</span>谢灵运、陶渊明、江淹和鲍照。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">五噫：</span>东汉梁鸿作《五噫歌》，讥刺帝都宫室之盛和百姓劳苦。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">北风、雨雪、棠棣、芣苢：</span>分别联系《邶风·北风》《小雅·采薇》《小雅·常棣》《周南·芣苢》。这里沿用白居易所接受的诗旨解释。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>等到周室衰落、秦朝兴起，采诗官被废。朝廷不再借诗歌考察和补救政事，民间也不再借歌唱宣达感情。谄媚之风兴起，纠正过失的路断了，这时诗的六义开始磨损。《国风》转成了楚辞一类的骚体，五言相传从苏武、李陵开始。苏、李和写骚的人都际遇不佳，各自把寄托在心里的意思写成作品，所以河梁诗不过伤别，泽畔的吟唱不过抒怨。他们内心彷徨抑郁，顾不上别的。可是离《诗经》的时代还不算远，大体还在，写离情会引双凫、孤雁起兴，说君子、小人会借香草、恶鸟比拟。义类虽不完备，也还得到《国风》作者手法的两三成，这时六义开始残缺。晋宋以来，领会这种做法的大概很少。谢灵运学问深广，却多沉溺于山水。陶渊明格调高古，偏把情怀寄放在田园。江淹、鲍照这一类的范围又较狭。像梁鸿《五噫歌》那样的作品，百篇中也找不出一二，这时六义日渐衰微。到梁陈更见衰颓，大抵只是吟弄风雪花草罢了。唉，风雪花草，《诗经》里何尝舍弃？只在看怎么用。譬如“北风其凉”，借风讥刺严酷暴虐；“雨雪霏霏”，借雪悲悯征役之苦；“棠棣之华”，由花说到兄弟之情；“采采芣苢”，称美草木，寄寓有子的喜悦。都从这一件事发兴，而旨意落在别的事上。违背了这个办法，怎么可以呢？至于“馀霞散成绮，澄江净如练”“离花先委露，别叶乍辞风”之类，美则美了，我不知道它们要讽谏什么。所以我说只是吟弄风雪花草，这时六义已全不见了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">以风雅比兴衡量唐诗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐兴二百年，其间诗人不可胜数，所可举者：陈子昂有《感遇诗》二十首、鲍防有《感兴诗》十五首。又诗之豪者，世称李杜，李之作，才矣，奇矣，人不逮矣！索其风雅比兴，十无一焉。杜诗最多，可传者千馀篇，至于贯穿今古覼缕格律，尽工尽善又过于李，然撮其《新安吏》《石壕吏》《潼关吏》《塞芦子》《留花门》之章、“朱门酒肉臭，路有冻死骨”之句，亦不过三四十首。杜尚如此，况不逮杜者乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">感遇诗二十首：</span>本篇这样记载，今可查四部丛刊本《陈伯玉文集》的组诗列至第三十八首。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">覼缕：</span>细密罗列，此处比喻细密安排格律。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">撮：</span>摘取最能说明诗旨的作品或句子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐朝建立以来约二百年，诗人不可胜数。可以举出的有陈子昂《感遇诗》二十首、鲍防《感兴诗》十五首。诗坛豪杰，世人称李白、杜甫。李白的诗有才情，有奇气，别人赶不上；若寻找其中的风雅比兴，十首中也不到一首。杜甫的诗最多，可传的一千多篇，内容贯通古今，格律经营细密，处处精工，甚至胜过李白。可是挑出像《新安吏》《石壕吏》《潼关吏》《塞芦子》《留花门》这样的诗，或“朱门酒肉臭，路有冻死骨”这样的诗句，也不过三四十首。杜甫尚且这样，更何况赶不上杜甫的人呢！</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">从识字到入仕</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>仆尝痛诗道崩坏，忽忽愤发，或食辍哺、夜辍寝，不量才力，欲扶起之。嗟乎！事有大谬者，又不可一二而言！然亦不能不粗陈于左右：仆始生六七月时，乳母抱弄于书屏下，有指“无”字、“之”字示仆者，仆虽口未能言，心已默识，后有问此二字者，虽百十其试，而指之不差，则仆宿习之缘，已在文字中矣。及五六岁，便学为诗，九岁谙识声韵，十五六始知有进士，苦节读书，二十已来，昼课赋夜课书，间又课诗，不遑寝息矣，以至于口舌成疮、手肘成胝，既壮而肤革不丰盈，未老而齿发早衰白，瞥瞥然如飞蝇垂珠在眸子中也，动以万数！盖以苦学力文所致。又自悲矣家贫多故，二十七方从乡赋。既第之后，虽专于科试，亦不废诗，及授校书郎时已盈三四百首，或出示交友如足下辈，见皆谓之工，其实未窥作者之域耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">无字、之字：</span>无和之两个字。元稹《白氏长庆集序》也记这段幼事。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">乡赋：</span>由州县荐送应试，赋在这里有贡举、贡送之意。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">校书郎：</span>职掌校雠典籍的官职。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我向来痛惜诗道崩坏，怅然激愤，有时饭吃一半便停箸，半夜不再睡，自不量力想把它扶起来。唉，事情有大错位，也无法一两句话讲清。但我不能不向你略说一说。我生下六七个月时，乳母把我抱在写有字的屏风下玩，有人指“无”“之”两个字给我看。我口里虽还不会说，心里已经默默记住，后来有人问这两个字，哪怕试上百十回，我也指得准确。可见我从早便与文字结下因缘。五六岁学习作诗，九岁熟悉声韵，十五六岁知道有进士科，便刻苦读书。二十岁以后，白天练赋，晚上读书，其间还作诗，顾不上睡觉休息，弄得口舌生疮，手肘磨出厚茧，到了壮年肌肤也不丰润，尚未老，牙齿和头发已早早衰落变白。眼中好像有飞蝇、垂珠，忽闪忽闪，多得数不清，都是因为苦学并努力写作。我又自悲家贫多难，二十七岁才经地方推荐应试。及第以后，虽专力应别的考试，仍未放下诗。任校书郎时已有三四百首，给你这样的朋友看，大家说精工，其实还没摸到真正作者的门径。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">为时著文，为事作诗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自登朝来，年齿渐长，阅事渐多，每与人言多询时务，每读书史多求理道，始知文章合为时而著，歌诗合为事而作。是时皇帝初即位，宰府有正人，屡降玺书，访人急病。仆当此日，擢在翰林，身是谏官，月请谏纸启奏之外，有可以救济人病裨补时阙而难于指言者，辄咏歌之，欲稍稍递进闻于上：上以广宸聪，副忧勤；次以酬恩奖，塞言责；下以复吾平生之志。岂图志未就而悔已生，言未闻而谤已成矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">合：</span>应当。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">玺书、宸聪：</span>帝王加盖印玺的诏书；宸聪指帝王的听闻见识。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">塞言责：</span>尽应进谏的职责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>在朝中任官以来，随着年龄增长和阅历增多，和人说话总多问眼下的政务，读典籍史书也多寻求治国的道理，这才懂得文章应为时代而写，诗歌应为具体的事情而作。那时皇帝刚即位，宰辅之中有正直的人，皇帝屡下诏书，访求百姓的急难。那时我被擢入翰林，又是谏官。每月领谏纸写奏疏外，遇有可以救民众的疾苦、补当时的缺失而难以当面指陈的事，我便唱作诗歌，想逐步传入皇帝耳中。对上，可增广皇帝的听闻，回应他的忧勤；其次，可报答奖掖之恩，尽自己的言责；对下，也可践行我一生的心愿。没想到志向未成，悔恨已生，皇帝还没听见诗，诽谤已经传开！</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">讽谕诗为何招谤</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又请为左右终言之：凡闻仆贺雨诗，而众口籍籍，已谓非宜矣；闻仆哭孔戡诗，众面脉脉，尽不悦矣；闻《秦中吟》，则权豪贵近者相目而变色矣；闻乐游园寄足下诗，则执政柄者扼腕矣；闻宿紫阁村诗，则握军要者切齿矣。大率如此，不可遍举。不相与者号为沽名，号为诋讦，号为讪谤。苟相与者，则如牛僧孺之诫焉，乃至骨肉妻孥皆以我为非也。其不我非者，举世不过三两人：有邓鲂者，见仆诗而喜，无何而鲂死；有唐衢者，见仆诗而泣，未几而衢死；其馀则足下，足下又十年来困踬若此。呜呼！岂六义四始之风天将破坏不可支持耶？抑又不知天之意，不欲使下人之病苦闻于上耶？不然，何有志于诗者不利若此之甚也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">贺雨、哭孔戡、秦中吟：</span>均为白居易诗作。这些例子呈现其诗触及的不同权力关系。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">沽名、诋讦、讪谤：</span>卖弄以取名声；揭发指斥；讥刺诽谤。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">六义四始：</span>四始有不同解说，这里与六义合称，泛指《诗经》所传的诗教。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>请再让我给你把话说完。人们听到我的《贺雨》诗，已纷纷议论，说不合宜；听到我哭孔戡的诗，人人沉默，以目示意，面有不悦；听到《秦中吟》，权贵宠臣们便相顾变色；听到我在乐游园写给你的诗，掌政的人便愤而握腕；听到《宿紫阁村》诗，掌军权的人便咬牙切齿。大致如此，不能一一举出。不赞同我的，说我求名，说我揭短，说我诽谤。认同我的又像牛僧孺那样告诫我，以至连亲属妻儿都认为我做得不对。全天下不反对我的，仅两三人。邓鲂看了我的诗欢喜，不久他死了；唐衢看了我的诗流泪，不多久他也死了；剩下的便是你，而十年来你也困顿到这个地步。唉，难道上天打算毁坏六义、四始的诗风，已经无法扶持了吗？或者天的意思竟是不愿让下面人的痛苦传到上面吗？否则为什么有志于诗的人如此不顺？</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">因文得名，也因文获罪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然仆又自思关东一男子耳，除读书属文外，其他懵然无知，乃至书画棋博可以接群居之欢者，一无通晓，即其愚拙可知矣。初应进士时，中朝无缌麻之亲，达官无半面之旧，策蹇步于利足之途，张空弮于战文之场，十年之间，三登科第，名入众耳，迹升清贯，出交贤俊，入侍冕旒。始得名于文章，终得罪于文章，亦其宜也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">缌麻之亲：</span>服最轻一等丧服的远亲，此处连远亲也没有。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">蹇、空弮：</span>跛驴或跛马；无箭可用的弓。一说空弮为虚张无矢之弩。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">清贯、冕旒：</span>清要的仕籍；天子礼冠上的垂珠，借指皇帝。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>不过我又想，自己只是关东地方一个男子，读书作文以外，茫然无所知。连书画、弈棋、博戏这些能在聚会中取乐的事情，也一点不懂，可见我是何等愚钝笨拙。初应进士时，朝廷连个服缌麻的疏亲也没有，高官连见过半面的人也没有。如同赶跛驴去与善跑的马争路，张着一把空弓走进文章的战场。十年之间却三次中科得第，名声进入众人耳中，仕途走进清要的班列，对外交往贤俊，对内侍候皇帝。起初因文章得名，后来因文章获罪，也应该呀！</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">白诗从长安传到江西</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>日者又闻亲友间说：礼吏部举选人，多以仆私试赋判传为准的，其馀诗句亦往往在人口中。仆恧然自愧，不之信也。及再来长安，又闻有军使高霞寓者欲娉倡妓，妓大夸曰：“我诵得白学士《长恨歌》，岂同他妓哉！”由是增价。又足下书云：到通州日，见江馆柱间有题仆诗者，复何人哉。又昨过汉南日，适遇主人集众乐娱他宾，诸妓见仆来，指而相顾曰：“此是《秦中吟》《长恨歌》主耳。”自长安抵江西，三四千里，凡乡校佛寺逆旅行舟之中，往往有题仆诗者，士庶僧徒孀妇处女之口，每每有咏仆诗者。此诚雕虫之戏，不足为多，然今时俗所重正在此耳。虽前贤如渊云者、前辈如李杜者，亦未能忘情于其间哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">礼吏部：</span>礼部掌贡举，吏部掌官员选授，此指两部取选士人时。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">赋判：</span>科场或铨选中的辞赋和判文。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">渊云：</span>王褒字子渊，扬雄字子云，皆汉代著名辞赋家。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>前些时候又听亲友说，礼部、吏部取选士人时，我私下习作的赋和判文常被传为准则，我其余的诗句也常被人传诵。我羞愧惭惶，没有相信。再到长安，又听说军使高霞寓要聘一位歌妓，她很得意，夸说：“我能背诵白学士的《长恨歌》，怎么同别的歌妓一样！”于是身价增加。来信又说，你初到通州，见临江馆舍的柱上题着我的诗，不知是什么人写的。去年我经过汉南，刚好主人聚集歌乐招待别的客人，歌妓们见我来，一面指我，一面彼此看着说：“这是《秦中吟》《长恨歌》的作者。”从长安到江西三四千里，乡学、佛寺、旅馆、船上常见有人题我的诗，士人、平民、僧人、寡妇和年轻女子常有人吟唱我的诗。这确是雕虫小技，不值得夸说，然而今天世俗看重的恰在这里。即便前贤如王褒、扬雄，前辈如李白、杜甫，想来也不能对这般流传全然无情吧。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">宽慰友人，也宽慰自己</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古人云：“名者公器，不可以多取。”仆是何者？窃时之名已多，既窃时名，又欲窃时之富贵，使己为造物者，肯兼与之乎！今之迍穷，理固然也。况诗人多蹇，如陈子昂杜甫各授一拾遗，而迍剥至死；李白孟浩然辈，不及一命，穷悴终身；近日孟郊六十，终试协律；张籍五十，未离一太祝。彼何人哉！彼何人哉！况仆之才，又不逮彼。今虽谪佐远郡，而官品至第五，月俸四五万，寒有衣、饥有食，给身之外施及家人，亦可谓不负白氏之子矣！微之微之，勿念我哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">公器：</span>公共之物，此处谓名望不宜过度据取。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">一命：</span>最低一等的官爵，这里指一官半职，含诗人生涯穷困之意。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">协律、太祝：</span>分别掌校正乐律、国家祭礼祝祷。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古人说，名声是天下公有的东西，不可以据取太多。我算什么呢？得到的时名已经很多，既占了声名，又想占当时的富贵，假如我自己是造物者，肯让一个人兼得吗？如今困顿，道理本该如此。何况诗人多坎坷。陈子昂、杜甫分别只做过拾遗，终生困厄；李白、孟浩然这样的人，连最低的小官也没能安稳得到，穷愁憔悴了一生；近来孟郊已六十，终于不过试用为协律郎；张籍五十，还只任太祝。这些人是何等人物啊！何等人物啊！我的才又赶不上他们。虽然贬到远州做副职，品秩达到第五品，每月俸钱四五万，冷有衣、饿有饭，养活自身之外还能顾到家人，也可算没辜负白家子弟的名分了。微之啊，微之，请别挂念我。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">自编新旧诗十五卷</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>仆数月来检讨囊袠中，得新旧诗，各以类分，分为卷目：自拾遗来，凡所遇所感，关于美刺兴比者，又自武德讫元和，因事立题，题为“新乐府”者，共一百五十首，谓之“讽谕诗”；又或退公独处，或移病闲居，知足保和吟玩情性者一百首，谓之“闲适诗”；又有事物牵于外，情理动于内，随感遇而形于叹咏者一百首，谓之“感伤诗”；又有五言、七言、长句、绝句，自一百韵至两韵者四百馀首，谓之“杂律诗”。凡为十五卷，约八百首，异时相见，当尽致于执事。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">美刺兴比：</span>赞美、讽刺、寄兴和比喻。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">武德、元和：</span>分别为唐高祖和唐宪宗的年号，这里指唐初至写信时。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">移病：</span>以患病为由告假退居。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这几个月从书袋里检出新旧诗，分别编为卷目。自任拾遗以来，凡由见闻感触而写、关乎美刺兴比的诗，再加上从武德到元和，因历史和现实事件立题、题为《新乐府》的作品，共一百五十首，叫“讽谕诗”。退朝独处或告病闲居，知足养和，吟咏自得之性情的，有一百首，叫“闲适诗”。在外受事物牵引，在内感情和思虑被触动，随感遇而发为吟叹的，有一百首，叫“感伤诗”。又有五言、七言、长篇和绝句，从一百韵到两韵，共四百多首，叫“杂律诗”。总共十五卷，约八百首，日后相见，将全部交给你。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">兼济与独善</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>微之，古人云：“穷则独善其身，达则兼济天下。”仆虽不肖，常师此语。大丈夫所守者道，所待者时。时之来也，为云龙为风鹏，勃然突然，陈力以出；时之不来也，为雾豹为冥鸿，寂兮寥兮，奉身而退。进退出处，何往而不自得哉。故仆志在兼济，行在独善，奉而始终之则为道，言而发明之则为诗。谓之“讽谕诗”，兼济之志也；谓之“闲适诗”，独善之义也。故览仆诗，知仆之道焉。其馀杂律诗，或诱于一时一物，发于一笑一吟，率然成章非平生所尚者，但以亲朋合散之际，取其释恨佐懽。今铨次之间，未能删去，他时有为我编集斯文者，略之可也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">37　</span><span class="note-term">穷则独善其身：</span>见《孟子·尽心上》，该处下句为“达则兼善天下”，白居易这里说“兼济”。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">云龙、风鹏：</span>龙凭云而起、鹏乘风而高翔，比喻及时施展能力。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">雾豹、冥鸿：</span>豹在雾中隐伏、鸿雁高飞，引申为退避远害。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>微之，古人说：“困顿时修养自己，通达时救济天下。”我虽不成器，常把这句话当老师。大丈夫坚守的是道，等待的是时机。时机来时，像云中之龙、风上之鹏，昂然振起，出而施展力量；时机不到，便作雾中藏身的豹、高飞远去的鸿雁，安静寂寥，保护自己而退隐。无论进退、出仕隐居，到哪里能不自得呢？所以我的志向在兼济，眼下身体力行的是独善，始终这样做就是我的道，说出来阐明它就是诗。所谓“讽谕诗”，表达兼济的愿望；所谓“闲适诗”，表现独善的道理。看我的诗，便知我的道。其余杂律诗，有时由眼前一时一物引起，发于一笑一吟，随手成篇，不是我平生所最看重的。只因亲友聚散时拿它排遣遗憾、增加欢娱，如今编排一时还未能删去。以后若有人替我编集文章，把这些省略也可以。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">诗人和读者各有所重</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>微之，夫贵耳贱目，荣古陋今，人之大情也！仆不能远征古旧，如近岁韦苏州歌行，才丽之外，颇近兴讽，其五言诗又高雅闲澹，自成一家之体，今之秉笔者谁能及之！然当苏州在时，人亦未甚爱重，必待身后，然人贵之。今仆之诗，人所爱者，悉不过杂律诗与《长恨歌》已下耳，时之所重，仆之所轻。至于讽谕者，意激而言质；闲适者，思澹而词迂。以质合迂，宜人之不爱也。今所爱者，并世而生独足下耳，然千百年后，安知复无如足下者出而知爱我诗哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">贵耳贱目：</span>看重听说的名声，轻忽眼前所见。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">韦苏州：</span>唐代诗人韦应物，曾任苏州刺史。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">言质、词迂：</span>措辞质直和语意纡缓，用以解释为何自己的得意之作流传反少。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>微之，重耳闻、轻目见，抬高古人、轻看今人，实是人情常态。我不远引旧事，就说近年的韦苏州，他的歌行词采华美，亦很接近起兴讽谏，五言诗又高雅安闲淡泊，自成一家。如今执笔的人有谁赶得上他！可他在世时，人们也未十分珍重，非得等他身后才重视。到我自己的诗，人们喜欢的尽不过杂律诗和《长恨歌》一类。时人所看重的，是我看得轻的。至于讽谕诗，意思激切而说话质直；闲适诗，心思淡泊而措辞纡缓。两类都不讨喜，无怪百姓不爱。如今同一时代出生的人，只有你真爱这些诗，然而千百年后，谁知道不会再有像你这样的人，能够知我而爱我的诗？</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">唱和与诗仙、诗魔</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故自八九年来，与足下小通则以诗相戒，小穷则以诗相勉，索居则以诗相慰，同处则以诗相娱，知吾最要，率以诗也。如今年春游城南时，与足下马上相戏，因各诵新艳小律，不杂他篇，自皇子陂归昭国里，迭吟递唱不绝声者二十里馀，樊李在傍无所措口。知我者以为诗仙，不知我者以为诗魔。何则？劳心灵、役声气，连朝接夕不自知其苦，非魔而何？偶同人当美景，或花时宴罢，或月夜酒酣，一咏一吟，不知老之将至，虽骖鸾鹤游蓬瀛者之适无以加于此焉，又非仙而何？微之微之，此吾所以与足下外形骸，脱踪迹，傲轩鼎，轻人寰者，又以此也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">43　</span><span class="note-term">皇子陂、昭国里：</span>前者为长安城南陂塘，后者为长安坊里。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">骖鸾鹤、蓬瀛：</span>驾鸾鹤游蓬莱、瀛洲，形容仙游之适。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">轩鼎、人寰：</span>轩车鼎食代表高官厚禄，人寰指人世。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>八九年来，我们小有通达就用诗相互告诫，略有窘困就用诗相勉，独自离居就用诗相慰，同在一处就用诗自娱。要最深地了解我，多半要从诗入手。如今年春天到城南游玩，我和你在马上说笑，各自诵新作的艳丽小律，中间没有掺别的篇。从皇子陂回昭国里，轮流吟唱，声音二十多里不曾中断，樊、李二人在旁插不上话。了解我的人称我诗仙，不了解的说我有诗魔。为何呢？耗费心灵，驱遣声气，从早到晚接连不断也不觉劳苦，该说中了诗魔吧！偶尔和志同道合的人遇上好景色，或花开时宴席刚散，或月夜饮酒正酣，一吟一咏，竟不知老境将临，即便骑着鸾鹤、游于蓬莱瀛洲的自在，也不能超过这种乐趣，岂不又是诗仙？微之啊，微之，我和你所以能把形骸置外、摆脱行迹的束缚、傲视高官厚禄，轻看俗世，又是由于这个缘故。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">合编唱和诗集的计划</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>当此之时，足下兴有馀力，且欲与仆悉索还往中诗，取其尤长者，如张十八古乐府，李二十新歌行，卢杨二秘书律诗，窦七元八绝句，博搜精掇编而次之，号“元白往还诗集”，众君子得拟议于此者，莫不踊跃欣喜，以为盛事。嗟乎！言未终而足下左转，不数月而仆又继行，心期索然，何日成就！又可为之叹息矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">46　</span><span class="note-term">张十八、李二十：</span>张籍、李绅。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">卢杨二秘书、窦七元八：</span>以姓氏、官职或排行称友朋。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">精掇、左转：</span>精细选录；贬官，一般也说左迁。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>那时候你兴致还有余力，想和我把交往以来的诗全找出来，选其中尤其出色的，如张十八的古乐府、李二十的新歌行、卢杨两秘书的律诗、窦七与元八的绝句，广为搜集、精心选录，编排成《元白往还诗集》。能参与这个计划的朋友，无不踊跃欢喜，都说这是件盛事。唉，话还没说完你便贬官，没过几个月我也离京，心中期待骤然落空，何时才能成就！这件事也真值得为它叹息。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">请知己删削文章</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又仆尝语足下，凡人为文，私于自是，不忍于割截，或失于繁多；其间妍蚩，益又自惑。必待交友有公鉴无姑息者，讨论而削夺之，然后繁简当否得其中矣。况仆与足下为文尤患其多，己尚病之，况他人乎！今且各纂诗笔，粗为卷第，待与足下相见日，各出所有，终前志焉，又不知相遇是何年，相见在何地，溘然而至则如之何！微之微之，知我心哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">妍蚩：</span>美丑，蚩（chī）通媸。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">公鉴、姑息：</span>公正鉴别；因顾情面而容忍。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">溘然而至：</span>忽然遭逢，语意指死亡突然来临。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我又曾告诉你，人写文章，容易偏爱自己的判断，不忍割舍，有时就太繁多。其中的好坏，自己尤其容易迷惑。一定要有能公正鉴别、不徇私情的朋友，共同商议并删削，方能使详略得宜，保留去舍恰当。况且你我的作品，最怕数量太多，自己都嫌多，何况他人？如今姑且各自编好诗文，大体排列卷次，等到相见那天，各自拿出已有的稿子，共同完成早先的志愿。可是又不知道哪年相遇，何地相见，若死期突然到来又怎么办！微之啊，微之，你知道我的心吧！</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">浔阳冬夜的结语</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>浔阳腊月，江风苦寒，岁暮鲜欢，夜长无睡。引笔铺纸，悄然灯前，有念则书，言无次第。勿以繁杂为倦，且以代一夕之话也。微之，微之，知我心哉，乐天再拜。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">52　</span><span class="note-term">腊月：</span>农历十二月。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">乐天：</span>白居易的字。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">再拜：</span>书信结尾敬辞，拜两拜。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>浔阳到了腊月，江风凛冽，年末很少欢事，长夜无法入睡。我提笔展纸，静静坐在灯前，想到了就写，无暇排列次序。请不要因为繁杂就感到厌烦，姑且权当代替一晚的长谈吧。微之啊，微之，你知道我的心吧！乐天再拜。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《全唐文》卷六七五、《白氏长庆集》卷四十五所收合并录文作底本，对校四部丛刊本《白氏文集》卷二十八。底本和四部丛刊本均连书“有指无字之字”，元稹《白氏长庆集序》明确是“之”“无”二字，本文循书信所记顺序加引号断读为“有指‘无’字、‘之’字”。“覼缕”参开明书店《开明活叶文选》所载“覼縷”，保留其中“覼”的字形。“朱门酒肉臭路有冻死骨”按杜诗句界逗开。陈子昂今传《感遇》组诗三十八首，保留白居易书中“二十首”的叙述。原记李白“不及一命”等为白居易此书对其诗人际遇的概说。</p><p>小标题为编者所加。词句注释与现代汉语译文为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%88%87%E5%85%83%E4%B9%9D%E6%9B%B8">《全唐文》卷六七五、《白氏长庆集》卷四十五《与元九书》</a>：维基文库，全文录文底本。</li><li><a href="https://www.shidianguji.com/zh/book/SBCK161/chapter/SBCK161_1377">四部丛刊本《白氏文集》卷第二十八《与元九书》</a>：识典古籍影印本及录文，供比较连书和章次。</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%99%BD%E6%B0%8F%E9%95%B7%E6%85%B6%E9%9B%86%E5%BA%8F">元稹《白氏长庆集序》</a>：元稹举白居易辨认“之”“无”二字为例，并指明出于白居易写给他的书信。</li><li><a href="https://www.shidianguji.com/book/SBCK129/chapter/SBCK129_8">四部丛刊本《陈伯玉文集·感遇》</a>：实际保存三十八首，供辨析白居易引述的数字。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/c/c4/NLC416-14jh006746-69888_%E9%96%8B%E6%98%8E%E6%B4%BB%E8%91%89%E6%96%87%E9%81%B8.pdf">开明书店《开明活叶文选》所选《与元九书》</a>：中国国家图书馆藏影像，供核“覼縷格律”。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

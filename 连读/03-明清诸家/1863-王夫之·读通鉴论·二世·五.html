@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·二世·五 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·二世·五</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">卷一·二世·五</span></p>
+  <p class="book-intro">敌国和百姓怨秦，真正从宫廷内部颠覆秦二世的却是他所亲信的赵高。本篇借这一反差说明，只用利害计算揣测亲信，并不能预知他们会怎样行动。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>宫廷内的祸患</span></a></li><li><a href="#section-002"><span>利害盘算预测不了人心</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">宫廷内的祸患</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦之所殄灭而降辱者，六王之后也；戍之徒之而寡其妻孤其子者，郡县之民也；而剸二世之首，欲灭宗室，约楚降而分王关中者，赵高也。故怨在敌国，而敌国或有所不能；怨在百姓，而百姓或有所不忍；狎及小人，而祸必发于小人。故曰“唯女子与小人为难养也”。圣人且难之，况中主以降乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">戍之徒之：</span>把他们送去远戍或流徙。「徒」在句中作动词，作徙置、放逐解。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">剸二世之首：</span>剸读 tuán，割断。此句把赵高部下逼胡亥自杀的责任归于赵高。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">约楚降：</span>赵高曾派人同当时入关的刘邦联络，请求讲和，想在关中称王。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">唯女子与小人：</span>引《论语·阳货》。此处保留古人的原有说法，论述所指的政治实例是君主亲近赵高。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦灭了六国，使六国君主的后人蒙受降服的屈辱。秦又把设郡县之地的百姓送去戍守、流放，使他们的妻子守寡、儿女成为孤儿。然而害了二世性命、想灭秦国宗室，又想约定向楚投降、分得关中称王的，却是赵高。所以，敌国心中有怨，可能没有办法发作；百姓心中有怨，可能有所不忍；君主亲昵小人，祸患就一定会从小人那里发作。孔子说过：“唯女子与小人为难养也。”圣人尚且觉得难，何况中等以下的君主！</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">利害盘算预测不了人心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>小人之心，智者弗能测也，刚者弗能制也。料其必不能，而或能之矣；料其必不欲，而或欲之矣。项羽之暴也，沛公之明也，章邯之怨方新也，尽天下欲食高之肉而寝处其皮也，使高灭嬴氏之宗，开关以讲于诸侯，岂能免于刀俎，而况受纳地之封乎？则以智者料高，而固知其与秦相终始；以愚者料高，而亦决其与秦同齑粉也。然而必弑胡亥以侥幸于一得，岂徒胡亥之愚，矢入幄而不觉哉？明而熟于计者，未有谓为且然者矣。祸福之外，有无藉之欲焉；死生之外，有无方之谲焉；俄顷之闲，有忽变之情焉。利亦有所不喻，而无所不逞，而后君子莫能为之防。故圣人且犹难之，诚哉其难之也！“濡有衣袽，终日戒”。终日者，无竟之辞也。舍禔躬慎微而求驭之之术，不堕其阱中者鲜矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">寝处其皮：</span>化用《左传》恨人至极、想吃其肉卧其皮的说法。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">刀俎、齑粉：</span>刀俎，刀和砧板，借指任人杀戮。齑读 jī，齑粉犹言粉身碎骨。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">无藉、无方：</span>无藉，放纵而无所顾忌。无方，变化没有常法。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">濡有衣袽：</span>引《周易·既济》六四，好比预先备好旧衣堵住渗水处。传本《周易》首字亦作「繻」。袽读 rú。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">禔躬：</span>禔读 tí。禔躬在此指修养自身、谨慎自处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>品行卑下的人心里想什么，聪明人摸不透，刚强的人也控制不住。推想他一定没有能力干的事，他或许做得出来。推想他绝不想干的事，他或许偏要干。项羽那样暴烈，沛公那样明断，章邯刚对秦廷生怨，天下人都恨不得吃赵高的肉、枕着他的皮。即使让赵高杀尽嬴氏宗族、打开关口跟各路诸侯讲和，他能逃过被杀的命运吗？更别说献上土地换取封爵了。聪明人推想赵高的处境，知道他该和秦共同坚持到最后。愚钝些的人也该看得出，他注定和秦一样粉身碎骨。可是赵高偏要弑杀胡亥，想侥幸得到一点好处。哪里只是因为胡亥太愚蠢，箭已经射进帐中还没有察觉呢？明达而善于谋算的人，也没有谁料到赵高将会这样做。祸福之外，还有毫无顾忌的欲望。生死之外，还有出人意料的欺诈。顷刻之间，还有突然反转的心意。就连自身利害在哪儿都可以毫不明白，却什么放纵的事都干得出来，君子也就没法防住他。所以圣人尚且觉得难，确实很难啊！《易》说要备好旧布堵漏，整天警惕。“整天”是始终不松懈的意思。若舍掉修身、谨慎对待细小的事这一条，只寻求控制这类人的办法，很少有人能避开他布下的陷阱。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册收王夫之《读通鉴论》卷一·二世·五全文。指南在专题二及第一批阅读计划点名卷一。原书以帝王名和数字编号定位，本册保留原有篇序。底本为维基文库简体录文。与中华典藏同篇逐段比对。该录「齑」作「齏」，「侥幸」作「徼幸」，「闲」作「閒」，正文依底本。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E9%80%9A%E9%91%92%E8%AB%96/%E5%8D%B701#%E4%BA%94">维基文库《读通鉴论》卷一</a>：卷一·二世·五全文。</li><li><a href="https://www.diancangwang.cn/lishizhuanji/4f0e7b8678f1/4852f9a6b409.html">中华典藏《读通鉴论》卷一·二世</a>：参校分篇、段落及正文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7006">《史记·秦始皇本纪》</a>：秦末宫廷政变及秦始皇后嗣的史事。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7087">《史记·李斯列传》</a>：李斯奏书及其入狱被杀的史事。</li><li><a href="https://ctext.org/book-of-changes/ji-ji/zh">《周易·既济》</a>：六四爻辞及预防患难的用例。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

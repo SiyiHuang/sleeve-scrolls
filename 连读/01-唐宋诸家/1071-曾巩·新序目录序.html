@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="曾巩"/>
+<title>新序目录序 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">新序目录序</h1>
+  <p class="book-meta">北宋　曾巩<span class="book-subtitle">《元丰类稿》卷十一</span></p>
+  <p class="book-intro">曾巩校定刘向《新序》的十篇存文后，讨论先王教化分解为各家私学的过程。他批评刘向未能取舍百家，也强调书中仍存值得保存的古人言行。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>校定《新序》存篇</span></a></li><li><a href="#section-002"><span>先王教化如何成为一统</span></a></li><li><a href="#section-003"><span>私学兴起与经典散失</span></a></li><li><a href="#section-004"><span>扬雄取法与刘向之失</span></a></li><li><a href="#section-005"><span>慎取古人嘉言善行</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">校定《新序》存篇</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>刘向所集次《新序》三十篇，目录一篇，隋唐之世尚为全书，今可见者十篇而已。臣既考正其文字，因为其序论曰：</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">刘向：</span>西汉经学家、目录学家，主持皇家藏书校理。《新序》采集古人言行，往往有劝诫之意。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">考正：</span>考核并订正文句。后文“今”，指曾巩所处的北宋。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刘向编次的《新序》原有三十篇，另有目录一篇。隋唐时还是全书，如今能见到的只有十篇。我考察并订正书中的文字，于是写这篇序说明。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">先王教化如何成为一统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之治天下者，一道德，同风俗。盖九州之广，万民之众，千岁之远，其教已明，其习已成之后，所守者一道，所传者一说而已。故《诗》《书》之文，历世数十，作者非一，而其言未尝不相为终始，化之如此其至也。当是之时，异行者有诛，异言者有禁，防之又如此其备也。故二帝三王之际，及其中间尝更衰乱、而馀泽未熄之时，百家众说未有能出于其间者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">一道德，同风俗：</span>一、同用作动词。曾巩以此概括古代治理所追求的统一。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">二帝三王：</span>通常指尧、舜及夏禹、商汤、周代开国之王。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">余泽：</span>前代政教留下的影响。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代治理天下的人，使道德准则一致、风俗相同。九州广阔，百姓众多，年代绵远，等到教化已经彰明，人们习以为常，天下所遵守的就是同一道，所传授的也是同一套学说。所以《诗》《书》的篇章历经数十代，作者各异，他们的话却一向能彼此相续、贯通始末。教化深到了这个地步。在当时，行为背离准则的人要受惩处，言论背离准则的要受禁止，防范也周备到了这个地步。所以在二帝三王时代，即使中间一度经历衰落和纷乱，前代留下的教化还未消失，各家不同的学说也无从在那时出现。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">私学兴起与经典散失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及周之末世，先王之教化法度既废，馀泽既熄，世之治方术者，各得其一偏。故人奋其私智，家尚其私学者，蜂起于中国，皆明其所长而昧其短，矜其所得而讳其失。天下之士各自为方而不能相通，世之人不复知夫学之有统、道之有归也。先王之遗文虽在，皆绌而不讲，况至于秦为世之所大禁哉！汉兴，六艺皆得于断绝残脱之馀，世复无明先王之道以一之者，诸儒苟见传记百家之言，皆悦而向之。故先王之道为众说之所蔽，暗而不明，郁而不发。而怪奇可喜之论，各师异见，皆自名家者，诞漫于中国，一切不异于周之末世，其弊至于今尚在也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">方术：</span>各家分立的学说及其办法。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">绌：</span>读 chù，排斥、搁弃。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">六艺：</span>这里指《诗》《书》《礼》《乐》《易》《春秋》一类的儒家典籍。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">诞漫：</span>虚妄而失去约束。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到了周代末年，先王的教化和法度已经废弃，留下的影响也已消失，治各种学术的人各自领会了一个方面。因此，各人发挥自己的聪明，各家崇尚自己的学说，纷纷在中原出现。他们夸扬自己的长处，不明白自己的短处，矜夸所得，避谈所失。天下士人各自立法，不能沟通，世人不再知道学问有一贯的传统，道有共同的归向。先王遗留下来的文字即使仍在，也被摈弃而无人讲习，到了秦代，还成为朝廷严禁的对象。汉朝兴起，六艺典籍都是从断绝和残缺中搜求得到的。世上又没有人能阐明先王的道来一贯解释它们，儒者一见传记和百家之言，都欣喜地追随。先王的道于是被众说遮蔽，暗而不明，积郁而得不到阐发。种种奇怪而悦人的议论，各以不同的见解为师，自称一家，虚妄的说法传遍中国，与周朝末年情形完全相同。这弊端到如今仍在。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">扬雄取法与刘向之失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自斯以来，天下学者知折衷于圣人，而能纯于道德之美者，扬雄氏而止耳。如向之徒，皆不免乎为众说之所蔽，而不知有所折衷者也。孟子曰：待文王而兴者，凡民也。豪杰之士，虽无文王犹兴。汉之士岂特无明先王之道以一之者哉？亦其出于是时者，豪杰之士少，故不能特起于流俗之中、绝学之后也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">折衷于圣人：</span>以圣人的标准裁断各家言论、决定取舍。折衷在此取衡量裁定之义。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">扬雄：</span>西汉末年学者，曾仿《论语》作《法言》。曾巩对此处扬雄的评价较高。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">待文王而兴：</span>引自《孟子·尽心上》。兴指自兴其志、振发。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从那时以来，读书人能知道依据圣人的准则来取舍，并纯粹合乎道德之美的，只有扬雄罢了。像刘向这样的人，也难免被众家的说法遮蔽，不知道该有个准则来衡量取舍。孟子说，等到文王出来才振作的人，是一般百姓。豪杰之士，即使没有文王也会自己振作。汉代的士人，岂止缺少能阐明先王之道、统一各家学说的人呢？生在那个时代的豪杰本来也少，所以没有人能在流俗中、在先王之学断绝之后独自崛起。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">慎取古人嘉言善行</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖向之序此书，于今为最近古，虽不能无失，然远至舜禹而次及于周秦以来，古人之嘉言善行亦往往而在也，要在慎取之而已。故臣既惜其不可见者，而校其可见者特详焉，亦足以知臣之攻其失者，岂好辩哉？臣之所不得已也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">序此书：</span>整理编次这部书。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">岂好辩哉：</span>化用《孟子·滕文公下》“予岂好辩哉？予不得已也”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刘向编排此书的时间，相对于今天算最接近古代。虽难免有失误，但从久远的舜、禹到周、秦以来，古人的好言论、好行为还常能从这部书里看到，要紧的是慎重取舍。所以我一面惋惜那些已看不到的篇章，一面特别仔细地校勘能见到的篇章。从这里也可以知道，我指正刘向的错误，哪里是爱好争辩？只是有不得不这样做的理由。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《元丰类稿》卷十一为底本，收《新序目录序》全文。四库本电子录文首句作“录一篇”，底本作“目录一篇”。末段前“汉之士岂特无”四库本作“汉之士岂无”，保留底本。小标题为编者所加。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%85%83%E8%B1%90%E9%A1%9E%E7%A8%BF/%E5%8D%B7%E5%8D%81%E4%B8%80#%E6%96%B0%E5%BA%8F%E7%9B%AE%E5%BD%95%E5%BA%8F">维基文库《元丰类稿》卷十一</a>：本篇全文底本及前后篇章边界。</li><li><a href="https://www.shidianguji.com/book/SK2356/chapter/1k06l6irsqal6">识典古籍四库本《元丰类稿》卷十一</a>：参校同篇正文及句读。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/e/e9/NLC511-023031404014827-27933_%E5%85%83%E8%B1%90%E9%A1%9E%E7%A8%BF.pdf">国家图书馆藏林纾选评《元丰类稿》影印</a>：核对篇名、首段及目录所列篇数。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

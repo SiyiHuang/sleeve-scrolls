@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·朋党离合 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·朋党离合</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">卷二十六·文宗二</span></p>
+  <p class="book-intro">牛李党争中，同一个人可以因忠直而进，也可以因求进而依附宦官；昔日的敌手可以暂时成盟，昔日的盟友可以互相倾陷。王夫之据此解释为何不能用一张固定的善恶名单来判断朋党。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>何以去朋党比平外乱难</span></a></li><li><a href="#section-002"><span>牛李各方的结交变换</span></a></li><li><a href="#section-003"><span>乱也可能由自命君子者开启</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">何以去朋党比平外乱难</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>朋党兴，而人心国是如乱丝之不可理，将孰从而正之哉？邪正无定从，离合无恒势，欲为伸其是、诎其非，画一是非以正人之趋向，智弗能知，勇弗能断。故文宗曰：“除河北贼易，去朝廷朋党难。”亦非尽暗弱之说也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">国是：</span>国家政事上的是非准则与根本判断。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">画一：</span>划定统一的标准。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">河北贼：</span>指唐代河北一带与中央对立的藩镇势力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>政治结党兴起以后，人心趋向和国家的是非像乱丝那样无法疏理，要用什么把它纠正？邪正没有固定的归属，离合没有长久的态势。想扶持正确的、压制不对的，再以统一的是非标准引导人的取向，靠机智难以认识，靠勇气也难以裁断。因此唐文宗说：“除掉河北的乱贼容易，去掉朝廷里的朋党难。”这话不全是昏暗懦弱之君所说的话。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">牛李各方的结交变换</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>李宗闵、牛僧孺攻李吉甫，正也；李德裕修其父之怨而与相排摈，私也。乃宗闵与元稹落拓江湖，而投附宦官以进，则邪移于宗闵、稹；而德裕晚节，功施赫然，视二子者有薰犹之异矣。李逢吉之恶，夫人而恶之，德裕不与协比，正也；而忽引所深恶之牛僧孺于端揆，以抑逢吉，而睦于僧孺，无定情矣。德裕恶宗闵，讦贡举之私以抑之，累及裴度，度不以为嫌，而力荐德裕人相，度之公也；李宗闵与度均为被讦之人，乃背度而相倾陷，其端不可诘矣。宗闵与稹始皆以直言进，既皆与正人忤，而一争进取，则稹合于德裕以沮宗闵，两俱邪而情固不可测矣。杨汝士之污浊，固已；德裕以私怨蔓延而讦之使贬，俾与裴度、李绅同条受谤，汝士之为贞邪不决矣。白居易故为度客，而以浮华与元稹为胶漆之交，之倾度，居易不免焉，而德裕亟引其从弟敏中，抑又何也？李训、郑注欲逐德裕，而荐宗闵以复相，乃未几陷杨虞卿而窜宗闵于明州，何其速也？聚散生于俄顷，褒贬变于睚眦，是或合或离、或正或邪，亦恶从而辨之哉？上无折中之宸断，下无臧否之定评，颠倒天下以胥迷乱，智者不能知，果者不能决也。揆厥所繇，则自李绛恃其忠直而不知大臣之体，与小人比眉事主，而相角以言。口给之士，闻风争起，弄其辅颊，议论兴而毛举起权势移而向背乖，贸贸焉驰逐于一起一伏之中，惊波反溅，罔知所届，国家至此，其将何以立纲纪而保宗祐哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">薰犹：</span>薰草芳香、犹草恶臭，比喻善恶不同。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">端揆：</span>宰相之位。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">贡举：</span>唐代选士考试。作者在此说到长庆年间钱徽所主持的贡举争议。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">裴度：</span>唐宪宗、穆宗等朝大臣，曾参与平定淮西。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">睚眦：</span>瞪眼怒视，引申为极小的嫌隙。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">比眉：</span>地位平列。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">辅颊：</span>脸颊两侧，借指口舌。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">毛举：</span>细细举出琐事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李宗闵、牛僧孺批评李吉甫，本有正当性；李德裕挟父亲的怨恨排斥他们，是出于私情。后来李宗闵和元稹不得意于江湖，却转而投靠宦官求取显职，失正的便转到了宗闵、元稹一边。李德裕晚年政绩显著，与这两人又有如香草臭草的分别。李逢吉的恶是人人都厌恶的，李德裕不与他结党，是正的；却忽然引自己深恶的牛僧孺居宰相位，用以抑制李逢吉，和僧孺亲睦起来，可见他的好恶没有一定。李德裕憎恶李宗闵，揭露贡举的私弊来打压他，牵累裴度。裴度不因此存嫌，仍力荐李德裕入相，这是裴度之公。李宗闵和裴度同为被揭发的人，却背离裴度而加以倾陷，其中的起由也难究尽。宗闵、元稹起初都因直言进身，后来都与正人相忤，一争权位，元稹又与李德裕合作打击宗闵。两人行为都不正，内情本就难测。杨汝士自身污浊，本已如此；李德裕却把私怨蔓延到他身上，揭他的过失使他遭贬，让他和裴度、李绅一同受谤，杨汝士到底全忠全邪又不能简单判定。白居易原本是裴度的幕客，却因浮华而和元稹结下胶漆般亲密的关系；至于倾轧裴度这件事，白居易也不能脱身，李德裕却急于引荐他的堂弟白敏中，又是为什么？李训、郑注要逐走李德裕，就推荐李宗闵再做宰相。不久他们又陷害杨虞卿，把李宗闵贬到明州，变得多快！聚散在顷刻之间发生，褒贬因一次怒目便改换。这样忽合忽离、忽正忽邪，怎样分辨？上没有能够折中的是非裁决，下没有固定的善恶公评，整个天下受到颠倒、一同迷乱，智者辨不明，果断者决不了。推究根由，自李绛倚仗忠直而不懂大臣的分寸开始。他与小人平列事君，靠言辞争胜。口齿伶俐的士人闻风争起，舞动两颊，议论一兴，细屑的小事都被举出；权势一移，归附和背离的方向又变。人们糊涂地追逐时起时伏的势位，像浪头翻起反溅，不知最终要到哪里。国家到了这个地步，要拿什么树立纲纪、保全宗庙？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">乱也可能由自命君子者开启</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐、宋以还，败亡一轨，人君尸居太息而未可如何。呜呼！乱之初生，自所谓君子者开之，不但在噂沓之小人也。吕吉甫、章惇之害未去，而首击伊川者，司马公之门人苏轼、苏辙也；奄党之祸未除，而特引阮大铖以倾众正者，温体仁所击之钱谦益也。当王介甫恶二苏之日，体仁陷谦益之时，岂料其速变之如斯哉？烈火焚原而东西不知所极，公忠体国之大臣虑之已早，镇静慎默以赞天子之独断，而人心戢、风俗醇。茍非其人，弗能与于斯也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">尸居：</span>占据职位却无所作为。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">噂沓：</span>聚众喧议、搬弄口舌。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">吕吉甫、伊川、王介甫：</span>分别是吕惠卿、程颐、王安石。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">奄党：</span>宦官及依附宦官的政治集团。奄，同“阉”。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">镇静慎默：</span>处事镇定审慎，不轻率以议论争胜。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从唐宋到后世，败亡都沿着同一条路，君主只能徒居其位而叹息，无计可施。祸乱刚发生时，往往由那些被称为君子的人打开先路，并不只出自喧争的小人。吕惠卿、章惇的祸患还未扫除，最先攻击程颐的却是司马光门下的苏轼、苏辙；宦官党羽的祸患还未铲除，特意引进阮大铖来倾轧正直之士的，却是先前被温体仁打击的钱谦益。王安石厌恶苏氏兄弟时，温体仁陷害钱谦益时，哪里料想局势会这样迅速变化？烈火烧遍原野，东西延展，不知哪里是尽头；而公忠体国的大臣早就想到危害，镇静慎重，少作意气议论，辅佐天子独立裁断，于是人心得以收束，风俗归于淳厚。若不是适任的人，做不到这些。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《读通鉴论》简体录文，范围为卷二十六·文宗二全文。原书各条通常只有序号，本册封面的论题沿用或改写自阅读指南。</p><p>中华典藏“污”作“汙”，“茍”作“苟”。底本“力荐德裕人相”按“入相”义译，未改录文；裴度荐相的事实参《新唐书·李宗闵传》。底本“之倾度”据上下句译，未据猜测补词。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E9%80%9A%E9%91%92%E8%AB%96/%E5%8D%B726#%E4%BA%8C_3">维基文库《读通鉴论》</a>：卷二十六·文宗二（底本文字）</li><li><a href="https://www.diancangwang.cn/lishizhuanji/4f0e7b8678f1/a78b949645bc.html">中华典藏《读通鉴论》</a>：卷二十六·文宗二（对校文字）</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%94%90%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD7">《新唐书》四库全书本</a>：《李宗闵传》，补查裴度、李宗闵与李德裕事迹</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

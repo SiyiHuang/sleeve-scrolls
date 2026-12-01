@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·曹公 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·曹公</h1>
+  <p class="book-meta">南宋　陈亮</p>
+  <p class="book-intro">陈亮承认曹操能打仗，仍认为他没有完整的取天下之计。文章把战场上的奇谋和全局的先后次序分开，随后推演先入汉中、再取荆州会怎样。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>战术与全局取舍</span></a></li><li><a href="#section-002"><span>北方基本平定之后</span></a></li><li><a href="#section-003"><span>陈亮设想先西进、缓取荆州</span></a></li><li><a href="#section-004"><span>先安定关西，再取汉中</span></a></li><li><a href="#section-005"><span>从汉中进取蜀地</span></a></li><li><a href="#section-006"><span>由荆州和东吴归于一统</span></a></li><li><a href="#section-007"><span>为什么先攻荆州失机</span></a></li><li><a href="#section-008"><span>曹操有局部之明，失总体之谋</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">战术与全局取舍</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>善图天下者无坚敌，岂敌之皆不足破哉？得其术而已矣。运奇谋，出奇兵，决机于两阵之间，世之所谓术也。此其为术，犹有所穷。而审敌情，料敌势，观天下之利害，识进取之缓急，彼可以先，此可以后，次第收之，而无一不酬其意，而后可与言术矣。故得其术，则虽事变日异，沛然应之，而天下可指挥而定，汉高帝是也。失其术，则虽纷纷战争，进退无据，卒不免败亡之祸者，项籍是也。至于得术之一二，而遗其三四，则得此失彼，虽能雄强于一时，卒不能混天下于一统。此虽曹公之所为，而有志之士所深惜也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">术：</span>这里兼指临阵用兵的办法和全局的战略安排，陈亮区分二者。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">酬其意：</span>与谋划者的预期相应。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">项籍：</span>项羽，名籍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>善于谋取天下的人没有难以攻克的敌手。难道所有对手都不值一打？不过是掌握了方法。运用奇计，派出奇兵，在两军对阵时抓住机会下决定，这是世人所说的术。这种本领终有用到尽头的时候。能审察敌情，估量敌势，看清天下的利害，分清进取的急缓，知道哪一方可以先取、哪一方可以后取，照次序收取，无一不符合自己的设想，这时才谈得上用术。掌握这种方法，即使事情天天在变，也可从容应付，指挥之间便平定天下，汉高帝就是如此。失去这种方法，即使战争一场接一场，进退都没有依据，最后免不了败亡之祸，项籍就是如此。只得其一二而漏掉其余，便会在这里得到、在那里失去，虽然能称雄一时，最终无法把天下归于一统。这就是曹公的情形，让有志之士深为惋惜。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">北方基本平定之后</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公奋身徒步之中，举义兵，破黄巾，走奉暹，辅帝室，深据根本，号令诸将。于是降张绣，擒吕布，毙袁氏，破乌桓，兵锋所加，敌人授首，盖举无遗策，而北方略平矣。其为患者，荆州二刘，江东孙氏，张鲁擅汉，刘璋据蜀，而关西诸将纷纷不一，此其取之不可以无术也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">奉暹：</span>杨奉、韩暹二人，曾掌汉献帝身边兵权。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">荆州二刘：</span>刘表和刘备。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">擅汉：</span>独占汉中。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>曹公从平民中奋起，举义兵，攻破黄巾军，赶走韩暹、杨奉，辅佐汉室皇帝，从根本上取得有利立足点，号令各路将领。他于是降服张绣，擒获吕布，消灭袁氏势力，击破乌桓。兵锋所至，对手被杀，举事几乎没有遗漏的谋划，北方也基本平定。还留下的祸患，有荆州两刘、江东孙氏、控制汉中的张鲁、占有蜀地的刘璋，以及互不统一的关西诸将。要平定这些势力，就不能不讲究次序和方法。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">陈亮设想先西进、缓取荆州</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫所谓术者，当审敌之强弱难易而为之先后。以势度之，璋、鲁弱而易，其势在所先；孙、刘强而难，其势在所后。夫荆州至近，表又寖弱，而有刘备在焉，故不若留之以恣备之所欲为，而并鲁取璋，以孤其势。然则欲引兵西向，而关中诸将适当其前，则如之何？盖尝考之，关西诸将皆不足畏，所可惮者惟一马超，而公制之非其术，此所以卒为边患，而反为璋鲁之藩蔽也。方腾遂不叶，求还京畿，此其势易服矣。腾之家属尽还宿卫，而独留超，所谓养虎自遗患也。公之意，岂非以其尝辟之不就，今虽召之，而彼未必肯至耶？此亦不思之甚也。且超之所以不就者，以父子俱在关西，未欲独至，而又辟之甚轻，不肯屑就也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">寖：</span>逐渐。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">腾遂不叶：</span>马腾与韩遂不和。叶读 xié，同「协」。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">宿卫：</span>留在宫中或朝廷值守护卫。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">辟：</span>征召任官，读 bì。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓方法，是审察各方敌手强弱、处置难易，然后决定先后。按照当时形势估量，刘璋、张鲁较弱，容易攻取，形势要求先对付他们。孙氏和刘氏较强，难以对付，应当放后。荆州很近，刘表又日益衰弱，但有刘备在那里。不如把荆州暂时放着，任刘备做他想做的事，先吞并张鲁、取得刘璋的地盘，使刘备的势力孤立。但是要引兵向西，关中各将正挡在前面，怎么办？我曾考察这件事，关西诸将原都不值得害怕，唯一可顾虑的是马超。曹公却没有掌握控制他的办法，所以马超最终成为边患，反为刘璋、张鲁挡住曹公。马腾与韩遂不和，请求回京畿时，本来是较容易让他们服从的时机。马腾一家人都到朝廷充任宿卫，唯独留下马超，就是所谓养虎自留后患。曹公心里，难道是因为以前曾征召马超，他没有应召，如今再召也未必肯来吗？这实在很少考虑。马超以前不肯应召，是因为父子当时都在关西，他不想独自前来，征召给的职位又太低，他不屑于接受。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">先安定关西，再取汉中</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及腾既归宿卫，公于此时能以前将军召之，待以厚礼，示以赤心，命统锐卒，常以自随，又使超弟若休、若铁者领腾部曲，而超之果敢，喜立功名，曷为不就？超既就，则关西诸将举无足道。及熙、尚既平，厉兵西向，风谕诸将，使来合势，则韩遂等必不敢叛。纵叛，破之易耳。然后并兵自陈仓出散关，运奇奋击，以讨张鲁，则鲁可平，汉中可有。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">部曲：</span>军队的编制，此处指马腾原来的部属。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">熙、尚：</span>袁熙、袁尚，袁绍之子。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">陈仓、散关：</span>今陕西宝鸡一带的古地与关隘，通向汉中。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>马腾到朝廷担任宿卫之后，曹公如果能以前将军之职召来马超，用厚礼相待，用诚心相示，命他率领精锐、常在自己身边，再让马超的弟弟马休或马铁统领马腾旧部，以马超的果断勇敢和喜欢建功的性格，为何不会应召？马超一旦应召，关西其他将领就都不足为虑了。等袁熙、袁尚被平定，磨兵向西，委婉告谕关西诸将来合力，韩遂等人定不敢反叛，即使反叛，也容易打败。然后合并兵力，自陈仓出散关，用奇谋奋击张鲁，就能平定张鲁、占有汉中。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">从汉中进取蜀地</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>复于此时合张鲁之资，乘汉中之势，整兵临蜀，则刘璋震恐，不能为计，欲召刘备而无所及，备虽至而亦不能御。何者？备非素拊蜀，蜀人方摄吾之威，必不肯信备而拒守。上下异论，又不能为用。璋、备异志而潜相疑，其势必不足以敌我。况荆州用武之国，备必不释以与人，而径入蜀，则璋不得不降也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">素拊蜀：</span>平时不曾抚治蜀地百姓。拊，抚慰。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">用武之国：</span>利于用兵的地区。国在这里指区域。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这时再合用张鲁原有的资财，利用汉中的地势，整顿军队直逼蜀地，刘璋必然震恐，无计可施，想请刘备来已经来不及。即使刘备到了，也不能抵御。为什么？刘备平素没有抚养蜀地百姓，蜀人这时正慑于我军声威，必不肯信赖刘备来固守。他们上上下下议论不一，不能合力为用。刘璋、刘备各有打算，又暗中彼此怀疑，这种态势必定抵挡不住我方。况且荆州是可用兵的重要地方，刘备必不肯放弃给别人而径直入蜀，刘璋不得不投降。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">由荆州和东吴归于一统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>璋降蜀平，分慰郡县，命夏侯渊、张郃守之，而公亲自还邺，整兵向荆，使许洛之兵冲其膺，蜀汉之兵捣其脊，绝吴之粮援，则荆州破，刘备蹙。然后大会诸将，合飨士卒，传檄江东，责贡之不入，命荆州之兵出江陵，蜀汉之兵出巴峡，合攻其上流；一军出广陵，一军出皖城，合攻其下流，使之奔命不暇，而公亲率精兵数万，直抵武昌，则虽有智者，不能为吴谋矣。周瑜、鲁肃虽千百辈，何害也？江东既平，天下一统，分封诸将，抚慰士卒，乃退就臣列，光辅汉帝，招贤礼士，修明庶政，以幸天下，虽西伯之功不能远过。如其不然，亦不害为能一天下也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">许洛：</span>许都和洛阳。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">冲其膺：</span>直击胸口，借指攻击正面。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">西伯：</span>周文王姬昌，商末为西方诸侯之长。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刘璋投降，蜀地平定后，就分头安抚郡县，命夏侯渊、张郃驻守。曹公亲自返回邺城，整顿兵马转向荆州，使许、洛的军队击其正面，蜀地、汉中的兵从后面进攻，断绝吴国的粮食和援军，便能打破荆州，逼迫刘备陷入困境。然后召集诸将，一同犒飨士卒，向江东传檄，责备他们不按时进贡。让荆州兵出江陵，蜀汉兵出巴峡，合攻江东上游。另一路出广陵，一路出皖城，合攻下游，使吴国疲于奔命、无暇应付。曹公亲率数万精兵直抵武昌，即使有智谋之人，也不能为吴想出办法。就算有成百上千个周瑜、鲁肃，又有什么妨碍？江东既平定，天下归于一统，然后分封将领、抚慰士卒，退回臣子的位置，光大并辅佐汉帝，征召贤者，礼遇士人，把各项政务修明而造福天下。就算是西伯的功绩，也不能比他高出很多。即使最后不照这样退居臣位，也不妨说他能统一天下。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">为什么先攻荆州失机</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>彼荀彧智谋百出，而不足以知天下之大计，徒见荆州四达，英雄之所必争，而巴蜀险阻，非图天下者之所急。及熙尚平，遂教之南征荆州，责贡之不入，而不知大略之士常留所必争者以饵敌，而从事乎不足急者以蹙之也。孙权尝告刘备，以巴汉为曹公耳目，规图益州，得之则荆州危。而廖立亦言：先主不先定汉中，走与吴人争南三郡，三郡既失，几亡汉中。则孙、刘之所争，盖亦可见矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">荀彧：</span>曹操重要谋臣。彧读 yù。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">廖立：</span>刘备、刘禅时的蜀汉官员。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>荀彧智谋很多，却还不足以识透天下大计。他只看见荆州四通八达，是英雄必争的地方，认为巴蜀险阻，不是图取天下的人急于取得之地。等袁熙、袁尚平定，他便教曹公南征荆州，责问对方不来进贡，却没想到有大谋略的人常把最容易引起争夺的地方暂行留下，好引诱对手，自己从不被看重的地方着手，来逼迫对手。孙权曾告诉刘备，曹公把巴地、汉中当作耳目，意欲谋取益州，一旦得手，荆州就危险了。廖立也说，先主不先平定汉中，忙着和吴人争南面三郡，三郡一失，差点也丢了汉中。可见孙权、刘备真正争夺的是什么了。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">曹操有局部之明，失总体之谋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖蜀汉者，天下之右臂也；江东者，天下之左臂也。安有人断其右臂，而左臂能全乎？不知断其一臂，而从其中以冲之，则两臂俱奋矣。此曹公所以南失荆，西失蜀，而孙、刘争雄，天下分裂。盖其失止于留马超，取荆州，而患之不可支，卒至于此。故夫取天下之大计，不可以不先定也。且夫曹公未平徐州而先平兖州；未击袁绍，而先击刘备；破张、吕而后图二袁，盖亦得术之一二。然公巧于战斗，而不能尽知天下之大计，故至此而失，亦卒无有以告之者。悲夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">二袁：</span>原文此处泛指袁氏的主要势力。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">蹙：</span>急迫、困逼。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>蜀地、汉中是天下的右臂，江东是天下的左臂。哪里有人把右臂斩断以后，左臂还能全然保住的呢？若不知道先逐一截去其中一臂，从中间进攻，两臂就会一起奋起抵抗。这就是曹公南失荆州、西失蜀地，孙权和刘备又各争雄长、天下分裂的原因。曹公的失误起初不过是放任马超留在关西、先取荆州，祸患却变得无法支持，最终到了这一步。所以谋取天下的大计，不能不先定下来。况且曹公没平定徐州时，先平定兖州。没进攻袁绍前，先攻击刘备。击破张绣、吕布后，才谋取两个袁氏。这些事也确实掌握了一两分合适的方法。可是曹公擅长打仗，未能完全识得天下大计，因此终于失利，也最终没有人把这个分析告诉他。可悲啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>识典古籍四库本《龙川集》卷五《曹公》为底本，取「善图天下者无坚敌」至「悲夫」。与维基文库《酌古论一》转录本相比，「汉中可有复。于此时」「则荆州危而廖立。亦言」两处的句读，本册采用四库电子本的「汉中可有。复于此时」「则荆州危。而廖立亦言」。段题为编者所加，设想的统一路径来自陈亮推论。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SK2596/chapter/1k0aua6v60ox1">《龙川集》卷五《曹公》</a>：四库底本</li><li><a href="https://zh.wikisource.org/zh-hant/%E9%85%8C%E5%8F%A4%E8%AB%96/%E9%85%8C%E5%8F%A4%E8%AB%96%E4%B8%80#%E6%9B%B9%E5%85%AC">《酌古论一·曹公》</a>：断句参校</li><li><a href="https://zh.wikisource.org/zh-hant/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701">《三国志》卷一《武帝纪》</a>：可对读曹操用兵的历史叙事</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

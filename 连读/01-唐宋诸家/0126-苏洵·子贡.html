@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>子贡 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">子贡</h1>
+  <p class="book-meta">北宋　苏洵</p>
+  <p class="book-intro">苏洵以子贡游说列国、救鲁乱齐的故事说明，只奏效一时的办法难以维持。他另设一种方案，并拿汉初诛诸吕的史事作对照。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>智与信怎样取舍</span></a></li><li><a href="#section-002"><span>设想保全鲁国的另一条路</span></a></li><li><a href="#section-003"><span>伐田常之议与汉初诛吕</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">智与信怎样取舍</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君子之道，智信难。信者，所以正其智也，而智常至于不正。智者，所以通其信也，而信常至于不通。是故君子慎之也。世之儒者曰：徒智可以成也。人见乎徒智之可以成也，则举而弃乎信。吾则曰：徒智可以成也，而不可以继也。子贡之以乱齐，灭吴，存鲁也，吾悲之。彼子贡者，游说之士，苟以邀一时之功，而不以可继为事，故不见其祸。使夫王公大人而计出于此，则吾未见其不旋踵而败也。吾闻之，王者之兵，计万世而动，霸者之兵，计子孙而举，强国之兵，计终身而发，求可继也。子贡之兵，是明日不可用也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">信：</span>信用与道义上的可信。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">徒智：</span>单凭智谋。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">可继：</span>可以继续施行或有持续后效。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君子立身，兼顾智与信最难。信用能使智谋归于正当，而智谋常流于不正。智慧能使守信变通通行，而守信也常拘于不通。所以君子慎重对待这两者。世上的儒者说，只凭智谋也能办成事。人们看到纯凭智谋也能成功，就把信用全丢了。我则认为，只凭智谋能办成事，却没法持续。我为子贡使齐国混乱、吴国灭亡而保住鲁国的办法而叹息。子贡是游说之士，只求立一时之功，不把能否继续下去作为要务，所以看不见它的祸患。倘若王公大人也这样谋划，我没见过不转眼就失败的。我听说，行王道的人用兵，考虑万世才行动。霸主用兵，考虑子孙才发动。强国用兵，考虑终身才发兵。都是要求成效可以持久。子贡的用兵之谋，明天就用不上了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">设想保全鲁国的另一条路</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故子贡之出也，吾以为鲁可存也，而齐可无乱，吴可无灭。何也？田常之将篡也，惮高、国、鲍、晏，故使移兵伐鲁。为赐计者，莫若抵高、国、鲍、晏吊之，彼必愕而问焉，则对曰：田常遣子之兵伐鲁，吾窃哀子之将亡也。彼必诘其故，则对曰：齐之有田氏，犹人之养虎也。子之于齐，犹肘股之于身也。田氏之欲肉齐久矣，然未敢逞志者，惧肘股之捍也。今子出伐鲁，肘股去矣，田氏孰惧哉？吾见身将磔裂，而肘股随之，所以吊也。彼必惧而谘计于我。因教之曰：子悉甲趋鲁，压境而止，吾请为子潜约鲁侯，以待田氏之变，帅其兵从子入讨之。为齐人计之，彼惧田氏之祸，其势不得不听。归以约鲁侯，鲁侯惧齐伐，其势亦不得不听。因使练兵搜乘以俟齐衅，诛乱臣而定新主，齐必德鲁，数世之利也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">田常：</span>齐大夫田恒，田氏取代姜齐的关键人物。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">高、国、鲍、晏：</span>当时齐国的大族。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">肘股：</span>手肘和大腿，代指保卫国家的力量。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">搜乘：</span>检阅车乘，整理兵备。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以子贡出使时，我认为鲁可以保存，齐不必乱，吴也不必灭。为什么？田常将要篡位，忌惮高、国、鲍、晏几家，便让他们带兵去攻鲁。替端木赐谋划，不如去见这几家，先为他们的危险表示哀悼。他们一定惊讶地追问，就回答说，田常派诸位的兵打鲁国，我私下哀伤诸位将要灭亡。他们一定再问缘由，就回答说，齐国养着田氏，像人养着一只老虎。诸位对于齐国，就像手肘、大腿对于身体。田氏早就想把齐国吞作口中之肉，一直不敢得逞，是怕你们保卫齐国。如今诸位出兵攻鲁，肘腿都离开了，田家还怕谁？我眼看国身将被撕裂，肘腿也会跟着完了，所以来哀悼。他们必定害怕，向我请教计策。于是告诉他们，诸位调齐军奔向鲁国，到了边境就停下。我替诸位秘密约好鲁侯，使他等待田氏变乱，领兵跟诸位入齐讨贼。替齐人这样盘算，他们怕田氏的祸害，按形势没法不听。我回去同鲁侯约好，鲁侯怕齐兵侵鲁，按形势也不能不听。就让鲁国练兵检阅战车，等候齐国发生变故，诛掉乱臣，安定新君。齐国必感激鲁国，这是可以得益好几代的事。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">伐田常之议与汉初诛吕</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾观仲尼以为齐人不与田常者半，故请哀公讨之。今诚以鲁之众，从高、国、鲍、晏之师，加齐之半，可以轘田常于都市，其势甚便，其成功甚大，惜乎赐之不出于此也。齐哀王举兵诛吕氏，吕氏以灌婴为将拒之，至荥阳，婴使使钩谕齐及诸侯连和以待吕氏变，共诛之。今田氏之势，何以异此？有鲁以为齐，有高、国、鲍、晏以为灌婴，惜乎赐之不出于此也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">不与：</span>不赞同、不追随。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">轘：</span>车裂。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">齐哀王：</span>汉初齐王刘襄，举兵反对诸吕。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">钩谕：</span>通过使者私下勾连、晓谕。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我看孔子认为齐国不追随田常的有一半，所以向鲁哀公请求讨伐。若真以鲁国之众跟从高、国、鲍、晏的军队，再加上齐国的一半，就可以在都市车裂田常。形势多么便利，成效多么重大，可惜端木赐没有想到这里。齐哀王举兵诛诸吕，吕氏任灌婴为将抵抗他。到荥阳，灌婴派使者暗中告知齐及其他诸侯一起结盟，等到吕氏发生变故，再合力诛除。田氏的局势和这有什么不一样呢？在此可以让鲁国发挥当时齐国的作用，让高、国、鲍、晏几家发挥灌婴的作用。可惜端木赐没有想到这条路啊。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷三。四库本同卷「婴使谕齐」较标点本「婴使使钩谕齐」简，今依底本理解为派遣使者私下通报结盟。子贡存鲁之事见《史记·仲尼弟子列传》，孔子请讨田常见《论语·宪问》。从游说齐国四家到鲁、齐合兵，是苏洵拟议的假设方案。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%B8%89%C2%B7%E6%AC%8A%E6%9B%B8%E4%B8%8B">维基文库《嘉祐集》卷三·权书下</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

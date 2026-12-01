@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>安民策第十 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">安民策第十</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">《直讲李先生文集》卷十八 · 十首之十</span></p>
+  <p class="book-intro">李觏按章讲解《诗经·豳风·七月》里的农事生活，指出扰乱耕织的官府事务，最后以垦田、收获和有无冤民提出农政实绩的考核方案。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第十首 · 以农事考地方官</span></a></li><li><a href="#section-002"><span>第十首 · 续1</span></a></li><li><a href="#section-003"><span>第十首 · 续2</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第十首 · 以农事考地方官</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>前志有之：“王法必本于农。”嗟乎！衣食之急，生人之大患也，仁君善吏所宜孳孳也。昔周公遭变，陈后稷、先公风化之所由，致王业之艰难者，七月之诗是也。其一章曰：“一之日觱发，二之日栗烈。无衣无褐，何以卒岁？”此言寒气至矣，人之贵者无衣，贱者无褐，何以终岁乎？“三之日于耜，四之日举趾。同我妇子，馌彼南亩，田畯至喜。”此言夏正之月，始修耒耜，其二月举足而耕，耕者之妇子俱以饷来至于南亩。其见田大夫，又为设酒食焉。言劝其事，又爱其吏也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">七月：</span>见《诗经·豳风》。周公遭变一说出于毛诗解释传统。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">觱发：</span>觱读 bì，这里形容寒风吹动。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">栗烈：</span>寒气凛冽，形容冷甚。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">于耜：</span>修理耕种用的农具。耒耜是古代翻土农具。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">馌：</span>读 yè，给田间劳作者送饭。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">田畯：</span>掌管、督理农事的官。畯读 jùn。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前的记载说，王者的治理必定以农业为根本。衣食之事最为迫切，是百姓生活中的大忧患。仁厚的君主、贤良的官吏都应当为它勤勉。《七月》一诗，就是周公遭逢变故时，陈述后稷、先公教化的来由和建成王业的不易。第一章说：“一之日寒风吹，二之日严寒烈。没有衣衫没有粗毛布，怎么把一年过完？”这是说寒气已经来临，地位高的人没有衣衫穿，地位低的人没有粗毛布穿，要怎样熬过这一年？又说：“三之日修耕具，四之日抬脚下地。同我妇人孩子来，送饭到南田，田官来了很欢喜。”这是说用夏历计算，正月开始修理农具，二月迈足下田，耕者的妻子、孩子都送饭来到南亩。见到管理农事的官，还为他备酒食。诗是说人们既勤勉做事，也爱戴农官。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第十首 · 续1</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其二章则春日既温，仓庚既鸣，可蚕之候，女则遵墙下之径而求柔桑，又感事苦，而有与公子同归之志也。其三章则鵙鸣将寒，丝事毕而麻事起，又染采以为祭服也。其四章则取狐貉为裘，以助女功，既而君臣及民，因习兵俱出田也。其五章则穹窒熏鼠，塞向墐户，以避寒气而居之也。其六章则获稻为酒，以助养老之具，又以瓜瓠麻实、干荼之菜、恶木之薪，以助男养农夫也。其七章则筑场圃，纳禾稼，野功既毕，入治宫中之事，昼取茅，夜索绹，且治野庐之屋，而祈来年百谷于公社也。其八章则藏冰以备暑，国君间于正事，而飨群臣，正齿位也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">仓庚：</span>黄莺一类鸟。春鸣与采桑养蚕时令相关。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">鵙：</span>读 jú，伯劳鸟。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">出田：</span>田同“畋”，这里指外出打猎。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">穹窒：</span>指堵塞屋内空隙。穹有空隙义，窒是堵塞。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">索绹：</span>搓绳。绹读 táo。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">公社：</span>一国或一地公家祭土地神的场所。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第二章写春日已暖，黄莺已鸣，到了养蚕的时候。女子沿着墙下的小路采嫩桑，想到劳作辛苦，又有随公子同归的心愿。第三章写伯劳鸟叫，寒冷将至，治丝毕了，治麻又开始，还把丝麻染色做祭服。第四章写猎取狐狸和貉做裘衣，补助女工。随后君臣和百姓借练兵一同出猎。第五章写堵住孔隙、熏走老鼠，堵住北窗、用泥涂实门壁，以便在屋里避寒。第六章写稻子收割后酿酒，以备奉养老人之用；又备瓜瓠、麻籽、干了的荼菜、质地较次的柴木，用以补给劳作的男丁和农夫。第七章写筑打谷的场地，把禾谷收回仓里。野外的农活完成，便回去处理屋内事务，白天割茅，夜里搓绳，还要修缮野地里的居屋，到公社祭祀以祈求来年百谷丰收。第八章写储藏冰以备暑天使用，国君趁政务之闲宴请群臣，依年龄和位次排好座席。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第十首 · 续2</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是圣人为邦，使民男女相助，以业衣食，田官临视，与在陇亩。叙其伤悲，时其嫁娶，果菜必备，室庐必葺，忧思勤苦，如此之至。因其闲暇，然后讲武事，养耆老，飨群臣，正齿位，礼义以兴，王业以成。豳有雅、颂，不其至哉？今天下之广，生民之庶，天子坐乎法宫之中，责成于诸吏之近民者，果尽得人邪？狃富贵者，以田野为鄙事；嗜儒雅者，以离俗为清贤。奸赃庸暗，复甚于此，纤悉之谈，何自入哉？或狱讼不决，经年逮捕；或功役繁兴，连头驱掠。闾里之内，烦费百端，夺其农耕，乱其蚕织，往往而是也。此其无故，事有可假，法有可诬也。诚申命四方，以吏课为后，以农政为急，劝农之官交举其职，时行属县，问民疾苦，土田垦辟，稼穑蕃滋，百姓乐业而无冤人，则书以为功。反是则劾以为罪，或几乎农时不违而颂声可作也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">豳有雅、颂：</span>《周礼·春官·籥章》有豳雅、豳颂，李觏借此形容《七月》之风与礼乐诸体相通。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">法宫：</span>君主正式处理政务的宫殿。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">狃：</span>读 niǔ，习惯、惯于。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">吏课：</span>对官吏政绩的常规考核。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">稼穑蕃滋：</span>庄稼繁盛滋长。稼为耕种，穑为收敛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人治国，使百姓的男女相互协助来经营衣食，让农官亲临巡视，同他们在田间。理会他们的悲苦，使他们的婚嫁合时，果品蔬菜必定齐备，住屋必定修好，对他们的生活忧虑思量、勤劳用心，到了如此地步。等到百姓农闲，才演习武事、奉养老人、宴请群臣、按年龄和身份排位置。礼义因而兴起，王业由此建立。因此《豳》声兼有雅、颂，岂不达到了极高的境界？如今天下广大，百姓众多，天子坐在正式理政的宫殿里，要求接近平民的官吏做成政事，那些职位果真全都用得其人吗？习于富贵的人，把田野的事当作鄙陋；喜好儒者风雅的人，以远离日常生活为清高。有些人贪赃、庸劣、昏昧，比这还严重，细微的民情怎么传入他们耳里？有的是诉讼不能判决，逮捕牵连多年；有的是工程和徭役一齐兴办，把人们一连串地驱赶强征。乡里承受的扰累开支百般过多，占去了耕作时日，打乱了养蚕纺织，常常如此。找不到真正的必要缘故，是因为事务可以借名，法令可以曲解。诚望向四方再明示君命，把通常的官吏考课放在后面、把农事政务作为急务，劝农官相继履行职责，按时巡行所属各县、询问百姓疾苦。地开垦了，庄稼长盛了，百姓安心从业而没有蒙冤的人，就记为政绩。情况相反，就以罪弹劾。这样或能接近不违农时的治境，赞颂之声也能兴起了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册完整收录卷十八《安民策》第十首。底本采用《四部丛刊》影江南图书馆藏明刊本《直讲李先生文集》，取识典古籍录文，参照卷十八另一录本及《四库全书》本《旴江集》。统一常用简体与部分异体，标点、分段、今译与注释由本稿编订。</p><p>底本两称“其三章”，依《诗经·豳风·七月》章次改前一处为“其二章”。“饷来”的“来”据语意订正，底本录作“耒”。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK196/chapter/SBCK196_138">《安民策》第十首底本</a>：识典古籍所录四部丛刊本单篇。</li><li><a href="https://zh.wikisource.org/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十八">《直讲李先生文集》卷十八</a>：四部丛刊影江南图书馆藏明刊本录文，检核全卷与十首次序。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第3册书影</a>：中国国家图书馆藏明刊本书影，卷十八至十九在此册。</li><li><a href="https://www.shidianguji.com/zh/book/SK2344/chapter/1kfojx1j2h7vf">《旴江集》卷十八</a>：《四库全书》本对校。</li><li><a href="https://zh.wikisource.org/zh-hans/詩經/七月">《诗经·豳风·七月》</a>：核对引诗及八章先后。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

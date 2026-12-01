@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>富国策第二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">富国策第二</h1>
+  <p class="book-meta">北宋　李觏</p>
+  <p class="book-intro">李觏把粮食和税收增长缓慢归因于耕作粗疏与荒地未垦。他提出限制兼并、引人归农和以爵赏垦田，区分既有田产与新开荒地的用途。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>田与税的问题</span></a></li><li><a href="#section-002"><span>井田、代田和迁徙</span></a></li><li><a href="#section-003"><span>土地集中怎样使耕作粗疏</span></a></li><li><a href="#section-004"><span>抑末、限田与耕作人手</span></a></li><li><a href="#section-005"><span>奖赏新垦田</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">田与税的问题</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>民之大命，谷米也；国之所宝，租税也。天下久安矣，生人既庶矣，而谷米不益多，租税不益增者，何也？地力不尽，田不垦辟也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">大命：</span>赖以生存的根本。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>百姓生存最要紧的东西是粮米，国家的宝藏是租税。天下长久安定，人口已经很多，粮米和租税却没有随之增长，这是什么原因？地的生产潜力还没有尽量发挥，荒地也没有充分开垦。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">井田、代田和迁徙</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>周制井田，一夫百亩，当今四十一亩有奇。人无易业，而一心于农，农时不失，农功不粗，则地力可尽也。既又赋之以莱，或五十亩，或百亩，或二百亩，课其余力，治其旷土，则田可垦辟也。经界既毁，王法弗复，然犹能者时出焉。李悝为魏文侯作尽地力之教，以为地方百里，提封九万顷，除山泽邑居参分去一，为田六百万亩。治田勤谨，则亩益三斗，不勤，则损亦如之。“地方百里之增减，辄为粟百八十万石矣”。汉搜粟都尉赵过能为代田，一亩三畎，一夫三百畎，而播种于畎中，苗生叶以上，稍耨陇草，因隤其土以附苗根。盛暑陇尽而根深，能风与旱，一岁之收，常过缦田一斛以上，善者倍之。此尽地力之效也。孝景诏曰：“郡国或硗狭，无所农桑。或地饶广，荐草莽水泉利，而不得徙。其议民欲徙宽大地，听之。”此垦田之意也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">02　</span><span class="note-term">莱：</span>配给农户的荒闲地或轮休地。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">提封：</span>按疆界总计。《汉书·食货志》有引。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">畎、缦田：</span>畎（quǎn）是田间小沟。缦田指不作畎垄的平作田。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">硗、荐：</span>硗（qiāo）是土质坚硬瘠薄。荐指丰茂的草。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周代的井田制度，每一户配田一百亩，相当于今制四十一亩多一点。人不随意改换行业，专心务农，不误农时，耕作得精细，就能尽用地力。再分给人荒闲地，或五十亩，或一百亩，或二百亩，督促各户用其余精力耕治空地，这样就能把田开垦出来。旧有的田界毁坏以后，王者的法度没有恢复，却仍时有能人出现。李悝替魏文侯制定尽用地力的法令，认为纵横一百里的地区，按边界合计九万顷，山川湖泽和城邑住宅约去掉三分之一，余六百万亩耕田。认真治田，每亩可以多收三斗。不认真耕作，也按同一数目减收。纵横百里之内，增收或减收动辄就有一百八十万石粮食。汉朝搜粟都尉赵过推行代田法，每亩开三条沟，每夫所种地共有三百条沟，把种子播在沟里。苗长出叶子以后，渐渐锄去田垄的草，再把垄土推下去附在苗根周围。到盛夏时垄土已平，根也深了，能经受风和旱。一年的收成通常比平作田多一斛以上，种得好的增收还可加倍。这是发挥地力的成效。汉景帝的诏书说，有的郡国土地贫瘠狭小，没有可耕种和养蚕的地方，有的土地富饶广阔、水草丰美、泉水便利，百姓却不能迁入。应议定让民众自愿迁入宽阔地区的办法。这是促进开垦的意思。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">土地集中怎样使耕作粗疏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今者天下虽安矣，生人虽庶矣，而务本之法尚或宽弛，何者？贫民无立锥之地，而富者田连阡陌。富人虽有丁强，而乘坚驱良，食有粱肉，其势不能以力耕也，专以其财役使贫民而已。贫民之黠者，则逐末矣，冗食矣。其不能者，乃依人庄宅为浮客耳。田广而耕者寡，其用功必粗，天期地泽风雨之急，又莫能相救，故地力不可得而尽也。山林薮泽原隰之地，可垦辟者往往而是。贫者则食不自足，或地非己有，虽欲用力，末由也已。富者则恃其财雄，膏腴易致，孰肯役虑于菑畬之事哉？故田不可得而垦辟也。地力不尽，则谷米不多；田不垦辟，则租税不增，理固然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">浮客：</span>依附他人庄宅、户籍不固定的佃客。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">末、冗食：</span>末指在重农论述中被列为末业的工商业。冗食指无固定生产而仰赖别的生计。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">菑畬：</span>菑（zī）指初垦的田，畬（yú）指垦田数年之后的熟地，这里泛指开垦和熟治。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今天下稳定，百姓众多，鼓励务农的法令却仍有松弛的地方，怎么会这样呢？穷人无立锥之地，富人的田连成大片。富人虽有强壮的劳动力，却乘好车，驾好马，吃精米与肉食，情势使他们不能下力气耕种，只凭财力雇使穷人。穷人中聪明机巧的转去经商、做工，或成为无固定生产而仰食于人的人。其余无能为力的，只得依附人家的庄宅做佃户。田多而耕作的人少，用功必然粗疏，遇上农时紧迫、土地水分或天气风雨的变化，更没有足够人手互相补救，地力就不能发挥到尽头。山林、水泽、高地、低地里，可开垦的所在到处都有。穷人连饭也吃不饱，或者土地不归自己，想出力也没有办法。富人仗着财力雄厚，肥田容易买到，谁肯费心治新地呢？所以可耕的地开辟不了。地力没充分发挥，粮米就不多。荒地没有开出来，租税就不增加。这是势所必然的。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">抑末、限田与耕作人手</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今将救之，则莫若先行抑末之术，以驱游民。游民既归矣，然后限人占田，各有顷数，不得过制。游民既归，而兼并不行，则土价必贱，土价贱，则田易可得，田易可得，而无逐末之路，冗食之幸，则一心于农，一心于农，则地力可尽矣。其不能者，又依富家为浮客，则富家之役使者众，役使者众，则耕者多，耕者多，则地力可尽矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">限人占田：</span>限制各家占有既有田产的数量。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今若要补救，不如先采取限制末业的措施，把游民驱归农业。游民归农之后，再限制每家占有的田地，规定各自可以有多少顷，不能超过限额。游民回到农业，土地兼并又无法继续，地价必然下降，田便容易获得。既容易得到土地，又没有依靠末业、侥幸不劳而食的路可走，人就会一心务农。一心务农，地力就能充分发挥。还不能自立的人便依附富户做佃户，富户能雇的人多，耕地的人手也多，这样也能充分发挥地力。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">奖赏新垦田</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然后于占田之外，有能垦辟者，不限其数。昔晁错言于文帝，募天下入粟县官，得以拜爵。今宜远取秦汉，权设爵级，有垦田及若干顷者，以次赏之。富人既不得广占田而可垦辟，因以拜爵，则皆将以财役佣，务垦辟矣。如是而人有遗力，地有遗利，仓廪不实，颂声不作，未之信也。管子曰：“与之在君，夺之在君，贫之在君，富之在君。”惟上所裁择。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">占田之外：</span>本策分别处理既有田产的兼并和荒地垦殖。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">拜爵：</span>授予爵位，和任命实际官职有别。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>在限制占田之外，还应让能够开垦荒地的人不限数量。往昔晁错向汉文帝建议，募人向官府缴纳粮食，达到数量就能授爵。今天可以借鉴秦汉制度，暂设不同爵级，垦田达到规定顷数的人按级次受赏。富人不能大举买占旧田，却可以新开荒地，垦荒还能取得爵位，那么他们都会拿钱雇人，竭力开荒。照这样办，如果还存在没用到的人力、土地没有利用的好处，仓廪还不充实，民间还没有赞颂之声，我不能相信。管子说，给予在君主，夺去在君主，使人贫乏在君主，使人富裕也在君主。望皇上裁决选用。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册收《富国策》十篇中的第二篇全篇。以《四部丛刊》所收明成化刊本《直讲李先生文集》卷十六为底本，并以《四库全书》本《旴江集》卷十六校读，转简并整理分段、标点。分节标题为编者所加。</p><p>「苗生叶以上」据四库本及《汉书·食货志》补「上」。「一夫三百畎」与《汉书》引文相合，依底本保留，四库本「一夫」作「二夫」。据四库本读「倍」「驱」，以通用文字写「隤」。篇中斗、斛、石、亩、顷等系古代度量。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK196/chapter/SBCK196_108">《直讲李先生文集》卷十六·富国策第二</a>：底本文字及影像</li><li><a href="https://zh.wikisource.org/zh-hant/%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E5%8D%81%E5%85%AD">《直讲李先生文集》卷十六</a>：同版录文，复核分篇和字词</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%97%B4%E6%B1%9F%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B716">《旴江集》卷十六</a>：四库本，供核对异文</li><li><a href="https://commons.wikimedia.org/wiki/File:NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第三册</a>：中国国家图书馆藏本扫描，含卷十六</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

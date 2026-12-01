@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>论开诚之道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论开诚之道</h1>
+  <p class="book-meta">南宋　陈亮<span class="book-subtitle">《中兴五论》组篇之 3／6</span></p>
+  <p class="book-intro">本篇属于指南所列《中兴五论》。从「论开诚之道」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>论开诚之道</span></a></li><li><a href="#section-002"><span>论开诚之道｜授官不交责，无以得贤</span></a></li><li><a href="#section-003"><span>论开诚之道｜真正的人才不靠爵禄招来</span></a></li><li><a href="#section-004"><span>论开诚之道｜任事须交权并责成</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">论开诚之道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣尝观自古大有为之君，慷慨果敢而示之以必为之意，明白洞达而开之以无隐之诚。故天下雄伟英豪之士，声从响应，云蒸雾集，争以其所长自效，而不敢萌欺罔之心；截然各职其职，而不敢生不满之念。故所欲而获，所为而成，而卓乎其不可及也。仰惟陛下英睿神武，出于天纵，嗣承大统，于今八年，天下咸知其为真英主矣。而所欲未获，所为未成，虽臣亦为陛下疑之也。夫慷慨果敢，陛下固示之以必为之意矣，而天下之气索然而不吾应，或者明白洞达，开之以无隐之诚者，容有未至乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">云蒸雾集：</span>云气蒸腾，雾气聚集，比喻人才一时聚拢。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">各职其职：</span>各人按所任职分履行职责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣看古来大有作为的君主，慷慨果断，向人显示必定要有所作为的意志，又明白通达，敞开心意，毫不隐瞒。因此天下豪杰响应，像云雾聚集，争着以自己的长处效力，不敢生出欺骗的心，也能分明地各尽其职，不敢生出不满。于是所求能够得到，所做能够办成，他们的成就超卓不可及。仰想陛下英睿神武，出于天赋，继承帝位已经八年，天下都知道陛下是英明的君主。然而要得到的未得，要做成的未成，臣也为陛下疑惑。若说慷慨果断，陛下已让天下看见一定要有所作为的意志，可天下的士气索然，毫不响应。莫非陛下在明白通达、敞开心意、毫不隐瞒这方面，还有未能做足的地方吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">论开诚之道｜授官不交责，无以得贤</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫任人之道，非必每事疑之而后非无隐之诚也。心知其不足任，而姑使之以充吾位；使之既久，而姑迁之以慰其心。身尊位大，而大责或不必任；职亲地密，而密议或不得闻。听其言，与之以位而不责其实；责其实，迫之以目前而不待其成。陛下自度任人之际，颇亦有近于此者乎？如或近之，则非所谓明白洞达，开之以无隐之诚也。故天下懦庸委琐之人，得以自容而无嫌；而狂斐妄诞之流，得以肆言而无忌。中实无能，而外为欺罔；位实非称，而意辄不满。平居则何官不可为，缓急则何人不退缩？是宜陛下当宁而叹天下人才无一之可用，而谓书生诚不足以有为，则非陛下之过也，天下之士有以致之耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">充吾位：</span>姑且把人用来填补官缺。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">狂斐：</span>言辞狂放，欠审或过分。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">当宁：</span>君主临朝受事。宁读 zhù。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>任用人的问题，并不是每件事都对臣下起疑才算没有坦诚。心知某人不胜任，却暂时任他占住位置。用他久了，又姑且升迁他来安慰其心。身分尊、职位高，重大责任却未必要他承担。担当近职、位置机密，却或许听不到机密的商议。听信他的言辞，给他职位却不问实绩。一旦要求实绩，又逼他当下拿出结果，不等他做成。陛下自己想想，在任用人的时候有没有近于这样的？如果有，就不能说是明白通达，敞开心意毫无隐瞒。这样天下怯弱平庸、见识狭小的人，便可保住自己而不被嫌弃。狂妄荒诞之徒，可以肆意说话而毫无忌惮。内里没有本事，对外施行欺骗。职位本不相称，心意动辄还不满足。平日什么官都觉得可以做，一到紧急关头，哪个不退缩？难怪陛下临朝时，感叹天下人才没有一个可用，说书生确实不足以做成大事。造成这种状况，天下的士人也有责任。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">论开诚之道｜真正的人才不靠爵禄招来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，何世不生才，何才不资世？天下雄伟英豪之士，未尝不延颈待用，而每视人主之心为如何。使人主虚心以待之，推诚以用之，虽不必高爵厚禄，而可使之死，况于其中之计谋乎？人主而有矜天下之心，则虽高爵厚禄日陈于前，而雄伟英豪之士有穷饿而死尔，义有所不屑于此也。夫天下之可以爵禄诱者，皆非所谓雄伟英豪之士也。陛下勿以其可以爵禄诱，奴使而婢呼之。天下固有雄伟英豪之士，惧陛下诚心之不至而未来也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">延颈：</span>伸长脖子等待，形容盼望。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">矜天下：</span>矜夸自重而傲视天下。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>然而哪个时代不出人才，哪个人才不愿效力当世？天下英豪之士，始终伸长脖子等候任用，但每每要看君主以什么心意对待他们。君主若虚心相待、以诚任用，即使不必给高爵厚禄，也可以让他们效死，何况让他们献出心里的计谋？如果君主存心矜夸，傲视天下，即使每天陈列高爵厚禄，英豪之士甘愿穷饿至死，也有道义上不屑做的事。凡可用爵禄引诱的人，都不是真正的英豪。陛下不要因为这些人可用爵禄引诱，就把士人像奴婢一样呼唤役使。天下本有英豪，只怕陛下诚意未至，因此还没有来。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">论开诚之道｜任事须交权并责成</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣愿陛下虚怀易虑，开心见诚，疑则勿用，用则勿疑。与其位，勿夺其职；任以事，勿间以言。大臣必使之当大责，迩臣必使之与密议。才不堪此，不以其易制而姑留；才止于此，不以其久次而姑迁。言必责其实，实必要其成。君臣之间，相与如一体，明白洞达，豁然无隐，而犹不得雄伟英豪之士以共济大业，则陛下可以斥天下之士而不与之共斯世矣。不然，臣恐孤陛下必为之心，沮天下愿为之志，两相求而不相值也。以陛下英睿神武之资，视古之贤主，无所不及而有过之者，而其效乃尔，此臣所以区区爱君之心不能自已，而辄献其愚忠，惟陛下裁幸。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">易虑：</span>以平易、无猜之心看待人事。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">间以言：</span>听信言语而破坏相互信任。间读 jiàn。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">久次：</span>任职已久，具有按资历递升的条件。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣愿陛下放开胸襟，平心看待人才，推开心意、显示真诚。有疑心便不用，用了就勿再疑。既给职位，就别夺去职权。既交付事务，就不要听人离间。大臣一定要使他承担重责，亲近的臣子一定要使他参与密议。能力不够的，不因容易控制就姑且留任。才干到此为止的，不因任职已久就姑且迁升。有了言论必问实际行动，已有实际行动便务求它办成。君臣相处如同一体，明白通达，毫无隐瞒，而如果这样仍得不到英豪之士共同成就大业，陛下才可以斥去天下士人，不同他们活在一个世道里共事。若不如此，臣怕辜负了陛下必欲有所作为的心，挫折了天下愿为有所作为的志，两方互相寻求却不能相遇。陛下的英睿神武，同古代贤主相比，无所不及，有的还超过他们，可取得的效果竟是这样。臣爱君的一点心实在不能自止，因而献上愚忠，惟望陛下裁察。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《论开诚之道》。</p><p>组篇导读　陈亮在序中提出，治国有大体，谋敌有大略。五篇分别讨论中兴全局、以诚任人、君主掌要、激励群臣、厘清君臣责任。组末附陈亮自跋。</p><p>组篇校读　据《四库全书》本《龙川集》卷二，参校《龙川文集》影印第21至30页（所链 PDF 第79–88页）与史朝富编刻《龙川先生文集》。影本卷二先以「中兴论」总标这一组文章，下列《中兴五论序》和五篇正文，末附陈亮自跋。组篇照此篇界。四库所改「敌主」「边地」「外裔」等称谓，保留底本；影本分别用「虏酋」「狄」「夷狄」。据影本校「可跷足」「纵虏人」「及光、黄」「荆襄之帅」「四川之帅」「臣謏人也」「己丑岁」「自视其几矣」等。最后一篇附记两处引《孟子》的句子见影本，史朝富本录文第二引有漏。段标题为编者所加。正文关于军队进退属于陈亮就宋、金战局提出的历史设想。</p><p>注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SK2596/chapter/1k0aua3jiehvt">四库本《龙川集》卷二《中兴五论序》</a>：底本，后续篇章可逐篇导航</li><li><a href="https://www.shidianguji.com/book/SK2596/chapter/1k0aua3jieuix">四库本《龙川集》卷二《中兴论》</a>：首篇底本</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/3/3c/SSID-13149741_%E9%BE%8D%E5%B7%9D%E6%96%87%E9%9B%86_1.pdf#page=79">《龙川文集》卷二影印</a>：第79–88页存五篇、序、跋</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902346848044/chapter/1lozqgb9mep0o">明刊《龙川先生文集》卷二</a>：篇界与传本参校</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%AE%8B%E5%8F%B2/%E5%8D%B7436#%E9%99%B3%E4%BA%AE">《宋史》卷四百三十六《陈亮传》</a>：记《中兴五论》呈进及不得答复</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

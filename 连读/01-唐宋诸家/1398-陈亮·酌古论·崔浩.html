@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·崔浩 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUoAA8AAAAACiAAAATVAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYQ9GyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGGxQJUZRMTorg54FtLHX4SIqQDFYeWGWVKhNMsv+gxPP/3u7bl2GiE+1EFlSnjDNIOd9fa7893BPzMPvqiHjav/dObM+BLBoKQ2jkCsRTXn297miw+yXoLPDoZBz/V2tqb+dUVOaNuPE/ES7KRri47IX2L6AAoEQSwbNujCqxQtB1rSwL7fqoTZNbNBY2V+j6ma+9kCA6hahJ67Z1cEGW9yfXIJXDRZ1UTmrJZFkxld2MXvihvkUqWhA0TcZNmvVTAnWzLn2GvBHmeUKtRJgLNRnRdDGpHq0/XxWRu9y0Bra+yMZMIux7GCIeo6kRkselbz7C5+fU8tb39j228pMmJLyXql4WL+uSYHYvm3jZlZdDexmNSOGgflo53Dv02sxemEqbdgRzZINEcNK9l8J9GMznbQ3mdZ+kwhaxkvtM+T544zU/93tcg9yLVyCj2NOIrBiCgndAnO9GrxI5f+KFiufkORn+D1LKja9yOF+pKTQaziJE1IUgLUGbOpAOWz6ywf6Vn42NolK5UV/kP7//PzwiIlbGGQvMAKmygqBE1OXkp6EN6WJjbr5xK7o37PXTN05dNWvvgd1Hdx13otfuherbRx7tfbrjfoPNGYdFUjeNlKyY13Ef2m7P6J50jd3m9sTa9+VIcsvN03eOWzfVtW9cfrH/6emiN2u877122449mzeWPd7k+cCfjlvrTqSdtfS0+dUtl/PGL9jr9q89sGZvo60ZJ9eSl7s1/Z27Z+rGGbsO7ji59ZTzpbS1uI8ZaejG0zWxvWa3C1lrrq2+v+J651U5s0VmNnHHWQv7zu82v48TvRxpm9OfjBLxpfJyBvOv9E6n9nJB5wupw1PT/k+3OHhlGkQkVbrIpHzuJPvXvXTq2NG/rAAC+MlKdmS6nuZgACQAQFtYl/rTmZfn5Xl5Xp6Xn658V8DJWj+WlZigFquOQBP8K+lOaakHKmByYHYYSIMWx9ukZpVA+ip6ZGIhjIWSExAAlUO9BXJiIaBHAqAADaRFI5FmkBMMJo0qgQRgceU/AnBVJVa1VzUX90hR9Z+j9Q+ANyeXlwtPaZw4Ufd0A0CjaNzJWBj/AI3+0JjM+h4CHJAQqK+6KC1BAT5GoxHDB7SFPCHkpa1QJDNxsi6fbITCpC/zhaUb8C+62xv/WXqkaqc/ICEmLmUFKBHeBKwScXUIzFP4fLaC6BF/yERQ6keIYDhT1IKIcwaEQgicY1ycweABOyjLGSQLGCjXFeTyqDgLSIiIiUkpUnA+RqBQ8ThF8PZxOUUmSofk3hL0CDuidEgZ1JQRk2Q3DLigcUGhMtW2cPJz4Bwk9cAWu3cSH25QMcjiQSIQsIiQC/gUB8R2HeDEMbvJkAGmHnQEy8O6AuJ4PH/AUIlY87mtdQGfJ/AEoBv9pFXnwG5jEljLR4Dl7a/turDj2KWLUL/qzJlVR4ldm11sf+wMWHfsyEZD2PUfUWALN91vgX27VBwigVQnSXdJyZRthPJA8VJNZSYM6kZFTF59hO5tBhIujfKaNhiV1CABDOf0lgUoWRJugxn0hPF7bvSL8wBJa32UrxoyLuwCLOxcD55wAdcfcEMBcTNGcaeLXIAJDxOYbEh4IhwThoipcVlUgIYDjQ5szmcJ3bMQ/njw5mTvMFcXEQcyBgAA) format("woff2");unicode-range:U+3B0B;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·崔浩</h1>
+  <p class="book-meta">南宋　陈亮</p>
+  <p class="book-intro">陈亮从崔浩预判北魏征柔然的得失入手，解释他如何据常情识别战机，再用唐太宗的不同决断作比较。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>所谓奇智</span></a></li><li><a href="#section-002"><span>预料征柔然的胜败</span></a></li><li><a href="#section-003"><span>见机与决断</span></a></li><li><a href="#section-004"><span>以唐太宗作对照</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">所谓奇智</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之所谓英雄之士者，必有过人之智。两军对垒，临机料之，曲折备之，此未足为智也。天下有奇智者，运筹于掌握之间，制胜于千里之外，其始若甚茫然，而其终无一不如其言者，此其谙历者甚熟，而所见者甚远也。故始而定计也，人咸以为诞；已而成功也，人咸以为神。徐而究之，则非诞非神，而悉出于人情，顾人弗之察耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">料：</span>估量形势，判断对手会怎样行动。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">谙历：</span>对阅历所及之事熟悉而有经验。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">诞：</span>夸大而不近实情。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">顾：</span>只是。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古人说的英雄豪杰，一定有超过常人的智慧。两军对阵，到了交手关头再估量对方，把各种情况逐一防备起来，还不算真正的智慧。天下有非凡智慧的人，筹划于方寸之间，便能在千里之外取得胜利。起初事情好像很茫然，到头来却没有一件不合他所说的。这是因为他对已发生的事了解得十分透彻，对未来看得很远。所以他刚定下计谋时，人人都觉得他说大话。成功以后，人人又觉得他神机妙算。慢慢探究其中缘故，既没有说大话，也没有什么神奇，完全可以从人之常情中得到解释，只是众人没去细察罢了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">预料征柔然的胜败</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫崔浩之佐魏，料敌制胜，变化无穷，此其智之不可敌，虽子房无以远过也。而其料柔然，尤为奇中。方太武将议出征，众皆难之，浩肆辩诘之，力遂其行，且告人曰：必克，但恐诸将琐琐，前后顾虑，致不能尽举耳。已而果然。使浩临机料之可也，而能先事料之者，此果何术哉？吾尝论之，古之善料敌者，必曰攻其所不戒，击其所不备。柔然去魏数千里，恃其绝远，守备必懈。吾卒然以兵临之，所谓迅雷不及掩耳，震电不及瞑目，彼将望风失措矣。此浩所以决知其克也。然柔然之人，贪而无亲，轻而不整，胜不相逊，败不相救，一夫先奔，万夫争溃，此其习俗然也。魏师乘胜而进，势如风雨，所至奔败，鸟窜兽伏，各逃其死。柔然计穷气沮，数日之间，众未及聚，谋未及生，徬徨四顾，而莫知所以为御。使连兵急进，以势迫之，此虽犯天下之至危，而可以得志。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">子房：</span>汉初谋臣张良的字。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">柔然：</span>活跃于北魏时期的北方部族和政权。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">太武：</span>北魏太武帝拓跋焘。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">尽举：</span>此处指一举完全制服柔然。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>崔浩辅佐北魏，估量敌情、谋取胜利，办法变化无穷。他的智谋无人可敌，即使张良也不能远远超过。他对柔然的预测尤其准确。北魏太武帝将要商议出征时，众人都认为很难办，崔浩竭力反驳他们，促成出征，又告诉人说：「一定能取胜。只怕众将拘于细节，瞻前顾后，不能把敌人全都拿下。」后来果然如此。假如崔浩是到了临阵时才作判断，还容易理解。但他能在事情发生前就作出判断，究竟凭了什么方法？</p><p>我曾讨论过这个问题。古代善于判断敌情的人必会说，要攻对方不曾警戒的地方，打对方未作准备的地方。柔然离北魏几千里，倚仗路远，守备一定松懈。我突然出兵，犹如迅雷到来不及掩耳，闪电打下不及闭眼，对方只望见军威就会不知所措。这是崔浩断定能够取胜的根据。然而陈亮认为柔然人贪于利而互不亲近，轻躁而队列不整，胜时不肯相让，败时不相救，一人先逃，万众争相溃退，是他们习俗使然。魏军乘胜进发，势如疾风骤雨，所到之处对方便败走，像鸟兽一样四处逃窜躲藏，各自求生。柔然计穷气馁，几天内集不起人马、想不出计策，慌忙四顾，不知用什么办法抵御。如果连续推进，以军势逼迫他们，即使冒着极大风险，也可以实现目标。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">见机与决断</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然是举也，唯明者为能必之，唯断者为能行之。不明则利害显然而不见，不断则可否犹豫而不决。夫投机之会，间不容发，有是二者，而何能投机哉？太武之用兵，动顾万全，而其将若长孙翰、刘洁、古弼之徒，虽不为无谋，而皆不能用权以求胜。故机会在前而或失之者有矣。此浩之所为深忧也。是以先事料之，言如有形，庶临机之际，或因吾言而能有所决，则举一国犹揭虚耳，其功可胜道哉！太武卒失其机，使贻后悔。彼非不知势之可进，而自顾进军数千里，穷其巢穴，人或死战，或因险以要我，或设伏以待我，其害殆未可以一二既，不若全军而止，他非所忧。此则太武与诸将之意也。而不知事固有随机立权者，乌可以琐琐顾虑哉！故夫浩之所料，虽曰奇中，要之皆出于人情，而太武失之耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">必：</span>断定；这里指有把握。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">投机：</span>抓住合适的时机。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">揭虚：</span>取空处，形容轻而易举。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">既：</span>尽。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">立权：</span>因一时形势，制定灵活的办法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这样的行动，只有明察的人能有把握，果断的人能做到。不明察，利害已经显露仍看不见；不果断，在可行与不可行之间犹豫，拿不定主意。抓住时机的机会不容丝毫迟疑，有这两种毛病，怎能把握住？太武帝用兵动辄要顾虑万无一失。他手下长孙翰、刘洁、古弼等人虽不能说没有谋略，却都不能临机变通求胜。因此机会就在眼前，有时也会丢掉。这是崔浩深深忧虑的事。所以崔浩事前就作出估量，把形势说得仿佛看得见，希望一到关键时刻，他们或许能据此作出决断。那么取一国简直像从空处取物般容易，这样的功业还说得尽吗？</p><p>太武帝终于失去了机会，留下后悔。他并非不知道按当时形势可以推进，而是想到军队已经开进数千里，若径入敌人巢穴，对方可能拼死作战，也可能凭险截击，或者设下伏兵等我；其中风险不是一两句话说得完的。不如保全军队就此止步，其余便不足为虑。这就是太武帝和众将的心思。他们不明白有些事本该临机作出权宜决定，岂能被琐细的顾虑拖住！所以，崔浩的判断虽说惊人地准确，归根结底全出于人之常情，只是太武帝错过了时机。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">以唐太宗作对照</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐太宗伐薛仁杲，既破宗罗㬋于浅水原，遂以二千骑进逼城下，仁杲遑遽出降，盖以权术迫之也。太宗亦尝为诸将言之。太宗之智，则浩之故智也。或用或不用，成败之所不同欤。嗟夫！此英豪之权术，前人秘之，而吾独论之者，吾恐后世之以浩为神也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">薛仁杲：</span>隋末群雄薛举之子，继其父据陇右，后降唐。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">宗罗㬋：</span>薛仁杲麾下将领。㬋与喉同音，读 hóu。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">浅水原：</span>今陕西长武一带。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">遑遽：</span>慌张急迫。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐太宗攻打薛仁杲，先在浅水原打败宗罗㬋，随即带两千骑兵逼到城下。薛仁杲慌忙出城投降，大概是这种灵活决断给他造成了压力。太宗也曾向众将说明这件事。太宗在这一点上的智慧，正是崔浩早已具备的智慧。一方采用，一方没有采用，这大概就是成败不同的缘故。唉，这种杰出人物临机处置的办法，前人秘而不言，我偏要把它说出来，因为我担心后世把崔浩看成神人。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为识典古籍所录四库本《龙川集》卷八《崔浩》。正文从「古之所谓英雄之士者」至「吾恐后世之以浩为神也」。据参校本改「浩肆辩诘之力，遂其行」为「浩肆辩诘之，力遂其行」。「既」依底本读为尽，属上句，「一二」指逐一列举。保留人名用字「宗罗㬋」。陈亮概括柔然习俗，属于其用于推演局势的历史判断。 本册所加分段题、注释及今译为新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SK2596/chapter/1k0auaaz6zdai">《龙川集》卷八《崔浩》</a>：四库底本</li><li><a href="https://zh.wikisource.org/zh-hant/酌古論/酌古論四#崔浩">《酌古论四·崔浩》</a>：参校本</li><li><a href="https://zh.wikisource.org/zh-hant/魏書/卷35">《魏书》卷三十五《崔浩传》</a>：历史叙事对读</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

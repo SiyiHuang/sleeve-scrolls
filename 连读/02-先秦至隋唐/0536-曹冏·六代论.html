@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="曹冏"/>
+<title>六代论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">六代论</h1>
+  <p class="book-meta">三国魏　曹冏</p>
+  <p class="book-intro">魏宗室曹冏比较夏、商、周、秦、汉与魏的分封及兴亡，主张中央应借助宗亲和异姓贤才相维持，并防止封国势力过大。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>三代与秦｜共守与独制</span></a></li><li><a href="#section-002"><span>周室虽衰，秦取天下仍费长久之力</span></a></li><li><a href="#section-003"><span>秦废封建，失去可以相救的力量</span></a></li><li><a href="#section-004"><span>西汉诸王有卫国之功，强弱失衡又引发叛乱</span></a></li><li><a href="#section-005"><span>推恩削弱诸王，王氏继而擅权</span></a></li><li><a href="#section-006"><span>东汉复兴后宗亲仍弱</span></a></li><li><a href="#section-007"><span>曹魏宗室居虚位，地方权力另有所属</span></a></li><li><a href="#section-008"><span>以树根和枝叶喻积久而成的支持</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">三代与秦｜共守与独制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔夏殷周之历世数十，而秦二世而亡。何则？三代之君与天下共其民，故天下同其忧；秦王独制其民，故倾危而莫救。夫与人共其乐者，人必忧其忧；与人同其安者，人必拯其危。先王知独治之不能久也，故与人共治之；知独守之不能固也，故与人共守之。兼亲疏而两用，参同异而并进。是以轻重足以相镇，亲疏足以相卫，并兼路塞，逆节不生。及其衰也，桓文帅礼；苞茅不贡，齐师伐楚；宋不城周，晋戮其宰。王纲弛而复张，诸侯傲而复肃。二霸之后，寖以陵迟。吴楚凭江，负固方城，虽心希九鼎，而畏迫宗姬，奸情散于胸怀，逆谋消于唇吻，斯岂非信重亲戚，任用贤能，枝叶硕茂，本根赖之与？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">兼亲疏、参同异：</span>亲疏按关系程度分，同异以国君宗姓分。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">苞茅：</span>束起的菁茅，用来滤祭酒。楚国不贡苞茅是齐伐楚的理由之一。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">寖以陵迟：</span>渐渐衰落。寖同「浸」。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">宗姬：</span>周王室姓姬，这里指姬姓诸侯。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去夏、商、周各经历数十代，秦传到第二代便亡了。为什么？三代君主和天下有势力的人共同治理人民，因此这些人也分担君主的忧患。秦君独揽控制百姓的权力，所以国家倾危时没人来救。能与他人共享快乐的人，别人也一定会为他担忧，能与他人共享安定的人，别人必会在他有危险时挽救他。先王知道一人独治不能长久，于是和别人一起治理，又知道一人独守不能稳固，于是和别人一起守卫。亲戚和关系疏远的人一并任用，同姓异姓兼加提拔。因此大小势力足以互相制约，亲疏双方足以相互守护，兼并之路得以堵住，叛乱不易兴起。等到周朝衰落，齐桓公、晋文公仍遵循王室礼法。楚国不进贡包裹祭祀用品的茅草，齐国出兵征讨。宋国不为周王室筑城，晋国杀了宋国的宰官。衰弛的纲纪重新振作，骄傲的诸侯重新恭敬。两位霸主之后，周逐渐衰落。吴、楚凭借大江和方城险阻，虽想夺取象征周天子权力的九鼎，却畏惧周朝诸姬姓封国的压力，非分之心就在胸中消解，叛逆之谋也未说出口。这不正是信重宗亲、任用贤士，使枝叶繁茂，根本有了依靠吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">周室虽衰，秦取天下仍费长久之力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自此之后，转相攻伐。吴并于越，晋分为三，鲁灭于楚，郑兼于韩。暨乎战国，诸姬微矣，唯燕卫独存。然皆弱小，西迫强秦，南畏齐、楚，救于灭亡，匪遑相恤。至于王赧，降为庶人，犹枝干相持，得居虚位。海内无主，四十余年。秦据势胜之地，骋谲诈之术，征伐关东，蚕食九国。至于始皇，乃定天位。旷日若彼，用力若此，岂非深根固蒂，不拔之道乎？《易》曰：「其亡其亡，系于苞桑。」周德其可谓当之矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">晋分为三：</span>韩、赵、魏三家分晋。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">王赧：</span>周赧王，东周最后一位周王。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">苞桑：</span>丛生、根系牢固的桑树。语出《周易·否》九五。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>此后诸侯相互攻伐。吴国被越国吞并，晋国分成三家，鲁国被楚国灭掉，郑国被韩国吞并。到战国时，姬姓诸侯衰微，只剩燕国、卫国，也都弱小，西受强秦逼迫，南怕齐、楚威胁，自救免亡还来不及，无暇互相救济。到了周赧王，地位降同平民，王室与封国仍像树干与枝叶一样互相支持，使他保有空名。天下没有共主四十多年。秦国占据地势有利的地方，施展权诈手段，征伐关东诸国，一步步侵吞。到秦始皇时，才取得帝位。耗费如此长的时日，投入如此大的力量，不正说明周的根基深固，难以拔除吗？《易》说：「常想快要灭亡、快要灭亡，才能把国家像系在成丛的桑树上一样系牢。」周朝的治道大概当得起这话。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">秦废封建，失去可以相救的力量</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦观周之弊，将以为以弱见夺，于是废五等之爵，立郡县之官，弃礼乐之教，任苛刻之政。子弟无尺寸之封，功臣无立锥之土，内无宗子以自毗辅，外无诸侯以为蕃卫。仁心不加于亲戚，惠泽不流于枝叶，譬犹芟刈股肱，独任胸腹；浮舟江海，捐弃楫棹。观者为之寒心，而始皇晏然，自以为关中之固，金城千里，子孙帝王万世之业也。岂不悖哉！是时，淳于越谏曰：「臣闻殷、周之王，封子弟功臣，千有余岁。今陛下君有海内，而子弟为匹夫，卒有田常六卿之臣，而无辅弼，何以相救？事不师古而能长久者，非所闻也。」始皇听李斯偏说而绌其义。至身死之日，无所寄付，委天下之重于凡夫之手，托废立之命于奸臣之口，至令赵高之徒，诛锄宗室。胡亥少习克薄之教，长遵凶父之业，不能改制易法，宠任兄弟，而乃师谟申商，咨谋赵高，自幽深宫，委政谗贼，身残望夷，求为黔首，岂可得哉？遂乃郡国离心，众庶溃叛，胜广唱之于前，刘项毙之于后。向使始皇纳淳于之策，抑李斯之论，割裂州国，分王子弟，封三代之后，报功臣之劳，土有常君，民有定主，枝叶相扶，首尾为用，虽使子孙有失道之行，时人无汤武之贤，奸谋未发，而身已屠戮，何区区之陈项，而复得措其手足哉？故汉祖奋三尺之剑，驱乌集之众，五年之中，而成帝业。自开辟以来，其兴功立勋，未有若汉祖之易者也。夫伐深根者难为功，摧枯朽者易为力，理势然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">五等之爵：</span>公、侯、伯、子、男。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">田常、六卿：</span>齐国田常控制君权，后世田氏代齐。晋六卿势强，其后韩、赵、魏三家分晋。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">望夷：</span>望夷宫，秦二世胡亥被逼自杀处。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">黔首：</span>秦时称百姓为黔首。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦看到周的弊端，以为周是因为弱小才被夺天下，于是废除五等爵制，设置郡县官员，舍弃礼乐教化，采用严苛政令。皇族子弟没有一点封土，功臣没有立锥之地，朝内没有同宗子弟辅佐，地方没有诸侯作为屏障。秦不施仁爱给亲属，恩惠到不了旁支，好比砍掉手脚，只让胸腹承担一切，又好比把船放到江海，却丢掉舟楫。旁观的人为之心寒，始皇却安然自在，自信关中牢固，千里如铜墙铁壁，足以让子孙万世称帝。这不是很荒谬吗？当时淳于越进谏说：「我听说商、周的君王分封子弟和功臣，前后延续了一千多年。陛下如今统治天下，子弟却同平民一样。若突然出了像田常或晋六卿那样的臣子，又没有辅佐力量，怎么彼此救援？做事不效法古人却能长久，我没有听说过。」始皇听信李斯的一面之词，驳回了他的主张。到始皇去世时，无人可以托付国事，天下大权交到平庸者手里，废立君主的命令落到奸臣口中，终于让赵高一伙诛杀宗室。胡亥幼时习惯刻薄之教，长大继续行其父的恶政，不能改变制度、法律，信任兄弟，反去奉行申不害、商鞅的方略，事事同赵高商议，自己深居宫中，让进谗为恶的人管政事，结果死于望夷宫，想只做平民都办不到。于是地方离心，百姓纷纷反叛，陈胜、吴广在前面发起，刘邦、项羽在后面灭掉秦朝。假使始皇采纳淳于越的办法，压下李斯的主张，划分地方，立子弟为王，分封三代的后裔，酬报功臣的辛劳，土地有世守的君主，人民有固定的归属，各封国相互扶持，前后呼应，那么即使秦的子孙有不合正道的行为，当世人又无商汤、周武王的才德，叛乱的计谋没来得及发动，谋逆的人就已被杀了。势力微小的陈胜、项羽又怎么有机会伸展手脚呢？所以汉高祖提着三尺长剑，统领一群临时聚合的人，五年之内便立下帝业。自开天辟地以来，还没谁建功立业像汉高祖这样轻易。砍伐根深的树不易成功，推倒已经枯朽的树容易出力，道理和形势本就如此。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">西汉诸王有卫国之功，强弱失衡又引发叛乱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉鉴秦之失，封植子弟。及诸吕擅权，图危刘氏，而天下所以不能倾动，百姓所以不易心者，徒以诸侯强大，盘石胶固，东牟朱虚授命于内，齐代吴楚作卫于外故也。向使高祖踵亡秦之法，忽先王之制，则天下已传，非刘氏有也。然高祖封建，地过古制，大者跨州兼域，小者连城数十，上下无别，权侔京室，故有吴楚七国之患。贾谊曰：「诸侯强盛，长乱起奸。夫欲天下之治安，莫若众建诸侯而少其力。令海内之势，若身之使臂，臂之使指，则下无背叛之心，上无诛伐之事。」文帝不从。至于孝景猥用晁错之计，削黜诸侯。亲者怨恨，疏者震恐，吴楚唱谋，五国从风。兆发高祖，衅成文景，由宽之过制，急之不渐故也。所谓末大必折，尾大难掉。尾同于体，犹或不从，况乎非体之尾，其可掉哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">东牟、朱虚：</span>东牟侯刘兴居、朱虚侯刘章，皆齐悼惠王刘肥之子。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">权侔京室：</span>侔为等同，京室指朝廷。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">尾大难掉：</span>掉，摇摆。用以形容下属势力太大，上级难以指挥。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉吸取秦的教训，封立自己的子弟。诸吕擅权、想危害刘氏时，天下之所以没有动摇，百姓之所以没有变心，只因诸侯强大，牢固得像磐石。东牟侯、朱虚侯在朝中效命，齐、代、吴、楚在外防卫。倘若汉高祖沿用亡秦的法制，忽视先王的办法，天下早已传到别人手里，不再是刘氏的了。然而高祖分封，封土大过古制，大国跨据州域，小国也连接几十座城，君臣等级没有明显分别，诸侯之权几乎和朝廷相当，才有吴楚七国之乱。贾谊说：「诸侯强大，助长叛乱，滋生奸谋。想要天下安定，最好多封诸侯，减少每国的力量，使天下形势像身体支配手臂、手臂支配手指。下面没有背叛之心，上面也不用讨伐。」汉文帝没有采纳。到汉景帝时，贸然用晁错的方案，削减诸侯封地，罢黜诸侯。近亲怨恨，疏远的宗亲惊恐，吴、楚倡谋，其余五国纷纷随从。祸端从高祖时萌发，到文帝、景帝时酿成，是因为宽待时超过制度限度，急切削弱时又没有逐步施行。正所谓枝梢太大必折，尾巴太大难以摆动。尾巴长在身上，有时尚且不听支配，何况并未长在自己身上的尾巴，能指挥得动吗？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">推恩削弱诸王，王氏继而擅权</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>武帝从主父之策，下推恩之命。自是之后，齐分为七，赵分为六，淮南三割，梁代五分，遂以陵迟，子孙微弱，衣食租税，不豫政事，或以酎金免削，或以无后国除。至于成帝，王氏擅朝。刘向谏曰：「臣闻公族者，国之枝叶。枝叶落，则本根无所庇荫。方今同姓疏远，母党专政，排摈宗室，孤弱公族，非所以保守社稷，安固国嗣也。」其言深切，多所称引。成帝虽悲伤叹息而不能用。至乎哀、平，异姓秉权，假周公之事，而为田常之乱。高拱而窃天位，一朝而臣四海，汉宗室王侯，解印释绶，贡奉社稷，犹惧不得为臣妾，或乃为之符命，颂莽恩德，岂不哀哉！由斯言之，非宗子独忠孝于惠文之间，而叛逆于哀平之际也，徒以权轻势弱，不能有定耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">主父：</span>主父偃。推恩令让诸侯王把封地再分给子弟，逐步缩小原封国。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">酎金：</span>诸侯祭祖时按规定缴纳的金。缴纳不合标准，可能失爵或削地。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">符命：</span>被当作上天授命凭证的物件、文字或征兆。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉武帝采纳主父偃的政策，颁行推恩令。此后齐分成七国，赵分成六国，淮南被分割为三，梁和代各分为五，诸侯势力便逐渐衰落。其子孙弱小，靠封地租税生活，不参与政务。有的因所献酎金不合规定，被罢免削封，有的因无后嗣而被撤掉封国。到汉成帝时，外戚王氏把持朝廷。刘向劝谏道：「同姓宗室是国家的枝叶，枝叶凋落，本根就失去了遮护。如今同姓疏远，外戚专政，排斥宗室，使公族孤立弱小，是不能借此保住国家、巩固国君继承的。」他言辞深切，并多方援引事例。成帝虽悲伤叹息，却不能采纳。到哀帝、平帝时，异姓掌权，借周公辅政名义，做田常篡权之事。王莽不用费力便窃得帝位，一朝就让天下臣服。汉室的王侯卸下印绶，献出封国，甚至怕不能获准称臣。有的人竟为他制作上天授命的符兆，颂扬王莽恩德，岂不可悲？由此看来，并非宗室子弟只在惠帝、文帝时忠孝，而到哀帝、平帝时叛逆，只是他们权轻势弱，无力使国家安定罢了。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">东汉复兴后宗亲仍弱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>赖光武皇帝挺不世之姿，禽王莽于已成，绍汉祀于既绝，斯岂非宗子之力耶？而曾不鉴秦之失策，袭周之旧制，踵亡国之法，而侥幸无疆之期。至于桓、灵，奄竖执衡，朝无死难之臣，外无同忧之国，君孤立于上，臣弄权于下，本末不能相御，身手不能相使。由是天下鼎沸，奸凶并争，宗庙焚为灰烬，宫室变为蓁薮。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">光武皇帝：</span>东汉开国君主刘秀。曹冏将王莽败亡归于其复汉事业。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">奄竖执衡：</span>奄竖指宦官，持衡比喻掌权。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">蓁薮：</span>蓁读 zhēn。这里指草木丛生之处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>幸而光武帝具备世间罕有的才质，在王莽已经篡位之后使他败亡，在汉的宗庙祭祀已经断绝之后将它延续下来，这难道不是宗室子孙所出的力吗？可是他没有吸取秦失策的教训、恢复周的旧制，反而沿用亡国的法制，侥幸希望国祚无尽。到桓帝、灵帝时，宦官掌权，朝中没有为国难而死的臣下，地方没有分担忧患的封国。君主在上孤立，臣下在下弄权，根和枝无法相互制约，身体无法支使手臂。于是天下像鼎里水沸一样动乱，奸恶势力争斗，宗庙被烧成灰烬，宫殿成了丛生荒草的地方。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">曹魏宗室居虚位，地方权力另有所属</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>魏太祖武皇帝，躬圣明之资，兼神武之略，耻王纲之废绝，愍汉室之倾覆，龙飞谯沛，凤翔兖豫，扫除凶逆，剪灭鲸鲵。迎帝西京，定都颍邑。德动天地，义感人神。汉氏奉天，禅位大魏。大魏之兴，于今二十有四年矣。观五代之存亡，而不用其长策；睹前车之倾覆，而不改其辙迹。子弟王空虚之地，君有不使之民；宗室窜于闾阎，不闻邦国之政。权均匹夫，势齐凡庶，内无深根不拔之固，外无盘石宗盟之助，非所以安社稷为万代之业也。且今之州牧、郡守，古之方伯、诸侯，皆跨有千里之土，兼军武之任，或比国数人，或兄弟并据。而宗室子弟，曾无一人间厕其间，与相维持，非所以强干弱枝，备万一之虑也。今之用贤，或超为名都之主，或为偏师之帅。而宗室有文者必限以小县之宰，有武者必置于百人之上，使夫廉高之士，毕志于衡轭之内，才能之人，耻与非类为伍，非所以劝进贤能，褒异宗族之礼也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">西京、颍邑：</span>西京指长安一带。颍邑指颍川许县，即今河南许昌一带。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">间厕：</span>厕在此读 cì，置身其中。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">强干弱枝：</span>干指中央，枝指外围势力。曹冏认为适当任用宗室能帮助中央牵制地方。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">衡轭：</span>套在驾车牲畜颈部的器具，比喻束缚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>魏太祖武皇帝曹操本具明睿才质，也有杰出军略，为王朝纲纪废弛而感到耻辱，忧悯汉室倾覆，从谯、沛兴起，势及兖州、豫州，扫除凶恶叛逆，消灭为害极大的敌人。他从西京迎接汉帝，在颍川许县建都。他的德行感动天地，义举感动人神。汉朝奉承天命，把帝位禅让给大魏。自魏兴起以来，至今有二十四年。看了前五代的存亡，却没有采用其可长久的对策。明见前车翻覆，却不改走它的旧辙。子弟称王，领的是没有实权的封地。有君主名义，却不能治理其民。宗室散落里巷，无从过问国事。他们的权力同平民一样，地位与普通百姓相等。朝内没有深根不拔的牢固力量，地方没有磐石般的宗室联盟相助，这不是安定国家、建立万代基业的办法。况且当今的州牧、郡守，相当于古代的方伯、诸侯。他们管辖广大地域，兼掌军事。有的数人各据毗邻之地，有的兄弟分别占据要地，宗室子弟却没有一个参与其间，与各方互相维系。这不足以巩固中央、节制地方，防备万一的变故。如今用人，有的破格当了大城邑的主管，有的出任偏师的将帅。可是宗室中有文才的必被限制在小县县令一职，有武才的也只能统领百人。结果使清廉高洁的人一生志业都困在束缚之中，使有才干的人羞于和不相称的人同列。这不能鼓励贤能奋进，也不符合礼待宗族的原则。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">以树根和枝叶喻积久而成的支持</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫泉竭则流涸，根朽则叶枯。枝繁者荫根，条落者本孤。故语曰：「百足之虫，至死不僵，扶之者众也。」此言虽小，可以譬大。且墉基不可仓卒而成，威名不可一朝而立。皆为之有渐，建之有素。譬之种树，久则深固其根本，茂盛其枝叶。若造次徙于山林之中，植于宫阙之下，虽壅之以黑坟，暖之以春日，犹不救于枯槁，何暇繁育哉？夫树犹亲戚，土犹士民，建置不久，则轻下慢上，平居犹惧其离叛，危急将如之何？是圣王安而不逸，以虑危也；存而设备，以惧亡也。故疾风卒至，而无摧拔之忧；天下有变，而无倾危之患矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">墉基：</span>城墙的地基。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">壅之以黑坟：</span>壅是给树根培土。黑坟指黑色、肥沃的土。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>泉水枯竭，水流就干涸。树根腐烂，树叶就枯萎。枝条繁盛的能遮护根部，枝条掉落的树，根本就孤立无援。因此俗话说：「多足的虫，即使死了也不倒，因为扶持它的脚多。」这话说的是小事，却可以拿来比喻大事。城墙地基不能在仓促之间筑好，威望名声不能一天立起，都要逐步经营，平时有所积累。好比种树，年深日久才能让根扎得牢靠、枝叶长得茂盛。如果匆匆忙忙从山林里移来，栽到宫门之下，即使用肥沃的黑土培植，用春日的阳光温暖它，还不能免于枯死，哪谈得上繁茂？树好比宗亲，土好比士人和百姓。建立封国的时间不久，上面轻视属下，下面也怠慢上面，平时还怕他们离叛，紧急时又怎么办？所以贤明的君主安定时也不求安逸，预先考虑危险，政权尚存时便做好防备，因为担心亡国。这样，即使暴风突然到来，也不用担心树木被摧折拔起。天下发生变故，也不至于国家倾危。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《文选》卷五十二所收单篇为底本，以《三国志》卷二十裴松之引《魏氏春秋》对校。裴注从上书起首收起，正文自「论曰」与《文选》篇首相接；本文取《文选》的论文范围，从「昔夏殷周之历世数十」至「无倾危之患矣」。正文「朝错」从裴注作「晁错」。篇中「千有余岁」依底本，裴注本「余」后有括注「城」。此处和篇中的年代、人物评价都保留曹冏的叙述。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E5%85%AD%E4%BB%A3%E8%AB%96">《文选》卷五十二《六代论》</a>：单篇录文，底本</li><li><a href="https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B720">《三国志》卷二十裴松之注引《魏氏春秋》</a>：卷末引曹冏上书及《六代论》，供对校</li><li><a href="https://www.shidianguji.com/book/NGJ89241199903075011539/chapter/1lq6m5au2yz3a">《六家文选注》卷五十二</a>：复核《文选》篇次、署名及古注</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

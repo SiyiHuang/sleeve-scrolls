@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李翱"/>
+<title>复性书上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">复性书上</h1>
+  <p class="book-meta">唐　李翱<span class="book-subtitle">《复性书》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《复性书》。从「情能蔽性」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇 · 情能蔽性</span></a></li><li><a href="#section-002"><span>上篇 · 圣人与常人同具本性</span></a></li><li><a href="#section-003"><span>上篇 · 至诚、尽性与礼乐</span></a></li><li><a href="#section-004"><span>上篇 · 从颜回到孟轲</span></a></li><li><a href="#section-005"><span>上篇 · 为什么写《复性书》</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇 · 情能蔽性</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人之所以为圣人者性也，人之所以惑其性者情也。喜怒哀惧爱恶欲，七者皆情之所为也。情既昏，性斯匿矣。非性之过也，七者循环而交来，故性不能充也。水之浑也，其流不清，火之烟也，其光不明，非水火清明之过，沙不浑，流斯清矣，烟不郁，光斯明矣。情不作，性斯充矣，性与情不相无也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">七情：</span>喜、怒、哀、惧、爱、恶、欲，共七种。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">充：</span>本性得到充分显现。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">相无：</span>彼此全无关联、能完全离开对方而存在。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>使人成为圣人的，是本性；使人不能明白本性的，是情。喜、怒、哀、惧、爱、厌恶、欲望，都是情的活动。情昏乱了，本性就隐而不显。这并非本性的过错，是七情循环交替地涌来，才使本性不能充分显现。水混浊，流就不清；火生烟，光就不亮。并非水本有的清澈和火本有的明亮有过错。沙不搅浑水，水流便清了；烟不郁积，火光便亮了。情不妄动，本性便得以充分显现。不过性与情也离不开彼此。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇 · 圣人与常人同具本性</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，无性则情无所生矣。是情由性而生，情不自情，因性而情，性不自性，由情以明。性者天之命也，圣人得之而不惑者也；情者性之动也，百姓溺之而不能知其本者也。圣人者岂其无情耶？圣人者，寂然不动，不往而到，不言而神，不耀而光，制作参乎天地，变化合乎阴阳，虽有情也，未尝有情也。然则百姓者，岂其无性耶？百姓之性与圣人之性弗差也，虽然，情之所昏，交相攻伐，未始有穷，故虽终身而不自睹其性焉。火之潜于山石林木之中，非不火也；江河淮济之未流而潜于山，非不泉也。石不敲，木不磨，则不能烧其山林而燥万物；泉之源弗疏，则不能为江为河，为淮为济，东汇大壑，浩浩荡荡，为弗测之深。情之动静弗息，则不能复其性而烛天地，为不极之明。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">性者天之命：</span>性为天所赋予。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">寂然不动：</span>心不随外物波动。《周易·系辞上》也以此形容《易》。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">江河淮济：</span>长江、黄河、淮河、济水，古称四渎。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>即使这样，没有本性，情也无从产生。所以情由性而生，情无法自行成其为情，依性才有情；性也不会自行显出性，由情才显明。性由天赋，圣人得到它而不受迷惑。情是性的活动，普通人沉溺其中而不知根本。圣人难道没有情吗？圣人心中寂然不动，不必往便能到达，不用说便有神妙之效，不特意炫耀却自然放光。他的制作配合天地，他的变化符合阴阳，虽有情，却从不被情念牵动。那么百姓难道没有性吗？百姓和圣人的性并无差别，只是被情遮蔽，种种情念彼此攻伐，没个穷尽，所以一辈子都认不出自己的本性。火潜藏在山石树木里，并非没有火；江、河、淮、济未流出时潜在山里，也并非没有泉水。不敲击石头、不钻磨树木，火便不能烧及山林、烤干万物；不疏导泉源，泉也不能汇成江、河、淮、济，向东流入大海，浩荡而深不可测。情的动静若不停歇，人便无法恢复本性，照彻天地，成为无可穷尽的光明。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上篇 · 至诚、尽性与礼乐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故圣人者，人之先觉者也。觉则明，否则惑，惑则昏，明与昏谓之不同。明与昏性本无有，则同与不同二皆离矣。夫明者所以对昏，昏既灭，则明亦不立矣。是故诚者，圣人性之也，寂然不动，广大清明，照乎天地，感而遂通天下之故，行止语默，无不处于极也。复其性者贤人，循之而不已者也，不已则能归其源矣。《易》曰：“夫圣人者，与天地合其德，日月合其明，四时合其序，鬼神合其吉凶，先天而天不违，后天而奉天时。天且勿违，而况于人乎？况于鬼神乎？”此非自外得者也，能尽其性而已矣。子思曰：“惟天下至诚为能尽其性。能尽其性，则能尽人之性。能尽人之性，则能尽物之性。能尽物之性，则可以赞天地之化育。可以赞天地之化育，则可以与天地参矣。其次致曲，曲能有诚，诚则形，形则著，著则明，明则动，动则变，变则化，唯天下至诚为能化。”圣人知人之性皆善，可以循之不息而至于圣也，故制礼以节之，作乐以和之。安于和乐，乐之本也；动而中礼，礼之本也。故在车则闻鸾和之声，行步则闻佩玉之音，无故不废琴瑟，视听言行，循礼法而动，所以教人忘嗜欲而归性命之道也。道者至诚而不息者也，至诚而不息则虚，虚而不息则明，明而不息则照天地而无遗，非他也，此尽性命之道也。哀哉！人皆可以及乎此，莫之止而不为也，不亦惑耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">极：</span>最高准则。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">致曲：</span>把局部的一端推至充分。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">鸾和：</span>车铃名。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">赞、参：</span>辅助；与天地并立为三。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以圣人是在一般人之前觉悟的人。觉悟便明白，否则就迷惑，迷惑就昏昧。明和昏彼此不同，而明暗之分本是性里没有的，所以相同和不同也都无从成立。明是与昏相对才得名，昏灭，明也就无可单立。至于诚，圣人把它作为本性，静然不动，广大清明，照遍天地，有所感便通晓天下的道理，行动停止、说话沉默，无不合于最高准则。能复性的是贤人，因为循着本性、永不停止。能持续这样做，就能回到根源。《易》说，圣人与天地的德行相合，与日月的光明相合，与四时的秩序相合，与鬼神的吉凶相合。先于天行动，天也不与他相违；后于天行动，也遵奉天时。上天尚且不与他相违，何况人，何况鬼神？这并非从外面得到，他只是能把自己的本性充分发挥罢了。子思说，只有天下最真诚的人才充分发挥自己的本性。能尽自己的性，便能尽别人的性；能尽人的性，便能尽万物的性；能尽物的性，便能辅助天地化生养育；能辅助天地化育，便可同天地并立。其次是把一端之善推至充分，这样也能有诚。有诚便表现于外，表现于外就显著，显著便光明，光明便能感动，感动就能使人改变，改变便能化育。只有天下最真诚的人可以化育。圣人知道人的本性都善，循之不息就可以抵达圣人的境地，所以制定礼来节制人、制作乐来调和人。安于和悦，是乐的根本；行为合礼，是礼的根本。所以坐车就听车铃，行走就听佩玉，无故不放下琴瑟，视听言行都循礼法。这些都是教人忘却嗜欲，回到本性与天命之道。道就是至诚而从不停止。至诚不息便虚静，虚静不息便清明，清明不息便照遍天地，无所遗漏。这没有别的奥秘，就是尽性命之道。可悲啊！人人都可达到此处，无人阻止，却不去做，岂不糊涂？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">上篇 · 从颜回到孟轲</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者圣人以之传于颜子，颜子得之，拳拳不失，不远而复其心，三月不违仁。子曰：“回也其庶乎屡空。”其所以未到于圣人者一息耳，非力不能也，短命而死故也。其馀升堂者，盖皆传也，一气之所养，一雨之所膏，而得之者各有浅深，不必均也。子路之死也，石乞、孟黡以戈击之，断缨，子路曰：“君子死，冠不免。”结缨而死。由非好勇而无惧也，其心寂然不动故也。曾子之死也，曰：“吾何求焉，吾得正而毙焉，斯已矣。”此正性命之言也。子思仲尼之孙，得其祖之道，述《中庸》四十七篇，以传于孟轲。轲曰“我四十不动心”，轲之门人达者公孙丑、万章之徒，盖传之矣。遭秦灭书，《中庸》之不焚者，一篇存焉。于是此道废缺，其教授者，惟节文、章句、威仪、击剑之术相师焉，性命之源，则吾弗能知其所传矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">不远而复：</span>走偏不远就回来，语本《周易·复》。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">屡空：</span>《论语·先进》原句，历来有屡次贫困与心无滞累等读法。李翱将它用在复性传承中。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">吾得正而毙焉：</span>语本《礼记·檀弓上》曾子临终易箦的故事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前圣人把这道理传给颜回。颜回获得后，牢牢守住，心走偏不远就能返回，三个月不违于仁。孔子说，颜回大概已经接近了，常能达到空的境界。他离圣人的境地只差保持到底这一点，不是力量不够，而是寿命太短，先死去了。其他登堂入门的弟子，大概也都获得传授。受同一种气滋养、被同一场雨润泽，所得各有深浅，不一定相同。子路遇害时，石乞、孟黡用戈击断他的冠带，子路说：“君子即使死，也不能让帽子掉下来。”系好冠带而死。仲由并非逞勇无惧，是心寂然不动。曾子将死时说：“我还有什么要求？能够合于正道而死，就够了。”这是使性命得到端正的话。子思是孔子的孙子，得到祖父的道，撰述《中庸》四十七篇，传给孟轲。孟轲说：“我四十岁就不动心了。”孟子门下通达的公孙丑、万章等人大概得到传授。经过秦代焚书，《中庸》没有烧掉的只留一篇。从那以后，这门道学残缺了，教人读书的只彼此传授礼仪细目、章句、容止礼节、击剑一类办法。至于性命的根源，我不知道还传给了谁。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">上篇 · 为什么写《复性书》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>道之极于剥也必复，吾岂复之时耶？吾自六岁读书，但为词句之学，志于道者四年矣，与人言之，未尝有是我者也。南观涛江入于越，而吴郡陆傪存焉，与之言之，陆傪曰：“子之言，尼父之心也。东方如有圣人焉，不出乎此也，南方如有圣人焉，亦不出乎此也。惟子行之不息而已矣。”呜呼！性命之书虽存，学者莫能明，是故皆入于庄、列、老、释。不知者谓夫子之徒不足以穷性命之道，信之者皆是也。有问于我，我以吾之所知而传焉，遂书于书，以开诚明之源，而缺绝废弃不扬之道，几可以传于时，命曰《复性书》，以理其心，以传乎其人。呜呼！夫子复生，不废吾言矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">极于剥也必复：</span>取《周易》剥卦之后为复卦的次序，比喻衰剥到极点必然复兴。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">涛江：</span>钱塘江，因大潮得名。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">陆傪、尼父：</span>陆傪是与李翱交谈的吴郡人；尼父为孔子的尊称。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">庄、列、老、释：</span>指庄子、列子、老子诸家及佛学。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>道衰剥到极点便一定会复兴，我岂不恰在复兴的时机？我从六岁读书，原只学辞句，立志求道才四年，与人谈论，未曾有人赞成我。我南行观钱塘江潮，进入越地，那里有吴郡陆傪。我同他讲这些，他说：“你的话正是孔子的心意。东方若有圣人，其见解不会出此外；南方若有圣人，也不会出此外。你只须持之以恒地做下去。”唉，谈性命的典籍虽在，读书的人却不能明白，所以都转向庄、列、老、释。不懂的人以为孔子一门不能穷究性命之道，那些相信此说的人也都以为然。有人来问我，我便以自己所知道的传给他，于是写成文字，打开诚与明的源头，使断缺、废置、无人发扬的道也许还能流传当世。我把它命名为《复性书》，以整理自己的心，传给能够接受它的人。唉，孔子若复生，也不会废弃我的话吧！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《复性书上》。</p><p>组篇导读　李翱（约772—841）在《复性书》中主张人人有与圣人相同的本性，嗜欲与情念却能遮蔽它。上篇申明性与情的关系，追述传道的历史；中篇用问答解释怎样复性，并重读《周易》《大学》《中庸》；下篇转入自述，用短促的人生说明为何要及时用力于道。</p><p>组篇校读　正文全录《全唐文》卷六三七三篇，以四库本《李文公集》卷二核对。中篇据四库本补“放驩兜”之“驩”，改“水之性情澈”为“水之性清澈”，“性本勿失”为“性本弗失”。死生一问，《全唐文》作“圣人之所明书于策者也”，四库本作“圣人之所不眀书于策者也”，此处据四库本补“不”，与下文“吾不可以章章然言且书矣”相应。上篇子路事，底本“石乞孟黡”断为两名，四库电子录文作“石乞壶黡”，《左传》该名又有“盂黶”异字，保留底本的孟字。“《中庸》四十七篇”按李翱原述。引文多为李翱所见或所述，有异于今传原典处仍以本篇为准。</p><p>小标题为编者所加。词句注释与现代汉语译文为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%BE%A9%E6%80%A7%E6%9B%B8%E4%B8%8A">《全唐文》卷六三七《复性书上》</a>：维基文库录文，底本。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%BE%A9%E6%80%A7%E6%9B%B8%E4%B8%AD">《全唐文》卷六三七《复性书中》</a>：维基文库录文，底本。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%BE%A9%E6%80%A7%E6%9B%B8%E4%B8%8B">《全唐文》卷六三七《复性书下》</a>：维基文库录文，底本。</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%9D%8E%E6%96%87%E5%85%AC%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B702">四库本《李文公集》卷二</a>：另本汇存上、中、下三篇，可核对死生问答及人名、字词。</li><li><a href="https://ctext.org/chun-qiu-zuo-zhuan/ai-gong-shi-wu-nian/zhs">《左传·哀公十五年》</a>：记斗争中子路结冠缨而死，供校读传本不同写法。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="杜牧"/>
+<title>原十六卫 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原十六卫</h1>
+  <p class="book-meta">唐　杜牧</p>
+  <p class="book-intro">杜牧从名存实衰的十六卫说起，追问唐初怎样在战争时用将、太平时管兵，再说明这一套安排崩解之后的后果。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>兵散诸府，将权随时</span></a></li><li><a href="#section-002"><span>府兵废除，边军偏重</span></a></li><li><a href="#section-003"><span>将领任用的弊端</span></a></li><li><a href="#section-004"><span>文武分职与制度初衷</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">兵散诸府，将权随时</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国家始踵隋制，开十六卫，将军总三十员，属官总一百二十八员，署宇分部，夹峙禁省，厥初历今，未始替削。然自今观之，设官言无谓者，其十六卫乎。本原事迹，其实天下之大命也。始自贞观中，既武遂文，内以十六卫畜养戎臣，〈褒公、鄂公之徒，并为诸卫将军。〉外开折冲果毅府五百七十四以储兵伍。或有不幸，方二三千里为寇土，数十百万人为寇兵，蛮夷戎狄，践踏四作，此时戎臣当提兵居外。至如天下平一，暴勃消削，单车一符，将命四走，莫不信顺，此时戎臣当提兵居内。当其居内也，官为将军，绶有朱紫，章有金银，千百骑趋奉朝庙，第观车马，歌儿舞女，念功赏劳，出于曲赐。所部之兵，散舍诸府，上府不越一千二百人，〈五百七十四府凡有四十万人。〉三时耕稼，袯〈芳味切。〉襫〈音释。〉耞〈音加。〉耒，一时治武，骑剑兵矢。裨卫以课，父兄相言，不得业他。籍藏将府，伍散田亩，力解势破，人人自爱，虽有蚩尤为师，雅亦不可使为乱耳。及其当居外也，缘部之兵，被檄乃来，受命于朝，不见妻子，斧钺在前，爵赏在后，以首争首，以力搏力，飘暴交捽，岂暇异略？虽有蚩尤为师，雅亦无能为叛也。自贞观至于开元末百三十年间，戎臣兵伍未始逆篡，此圣人所能柄统轻重，制障表里，圣算神术也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">十六卫：</span>唐代中央统辖禁卫的诸卫总称。各卫分置将军和属官，职掌并不完全相同。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">褒公、鄂公：</span>唐初名将段志玄与尉迟敬德的封号。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">折冲果毅府：</span>府兵编制中的折冲府，由折冲都尉与果毅都尉等负责。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">单车一符：</span>只派一辆车、持一枚符信传令，表示朝廷号令易行。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">绶、章、第观：</span>系印的丝绶，表明官品的服章，显贵住宅与楼观。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">袯襫、耞耒：</span>袯襫是农人所穿的蓑衣，耞是打谷的连枷，耒是耕具。正文的反切和直音为底本夹注。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">蚩尤：</span>传说善为兵战者，此处极言善掌军队的人。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">被檄：</span>收到征发文书。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家初建时沿用隋制，设十六卫，共有三十位将军、一百二十八位属官，官署分部，列在禁省两侧。从创置至今，没有减省废削过。但从现在看来，若说有什么官职设了却没有用，恐怕就是十六卫吧。追究它的本来事迹，其实是关乎天下命运的制度。自贞观年间开始，军功既立，转而兴文治，朝廷在内以十六卫安置武将。〈褒公、鄂公等都做了各卫将军。〉在外开设折冲果毅府五百七十四处，储备兵员。如果不幸有纵横两三千里的地方被敌人据有，有数十万乃至上百万的人编在敌军，各方他族相继入侵，此时就应让武将统兵在外。等到天下统一，暴乱平息，一辆车、一枚符便可到四方传令，人们无不信服顺从，此时武将便该带兵居于朝廷。武将在朝时，担任将军，佩系朱紫印绶、金银服章，百千骑随从朝见、奉祀，赐予宅第车马、歌者舞女。这些都是念其功劳而加以犒赏，出于朝廷特别恩赐。部下的兵分散住在各府，上等府不超过一千二百人。〈五百七十四府一共有四十万人。〉三个时节穿蓑衣、用连枷和耕具种田，一个时节进行骑马、剑器与兵矢等军训。副将督导考课，父兄相互劝勉，不能去改做别业。名册由将府保管，士兵各在田间。能够集结的力量和势力被分散，人人都爱惜自己的家业，即使有蚩尤带兵，也不能叫他们作乱。及至武将当统兵在外，所属士兵接到征发文书便来会合，向朝廷受命，还来不及见妻子儿女。前面是军法斧钺，后面是爵位赏赐；以首级争首级，以力搏力，仓促激烈地搏斗，哪里来得及盘算别的事？即使是蚩尤为将，也不能叫他们起来反叛。从贞观到开元末的一百三十年间，将领和士兵不曾反叛篡权。这是圣人掌握内外权柄的轻重、在表里设立防限的高明谋略和办法。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">府兵废除，边军偏重</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至于开元末，愚儒奏章曰：“天下文胜矣，请罢府兵。”诏曰：“可。”武夫奏章曰：“天下力强矣，请搏四夷。”诏曰：“可。”于是府兵内铲，边兵外作，戎臣兵伍，湍奔矢往，内无一人矣。起辽走蜀，缭络万里，事五强寇，〈奚、契丹、吐蕃、云南、大石国。〉十馀年中，亡百万人，尾大中干，成燕偏重。〈去声。〉而天下掀然，根萌烬燃，七圣旰食，求欲除之且不能也。由此观之，戎臣兵伍岂可一日使出落钤键哉！然为国者不能无也。居外则叛，〈韩、黥、七国，近者禄山、仆固是也。〉居内则篡，〈卓、莽、曹、马已下是也。〉使外不叛，内不篡，兵不离伍，无自焚之患，将保颈领，无烹狗之谕，古今已还，法术最长，其置府立卫乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">大石国：</span>即大食，唐人对阿拉伯帝国的称呼。所列五方是作者对唐代边疆用兵的概括。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">成燕偏重：</span>发生燕地兵力失衡的局面，指河北方面势力过强。底本去声注落在「重」字之后。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">旰食：</span>忙得晚了才吃饭。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">钤键：</span>锁钥，比喻对武装的统制。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">韩、黥：</span>韩信、黥布（英布）。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">卓、莽、曹、马：</span>董卓、王莽、曹氏、司马氏。底本「葬」从四部丛刊本校为「莽」。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">烹狗：</span>《史记·淮阴侯列传》所述「狡兔死，良狗亨」，喻事成后功臣遭杀。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到开元末，昧于事理的文臣奏称，天下文治已盛，请废府兵。诏令说，可以。武将上奏说，天下兵力强壮，请进攻四方异族。诏令说，可以。于是内地府兵废除，边境的军队兴起。大将和士兵像奔流飞箭一般都去了边地，内地连一个人也不留。在辽地兴兵，又转奔向蜀，路线绵延万里，面对五方强敌。〈奚、契丹、吐蕃、云南、大食。〉十余年中失亡的人上百万，军队末端壮大，朝廷中枢衰弱，形成燕地兵力过重的局面。天下动荡起来，乱象从萌芽烧成大火，七代天子忙得晚了才吃饭，想要除掉祸患却办不到。由此看来，哪里能让将领和士兵一天脱离朝廷的控制呢？但是治理国家的人也不能没有军队。使将领长期统兵在外，就可能叛乱。〈韩信、黥布和七国之乱，以近事说则有安禄山、仆固怀恩。〉使其握重兵在内，就可能篡夺国权。〈董卓、王莽、曹氏、司马氏等是例。〉能够使将领在外不叛、在内不篡，使士兵不离开原有编制，没有兵乱祸及自身，也让将领保得住性命，不至于遭逢功成烹狗的命运，自古至今最有长处的法度，恐怕就是设府兵、立诸卫吧！</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">将领任用的弊端</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>近代已来，于其将也，弊复为甚。人嚣曰廷诏命将矣，名出，视之率市儿辈，盖多赂金玉，负倚幽阴，折券交赀所能也，绝不识父兄礼义之教，复无慷慨感概之气。百城千里，一朝得之，其强杰愎勃者，则挠削法制，不使缚己，斩族忠良，不使违己，力壹势便，罔不为寇。其阴泥〈去声。〉巧狡者，亦能家算口敛，委于邪幸，由卿市公，去郡得都，四履所治，指为别馆。或一夫不幸而寿，则戛割生人，略匝天下。是以天下每每兵乱涌溢，齐人干耗，乡党风俗，淫窳衰薄，教化恩泽，壅抑不下，召来灾沴，被及牛马。嗟乎！自愚而知之，人其尽知之乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">负倚幽阴：</span>倚仗不公开的靠山。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">折券交赀：</span>以券契交易财物。此处说任命武将竟能贿买。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">愎勃：</span>刚愎而悖逆。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">阴泥：</span>阴险黏滞，形容诡谲难测。原有去声注。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">由卿市公：</span>由卿位购买公位，指用钱谋取更高的官爵。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">四履：</span>四方界至，原指封疆所能履及之处。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">戛割：</span>搜刮、割削。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">灾沴：</span>灾害与反常的物候。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>近世以来，任命将领的弊端越发厉害。人们喧传，朝廷的任命下来了；等姓名一公布，一看，大多是市井小人，不过靠贿送金玉、倚赖暗中的靠山、凭券交易资财才做得到。他们完全不懂父兄传授的礼义，又没有慷慨感奋的气节。上百座城、上千里的地方，一天之间到手。较强桀刚愎的，就削坏法制，不使它约束自己；杀戮正直忠良及其亲属，不使他们违背自己。一旦号令统一、形势便利，便无不叛乱。阴险狡诈的，也擅长按户口搜取财赋，再交给得宠的邪僻之人，从卿位买到公位，从小郡换得大都，把辖境所至视作自己的别馆。倘若竟有个不幸活得久的，盘剥起百姓来，简直要遍及天下。所以天下屡屡爆发兵乱，百姓穷乏耗竭，乡里的习俗浮荡轻薄，教化与恩泽被堵塞不能下达，招来的灾殃甚至波及牛马。唉！连我这样愚昧的人也晓得，别人都晓得吗？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">文武分职与制度初衷</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且武者任诛，如天时有秋；文者任治，如天时有春。是天不能倒春秋，是豪杰不能总文武。是此辈受钺诛暴乎？曰于是乎在。某人行教乎？曰于是乎在。欲祸蠹不作者，未之有也。伏惟文皇帝十六卫之旨，谁复而原，其实天下之大命也，故作《原十六卫》。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">武者任诛，文者任治：</span>武职负责征伐，文职负责治理，是杜牧强调的分职。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">受钺：</span>从君主手中接受斧钺以受命统军。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">行教：</span>实施政教，与统兵征伐相对。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">文皇帝：</span>唐太宗李世民的谥号有「文皇帝」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>用武的人负责讨伐，好像天有收杀的秋天；从文的人负责治理，好像天有生发的春天。天不能把春、秋颠倒过来，就是豪杰也不能把文武的职事全攥在一手。问：领受斧钺讨伐暴乱，是这些人在做吗？答：就在这些人里。又问：推行政教的人又在哪里？答：也在这些人里。这样还想叫祸患不兴起，没见过能做到的。想一想文皇帝设十六卫的用意，谁还肯重又追究？它实在是关乎天下性命的事，因此作《原十六卫》。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据《樊川文集》卷二及《全唐文》卷七五四电子录文；保留原有夹注。四部丛刊本《樊川文集》卷五录文作「卓莽曹马」，据改底本「卓葬曹马」。同本录文「百五十年」与底本「百三十年」不同，贞观元年（627）至开元末年（741）约 114 年，杜牧的数字只能视为概数。调兵尺度、府数、十六卫职掌，参看《新唐书》卷五〇《兵志》。杜牧以开元末的废府兵和边军扩展来解释后来的乱局，这是一种带有归因立场的制度论述。</p><p>小标题为编者所加。词句注释与现代汉语译文为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%8E%9F%E5%8D%81%E5%85%AD%E8%A1%9B">《樊川文集》《全唐文》所载《原十六卫》</a>：底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%A8%8A%E5%B7%9D%E6%96%87%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%BA%94">四部丛刊本《樊川文集》卷五</a>：对校录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%96%B0%E5%94%90%E6%9B%B8/%E5%8D%B7050">《新唐书》卷五〇《兵志》</a>：制度对读</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

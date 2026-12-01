@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="叶适"/>
+<title>治势 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">治势</h1>
+  <p class="book-meta">南宋　叶适</p>
+  <p class="book-intro">叶适用弓和欹器说明，刑罚和赏赐本身无法解释治乱。他比较历代权力所由集中或转移的条件，最后追问君主为什么能够动员天下人。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>仅以宽严循环来解释治乱</span></a></li><li><a href="#section-002"><span>治理要看主事者如何成势</span></a></li><li><a href="#section-003"><span>刑赏本身无法挽回大势</span></a></li><li><a href="#section-004"><span>势转向外戚、权臣与军士</span></a></li><li><a href="#section-005"><span>后周与宋初重新掌握局势</span></a></li><li><a href="#section-006"><span>人们依附于势从何而来</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">仅以宽严循环来解释治乱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>欲治天下而不见其势，天下不可治矣。昔之论治天下者，以为三代之时，其君各有所尚，夏之忠，商之质，周之文，数百年而不变。其后周之失弱，秦之失强，故忠、质、文相代，若循环而无穷。而或者又曰：弱之失在于惠也，则莫若济之以威；强之失在于威也，则莫若反之以惠。惠止于赏，威止于刑，故赏不至于滥而无所劝，刑不至于玩而无所惧。盖其意以为治天下之势无出于此矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">忠、质、文：</span>这里分别指忠厚、质朴和礼文，古人常用来概括夏、商、周三代的风尚。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">玩：</span>因看惯、用滥而轻视。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>想治理天下却看不见支配天下的形势，天下就无法治理。过去谈论治理天下的人认为，三代各有君主推崇的风尚，夏代尚忠厚，商代尚质朴，周代尚礼文，沿袭数百年不变。后来周朝的过失在软弱，秦朝的过失在强暴，忠厚、质朴、礼文便相互替代，仿佛无穷无尽地循环。又有人说，软弱来自过分施惠，最好以威严弥补。强暴来自过分用威，最好回到施惠。施惠体现为奖赏，用威体现为刑罚，因此不可滥赏到无法劝勉人，不可滥刑到无人当回事。他们大概以为，治理天下的形势全都能在这几种变化里找到。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">治理要看主事者如何成势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫一弛一张者，弓也，而羿之能不与焉。虚而欹、满而覆者，器也，而倕之巧不与焉。故三代非忠、质、文之尚，而周、秦无强、弱之失。治天下者，姑舍是乎？古之人君，若尧、舜、禹、汤、文、武，汉之高祖、光武，唐之太宗，此其人皆能以一身为天下之势，虽其功德有厚薄，治效有浅深，而要以为天下之势在己不在物。夫在己不在物，则天下之事惟其所为，而莫或制其后。导水土，通山泽，作舟车，剡兵刃，立天地之道，而列仁义、礼乐、刑罚、庆赏，以纪纲天下之民；至于宾饯日月，秩序寒暑，而禽兽草木之类不能逃于运化之外。此皆上世之所未有，而圣人自为之者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">羿、倕：</span>羿是传说中擅长射箭的人。倕读 chuí，传说中的巧匠。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">欹：</span>倾斜，读 qī。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">剡：</span>磨利，此处读 yǎn。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">宾饯日月：</span>观测日月运行，掌握历法时令。宾有迎之义，饯有送之义。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>一时松、一时紧的是弓本身，单从这一点看不出后羿的本领。空时偏斜、满时翻覆的是器物本身，单从这一点看不出倕的技巧。因此三代的治理不能用忠、质、文的崇尚来定论，周秦的过失也不能用软弱、强暴来定论。治理天下的人姑且放下这种说法吧。古代的君主，例如尧、舜、禹、汤、周文王、周武王、汉高祖、汉光武帝和唐太宗，都能凭借自身作为形成支配天下的势。尽管他们的功德有厚薄，治理的成效有深浅，归根到底，是把决定天下的势掌握在自己手里。势归于自己，天下之事便能由自己发动，事后也没有人能制约。疏导水土，开通山泽，制造舟车，磨利兵器，依照天地规律建立准则，布列仁义、礼乐、刑罚、庆赏来组织约束天下百姓。甚至可以观测日月出没，安排冷暖交替的时序，使禽兽草木也处在这样一套运化的秩序之中。这些事情，在上古原来没有，都是圣人亲自做出来的。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">刑赏本身无法挽回大势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及其后世，天下之势在物而不在己。故其势之至也，汤汤然而莫能遏，反举人君威福之柄以佐其锋，至其去也不能止，而国家随之以亡。夫不能以一身为天下之势，而用区区之刑赏以就天下之势，而求安其身者，臣未见其可也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">汤汤然：</span>水势浩荡的样子。汤在此读 shāng。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">威福之柄：</span>施威加罚和降福行赏的权力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到了后世，天下的势掌握在外部，已不在君主自身。当这股力量到来时，像洪水浩荡，谁也拦不住。君主反倒把赏罚的权柄全部拿出来替它壮大声势。等这股力量离开，又留它不住，国家随之灭亡。君主自己不能形成主导天下的势，却拿区区刑罚和赏赐去迎合已经形成的天下之势，以求自身安稳，我还没见过这样做行得通的。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">势转向外戚、权臣与军士</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖天下之势有在于外戚者矣，吕、霍、上官非不可以监也，而王氏卒以亡汉；有在于权臣者矣，汉之曹氏，魏之司马氏，至于江南之齐、梁，皆亲见其篡夺之祸，习以其天下与人而不怪。而其甚也，宦官之微，匹夫之奋呼，士卒之擅命，而天下之势无不在焉。若夫五胡之乱，西晋之倾覆，此其患特起于公卿子弟、里巷书生游谈聚论，沉湎淫佚而已，而天地为之分裂者数十世。呜呼！势在天下而人君以其身求容焉，犹豫反侧而不能以自定，其或在于宦官，或在于士卒，而举威福之柄以尽寄之者，此甚可叹也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">吕、霍、上官、王：</span>皆以外戚身份在西汉政局上起过重大作用，王氏事指王莽建立新朝。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">曹氏、司马氏：</span>分别指建立曹魏、建立西晋的家族，此处着眼于政权转移。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下的势有时在外戚手里。吕氏、霍氏、上官氏的事本来都是教训，王氏最终还是借此使西汉灭亡。势也有时在权臣手里。从汉朝的曹氏、魏朝的司马氏，到江南的齐、梁，都亲历篡夺之祸，习惯了把自己的天下交给别人而不认为奇怪。到更严重时，身份低微的宦官，奋臂呼号的普通人，擅自发号施令的士卒，都可能掌握天下之势。至于通常所称五胡之乱和西晋覆亡的祸患，竟起于公卿子弟、街巷书生相聚空谈、沉溺放纵，最后使天下分裂几十代。唉，势已转移到天下别处，君主自己却只求在那里苟得容身，犹豫不定，无法自主。如果势落到宦官或士卒手上，君主还把掌握的赏罚权统统交给他们，这实在令人叹惜。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">后周与宋初重新掌握局势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣尝怪唐末、五代之衰，皆以列校之卑易置人主如反掌之易。而周世宗一日临大位，北威契丹，南服李璟，法度修举，文武并用。太祖皇帝践祚，十年之间不耀兵甲，俘取僭伪之君若拾遗，而天下为一，身致太平，为子孙万世之计。向之衰败圯缺者二百余年，英武之君、忠智之臣，图回收拾不能什一，而孱王幼主俯首服从，相顾愤发，以至流涕痛哭莫敢谁何者，一朝翕然皆在把握之内，何其速也！此无他，能以其身为天下之势，则天下之势亦环向而从己，其必然而无疑者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">列校：</span>一般军官。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">周世宗、太祖：</span>分别指后周柴荣与宋太祖赵匡胤。原文用天下归一称宋初的统一之势。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">李璟：</span>南唐中主。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">莫敢谁何：</span>无人敢究问、反抗。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我曾觉得奇怪，唐末五代衰乱，地位微贱的一般军官调换君主竟像翻手一样容易。后周世宗一旦登上君位，却能北面震慑契丹，南面使李璟屈服，重整各项法制，兼用文臣武将。太祖皇帝即位，不到十年，不必炫耀兵甲，俘获自立的割据政权君主好像捡拾失物，天下归于统一，亲自奠定太平局面，为后世子孙作长远打算。此前衰败残破已经两百多年，英武的君主、忠诚有智的臣子设法收拾，连十分之一都没做到。后来，那些弱小的君王和年幼的君主低头服从，相对愤慨，甚至流泪痛哭，却谁也不敢反抗，一朝之间全都到了掌握之中，何其迅速！原因没有别的，能靠自身形成天下所顺应的势，天下之势也就从四面聚来归向自己，这结果自然无疑。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">人们依附于势从何而来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且均是人也，而何以相使？均是好恶利欲也，而何以相治？智者岂不能自谋？勇者岂不能自卫？一人刑而天下何必畏？一人赏而天下何必慕？而刑赏生杀，岂以吾能为之而足以制天下者？虽然，鸟高飞于重云之上，鱼深游于潜渊之下，而皆不免有鼎俎之忧。天下之人所以奔走后先、维附联络而不敢自弃者，诚以势之所在也。故夫势者，天下之至神也，合则治，离则乱；张则盛，弛则衰；续则存，绝则亡。臣尝考之载籍，自有天地以来，其合离、张弛、绝续之变，凡几见矣。知其势而以一身为之，此治天下之大原也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">鼎俎：</span>烹煮和盛放食物的器具。此处指沦为他人食物。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">维附联络：</span>维系、依附、相互连接。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">大原：</span>大的根源，根本。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>大家都是人，凭什么有的人能役使别人？人的好恶利欲一样，凭什么有的人能治理别人？聪明人难道不能自作谋划，勇敢者难道不能自己防卫？一个人受刑，为什么天下人都要怕？一个人得到赏赐，为什么天下人都要羡慕？刑罚、赏赐以及决定人生死的权力，难道是因为我能够使用，就足以控制天下吗？然而鸟高飞于重云以上，鱼深游于深潭之下，都免不了被捕杀做成食物的忧患。天下人之所以争相奔赴、相互依附联系而不敢自外于群体，正在于势聚集在那里。所以势是天下最为神妙的东西。聚合则治理有序，分离则混乱。张开则兴盛，松弛则衰败。延续则存，断绝则亡。我曾经考察典籍，自天地以来，聚合分离、张弛断续的变化，哪里只出现过几次呢？能识别这种势，并亲身使它形成，这是治理天下的根本。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为四库本《水心集》卷四《治势》，首句「欲治天下而不见其势」到「此治天下之大原也」。参校四部丛刊《水心先生文集》卷四，正文范围及例证次序相同。末段四库「从已」据前后语义规范为「从己」，其余数处「己」字同理。另可对照《东瓯先正文录》题作《议治势疏》的收录，它的起首数句有「惠出于赏，威正于刑」等不同，本册仍依《水心集》的「惠止于赏，威止于刑」。段题为编者所加。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SK2566/chapter/1m1hms4vol4xf">《水心集》卷四《治势》</a>：四库底本</li><li><a href="https://www.shidianguji.com/book/SBCK228/chapter/SBCK228_66">《水心先生文集》卷四《治势》</a>：四部丛刊参校</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/5/5f/WZLib-DB-215004_%E6%9D%B1%E7%94%8C%E5%85%88%E6%AD%A3%E6%96%87%E9%8C%84%E5%8D%81%E4%BA%8C%E5%8D%B7%E6%8B%AC%E8%92%BC%E5%85%88%E6%AD%A3%E6%96%87%E9%8C%84%E4%B8%89%E5%8D%B7%E8%A3%9C%E9%81%BA%E4%B8%80%E5%8D%B7%EF%BC%88%E7%AC%AC%E5%9B%9B%E5%86%8A%E6%9D%B1%E7%94%8C%E5%85%88%E6%AD%A3%E6%96%87%E9%8C%84%E5%8D%B7%E5%9B%9B%EF%BC%89.pdf">《东瓯先正文录》卷四《议治势疏》</a>：温州图书馆藏本影像，题名及句读参校</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

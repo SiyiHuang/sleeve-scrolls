@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="宗臣"/>
+<title>报刘一丈书 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">报刘一丈书</h1>
+  <p class="book-meta">明　宗臣</p>
+  <p class="book-intro">宗臣借回信解释何以不肯亲附权门。可留意书中「上下相孚」如何从长者的勉言，变成对拜谒、馈金和相互吹捧的反讽。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>答谢来书</span></a></li><li><a href="#section-002"><span>候门与再访</span></a></li><li><a href="#section-003"><span>相互吹捧</span></a></li><li><a href="#section-004"><span>守分与宽慰长者</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">答谢来书</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>数千里外，得长者时赐一书，以慰长想，即亦甚幸矣。何至更辱馈遗，则不才益将何以报焉？书中情意甚殷，即长者之不忘老父，知老父之念长者深也。至以「上下相孚，才德称位」语不才，则不才有深感焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">报、刘一丈：</span>报，回信。一丈是对刘姓长者的尊称。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">辱馈遗：</span>谦称承蒙赠送礼物。遗读 wèi。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">相孚、称位：</span>相孚，相互信任。称读 chèn，与职位相当。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>相隔数千里，还能不时收到您赐来的一封信，慰解我长久的想念，这已经很幸运了。怎么还劳您赠送礼物？我这不才的人更不知拿什么来报答。信里的情意很深厚，从您不忘家父，也知道家父对您的想念深切。至于您拿「上下彼此信任，才德与职位相称」来勉励我，我对此感触很深。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">候门与再访</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫才德不称，固自知之矣。至于不孚之病，则尤不才为甚。且今世之所谓孚者，何哉？日夕策马候权者之门，门者故不入，则甘言媚词作妇人状，袖金以私之。即门者持刺入，而主者又不即出见，立厩中仆马之间，恶气袭衣袖，即饥寒毒热不可忍，不去也。抵暮，则前所受赠金者出报客曰：「相公倦，谢客矣，客请明日来。」即明日，又不敢不来。夜披衣坐，闻鸡鸣，即起盥栉，走马抵门。门者怒曰：「为谁？」则曰：「昨日之客来。」则又怒曰：「何客之勤也？岂有相公此时出见客乎？」客心耻之，强忍而与言曰：「亡奈何矣，姑容我入。」门者又得所赠金，则起而入之，又立向所立厩中。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">病：</span>缺点、毛病，此处谦称自己的处世缺失。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">策马：</span>用鞭子驱马，骑马赶往。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">袖金以私之：</span>把银钱藏在袖里，私下赠给守门人。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">刺：</span>投递名姓、身份的名帖。底本字形作「剌」，此处用通行写法。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">相公、谢客：</span>相公是对高官的尊称。谢客，辞谢来客。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">盥栉：</span>洗漱和梳头。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">亡奈何、向：</span>亡通「无」。向，先前。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我的才德不相称，我本来就知道。至于与人不能相得取信的毛病，在我身上尤其严重。且看看现在所谓的取信是怎么回事。有人早晚骑马去权贵门前等候，守门人故意不进去通报，他便说些甜言媚语，作出柔媚的样子，从袖里拿出银钱私下送给守门人。即便门人持名帖进去，主人也不马上出来见。他就站在马棚里的仆役、马匹之间，臭气扑染衣袖，哪怕饥饿、寒冷、酷热难忍也不离去。到了傍晚，先前收钱的门人出来告诉客人：「相公累了，谢绝见客。请客人明天再来。」到第二天，客人又不敢不来。他夜里披衣坐等，听见鸡叫便起来洗漱梳头，策马赶到门前。门人怒问：「是什么人？」他便说：「昨天的客人来了。」门人又怒道：「什么客人这么勤快？相公哪会这时候出来见客？」客人心里觉得受辱，却强忍着开口：「实在没有办法了，暂且容我进去吧。」守门人又收了赠金，才站起来放他进去。他又站到先前站的马棚里。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">相互吹捧</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>幸主者出，南面召见，则惊走匍匐阶下。主者曰：「进。」则再拜，故迟不起，起则上所上寿金。主者故不受，则固请。主者故固不受，则又固请，然后命吏内之。则又再拜，又故迟不起，起则五六揖始出。出揖门者曰：「官人幸顾我，他日来，幸亡阻我也。」门者答揖，大喜，奔出。马上遇所交识，即扬鞭语曰：「适自相公家来，相公厚我，厚我！」且虚言状。即所交识，亦心畏相公厚之矣。相公又稍稍语人曰：「某也贤，某也贤。」闻者亦心计交赞之。此世所谓上下相孚也。长者谓仆能之乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">南面：</span>面朝南，在礼仪上居尊位。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">再拜、揖：</span>再拜，拜两拜。揖，拱手行礼。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">上寿金：</span>为对方祝寿、敬贺所献的金钱。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">固请、内：</span>固请，坚持请求对方收下。内，同「纳」，收下。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">适、交赞：</span>适，刚才。交赞，彼此相赞，也可读作交相称赞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>幸而主人出来，面朝南坐着召见，客人便惊慌地赶上前，扑伏在台阶下。主人说：「上来。」客人就拜两拜，故意迟迟不起，起身就奉上备作祝寿的礼金。主人假装不收，客人就苦求。主人又故意坚持不收，客人便再次苦求，直到主人吩咐手下收下。客人又拜两拜，又故意迟迟不起，站起来还作五六个揖才出来。出门又向门人作揖，说：「承您关照，将来我再来，望您不要拦我。」门人回礼，他大喜，奔了出去。骑在马上遇见相识的人，立刻扬鞭说道：「我刚从相公家来，相公待我好啊，待我真好！」又把情形编说了一番。相识的人心里也畏惧他果真受到相公厚待。相公再不时对人说：「某人真贤能，某人真贤能。」听见的人也在心里盘算着交口称赞他。这就是当世所谓上下互相信任。您说我能做到吗？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">守分与宽慰长者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>前所谓权门者，自岁时伏腊一刺之外，即经年不往也。间道经其门，则亦掩耳闭目，跃马疾走过之，若有所追逐者。斯则仆之褊哉！以此常不见悦于长吏，仆则愈益不顾也。每大言曰：「人生有命，吾惟守分尔矣。」长者闻此，得无厌其为迂乎？</p><p>乡园多故，不能不动客子之愁。至于长者之抱才而困，则又令我怆然有感。天之与先生者甚厚，亡论长者不欲轻弃之，即天意亦不欲长者之轻弃之也。幸宁心哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">岁时伏腊：</span>岁时节序、伏日与腊日等节日，在此指礼节性拜访之时。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">间道：</span>间，间或；道经，路过。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">褊、见悦于：</span>褊，心性狭隘，自谦。见悦于，被……喜欢。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">守分：</span>守住自己的本分。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">乡园、客子：</span>乡园，家乡。客子，离乡在外的人，作者自指。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刚才说的那些权贵人家，除了岁时伏腊按礼节投一张名帖，我可以整年不上门。偶尔路过他们门前，也闭着眼、掩着耳，策马飞跑过去，好像有人追赶。这就是我狭隘之处吧！为此我常不得长官欢心，我却越发不理会。我常说句大话：「人生有命，我只守住本分罢了。」您听了，莫非会嫌我太迂阔吗？</p><p>家乡多有变故，不能不勾起游子的愁思。至于您怀着才能却处境困顿，更让我悲伤有感。上天给予先生的资质十分丰厚，且不说您不愿轻易舍弃它，便是上天也不愿您轻易舍弃它。还望您宽心。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以四库本《宗子相集》卷十四识典古籍录文《报刘一丈》为底本，收足「数千里外」至「幸宁心哉」，标点与分段重新整理。按通行篇题补「书」字，文中「剌」写作名帖之「刺」，「内之」保留底本文字。</p><p>参看维基文库《古文观止》单篇录文。其开头以下有「甘言媚妇人状」，别集作「甘言媚词作妇人状」，本版取别集，语足。选本录文止于「得无厌其为迂乎」，别集与《文章辨体汇选》均录末段，由讽刺官场回到家乡与劝慰长者，故据别集完整收入。文中「相公」及拜谒者均未题名，今译保留其泛称。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SK3082/chapter/1mdp9dlqkgsh7">四库本《宗子相集》卷十四《报刘一丈》</a>：全文底本</li><li><a href="https://zh.wikisource.org/wiki/報劉一丈書">《古文观止·报刘一丈书》</a>：选本对校</li><li><a href="https://zh.wikisource.org/wiki/文章辨體彚選_%28四庫全書本%29/卷241">四库本《文章辨体汇选》卷二四一</a>：异本保留末段</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

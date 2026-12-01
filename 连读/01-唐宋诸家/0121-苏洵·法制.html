@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>法制 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">法制</h1>
+  <p class="book-meta">北宋　苏洵</p>
+  <p class="book-intro">苏洵用古代的驻守与用兵为例，讨论队伍的大小如何改变规则，以及将领怎样识别人心与假象。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>审度将领，决定持与乘</span></a></li><li><a href="#section-002"><span>人众、人寡与险地各有条件</span></a></li><li><a href="#section-003"><span>守城与阵势影响士卒的选择</span></a></li><li><a href="#section-004"><span>用自己的反应理解别人</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">审度将领，决定持与乘</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>将战，必审知其将之贤愚。与贤将战，则持之，与愚将战，则乘之。持之则容有所伺而为之谋，乘之则一举而夺其气。虽然，非愚将勿乘。乘之不动，其祸在我。分兵而迭进，所以持之也，并力而一战，所以乘之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">持：</span>与对方维持相持局面，等待机会。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">乘：</span>趁对方的破绽行动。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">夺气：</span>挫折对方的斗志。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>将要交战，务必先看清对面领兵的人贤明还是愚钝。与贤将交战，就同他相持，与愚将交战，就乘隙而动。相持便有时间观察机会并筹谋，乘隙而动就可以一次行动夺走他的斗志。尽管如此，不是愚将便不可轻易乘隙。乘隙而对方没有被动摇，祸患便在我方。分兵轮番前进，用来同对方相持，合力一次决战，用来乘隙。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">人众、人寡与险地各有条件</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之善军者，以刑使人，以赏使人，以怒使人，而其中必有以义附者焉。不以战，不以掠，而以备急难，故越有君子六千人。韩之战，秦之斗士倍于晋，而出穆公于淖者，赦食马者也。兵或寡而易危，或众而易叛，莫难于用众，莫危于用寡。治众者法欲繁，繁则士难以动。治寡者法欲简，简则士易以察，不然则士不任战矣。惟众而繁，虽劳不害为强。以众入险阻，必分军而疏行。夫险阻必有伏，伏必有约，军分则伏不知所击，而其约携矣。险阻惧蹙，疏行以纾士气。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">以义附：</span>因义而归附。这批人被视作危急时的倚仗。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">韩之战：</span>秦晋在韩原交战。秦穆公遇险，传说从前擅食其马而获赦者出力相救。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">携：</span>离散，不能维持原有约定。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代善于治理军队的人，用刑罚指使人，用奖赏激励人，用愤怒发动人，其中必定还有因义而归附的。这些人平时不用来打仗、掠夺，而是用来应付急难，所以越国有六千名君子。韩原作战，秦国能战的人多于晋国一倍，而从泥沼里救出秦穆公的，却是曾偷吃他的马而被宽赦的人。军队有时兵少容易遇险，有时兵多容易叛乱。用众最难，用寡最危险。治众的人希望法令细密，法令细密，大伙便难以擅动。治寡的人希望法令简明，简明便于检察，要不然士卒无法担负作战。军队人多，法令细密，即使劳繁，也不妨碍军队强盛。大量兵员进入险阻之地，须分队稀疏行进。险阻地必有埋伏，有埋伏必有约好的袭击办法。军队分开，埋伏的人就不知该打哪里，原有的约定也就被打乱。险阻容易使人心里局促害怕，疏开行进可以缓解士气的紧张。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">守城与阵势影响士卒的选择</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>兵莫危于攻，莫难于守，客主之势然也。故城有二不可守，兵少不足以实城，城小不足以容兵。夫惟贤将能以寡为众，以小为大。当敌之冲，人莫不守，我以疑兵，彼愕不进，虽告之曰此无人，彼不信也。度彼所袭，潜兵以备，彼不我测，谓我有馀，夫何患兵少。偃旗仆鼓，寂若无气，严戢兵士，敢哗者斩。时令老弱登埤示怯，乘懈突击，其众可走，夫何患城小。背城而战，阵欲方、欲踞、欲密、欲缓。夫方而踞，密而缓，则士心固，固则不慑。背城而战，欲其不慑。面城而战，阵欲直、欲锐、欲疏、欲速。夫直而锐，疏而速，则士心危，危则致死。面城而战，欲其致死。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">登埤：</span>登上低城墙或城上女墙。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">背城、面城：</span>分别以城在阵后、在阵前指守方与攻方。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">踞：</span>阵势雄踞，稳定不移。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>用兵以进攻最危险，以守御最难，这是客方和主方的形势使然。有两种城守不了，一是兵少不能布满城防，一是城小容不下兵。只有贤将能以少为多、以小为大。处在敌方冲击的要地，别人无不派重兵把守，我方却用疑兵，使对方惊疑不敢前进。即便告诉他们这里没人，他们也不信。估计他们可能袭击的地方，暗中布兵戒备，他们摸不清我方，便会认为我兵力充足，哪里还忧虑兵少？放倒旗鼓，安静得没有一点声息，严管士卒，敢喧哗者斩。偶尔让老弱上城示怯，趁敌人松懈突然出击，就可以赶走他们，哪里还忧虑城小？背靠城作战，阵要方整、稳据、紧密、徐缓。方整稳据、紧密徐缓，士卒心就稳固，不会害怕。背城作战，希望士卒不怕。面向城作战，阵形要直、要锐、要疏、要快。直而锐、疏而快，士卒心里就会觉得处境危险，临危便会拼死。面城作战，希望士卒拼死。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">用自己的反应理解别人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫能静而自观者，可以用人矣。吾何为则怒，吾何为则喜，吾何为则勇，吾何为则怯？夫人岂异于我？天下之人孰不能自观其一身！是以知此理者，途之人皆可以将。平居与人言，一语不循故，犹且咢而忌。敌以形形我，恬而不怪，亦已固矣。是故智者视敌有无故之形，必谨察之勿动。疑形二：可疑于心，则疑而为之谋，心固得其实也；可疑于目，勿疑，彼敌疑我也。是故心疑以谋应，目疑以静应。彼诚欲有所为耶，不使吾得之目矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">咢：</span>惊愕。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">以形形我：</span>摆出某种态势，让我方看到它。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">心疑、目疑：</span>从情理上生疑、只因眼见的表象起疑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>能静下来观察自己，就能用人了。怎样待我，我会发怒？怎样待我，我会高兴？怎样待我，我会勇敢？怎样待我，我又会怯懦？别人与我难道不一样吗？天下谁不会反观自己一身呢？因此，懂得这道理，路上的普通人也可以做将领。平时与人说话，一句话不合常理，听者尚且惊愕戒备。敌人特意摆一个样子给我看，我毫不惊异，就太固执不明了。所以明智的人见敌方出现无端的动作，必定小心察看，自己不轻举妄动。令人起疑的情形有两种。于心有疑，就要仔细考虑、加以筹谋，因为心里确已触及实情。仅凭目见可疑，不必疑虑，那是对方在故意迷惑我。所以心里起疑以谋应对，眼见起疑以镇静应对。对方真想做什么，就不会让我用眼看到了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷二《权书上》。底本「繁则士难众入险阻」缺少连接文意的文字，据《四库全书》本补「以动。治寡者法欲简，简则士易以察，不然则士不任战矣。惟众而繁，虽劳不害为强。以」；该本又作「故地有二不可守」，本文以标点本「城」与下文两种城对应。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%BA%8C%C2%B7%E6%AC%8A%E6%9B%B8%E4%B8%8A">维基文库《嘉祐集》卷二·权书上</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

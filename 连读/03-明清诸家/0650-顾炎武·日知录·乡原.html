@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="顾炎武"/>
+<title>日知录·乡原 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">日知录·乡原</h1>
+  <p class="book-meta">明末清初　顾炎武<span class="book-subtitle">《日知录》卷十三</span></p>
+  <p class="book-intro">由《老子》和屈原作品读到扬雄，留意顾炎武把哪些貌似通达的做法视为失义。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>和光同尘与守义的分界</span></a></li><li><a href="#section-002"><span>合乎常理的说法和放言</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">和光同尘与守义的分界</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>老氏之学所以异乎孔子者，和其光，同其尘，此所谓似是而非也。《卜居》《渔父》二篇尽之矣，非不知其言之可从也，而义有所不当为也。子云而知此义也，《反离骚》其可不作矣。寻其大指，生斯世也，为斯世也，善斯可矣。此其所以为莽大夫与？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">乡原：</span>亦作「乡愿」。《论语·阳货》称「乡原，德之贼也」；《孟子·尽心下》详论其貌合世俗、实非道德的特征。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">和其光，同其尘：</span>见《老子》。收敛锋芒，与尘俗相混同。这里是顾炎武批评老氏之学的着眼点。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">《卜居》《渔父》：</span>见传世《楚辞》。两篇让屈原就坚持自守或顺应世俗的问题与他人对话。作者归属历来有争议。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">子云、《反离骚》：</span>子云是扬雄的字。他有《反离骚》，其事见《汉书·扬雄传》。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">莽大夫：</span>王莽新朝的大夫。文末以问句联系作品立场与扬雄的仕历。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>老子学说之所以不同于孔子，在于主张收敛光芒、混同于尘俗，这就是所谓貌似正确而实则不然。《卜居》和《渔父》两篇已把这样的主张说尽了。屈原并非不知道这些话在处世上可以听从，只是按义理有不能做的事。扬雄若懂得这个道理，原可以不写《反离骚》了。探究他的大意，无非是说生在这个世道，便替这个世道做事，能做得妥善就行了。这大概就是他成为王莽朝大夫的原因吧？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">合乎常理的说法和放言</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《卜居》、《渔父》，法语之言也。《离骚》、《九歌》，放言也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">法语：</span>合乎常规、可作规劝的话。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">放言：</span>放开来讲的话；这里指以诗寄托、自抒胸臆，与常规规劝的语体有别。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《卜居》《渔父》说的是合乎常规的劝诫话，《离骚》《九歌》说的是放开胸襟、驰骋抒写的话。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《日知录集释》卷十三「乡原」条。取顾炎武正文，保留卷内标为「原注」的文字；后出集释各家按语不在本册正文范围。对读识典古籍《四库全书》本，首段作「卜居、渔父」，底本首见误录「卜君」，下段则仍作「卜居」；据对校本及《楚辞》篇名订正。末尾议论为顾氏以义/利之辨评论扬雄，不将文中的反问视为仕历证据。</p><p>分节小标题为编者所拟；各篇原题另行保留。词句注释与今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%97%A5%E7%9F%A5%E9%8C%84%E9%9B%86%E9%87%8B/13#%E9%84%89%E5%8E%9F">《日知录集释》卷十三·乡原（维基文库）</a>：底本。读本取顾炎武正文，保留标为「原注」的文字。</li><li><a href="https://www.shidianguji.com/book/SK1826/chapter/1m1dulu0w23uy">《日知录》·乡原（识典古籍）</a>：《四库全书》本对读录文。</li><li><a href="https://zh.wikisource.org/wiki/%E6%A5%9A%E8%BE%AD/%E5%8D%9C%E5%B1%85">《楚辞·卜居》（维基文库）</a>：核对篇名。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

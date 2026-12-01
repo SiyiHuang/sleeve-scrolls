@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>黄书·宰制 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">黄书·宰制</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">《黄书》宰制第三</span></p>
+  <p class="book-intro">王夫之从天下财力应为公共事务所用出发，设计兵、民分治和区域行台。他逐一拟定十一个内地区及七个边区，列举财赋、漕运、兵源与相互驰援之法。文中的省府疆界、军户安排、族群称谓均依当时论域。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>治天下须以天下为公</span></a></li><li><a href="#section-002"><span>划清兵民职权，给知府地方事权</span></a></li><li><a href="#section-003"><span>分设行台与利用各地物产</span></a></li><li><a href="#section-004"><span>十一区与七个边区的总划分</span></a></li><li><a href="#section-005"><span>滑州、洛阳、徐州三台</span></a></li><li><a href="#section-006"><span>太原、咸阳两台</span></a></li><li><a href="#section-007"><span>武昌、镇江两台</span></a></li><li><a href="#section-008"><span>合州、赣州、梧州、大理四台</span></a></li><li><a href="#section-009"><span>各级出兵的权限与相邻支援</span></a></li><li><a href="#section-010"><span>要地设分司，武监随郡强弱配置</span></a></li><li><a href="#section-011"><span>边将任命与七台防区</span></a></li><li><a href="#section-012"><span>各边区的财赋、漕路与屯田</span></a></li><li><a href="#section-013"><span>募选军伍须因地制宜</span></a></li><li><a href="#section-014"><span>军费调度须赶得上实务</span></a></li><li><a href="#section-015"><span>将盐利商税划入行台收入</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">治天下须以天下为公</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今欲取天下而宰制之，有圣人，反三维，起在位，度不十数传，复有口口口口之等夷，狡焉思裂维而盗神器，如口所为，彼固狃以为故常，无足难也。而天下亦恬不知所怪，天地之气相干凌矣，亦或赢槁不能为人救。圣人坚揽定趾以救天地之祸，非大反孤秦、陋宋之为不得延，固以天下为神器，毋凝滞而尽私之。故易曰：“圣人之大宝曰位，何以守位曰人，何以聚人曰财”，非与于贞观之道者，亦安足以穷其辞哉！天地之产，聪明材勇，物力丰犀，势足资中区而给其卫。圣人官府之，公天下而私存，因天下用而用天下。故曰“天无私覆，地无私载，王者无私以一人治天下”，此之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">反三维：</span>恢复〈原极〉所说天、地、人三维。反，通“返”。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">口口口口、口：</span>底本以“口”记缺，两个位置分别有四字、一字；保留缺文。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">神器：</span>此处指国家或君位，后文强调以公共事务对待。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">贞观：</span>以正道示人，语涉《周易·系辞下》“天地之道，贞观者也”。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">丰犀：</span>充裕、坚实。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>假定今天有圣人兴起，登上君位，使天地人的纲纪恢复，估计传不到十几代，又会有原文缺字所指的那一类人，奸猾地想要撕裂纲纪、夺取帝位，像某人所做过的那样。他们熟习这些事，视为平常，认为不足为难；天下也漠然不以为怪。天地之间的气运互相冲犯，也可能衰败凋敝，不能再救助人。圣人坚握大局、站稳立场以挽救天地之祸，必须彻底改变使天下孤立的秦、规制狭陋的宋的做法，才能延续。要把天下当成神圣的重器，不要把它固结握紧，全变成自己的私产。《易》说，圣人最大的珍宝是君位；用什么守住位？用人。用什么汇聚人？用财。不懂天地以正示人的道理，怎能穷究这番话？天地所生的人才聪敏勇健，物力充裕，依形势足以供给中原，并用来防卫中原。圣人为它建立官府，使天下公用，因此也使一己能保存。用天下物力所可施用的方面来用天下，所以说天无私心地覆盖，地无私心地承载，君主应无私地以一人治理天下。意思就在这里。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">划清兵民职权，给知府地方事权</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今欲宰制之，莫若分兵民而专其治，散列藩辅而制其用。今之自县以上，三进而及〔布〕政使司，凡以治民者，自秦而下不能易也。县隶府，府隶司，司受命于天子，足以呼响，无关格之疢矣。府治其属，既不能专，其有事，旁挠于同、判、推官，而巡守兵备安坐其上以扼郡邑之呼吸，则分司之建可革也。山东府六而分司者十六，山西府五而分司者十三，陕西府八而分司者二十四，四川府九而分司者十七，或倍之，或参倍之。其佐倅遇府设焉，或稍浮于府，未有一道而兼制数府者也。所以束湿缠系于知府者，可谓急矣。而一郡数邑，不得以制其短长之命，旦夕不测，其民视牧长，如逸兔之于惊麚也。况其为天子守疆圉，取必而与城共命乎！魏尚之于云中，李广之于陇西，以一郡捍匈奴之名王者，事权重而战守专也。故革分司，重府权，尽治其郡，设推官以赞其吏治，立武监以简其兵赋，兵赋所讲，受成于府，有所征发，府受台计而遣之。刑名、钱囊、驿置、屯田、水利，奏最于两司足矣。夫挠郡权而临其上者，不过治府绪之馀，而形隔势碍，推委以积其坏，是庞睫儋耳，无益于视听而益损其官也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">布政使司：</span>底本“市政使司”，据识典古籍《船山遗书》录文补正“布”。明代掌一省行政等事务的机构。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">巡守、兵备：</span>涉及对地方分巡、兵备等事务的监督职衔。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">佐倅：</span>辅助地方主官的副职。倅，读 cuì。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">奏最：</span>报告考核政绩。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">庞睫儋耳：</span>眼睫繁多、耳下累赘，喻多加无益且有损。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>今天要治理国家，最适宜的是让治民与治兵分开，各专其事，同时分设屏藩，规定如何用兵。现行制度自县而上，三步到布政使司，凡治理百姓的，自秦以后不能更易。县隶府，府隶布政使司，布政使司受命于天子，传令上下足以如响应声，没有阻塞之弊。知府管辖本府属地，原来已不能专责；一遇事情，又受同知、通判、推官等牵掣，巡守和兵备等官高居其上，扼住郡邑一举一动，那些分司的设置可以改革。山东六府有十六分司，山西五府十三分司，陕西八府二十四分司，四川九府十七分司，有多一倍的，有到三倍的。副职随府设置，数量有时还超过府，却没有由一道统筹辖制数府的顺当办法。给知府的牵制已急得如捆紧湿物。连一郡数县的人事利害都不能处置，朝夕难保，百姓和地方长官之间，疏离惊扰如奔逃的兔和受惊的鹿。何况让这种官员为天子守边，指望他一定与城共存亡？魏尚守云中、李广守陇西，都曾用一郡的力量抗御匈奴名王，因为所负事权重大而守战有专责。应当革去过多的分司，提高知府职权，使知府完整治理所属地区；设推官襄助吏治，立武监检选军伍及兵赋。练兵、筹备兵赋，听知府决定；遇调兵，由知府奉行台筹划遣发。法狱、财政、驿站、屯田、水利，报告给两司考核就够了。那些临其上、掣肘郡权的人，不过碰管知府事务的余绪，却因形势隔碍积成互相推诿之弊，就像给眼睛、耳朵附加累赘，无益于见闻，反而有损这些官署。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">分设行台与利用各地物产</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自郡上之，为民之治者受于司，为兵之治者请仍巡抚使之任，而去其京衔，定其镇地，制其厄塞，重其威令，佥其劲锐，闲其文武，假其利资。七者具修以置藩辅，各战其境，互战其边，行之百年，以意消息，中国可反汉，唐之疆，而绝孤秦、陋宋之丰祸也。中区之地，四斁用文，河山用武，沙衍耐骑，箐峒耐步，江海耐舟，麦食耐勇，稻食耐智，杂食耐劳，广土坟争，崟崎壁守，卤国给鹾，泽国给积，涝乡给鱼，赭山给铸，林阜给荈，边徼互马，殷道课关；其它连锡、丝枲、筋鳔、皮革、蒲条、硝黄、翎毛、杉楠、冈桐、栟榈、漆林、苎絮之所产者，可相输而各奏其利。大司农不登之书，非中监渔采，则豪猾墨吏兼并闾右之所攘也，一切取足，其瘠疲不耐给者，百之四五。故曰利资可假，劲锐可佥，厄塞可制也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">佥：</span>选择，含签点、编入之意。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">闲其文武：</span>辨别、划定文官与武官的职责。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">假其利资：</span>授予可以调度的财力物资。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">四斁：</span>底本如此，连上文以文治所及解。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">箐峒：</span>长竹木的山谷、险闭之地。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">鹾、荈：</span>鹾，盐；荈，茶。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>地方政务上达，由布政使司承接治民的事务。治兵仍设巡抚使，但取消其京官职衔，给他定下驻镇区域，控制险关，加重军令，从应募者中拣选精锐，区分文武的职责，授予可以调度的财政物力。这七件都办好，再设置屏藩，各守战于自己的疆域，又能进援相邻边境。推行百年，视情况增减得当，中原便能恢复汉唐疆土，避免秦使天下孤立、宋制度狭陋一类大祸。中原各地条件不同，教化广被之地可重文，河山险地可重武；平沙便于骑兵，山林洞谷适合步兵，江海可用舟师。作者按食物种类推说各地军民不同的特点：麦乡配勇、稻乡配智、杂粮地耐劳；开阔地可以展开争战，陡险处可以筑壁固守。盐碱地出盐，水泽能供应蓄积，水患较多的乡地出鱼，山中有赤色矿土可供铸造，山林高地可供茶，边地可以互市得马，繁盛通道可征关税。铅锡、丝麻、制弓的筋与鱼鳔、皮革、蒲柳、硝硫、翎毛、杉楠、桐、棕、漆、苎麻蚕絮等出产，各地可以互相供给、各得其利。这些没有上报大司农的数目，多被宫中派出的监官搜取，或被豪强、贪吏、富户兼并掠夺。若把各种物力统筹取用，贫瘠劳疲到无以作供的地域，约占四五成。所以财力可以授予，精兵可以拣选，关塞可以控制。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">十一区与七个边区的总划分</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>请置河北、山东为一使，江北、济南为一使，河南、荆北为一使，燕南、河东为一使，开陕、秦、陇为一使，荆南、江右为一使，江南、福、浙为一使，巴西、泸南为一使，南赣、岭海为一使，岭西、桂、象为一使，滇、黔、洱海为一使。此十一区者，用武地六，用文地四，兼错犬牙率得险者，或十六七，或十三四。因舒蜿，随原隰，各固其圉，取材其产，搜其军实以听边关之不时。畿辅为一使，左辅为一使，右辅为一使，大同为一使，延绥为一使，宁夏为一使，河西为一使。此七区者，战地十九，内地十一，大司农因漕委输，转十五司之粟米以灌注之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">行台：</span>设在各区域、可调度军事的机构，下面以所治城市分述。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">开陕：</span>底本此处作“开陕”，后文作“关陕”，译据后文。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">原隰：</span>地势高平的原野及低下沮洳的土地。隰，读 xí。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">战地十九，内地十一：</span>按通常比例用语，指战地约十分之九，内地约十分之一。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">委输：</span>逐程运送、转输供给。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>请设河北、山东一路；江北、济南一路；河南、荆北一路；燕南、河东一路；关陕、秦陇一路；荆南、江右一路；江南、福浙一路；巴西、泸南一路；南赣、岭海一路；岭西、桂象一路；滇黔、洱海一路。这十一区，重武的六区，重文的四区，辖境交错如犬牙，择取险地的比例，有十分之六七，也有十分之三四。依地势舒展盘曲，顺高原、低湿的地形，各固守边缘，就地取材，检点各自兵力和物资，以备边关突然有事。再设畿辅、左辅、右辅、大同、延绥、宁夏、河西各为一路，共七区。其土地大部分为可能交战之地，仅小部分为内地。大司农应就近沿可行的漕道运粮，用十五个使司的余粮补入这些边区。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">滑州、洛阳、徐州三台</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>滑州襟带黄河，右腋太行，左腋钜野，临制河南之膺隔，一要区也，河北、山东行台治之。其地起大名，北有广平、顺德，南有彰德、卫辉、封邱、延津、阳武、原武；东得东昌、济南，东传于海，得益都、临淄、泰安、博兴、寿光、昌乐、临朐、高苑，又东得登、莱，极于海；西得怀庆、潞安、泽、沁，扼太行，窥冀、晋，传于山。洛阳据土中，左京、索，右潼关，三涂、岳鄙，神明之区也，河南、荆北行台治之。其地起河南，东北得汝州、开封、许、禹、郑之属邑，穷于荥泽，东南得南、汝，南得襄、郧、承德；西南得兴安、平利、石泉、洵阳、紫阳、白河、汉阴；滨汉。沔，间湍、沟，承楚脊，控关南，东固汝水，放于淮。徐州凭黄流，睨大江，披带长淮，东枕琅琊，咽鬲南北，一要区也，江北、济南行台治之。其地起徐州，东南得凤阳、淮安，南得庐州、安庆、黄州、滁、和，尽于江，东北得兖州、安邱、诸城、蒙阴、莒州、沂水、日照，北阻大岘；东传于海。西得归德、太康、陈州、商水、西华、项城、沈邱，穷于汝，颖之交。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">滑州：</span>古州名，治所在今河南滑县一带。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">京、索：</span>京县、索城等古地名，在今河南荥阳一带。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">三涂：</span>古山名，亦称三涂山。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">大岘：</span>大岘山，攸关山东方向通道。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">颍水：</span>底本作“颖”，按水名译“颍”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>滑州一带以黄河为襟带，右挟太行，左靠钜野，可控制河南向北展开的地势，是要区，由河北山东行台驻治。自大名起，北到广平、顺德，南到彰德、卫辉、封邱、延津、阳武、原武。东到东昌、济南，再向海边延伸，包进益都、临淄、泰安、博兴、寿光、昌乐、临朐、高苑，再向东取登州、莱州，直至海边。西得怀庆、潞安、泽州、沁州，扼太行而窥望冀晋，延至山地。洛阳位居中土，左有京、索，右有潼关，又有三涂及嵩岳边缘，是居中的要地，由河南荆北行台驻治。从河南起，东北得汝州、开封及许、禹、郑各属地，到荥泽止；东南得南阳、汝宁一带，南到襄、郧、承德；西南得兴安、平利、石泉、洵阳、紫阳、白河、汉阴。沿汉沔水道，间隔溪流沟壑，接楚地山脊，控守关南，东扼汝水，延至淮河。徐州依黄河水道，可望长江，沿长淮而开，东枕琅琊，扼住南北咽喉，由江北济南行台驻治。从徐州起，东南得凤阳、淮安，南到庐州、安庆、黄州、滁州、和州，至长江为止。东北到兖州、安邱、诸城、蒙阴、莒州、沂水、日照，北以大岘为屏障，东临大海。西包括归德、太康、陈州、商水、西华、项城、沈邱，到汝水、颍水相接处。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">太原、咸阳两台</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太原以故晋之墟，左山右河，北阻忻、代，士马劲疾，险障重沓，一要区也，燕南、河东行台治之。别治晋阳，别嫌藩司，形势无相互格。其地起阳曲、太原、榆次、太谷、祁、徐沟、清源、交城、文水、寿阳、盂、静乐、平定，割雁塞以为大同守；西南得汾州、平阳、辽州；西尽河；南不尽太行，以壮泽、潞；东出土门，历常山，得真定，弥互络绎，以承右辅之或赢。咸阳居渭流之北，与长安相望，秦川八百，关河沃衍之区也，关陕、秦陇行台治之。别治渭北，别嫌藩司，形势无相互格。其地起西安，北尽北洛，界梁山；西南得凤翔、汉中、宁羌之属，割兴安畀河南为右腋；西得巩昌，阻阴平，锁蜀汉；北得平凉、华亭、镇原、祟信、泾州、灵台、安化、合水、宁州、真宁、狄道、渭源、庆、洮、平凉诸边之剧邑，割实边藩，为所保守，有秦川供三边之奔命；又西得岷、洮；北阻萧关；西戒河、湟，以司茶马之居僦；又西不尽于生番。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">雁塞：</span>雁门一带关塞。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">土门、常山：</span>位于太行山东麓相接的历史地名。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">关陕、秦陇：</span>关中、陕西及陇右一带。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">三边：</span>明代通常指延绥、宁夏、甘肃三处边镇。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">茶马之居僦：</span>边地茶马市场的囤积、交换和租售。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太原居故晋的旧地，左有山，右有黄河，北面以忻、代为障，士卒战马劲健奔驰，险要层叠，是要区，由燕南河东行台驻治。另治晋阳，与地方藩司分驻，避免地势互相阻隔。其地从阳曲、太原、榆次、太谷、祁县、徐沟、清源、交城、文水、寿阳、盂县、静乐、平定起，割雁塞给大同防守；西南得汾州、平阳、辽州，西尽黄河，南只到太行未跨的部分，以壮泽、潞；向东出土门，经常山，到真定，接续相通，以承接、利用右辅方面的余力。咸阳在渭水北，与长安相望，秦川八百里，是关河之间广阔肥沃的地区，由关陕秦陇行台驻治。另治渭北，与地方藩司分驻，避免形势阻隔。其地自西安起，北到北洛水，以梁山为界；西南得凤翔、汉中、宁羌等地，划兴安归河南一路，作其右翼；向西得巩昌，扼阴平，控制通蜀汉的道路；北及平凉、华亭、镇原、崇信、泾州、灵台、安化、合水、宁州、真宁、狄道、渭源、庆、洮及平凉等边要之邑，拨给边藩，使它有可守的地盘，再由秦川支持三边紧急用兵。还向西得岷、洮，北阻萧关，西以河、湟为边界，管茶马市场的交易，再西面不到作者所称的“生番”居处。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">武昌、镇江两台</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>武昌，长江东下，清汉南来，雄挽中流，搏蛮中引，江外一要区也，荆南、江右行台治之。治故鄂城，别嫌藩司，形势无相互格。其地起武昌，逾江得汉阳，阻涢水；南得岳州、长沙、衡阳、安仁、衡山、酃县、耒阳、常宁，讫南条；西南逾洞庭，得荆州、辰、常，溯于沅，有黎平、平溪、清浪，迄于偏镇，中括施、撒、永定、永顺、保靖，兼汉土；西又南，得邵阳、新化，分资水为南塞；东得南昌、瑞州、九江、袁、临、饶、广、南康，包彭蠡，有江右之衍区；诸挟岭为闽、广脊，受无赖者，割以为南赣守。镇江因京、岘，缘扬子，西接汉、岷，北拒淮、泗，漕守山东，俯拾建业，一要区也，江南、福、浙行台治之。其地起镇江，得苏、松、常州、广德，西上夹辅应天，沿江得宁国、池、太；东有徽州，倚三天子鄣，沿渐江，东有全浙；循海而南，得福、泉、兴化，福宁；渡江北直海门狼山，锁大江，得扬州，尽淮东；罄折江海，索腴赋，休士马，辉戈船，根抵南国，以备倭盗而资山东之奔命。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">故鄂城：</span>古鄂城一带，作为别于藩司驻地的选点。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">彭蠡：</span>古泽名，与今鄱阳湖及邻近水域相关。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">三天子鄣：</span>古山岭或山障名，涉及徽地与江浙之间的地势。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">渐江：</span>古水名，相关于钱塘江、新安江水系。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">狼山：</span>长江入海口附近的狼山，在今江苏南通。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>武昌当长江东下、汉水南来之处，雄据中流，又可扼控边部通路，是江外一大要地，由荆南江右行台治于故鄂城，与藩司分开驻治，使形势不相阻碍。从武昌越江取汉阳，以涢水为障；向南得岳州、长沙、衡阳、安仁、衡山、酃县、耒阳、常宁，到南方山条为止。往西南过洞庭湖，得荆州、辰州、常德，溯沅水取黎平、平溪、清浪，直到偏镇；又包括施地、撒地、永定、永顺、保靖，兼及汉民、土司所居之域。再转向西南，得邵阳、新化，以资水为南部边塞。往东取南昌、瑞州、九江、袁州、临江、饶州、广信、南康，包围彭蠡泽，拥有江右平衍之地。那些沿岭与福建、广东相接、有不安分人群的地域，划给南赣一台防守。镇江依京口、岘山，沿扬子江，西通汉、岷水系，北拒淮水和泗水，向山东运粮并支援防守，可以俯临建业，也是要区，由江南福浙行台驻治。自镇江统苏州、松江、常州、广德，向西拱卫应天，沿江得宁国、池州、太平；东有徽州，倚三天子鄣，沿渐江东及全浙；循海南下有福州、泉州、兴化、福宁。北渡长江正对海门狼山，可锁大江；兼有扬州，至淮东。控制江海曲折纵横的地段，取肥沃之地所出赋税，让士马休养，整备战船，扎根江南，以防海上倭盗并接济山东的急需。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">合州、赣州、梧州、大理四台</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>合州，三江所会，鱼复、僰道、褒骆、武都、严道、夜郎之所奏而会，一要区也，巴西、泸南行台治之。其地全有四川，自威、茂、杂谷、天全、黎、邛、昌，跨大渡，度相岭，右绕东川乌撒、乌蒙界水西，尽辖土夷；南渡乌江，得平越；东北上，得清平、兴隆、思南、石仟、思州、铜仁，穷五塞，南尽于沅。赣州咳颐梅关，延纡岭塞，注泻海峤，络引大帽、浰头、东乡之条纪，武备所向，楼船步卒之冲，一要区也，南赣、岭海行台治之。其地起赣州、南安，西得郴、桂、临、蓝、嘉禾，尽楚猺地；北得吉安；东北缘山，有建昌、抚州，故盗区薮；下杉关，得延平、邵武、建宁，南迤汀、漳，穷于海；次海滨，得惠、潮、广州，蔓引连阳，与临桂会，而西尽于漓水之交。梧州控肘楚峤，垂臂琼海，是漓潭、牂牁漉江之下游，逆邀其所趣，土、汉噤喉之要区也，岭西、桂、象行台治之。其地起梧州，东得肇庆，穷于漓口；东南得罗定、高州、雷、廉，南极交趾，滨于海，渡海得琼；西溯三江，全有广西；北越秦城，放湘源，得永州、武冈、城步、新宁、靖州，通西延、古泥之径；寻左江西上，得都匀，犬牙楚、黔，界于播夷。大理、叶榆所派，金、沧所维，北捍土蕃，南覆挝、甸、六诏，上游之雄徼，一要区也。滇、黔、洱海行台治之。其地全有云南，并夷部，东迳县度出箐道，得贵州西境；东有贵阳，讫乎新添北缘、陆广，赤水、乌撒而界于泸南；沿平伐、镇宁，顶营募役，凿初道以通乎泗城，而西南穷于交趾。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">37　</span><span class="note-term">合州：</span>今重庆合川一带。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">褒骆：</span>褒斜、骆谷等古道所代表的入蜀方向。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">五塞：</span>程途中的五处关塞，原文未在此逐一列名。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">岭海：</span>南岭以南滨海地区。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">叶榆：</span>古称叶榆泽，约当今洱海。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">泗城：</span>广西旧土司等治地，涉及今凌云及周边。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>合州是三江汇合处，鱼复、僰道、褒骆、武都、严道、夜郎的路势和水势都在这里交会，是要区，由巴西泸南行台驻治。包括整个四川，自威、茂、杂谷、天全、黎、邛、昌跨大渡河，过相岭，往右绕东川、乌撒、乌蒙，与水西相界，兼辖土司部地；南渡乌江得平越，向东北有清平、兴隆、思南、石阡、思州、铜仁，至五处关塞，南及沅水。赣州牵控梅关，迤逦连着南岭关塞，水势下通沿海，络引大帽、浰头、东乡各条要路，是楼船与步卒相冲接的军事要地，由南赣岭海行台驻治。自赣州、南安起，西得郴、桂、临、蓝、嘉禾，至楚地瑶族所居；北得吉安，东北沿山有建昌、抚州，是旧时易藏盗寇的地方；下杉关得延平、邵武、建宁，往南迤逦至汀、漳及海；再沿海得惠州、潮州、广州，蔓延连阳，与临桂一带会合，西到漓水交汇处。梧州北控楚地山岭，南遥达琼海，处漓潭、牂牁江水系下游，可截住其交通，是土司地区与汉民地区的咽喉，由岭西桂象行台驻治。从梧州东取肇庆，至漓水出口；东南得罗定、高州、雷州、廉州，南及交趾，滨海可渡到琼州。西溯三江，得全广西；北越秦城，及湘水源头，得永州、武冈、城步、新宁、靖州，可通西延、古泥的山路；再溯左江向西，得都匀，辖境如犬牙交接楚黔，并与播地的土司为界。大理的叶榆水流分出，金沙江、澜沧江水系在此相维系；北抗吐蕃，南面覆盖老挝、缅甸与旧六诏地区，是上游的要塞，由滇黔洱海行台驻治。其辖境涵盖云南及其土司诸部，往东过县度一带的险小道路、从竹林道出来，得贵州西境。东到贵阳、新添北缘、陆广、赤水、乌撒，与泸南一台交界；沿平伐、镇宁、顶营招募人力，开辟通往泗城的道路，向西南尽于交趾。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">各级出兵的权限与相邻支援</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>于是登其甲乘，制其刑典，宅其赏罚，司其汰补，宽其踪指，要其连系。盗贼踞山谷汎洋汛者，府自部讨之，闻于台。盗名城，躏旁邑，暨小夷之窃发，台部讨之，闻于司马。边徼奔命，巨寇弥延，羽书驰于司马，下徼台使，因其形势，奔走疾呼，以应其邻左；劳逸腴瘠，抟隘劲脆，以视其往来。滑台涉钜鹿，通天津，以纡左辅。徐州沿淮、泗，下盱眙，以固江南，东放琅琊以应登、莱之不逮。河南搜练腹里，开花园、党子，西南缀上庸瓯脱，纡秦、蜀，制山南，北守黄河，犄角畿南而抚其怠。太原居西，补河曲，急则东纡右辅，或出雁塞以应大同。关、陕阻关自保，声势山河，视其旁午，连川河以轸绥宁、河曲之恤。江、湖、赣、岭、巴、蜀、滇、黔，既随以蛮夷、海汛分其所守，就近参援而调置往来。溯大海，沿淮海，以纡山东；入武关，绕松、洮，以纡关外；或驰孔道，下冥厄，骋大梁，绝黄河以卫京畿。因裹粻兵，取给于十五使司，登大司农而受裁于庙议者，皆以流荡营魄而振戴根本也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">43　</span><span class="note-term">甲乘：</span>铠甲、战车等军备，也可借指在册军伍。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">司马：</span>此处指中央主管军务的官署或长官。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">羽书：</span>以插羽标识急递的军书。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">瓯脱：</span>古时边境土室、瞭望据点，此处借称边地守备设施。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">裹粻兵：</span>携带粮食而出兵。粻，粮食。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">流荡营魄：</span>使各处气力周流，以身体营卫比喻军需调动。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>行台应登记铠甲、车辆及军伍，定下刑纪、赏罚和人员汰补，容许因情势相机行动，也规定协同联系。盗贼盘踞山谷、海洋巡汛处，由知府部署讨捕，同时报给行台。盗贼夺据名城、践踏邻县，或者边疆小部突然起事，由行台部署征讨，同时报告司马。边境急需援救、强敌已经蔓延时，用羽书报给司马，由司马下令给边区行台；各台应顺地势迅速驰援毗邻之地，权衡疲劳与休整、地方丰瘠、地形狭险、兵力强弱，以决定彼此调拨。滑台出钜鹿，连通天津，迂回策应左辅。徐州沿淮、泗顺流到盱眙，以巩固江南；向东到琅琊，补助登、莱力量不到之处。河南在腹地挑兵训练，开通花园、党子，向西南联结上庸边境据点，绕接秦蜀，控制山南；北守黄河，与京畿南部互成犄角，补援防备松懈之处。太原从西面补助河曲，紧急时向东策应右辅，或出雁塞支援大同。关陕可凭关险自守，利用山河声势判断各方交错的急变，承接道路、水道以援救延绥、宁夏、河曲的急患。江、湖、赣、岭、巴、蜀、滇、黔依据邻接的部族和海防线路各负防守，必要时就近相援、调度往来。可以沿大海、淮海支援山东；入武关、绕松洮接济关外；也可以走大的通道，下冥厄，驰赴大梁，渡过黄河而保卫京畿。各路携粮出兵，物资取自十五使司，报给大司农，由朝廷议定数额，使诸军力可以周流运转，也使首都和国家的根本得到维护。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">要地设分司，武监随郡强弱配置</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>台之所治，或千馀里，或二三千里际荒陲，容受不轨，卒相摇动，禁制不时。河北则东登、莱，滨海线通海、盖；西泽、潞，太行伏戎。河南则襄阳受沔下游，制郧，西受夔、庸逋逃。江北则安庆以名城阻江、楚。江南则温州总海以须岛夷，芜湖对濡须直江北之冲。荆南则沅州领苗夷，殷黔道。关陕则阶、文制生番，匡川北之不虞。巴西则马湖逼泸水，亢膆南中，威州孤悬鸟术，垂制江外。南赣则潮州承闽而分海汛；岭西则雷州障交夷，县穷发；庆远扈田、泗，西系那丹，以通都泥。滇黔则贵阳总线道，飞系荒远；楚雄殷六诏之中，右哀牢，左特磨，直下车里，老挝以距南丑。凡各分司以镇之，而受其生死动静之数于台。武监之治，请视兵赋之多寡。弱郡并之，劲郡专之，或赢置之，以登成于知府，而受其生死动静之数于台。故指臂相须，而批导形便也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">海、盖：</span>结合登莱与渤海交通，通常指辽东海州、盖州一带。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">濡须：</span>濡须水、濡须口，连接巢湖与长江的古军事要地。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">穷发：</span>极远荒僻之地。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">那丹、都泥：</span>岭西诸古地名，译文从底本标写。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">生死动静之数：</span>关于用兵、处置人事、行动和待命的机要。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>一台所治，有的延伸千余里，有的两三千里直到偏远边陲。它们能藏匿不法的人，仓促发生震荡，也不能及时约束。河北行台辖内，东有登、莱濒海，海路连通海州、盖州一带；西有泽、潞，太行可伏军。河南辖内，以襄阳管沔水下游，可控制郧地，西可收纳从夔、庸逃出的人。江北以安庆名城挡在江楚通道。江南以温州扼海、戒备岛上外敌；芜湖与濡须相对，正当江北要冲。荆南以沅州管苗族等部，扼控到贵州的要道。关陕以阶、文控制作者所谓“生番”，防备川北不测。巴西以马湖靠近泸水、扼制南中；威州独踞峻地，控制江外。南赣以潮州接福建、分海上巡汛。岭西以雷州防御交境外部势力，临遥远荒徼；庆远护田、泗，西接那丹，以通都泥。滇黔以贵阳统领狭长道路，可连接远地；楚雄处旧六诏之中，右有哀牢，左有特磨，直达车里、老挝，可以抵挡南方来敌。各在有关地方设分司镇守，但决定军务进退生杀的权力来自行台。武监的安排，请视兵赋多寡而定。弱郡可合设，强郡专设，力量有余也可加设。成绩登记于知府，重要的军务动静仍受行台节制。因此各职互相依存，便于顺当地形处置。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">边将任命与七台防区</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>诸行边领重镇者，地俭于腹里，而刍粟士马，节制旌旄，秩等部从，不亚于中区。或覆增之系其任。或卿尹出牧；或他台使以崇望右陟；或大将超裨校，威信足恃赖，以大将军行使，系其人。昌平屏拥翠微，衡盖辇下，左古北，右居庸，畿辅行台治之。起喜峰，出定州，西至延庆，为其守；北抵滦西清兀良哈之塞。永平东北极徼，环海循山，外邀三坌、白狼之险，东丑之所出入也，左辅行台治之。接喜峰，画滦水，东尽关门，沿海下天津为其守；东北出三卫金源故地，穷兴中、大定，东捣开、铁，靖其庭穴。宣府有偏岭、飞狐之胜，繁饶悍鸷，直开平之吭，右辅行台治之。起怀来，阻桑干，西抵广昌为其守；北出兴和，扩亭障，斥地沙漠。大同平衍广野，内护句注，散战之区也，大同行台治之。内连广昌，北出天城、阳和，绕黑河而西，尽东胜，遵浊河，下偏关，抵洒曲、保德，画大河为其守；渡黑水，击云内，奏集宁斥丰州之塞。葭州外控榆林，左拊西河，保甘泉之外障，延绥行台治之。东起黄甫，际河而西，西抵花马池之右，怀抱环、庆为其守；直北清河，南修受降之遗地。宁夏左省嵬，右贺兰，赫连兀卒之自雄其都也，灵武之所由收关、洛也，宁夏行台治之。修杨制使之遗塞，东起花马池，东尽兰州为其守；北逾贺兰，驰燕支之下。甘州绵缀新秦，壤地数千里，孤峙以制西夷之生命，河西行台治之。东起庄浪，西极嘉峪，南绕西宁、归德，渡碛石，抵河州为其守；出酒泉，修瓜、沙之塞，横互自保，以维西陲；馀力蓄士马，奔他边之棘；相附郡邑，守隧所统，往来所奏，则分隶其台。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">54　</span><span class="note-term">卿尹出牧：</span>使朝廷高级官员出任地方长官。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">右陟：</span>升迁。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">翠微：</span>山腰的青翠处，原文用来写京畿山势。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">兀良哈、三卫：</span>明代北方部族及有关羁縻卫所称谓。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">开、铁：</span>结合当地沿革译为开原、铁岭。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">亭障：</span>边地的小堡、望哨和防御工事。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">燕支：</span>燕支山，又名焉支山。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>巡边兼领要镇者，辖地不如内地丰厚，但刍粟、兵马、节制标志、官秩和属员，至少与中原诸台相当；可视责任再增加。可以由高官出领，可以把有声望的别台使提升过去，也可从有威信、足以依赖的将领中越级任用，以大将军行台使之事，取决于人选。昌平背山拥翠微，横拱京师，左古北口右居庸，由畿辅行台驻治。其防守自喜峰起，出定州，西至延庆，北抵滦河以西清理兀良哈的关塞。永平东北至极边，沿海循山，可在外面截取三坌、白狼之险，是东面敌军的出入地，由左辅行台驻治。接喜峰，沿滦水分界，东尽关门，沿海下到天津为防地；向东北出到明代三卫、金朝旧境，直到兴中、大定，向东打击开原、铁岭一带，使其巢穴平靖。宣府有偏岭、飞狐的险胜，地富且地方力量勇悍，当着开平的喉口，由右辅行台驻治。起怀来，阻桑干水，西抵广昌为防地；北出兴和，扩展堡障，把防御范围展到沙漠。大同地面平旷、原野广阔，内护句注山，是适宜散开接战之处，由大同行台驻治。内连广昌，向北出天城、阳和，绕西黑河至东胜，顺黄河下偏关，到洒曲、保德，以大河为守界；渡黑水攻击云内，趋集宁，把势力展到丰州关塞。葭州外控榆林，左倚黄河，保护甘泉之外障，由延绥行台驻治。东从黄甫起，沿黄河往西，到花马池右首，包括环、庆，作为守地；正北清理河地，南面修复受降城遗址。宁夏左省嵬、右贺兰，是赫连政权自强其都、唐灵武方面收复关中洛阳所由之地，由宁夏行台驻治。修有关杨制使留下的关塞，自花马池起，原文又说东至兰州；向北越贺兰，驰到燕支山下。甘州绵连新秦，辖地数千里，从孤悬之处控制西部来敌的进退，由河西行台驻治。东起庄浪，西至嘉峪，南绕西宁、归德，跨碛石到河州为守地；再出酒泉，维修瓜沙的关塞，使各处彼此屏护以固西陲；有余力可养兵马，支援其他边地的急难。附属州县、守路范围、相互往来的进呈，都分别划归有关行台。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">各边区的财赋、漕路与屯田</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>畿辅得保安、延庆、顺天，效上供之馀。左辅得永平、河间、天津。右辅得保定、万全。大同得大同、忻、代、岢岚、保德之属。延绥得延安、环县。宁夏得六卫、中卫、靖虏、固原、静宁、庄浪、隆德、兰州、金县。河西得甘、凉，肃、庄浪、西宁、镇番、永昌、河州。以资其刍收、工匠、孳养，鼓铸之用，丁男挽运，城堡筑浚之役，征调游弈，视中区为费。司农宽赋役以休息之，疲者不赋于大官。藩司登计其人，移台用者十可三四给也；不足，仰于腹里。行漕开中，不尽于京师，便归其塞。胶、莱漕关东、汴渠、屯氏。沽、潞漕畿，分漕万全。桑干漕大同。淇、沁漕太行，浮于河。河漕延绥，浮渭抵陕，济宁夏。河西不足漕者，牛车橐驴之所任也。渠河流，润苦壤，修屯积粟，大农济其畚臿，稍给牛具金铁之资焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">61　</span><span class="note-term">刍收：</span>按上下文解作刍粮、收取和储备等边镇所需。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">丁男：</span>成年男性，旧制常按成丁征派差役。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">开中：</span>以盐引等凭证换商人输粮，以筹边防所需的制度。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">橐驴：</span>负橐驮运的驴。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">畚臿：</span>畚箕与锹，用于运土与开掘。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>畿辅辖保安、延庆、顺天，并用朝廷正供之外的结余。左辅辖永平、河间、天津。右辅辖保定、万全。大同辖大同、忻、代、岢岚、保德等。延绥辖延安、环县。宁夏辖六卫、中卫、靖虏、固原、静宁、庄浪、隆德、兰州、金县。河西辖甘、凉、肃、庄浪、西宁、镇番、永昌、河州。各地要筹供草料、储收所需，匠人的器作、孳养牲口、鼓炉铸造，以及成丁运输、筑城浚堡、调发巡逻的劳役，耗费比中原多。大司农应减宽赋役，使这些地方休息，困疲的地方不用向中央纳供。布政使司登记民户并核计，调给各台的资源，地方能供十之三四；不足的向腹地取给。漕运和开中不全送往京师，可以方便地送到各关塞。由胶、莱一带漕运接济关东，联系汴渠和屯氏水道；沿沽、潞运输到京畿，分运到万全；沿桑干水运到大同；由淇、沁运到太行，沿黄河水路转运；走黄河供延绥，沿渭水到陕以接济宁夏。河西水运不够，就由牛车和驮驴承担。疏通沟渠、引流灌溉贫瘠的地面，修治军屯储粮；大司农提供挖土的农具，并略给耕牛和铁器等用度。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">募选军伍须因地制宜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡军伍之佥，中区之厚土，烈风、山箐、水国之任为兵者，可数也。边徼先其土著，阅其子弟，蕃其牧养，不足，请命逾台以调益之。中区各佥其治毋逾，十八而传，六十而老，废疾而给，及身而放，不传子弟；予弟以总角从军，验其娴熟精僄者传之。榆关而西，极乎大同，其民小悍。延绥、灵、朔、环、庆之区，其民大悍。庄浪度河，甘、凉，洮，岷之间，其民小悍。皆家丁子弟之闻于天下者也。泽、潞、太行、河北、山东之弓马。登、莱海舟，死走盐利。南阳毛葫卢之桑弓、毒矢。郧阳维五方，依老山，沿汉而上，南通庸、蜀流民之苗孽。庐、凤习江北，轻生乐祸，舒、皖、六安茶山射猎之徒，劲弩药镞，洞中沸糜。木陵、黄土、新市之脊，共争之区，依砦步斗者，以寡击众。太原、汾、辽、易、定之间，赵、代也，民小悍。京口僄锐，沿江海者渐为下，义乌之步卒，青溪之亡命，其族故存。徽之行贾，便习剑击，宣、泾喜弩猎，在江表为强。福、广濒海习舟，依山习步，猿接猱跳，飞瓦攫樯。赣、抚、汀、建依山者嗜利喜死，抚、建为下。辰、沅而西，起永定筸子，放乎云、贵、宋、蔡、犵猡，西南之尤悍者也。蜀沿江有巴、渝之遗，汶、黎、松潘相岭冲天之徼，东绕马、泸，讫黔、酉土司，各以标枪、利弩、火器，革牦之资，耐劳奔险，乐死好斗。南、太狼家尽泗城而西，不下数十万，顾保其区，不战散地。其他一邑一乡，颇有劲悍者。守监随多寡占募，不以额佥如府兵、彍骑、禁厢，卫所之制，老死子孙而诛及疲劣，则上下数百年中区之材用，可因时消息而登之用也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">66　</span><span class="note-term">传：</span>据上下文指登记入伍、编录。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">家丁：</span>乡里或将领所蓄使的武装子弟，此处连“子弟”泛指各地兵源。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">毛葫卢：</span>明代山地起用的地方武装称谓，录文另可见作“毛葫芦”。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">沸糜：</span>传写难句，按强弩药镞入洞立即造成敌阵纷乱解。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">狼家：</span>原文对西南地方土兵的一种称呼，不能用来概括今天的民族性格。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">彍骑：</span>唐代一类募兵，彍读 guō。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>编选军伍时，中原厚土的居民，以及多大风之地、山箐、水乡各有可承担军务的人，均可挑选；边区优先用土著，检阅当地子弟，发展其畜牧养育，人不足，再请命跨台调人。中原各区在自己辖境内签选，不越区。十八岁可以编入，六十岁退老，残疾者给养；一人退役就解除其役，义务不传子孙。家中年幼子弟可以随军，查验其技能娴熟、动作轻捷才编进军籍。从榆关往西到大同，居民略强悍。延绥、灵、朔、环、庆的人更强悍。庄浪过河及甘、凉、洮、岷之间的人略强悍。这些地方的家丁子弟都闻名天下。泽、潞、太行、河北、山东的人善弓马；登、莱人善海船，冒死追逐盐业机会；南阳毛葫芦等地方武装用桑木弓、毒箭；郧阳会聚各地之人，依老山、沿汉水而上，向南连到庸、蜀流民后裔。庐、凤人熟悉江北情势，轻命而敢冒险；舒、皖、六安茶山射猎者用劲弩和药箭，穿入洞中便使敌人纷乱。木陵、黄土、新市一带山脊是争夺之区，依山寨步斗的人能以少击众。太原、汾、辽、易、定之间是古赵代地，民稍强悍。京口军士勇锐，沿江海越远渐弱。义乌步兵和青溪敢冒死者有其后裔还在。徽人行商，熟习剑击；宣、泾人喜欢用弩打猎，在长江以南属于强者。福建广东沿海的人善操船，依山的人适于步战，攀跃像猿猴，能在屋瓦间腾跃或迅速攀住桅樯。赣、抚、汀、建靠山的人逐利且不惧死，抚、建相对稍弱。辰沅往西，自永定、筸子延至云贵及原文列举的宋、蔡、犵猡等处或群体，是作者认为西南尤为强悍的。蜀地沿江保留巴渝的勇风，从汶、黎、松潘、相岭等高险边地，向东绕马湖、泸州，直到黔、酉土司，各依标枪、强弩、火器以及当地皮革、牲畜等资材，耐劳敢涉险，敢死好战。南、太等地所称狼家土兵直到泗城以西，不下数十万，重保自身区域，不善在开阔地散战。其他地方在一邑一乡中，也多有强悍之人。掌守御的武监按各地实际数量登记招募，不按固定额数强行派征，不像府兵、彍骑、禁厢、卫所等旧法，把军役传及老死和子孙，且处罚疲弱者。如此，数百年间中原之人才力，便能因时调整而任用。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">军费调度须赶得上实务</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫捐父老，犯零露，贱伏尸，闲熛火，争死于百一者，莅以洁清嚼白之率长，使啖粝茹蔌，穷年永岁，无酾酒、割鲜、蒲塞、驰射之欢，携修眉、听啭歌、靡滥柔暖、妖娈弦索之戏，则蛇慵麖散而不可止。故牛酒时作，金钱飞沥，所以贾桀骜之死心也。而况旗帜、帷幛、号矢、刀矛、火器、马匹、鞍鞯之精铣，率不再岁而敝坏与！夫闻谍、侦探、游宾、说客、死士之往来，国家不能括资于经费之中，则假台使以权，宽其缮具。倘如昔者守司农听攽，率不得请，请下得报，报不得速，事机先失，守文吏随持其后，此以约束庸愚而坐自弱其势矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">72　</span><span class="note-term">零露：</span>降下的露，泛指野外劳苦。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">啖粝茹蔌：</span>吃粗米、野蔬，指饮食粗简。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">蒲塞：</span>古代博戏，名亦见“樗蒲”“塞戏”。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">金钱飞沥：</span>形容发放金钱丰厚、迅速。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">听攽：</span>等候上级颁发，攽同“颁”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有些军士离开父老，冒风露而行，看轻陈尸之险，熟习冲过飞散的战火，在百人只活一人的场合也争赴死地。假使派个只知守住自身清白的长官来放牧军士，让他们常年吃粗米蔬菜，既没有筛酒、切肉、博戏、骑射之乐，也没有相携赏美之人、听婉转歌声和丝弦柔曲等娱乐，士卒就会怠惰离散，止也止不住。因此不时供应牛酒，给以丰厚的金钱，才能赢得那些桀骜勇士舍死尽力。况且旗帜、帷障、号箭、刀矛、火器、马匹、马鞍垫具等，即使造得精良，不到两年多半也会损坏。传递敌情的谍报、探子往来、游士说客以及敢死之士的活动，国家不能全纳入平时经费，就要给行台机动权，让他们有较宽裕的经费来修缮、置办。如果像旧例，凡事要候司农拨发，常不能获准；申请上去即使有回复，也来不得快。机会已经失去，守着文法的小官还在随后执守条文，这样只是因为怕庸人乱用而约束一切，实际削弱自己应对形势的力量。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">将盐利商税划入行台收入</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今夫中区之产八，谷不与赋于大农，其滂溢横射，走天下全利者，鹾政为上。淮安、通、泰隶两淮者，北食陈、汝，南食长沙，利参天下之一。长芦领北海，食畿下。山东领胶东、滨、乐，并食徐、邳。解池三场食两河，届泽、沁。陕西领灵州池，障西和井，食陇右。河西山丹红盐，居延白盐，稍食其地。浙江领许村、仁和、嘉兴、松江、宁、绍、温、台，食吴会。福建自食。广东食岭东、南海北，兼食广西，北食衡、宝。云南黑白井自食。四川领成都、富顺、淯川、荣昌、大昌、开县、盐亭诸井，食其地。或因其产，或因其食，隶之台治。商引料价，批杂税，割太仓之半，分畀台使。开中者听其自募牢盆，稍食稍取给焉。川、湖、六、霍，茶荈之所出也，铅、铁、铜、锡炉、甘、苎、竹有所产，吴松原蚕，滨江芦荻鱼利，山后石煤，边番互市，福，广番舶，浒墅、临清、九江、芜湖、梅岭、钱塘以放关，市船碁布丝萦者，间饱渔侵。使台使诸得自领，会出其馀，以佐他镇之歉迫，台无上计，部无授程，悉俟九载以奏其出纳，而纳其奇羡。于是因赢馀，饬六师，精器备，广城堡，溢赏格，走死智勇于边徼杀戮之地，为天子使。是故中国财足自亿也，兵足自强也，智足自名也。不以一人疑天下，不以天下私一人，休养厉精，土佻粟积，取威万方，濯秦愚，刷宋耻，此以保延千祀，博衣、弁带、仁育、义植之士氓，足以固其族而无忧矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">77　</span><span class="note-term">长芦、解池：</span>重要盐业区域；解池为今山西运城盐池。</p>
+      <p class="note"><span class="note-index">78　</span><span class="note-term">商引：</span>盐商经营所凭盐引，此处连同给引需缴的料价。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">牢盆：</span>煮盐的大盆，引申为煎盐、盐业经营。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">原蚕：</span>同一年度再养的蚕，或指第二季蚕。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">奇羡：</span>财赋超出常额的结余。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">六师：</span>传统指天子的军队，这里泛指军队。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>中原所出八谷之外，有一些财利不归大司农的常赋；那种充沛四达、流通天下的利益，盐政最重要。淮安、通州、泰州隶两淮，其盐北销陈、汝，南销长沙，所得约占天下盐利三分之一。长芦管北海盐场，供应京畿。山东管胶东、滨、乐，也供徐、邳。解池三场供应两河，到泽、沁为止。陕西管灵州池，拦截或兼控西和井一带，以供应陇右。河西出山丹红盐、居延白盐，可略供本地。浙江管许村、仁和、嘉兴、松江、宁、绍、温、台，供应吴会。福建自用所产。广东供应岭东、南海以北，又供广西，北达衡、宝。云南黑、白井自供。四川管成都、富顺、淯川、荣昌、大昌、开县、盐亭等盐井，供应本地。依其生产或销售所在，交给各行台管理。盐商领取凭证所纳料价和各种附税，把本应入太仓的数额割一半给行台；为边地输粮而开中者，允许招工煎盐，边地用费可逐渐从中筹取。四川、湖广及六安、霍山出茶。各地出铅、铁、铜、锡及炉冶物产、甘蔗、苎麻、竹；吴地松江有原蚕，滨江有芦荻、鱼业，山后有石煤，边地部族有互市，福建广东有海外贸易船。浒墅、临清、九江、芜湖、梅岭、钱塘等地方设关，商市、船只密布，各处时有侵渔者得饱其私囊。应让行台掌管这些，核汇结余，补别镇迫切的缺额。行台不用逐年上报账册，部府也不逐年下达限额，可等九年奏报一次出纳，把额外的盈余上缴。于是利用财赋结余整顿军队、精修装备、增筑城堡、提高赏格，使能出死力、兼有智勇之士赴边地战阵，为天子所用。这样，中国的财力足可富足，兵力足可强盛，智识足可自立声名。不要为一个人而猜疑天下，不要把天下给一个人独占。要养民、练精兵，修土聚粮，以威信及于万方，洗去秦制的昏昧、宋制带来的耻辱。保住千代的根本，使宽衣冠带、由仁义养植的士民能保全所属群体，不再忧惧。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《黄书》简体录文为底本，收录〈宰制第三〉全文。为便于手机阅读，按句意分节，维持原文次序。底本开篇两处以“口”标缺，识典古籍《船山遗书》本亦有缺文记号；保留，不据推测补人名。底本“市政使司”，据该本改作“〔布〕政使司”。底本原作大段，按主题分节；各地名仍按原来次序。疑难专名和部分地理语句按上下文从宽解，未强行认定对应的现代地名。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E9%BB%83%E6%9B%B8#%E5%AE%B0%E5%88%B6%E7%AC%AC%E4%B8%89">维基文库《黄书》</a>：宰制（底本）</li><li><a href="https://www.shidianguji.com/book/CADAL02091846/chapter/1lb4rwy8bwf7k">识典古籍 ·《船山遗书》本《黄书》</a>：宰制（古籍本录文与书影，对校）</li><li><a href="https://www.quanxue.cn/ct_rujia/huangshu/huangshu03.html">劝学网《黄书》宰制第三</a>：对读网络传本，开头仍保留“口”以记缺</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

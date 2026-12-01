@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>九变而赏罚可言 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">九变而赏罚可言</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">施用赏罚之前要辨明什么</span></p>
+  <p class="book-intro">文章沿《庄子·天道》逐层铺陈，从天与道德推到职责、核事实和断是非，再以尧、舜的经典叙事检验这一顺序。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从天道推至审查与赏罚</span></a></li><li><a href="#section-002"><span>用尧舜的举措逐项说明</span></a></li><li><a href="#section-003"><span>后世怎样越过施行赏罚的前提</span></a></li><li><a href="#section-004"><span>庄周之言有什么值得保留</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从天道推至审查与赏罚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>万物待是而后存者，天也；莫不由是而之焉者，道也；道之在我者，德也；以德爱者，仁也；爱而宜者，义也。仁有先后，义有上下，谓之分；先不擅后，下不侵上，谓之守。形者，物此者也；名者，命此者也。所谓物此者，何也？贵贱亲疏，所以表饰之，其物不同者是也。所谓命此者，何也？贵贱亲疏，所以称号之，其命不同者是也。物此者，贵贱各有容矣；命此者，亲疏各有号矣。因亲疏贵贱任之以其所宜为，此之谓因任。因任之以其所宜为矣，放而不察乎，则又将大弛，必原其情，必省其事，此之谓原省。原省明而后可以辨是非，是非明而后可以施赏罚。故庄周曰：“先明天而道德次之，道德已明而仁义次之，仁义已明而分守次之，分守已明而形名次之，形名已明而因任次之，因任已明而原省次之，原省已明而是非次之，是非已明而赏罚次之。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">分、守：</span>按亲疏尊卑分定先后上下；各安本分，不侵他人之职。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">形名：</span>本文用可见的仪饰、形态与身份称号解释「形」「名」。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">物此、命此：</span>以表饰或事物标明身份；以称号区分身份。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">因任、原省：</span>依各人身份职能分派任务；探究实情并审察已办之事。省读 xǐng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>万物必须凭借它才能存在的，是天；万物无不循它行进的，是道；道在个人身上体现的，是德；用德来爱人，是仁；爱得合宜，是义。行仁有先后，行义有上下，这叫分；在先不侵夺在后者所掌，下位不越上位之职，这叫守。形是以可见之物表现这些区分，名是用称号来标明这些区分。什么叫用事物表现呢？尊卑、亲疏的仪饰不同，以此表明彼此的身份。什么叫用称号标明呢？称呼尊卑亲疏，各名号也不同。用仪饰外物时，贵贱各有外在形仪；用名号时，亲疏各有合适的称号。依照亲疏贵贱，委任他们做合宜的事，这叫因任。依各自情形授了职事，如果放手不察，就会非常松弛，一定要追究实情，察看所办的事，这叫原省。明白实情，然后可以辨是非；是非辨明，然后可以施行奖赏和惩罚。因此庄周说：「先明白天，接下来是道德；道德明白了，接下来是仁义；仁义明白了，接下来是分与守；分与守明白了，接下来是形与名；形与名明白了，接下来是因任；因任明白了，接下来是原省；原省明白了，接下来是是非；是非明白了，接下来才是赏罚。」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">用尧舜的举措逐项说明</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是说虽微庄周，古之人孰不然？古之言道德所自出而不属之天者，未之有也。尧者，圣人之盛也，孔子称之曰，“惟天惟大，惟尧则之”，此之谓明天；“聪明文思安安”，此之谓明道德；允恭克让，此之谓明仁义；次九族，列百姓，序万邦，此之谓明分守；修五礼，同律度量衡，以一天下，此之谓明形名；弃后稷，契司徒，皋陶士，垂共工，此之谓明因任；三载考绩，五载一巡狩，此之谓明原省；命舜曰“乃言底可绩”，谓禹曰“万世永赖，时乃功”，“蠢兹有苗，昏迷不恭”，此之谓明是非；“皋陶方祗厥叙，方施象刑，惟明”，此之谓明赏罚。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">微：</span>无。即使没有庄周说出这番话。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">聪明文思安安、允恭克让：</span>《尚书·尧典》以聪慧、文德思虑深、安和及诚信恭敬、能够谦让称颂尧。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">九族、百姓、万邦：</span>先及亲族，然后及各姓、官族，再及天下邦国。此处百姓未必等同现代平民。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">弃后稷、契司徒、皋陶士、垂共工：</span>分别以弃掌农业、契掌教化、皋陶掌刑狱、垂掌百工。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">底可绩、时乃功：</span>做到可以见成效；这就是你的功绩。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">有苗、象刑：</span>传说中的三苗；依一定规范展示或施行的刑罚。「象刑」古来解释有别。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这套说法，即使没有庄周，古人哪个不是按它来做？古人讲道德所从来，没有不归到天的。尧是圣人中德行突出的一位。孔子称赞他说：「只有天是最大的，只有尧能效法它。」这叫明天。聪敏明察，有文德而思虑深，处理事情安和，这叫明道德。恭敬诚信，能谦恭礼让，这叫明仁义。使九族有伦次，百姓有位列，万邦有秩序，这叫明分守。修明五礼，统一音律、长度、容积、重量的标准，以此一统天下，这叫明形名。使弃任后稷，契任司徒，皋陶任士官，垂任共工，这叫明因任。三年考核一次政绩，五年巡行视察一次，这叫明原省。命舜说「你的话能落实成效」，对禹说「万世长久依赖，这就是你的功」，又说「这些有苗昏乱而不恭」，这叫明是非。说「皋陶恭敬顺行既定的秩序，按规范施用刑罚，务求明察」，这叫明赏罚。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">后世怎样越过施行赏罚的前提</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至后世则不然，仰而视之曰：“彼苍苍而大者何也？其去吾不知其几千万里，是岂能如我何哉？吾为吾之所为而已，安取彼？”于是遂弃道德，离仁义，略分守，慢形名，忽因任，而忘原省，直信吾之是非，而加人以其赏罚。于是天下始大乱，而寡弱者号无告。圣人不作，诸子者伺其间而出，于是言道德者至于窈冥而不可考，以至世之有为者皆不足以为。言形名者，守物诵数，罢苦以至于老而疑道德，彼皆忘其智力之不赡，魁然自以为圣人者此矣，悲夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">寡弱者号无告：</span>孤单弱小者号哭，找不到可以申诉的人。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">窈冥：</span>幽深昏暗，难以查考。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">守物诵数：</span>拘守具体名物，诵习规章数目。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">罢苦、不赡：</span>疲困劳苦；不充足。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到了后世便不同了，抬头一看说：「那个广大苍茫的东西是什么？离我不知道有几千万里，它怎么能把我怎么样？我做我自己想做的罢了，何必从它那里取法？」于是弃道德、离仁义，不讲本分，不在乎形名，忽略按人授任，忘了考察实情，只相信自己的是非判断，就给别人加上赏罚。天下从此大乱，孤单弱小的人号哭却无处申诉。没有圣人兴起，各派学者趁有这个空当出来立说。谈道德的谈得幽深恍惚，不能查考，直到认为世上实际可以作为的事全不值得做；谈形名的拘守名物，背诵规章数目，劳累到老还怀疑道德。他们都忘了自己的智力不足，却俨然自以为圣人。悲哀啊！</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">庄周之言有什么值得保留</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>庄周曰：“五变而形名可举，九变而赏罚可言”，“语道而非其序，安取道？”善乎，其言之也！庄周，古之荒唐人也，其于道也，荡而不尽善，圣人者与之遇，必有以约之，约之而不能听，殆将摈四海之外，而不使之疑中国。虽然，其言之若此者，圣人亦不能废。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">五变、九变：</span>按《庄子·天道》从天、道德数到形名和赏罚，分列第五和第九项。变，推移后的层次。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">荒唐：</span>言说宏阔而不拘常理。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">约、摈：</span>约束、裁正；排遣、放逐。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">疑中国：</span>使中原之人产生疑惑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>庄周说：「到了第五层才可以举出形名，到了第九层才可以谈赏罚」「谈道却不依它的次序，哪里能取得道？」说得好啊！庄周是古代言说宏阔而不加拘束的人，谈道颇为放纵，没有全然说好。圣人遇见他，一定会设法约束他，要是约束了还不肯听，大概要把他放逐到四海之外，不让他使中原百姓迷惑。虽然如此，他说的话中像这样合宜的部分，圣人也无法废去。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《王临川集》卷六十七录文为底本，对校四库本及《庄子·天道》。引语「是非己明」的「己」据两本改为「已」。四库本无「古之言道德所自出而不属之天者」的「不」，依本篇天在道德之前的推论保留有「不」之底本。另「是岂能如我何」四库本作「是岂能知我何」，底本为常见反诘句式，照录。尧舜言行拼合《论语》《尚书》所述，段中的归类为王安石自作的对应。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7067#%E4%B9%9D%E8%AE%8A%E8%80%8C%E8%B3%9E%E7%BD%B0%E5%8F%AF%E8%A8%80">《王临川集》卷67 · 九变而赏罚可言</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7067">《临川文集》（四库全书本）卷67</a>：同卷对校录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%8E%8A%E5%AD%90">《庄子》</a>：查《天道》「五变而形名可举，九变而赏罚可言」段。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8">《尚书》</a>：查《尧典》《舜典》等篇。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

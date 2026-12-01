@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>霍光论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">霍光论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">汉武帝选霍光托孤，看重什么？苏轼以司马懿、荀息为两端，说明辅政需要的节操与气度。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>汉武帝为何选霍光</span></a></li><li><a href="#section-002"><span>守社稷既须有节也须有气</span></a></li><li><a href="#section-003"><span>《秦誓》中的容人之臣</span></a></li><li><a href="#section-004"><span>不与天下争能所以保位</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">汉武帝为何选霍光</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之人，惟汉武帝号知人。盖其平生所用文武将帅、郡国边鄙之臣，左右侍从、阴阳律历博学之士，以至钱谷小吏、治刑狱、使绝域者，莫不获尽其才，而各当其处。然此犹有所试，其功效著见，天下之所共知而信者。至于霍光，先无尺寸之功，而才气术数，又非有以大过于群臣。而武帝擢之于稠人之中，付以天下后世之事。而霍光又有忘身一心，以辅幼主。处于废立之际，其举措甚闲而不乱。此其故何也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">郡国边鄙：</span>地方郡国和边境地区。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">阴阳律历：</span>阴阳术数、音律制度和历法。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">使绝域：</span>出使极远地区。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">术数：</span>谋划处事的才略。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">稠人：</span>上下众人之中。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">闲：</span>从容，亦有熟习义。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古来的人君，汉武帝最以善于识人著称。看他平生所任用的文武将帅、郡国边地官员、身边侍从、熟谙阴阳音律历法的博学之士，以至掌财政的小吏、治刑案的人和出使远方的人，没有不充分发挥才干、处在合适位置的。不过这些人尚有事可以试验，他们的成绩显明，为天下人共同了解和信服。到霍光，他起初没有一点功劳，才气谋略又不曾远过群臣。武帝却把他从众人中提拔出来，把关乎国家后来世代的大事托付给他。霍光又能忘掉自身，一心辅佐年幼的君主，到了必须废立君主之时，处置依然十分从容，不慌乱。这又是什么缘故呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">守社稷既须有节也须有气</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫欲有所立于天下，击搏进取以求非常之功者，则必有卓然可见之才，而后可以有望于其成。至于捍社稷、托幼子，此其难者不在乎才，而在乎节，不在乎节，而在乎气。天下固有能办其事者矣，然才高而位重，则有侥幸之心，以一时之功，而易万世之患，故曰“不在乎才，而在乎节”。古之人有失之者，司马仲达是也。天下亦有忠义之士，可托以死生之间，而不忍负者矣。然狷介廉洁，不为不义，则轻死而无谋，能杀其身，而不能全其国，故曰“不在乎节，而在乎气。”古之人有失之者，晋荀息是也。夫霍光者，才不足而节气有余，此武帝之所为取也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">社稷：</span>土神谷神祭坛，代指国家。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">司马仲达：</span>司马懿字仲达。苏轼以其辅魏而使司马氏得势为戒。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">狷介：</span>孤高而严守操行。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">晋荀息：</span>春秋晋臣，辅佐晋献公所托奚齐，奚齐、卓子被杀后死。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>要在天下立足，奋力进取去求非同寻常的功业，一定先要显出卓越的才干，然后才有希望成功。到了保卫国家、受托辅佐幼君，难处首先不在才干，在操守；更难的也不只在操守，在气度。天下本来有能够办事的人。但才高位重，便可能有侥幸求取的念头，以一时的功劳换来万世的祸患，所以说「难处不在才干，在操守」。古人有失了这个原则的，司马懿就是。天下也有能受托于生死之际、不忍背约的忠义之士。然而若孤介廉洁，不肯做不义的事，便可能轻率赴死而缺乏谋略，能牺牲自己却保不全国家，所以说「难处不只在操守，在气度」。古人有失于这一端的，晋国的荀息就是。霍光才干不足，气度和节操都有余，这是武帝选取他的缘故。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">《秦誓》中的容人之臣</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《书》曰：“如有一介臣，断断兮，无他技。其心休休焉，其如有容。人之有技，若己有之。人之彦圣，其心好之，不啻若自其口出，是能容之。以保我子孙黎民。”嗟夫，此霍光之谓欤！使霍光而有他技，则其心安能休休焉容天下之才，而乐天下之彦圣，不忌不克，若自己出哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">一介臣：</span>一个质朴坦诚的臣子，引文出《尚书·秦誓》。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">断断：</span>诚一、专一的样子。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">休休：</span>心地宽厚、和乐的样子。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">彦圣：</span>才俊聪明之人。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">不克：</span>《秦誓》下文有「俾不通」之意，此处可按阻遏、压制理解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《尚书》说：「如果有一位诚笃的臣子，诚心专一，没有特别的技能。他心胸宽厚，能容纳人。别人有本领，就像自己有一样。别人贤能通达，他心里喜爱，岂止像从自己嘴里说出来那么真诚，实际能容纳他。用这样的人就能保全我的子孙和百姓。」唉，大概说的就是霍光啊！假使霍光另外有自己的专长，他心胸怎么能如此宽厚，容得下天下有才之人，真心欣赏天下的贤俊，不加猜忌、压制，仿佛他们的才德都是自己的一样呢？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">不与天下争能所以保位</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>才者，争之端也。夫惟圣人在上，驱天下之人各走其职，而争用其所长。苟以人臣之势，而居于廊庙之上，以捍卫幼冲之君，而以其区区之才，与天下争能，则奸臣小人有以乘其隙而夺其权矣。霍光以匹夫之微而操生杀之柄，威盖人主，而贵震于天下。其所以历事三主而终其身天下莫与争者，以其无他技，而武帝亦以此取之欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">廊庙：</span>朝廷。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">幼冲：</span>年幼。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">匹夫之微：</span>出自平民的低微身份。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">历事三主：</span>历事汉武帝、昭帝、宣帝；论文不把短暂即位后被废的刘贺算入。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>才干往往是争斗的开端。只有圣人在上面，能让天下每个人各尽其职，争相发挥自己的长处。如果凭着臣下的地位，处在朝廷高位，扶持年幼的君主，却凭自己一点儿才干同天下人争比能力，奸臣小人便可以乘缝隙夺取权力了。霍光以一介平民的微贱出身，掌握生杀权柄，威势压过君主，地位尊贵，震动天下。他历事三位君主，直到老死，天下无人能与他争权，是因为他没有可夸耀的特别才能吧？汉武帝也因为这个缘故选取他吧？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《东坡全集·霍光论》，参校识典古籍所收《文章类选》卷十一影印录文，核对篇首及篇章边界。底本「茍以」按假设连词作「苟以」。引《秦誓》「是能容之。以保我子孙黎民」，传世《秦誓》相应语作「是能容之，以能保我子孙黎民」，本册依苏轼引法保留。</p><p>「历事三主」按武、昭、宣理解，刘贺短暂即位、被霍光请太后废黜，可读《汉书·霍光金日磾传》；苏轼重在解释最初的托孤之选。分节标题、注译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E9%9C%8D%E5%85%89%E8%AB%96">维基文库录文｜《霍光论》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/CADAL02068375/chapter/1l48nrb8n46bt">《文章类选》卷十一</a>：对校《霍光论》录文</li><li><a href="https://ctext.org/shang-shu/speech-of-qin/zhs">《尚书·秦誓》</a>：核对引文</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7068">《汉书》卷六十八</a>：史事参读</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

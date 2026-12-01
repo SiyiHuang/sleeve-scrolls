@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="叶适"/>
+<title>习学记言序目·唐史选读 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAQgAA0AAAAABkwAAAPSAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYQrHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhtkBQCuB2xjtDk/sm0IF61uK6J6nZnBSk/hpZ8NOw2e/9Z+983s7kfMQ4Eo4tUk4smjaWkckjfPNCIJr99sYJ4jQoN8KYH1TQihvP9qbTvzlSHTXjoazZqI7skjLrFRO8SM+y60RCcKm7jm5zJ8LTTAgUw0ojCqwKcduptlDY5NbIgmKh4KWdxCU72Llvb+9jbufbDBJSYZKmLn/2bap7IJNJ/nNhd/zcamsCzCCMdhL761xE4P6MD0bLNhglFMuDamU2IRxF4tC4ZCRCJbx7q1EO/6dKLCk13N6SQzPLnITx7qPC/6k4FpV/5qPl9RYQf9T8xZahqeu4r2riUJPRcknruBDqiIFVfeeFztZixn6oRRHlXHfyEn8+eizz7T6P81WAnfWPa6PSk0+6Vq4Msn1Jv/AQDiHgCUQlAyFvf9b7Llf1VPOzSMzXPb0lttkOaVYdBp6LwWL9Qy3dvg6c7B+fZDbVjcZPbx6/nbMo9gEnjn4SK41814fbm+7Ttmp7YnMSyISGLyKdW0bs64aFl2rLqDmf0s+H57t9nn5aaVxuX6Jbxq3VLbQFOoaJ42g3E3yFNYvfSvXiw/5jqZaWIb3YUOvod5AK0dGG+GeWJDO9v5HbHF8mR72qazU+nJ9ERyLDmWGImPxIZibenCZvytzIDv3U8h/RcGaj/+6iXc9fWrtN32expbnJsan8a3Thys9zdVctvZZr5Z9Pl2tVtt17v1sysSyf3W1wHc/ifOwkRY7cQzMB8ncc9en095cLGuzsY+d1jd5KI+r86q4/KofOqZuJq4nDgbPx0/Hj0CY4cj+8O7wzvdAw+ycKVwBdR5cXdPPll0XL1n/FZZf3sIEIiijAVqbA4mQTs71uWggwCEw8BurT/FAwW1g/ICdNRjkGEsfSMADABXiBi6TBggfIf2w3f0MkuAAIhTeUEBCAE9NwAw0hQwUUwyQOcAUkFdvV/3BUGACNvlx4eAceLFzgitfwHef8Y32lb1dxPNB0CjABDIyPq1wHQV7YMtvQibAb1AARFMExAjEugHbUEosRUUcawMdRkaJJisOgsWBQF2xVEfDolIpOTLuWMVyVzbQh+TwbVwBpKhtjbJFkcxYyO1saxBQ1OoyWCnDaHa0pY2DPX8FZ90oabrGVMTbSaH0vbQAnI9WSepBCKpSOuqZ6wh6ZQkJhiI2S725ktNC1qKEGgOQQJySe0cf1lLSSYC0gKCIqJCAsKSGfdFF8iMmemzCsPL3UFn9sePpIwM14DpCDJ4f7WjTQCA8LWBqiQAOkKOj+pfathtISBzI9JfXAAA) format("woff2");unicode-range:U+2B4E9;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">习学记言序目·唐史选读</h1>
+  <p class="book-meta">南宋　叶适<span class="book-subtitle">卷三十八至四十三 · 所选十三条完整辑录</span></p>
+  <p class="book-intro">叶适从《唐书》的史法、制度和列传中挑出疑问。他问史家为何用成败衡量德行，边疆扩张为何被看成盛世，朝廷的制度如何影响普通百姓，又如何决定一朝存亡。议论到紧要处，他也写下亲历的南宋政务。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>卷三十八 · 欧阳修如何写史</span></a></li><li><a href="#section-002"><span>卷三十八 · 唐初制度能否保住国祚</span></a></li><li><a href="#section-003"><span>卷三十九 · 羁縻州府何以称盛</span></a></li><li><a href="#section-004"><span>卷三十九 · 唐代怎样取士</span></a></li><li><a href="#section-005"><span>卷四十 · 服式随时而变</span></a></li><li><a href="#section-006"><span>卷四十 · 成败与德行</span></a></li><li><a href="#section-007"><span>卷四十一 · 徐有功执法救人</span></a></li><li><a href="#section-008"><span>卷四十一 · 考功官能否考宰相</span></a></li><li><a href="#section-009"><span>卷四十二 · 元结与军运扰民</span></a></li><li><a href="#section-010"><span>卷四十二 · 颜真卿反对截留奏事</span></a></li><li><a href="#section-011"><span>卷四十二 · 陆贽的长处与限度</span></a></li><li><a href="#section-012"><span>卷四十三 · 党争从宰相的偏心说起</span></a></li><li><a href="#section-013"><span>卷四十三 · 先看存亡之势</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">卷三十八 · 欧阳修如何写史</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>欧阳氏用春秋法书唐、五代帝纪。按尧、舜、三代史，今存者惟《书》，其载事必具本末。《春秋》，诸侯史也，载事不能自通者，左氏必以传纬之，亦所以具本末也。孤行无本末，而以类例为义，始于公羊，董仲舒师之。于是经生空言主断，而古史法没不见矣。若夫司马迁变史，则又不然。纪、世家，君也；传，臣也。各因其人以著其事，非如上世史因事以著其人也。欧阳氏三者不备考而杂用之，于纪则有掩郁不详之患，于传则有掠美偏恶之失。长空言之骄肆，而实事不足以劝惩，学者不当遵也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">欧阳氏：</span>欧阳修参与纂修《新唐书》，并独撰《新五代史》。这里兼提两书，为说明同一种史笔。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">以传纬之：</span>用传文穿连经文所记的事件。「纬」本指织布时与经线交错的线。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">以类例为义：</span>按相同的记事用语或写法，推论经文所表示的义理和褒贬。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">公羊：</span>《春秋公羊传》。它用问答说明《春秋》的书法与褒贬，董仲舒是汉代传习公羊学的重要学者。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">掠美偏恶：</span>略去或压低人物的可取处，偏重取其恶处来写。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>欧阳修用《春秋》的写法编写唐朝和五代的帝王本纪。考察尧舜和夏商周的史书，如今流传下来的只有《尚书》，它叙事一定交代事情的来龙去脉。《春秋》本是诸侯国的史书，遇到只读经文就无法明白的事，左氏必定用传来贯通，也是为了补齐事情的始末。把简短的经文单独拿出来，舍去始末，只按同类书法的例子推定褒贬，这是从《公羊传》开始的，董仲舒奉它为师法。于是治经的人用空洞的议论作裁断，古人写史的方法就隐没了。至于司马迁改变写史体例，又是另一回事。列入本纪和世家的是君主，列入列传的是臣下。各自围绕传主记下事迹。更早的史书先记事，在记事中显出有关的人。欧阳修没有把这三种办法逐一考清楚，就混在一起使用。写本纪，弊病是事情被遮蔽，交代不清。写列传，弊病是抹去好处、偏记坏处。结果助长了无凭空论的骄纵，史实反而不足以给人劝戒，读书人不该追随这种写法。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">卷三十八 · 唐初制度能否保住国祚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>新史言太宗之治，制度纪纲之法，有以凭借扶持，永其天命。古人制度纪纲，自当别论。然按高宗、中、睿、武氏之间，制度纪纲皆已坏，天宝之后，制度纪纲皆已失。如人痼病，与命适相劫制，明皇、宪宗医治不尽，余疾依然。历观古今，无不以相制而仅存者，无能制则亡矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">新史：</span>此处是欧阳修、宋祁等纂修的《新唐书》。以下各条称「新史」也多指此书。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">中、睿、武氏：</span>中宗李显、睿宗李旦和武则天。这几人在高宗以后先后掌握最高权力。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">天宝：</span>唐玄宗年号。天宝十四载（755）安禄山起兵，战乱持续多年。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">痼病：</span>经久难愈的病。叶适以此比喻朝政积弊。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">明皇、宪宗：</span>唐明皇即唐玄宗李隆基。唐宪宗李纯在元和年间多次整顿藩镇势力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《新唐书》说，唐太宗治理国家，留下制度、纲纪，可以给后世依托和扶持，使唐室长保天命。至于古人怎样建立制度和纲纪，另当别论。可是考察高宗、中宗、睿宗和武氏掌权那段时期，制度和纲纪已经遭到破坏，天宝以后便全失了。好比人得了久治不愈的病，病势与维持性命的力量恰好相互牵制。唐明皇、唐宪宗都医治不尽，余下的病仍然存在。纵观古今，衰弊的国家都靠彼此牵制才勉强存在。一旦连这种牵制都做不到，国家就灭亡了。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">卷三十九 · 羁縻州府何以称盛</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>新史特志羁縻州府八百余，以为虽贡赋版籍多不上户部，然声教所暨，皆边州都督都护所领，以见其盛。按太宗既胜灭夷狄，遂郡县其地，置都督、都护以统之，已著乱华之渐。至玄宗创为十节度，二十余年而禄山破两京，终受分裂之祸，与晋事大约不甚异。然唐人无能悼痛其失，而后世因之，盖徒见其盛而已。夫务广地而不务广德，谓力之不如德也，两汉是也。若力不足以制外而反失其内，则又力之不如，去两汉远矣，唐是也。此太宗君臣贻谋之缺，非所以为盛也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">羁縻州府：</span>唐朝在边地划定的州府，多由当地首领受朝廷任命而掌管。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">版籍：</span>记录住户、人口等情况的册籍。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">声教所暨：</span>政令及教化所到达的地方。「暨」读 jì，意为到达。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">十节度：</span>这里指玄宗时形成的十个边地军事辖区，实际官名并非全称节度使。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">两京：</span>唐代的长安、洛阳。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">晋事：</span>指西晋后期朝廷失去对北方的控制，天下陷于分裂。叶适将此情势与安史之乱后的唐朝对举。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《新唐书》专门记录了八百多个羁縻州府，说它们的贡赋和户籍大多不报给户部，却处在朝廷政令教化所及的范围，由边州的都督、都护管领。这显示了唐朝的强盛。考察实际情形，太宗战胜并消灭边外一些政权后，立即在当地按郡县的办法立制，设都督、都护统辖，已经显出中原将陷于动乱的苗头。到玄宗设立十个节度辖区，过了二十多年，安禄山攻陷两京，唐朝终于陷入分裂，与晋朝遭遇的情形大概没有多少不同。唐人没有认真追悔朝廷的过失，后世沿用这套说法，也只看见了当时表面的强盛。专务拓展土地，无心推广德政，说武力的成效不及德政，两汉就是这种情形。如果武力连外边都控制不住，反而使国内失去安定，那连两汉用兵所达到的程度也远远赶不上，唐朝就是这种情形。这是太宗君臣留给后世的谋划中有欠缺的地方，哪里能用来说明盛世？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">卷三十九 · 唐代怎样取士</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐取士二十余条，虽皆率意无典法，然去魏、晋未远，人主之权犹可以进退伸缩一世，其后愈益降损，则不然矣。余每思自皋陶立用人法，三代莫之或改更。战国及秦坏灭，汉乃变为察廉辟署，然亦相承七八百年，至北齐及隋，乃别为科举铨注，今又六七百年矣。杨绾、沈既济所言皆汉、魏以后事，而绾谓之依古察孝廉，绾盖未知古也。德宗在人主中不为有识，然尚喜既济之论，李栖筠、李廙、贾至、严武亦非名士，便协同绾议，又衍畅其说，以为依桑梓者，乡里举，在流寓者，庠序推。可见当时人心未至于难回，风俗未至于难革，若后日则岂可复发口？权已在下，人主拱手奉行，知者群笑，不知者群怒而乱矣。呜呼！当太宗时，去两汉才数百年尔，人心不易回，风俗不易革乎？然其君臣不知长虑远览，而甘心乱世之敝法，不惟不能变，又助成之益坚，所以寂寞泯绝至今。纵有卓识之君，杰出之相，而已成之俗安可骤反？然则太宗君臣本以力征得天下，稍用儒雅文饰之耳。国家细密如此二者，既已断弃，而外之经制操防类多粗疏，亦尽失古人大意，而新史方以谓制度纪纲有以凭借扶持，此余所以屡叹而申言之不能已也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">皋陶：</span>读 gāo yáo。传说中舜的大臣。《尚书·皋陶谟》记载他论知人、任官。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">察廉辟署：</span>考察举荐有廉行的人和由官府辟召授职。汉代有察举孝廉、官府自辟属吏等办法。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">科举铨注：</span>分科考试选拔与审查资格、评量并授官。「铨」读 quán。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">杨绾、沈既济：</span>两人都对唐代选官制度提出过改革意见。「绾」读 wǎn。此处七八百年、六七百年是作者的约数。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">李廙：</span>名字读 yì。贾至在议选举时引述李栖筠、李廙、严武与自己的共同意见。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">桑梓：</span>指家乡。古人宅旁常栽桑树、梓树。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">庠序：</span>古代学校的泛称。「庠」读 xiáng。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">二者：</span>结合相邻两条，可能回指治边和取士两项议题。底本文句没有再逐项指明。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐朝选取人才有二十多种条目，虽然都是随意订立、缺乏有据可依的成法，但距魏晋还不远，皇帝尚且掌握进退任用的权力，可以左右一世的人才选用。后来这种权力不断减弱，情形就不同了。我常想，自从皋陶立下用人的法度，夏、商、周都没有加以更改。经过战国，到了秦朝覆灭，汉朝才改行考察廉正之士、由官府辟召授职的办法。这种做法也沿袭了七八百年，到北齐和隋才另外设立分科考试和审查资格授官的制度，从那时到如今又过去六七百年。杨绾和沈既济所说的都是汉魏以后的制度，杨绾却说应遵从古法察举孝廉，可见他还不了解我所说的古制。德宗在历代君主中算不上有见识，却还喜欢沈既济的议论。李栖筠、李廙、贾至、严武也算不上有名望的士人，却会赞同杨绾的意见，还引申说，住在家乡的人，由乡里举荐，寄居他乡的人，由学校推荐。可见当时人心尚未难以转移，风俗尚未难以变革。到了后来，还能再开口谈这种办法吗？权柄已到了下面，君主只得拱手照办，懂得的人都笑话他，不懂得的人群起发怒，事情就乱了。唉，太宗的时候离两汉才几百年，难道人心不容易转变，风俗不容易改革吗？太宗君臣不懂得考虑长远，甘愿采用乱世留下来的坏办法。他们自己没有更改，还帮着把它巩固起来，古代的办法才埋没至今。就算有见识卓绝的君主、出类拔萃的宰相，已经形成的风俗怎能一下子扭转？可见太宗君臣原是用武力取得天下，再略用儒家礼文加以修饰。像这样需要细致安排的国家大事，两项都已经舍弃不顾，此外各种制度和管理防备办法也大多粗疏，同样全失了古人的本意。《新唐书》却说唐朝的制度纲纪足以给后代依托扶持，所以我一次又一次为此叹息，忍不住反复申说。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">卷四十 · 服式随时而变</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文宗问郭鏦公主所服何年法？对以贞元时所赐，未尝敢变。乃言元和用兵赏士，内中纤丽散于人间，南阳信有俭德，然衣制不齐，随时变改，亦未可遽定。文宗时比贞元为侈，比神龙、景云、天宝之间则陋矣。自余省事五六十年中，见昔之狭者方为广，短者方为长。又记元祐以前，冠髻簪履皆高广长大，盖当时所尚者，时过则以为弃，故汉人有「宫中好广眉，四方且半额；宫中好大袖，四方全匹帛」之谣。文宗不正其本，而区区以一己好恶格物，徒见其逼下，未见其能化俗也。《诗》称：「何彼秾矣，唐棣之华。曷不肃雝，王姬之车。」又云：「彼都人士，狐裘黄黄。其容不改，出言有章。行归于周，万民所望。」人主苟知道而示人以礼，则非奢、俭所能夺，而由于中行矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">郭鏦：</span>「鏦」读 cōng。郭子仪之孙，娶唐顺宗女汉阳公主。底本转写作「𫓩」，此据传本常用正字。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">贞元：</span>唐德宗年号。下文「元和」为唐宪宗年号。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">南阳：</span>底本和参校本均作「南阳」。《旧唐书》卷一百二十与《新唐书》卷八十三均可核实此事所指为汉阳公主，原文保留叶书字样。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">唐棣：</span>木名，读 táng dì。这四句引自《诗经·召南·何彼襛矣》，引文以叶适底本文字为准。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">彼都人士：</span>引自《诗经·小雅·都人士》。原诗有「行归于周，万民所望」。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">中行：</span>合乎中道的行事方式。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐文宗问嫁给郭鏦的公主，她穿的是哪一年的式样。公主回答，那是贞元年间宫里所赐，她一直不曾改变。她接着说，元和年间朝廷用兵，赏赐军士，宫中精致华丽的东西从此流散到民间。这位公主确实有节俭的品德，但服装式样本来就不统一，随时代改变，难以立刻定出哪一种才合适。文宗时的服装与贞元时相比算奢华，与神龙、景云、天宝年间相比又算朴陋。我从懂事以来的五六十年里，看见从前做得窄的东西改做得宽，从前做得短的改做得长。又记得元祐以前，冠帽、发髻、簪子、鞋都做得高宽长大，那是当时所崇尚的样式，过了那个时代，人们就把它丢弃了。所以汉人有谣谚说，宫里喜爱画粗眉，四方的眉妆快涂满半个额头。宫里喜欢宽大的袖子，四方人做衣便一匹帛整匹地用。文宗不整治根本，只斤斤计较地用一己好恶去约束外在事物，只见他逼迫下面的人，看不出这样能移风易俗。《诗经》说，那繁盛的花是什么？是唐棣的花。王姬乘坐的车，怎能不见庄严和敬？又说，那些都城中的士人，披着色泽明亮的黄色狐裘。平时仪容端庄不变，说话自有章法。他们按周道行事，是万民的仰望。君主如果明白正道，并以礼给人做出榜样，他的行为就不会被奢侈或节俭这两端带偏，自能循行于合宜的中道。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">卷四十 · 成败与德行</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐以义兵自名，后世亦从而义之，余固论其非矣。如李密、窦建德之流，其势力材能不足以合一，而卒以败亡，然其是非善恶，实与唐无以相绝。而新史乃谓触唐明德，折北不支，又言伪辨易穷，卒以诛死，高祖圣矣哉！按司马迁以汉人述史，自陈胜、项籍、魏豹、田儋兄弟，皆极其称誉。盖废兴常理，成败偶然。陈寿为晋论诸葛亮，则声价尤重矣。今新史以异代之书，所排毁如此，不知何等见识！且于后学有三大害：直以胜负成败为德之有无，一也；据下而言，无复语上，二也；近前虚谄，今事何望，三也。世道益衰，无足怪矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">余固论其非矣：</span>回指卷三十八对李渊父子自称「义兵」的批评。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">折北：</span>战败退走。「北」在此用为动词。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">魏豹：</span>秦末魏国旧贵族，复立魏国，后来被刘邦部将俘获。田儋兄弟是秦末起兵的齐国旧贵族。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">据下而言：</span>着眼于居下位者，只论他们的得失。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">近前虚谄：</span>对先前的政权、人物作虚辞逢迎。国家图书馆藏本识典转写作「迎前虚谄」，意思接近。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐朝把自己起兵称为义兵，后世也跟着说这是正义的，我已论过这种说法的错处。李密、窦建德这类人，凭他们的势力和才干，无法统一天下，终于失败而死。但论是非善恶，他们同唐朝并没有判然两分。《新唐书》却说，他们触犯了唐朝彰明的德行，败退而不能支撑，又说虚假的辩解容易被驳倒，终于被杀。照这样说，唐高祖可真是圣人了！考察司马迁以汉朝人的身份写史，对陈胜、项羽、魏豹、田儋兄弟这些汉朝建立前后的争雄者，仍不吝高度称许。政权兴废是常有的道理，一时谁成谁败，却有偶然成分。陈寿为晋朝写史而评论诸葛亮，对诸葛亮的评价尤其高。现在《新唐书》以异代人编写的史书，对先前人物排斥贬斥到了这个地步，实在不知是什么见识。这种写法对后学有三大害处。第一，直接拿战争的成败判断人有没有德行。第二，专拿地位较低的一方说事，再也不敢议论地位在上者。第三，对于在先的朝代尚且作虚假的谄媚之辞，还能指望怎样秉笔写当世的事？世道越走越低，也没什么可奇怪的了。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">卷四十一 · 徐有功执法救人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐人之论，谓徐有功过于张释之、于定国。二人平世执法者，其议罪在轻重之间，非无罪而故入也，非有功时比，不得言过不过。又言当雷霆之震而能全仁恕。此语不知底里而妄为高远，亦非是。至新史言有功不以唐、周贰其心，则尤陋矣。今改云：「当武氏篡盗，酷吏为之起狱，杀不从命者，独有功能生之。」夫人虽有必杀之心，而天无必杀之理，非有功能自生之也，天也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">徐有功：</span>唐代曾任司刑丞等司法官，以在武周酷吏审狱时坚持据法论断著称。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">张释之、于定国：</span>西汉司法官，均曾任廷尉，以持法平允知名。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">故入：</span>明知无罪而故意判入罪责。「入」指入人罪。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">唐、周贰其心：</span>指政权从李唐改为武周，内心并未因此改换立场。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐人的议论说，徐有功超过西汉的张释之、于定国。张释之和于定国在世道安定时执法，他们所斟酌的是有罪之人应该判轻一点还是重一点，并没有本来无罪而有人故意把人判成有罪的做法。情形和徐有功当时不同，便无从说谁超过谁。又有人说，徐有功处在雷霆震怒之下，还能保全仁恕之心。这是不了解底细，只管把话说得高远，也不妥当。到《新唐书》说徐有功的内心并未因唐朝和武周的更替而转变，就更缺乏见识了。我现在改作这样说：武氏夺取政权时，酷吏替她兴起狱案，杀掉不听命的人，只有徐有功能使这些人活下来。人尽管有非杀别人不可的念头，天理却没有任何人非被杀不可的理由。救活他们，靠的是天理，徐有功自己也不能凭空叫人活下来。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">卷四十一 · 考功官能否考宰相</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人主亦有逆鳞，战国人语也；自下摩上，汉人语也，后学皆祖用之矣。官师相规，工执艺事以谏，臣下不匡，其刑墨，禹、汤间语也，后学未尝知也。立节而不辨义，下者为利，高者为名，而世道愈降矣。李渤以考功而校宰相考，杜元颖虽欲附离，犹能言举旧事为褒贬。后世岂惟无渤议论，并元颖议论亦无矣。治之兴替，可不惧乎？渤行其意而未尝在利名之间，庶几古人也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">逆鳞：</span>《韩非子·说难》以龙颈下有不可触摸的逆鳞，比喻进言会碰到君主的忌讳。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">工执艺事以谏：</span>《尚书·胤征》有此语。「工」指从事专门技艺的人，可以借所管职事进谏。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">臣下不匡，其刑墨：</span>《尚书·伊训》有此语。墨刑是在脸上刺刻并涂色的刑罚。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">考功：</span>吏部下掌官员政绩考核的职司。李渤当时任考功员外郎。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">附离：</span>依附，附和。「离」在这里有附丽的意思。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>说君主也有难以触碰的逆鳞，这是战国人的话。说居下位的人会冒犯在上位的人，这是汉人的话。后来的学者都奉为成说。官员彼此规劝，掌管技艺的人也可通过职事进行劝谏，臣下不匡正君主反要受墨刑，这是禹和汤时代的话，后来的学者却没意识到。树立节操而不分辨正义所在，境界低的为求利，境界高的也只为求名，世道因此越发衰落。李渤任考功官，审查宰相的政绩，杜元颖虽然想依附迎合，仍然能提出要举旧事作为褒贬依据。后世何止没有了李渤的议论，连杜元颖那样的议论也没有了。这样关系到治世的兴衰，能不担忧吗？李渤做了他认定该做的事，从未把名利放在心上，才算接近古人的作为。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">卷四十二 · 元结与军运扰民</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>元结放浪其迹，以文墨自命，出处不常，若非利禄所能羁绁者，而实有材用，论能扶世，政能便民，与温造、李渤之流，唐时高品人物，不过如此也。传载道州西原蛮掠居人数万去，遗才数千，而诸使调发符牒乃至二百函，故结赋诗以为贼之不如，而杜甫有「粲粲元道州，前贤畏后生」之语。余忆在金陵时，前岁运米出淮西界，一户已费百余千，次年运至庐州，转运司复欲调民，余力止之，请以本府钱自用水运，终不听，会徐邦宪至，乃免。盖一经兵乱，不肖之人妄相促迫，草芥其民，贼犹未足以为病，而官吏相与亡其国矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">45　</span><span class="note-term">羁绁：</span>读 jī xiè，本指拘系人的绳索，引申为约束。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">道州西原蛮：</span>道州治所在今湖南道县一带。西原蛮是唐人对当时活动在南方的一支族群的称呼。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">贼之不如：</span>指横征暴敛的官吏连盗贼也不如，参看元结《贼退示官吏》。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">粲粲元道州：</span>出自杜甫《同元使君舂陵行·序》后的诗。元结曾任道州刺史。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">百余千：</span>百余个千钱，即十余万钱。「千」是计钱的单位。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">庐州：</span>治所在今安徽合肥。此处的淮西、转运司和本府属于叶适所追忆的宋代政务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>元结行事不受拘束，以读书写文章自许，入仕和退居也不循常例，看起来，利禄无法束缚他，却实有可用的才干，议论能匡助世道，施政能给百姓便利。他和温造、李渤一类人，算得上唐朝第一流的人物。传里记载，道州的西原蛮掳走数万居民，剩下才几千人，各处使臣征调物资的公文竟然仍多达二百件。所以元结写诗，说这些官员连盗贼都不如。杜甫也有「粲粲元道州，前贤畏后生」的话。我记得在金陵时，前一年运米出了淮西地界，每户已经花费十多万钱，第二年运米到庐州，转运司又要征调百姓。我尽力阻止，请用本府的钱雇水路运输，上面始终不听。恰好徐邦宪到来，百姓才免去这次征调。一经战乱，不肖之人随意催逼，把百姓当作草芥。盗贼的祸害还不足亡国，官吏却合在一起把自己的国家弄亡了。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">卷四十二 · 颜真卿反对截留奏事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>颜真卿论群臣奏事，先白长官，利害甚明，庸人皆可晓。是时去载诛且十年，使代宗能因此发悟罢载，不待稔极恶、用大刑也。怪唐人及后世都作寻常文字看过，至杀载而代宗亦无追忆先见之言，视真卿与众人无异。岂以真卿遇事辄言，望风厌之，故不能感动耶？其言：「自艰难之初，百姓尚未凋弊，太平之理，立可便致。属李辅国用权，宰相专政，递相姑息，莫肯直言。大开三司，不安反侧，逆贼散落将士，北走党项，合集土贼，至今为患。伪将更相惊恐，因思明危惧，扇动却反。又令相州散败，东都陷没，先帝由此忧勤，至于损寿。臣每思之，痛切心骨。」可谓曲尽事情。使得用，必消平世难，非止直气叫呼，徒言之而已也。世但知真卿刚烈，能视死如归，盖孔子所谓杀身以成仁，而不知其身在可以成仁。然则李、郭之功勋，又何足亟称哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">51　</span><span class="note-term">先白长官：</span>元载要求群臣先向长官报告，长官再向宰相报告，经宰相认可方得上奏。见《旧唐书》卷一百二十八《颜真卿传》。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">载诛：</span>元载后来因专权、结党和贪赃等罪名被唐代宗赐死。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">大开三司：</span>指广设三司推审，审理相关案件。唐代三司司法会审通常涉及御史台、大理寺、刑部。「反侧」指人心疑惧难安。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">相州：</span>唐州名，治所在今河南安阳。乾元二年（759）唐军围邺，在相州败于史思明。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">先帝：</span>奏文中的先帝指唐肃宗。「东都」指洛阳。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">杀身以成仁：</span>出自《论语·卫灵公》。叶适说应重视颜真卿在世时本能办成的事。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">李、郭：</span>安史之乱时的名将李光弼、郭子仪。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>颜真卿论群臣上奏须先报告主管长官这件事，把利害讲得十分清楚，寻常人也都能明白。当时离宰相元载被杀还有将近十年。假如代宗能由此醒悟，立刻罢免元载，原不必让积恶成熟到顶，再动用大刑。奇怪的是唐人和后世都把这篇奏章当寻常文字一读而过。到了处死元载时，代宗也没有回想起颜真卿有先见的那番话，对颜真卿仍与对别的人一样。莫非因为颜真卿每遇事都要发言，旁人还没听就先厌倦，所以他的话无法感动皇帝吗？颜真卿说：「从变乱刚起时算起，百姓还不曾凋敝，本来一转手便可使天下重新太平。接着李辅国掌权，宰相独断政事，彼此姑息，没有人肯正直进言。朝廷大开三司的审讯，使心存疑惧的人不得安定。叛军散落的将士向北逃到党项一带，又聚集地方武装，成为祸害直到如今。曾在叛军中任职的将领彼此惊恐，史思明因此感到危惧，煽动他们重新造反。官军又在相州溃败，东都陷落，先帝为此一直忧心劳累，以至折损寿命。我每想到这些，就痛入骨髓。」可以说把事情弯弯曲曲的来龙去脉都说尽了。假如使他得到任用，必能消弭、平定当世的灾难。他岂只是出于刚直的意气，大声说说而已？世人只知道颜真卿为人刚烈，视死如归，正是孔子所说的牺牲生命来成全仁德，却不懂得他活着也能成就仁德。这样看来，李光弼、郭子仪的功勋，又何至于一而再地称赞？</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">卷四十二 · 陆贽的长处与限度</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陆贽论事，始末无疵，独谏德宗失在推诚一说，不中其病。盖德宗以轻信为推诚，徒信言而不观行，初不忧其悔诚而为诈，此乃贽有所未达也。唐人颇病贽褊急，不能容于邵、于公异；窦参之死，以为漏言，此犹其小者。盖古人将欲辅世，必先度其君。德宗相崔祐甫、杨炎、卢杞、姜公辅、窦参，皆出于一时匆匆，至其废罢，甚者诛戮，皆用一律。贽不度几见微，与参及吴通玄兄弟计较是非，以胜负为离合，诛参相贽，安然受之，比其去也亦然。夫矜其所长而不能照其所短，诗人之称仲山甫已不然矣，而况伊、傅、周、召乎？惜乎贽之所未及也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">58　</span><span class="note-term">推诚：</span>坦诚待人。这里讨论的是德宗把轻听轻信当成推诚，并由此走向猜疑。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">于邵、于公异：</span>两位唐代文臣。《旧唐书·陆贽传》说陆贽参与政事后将二人逐离，议论者因此说他心胸偏狭。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">漏言：</span>泄漏本不宜外传的话。此处是叶适转述归罪陆贽的唐人议论。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">度几见微：</span>估量在萌芽中的局势，察觉变化的细微先兆。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">仲山甫：</span>周宣王的臣子。《诗经·大雅·烝民》称他能为君王弥补失误。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">伊、傅、周、召：</span>伊尹、傅说、周公、召公。「傅说」的「说」读 yuè。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陆贽论政，从头到尾几乎没有可挑剔的地方。唯独他劝谏唐德宗，认为德宗的问题在于推诚待人，这个说法没点中病根。德宗把轻信当作诚心待人，只听别人怎么说，却不看他怎么做。自己起初一味推诚，后来又因疑悔反而使用诈术，对此并不担心。这就是陆贽还没看通的地方。唐人颇批评陆贽性情狭急，容不下于邵、于公异；窦参被杀，他们又以为是陆贽泄漏密谈造成的。这还是较小的事。古人将要辅佐当世，一定先估量自己的君主。德宗任用崔祐甫、杨炎、卢杞、姜公辅、窦参为宰相，都出于一时仓促。到了罢免的时候，严重的干脆处死，前后都用这一套办法。陆贽没有揣量形势刚露的端倪，同窦参和吴通玄兄弟计较谁是谁非，以胜负决定彼此的离合。德宗既对窦参下手，又任陆贽为相，他心安理得地接受；等到轮到他自己去位，也还是这样。自恃长处，不能照见自己的短处，《诗经》所称赞的仲山甫就已经不会这样，何况伊尹、傅说、周公、召公呢？可惜陆贽没达到这个地步。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">卷四十三 · 党争从宰相的偏心说起</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>牛、李之党，蔓延可畏，然罪在李吉甫。如皇甫湜辈，乌足以为讦？而吉甫怀之，子孙不忘。宰相不平心，国家安危存亡所由分也。本朝范、吕事亦然。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">64　</span><span class="note-term">牛、李之党：</span>唐中后期官僚之间多次结党相争，通常称为牛李党争。李吉甫为李德裕之父。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">皇甫湜：</span>「湜」读 shí。与牛僧孺、李宗闵同应元和三年的制举，都用答策评论时政。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">本朝范、吕事：</span>这里的「本朝」是宋。范、吕当指北宋范仲淹与吕夷简之争。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>牛、李党争蔓延的祸害确实可怕，叶适把罪责归在李吉甫身上。像皇甫湜这样的人，怎么就该算是在揭人短处、攻讦他呢？李吉甫却把此事记恨在心，子孙也不肯忘记。宰相能不能平心对待人和事，正是国家走向安定或危乱、延续或灭亡的分水岭。本朝范氏、吕氏的事也是这样。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">卷四十三 · 先看存亡之势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>立国之势，有未当论治乱安危，而当先论存亡者，自昔善论之士少有能之。新史谓唐三变归咎于玄宗，而于神策宿卫之兵，姑泛言之而已。如募兵藩镇，以治乱安危言之可也，而存亡之分犹未及焉。自玄宗以杨思勖将兵平蛮，始启亡国之祸。肃宗用李辅国，代宗用程元振、鱼朝恩，德宗遂为故事。不独其君以为故事，其臣亦以为当然，终唐之世，未有言其非者。惟刘蕡对策，欲挈兵柄以归于将，然王叔文既已取之而不能；使蕡得用，未知其何道以归于将也。然则以唐事考之，募兵藩镇，不过能危乱其国，而亡唐者特中官将兵而已。三代所以久长，及其诸侯之国有至七八百年者，皆以其虽可危乱而未可亡故也。使其可亡，谁得而存之？至于今日事势，亦只当先论存亡。今日存亡之势在外而不在内，而今日堤防之策乃在内而不在外。一朝陵突，举国拱手，堤防者尽坏，而相随以亡，哀哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">67　</span><span class="note-term">唐三变：</span>《新唐书·兵志》把唐兵制分为府兵、彍骑、藩镇兵势壮大三个阶段。另本转写明作文中所指的「唐兵三变」。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">神策宿卫：</span>神策军原为边兵，后成为护卫京师、宫禁的禁军，唐德宗时正式由宦官统领。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">杨思勖：</span>「勖」读 xù。唐玄宗时任宦官，曾奉命领兵赴南方。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">刘蕡对策：</span>「蕡」读 fén。唐文宗太和二年（828），刘蕡应制科，在策文中论宦官掌兵的弊害，考官不敢录取。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">王叔文：</span>唐顺宗时主持改革的官员，曾试图从宦官手中收取神策军的兵权，未能成功。刘蕡的对策在后。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">中官：</span>指宦官。这里以其掌军为权力结构上的危险。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">今日存亡之势：</span>叶适由评论唐史转入南宋处境，认为朝廷的防备侧重国内，事关存亡的威胁却来自境外。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>考察一个国家立国的情势，有时还轮不到谈治理与混乱、安定与危险，先要谈它能不能延续。自古善于议论的人很少懂得这一点。《新唐书》谈到唐朝兵制的三次变化，把过错归于玄宗，对在京城担任禁卫的神策军却只泛泛说了几句。譬如募兵和藩镇，谈它们怎样影响治乱与安危当然可以，但还没有说到决定存亡的界线。自从玄宗派宦官杨思勖领兵平定南方的反抗，亡国的祸根就开始出现。肃宗用李辅国，代宗用程元振、鱼朝恩，到德宗时已成惯例。君主把它当作惯例，臣下也以为本该如此。整个唐代，没有人明说它的错误。只有刘蕡应策举时主张收回军权，交还将领。但王叔文早就试过收取军权而没有做到，即便刘蕡得以施展，也不知道他有什么办法把军权还给将领。这样拿唐朝的事实来考察，募兵和藩镇不过能使国家混乱、陷入危险，真使唐朝走向灭亡的，只有宦官领兵而已。夏、商、周能够长久延续，它们的诸侯国也有维持七八百年的，是因为内政即使可能陷入危险和混乱，还不至于因此灭亡。如果已经形成了足以亡国的局势，谁还保得住它？至于今天的局势，也只宜首先讨论存亡。今天决定存亡的危险来自外部，然而今日的防范办法只顾国内。外敌一旦强攻突入，全国只会束手，那些设防之处将全部被打破，相继灭亡。可悲啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>指南推荐从叶适《习学记言序目》涉及《唐书》的卷次入手。本册从卷三十八《唐书·帝纪》、卷三十九《唐书·表志》、卷四十至四十三《唐书·列传》择取十三条，每条从底本所标条首录到条尾。选录兼顾史法、边政、取士、谏责、赋役、用人、党争和军权。卷四十三所选均位于卷内《五代史》题签之前。段题由编者所拟。</p><p>正文以识典古籍四库本《习学记言》为底本，参校维基文库所录同系四库本和中国国家图书馆藏《习学记言序目》数字转写，调整了「复发口」「德宗遂为故事」等断句，将误作「巳」的「已」和少量俗写字改为通行字。卷四十的「南阳」两种叶书底本均有，依底本存留，并据两《唐书》相关记载注其事为汉阳公主。卷四十三的「唐三变」参校本作「唐兵三变」，据底本留文。其他卷中史实的引述和判断均保留叶适原意。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SK1777/chapter/1k014ro2ugaoa">四库本《习学记言》卷三十八·唐书</a>：四库本《帝纪》数字转写底本</li><li><a href="https://www.shidianguji.com/book/SK1777/chapter/1k014rq2wzrwp">四库本《习学记言》卷三十九·唐书</a>：四库本《表志》数字转写底本</li><li><a href="https://www.shidianguji.com/book/SK1777/chapter/1k014rrk6p92q">四库本《习学记言》卷四十·唐书</a>：四库本《列传》数字转写底本</li><li><a href="https://www.shidianguji.com/book/SK1777/chapter/1k014rsng6983">四库本《习学记言》卷四十一·唐书</a>：四库本《列传》数字转写底本</li><li><a href="https://www.shidianguji.com/book/SK1777/chapter/1k014run67jey">四库本《习学记言》卷四十二·唐书</a>：四库本《列传》数字转写底本</li><li><a href="https://www.shidianguji.com/book/SK1777/chapter/1k014rvu1h5pv">四库本《习学记言》卷四十三·唐书</a>：四库本《列传》数字转写底本</li><li><a href="https://www.shidianguji.com/zh/book/NGJ892412000003582229741/chapter/1lul7hcf6zmsm">中国国家图书馆藏《习学记言序目》卷三十八</a>：识典转写，卷三十八至四十三各卷可按书目直达，参校分条与异文</li><li><a href="https://zh.wikisource.org/wiki/新唐书列传第八">《新唐书》卷八十三《诸帝公主》</a>：核对汉阳公主答唐文宗服制之问</li><li><a href="https://zh.wikisource.org/wiki/舊唐書/卷128">《旧唐书》卷一百二十八《颜真卿传》</a>：核对元载奏事限制及颜真卿奏疏</li><li><a href="https://www.shidianguji.com/zh/book/LS0016/chapter/LS0016_560">《旧唐书》卷一百三十九《陆贽传》</a>：核对于邵、于公异及窦参与陆贽的先后</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

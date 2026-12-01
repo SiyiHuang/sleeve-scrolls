@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>管仲 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">管仲</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第五篇</span></p>
+  <p class="book-intro">从齐桓公身后继承之乱回看管仲的功业，讨论治家、立嗣和任用贤者。篇首、篇末都将意见归于父亲苏洵。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>身后之乱从何而来</span></a></li><li><a href="#section-002"><span>知人还须用人</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">身后之乱从何而来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>先君尝言：管仲九合诸侯，一匡天下，以桓公伯，孔子称其仁，而不能止五公子之乱，使桓公死不得葬，曰：「管仲盖有以致此也哉！」管仲身有三归，桓公内嬖如夫人者六人，而不以为非，此固适庶争夺之祸所从起也。然桓公之老也，管仲与桓公为身后之计，知诸子之必争，乃属世子于宋襄公。夫父子之间，至使他人与焉，智者盖至此乎。於乎，三归、六嬖之害，溺于淫欲而不能自克，无己则人乎！《诗》曰：「无竞维人，四方其训之。」四方且犹顺之，而况于家人乎？《传》曰：「管仲病且死，桓公问谁可使相者。管仲曰：『知臣莫若君。』公曰：『易牙何如？』对曰：『杀子以适君，非人情，不可。』公曰：『开方何如？』曰：『倍亲以适君，非人情，难近。』公曰：『竖刁何如？』曰：『自宫以适君，非人情，难亲。』管仲死，桓公不用其言，卒近三子，二年而祸作。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">先君：</span>已故父亲，指苏洵。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">三归：</span>《论语》责管仲有“三归”。历来有三姓之女、台名等不同解释。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">闲：</span>阻隔、约束。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>父亲曾说，管仲多次召集诸侯，使天下秩序得到一次匡正，帮助齐桓公成为霸主，因此孔子称赞他有仁德。他却没能阻止五位公子争立，把桓公拖到身死难葬的地步。父亲说，管仲大概也做出了招致祸乱的事。管仲自己有三归，桓公给六位内宠夫人一样的地位，他也不反对，这正是嫡庶相争的起因。等齐桓公年老，管仲为他筹划身后事，知道诸子势必相争，才将太子托付宋襄公。父子的事竟要托人干预，聪明人的安排竟到了这个地步。三归、六位内宠的危害来自沉溺欲望，不能自制；连自己都管不住，怎么约束别人！《诗经》说，君主最强大的支撑在于得到人才，四方都会遵从。四方尚且能归顺，何况家人呢？史书说，管仲病危时，齐桓公问谁可任国相。管仲说，没有谁比君上更了解臣下。桓公问易牙，管仲说他杀了儿子取悦君主，违背人情，不能用。桓公问开方，管仲说他舍弃父母取悦君主，违背人情，难以亲近。桓公问竖刁，管仲说他自宫取悦君主，违背人情，也难亲近。管仲死后，桓公没听这番话，终究亲近三人，两年后发生祸乱。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">知人还须用人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫世未尝无小人也，有君子以闲之，则小人不能奋其智。《语》曰：「舜有天下，选于众，举皋陶，不仁者远矣。汤有天下，选于众，举伊尹，不仁者远矣。」岂必人人而诛之！管仲知小人之不可用，而无以御之，何益于事？内既不能治身，外复不能用人，举易世之忧，而属之宋襄公，使祸既已成，而后宋人以干戈正之。於乎殆哉！昔先君之论云尔。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">《语》：</span>《论语·颜渊》记子夏说舜举皋陶、汤举伊尹。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">易世：</span>新旧君主交接的时刻。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>世上从来少不了小人。有君子挡在他们面前，小人的智计就施展不开。《论语》说，舜有天下，从众人中选拔皋陶，不仁的人便远去了；商汤得天下，从众人中选拔伊尹，不仁的人也远去了。哪里用把他们一个个杀掉？管仲知道小人不可任用，却没法挡住他们，这种知道对政事有什么用？在内不能约束个人欲望，在外不能任用合适的人，将君位交接的忧患一并托给宋襄公，让宋人在祸事既成以后动兵纠正。这样做多么危险！这就是父亲当时的议论。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>《历代论》电子本“无己”“而后宋人”，四库本作“无已”“而彼宋人”，照底本保留。“三归”古注不一，本文的论证把它与近幸、内宠相联系。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B701#%E7%AE%A1%E4%BB%B2">《历代论》卷1·管仲</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B707">《栾城后集》卷7</a>：四库全书本，参校篇目及正文</li><li><a href="https://ctext.org/analects/yan-yuan/zh">《论语·颜渊》</a>：参校篇中所引典籍。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

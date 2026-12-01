@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>获麟解 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAOMAA0AAAAABbwAAAM/AAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYMbHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhvUBBFVlK8gXyTwnKsPIpg4QkIXbaeq0hqGqGZW0OLQLIfDn6g+iGote/b+Q0iKSZFKbBSCUAQ+mh2VJwskHJCi3TAP/9y7+/5rLQyo4wmOaYkFGnCggYQQ1/G1/Idx9iaHuD/IB6CdBystXkjdsAEnlMBOO43z8s9frvXtNPAwwMji9MYc7+5aW3AtkDTh9fPX5E93lkCReG4Va3x6tGg72+yABzThUTVV6oCnA9pDt1VrM6y+HC+UFCHiXPtaeD1PF3bikAITasJmsAgTLiZCuXtbJsh2Ovp3Pg8oYrr+j8nDgd0dLEaXeOpyt3gT5hanq7zhiDh45FY+fO3mfs7UMRpzVw0tJ+TyYa5dSj2mcf5rsDn6tk6xUKSmrV9vyZZPT86SeTiQcASUiDrv6Ha3RHPbsSbq6PfQsSXP0ROfrX5G26BLh/X95Qlvcn6WIdHJ+9VCi8ZLv/h3Fb6VLGCGbAFRn/Tb+8iuxw5rG2WBbu5d/1Uf9fBmNz7ukS7l0jZr85ZgivynHZMTJ4YcynwIY5jBHJawgS3SrZn+66EzqpawR9bYHBsTfaJOIBvJY0XHh3Jf6suFmNN9MtEh2UF9I82QOfjc/7lGoz/vta8dPdbC202kW8LSVz5fU37mFRjAhQE9ZuXB2R063a+FNPrYgP8/dLJl3UYaHKjpogNoaCuRTgwhfQAbJaHQ0Dp+vID/N2Tp38Uaxg4QgLyrJ4jCJGD1oSNbxQ+LBqfEYMKgIhQJDvVzIQRwctw5qatZXbLCd6e07oHr8m262/7/mFuZQgCJCQiYHv8Mx4V7YCiDgAXQu2IBBahJYGGU6mAFXSKD2o3IJNVIsiBJNhU5emYiF4VJUjtBnOzsfCzq3g5+5FBOW0nKo7SsNCuyLSeH3EhLSqmpxnhcVVxFg6o/WN3KpeIxIFZ5V1HENjEqR14V8EpJdTlOVTwEFTikFdVmxM/KzsUuJKWo5l1VGoiDgpWDB17dnvcqK55PIyGuJY6cyANenuqfAS5kz74H+85cunJu34W76e1WjoKUGmdLgmy55LLBmlBUgYBNLrDv4gpBnJq4P83LYQH8w6lsjh7G5YfZr+bZAV8eQGwZUZYcAAA=) format("woff2");unicode-range:U+22606;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">获麟解</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">知道麒麟在书中是祥兽，和真的见到它时能认出它，是两回事。韩愈从这一点追问，识别麒麟靠形貌还是靠德性。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>知其为祥，未必识其形</span></a></li><li><a href="#section-002"><span>识麟的人与麟的德性</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">知其为祥，未必识其形</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>麟之为灵，昭昭也，咏于《诗》，书于《春秋》，杂出于传记百家之书。虽妇人小子，皆知其为祥也。然麟之为物，不畜于家，不恒有于天下。其为形也不类，非若马牛犬豕豺狼麋鹿然。然则，虽有麟，不可知其为麟也，角者，吾知其为牛；鬣者，吾知其为马；犬豕豺狼麋鹿，吾知其为犬豕豺狼麋鹿；惟麟也不可知。不可知，则其谓之不祥也亦宜。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">麟：</span>麒麟，古籍中的瑞兽。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">咏于《诗》：</span>《诗经·周南·麟之趾》咏麟。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">书于《春秋》：</span>《春秋·哀公十四年》载「西狩获麟」。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">鬣：</span>马颈上的长毛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>麒麟是灵异之物，这是很明白的。《诗》咏唱过它，《春秋》记载过它，各种传记和诸子百家的书中也都能见到它。即使妇女和儿童，也都知道它是祥瑞。可是麒麟这种东西，家里没有畜养，天下也并不常有。它的外形找不到同类，不像马、牛、狗、猪、豺、狼、麋、鹿那样容易辨认。那么，即使真有一只麒麟出现，人们也未必知道它是麒麟。有角的，我能认出那是牛；有长鬃的，我能认出那是马；狗、猪、豺、狼、麋、鹿，我也认得出来。唯独麒麟，我辨认不出。辨认不出，便把它说成不祥之物，也是自然的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">识麟的人与麟的德性</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，麟之出，必有圣人在乎位，麟为圣人出也。圣人者必知麟，麟之果不为不祥也。又曰：麟之所以为麟者，以德不以形。若麟之出不待圣人，则谓之不祥也亦宜。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">在乎位：</span>居于相应的政治位置。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">以德不以形：</span>以麒麟所体现的德性为判别依据。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">不待圣人：</span>未等到有圣人在位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>即便如此，麒麟出现，一定有圣人在位，因为麒麟是为圣人而出现的。圣人一定认得麒麟，麒麟果真并非不祥之物。又可说，麒麟之所以是麒麟，依据在它的德性而不在它的外形。如果麒麟没等到圣人就在世间出现，人们把它说成不祥之物，也就难怪了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷558所收独立篇页，参校朱熹校《昌黎先生集》卷十二。校本正文两处可辨的字形差别是「恒」写作「𢘆」、「鬛」作「鬣」，本册用常用写法「恒」「鬣」。文末「又曰」另起一层解释，使判断的重点由圣人能识麟转到麟自身的德性，再设想麟生不逢时的处境。此处保留两层原有张力。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8D%B2%E9%BA%9F%E8%A7%A3">《全唐文》卷558《获麟解》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/SBCK147/chapter/SBCK147_342">朱熹校《昌黎先生集》卷十二</a>：识典古籍四部丛刊本录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%93%80%E5%85%AC">《春秋左传·哀公十四年》</a>：西狩获麟</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

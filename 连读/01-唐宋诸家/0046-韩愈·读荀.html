@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>读荀 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读荀</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">从读孟子到读扬雄，再到重读荀子，韩愈逐步给三人排出位置。结尾提出的删削计划，也显示他如何理解思想传承和经典的边界。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>读孟子与扬雄</span></a></li><li><a href="#section-002"><span>先秦至汉的道术流变</span></a></li><li><a href="#section-003"><span>荀子的归趣与删削</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">读孟子与扬雄</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>始吾读孟轲书，然后知孔子之道尊，圣人之道易行，王易王，霸易霸也。以为孔子之徒没，尊圣人者，孟氏而已。晚得扬雄书，益尊信孟氏。因雄书而孟氏益尊，则雄者亦圣人之徒欤！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">孟轲：</span>孟子。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">王易王，霸易霸：</span>行王道可以成就王业，行霸道可以成就霸业。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">扬雄：</span>西汉末、东汉初学者，著有《法言》《太玄》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>起初我读孟轲的书，才知道孔子的道崇高，圣人的道容易实行，要成王业就容易成王业，要成霸业就容易成霸业。我以为孔子的门徒去世以后，尊崇圣人的只有孟氏。后来得到扬雄的书，我更加尊崇、相信孟氏。既然读扬雄的书使我更加尊崇孟氏，那么扬雄也该是圣人的信徒吧！</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">先秦至汉的道术流变</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣人之道，不传于世：周之衰，好事者各以其说干时君，纷纷藉藉相乱，《六经》与百家之说错杂，然老师大儒犹在。火于秦，黄老于汉，其存而醇者，孟轲氏而止耳，扬雄氏而止耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">干时君：</span>向当时的君主求取赏识。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">火于秦：</span>指秦朝焚书。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">黄老于汉：</span>指汉初黄老之学一度受到推崇，原文把这视为儒道失传的环节。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人的道没能在世间传下来。周朝衰落时，好事的人各拿自己的学说去求当时国君的赏识，纷纭混乱，六经同诸子百家的学说混杂在一起。不过学养深厚的老先生和大儒还在。到了秦代，书被焚毁，到了汉代，黄老之学盛行。其间传下而纯正的，不过孟轲一人、扬雄一人而已。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">荀子的归趣与删削</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及得荀氏书，于是又知有荀氏者也。考其辞，时若不粹；要其归，与孔子异者鲜矣。抑犹在轲、雄之间乎？孔子删《诗》《书》，笔削《春秋》，合于道者著之，离于道者黜去之，故《诗》《书》《春秋》无疵。余欲削荀氏之不合者，附于圣人之籍，亦孔子之志欤！孟氏，醇乎醇者也。荀与扬，大醇而小疵。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">要其归：</span>总括其旨意。「要」作概括讲。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">笔削：</span>《春秋》传统归于孔子修订，保留者著之于笔，删去者用刀削去。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">大醇而小疵：</span>大体纯正，有些小缺点。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>等我得到荀子的书，才又知道有荀氏这个人。考察他的文辞，时有似乎不纯正的地方。但综合看他的宗旨，与孔子不同之处很少。难道他的地位还在孟轲与扬雄之间吗？孔子删订《诗》《书》，修订《春秋》，符合道的就留下，不符合的就删去，因此《诗》《书》《春秋》没有缺点。我想删去荀氏书中不合于道的地方，把其余附在圣人的典籍中，这大概也符合孔子的志向吧！孟氏是纯之又纯的，荀子和扬雄大体纯正，稍有缺点。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷559所收独立篇页，参校朱熹校《昌黎先生集》卷十一。校本识典录文「各以其说于时君」少了「干」，据底本保留，句意为以学说求见或博取君主赏识。《唐文粹》也有「干时君」。校本末句「疵」写作「庛」，用底本通行字。篇题又称《读荀子》。韩愈据总体归趋评荀学，与《原性》评判具体性论的角度不同。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E8%8D%80">《全唐文》卷559《读荀》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/SBCK147/chapter/SBCK147_336">朱熹校《昌黎先生集》卷十一</a>：识典古籍四部丛刊本录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%94%90%E6%96%87%E7%B2%B9_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7046">《唐文粹》卷四十六</a>：姚铉所编总集，收《读荀》</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

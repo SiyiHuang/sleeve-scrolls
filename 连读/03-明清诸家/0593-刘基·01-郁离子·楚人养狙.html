@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘基"/>
+<title>郁离子·楚人养狙 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">郁离子·楚人养狙</h1>
+  <p class="book-meta">元末明初　刘基<span class="book-subtitle">《郁离子·政治寓言三篇》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《郁离子·政治寓言三篇》。从「楚人养狙」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>楚人养狙</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">楚人养狙</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>楚有养狙以为生者，楚人谓之狙公。旦日必部分众狙于庭，使老狙率以之山中求草木之实，赋什一以自奉。或不给，则加鞭箠焉。群狙皆畏苦之，弗敢违也。</p><p>一日，有小狙谓众狙曰：“山之果，公所树与？”曰：“否也，天生也。”曰：“非公不得而取与？”曰：“否也，皆得而取也。”曰：“然则吾何假于彼而为之役乎？”言未既，众狙皆寤。其夕，相与伺狙公之寝，破栅毁柙，取其积，相携而入于林中，不复归。狙公卒馁而死。</p><p>郁离子曰：“世有以术使民而无道揆者，其如狙公乎！惟其昏而未觉也；一旦有开之，其术穷矣。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">狙：</span>猕猴，读 jū。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">部分：</span>分组部署。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">赋什一：</span>征取十分之一。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">柙：</span>关禽兽的木笼，读 xiá。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">道揆：</span>据以衡量行事的正道与准则。揆，kuí。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>楚国有个靠养猕猴过日子的人，人称狙公。每天早晨，他总把猴群集中到庭院里分派任务，让老猴子领着它们进山采草木的果实，抽取十分之一供自己享用。有猴子没交足，他就抽打它。猴群又怕又苦，谁也不敢违抗。</p><p>有一天，一只小猴问大家：“山里的果树是狙公种的吗？”大家说：“不是，是天生的。”小猴又问：“没有狙公，我们就不能摘吗？”大家说：“不是，谁都可以摘。”小猴就问：“那我们还得靠他什么，为什么替他服役呢？”话没说完，猴群都醒悟了。那天晚上，它们一起等狙公睡着，冲破栅栏，毁掉木笼，取出积存的果实，结伴进了山林，再也没有回来。狙公最终饿死了。</p><p>郁离子说：“世上靠权术役使百姓、行事全无准则的人，岂不像狙公吗？无非是百姓还蒙昧着，没有醒悟。一旦有人点醒他们，那些权术就无从施展了。”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《郁离子·楚人养狙》。</p><p>组篇导读　《郁离子》以郁离子为主要人物，借问答、直论和寓言讨论人事与政治。这里按指南次序收《楚人养狙》《九难》《千里马》，分别关乎役使与服从、士人所愿和按产地判断才能。</p><p>组篇校读　本合编完整收录指南明确点名的三篇。《楚人养狙》据明刊《太师诚意伯刘文成公集》卷二“瞽聩第五”中对应段落标点，篇名从指南，转录“众徂”“与日”校作“众狙”“与？曰”。《九难》据维基文库独立条目，参照《四部丛刊》影明刊本，将“闾阖”“辟署”“白书如荼”分别校作“阊阖”“辟暑”“白羽如荼”，以“馩”排录原转录以组件说明的香旁字。《千里马》据维基文库独立条目收马与鹊两段，明刊“千里马第一”为包含更多故事的上位分类。独立条目以对读本校“志峭”为“志凤”、“乃以”为“乃易以”、“敬”为“苟”、末句“幽”为“幽旻”。《九难》及《千里马》有若干僻见物名和异文，今译在难以确定具体物种处保留旧名或译其类别。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/HY1167/chapter/1mb91n0qbsox5">明刊《太师诚意伯刘文成公集》卷二｜识典古籍</a>：《楚人养狙》排录底本，亦供《千里马》参校。</li><li><a href="https://zh.wikisource.org/zh-hans/郁離子/九難">《郁离子·九难》｜维基文库</a>：《九难》排录本。</li><li><a href="https://www.shidianguji.com/book/SBCK259/chapter/SBCK259_50">《四部丛刊》影明刊《诚意伯文集》卷四｜识典古籍</a>：对校《九难》。</li><li><a href="https://zh.wikisource.org/zh-hans/郁離子/千里馬">《郁离子·千里马》｜维基文库</a>：《千里马》排录本。</li><li><a href="https://zh.wikisource.org/zh-hans/劉基集/02卷">《刘基集》卷二｜维基文库</a>：对校《千里马》。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

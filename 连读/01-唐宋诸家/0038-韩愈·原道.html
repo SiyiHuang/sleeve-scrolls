@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>原道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原道</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">《原道》给仁、义、道、德下定义，从衣食与制度的作用为圣人之教辩护，最后列出韩愈所认定的传承谱系。读时可留意它如何从解释名词转入政治主张。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>为仁、义、道、德定名</span></a></li><li><a href="#section-002"><span>诸家兴起，道德之说分歧</span></a></li><li><a href="#section-003"><span>六民三教与百姓生计</span></a></li><li><a href="#section-004"><span>圣人如何应对生存之患</span></a></li><li><a href="#section-005"><span>君臣民各有职分</span></a></li><li><a href="#section-006"><span>时代各异，修身关联天下</span></a></li><li><a href="#section-007"><span>先王之教与儒道传承</span></a></li><li><a href="#section-008"><span>韩愈提出的改制处方</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">为仁、义、道、德定名</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>博爱之谓仁，行而宜之之谓义，由是而之焉之谓道，足乎己、无待于外之谓德。仁与义为定名，道与德为虚位。故道有君子小人，而德有凶有吉。老子之小仁义，非毁之也，其见者小也。坐井而观天，曰天小者，非天小也。彼以煦煦为仁，孑孑为义，其小之也则宜。其所谓道，道其所道，非吾所谓道也；其所谓德，德其所德，非吾所谓德也。凡吾所谓道德云者，合仁与义言之也，天下之公言也；老子之所谓道德云者，去仁与义言之也，一人之私言也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">博爱：</span>广泛爱人。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">由是而之焉：</span>从仁义出发而走向应当去的地方。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">定名、虚位：</span>「仁」「义」意义明确，「道」「德」单独使用时须看所指。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">煦煦、孑孑：</span>小惠柔顺、拘守小节，均为韩愈对老氏所说仁义的评语。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>广泛地爱人叫作仁，行动得宜叫作义，由此走向应到之处叫作道，自身已经充足、无待于外叫作德。仁和义是意义确定的名目，道和德是要由具体内容来落实的名目。所以道有君子和小人之别，德也有凶和吉之别。老子看轻仁义，并非毁灭了仁义，而是因为他自己的见识狭小。坐在井里看天，说天小，并不是天真的小。他把一点儿柔顺小惠当作仁，把拘守小节当作义，他这样看轻仁义也就不奇怪。他说的道，是把他自己认为可行的当作道，和我所说的道不是一回事。他说的德，是把他自己认为可取的当作德，和我所说的德也不是一回事。我所说的道德，同仁和义合起来讲，是天下通行的公论。老子所说的道德，撇开仁和义来讲，是他自己一家之言。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">诸家兴起，道德之说分歧</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>周道衰，孔子没，火于秦，黄老于汉，佛于晋、魏、梁、隋之间。其言道德仁义者，不入于杨，则入于墨；不入于老，则入于佛。入于彼，必出于此。入者主之，出者奴之；入者附之，出者污之。噫！后之人其欲闻仁义道德之说，孰从而听之？老者曰：“孔子，吾师之弟子也。”佛者曰：“孔子，吾师之弟子也。”为孔子者，习闻其说，乐其诞而自小也，亦曰：“吾师亦尝师之云尔。”不惟举之于其口，而又笔之于其书。噫！后之人虽欲闻仁义道德之说，其孰从而求之？甚矣，人之好怪也！不求其端，不讯其末，惟怪之欲闻。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">火于秦：</span>指秦焚书。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">黄老：</span>以黄帝、老子为名的古代思想潮流。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">杨、墨：</span>杨朱、墨翟之学。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">主之、奴之：</span>奉所信的为主，贬弃所离开的为奴。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">笔之于其书：</span>把说法写进书里。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周的道衰落，孔子逝世以后，儒家古书在秦代遭焚，黄老之学在汉代流行，佛教则在晋、魏、梁、隋间兴盛。那些谈道德仁义的人，不归于杨朱，便归于墨翟。不归于老氏，便归于佛氏。归于那一家，就一定要离开这一家。所归入的尊为主人，所离开的贬为奴仆。所归入的附会赞同，所离开的污蔑诋毁。唉，后来的人想听仁义道德的道理，该跟谁去听呢？奉老氏的人说：「孔子是我们老师的弟子。」奉佛氏的人也说：「孔子是我们老师的弟子。」奉孔子的人听惯了他们的说法，喜好这种荒诞的故事而自贬，竟也说：「我们的老师也曾向他们学习过罢了。」他们不只在口中提说，还写到了书里。唉，后来的人即使想听仁义道德的道理，该跟谁去求呢？人们对怪说的爱好也真过分！不寻根由，不问结果，只想听稀奇的事。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">六民三教与百姓生计</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之为民者四，今之为民者六；古之教者处其一，今之教者处其三。农之家一，而食粟之家六；工之家一，而用器之家六；贾之家一，而资焉之家六。奈之何民不穷且盗也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">四、六：</span>四为士、农、工、贾，六再加僧、道。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">一、三：</span>「教者」从儒一家增为儒、佛、道三家。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">资焉：</span>从商贾那里取得生活所需。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代的百姓有四类，如今有六类。古代教化者占其中一类，如今占三类。种田的只有一类，吃粮的却有六类。制作器物的只有一类，用器物的却有六类。经商的只有一类，靠他们供应资财的却有六类。这样怎么能不让老百姓陷于穷困而去做盗贼呢！</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">圣人如何应对生存之患</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之时，人之害多矣。有圣人者立，然后教之以相生养之道。为之君，为之师，驱其虫蛇禽兽而处之中土。寒，然后为之衣；饥，然后为之食；木处而颠，土处而病也，然后为之宫室。为之工，以赡其器用；为之贾，以通其有无；为之医药，以济其夭死；为之葬埋祭祀，以长其恩爱；为之礼，以次其先后；为之乐，以宣其壹郁；为之政，以率其怠倦；为之刑，以锄其强梗。相欺也，为之符玺、斗斛、权衡以信之；相夺也，为之城郭、甲兵以守之。害至而为之备，患生而为之防。今其言曰：“圣人不死，大盗不止；剖斗折衡，而民不争。”呜呼，其亦不思而已矣！如古之无圣人，人之类灭久矣。何也？无羽毛鳞介以居寒热也，无爪牙以争食也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">中土：</span>适合居住的中原之地。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">颠：</span>从高处坠落。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">赡：</span>使充足。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">壹郁：</span>壅塞郁结。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">强梗：</span>强悍而不守约束的人。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">符玺、斗斛、权衡：</span>凭证印信、容量器具、秤具，以保证身份与交易可信。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">剖斗折衡：</span>毁坏量器和衡器，与「圣人不死，大盗不止」同出《庄子·胠箧》的话语脉络。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">鳞介：</span>鳞片和甲壳。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>远古时对人有害的事很多。有了圣人，才教人互相扶持、共同生活的办法。圣人做百姓的君长和老师，把虫蛇禽兽驱走，使百姓居住在中土。受寒，便给他们制作衣服。饥饿，便给他们准备食物。在树上住容易摔落，在土穴里住容易生病，便为他们建造房屋。设工匠，使他们的器物充足。设商贾，交流所缺与所有。制定医药，挽救夭亡。建立丧葬祭祀之礼，使恩爱持久。制定礼仪，安排先后次序。制作音乐，宣泄郁结。制定政令，带动懈怠之人。设立刑罚，铲除强悍难制之徒。人们相互欺骗，便设印信、斗斛和秤具，使彼此能够取信。人们相互掠夺，便建城郭、设武备以守护他们。害来了便备，患生了便防。现在那些人却说：「圣人不死，大盗便不止。劈开量斗、折断秤杆，百姓便不争。」唉，他们也只是没有仔细想过罢了！假如远古没有圣人，人类早就灭绝了。为什么呢？我们没有羽毛和鳞甲来适应冷热，也没有爪牙来争取食物。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">君臣民各有职分</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故君者，出令者也；臣者，行君之令而致之民者也；民者，出粟米麻丝、作器皿、通货财以事其上者也。君不出令，则失其所以为君；臣不行君之令而致之民，则失其所以为臣；民不出粟米麻丝、作器皿、通货财以事其上，则诛。今其法曰：“必弃而君臣，去而父子，禁而相生养之道，以求其所谓清静寂灭者。”呜呼！其亦幸而出于三代之后，不见黜于禹、汤、文、武、周公、孔子也；其亦不幸而不出于三代之前，不见正于禹、汤、文、武、周公、孔子也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">致之民：</span>使君令传达到百姓。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">而君臣、而父子：</span>「而」指「你们的」。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">清静寂灭：</span>此处分别借用道、佛语汇，由韩愈合并批评。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">三代：</span>夏、商、周。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">见黜、见正：</span>被贬斥、得到纠正。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以，君主是发布命令的人。臣子是执行君主的命令并向百姓传达的人。百姓是生产粮食和麻丝、制作器物、流通货财以供养上位者的人。君主不发布命令，就失去了作为君主的理由。臣子不执行君令并向百姓传达，就失去了作为臣子的理由。百姓不生产粮食和麻丝，不制作器物并流通货财以供养上位者，便受诛罚。如今那种教法却说：「一定要弃掉你们的君臣关系，舍去你们的父子关系，禁绝相互扶持生养的办法，以追求它们所谓的清静和寂灭。」唉，这些学说幸而出在三代以后，才没被禹、汤、文王、武王、周公、孔子斥退。它们又不幸没能出在三代以前，也就不能请禹、汤、文王、武王、周公、孔子纠正自己。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">时代各异，修身关联天下</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>帝之与王，其号虽殊，其所以为圣一也。夏葛而冬裘，渴饮而饥食，其事殊，其所以为智一也。今其言曰：“曷不为太古之无事？”是亦责冬之裘者曰：“曷不为葛之之易也？”责饥之食者曰：“曷不为饮之之易也？”《传》曰：“古之欲明明德于天下者，先治其国；欲治其国者，先齐其家；欲齐其家者，先修其身；欲修其身者，先正其心；欲正其心者，先诚其意。”然则古之所谓正心而诚意者，将以有为也。今也欲治其心，而外天下国家，灭其天常；子焉而不父其父，臣焉而不君其君，民焉而不事其事。孔子之作《春秋》也，诸侯用夷礼则夷之，进于中国则中国之。经曰：“夷狄之有君，不如诸夏之亡。”《诗》曰：“戎狄是膺，荆舒是惩。”今也举夷狄之法，而加之先王之教之上，几何其不胥而为夷也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">葛、裘：</span>葛布夏衣与皮衣。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">《传》：</span>这里指《礼记·大学》。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">天常：</span>自然常道，韩愈具体指父子、君臣等关系。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">夷之、中国之：</span>以夷人、以中国人相待，为使于名分的动词用法。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">诸夏之亡：</span>「亡」通「无」。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">戎狄是膺，荆舒是惩：</span>引《诗经·鲁颂·閟宫》，「膺」为抵御。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">胥：</span>全、相与。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>帝和王虽有不同的称号，他们成为圣人的原因是一样的。夏穿葛衣、冬穿皮衣，渴了喝水、饿了吃饭，事情虽然不同，其中的明智相同。现在有种说法问：「为什么不效法太古那样无所作为？」这就像指责冬天穿皮衣的人：「为什么不穿葛衣那么简便？」指责饿了吃饭的人：「为什么不喝水那么简便？」《传》说：「古代想使光明德性显于天下的人，先治理自己的国家。想治理国家的人，先整顿自己的家庭。想整顿家庭的人，先修养自身。想修养自身的人，先端正自己的心。想端正自己的心的人，先使自己的意念真诚。」那么，古人所谓端正其心、诚信其意，是为了能在世上有所作为。如今有些人想治理自心，却把天下国家置于身外，抹去自然的常道。身为儿子不以父亲为父，身为臣子不以君主为君，身为百姓不尽自己分内的事。孔子作《春秋》，诸侯采用夷礼，就把他当作夷人。采用中国礼制，就把他当作中国人。《经》说：「夷狄有君主，还不如诸夏没有君主。」《诗》说：「抵御戎狄，惩治荆、舒。」如今把外族的教法高放到先王教化之上，我们离一同成为夷人还有多远呢！</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">先王之教与儒道传承</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫所谓先王之教者，何也？博爱之谓仁，行而宜之之谓义，由是而之焉之谓道，足乎己、无待于外之谓德。其文，《诗》《书》《易》《春秋》；其法，礼乐刑政；其民，士农工贾；其位，君臣、父子、师友、宾主、昆弟、夫妇；其服，麻丝；其居，宫室；其食，粟米果蔬鱼肉。其为道易明，而其为教易行也。是故以之为己，则顺而祥；以之为人，则爱而公；以之为心，则和而平；以之为天下国家，无所处而不当。是故生则得其情，死则尽其常，郊焉而天神假，庙焉而人鬼飨。曰：斯道也，何道也？曰：斯吾所谓道也，非向所谓老与佛之道也。尧以是传之舜，舜以是传之禹，禹以是传之汤，汤以是传之文、武、周公，文、武、周公传之孔子，孔子传之孟轲。轲之死，不得其传焉。荀与扬也，择焉而不精，语焉而不详。由周公而上，上而为君，故其事行；由周公而下，下而为臣，故其说长。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">33　</span><span class="note-term">位：</span>人伦关系中的不同位置。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">郊、庙：</span>分别指郊祀天地和宗庙祭祖。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">假：</span>至，神灵来临。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">飨：</span>享受祭品。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">荀与扬：</span>荀况、扬雄。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">事行、说长：</span>一指亲施其道，一指发展立说。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>什么是所谓先王的教化呢？广泛地爱人叫仁，行动得宜叫义，由此走向应到之处叫道，自身已经充足、无待于外叫德。它的典籍是《诗》《书》《易》《春秋》。法度是礼仪、音乐、刑罚、政令。百姓有士、农、工、商。伦常位置有君臣、父子、师友、宾主、兄弟、夫妇。衣用麻布蚕丝，住有房屋，食有粮米、瓜果、蔬菜、鱼肉。这样的道容易明白，这样的教容易实行。因此用来修身便顺遂吉祥，用来对待他人便仁爱公平，用来治心便和顺平正，用来处理天下国家的事务，便无处置不当的时候。所以活着能实现生命应有的实情，死去也尽到人生常道。行郊祭，天神会临。行庙祭，祖先神灵享受祭祀。有人问，这是哪一种道？回答说，这是我说的道，和前文说的老氏、佛氏之道不同。尧把它传给舜，舜传给禹，禹传给汤，汤传给文王、武王、周公，文王、武王、周公传给孔子，孔子传给孟轲。孟轲死后，没有人继承这一传授。荀况和扬雄有所选择，却不够精审；有所阐述，却不够详尽。从周公上溯，道的传人居上为君，所以他们的治道能够施行。从周公下推，道的传人居下为臣，所以他们的学说得以发展。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">韩愈提出的改制处方</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则如之何而可也？曰：“不塞不流，不止不行。”人其人，火其书，庐其居，明先王之道以道之，鳏寡孤独废疾者有养也。其亦庶乎其可也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">不塞不流、不止不行：</span>按上下文说，不阻止佛老，儒道不能流行。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">人其人：</span>使僧、道还俗为一般民众。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">火其书、庐其居：</span>焚其经籍，改其寺观为民居。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">鳏寡孤独废疾：</span>老而无妻、无夫、幼而无父、老而无子及有残疾等缺少供养的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>那么，怎样做才可以呢？回答说，不堵住别的水路，这条就不能流通。不阻止它们，这个道就不能行。让他们的僧道还俗，焚烧其书，把寺观改成民居。阐明先王之道来引导百姓，让鳏寡孤独和身有残疾的人都得到供养。这样大约就可以了吧。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷558所收独立篇页，参校朱熹校《昌黎先生集》卷十一。朱校本识典录文「则失其所以为臣」一语缺少，底本有，与上下三项职分的排比一致，照录。朱校本录文《大学》引句「齐其家」录成「济其家」，按底本及《礼记·大学》取「齐」。文中道统传授、儒佛道三教与民生因果、夷夏判断以及强制禁断措施，皆为韩愈所立的史论或主张。所引诸子之言有撮引之处，例如将《庄子·胠箧》数句连用，本册按韩文，不据被引篇章增补。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%8E%9F%E9%81%93">《全唐文》卷558《原道》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/SBCK147/chapter/SBCK147_329">朱熹校《昌黎先生集》卷十一</a>：识典古籍四部丛刊本录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%A4%E6%96%87%E8%A7%80%E6%AD%A2/%E5%8D%B77">《古文观止》卷七</a>：收录《原道》，并有夹评</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8">《礼记·大学》</a>：「古之欲明明德于天下者」出处</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

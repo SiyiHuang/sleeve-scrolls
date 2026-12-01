@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·叙论三 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·叙论三</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">《读通鉴论》卷末《叙论三》</span></p>
+  <p class="book-intro">王夫之在这篇《叙论》中批评两类史论。其一是失之浅薄的照例褒贬，其二是借史事赞赏欺诈、侥幸与取巧。文章也给出了他的史论标准：顾及时势与实际成效，同时检验所推许的手段。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>论史的两类弊病</span></a></li><li><a href="#section-002"><span>讲求实效与推崇机巧</span></a></li><li><a href="#section-003"><span>史家用笔所承担的责任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">论史的两类弊病</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>论史者有二弊焉：放于道而非道之中，依于法而非法之审，褒其所不待褒，而君子不以为荣，贬其所不胜贬，而奸邪顾以为笑，此既浅中无当之失矣；乃其为弊，尚无伤于教、无贼于民也。抑有纤曲嵬琐之说出焉，谋尚其诈，谏尚其谲，侥功而行险，干誉而违道，奖诡随为中庸，夸偷生为明哲，以挑达摇人之精爽而使浮，以机巧裂人之名义而使枉；此其于世教与民生也，灾愈于洪水，恶烈于猛兽矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">放于道：</span>依循道义。放，读仿。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">纤曲嵬琐：</span>细碎曲折而怪僻。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">诡随：</span>违背原则而随声附和。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">挑达：</span>轻佻放纵。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>论史有两种弊病。有人依循道义却没有掌握道义的中正，依凭成法却未作精细考察；赞美本来无需赞美的事，君子并不以此为荣；贬斥再怎么贬斥也无用的事，奸邪反而觉得可笑。这都是肤浅不中肯的毛病，倒还不至于损害教化、伤害民众。另一种人提出穿凿细碎的怪论，谈谋略就崇尚欺诈，谈劝谏就推重诡计；想侥幸成事就去冒险，想猎取名声就背离道义；把随声附和捧作中庸，把苟且偷生夸作明哲；用轻佻放纵的言论鼓动人的心神，使人轻浮；用机巧切断人对名分和道义的坚持，使人走上邪路。这类弊病对世间教化和百姓生计的为害，作者认为甚于洪水、猛兽。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">讲求实效与推崇机巧</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖尝论之：史之为书，见诸行事之征也。则必推之而可行，战而克，守而固，行法而民以为便，进谏而君听以从，无取于似仁似义之浮谈，祗以致悔吝而无成者也。则智有所尚，谋有所详，人情有所必近，时势有所必因，以成与得为期，而败与失为戒，所固然矣。然因是而卑污之说进焉，以其纤曲之小慧，乐与跳荡游移、阴匿钩距之术而相取；以其躁动之客气，迫与轻挑忮忿、武健驰突之能而相依；以其妇姑之小慈，易与狐媚猫驯、淟涊柔巽之情而相昵。闻其说者，震其奇诡，歆其纤利，惊其决裂，利其呴呕；而人心以蛊，风俗以淫，彜伦以斁，廉耻以堕。若近世李贽、钟惺之流，导天下于邪淫，以酿中夏衣冠之祸，岂非逾于洪水、烈于猛兽者乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">钩距：</span>暗中刺探以察人情的手段。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">忮忿：</span>妒忌怨愤。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">淟涊柔巽：</span>前者指卑污浑浊，后者指柔弱驯顺。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">呴呕：</span>和悦照拂，在此指以私惠取悦。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">彜伦以斁：</span>伦常秩序由此败坏。彜，同“彝”；斁，败坏。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我曾想过，史书是由实际事例来作验证的。它给出的经验须能推行：用于作战能够取胜，用于防守能够稳固，实施法令让百姓觉得便利，提出劝谏让君主听取而遵行。那些看似仁义的浮谈，只能招来悔恨而不能成事，便无所可取。因而要重视智虑、详审谋略、贴近人情、顺应时势，期望成功和有所得，以失败和损失为戒，这是本来应当的。但卑下污浊的说法也借此流行：细巧的小聪明，容易和飘忽反复、暗中窥探的手段投合；浮躁的血气，急于倚靠好斗暴怒、恃勇横冲直撞的本事；狭小的私恩，又容易亲近谄媚驯顺、污浊柔弱的情态。听这些说法的人，被它的奇诡震动，羡慕它的细巧有利，惊叹它行事决绝，贪图它的小恩小惠。由此人心迷乱，风俗放纵，常伦败坏，廉耻丧失。至于近世李贽、钟惺一类人物，王夫之认为，他们诱导天下背离正道，终于酿成了中原士人秩序倾覆的灾祸，其害有过于洪水猛兽。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">史家用笔所承担的责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>溯其所繇，则司马迁、班固喜为恢奇震耀之言，实有以导之矣。读项羽之破王离，则须眉皆奋而杀机动；览田延年之责霍光，则胆魄皆张而戾气生。与市侩里魁同慕汲黯、包拯之绞急，则和平之道丧；与词人游客共叹苏轼、苏辙之浮夸，则惇笃之心离。谏而尚谲，则俳优且贤于伊训；谋而尚诈，则甘誓不齿于孙、吴。高允、翟黑子之言，祗以奖老奸之小信；李克用三垂冈之叹，抑以侈盗贼之雄心。甚至推胡广之贪庸以抑忠直，而惬鄙夫之志；伸冯道之逆窃以进夷盗，而顺无赖之欲。轻薄之夫，妄以为慷慨悲歌之助；雕虫之子，喜以为放言饰说之资。若此之流，允为残贼，此编所述，不敢姑容。刻志兢兢，求安于心，求顺于理，求适于用。顾惟不逮，用自惭恧；而志则已严，窃有以异于彼也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">伊训：</span>《尚书》篇名，以伊尹训太甲之辞为内容。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">甘誓：</span>《尚书》篇名，传统归为夏启讨有扈氏前在甘地所作的誓辞。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">孙、吴：</span>孙武、吴起，春秋至战国间的兵家。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">三垂冈：</span>今山西长治一带；李克用曾在此设宴，闻伶人唱《百年歌》而感叹。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">惭恧：</span>惭愧。恧，读 nǜ。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>追溯风气的来由，司马迁、班固喜欢用奇伟骇人的言辞，实在助长了它。读到项羽攻破王离，会令人须眉奋张，萌生杀意；看田延年责逼霍光，会使人胆气膨胀，滋长戾气。与市侩乡豪同样羡慕汲黯、包拯的急切严厉，便丢失持平宽和；与文人游客一同赞叹苏轼、苏辙的夸张文辞，便远离厚道笃实。劝谏以谲诈为上，则弄臣艺人反比《伊训》贤明；谋事以欺诈为上，则《甘誓》反比不上孙武、吴起。说到高允和翟黑子，若只是赞赏奸猾者偶尔守点小信；说到李克用在三垂冈的慨叹，若只是替作者眼中的盗贼夸大雄心；甚至推许胡广贪庸以打压忠直，使鄙陋之人称心；为冯道的悖逆篡窃辩解，抬高作者眼中的夷狄盗贼，迎合无赖的欲望。轻薄之徒妄把这些当成慷慨悲歌的凭借，雕琢文字的人乐于拿来夸谈饰说。这样的论调确实残害风俗，我在这本书里不敢宽容。我用心自持，求当得起内心，归顺于道理，适合实际使用。想到做得还不够，自己感到惭愧；立志却已十分严谨，自以为在这方面与他们不同。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库简体录文为底本，收录卷末《叙论三》全篇。中华典藏“侥功”作“徼功”，“彜伦”作“彝伦”，“三垂冈之叹”作“歎”。“侥”“徼”在这里均指求取非分的功劳。文中对族群、作家和史家言论影响的判断均按王夫之原意呈现。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E9%80%9A%E9%91%92%E8%AB%96/%E6%95%98%E8%AB%96%E4%B8%89">维基文库《读通鉴论》</a>：《读通鉴论》卷末《叙论三》（底本文字）</li><li><a href="https://www.diancangwang.cn/lishizhuanji/4f0e7b8678f1/b28bdc26e7f0.html">中华典藏《读通鉴论》</a>：《读通鉴论》卷末《叙论三》（对校文字）</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

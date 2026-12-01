@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>读通鉴论·李斯督责之术 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUcAA8AAAAAChQAAATJAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYQxGyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGGwgJUZQsTo/g54FtzHzwEI7chcbVNc0gQPFgCJkPrmgbH+WVSjx8v9//1j7nvK+WTJMCjaQiIb4hM2Qq081DpWr806H++79zmTt2A1R7f0QHiAOUufYXDpK+NB1YFHpC6BkzxgHL/pZj0Oaq5wz8WvAUEZ/ERF9sVd9/GX59kpLjr/1W3TebSMwPEZv+h9BIldBovMX2PySpn2pU6Z6Pks6SJtUmHj3Ve9Sm2VjYXIhbP/O1GxJocoXKq3HDpsEduTj/LuakdFngjJSuUKaTC5+Z7DqjB75BJSMlfpAUw/Yc+e2AvFmbLut+RPVa5HXpWnXFAO/V89rEXnnSVJELvmAr2z5j2zpz7P3FEJ5ESSJiYBeX/JaykW1hsXFtZa4/aULERwnBpthsjrPA5mJsIcGWUmwkI06c9E3YfabmkdzCSRS4c8RZmotEVcXtoa866Adni5M4G/RbTwRCrNAu65u7/v6an+c9rj76xSuQ5vo0InqGocMdEE93raRDnD4JRzdIcyz8P0jBN77K4XqlphjTWOaGRFEkdMswLQy6A3YPLnHA9WdjQ+hViSmvaPr5/ettEzHWIBJSiCWD2vix5hEv7P3AOWhSyPmF9wDpIs48KQTEuockEU+itNgZOWtd66f+/Xpzd/afIukg9rznq8Ufxd9nr5DXqmXfUvtG7651/9YzE81NpimKzrGVS0s0CjIU658WP742QcXgwbeWf/D8+BE9L/+iUVsz/sJbNaMtSiGm9TDk7JZxhT5Ww7a1+vf9hnd8cMxlA5EsxIxFUBJYv11/vvaUYnk8+lUYBahDGZ+2/qkgEVYM27waj1R/iArEoB+83Us3RoGiZEhp3YkSsCQLMijhjxAWg0IVUzUTleN1FOtYgRaDdriO6G5BBap/ADd7g9YR5ime4ime4qmJUnOBnXP+EctqpKcpG7Ed/ilOicVGJLXWFPRNetv8cZtU1nAfxHOnqlPqAREBaST9wii/IN9BkJDRxyMsxWsUCouGbf2veFavPgk4aoqG2UcfIUVLa/9TOS/Dz+eLa8z/Gqve5o9ZhcgSCEp95S952ZKj/F1gy0Bc5IIYsgdJaHaPR5RmHECaLGHSnSXp8GRsTsYW01JzwY+lwag/S3t6HsxeOqzOL7w0KiYiKuHSkzHzrKBKxU0gcMIgSZacsLDXUjaEYj9DiIJbCDsVcmsOoRcI3FII3NycDXRQzA2kc8xRwgMk2EwcA2JCIiIS8gycpCAaXoCoL0Nw46iMvAVqBtFdNegNziSTpkyBqpSIOLkBPLfXcMdgElVaOEkZOnIa6ZUszi+QztEGkwIPakMq4GBUSACSoYF41yBJjllj+q0wfjATXAyoC4hieeaAIKlQkUTThEPSBJ4ENFHvqboFug17QK0ZPbjY+FHXnY6xe3emuurGjapRsqs5hxynG4G6sZGGLgKbXCm0cFzHZ6Cvi8U1ksjUktCX4IwsKcj2iHcqpkVyzkwoJPPSI9RvNdBwbsge26AwaSMITkRip6SkwMUJt2ARspkJ2HoMqKcBopZLlPQbdNzLHMBwdjV4xzlEwKGGDGIyTHYnCl2AZJ++BpNFUohici4ka0IXZqDBgEfBbvVpScfo4vq3wt2cHD0qkt8inEA7CgAA) format("woff2");unicode-range:U+4A44;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">读通鉴论·李斯督责之术</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">卷一·二世·三</span></p>
+  <p class="book-intro">王夫之追问申、商的办法为什么长期有人效法，并分辨君主或权臣藉此求得的安逸。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>勤于刑名而安于逸乐</span></a></li><li><a href="#section-002"><span>让谁承担治理的劳苦</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">勤于刑名而安于逸乐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人皆有不忍人之心，而众怒之不可犯，众怨之不可任，亦易喻矣。申、商之言，何为至今而不绝邪？志正义明如诸葛孔明而效其法，学博志广如王介甫而师其意，无他，申、商者，乍劳长逸之术也。无其心而用其术者，孔明也；用其实而讳其名者，介甫也；乃若其不容掩之藏，则李斯发之矣。李斯曰：“行督责之术，然后绝谏争之路。”申不害曰：“有天下而不恣睢，命之曰以天下为桎梏。”谏争绝，桎梏脱，则虽目劳于刑名文籍之中，而耽酒嗜色、佚游骄乐，可晏享而不辍。茍未忘逸豫之情者，恶能不以此为两得之术哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">不忍人之心：</span>《孟子·公孙丑上》以此指人对他人遭遇的恻隐。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">申、商：</span>申不害与商鞅。作者合举二人，概括为严格核验名实、依赏罚驾驭臣下的一类主张。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">王介甫：</span>王安石，字介甫。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">督责：</span>督察、责成臣下。李斯的相关上书见《史记·李斯列传》。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">绝谏争：</span>杜绝直言进谏。「争」同「诤」。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">桎梏：</span>木制刑具，脚镣手铐。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">刑名文籍：</span>按官职职责核查实际政绩及处理有关簿册。刑名亦作形名。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人人都有不忍伤害别人的心。众人的愤怒不可触犯，众人的怨恨无人能承担，这也容易明白。申不害、商鞅的学说为什么至今还不绝呢？志向正、义理明如诸葛孔明，也仿效过他们的办法；学识广、志向大如王安石，也取法他们的用意。没有别的原因，申、商教的是一套暂时辛劳而求长期安逸的办法。没有那种用心却采用其办法的是孔明；行了这件事却避开这个名目的是王安石。至于这一套不能掩盖的暗中用意，李斯说破了。李斯说：「施行督责的办法，就能断绝直言劝谏的路。」申不害说：「拥有天下却不能随心所欲，就等于拿天下当作自己的刑具。」劝谏断绝了，刑具也卸脱了，即使眼睛要在核查官员名实和翻检文簿之间受累，仍可以沉湎酒色、放纵游乐，一直安享而不停。只要还没有忘掉求安逸享乐的心思，怎么会不把这当作两全其美的办法呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">让谁承担治理的劳苦</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>任法，则人主安而天下困；任道，则天下逸而人主劳。无一切之术以自恣睢，虽非求治之主，不能高居洸瀁于万民之上，固矣。以孔明之淡泊而尽瘁也，以介甫之土木其形而好学深思也，然且乐奉名法者，何也？俭以耳目，勤以耳目，而心思从其康逸也。贤者且然，况令狐绹、张居正之挟权势者哉！使读李斯之言，知其为导谀劝淫之术也，能勿䩄然而汗下与？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">任法、任道：</span>这里分别指一味依赖法术、依正道治政。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">一切之术：</span>可径行而不顾具体情理的权宜手段。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">洸瀁：</span>形容恣肆无拘的样子。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">土木其形：</span>任外貌如泥土木石，不修边幅。这里说王安石不讲究自己的外表。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">康逸：</span>舒适安逸。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">令狐绹、张居正：</span>分别为唐宣宗朝宰相和明万历初年的内阁首辅。两人的评价是王夫之的议论。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">䩄然：</span>面露惭色。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>专靠法术，君主安逸而天下困苦；按照正道办事，天下安逸而君主劳苦。没有一套权宜而能遍行的办法让自己随意行事，即使是无心求治的君主，也不能高居万民之上纵情任性，这原是当然的。以诸葛亮的淡泊和竭尽心力，以王安石对个人生活的随意和好学深思，他们仍然乐于尊奉刑名法术，这是为什么？他们的声色享受俭约，见闻事务也勤勉，但只想让心思省力。贤者尚且如此，何况令狐绹、张居正这样掌握权势的人呢？倘若读到李斯这番话，知道这是引导谄媚、鼓动放纵的办法，能不羞惭得汗流下来吗？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《读通鉴论》简体录文，范围为卷一·二世·三全文。原书各条通常只有序号，本册封面的论题沿用或改写自阅读指南。</p><p>以诗词汇所录同条核对两段，文字基本相合。底本「䩄然」保留原字，译作羞惭。题中的「督责」对应本条引用李斯的话，前一条也论李斯对二世的进言，却从李斯迫于患失畏死的处境立论，属于原书另一编号。</p><p>篇中引李斯、申不害的话，可参看《史记·李斯列传》记叙的督责奏书，其中前者见「故明主能行督责之术以独断于上」，后者见李斯转述的「有天下而不恣睢，命之曰以天下为桎梏者，无他焉，不能督责，而顾以其身劳于天下之民，若尧、禹然，故谓之桎梏也」。王夫之对李斯的话作了归纳。</p><p>分节标题为编者所加。词句注释和现代汉语翻译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AE%80%E9%80%9A%E9%91%92%E8%AB%96/%E5%8D%B701#%E4%B8%89_2">维基文库《读通鉴论》</a>：卷一·二世·三（底本文字）</li><li><a href="https://www.shicihui.com/book/dutongjianlun/120606">诗词汇《读通鉴论》卷一·二世</a>：核对第三条</li><li><a href="https://zh.wikisource.org/zh-hans/史記/卷087">《史记·李斯列传》</a>：李斯上书及其引述申子</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>种树郭橐驼传 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">种树郭橐驼传</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">读郭橐驼如何照料刚栽下的树，以及他为何在栽好后不再翻动。篇末把这两种情形转到治理上。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>橐驼的名字和手艺</span></a></li><li><a href="#section-002"><span>顺着树木的本性</span></a></li><li><a href="#section-003"><span>催得越勤，百姓越劳苦</span></a></li><li><a href="#section-004"><span>写下这个比喻的用意</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">橐驼的名字和手艺</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>郭橐驼，不知始何名。病偻，隆然伏行，有类橐驼者，故乡人号之“驼”。驼闻之曰：“甚善，名我固当。”因舍其名，亦自谓橐驼云。其乡曰丰乐乡，在长安西。驼业种树，凡长安豪富人为观游及卖果者，皆争迎取养。视驼所种树，或移徙，无不活，且硕茂早实以蕃。他植者虽窥伺效慕，莫能如也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">橐驼：</span>骆驼，「橐」读 tuó。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">偻：</span>脊背弯曲，此处读 lǚ。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">迎取养：</span>请到家中供养，使他负责种树。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">实：</span>结果。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">蕃：</span>多。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>郭橐驼，不知道他本来叫什么。他患有驼背的毛病，脊背隆起，俯着身子走路，很像骆驼，所以乡里人给他起了个绰号叫「驼」。他听见了，说：「很好，这个名字本来就适合我。」于是舍掉原名，也自称橐驼。他住的地方叫丰乐乡，在长安城西。橐驼以种树为生。长安的豪门富户给园林种树供观赏游览，或种树卖果子，都争着迎请他来供养。看他种的树，有的还移栽过，却没有一棵不活，而且长得高大茂盛，结实早，果子又多。别的种树人虽暗暗观察、力求仿效，都赶不上他。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">顺着树木的本性</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有问之，对曰：“橐驼非能使木寿且孳也，能顺木之天，以致其性焉尔。凡植木之性，其本欲舒，其培欲平，其土欲故，其筑欲密。既然已，勿动勿虑，去不复顾。其莳也若子，其置也若弃，则其天者全而其性得矣。故吾不害其长而已，非有能硕茂之也；不抑耗其实而已，非有能早而蕃之也。他植者则不然，根拳而土易，其培之也，若不过焉则不及。苟有能反是者，则又爱之太恩，忧之太勤，旦视而暮抚，已去而复顾。甚者爪其肤以验其生枯，摇其本以观其疏密，而木之性日以离矣。虽曰爱之，其实害之；虽曰忧之，其实仇之，故不我若也。吾又何能为哉？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">孳：</span>滋长。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">本：</span>根。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">土欲故：</span>要保留原来的土。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">筑：</span>捣实，使栽树的土紧密。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">莳：</span>栽种，读 shì。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">根拳：</span>树根屈曲。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">爪其肤：</span>用指甲掐刮树皮。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问他原因，他答道：「我没有法子让树活得长、长得旺，只是能顺应树木的天然禀性，让它充分长成罢了。凡栽树所要顺着的自然规律，是树根要舒展，培土要平整，要留原来的土，捣土要紧密。这些做好之后，就别再翻动，也别老担心，离开了便不再回头查看。栽时像对待孩子一样细心，安置好了又像丢开它一样放手。这样就能保全树先天所得，让它按自己的本性发育。我不过没有妨害它的生长罢了，并没有本领使它高大茂盛；也不过没有妨碍、耗损它结的果子，并没有本领使它结得早而多。别的种树人做法不同：树根盘曲，原来的土换掉了，培土不是太多，就是太少。就算有人能避免这些，又往往爱得过分，担心得太勤，清早去看，晚上去摸，离开了还要回来看看。更甚的用指甲抓破树皮，查它是活还是枯；摇动树根，看培土是松还是紧。树的本性也就一天一天受损。名为爱它，实际是在害它；名为替它担忧，实际是在与它作对。因此赶不上我。我又另有些什么本领呢？」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">催得越勤，百姓越劳苦</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问者曰：“以子之道移之官理可乎？”驼曰：“我知种树而已，官理，非吾业也。然吾居乡，见长人者好烦其令，若甚怜焉，而卒以祸。旦暮吏来而呼曰：‘官命促尔耕，勖尔植，督尔获。早缫而绪，早织而缕，字而幼孩，遂而鸡豚。’鸣鼓而聚之，击木而召之。吾小人辍飧饔以劳吏者，且不得暇，又何以蕃吾生而安吾性耶？故病且怠。若是，则与吾业者其亦有类乎？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">官理：</span>官吏治理地方。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">长人：</span>做民众的长官。「人」为「民」的代字。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">勖：</span>勉励、督促。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">而绪：</span>你们的丝头。「而」通「尔」，下文同。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">字：</span>抚养。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">遂：</span>使长成。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">飧饔：</span>早晚饭，飧为晚饭，饔为早饭。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">劳吏：</span>慰劳、款待来催逼的吏员。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>那人问：「把你的方法用到当官治理上，可以吗？」橐驼说：「我懂的不过是种树，当官治理可不是我的行当。但我住在乡中，看见管百姓的人爱把命令弄得很繁密，仿佛很怜惜百姓，最终却给百姓带来灾难。早晚都有小吏来喊：『官府叫你们快去耕耘，赶紧播种，按期收割。早早抽出丝头，早早织好线缕，养好你们的孩子，把鸡和猪喂大。』他们敲鼓把人聚起来，又敲木梆把人叫过去。我们这些小百姓连吃饭都得停下来招待这些差吏，忙得一点空闲也没有，又拿什么繁衍生息，安顿自己的生活呢？所以困苦又疲惫。这样的情形，和我这一行的情形也有些相像吧？」</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">写下这个比喻的用意</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问者曰：“嘻，不亦善夫！吾问养树，得养人术。”传其事，以为官戒。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">官戒：</span>给做官的人提的警戒。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>问的人说：「哎呀，这不是很好吗！我问的是养树，却懂得了安养百姓的方法。」我就记下这件事，作为做官的人可以取用的警戒。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本用维基文库据《全唐文》卷五百九十二及《柳州文钞》卷五所录文字。对校中国哲学书电子化计划《全唐文》卷五百九十二录文，其「癃然」「蚤实」「以为官戒也」异于底本「隆然」「早实」「以为官戒」，本册从底本。文中以种树比治理，着重批评朝夕催扰，并且写明栽种时应细心。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%A8%AE%E6%A8%B9%E9%83%AD%E6%A9%90%E9%A7%9D%E5%82%B3">《种树郭橐驼传》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://ctext.org/wiki.pl?chapter=680016&amp;if=gb&amp;remap=gb">《全唐文》卷五百九十二</a>：另一录文及篇末</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="龚自珍"/>
+<title>古史钩沉论一 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAPwAA0AAAAABkwAAAOjAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYQsHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhtlBVGULEoC4IsE25j1gw9CDGt1BftLWKpwSCBOT3gB7gRP/lq++VNAVkSoCBWhUFfliOIbX0VCNhcP3Sut//1+62CNIRNfxERXM3K/W97Qlphx38UUTxQ2Naf4/RFF142E2u38FIEqMCQF4BGw0ROaklEz9MJE/PnL8ac7GwU0JuY25o1l/2HZ2BR2doQRr7FA04CyBt0NQPJVZcHHICKB3fPa4yxqC3vtSivZSjkLSbNSxUozVppaCT7P3d9N3hffNIfayKngqVXWV1P4V6tc60rOV8dIifiFlbVPfe8W+qCpZES+nZUrOCUnuiShITyoCf7ZYN8EFES6prOB7d+TlFqnSC43fzOAgwFgDIKRuTDv284EhDrLWGQtc1b5m6Jt6a7i0LLq8zNUNBVVI7WBXwQ+J87i5/GL2HnsIhp20Kw0O9VOw2ho3JaDivXbnCZbzp8FMRgIB5KBFMBhEC3ISQRCIAw74rP4jF83XglR75R+3DhqGrL4U0+LD4t3i9eLl4vnS6fLR8sHK9vL4PdgmDQsBcQAfE0VrZDWlx5oKn2VugXJKOu/brhDCRlNScw1p90UbUl35FFfNlssgQgKhTwZNZvP5jK5RBKEYCx2RI8YDTG7w4KaUZPdiBrs4CFaFHPPm/c1h/oj46n5zHaIjk6B/4FLJDVsfPYl3ggc+Vv53SJWSH+9uB95lQJ8cEqETsINJj31GO9BsmynnfIvi08jswQZr4CvWAGzOEAf/gSPzq5pQA8bNwyP+q/6jjhx0fpjaSfeEZeJAUHkyYm3d56+kFmb10RkJQFsm6C26qfkkwLjMNOAvnRUZmjUlQF8CCiDGxP3ewHsI6jC9oHu8Q8IgLiNF2SII6CbA0A+yRgJgjCTBmMKJAWzvxEvCwQBAvyvs87/XmfD690Bqk6Aj0yH/XU+vdAagGIAEJiiiLMFaeyz2oCVWhbeL4bBAAGsSCA+gcAo5G1Cjg+bIYx9vdbpfaDNl1N/Nj8yQrUwWpNBQ01NV5ltu66H2VKEDIJfIpmogplTKJgPIp7AYVsgdlzd4iFvFZ8UhCzLUPLFovf39UnuPGg94zyXghnLD2u1AJHOumN6KmqaaoYEOseLJT1MHbKVdIWajiHVg4y0dOWQAKEGakNHG/6yr4lZWfuxdnJ1c7Z28TXFWhZkIHBCk2GgKvNLh/BZvR/Dq5pEL5S0kUrvr6oUCQCwnygV5EoEMde/+KPqpEq7D4BsGzHdpAsA) format("woff2");unicode-range:U+2766A;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">古史钩沉论一</h1>
+  <p class="book-meta">清　龚自珍</p>
+  <p class="book-intro">龚自珍从王朝前期的揽权和后世的求贤说起，追问士人为什么失去骨气。全篇以士人的廉耻为立论中心，指出先摧折士气、后责臣下缺少担当，已错过挽回的时机。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一　祖先用威，后代求贤</span></a></li><li><a href="#section-002"><span>二　持有廉耻，才有士气</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一　祖先用威，后代求贤</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>龚自珍曰：史氏之书有之曰：霸天下之孙，中叶之主，其力弱，其志文，其聪明下，其财少，未尝不周求礼义廉耻之士，厚其貌，妪其言，则或求之而应，则或求之而不应，则必视祖之号令以差。史氏之书又有之：昔者霸天下之氏，称祖之庙，其力疆，其志武，其聪明上，其财多，未尝不仇天下之士，去人之廉，以快号令，去人之耻，以嵩高其身，一人为刚，万夫为柔，以大便其有力疆武，而允孙乃不可长，乃诽乃怨，乃责问，其臣乃辱。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">霸天下之孙：</span>占有天下、确立君权者的后世子孙。这里的「霸」带有以势力取天下之意。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">妪其言：</span>妪有温柔和悦、抚慰的意思。此处指言辞和婉。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">允孙：</span>后代子孙；句意重在后代不能维持先祖的优势。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>龚自珍说，史家的书里讲过，称霸天下者的子孙当政到王朝中期，力量弱小，志在文治，才智稍逊，财用也较少，没有不四处寻求讲求礼义廉耻的士人。他们礼貌隆重，话说得温和亲切，然而受征求的人有些响应，有些不响应。士人的反应如何，总随祖先政令给他们留下的影响而不同。史家的书又说，当初称霸天下、庙号称祖的人，力量强大，志在武功，明敏过人，财用丰足，却总把天下士人当作仇敌。他要人放弃操守，以便畅行号令，又要人放弃羞耻，以抬高自己的地位。一个人居刚强之位，千万人都要软弱顺服，让他可以充分施展过人的力量和武威。他的后代不能长久维持这样的威势，便开始诽议、怨恨和责问，臣下于是受到羞辱。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">二　持有廉耻，才有士气</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>荣之亢，辱之始也；辨之亢，诽之始也；使之便，任法之便，责问之始也。气者，耻之外也；耻者，气之内也。温而文，王者之言也；惕而让，王者之行也；言文而行让，王者之所以养人气也。籀其府焉，裴褢其钟簴焉，大都积百年之力，以震荡摧锄天下之廉耻，既殄既狝、既夷，顾乃席虎视之余荫，一旦责有气于臣，不亦莫乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">亢：</span>过度，超过适当的限度。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">籀其府：</span>此处理解为检阅府库。钟簴即悬钟用的木架。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">狝：</span>音 xiǎn，本指秋猎。「殄」「狝」「夷」连用，表示摧除净尽。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>荣宠过了头，是羞辱的开始。辩说过了头，是诽谤的开始。让指使驱遣畅行无阻，又以法令办事方便为务，就是责问臣下的开始。气节是廉耻显露在外的样子，廉耻是气节内在的根柢。言辞温厚优雅，是王者的言语。行事戒惧谦让，是王者的举动。王者用优雅的言辞和谦让的举动来培育人的气节。翻检宫中的府库，在悬钟的架子旁来回徘徊，看来大抵用了百年的积累，震撼、锄灭天下的廉耻，除尽、猎尽、荡平了。这时还仗着先人虎视天下留下的威势，突然要求臣下有骨气，岂不是太迟了？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据《定盦文集》四部丛刊本续集卷二，保留本篇全文。「钩沈」依指南题名作「钩沉」。识典录「既猕」，维基同本录「既狝」。据后者并联系「殄」「夷」校作「既狝」。「裴褢」维基录作「裵𧙪」，从识典通写，依「徘徊」解。「一旦责有气」的「莫」用迟暮义。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK295/chapter/SBCK295_82">《定盦文集》四部丛刊本·古史钩沈论一</a>：识典古籍分篇录文。</li><li><a href="https://zh.wikisource.org/zh-hans/定盦文集_%28四部叢刊本%29/續集卷二">《定盦文集》四部丛刊本·续集卷二</a>：比对吴氏刊本录文和四篇篇界。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

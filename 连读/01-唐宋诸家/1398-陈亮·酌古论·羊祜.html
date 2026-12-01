@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·羊祜 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAOIAA0AAAAABdQAAAM5AAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYMxHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhvqBCCuBmxjONr4KH002jLKXBor6iwejcP4zFv+4OHbH/2deQv6dDWICUQ2oxXV9vSP9tt31Zv10VqbM0QrjX1zz3b2org3EhFa8FLIhIZjKdfPOU4UNnSurYFOYTTA6cSiwqM/IjvLq/ZfMVT8z824tvUCnM9DTqR+88bC8M7W5ssiPOIxtx7Qid2gu9lRV+0FpAQTwjS5vF/P8P2Q/WyoclceEwteylMoL6m8NOVicJ/8sT5e4V7jxLtVj6x4wU+PsNajLQJVsEWAHmcLlBBGViHx1Y/drK+ZmsYCe2pQcz7OxLrbQ+4pjflbg2HsFTuD/gBlNn41Fw1NTkzT9csBMC8CQAohfy99ffg+Af8epdcY7Zcvx5vUyzX99fbLvE6Ms5qpl05d5Hi+fXB3HZue6eDTJAKOToZ8CAyxnSl4RNcMTKfztzGuvvjvv+anb65/qF7jZ/k/R2Q1U/o4OWywu9w+7+jDzsjHnSPqcekAzMPrg8vD8yNJECTu7PCyZogbap/MWqfWyYepW9u3PdtRGl4CnyNfNzRQ5CeP+Ofnz5Hjb/Jz2WgrmEW4ZBEvotRpSfwiWYNXTzbSXwohq5XzRcrbImjuy2f3M+Tw9ScYgBlScnh8YroMS3XlfR5WkAC8DwAAmvYVU0MBchwpBkgzSVGCsakFwIDASGQUXC0L8P6Ahu9XQOtmByAAEP/kN/CBgwFaW/+IQdYBwRwOLWDEAyErwM/5BIqHYAAmxidU8viBWQ7/Z0JoPwHg83X/Hc9m+XsbqA+ABg4AApgg52cHtChYbwiJQc0eBrKBBDCBQYAZmALkgqKEIVaUcJbY8BNNfhJKFHvOpCnQ6LREcD4Y6enZaNilDeyQmK5tQ5waXgdPCwno6kKKeCzOmokdhTZBG9tAa9Eq6cIQbQMIZZvGBr1DL9m4un6Pada6LmbHqpuOTfAG+hA7LT0TPRfOwJpmY3YDYuCuloEHrLyyp66D7lCGQdtCI0bE8n8rCwsHEyQsoioiLScvIyKrPMFeZjKXsxZxQ066GLtwqM3AoDeWpeN4TTQskpC258qeLgIIiu8xKhU2YH/fyJ9qH5Bn6xwCxKaRIobkAQAAAA==) format("woff2");unicode-range:U+2B180;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·羊祜</h1>
+  <p class="book-meta">南宋　陈亮</p>
+  <p class="book-intro">陈亮以西陵和江夏两事讨论羊祜的长短，最后设想羊祜怎样让军事决策与诚信相一致。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>良将与奇才</span></a></li><li><a href="#section-002"><span>西陵之失</span></a></li><li><a href="#section-003"><span>江夏失守</span></a></li><li><a href="#section-004"><span>功业与取信</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">良将与奇才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>攻必克而守必固，天下之奇才也。世之言兵者，孰不曰我能攻，我能守？而以当坚敌，则不能尽如所言者，此其才必有所格也。夫敌守而我攻之，此非善攻也；敌攻而我守之，此非善守也。善攻者，攻敌之所不守，动于九天之上，人莫得而御也。善守者，守敌之所不攻，藏于九地之下，人莫得而窥也。故以攻则克，以守则固，天下后世又从而服之曰奇才。反是，则人容有议之者矣。昔者羊祜，盖一时之良将也。修德行义，以倾孙皓之政，推诚示信，以怀吴人之心。财之不伤，兵之不耗，而民为之安，此所为国之辅，民之司命也。然而攻守之间，容有未善者，岂其才之有所格欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">九天、九地：</span>分别指天之极高、地之极深。此处化用《孙子·军形》。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">格：</span>受阻，有所局限。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">孙皓：</span>孙权之孙，东吴末代君主。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">司命：</span>主管人的性命，本文比喻生民性命赖以保全。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>进攻一定夺取目标，防守一定能守住，这是天下少见的才干。世上谈论用兵的人，谁不说自己会攻、会守？可是遇上强敌，实际往往做不到说过的话，这是才干受到限制。敌人已经防守，我才去攻，这便算不得善攻。敌人打来，我才动手防守，这便算不得善守。善攻者攻敌人没有守备之处，仿佛自极高的天上行动，谁也挡不住。善守者守在敌人不来进攻之处，仿佛藏在极深的地底，谁也看不到。因此进攻能取胜，防守能巩固，天下后世的人也佩服，说他有非凡之才。反过来，人们便可能有所议论。</p><p>从前羊祜可称一时良将。他施德行义，动摇东吴孙皓的政权，以诚意和信用收拢吴国的人心。国家财力不受损失，军力不受消耗，百姓生活安定。这样的人可作国家的辅佐，百姓的性命也可以托付给他。可他在攻守上还有没处理好的地方，难道是才干有所局限？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">西陵之失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且祜之守襄阳也，晋委之以谋吴，责之以安边，而祜亦以此自任也。使攻而不皆克，守而不皆固，则犹有戾于其所自任矣。兵法曰：敌人开阖，必亟入之。西陵者，吴之要害，晋欲之而不可得者也。步阐以之而降，所谓时之一至而不可失之机也。祜当亲率襄阳之兵而急趋其前，命徐嗣率巴东水军而急趋其左，晨夜往赴，与之合势，扼险以待吴师，至则乘高而击之，破之必矣。如使抗军先至，而吾急攻之于外，阐乘之于内，表里受敌，焉得而不败哉！更数日，西陵可得。得西陵，则诱动群蛮，而江陵可图矣。如此而后可以谓之善攻也。不知出此，乃顿兵不进，而抗兵已围西陵矣；止命杨肇往救之，而身攻江陵者，彼岂以为攻其所必救耶？而江陵坚固，非抗之所必救也。已而肇败阐擒，而祜卒无功，抑何戾于攻敌所不守之义哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">步阐：</span>东吴将领步骘之子，镇守西陵，后以城降晋。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">徐嗣：</span>从底本。《晋书·羊祜传》称「徐胤」，《三国志·陆抗传》记其率水军赴建平。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">陆抗：</span>吴将陆逊之子，时为吴国西线主帅。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">顿兵：</span>军队滞留，不继续推进。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>羊祜镇守襄阳，晋朝把图取吴国的事托给他，要求他安定边境，羊祜也把这些当作自己的责任。进攻若不能都取胜，防守若不能都稳固，就有违他自任的职责。兵书说，敌人有了空隙，就要赶快进入。西陵是吴国的要害，晋想得到却没能得到。驻守的步阐据此地叛吴降晋，是时机一到就不可错过的事。陈亮认为羊祜应当亲自率襄阳之兵赶到西陵正面，命徐嗣率巴东水军赶到侧翼，昼夜兼程会合，控制险要，等吴军来到便居高临下迎击，一定能打败吴军。即使陆抗抢先赶到，晋军从外面急攻，步阐从里面乘机进击，吴军内外受敌，怎能不败？再过几天，西陵就能取下。取下西陵，就能招诱调动当地部族，再谋取江陵。做到这样，才称得上善攻。</p><p>羊祜没用这种办法，却把军队屯住不动，陆抗的部队已经围上西陵。他只派杨肇去救，自己进攻江陵。难道他认为打的是吴军一定要救的地方？江陵城池坚固，陆抗并非一定要去救。后来杨肇战败，步阐被擒，羊祜终于无功，这与进攻敌人没守备之处的道理多么相违！</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">江夏失守</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>兵法曰：形人而我无形。襄阳者，祜所镇守，而吴人所不敢窥者也。而江夏、益阳，乃敌意吾不守、吾意敌不攻之地也。祜当遣一能将，率精兵数千往戍之，偃旗仆鼓，常若无人。敌以为无备而求肆侵掠，则设覆以待之，诱进而击之；去则因险以要之，乘怠而破之。此出其不意，虽少犹可以覆众也。覆其一，则后虽无兵而敌不敢窥矣。如此而后可以谓之善守也。不知出此，乃屯聚不分，而吴之兵得掠江夏矣。虽曰地远而不及救，而始不设备者，彼岂以为地有所不守耶？而江夏切近，岂祜之所当不守也？已而朝廷诘之，而徒能肆辩以对，抑何戾于守敌所不攻之义哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">形人而我无形：</span>语出《孙子·虚实》。设法使敌人的布置显现，己方则隐匿布置。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">覆：</span>伏兵。后一个「覆」用作动词，指击败、覆灭。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">要：</span>读 yāo，截住退路。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">肆辩：</span>尽力辩解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>兵书说，让敌人暴露部署，却使自己不露形迹。襄阳是羊祜镇守的地方，吴人不敢窥探。江夏和益阳则是敌人认为我方不会防守、我方认为敌人不会来攻的地方。陈亮认为，羊祜应派一名能干的将领领数千精锐去守，放倒旗鼓，看上去始终没有军队。敌人以为没有防备而肆行侵掠时，就设伏等他们进入再打。敌人退去，就凭险要截断去路，趁他们松懈加以击败。这是出乎敌人意料，即使兵少，也能打败众多敌军。击败他们一次，以后即使没有驻兵，敌人也不敢再窥伺。这才称得上善守。</p><p>羊祜没用这种办法，军队集中屯驻，没有分兵，吴兵因而抢掠了江夏。虽说距离远，来不及救援，但他起初没有设防，难道因为把这里看成可以不守的地方？江夏迫近，岂是羊祜不该守的地方？后来朝廷诘问，他也只是极力辩解。这和防守敌人想不到要攻的地方的道理，多么相违！</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">功业与取信</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>此则攻守之间容有未善，而人得以议之也。虽伐吴之策，如见敌人之心腹而处置之，使杜预、王濬资以成功，亦吴之无人而后能为是也。使陆抗尚无恙，祜岂能有所成耶？吾故曰：祜特一时之良将，而非所谓天下之奇才也。嗟夫！权谲之事，固君子之所羞为，而亦兵家之所不废也。如使不欲以权谲而攻西陵，则不若明告吴君曰：据城而叛，非忠臣也。纳叛得城，吾将焉用？君其亟守之。此则足以彰大信于天下矣。又使不欲以权谲而守江夏，则不若明告吴将曰：各守尔土，无相窥也，备不可袭，多杀奚为？公其图之。此则足以推赤心于邻国矣。诚如是，攻守不事权谲，而庶几于王者之举。苟为不然，而犹恶乎权谲，使功丧而名亏，则亦智者之所不为也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">杜预、王濬：</span>西晋灭吴主将，二人后来分别从荆州与长江上游方向参战。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">权谲：</span>因势改变手段，以诡诈制敌。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">推赤心：</span>毫无隐瞒地表明自己的诚意。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">庶几：</span>近于，差不多。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这就是羊祜在攻守时有处理不周之处，后人可以提出批评的地方。他筹划伐吴，虽像看到了敌人腹心那样作出布置，让杜预和王濬凭借原先的计划成功，也是在吴国没有能主持大局的人之后才做到的。假使陆抗还健在，羊祜能有所成就吗？所以我说羊祜只是一时良将，算不上天下奇才。</p><p>唉，权谋诡诈固然是君子羞于去做的事，却是兵家不能放弃的手段。倘使不愿靠权谋夺西陵，不如明白告诉吴主：「据城反叛的，并非忠臣。收容叛徒而得来的城，我拿它做什么？请您尽快派人守住它。」这就足以向天下彰明大信。又假如不愿靠权谋守江夏，不如明白告诉吴将：「各守自己的土地，不要互相窥伺。我方已有防备，无法偷袭。又何必多杀人呢？请您考虑。」这就足以对邻国表明自己的诚意。如果真能这样，攻守不用权谋，便接近行王道者的作为。假如做不到这样，又一味厌恶权谋，使功业失败、名望亏损，也是明智的人不肯做的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为识典古籍所录四库本《龙川集》卷七《羊祜》。正文从「攻必克而守必固」至「亦智者之所不为也」。底本「𫆀」按通行字形写作「耶」。保留底本「徐嗣」，并注《晋书》异文。文中的两套部署和对吴君、吴将的说辞，均为陈亮的历史推演。 本册所加分段题、注释及今译为新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SK2596/chapter/1k0aua99lf1v7">《龙川集》卷七《羊祜》</a>：四库底本</li><li><a href="https://zh.wikisource.org/zh-hant/酌古論/酌古論三#羊祜">《酌古论三·羊祜》</a>：参校本</li><li><a href="https://zh.wikisource.org/zh-hant/晉書/卷034">《晋书》卷三十四《羊祜传》</a>：历史叙事对读</li><li><a href="https://zh.wikisource.org/zh-hant/三國志/卷58#陸抗">《三国志》卷五十八《陆抗传》</a>：徐胤及西陵之战对读</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

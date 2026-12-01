@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>春秋论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">春秋论</h1>
+  <p class="book-meta">北宋　苏洵</p>
+  <p class="book-intro">苏洵将「是非」与「赏罚」分开，借《春秋》的题名与鲁国的身份讨论谁有权以书写进行褒贬。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>公的赏罚与私的是非</span></a></li><li><a href="#section-002"><span>无位者能否自加赏罚</span></a></li><li><a href="#section-003"><span>为何托名鲁史、借权尊周</span></a></li><li><a href="#section-004"><span>后人能够续作《春秋》吗</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">公的赏罚与私的是非</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>赏罚者，天下之公也。是非者，一人之私也。位之所在，则圣人以其权为天下之公，而天下以惩以劝。道之所在，则圣人以其位为一人之私，而天下以荣以辱。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">位：</span>君主或诸侯的名位和职权。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">道：</span>在此指明辨是非的道义。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>赏罚是天下公家的权力。是非判断是一个人的私见。得到名位时，圣人以其权行天下的公道，天下人据之受惩戒、受勉励。掌握道理时，圣人用一己之位作出个人的判断，天下人从这样的判断得荣誉或羞辱。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">无位者能否自加赏罚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>周之衰也，位不在夫子，而道在焉。夫子以其权是非天下可也。而《春秋》赏人之功，赦人之罪，去人之族，绝人之国，贬人之爵，诸侯而或书其名，大夫而或书其字，不惟其法，惟其意；不徒曰此是此非，而赏罚加焉。则夫子固曰：我可以赏罚人矣。赏罚人者，天子、诸侯事也。夫子病天下之诸侯、大夫僭天子、诸侯之事而作《春秋》，而己则为之，其何以责天下？位，公也；道，私也。私不胜公，则道不胜位。位之权得以赏罚，而道之权不过于是非。道在我矣，而不得为有位者之事，则天下皆曰：位之不可僭也如此！不然，天下其谁不曰道在我。则是道者，位之贼也。曰：夫子岂诚赏罚之耶，徒曰赏罚之耳，庸何伤。曰：我非君也，非吏也，执涂之人而告之曰：某为善，某为恶，可也。继之曰：某为善，吾赏之，某为恶，吾诛之，则人有不笑我者乎？夫子之赏罚何以异此。然则，何足以为夫子？何足以为《春秋》？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">夫子：</span>孔子。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">去人之族、绝人之国：</span>省去族称、书其亡绝，使之受贬斥。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">涂：</span>路途。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">私之、公之：</span>分别当作自己的著作、托给公家。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周衰之时，地位不在孔子，道义却在他身上。凭有道的权力判断天下的是非，是可以的。但《春秋》奖赏人的功，宽赦人的罪，去掉人的氏族，断绝人的国家，贬低人的爵位。有的诸侯写其名，有的大夫有时用字，不只照名分和定法，还循书写者的意图，不只是说这件事是、那件事非，还加上了赏罚。这等于孔子说，我可以赏罚别人了。赏罚别人，是天子和诸侯的事。孔子厌恶诸侯大夫僭越天子诸侯的职分，才写《春秋》，自己却做这种事，凭什么责备天下呢？名位是公家的，道义在一人。私不能胜公，据守道义也不能越过在位者。有位者的权力可以赏罚，得道者的权力止于是非。道在我而不去做有位者的事，天下人才会说，不可僭越职位竟如此严格。否则天下谁不说理在我这边呢？这样道便成了名位的祸害。有人问，孔子真的赏罚了吗？只说了赏罚，哪里有害？回答说，我又非君主，又非官吏，拉住路人告诉他某人行善、某人作恶，这还可以。接着说某人行善我奖他，某人作恶我诛他，哪有人不笑我呢？孔子的赏罚与这有什么不同？这样，何以成为孔子、何以成为《春秋》？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">为何托名鲁史、借权尊周</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：夫子之作《春秋》也，非曰孔氏之书也，又非曰我作之也。赏罚之权不以自与也。曰：此鲁之书也，鲁作之也。有善而赏之，曰鲁赏之也，有恶而罚之，曰鲁罚之也。何以知之？曰：夫子系《易》谓之《系辞》，言《孝》谓之《孝经》，皆自名之，则夫子私之也。而《春秋》者，鲁之所以名史，而夫子托焉，则夫子公之也。公之以鲁史之名，则赏罚之权固在鲁矣。《春秋》之赏罚自鲁而及于天下，天子之权也。鲁之赏罚不出境，而以天子之权与之，何也？曰：天子之权在周，夫子不得已而以与鲁也。武王之崩也，天子之位当在成王，而成王幼，周公以为天下不可以无赏罚，故不得已而摄天子之位以赏罚天下，以存周室。周之东迁也，天子之权当在平王，而平王昏，故夫子亦曰：天下不可以无赏罚。而鲁，周公之国也，居鲁之地者，宜如周公不得已而假天子之权以赏罚天下，以尊周室，故以天子之权与之也。然则，假天子之权宜如何？曰：如齐桓、晋文可也。夫子欲鲁如齐桓、晋文，而不遂以天子之权与齐、晋者，何也？齐桓、晋文阳为尊周，而实欲富强其国。故夫子与其事而不与其心。周公心存王室，虽其子孙不能继，而夫子思周公而许其假天子之权以赏罚天下。其意曰：有周公之心，而后可以行桓、文之事，此其所以不与齐、晋而与鲁也。夫子亦知鲁君之才不足以行周公之事矣，顾其心以为今之天下无周公，故至此。是故以天子之权与其子孙，所以见思周公之意也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">《系辞》《孝经》：</span>苏洵据传统说法系其作者为孔子。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">摄：</span>代行职权。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">齐桓、晋文：</span>齐桓公、晋文公，以尊王名义成就霸业。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>回答说，孔子作《春秋》，没说这是孔氏的书，也没说这是我作的书，没有把赏罚的权力授予自己。他说这是鲁国的书，是鲁国作的。记有人的善行而奖赏，是鲁国奖赏的。记有人的恶行而处罚，是鲁国处罚的。怎么知道？孔子为《易》缀辞，就叫《系辞》，谈孝，就叫《孝经》，都由自己命名，算是自己所有。《春秋》是鲁国的史名，孔子托名于它，把它归到公家。既以鲁史的名义把它公之于国，赏罚之权便本在鲁国。《春秋》的赏罚由鲁国推及天下，这是天子的权。鲁国的赏罚本不出国境，为什么把天子之权交给它？答，天子之权在周，孔子不得已交给鲁。武王去世时，天子之位当归成王，成王年幼，周公认为天下不能没有赏罚，所以不得已代居天子之位，赏罚天下，以保存周室。周室东迁时，天子之权应当在平王，平王昏昧，所以孔子也认为天下不能没有赏罚。鲁是周公的封国，占有这片土地的人，该像周公一样不得已借用天子之权赏罚天下，以尊崇周室，所以孔子把天子之权授给鲁国。既然如此，借用天子之权应该怎么做？答，像齐桓公、晋文公那样做便可。孔子要鲁像齐桓、晋文，却不直接把天子之权交给齐、晋，为什么？齐桓、晋文表面尊周，实际想使本国富强。所以孔子肯定他们做的事，却不肯定他们的心。周公心系王室，虽然其子孙不能继承，孔子追念周公，允许他的后代假借天子权力赏罚天下。他的意思是，先有周公的用心，然后可以做齐桓公、晋文公那样的事。这就是他不把权给齐、晋而给鲁的缘故。孔子也知道鲁君的才能不足以做周公所做的事，但心里认为天下再没有周公，才到了如今这个地步。所以把天子之权交给周公子孙，是为了表明追思周公的意思。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">后人能够续作《春秋》吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾观《春秋》之法，皆周公之法，而又详内而略外，此其意欲鲁法周公之所为，且先自治而后治人也明矣。夫子叹礼乐征伐自诸侯出，而田常弑其君，则沐浴而请讨。然则天子之权，夫子固明以与鲁也。子贡之徒不达夫子之意，续经而书孔子卒。夫子既告老矣，大夫告老而卒不书，而夫子独书。夫子作《春秋》以公天下，而岂私一孔子哉！呜呼！夫子以为鲁国之书而子贡之徒以为孔氏之书也欤！迁、固之史，有是非而无赏罚，彼亦史臣之体宜尔也。后之效夫子作《春秋》者，吾惑焉。《春秋》有天子之权。天下有君，则《春秋》不当作；天下无君，则天下之权吾不知其谁与。天下之人，乌有如周公之后之可与者？与之而不得其人则乱，不与人而自与则僭，不与人、不自与而无所与则散。呜呼！后之《春秋》，乱耶，僭耶，散耶！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">详内略外：</span>对本国记载详尽，对他国相较简略。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">田常：</span>齐臣田恒，弑齐简公，孔子向鲁哀公请讨。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">迁、固：</span>司马迁、班固。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我看《春秋》的法则，都是周公的法则，又详于国内、略于国外，意在要鲁国效法周公所为，且先治理自己再治理别人，这是明白的。孔子叹息礼乐征伐出自诸侯，可田常杀了君主，孔子还是沐浴后去请求鲁君讨伐。可见孔子确是明白把天子的权授给了鲁。子贡一班人不懂孔子的意思，接续这部经典，写下孔子去世。孔子已经告老，大夫告老后去世本来不记，独独写孔子。孔子作《春秋》是要公之于天下，难道偏私一个孔子吗？唉，孔子把它当鲁国的书，子贡这些人却把它当孔氏的书了吧！司马迁、班固的史书有判断是非而没有正式赏罚，当史官原该如此。后人仿效孔子作《春秋》，我感到困惑。《春秋》有天子的权力。天下若有君主，便不当作《春秋》。天下没有君主，我不知道该把天下的权授给谁。天下人里，哪有像周公后代那样可以授与的人？给了人却选不对，就会乱。不给人而交给自己，便是僭越。不交给人也不交给自己，权力无人承担，就散了。唉，后人所作的《春秋》，是走向乱，走向僭越，还是走向散呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷六。校《四库全书》本，标点本「其何之责天下」改「其何以责天下」。苏洵用传统的孔子修《春秋》归属解释鲁国与名位。这是文章的经学论证，史书的成书过程与该论证应分别理解。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E5%85%AD%C2%B7%E5%85%AD%E7%B6%93%E8%AB%96">维基文库《嘉祐集》卷六·六经论</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

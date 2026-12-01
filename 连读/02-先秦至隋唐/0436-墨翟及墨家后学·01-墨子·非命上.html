@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="墨翟及墨家后学"/>
+<title>墨子·非命上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">墨子·非命上</h1>
+  <p class="book-meta">先秦　墨翟及墨家后学<span class="book-subtitle">《墨子·非命上／中／下》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《墨子·非命上／中／下》。从「用三表检验命定论」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇 · 用三表检验命定论</span></a></li><li><a href="#section-002"><span>上篇 · 圣王治乱与先王文献</span></a></li><li><a href="#section-003"><span>上篇 · 政治奖惩为何需要表彰贤行</span></a></li><li><a href="#section-004"><span>上篇 · 命定是为失职开脱的说辞</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇 · 用三表检验命定论</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子墨子言曰：古者王公大人为政国家者，皆欲国家之富，人民之众，刑政之治。然而不得富而得贫，不得众而得寡，不得治而得乱，则是本失其所欲，得其所恶，是故何也？子墨子言曰：执有命者以襍于民闲者众。执有命者之言曰：「命富则富，命贫则贫；命众则众，命寡则寡；命治则治，命乱则乱；命寿则寿，命夭则夭。命，虽强劲，何益哉？」上以说王公大人，下以驵百姓之从事。故执有命者不仁，故当执有命者之言，不可不明辨。</p><p>然则明辨此之说，将奈何哉？子墨子言曰：言必立仪，言而毋仪，譬犹运钧之上而立朝夕者也，是非利害之辨，不可得而明知也。故言必有三表。何谓三表？子墨子言曰：有本之者，有原之者，有用之者。于何本之？上本之于古者圣王之事。于何原之？下原察百姓耳目之实。于何用之？废以为刑政，观其中国家百姓人民之利。此所谓言有三表也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">驵：</span>读 zǎng。这里依其阻止百姓从事的语境释为阻碍。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">运钧：</span>旋转的制陶转盘。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">立朝夕：</span>竖立定向的标杆，以日影辨东西。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">三表：</span>三种检验主张的标准。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">废以为刑政：</span>「废」依上下文读为施行。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>墨先生说，从前治理邦国的王公贵人，都希望国家富裕、人口众多、政刑有秩序。然而不但不富裕反而贫穷，不但人口不多反而少，不但不安定反而动乱。这违背了原先的愿望，得到了最担心的结果。为什么？墨先生说，在民间宣扬命定论的人太多了。他们说，命里该富就会富，该贫就会贫，该多人就会多人，该少人就会少人，该安定就会安定，该动乱就会动乱，该长寿就会长寿，该早死就会早死。都由命定，即使十分努力又有什么用？他们拿这话向上游说王公贵人，向下阻碍百姓劳动。信命者这样说是不仁的，所以不能不辨明他们的主张。</p><p>那么怎么辨明？墨先生说，立论要确立准则。说话没有准则，就像在转动的陶轮上树立测量日影方位的标杆，没法明白判定是非、利害。所以立论必有三种检验标准。哪三种？要有根本，有查验的依据，也有实际运行的效果。以什么为根本？向上追溯古代圣王的事迹。如何查验？向下考察百姓耳闻目睹的实情。怎样验证施用的效果？实行于刑法政令，检验它是否符合国家和百姓的利益。这就是立论的三种检验标准。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇 · 圣王治乱与先王文献</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然而今天下之士君子或以命为有，葢尝尚观于圣王之事。古者桀之所乱，汤受而治之；纣之所乱，武王受而治之。此世未易，民未渝，在于桀纣则天下乱，在于汤武则天下治，岂可谓有命哉？</p><p>然而今天下之士君子或以命为有，葢尝尚观于先王之书。先王之书，所以出国家、布施百姓者，宪也。先王之宪，亦尝有曰「福不可请，而祸不可讳，敬无益，暴无伤」者乎？所以听狱制罪者，刑也。先王之刑，亦尝有曰「福不可请，祸不可讳，敬无益，暴无伤」者乎？所以整设师旅、进退师徒者，誓也。先王之誓，亦尝有曰「福不可请，祸不可讳，敬无益，暴无伤」者乎？是故子墨子言曰：吾当未尽数，天下之良书不可尽计数，大方论数，而五者是也。今虽毋求执有命者之言，不必得，不亦可错乎。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">宪：</span>古代颁行的政令。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">誓：</span>在国家大事中向众人宣告的誓词，这里特指军誓。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">五者：</span>传文写五，而上文只举宪、刑、誓三种，数目不合。今译按列举文书种类理解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今世上的士君子有人相信命定，且看以往圣王的事。夏桀搞乱的天下，成汤接过来治理好了。商纣搞乱的天下，武王接过来治理好了。世道与百姓都没变，在桀纣时却乱，在汤武时却治。怎么能说由命决定呢？</p><p>如今世上的士君子有人相信命定，且看古代先王的书。先王的书，作为向邦国颁布、对百姓施行的政令，称为宪。在先王的宪里，有没有一条说福求不到，祸避不了，恭敬无益，残暴无害？用来审理案件、确立罪名的是刑。在先王的刑里，有没有一条这样说？用来整顿军队、指示进退的是誓。在先王的誓里，又有没有一条这样说？墨先生说，我还没有一一数尽。天下的好书不能全数，大体列举，属于这些方面罢了。至于宣称命定的论说，在这些书里不一定找得到，这种论说也可以搁置了吧。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上篇 · 政治奖惩为何需要表彰贤行</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今用执有命者之言，是覆天下之义，覆天下之义者，是立命者也，百姓之谇也。说百姓之谇者，是灭天下之人也。然则所为欲义人在上者，何也？曰：义人在上，天下必治，上帝山川鬼神必有干主，万民被其大利。何以知之？子墨子曰：古者汤封于亳，绝长继短，方地百里，与其百姓兼相爱、交相利，移则分，率其百姓，以上尊天事鬼。是以天鬼富之，诸侯与之，百姓亲之，贤士归之，未殁其世，而王天下，政诸侯。昔者文王封于岐周，绝长继短，方地百里，与其百姓兼相爱、交相利，则。是以近者安其政，远者归其德。闻文王者，皆起而趋之。罢不肖股肱不利者，处而愿之，曰：「奈何乎使文王之地及我吾，则吾利岂不亦犹文王之民也哉。」是以天鬼富之，诸侯与之，百姓亲之，贤士归之。未殁其世，而王天下，政诸侯。乡者言曰：义人在上，天下必治，上帝山川鬼神必有干主，万民被其大利。吾用此知之。</p><p>是故古之圣王发宪出令，设以为赏罚以劝贤。是以入则孝慈于亲戚，出则弟长于乡里，坐处有度，出入有节，男女有辨。是故使治官府则不盗窃，守城则不崩叛，君有难则死，出亡则送。此上之所赏，而百姓之所誉也。执有命者之言曰：「上之所赏，命固且赏，非贤故赏也。上之所罚，命固且罚，不暴固罚也。」是故入则不慈孝于亲戚，出则不弟长于乡里，坐处不度，出入无节，男女无辨。是故治官府则盗窃，守城则崩叛，君有难则不死，出亡则不送。此上之所罚，百姓之所非毁也。执有命者言曰：「上之所罚，命固且罚，不暴故罚也；上之所赏，命固且赏，非贤故赏也。」以此为君则不义，为臣则不忠，为父则不慈，为子则不孝，为兄则不长，为弟则不弟。而强执此者，此特凶言之所自生，而暴人之道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">干主：</span>主持祭祀的人。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">绝长继短：</span>把长的截出补到短的上，以合算不规则地域的面积。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">崩叛：</span>叛离、溃散。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今采用有命论，就会颠覆天下的正义。颠覆天下的正义，就是确立命定之说，给百姓带来一番诋毁性的说辞。拿这种说辞游说百姓，就是害天下的人。那么，为什么要让有义的人居上位？回答说，有义的人居上位，天下就能得到治理，上帝、山川和鬼神就有主持祭祀的人，百姓也得到很大的好处。怎么知道？墨先生说，商汤原来封在亳，把长的截一截接到短的上，土地合起来不过百里见方。他同百姓彼此关爱、相互造福，分享所得，率领百姓尊敬上天、侍奉鬼神。于是天和鬼神让他富裕，诸侯支持他，百姓亲近他，贤士归附他。他没有等到自己死后，就已能统治天下、号令诸侯。周文王封在岐周，土地合起来也是百里见方，同百姓彼此关爱、相互造福。于是近处的人安于他的政令，远处的人归附他的德行。听说文王的人都起来投奔他。那些体弱、手脚不便的人留在原处，也希望文王的疆域扩到我这里来，那我不是也能像文王的百姓一样受益吗？于是天和鬼神让他富裕，诸侯支持他，百姓亲近他，贤士归附他。他生前已能治理天下、号令诸侯。先前说，有义的人居上位，天下就能得到治理，上帝、山川和鬼神就有主持祭祀的人，百姓也得好处，我由这些事知道。</p><p>因此古代圣王发布政令，设立奖惩来劝勉贤良。于是人们在家孝顺长辈、慈爱晚辈，出门在乡里敬重长者，举止有度，出入有节，男女各守分别。让他们管理官府，他们不偷盗。让他们守城，他们不背叛。君主有难，他们不惜赴死。君主出逃，他们相送。这是君主奖赏、百姓称赞的。信命者说，上面奖赏他，是命里该赏，并非因为贤能。上面惩罚他，是命里该罚，并非因为暴行。这说法会使人在家不能孝慈，在乡里不敬长者，举止失度，出入无节，男女之间没有分别。让他们管理官府，他们会偷盗。让他们守城，他们会背离。君主有难，他们不愿赴死，君主出逃也不肯相送。这本是上面要惩罚、百姓要谴责的。信命者却仍说，受罚是命里该罚，并非因为暴行，得赏是命里该赏，并非因为贤能。按照这种道理，做君主的便不义，做臣子的便不忠，做父亲的便不慈，做儿子的便不孝，做哥哥的便不能尽长者的责任，做弟弟的便不能敬重哥哥。还要坚持这种说法，这正是凶邪言论的来由，是暴虐之人奉行的道。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">上篇 · 命定是为失职开脱的说辞</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则何以知命之为暴人之道？昔上世之穷民，贪于饮食，惰于从事，是以衣食之财不足，而饥寒冻馁之忧至。不知曰：「我罢不肖，从事不疾。」必曰：「我命固且贫。」昔上世暴王，不忍其耳目之淫、心涂之辟，不顺其亲戚，遂以亡失国家，倾覆社稷。不知曰：「我罢不肖，为政不善。」必曰：「吾命固失之。」于《仲虺之告》曰：「我闻于夏人，矫天命，布命于下，帝伐之恶，龚丧厥师。」此言汤之所以非桀之执有命也。于《大誓》曰：「纣夷处，不肎事上帝鬼神，祸厥先神禔不祀，乃曰：『吾民有命，无廖排屚。』天亦纵之弃而弗葆。」此言武王所以非纣执有命也。</p><p>今用执有命者之言，则上不听治，下不从事。上不听治，则刑政乱；下不从事，则财用不足。上无以供粢盛酒醴，祭祀上帝鬼神；外无以应待诸侯之宾客，降绥天下贤可之士；内无以食饥衣寒，将养老弱。故命上不利于天，中不利于鬼，下不利于人。而强执此者，此特凶言之所自生，而暴人之道也。</p><p>是故子墨子言曰：今天下之士君子，忠实欲天下之富而恶其贫，欲天下之治而恶其乱，执有命者之言不可不非，此天下之大害也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">仲虺之告：</span>又见题作《仲虺之诰》。虺读 huǐ。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">无廖排屚：</span>传本歧异且难通。结合中篇该处「毋僇其务」，以不肯努力释其大意。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">粢盛：</span>指祭祀时献在祭器中的谷物，读 zī chéng。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">将养：</span>奉养、照料。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>怎么知道有命论是暴虐之人的做法呢？从前有穷困的人，贪吃喝而懒得劳动，所以维持衣食的物资不足，挨饿、受冻。他不知道说我无能又不贤，做事不努力，却一定说命里本来就会穷。上世的暴君不能约束耳目的放纵和内心的邪僻，又不能和睦对待亲族，终于丢失了国家，倾覆了社稷。他不知道说是我不贤，施政不善，却一定说命中注定要失去。《仲虺之告》说，我听说夏人假借天命，把命定的说法布告下民，上帝厌恶这件事，因此使其军众丧亡。这说的是汤怎样反对夏桀信命。《大誓》说，商纣怠慢，不肯事奉上帝与鬼神，也不恭敬祭祀祖先，却说我的人民自有命定，无需努力。上天便听任他走向败亡，不再保护他。这说的是武王怎样反对纣信命。</p><p>如今采用有命论，上位者便不勤理政务，下位者便不努力劳动。上位者不勤理政务，刑法政令就乱。下面不努力做事，物资就不够。向上没有谷物酒醴祭祀上帝和鬼神。对外无以接待诸侯的宾客、安置天下贤士。对内也无以让饥者吃饱，让寒者穿暖，供养老幼弱者。命定说向上于天无益，居中于鬼无益，在下于人无益。还要坚持它，正是凶邪言论的来由，是暴虐之人奉行的道。</p><p>所以墨先生说，如今天下士君子若诚心要天下富足而厌恶贫困，希望天下得到治理而厌恶动乱，就不能不反对信命者的说法。这是天下的一大祸害。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《墨子·非命上》。</p><p>组篇导读　这三篇批驳一种认为富贫、治乱和寿夭都由「命」决定的主张。上篇提出检验言论的三表，中篇考察见闻、政治事例和文献，下篇推演官员或生产者一旦服从命定论，会怎样影响国家和生活。</p><p>组篇校读　底本为维基文库《非命》上、中、下三篇，全录传文。若干过长段落按论旨拆开，转为简体。下篇的异体字（U+22FDB）采用通行的「驱骋」，参照《群书治要》所引中篇平行语句及故宫博物院论文所引下篇校文。上篇列举文献后写「五者」，与前文数量不合。中篇旧书名及若干古书引文有讹脱。组篇保留底本字句，并在相应处按可辨明的语意译解。上、中、下对于「本」「原」「用」的说明略有不同，各按本篇译。</p><p>分节标题为编者所加。组篇词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E9%9D%9E%E5%91%BD%E4%B8%8A">维基文库《墨子·非命上》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E9%9D%9E%E5%91%BD%E4%B8%AD">维基文库《墨子·非命中》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E9%9D%9E%E5%91%BD%E4%B8%8B">维基文库《墨子·非命下》</a>：底本录文</li><li><a href="https://ctext.org/mozi-jiangu/fei-ming-shang/zhs">孙诒让《墨子闲诂·非命上》</a>：参校「仲虺之告」与命说背景</li><li><a href="https://ctext.org/mozi-jiangu/fei-ming-zhong/zh">孙诒让《墨子闲诂·非命中》</a>：参校「由文学」等处</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/d/da/NLC511-023031404016166-25855_%E7%BE%A4%E6%9B%B8%E6%B2%BB%E8%A6%81_7.pdf">《群书治要》卷三十四《墨子》节录</a>：参校「驱骋田猎」</li><li><a href="https://www.npm.gov.tw/NewChineseArtDownload.ashx?bid=4348">国立故宫博物院《从战国秦汉出土文献用字再谈典籍「虐」字的几处异文》</a>：对读下篇「驱骋」「暴逆」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

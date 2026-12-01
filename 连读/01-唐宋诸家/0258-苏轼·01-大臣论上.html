@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>大臣论上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">大臣论上</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《大臣论》组篇之 1／2</span></p>
+  <p class="book-intro">本篇属于指南所列《大臣论》。从「怎样才算大臣」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇 · 怎样才算大臣</span></a></li><li><a href="#section-002"><span>上篇 · 借诛奸取权的后果</span></a></li><li><a href="#section-003"><span>上篇 · 功成以后还能做臣子吗</span></a></li><li><a href="#section-004"><span>上篇 · 割瘿的比喻</span></a></li><li><a href="#section-005"><span>上篇 · 汉末诛宦官</span></a></li><li><a href="#section-006"><span>上篇 · 唐末的相似局面</span></a></li><li><a href="#section-007"><span>上篇 · 快意和长远责任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇 · 怎样才算大臣</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>以义正君而无害于国，可谓大臣矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">以义正君：</span>依合宜之理纠正君主的错误。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>能依义匡正君主，又不危害国家，可以称为大臣。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇 · 借诛奸取权的后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下不幸而无明君，使小人执其权，当此之时，天下之忠臣义士莫不欲奋臂而击之。夫小人者，必先得于其君而自固于天下，是故法不可击。击之而不胜身死，其祸止于一身。击之而胜，君臣不相安，天下必亡。是以《春秋》之法，不待君命而诛其侧之恶人，谓之叛。晋赵鞅入于晋阳以叛是也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">02　</span><span class="note-term">得于其君：</span>深受君主信任。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">赵鞅、晋阳：</span>晋国大夫赵鞅因与其他卿族争斗据晋阳；《春秋·定公十三年》书“晋赵鞅入于晋阳以叛”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下不幸没有明主，让小人掌权。在这时，天下忠臣义士都想振臂攻打他们。小人必先赢得君主才得以自固，因此按法度不可擅自攻击。出击而失败，自己死了，祸患止于一身；打赢了，君臣彼此就不能相安，国家必会覆亡。所以按照《春秋》的书法，没等君主下令就诛杀他身边的恶人，算叛乱。晋国赵鞅进入晋阳而被记为叛乱，就是这个例子。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上篇 · 功成以后还能做臣子吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>世之君子，将有志于天下，欲扶其衰而救其危者，必先计其后而为可居之功，其济不济则命也，是故功成而天下安之。今夫小人，君不诛而吾诛之，则是侵君之权，而不可居之功也。夫既已侵君之权，而能北面就人臣之位，使君不吾疑者，天下未尝有也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">可居之功：</span>取得以后可以光明正大地承担，仍能以人臣身份安处的功业。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">北面：</span>古时臣下朝见君主面向北，指处在人臣的位置上。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>世间君子有志天下，想扶助衰败、挽救危境，必须先想好后果，去立可以安心承担的功。事情成与不成，自有命数；一旦成功，天下便能安定。如果君主没有诛杀小人而我去诛杀，就是侵夺君权，那功也就无法承担。已经侵夺君权，回头还能面北安居臣位，让君主不猜疑自己，天下从来没有这种事。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">上篇 · 割瘿的比喻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国之有小人，犹人之有瘿。人之瘿，必生于颈而附于咽，是以不可去。有贱丈夫者，不胜其忿而决去之，夫是以去疾而得死。汉之亡，唐之灭，由此之故也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">瘿：</span>颈上的肿块，文中设为紧贴咽喉。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">贱丈夫：</span>见识鄙浅的普通男子。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">决去：</span>切开并除掉。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家有小人，好比人身上长了瘿。瘿生在颈上，附着在咽喉，不能径直去掉。有个见识浅的人实在恼恨它，便动刀割掉，结果病除了，自己也丧命。汉的衰亡、唐的覆灭，就出在这个道理上。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">上篇 · 汉末诛宦官</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自桓、灵之后，至于献帝，天下之权，归于内竖，贤人君子，进不容于朝，退不容于野，天下之怒，可谓极矣。当此之时，议者以为天下之患独在宦官，宦官去则天下无事，然窦武、何进之徒击之不胜，止于身死，袁绍击之而胜，汉遂以亡。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">桓、灵、献帝：</span>东汉后期三位皇帝。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">内竖：</span>近侍，此处指宦官。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">窦武、何进、袁绍：</span>窦武和何进先后谋诛宦官遇害；何进死后袁绍等率兵攻宫，宦官集团覆灭。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从汉桓帝、灵帝到献帝，天下大权归于宦官。贤良君子进朝廷不被接纳，退到民间也不得安身。天下的怨怒到了极点。那时议论的人以为，天下只有宦官这一患，宦官去掉就天下无事。可是窦武、何进这些人出击不胜，只是自己死了；袁绍出击成功，汉朝随即走向灭亡。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">上篇 · 唐末的相似局面</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐之衰也，其迹亦大类此。自辅国、元振之后，天子之废立，听于宦官。当此之时，士大夫之论，亦惟宦官之为去也。然而李训、郑注、元载之徒，击之不胜，止于身死，至于崔昌遐击之而胜，唐亦以亡。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">辅国、元振：</span>唐肃宗、代宗间的宦官李辅国、程元振。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">李训、郑注、元载：</span>前两人参与甘露之变，元载是代宗时宰相。本文把他们并举，各人所处局势并不相同。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">崔昌遐：</span>崔胤，字昌遐，晚唐宰相，借朱温力量除宦官。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐朝衰落的情形，大体也一样。从李辅国、程元振以后，皇帝的废立听凭宦官。那时士大夫议论，也只想把宦官赶掉。可是李训、郑注、元载这些人出击失败，只是自己死了。到崔昌遐出击成功时，唐朝也随之走向灭亡。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">上篇 · 快意和长远责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>方其未去也，是累然者瘿而已矣。及其既去，则溃裂四出，而继之以死。何者？此侵君之权，而不可居之功也。且为人臣而不顾其君，捐其身于一决，以快天下之望，亦已危矣。故其成则为袁、为崔，败则为何、窦，为训、注。然则忠臣义士，亦奚取于此哉？夫窦武、何进之亡，天下悲之，以为不幸。然亦幸而不成，使其成也，二子者将何以居之？故曰：以义正君，而无害于国，可谓大臣矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">累然：</span>肿块突出附着的样子。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">捐其身于一决：</span>把性命押在一次决断上。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>没除掉宦官以前，不过像脖子上隆起的一块瘿。等它去掉，伤口便四面迸裂，接着人也死了。为什么？因为这是侵犯君权而不能承担的功。做人臣的，不顾君主，把身家性命押在一次行动上，以满足天下人的愿望，本来就十分危险。成功成了袁绍、崔胤，失败成了何进、窦武、李训、郑注。忠臣义士何必选这条路？窦武、何进死了，天下替他们伤悲，以为不幸。没有成功，有其幸处；真要成功，这两个人又怎样安处呢？所以，能够依义匡正君主，又不危害国家，才可称为大臣。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《大臣论上》。</p><p>组篇导读　苏轼从东汉末年和晚唐的诛宦官事件追问，大臣遇上君主亲信误国，该怎样行动。上篇说，擅杀即便成功，也会失去君臣之间的信任，危及国家。下篇改问怎样使危局有解，从等候对方露出破绽讲到结交同道，并以陈平与周勃协力定汉作证。</p><p>组篇校读　上、下两篇均据《东坡全集》录文，对查识典古籍所录同题两篇，依语意分段。上篇“崔昌遐”为崔胤之字，相邻史事保留苏轼叙法。</p><p>下篇“茍”统一为“苟”。引《孙子》的措辞按苏轼原文，注内补明与今本的差异。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%A4%A7%E8%87%A3%E8%AB%96%E4%B8%8A">维基文库录文｜《大臣论上》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%A4%A7%E8%87%A3%E8%AB%96%E4%B8%8B">维基文库录文｜《大臣论下》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/HY0641/chapter/1knvkdtro9jr3">识典古籍《东坡全集·大臣论上》</a>：对读古本上篇。</li><li><a href="https://www.shidianguji.com/zh/book/HY0641/chapter/1knvkdtro9we7">识典古籍《东坡全集·大臣论下》</a>：对读古本下篇。</li><li><a href="https://ctext.org/shiji/li-sheng-lu-jia-lie-zhuan/zh">《史记·郦生陆贾列传》</a>：陆贾说陈平交好周勃的史事。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

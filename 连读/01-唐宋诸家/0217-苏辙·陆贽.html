@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>陆贽 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAWUAA8AAAAACpQAAAVAAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYUzGyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGG4oJUZRMTpXkZ0I2h6yuQ3ZDNP1cruwwEI+ofBsP7+/Fnfte51Zrqm5ZtcaErRqEaojHCYzFEk88WP7/rmk6dsBqLyMqEcj07l+bQnIvyRWE2YSdFHNqQ3nl7CGbxdE5wSj8AvTupE3BGHDtNK749fut+nY2kZgfiTr9D6GRKqGRYB+2LOInqlGlez5KOkuaVDLxQrkLud49cNOIRmys2s689kUCFZ7o9pTPLVS76PN2KxYo/ihgjuJPhE3Qp6yoeqfInd8TxVDcAUhKdLr37DcV8nk1Glz4BqRiBynPhLvrMGnjbc+3xvjoKaoDF3zJWvX+rm4sRtTPtyG8BpQkEdG2wRXvECYz5YrUvn7QROB3mR4XF8KFG+miuAgJF2XAxRhxfiZCgc54avDb4tcLZlEFoN8/ShcTAaD4T5eA19ngLbo0XkOXgnc5ADlICGtkYePczVf8Iu9wzZhaOn3iyk8iOlcRk7v9aKvrS0FvnVp5FYziSuzfIPVS02scoddp2uxTIlVQ1A/GxA7M0xIT54TmH2xS+UdjC8jRaR8Vnfrj+8dlAqCzDYDAECSGbVbYDpt48ErfP5VIGFMYvLOwTgS/v9L8Ow/x7pcAfEf+40Z84rFIIuipigU9JUMp7aU/JiDX1ssNFIoX8kA0DdLiH6YtHfKbzBBsiwQ6hf5ZwiV52vwguQNqdkG1XgFxqiS1eaFpsWkFdUZq5ZkJMuJBxqgS1Lg0/7jY3OUY/uYm5hSo7EN+Ca14tnKOExYzUEL4gY0twYGsjW5PL08nL/BDKYQVMASJwoFjdJk2fIgTF2dHjnP+LuL+yaP8t21cgClISp65A5ABqc2ozazJzu7L6svpjovknymeLZjNzw5IiPZNbZriJ6wqmI+gwgaZNkTuqxjK6Sy5WljfmjqdzpvIHSxY3efPG0mZSJzoWuhYad1AXyK0mY3M0bCZyHEBSN8jvLagxi6hcWrrS6iHQvUIIigECiA0wrxL4snhxNTbDtGCtuzuoh7Uq746q1gos/YzdGoVIzCEZkaBKu1u2XbIdUdKoPgPAGC2z8nvIPSjH/3oR/9a/nrA1Tn/ijbMpO/JD7Ia/lFccIc1lKpLOdYK0y2uUUDJ/ogVyWlFHVDyFhgkIHWll+h2IMifISRktNgVnLGnG0pU9C2++A8kj71vwAYPTVE2cfyXFXps9A9lzH/g91qLNnuNt1jNK9kOkiUlR5S8/X8DlPjFlHBeQYLDAfKdXIe2lLuu0le7oqQSe1DcHfp13Umd15UZWlnCukvd+XaX6fbvrk0/gnqTOlN5zDzAuDm5eH1J7GYfhaXouDGAvZpSFFOYg4vrJjuCC3BmDbfk8FbpjgUAVgDWoRG4hQUJKyKYNjBhWSCEPiBIFMdIsV1WzjNETHGKBvJKRhfbwzUuQczYJWIOkBMNYANqYR/L/lCZn5OH2BxSWOrrmqIkjTwuiv5YzqCsiVLdGhUsaac0cFcJ6DALowMCpkwHX1NSNeoaTPys2ldXa4HPOacBXORvHSYnethQxMCYRVEEXocRw3wvpQMr9d3D0mkkwefZAyVdRQ09Xdac0taWUq8ryZU/u6ENy2ioy5aCUrIOQ56MsSNYRQlH9dcBOkF6qvRyiTkAkZJwwKCWdQvUEPtwDx7A1JZjBr4sIsv1aSgDLXgTCtuOTEKh5UATlmm5KEk5hUl9CxDisEIouW+CW5UHRjWbsS3OIpIWrYCExiIXdi374RO5de2USYmdXt2CfZh1E47Jb6va5fgsKmkYGw1sf//RLyZ/h73kc0QwFB8GAAAA) format("woff2");unicode-range:U+4787;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">陆贽</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第四十篇</span></p>
+  <p class="book-intro">比较陆贽和唐德宗在强藩反叛时的取舍，讨论德宗何以先急战、后姑息，陆贽又怎样在两种局势中都不得用。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>德宗急于削藩</span></a></li><li><a href="#section-002"><span>急战之后如何失于姑息</span></a></li><li><a href="#section-003"><span>贤臣何时该自行退出</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">德宗急于削藩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔吾先君博观古今议论，而以陆贽为贤。吾幼而读其书，其贤比汉贾谊，而详练过之。贽始以从官事唐德宗，老而为宰相，从之出奔而与之反国，弥缝其阙而济其危亡。比其老也，功业定矣，而卒毙于裴延龄之手，其故何也？孔子曰：「南人有言曰：&#39;人而无恒，不可以作巫医。&#39;善夫！不常其德，或承之羞。」贽以有常之德，而事德宗之无常，以巫医之明，而治无常之疾，是以承其羞耳。</p><p>帝即位之初，好名而贪功。河朔三叛，父子相袭三十年矣，帝将以天下之力胜之。田悦惊疑而起，朱滔、王武俊和之。帝使马燧、李抱真、李芃三将往迎其锋，胜负之势未决也。帝急于成功，复使李晟出禁卫之兵，李怀光举朔方之众，五将萃于魏郊。而淮西李希烈乘间而起，兵连祸结，常赋所不能赡。于是为之抽贯算间，假贷商贾，空内以事外，关中已乱，而帝不知也。贽曰：「今两河、淮西为祸乱之首者，犹四五凶人而已。臣料其间必有旁遭诖误、内畜危疑而计不能止者，未必皆处心积虑果于僭逆也，而况胁从之党乎？陛下若能招怀以礼，悔祸以诚，使来者必安，安者必久，人知获免，则谁愿复为恶者？纵有野心难驯，臣知从化者必过半矣。」帝犹意西师可以必克，忽其言不用。未几而泾原叛卒之变起，仓皇避寇，半年而归，帝亦老而厌兵矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">有常：</span>有恒定操守，能按义理判断不同处境。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">贯、算间：</span>贯钱和间架税。这里总写另设税目、向民间征敛。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">诖误：</span>牵连而获罪。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>父亲博览古今议论，认为陆贽贤明。我小时读过陆贽的书，他的贤能可比汉贾谊，于政务的周详练达还超过贾谊。他开始做从官侍奉唐德宗，年长后做宰相，随帝一起出奔，又一同返国，补皇帝的过失、挽救朝廷的危险。年老时有了成就，最终却败在裴延龄手里，为什么？孔子说，南方人讲，没有持久坚守的品行，不能做巫医。这话好啊，德行不恒，难免蒙羞。陆贽以恒定的操守事奉反复的德宗，以巫医的明察治反复无常的病，于是也蒙受这种羞辱。</p><p>德宗即位之初好名贪功。河朔三个叛镇父传子已有三十年，他想用天下力量战胜它们。田悦疑惧起兵，朱滔、王武俊响应。德宗派马燧、李抱真、李芃迎击，胜负未分。他急于成功，又让李晟带禁军出击、李怀光率朔方兵参战，五将集合在魏州郊外。淮西李希烈乘隙起兵，各处战事相连，常赋无从供应，于是加征贯钱间架税，还向商贾借钱，掏空内部来应付外战。关中已经乱了，皇帝还不知道。陆贽说，两河、淮西祸乱的首领不过四五个凶人。里面必有受牵连、心怀疑惧、已经难以刹住的人，不都是早有篡逆心思，何况胁从者？陛下若以礼招安、真心反省祸事，让来归者安定、安定能长久，人们知道可免罪，谁愿再作恶？纵然有难服之人，归顺的一定过半。皇帝还以为官军必能取胜，轻视此言而不用。没多久泾原乱兵作变，皇帝仓皇出避，半年才回来。皇帝老了，也厌恶战争了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">急战之后如何失于姑息</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>于是行一切之政，专以姑息涵养藩镇。凡节度使死，将佐之得士心者，皆就命留后。虽以篡夺请命者亦如之。宣武刘士宁，以暴慢失众。其将李万荣因其出畋，闭门逐之。帝将命以其位，贽曰：「如士宁之恶，万荣弃而违之可也，讨而逐之可也，惟伺隙而篡取其位则不可。何者？方镇之臣，事多专制，欲加之罪，谁无辞者？若使倾夺之徒辄得其处，则四方诸将无复安者矣。且万荣构乱之日，诸郡守将固非其同谋也，一城士众亦未必皆其党也。方成败逆顺之势，交战于中，其肯损躯与之同恶乎？今若选命贤将，降诏军中，奖万荣抚定之功，别加宠任，褒将士辑睦之义，例赐恩赏，使众知保安，则谁肯复助其乱？万荣纵欲跋扈，势亦无所至矣。」帝方苟安无事，竟亦不许。由此观之，帝常持无常之心，故前勇而后怯；贽常持有常之心，故勇怯各得其当。然其君臣之间异同至此，虽欲上下相保，不可得矣。</p><p>会昌中，卢龙诸将，连害帅臣，最后张绛杀陈行泰。宰相李德裕以为河朔请帅，皆报下太速，故军得以安。若稍缓之，必且有变。既而，回鹘乌介可汗扰天德塞，军使张仲武请以本军击之。德裕问知仲武可用，言之武宗，举以为帅。张绛既为其下所杀，而仲武遂以功名终。德裕之谋，则贽之故智也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">留后：</span>节度使空缺时，暂行管理的军镇官。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">卢龙：</span>治所在幽州的军镇。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>于是实行权宜之政，专用姑息安抚藩镇。节度使死后，将佐中得士卒人心的，就命他留任代理；靠篡位来索求官命也照办。宣武节度使刘士宁暴慢失众，他的将领李万荣趁他出猎闭门驱逐。德宗要授李万荣原职，陆贽说，刘士宁如此恶劣，李万荣离开他可以，起兵驱逐他也可以，唯独乘隙篡他的官位不可以。军镇大臣多专断，真想加罪，有谁无可指责？要是夺位就能占有其地，四方诸将都不得安宁。况且李万荣发动时，各郡守将未必同谋，一城士卒未必都同党。现在成败顺逆尚在心中交争，他们肯牺牲身体跟着他同作恶吗？若选贤将、向军中下诏，奖励李万荣安定军队的功劳，另授厚职，表彰将士维持和睦，依例赏赐，使众人可以自保，谁再会助乱？李万荣即使想跋扈，势力也无处可伸。德宗苟且求安，终没同意。皇帝用反复的心处事，故先勇后怯；陆贽有恒定的原则，勇与怯都用得恰当。君臣意见差到这个地步，想上下相保，不可能了。</p><p>唐武宗会昌年间，卢龙诸将接连杀主帅，最后张绛杀陈行泰。宰相李德裕认为，河朔一请朝廷任命新帅，朝廷答复过快，使掌军者在军中稳住；若稍等，必再有变化。后来回鹘乌介可汗袭扰天德塞，军使张仲武请率本军击敌。李德裕查知他可用，对武宗推荐，授为主帅。张绛果然被部下杀死，张仲武遂保有功名。李德裕的谋划，就是陆贽以前的见识。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">贤臣何时该自行退出</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然帝之出也，以陈京、赵赞；而贽之逐也，以程异、裴延龄。其祸皆出于聚敛之臣。贽之贤，非不知也。帝归自兴元，贽因事言曰：「齐桓公自莒入齐，伯业既成，而管仲以不忘在莒为戒。卫献公自齐还卫，诸大夫逆诸境者，执其手而与之言，逆于门者，颔之而已。戒心之易忘，而骄心之易生。齐、卫之君，陛下之蓍龟也。」贽言虽切，而帝终不改。吾以为使贽反国，而为鸱夷子皮浮舟而去，则其君臣之间，超然无后患，然后可以言智矣哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">蓍龟：</span>古代卜筮器物，此处比喻可作为借鉴的前事。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">鸱夷子皮：</span>范蠡离越退隐后所用的名号。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>皇帝出奔由于陈京、赵赞，陆贽被逐由于程异、裴延龄，祸患都来自搜括财利的臣子。陆贽之贤，皇帝并非不知道。皇帝从兴元回来，陆贽借事进言，齐桓公从莒入齐，霸业既成，管仲劝他不要忘记身在莒国的日子。卫献公从齐回到卫，境上迎接他的大夫，他握着对方的手和他们说话；到门口迎的，他只点头。警惕容易忘，骄心容易生，齐、卫两君是陛下的鉴戒。话说得切实，皇帝到底不改。我以为陆贽回国后若像范蠡那样泛舟而去，君臣之间便能超脱，不再有后患，那才可说是明智吧。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本“犹四五凶人”，四库本作“独四五凶人”。两者都在限制作乱首领数量。四库录文本多用“䞇”，本册依标点底本作“贽”。《新唐书·陆贽传》记他贬为忠州别驾，篇首“毙于”指受裴延龄排陷，终于贬所。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B705#%E9%99%B8%E8%B4%84">《历代论》卷5·陸贄</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B711">《栾城后集》卷11</a>：四库全书本，参校篇目及正文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

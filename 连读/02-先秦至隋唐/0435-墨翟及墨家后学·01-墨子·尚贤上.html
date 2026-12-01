@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="墨翟及墨家后学"/>
+<title>墨子·尚贤上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">墨子·尚贤上</h1>
+  <p class="book-meta">先秦　墨翟及墨家后学<span class="book-subtitle">《墨子·尚贤上／中／下》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《墨子·尚贤上／中／下》。从「怎样让贤良之士增多」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇 · 怎样让贤良之士增多</span></a></li><li><a href="#section-002"><span>上篇 · 让行义成为进身的共同条件</span></a></li><li><a href="#section-003"><span>上篇 · 人从哪里选出来</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇 · 怎样让贤良之士增多</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子墨子言曰：古者王公大人为政于国家者，皆欲国家之富，人民之众，刑政之治。然而不得富而得贫，不得众而得寡，不得治而得乱，则是本失其所欲，得其所恶，是其故何也？</p><p>子墨子言曰：是在王公大人为政于国家者，不能以尚贤事能为政也。是故国有贤良之士众，则国家之治厚；贤良之士寡，则国家之治薄。故大人之务，将在于众贤而已。</p><p>曰：然则众贤之术将柰何哉？子墨子言曰：譬若欲众其国之善射御之士者，必将富之贵之，敬之誉之，然后国之善射御之士将可得而众也。况又有贤良之士厚乎德行、辩乎言谈、博乎道术者乎？此固国家之珍，而社稷之佐也。亦必且富之贵之，敬之誉之，然后国之良士亦将可得而众也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">尚贤事能：</span>尊崇有德之人，任用有才之人。事能在这里指按其能力任事。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">射御：</span>射箭与驾车。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>墨先生说，从前治理国家的王公贵人，都盼望国富、人众、刑政有序。结果不但不富，反而穷，不但人不多，反而少，政事不治，反而乱。这恰好违背他们本来的愿望，得到最厌恶的结果。为什么？</p><p>墨先生说，原因在于执政的王公贵人不肯尊贤用能。国家有许多贤良的人，治理就稳固。贤良的人少，治理就薄弱。可见在位者该做的，就是让贤良之士多起来。</p><p>怎样让贤良之士多起来？墨先生说，好比想让国中善于射箭和驾车的人增多，必须让他们富足显贵、受到敬重和赞扬，国中擅长射箭驾车的人才会逐渐增多。何况德行深厚、能辨说、广通治道的贤人，他们本来就是国宝、政权的辅佐。也得给他们财富和地位、尊重和赞扬，国家的贤良之士才会多起来。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇 · 让行义成为进身的共同条件</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故古者圣王之为政也，言曰：「不义不富，不义不贵，不义不亲，不义不近。」是以国之富贵人闻之，皆退而谋曰：「始我所恃者，富贵也。今上举义不辟贫贱，然则我不可不为义。」亲者闻之，亦退而谋曰：「始我所恃者，亲也。今上举义不辟亲疏，然则我不可不为义。」近者闻之，亦退而谋曰：「始我所恃者，近也。今上举义不辟远近，然则我不可不为义。」远者闻之，亦退而谋曰：「我始以远为无恃。今上举义不辟远，然则我不可不为义。」逮至远鄙郊外之臣、阙庭庶子、国中之众、四鄙之萌人，闻之皆竞为义。是其故何也？曰：上之所以使下者，一物也；下之所以事上者，一术也。譬之富者，有高墙深宫，墙立既谨，上为凿一门。有盗人入，阖其自入而求之，盗其无自出。是其故何也，则上得要也。</p><p>故古者圣王之为政，列德而尚贤，虽在农与工肆之人，有能则举之，高予之爵，重予之禄，任之以事，断予之令，曰：「爵位不高则民弗敬，蓄禄不厚则民不信，政令不断则民不畏。」举三者授之贤者，非为贤赐也，欲其事之成。故当是时，以德就列，以官服事，以劳殿赏，量功而分禄。故官无常贵，而民无终贱。有能则举之，无能则下之。举公义，辟私怨，此若言之谓也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">辟：</span>通避。上举义不辟贫贱即举用行义者，不以出身低而排除。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">萌人：</span>百姓，萌通氓。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">工肆：</span>工匠作业的场所。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">断予之令：</span>给任事者以决断政令的权力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以古代圣王施政宣布，不合义的人，不让他富有，不让他显贵，不亲信，不让他接近。富贵的人听到便回去想，从前仰仗的是富贵，如今君主举用有义的人，不避贫贱，那我也得行义。亲族听见也回去想，从前仰仗的是亲近，如今君主举用有义的人，不避亲疏，我得行义。近处的人也这样想，从前仰仗住得近，如今君主任义不避远近，我也要行义。远处的人也这样想，从前因离得远没有依靠，如今君主任义不避远人，我也得行义。直到远方边鄙的臣下、宫廷的庶子、城中的人、边境的百姓，听说了都争相行义。这是为什么？因为上位者驱使众人用同一个标准，下面侍奉上位者也有同一条途径。好比富人有高墙深院，墙修整齐，只开一道门。若有盗贼进去，从他进入的门关住搜捕，他就无处出去。为什么呢？因为主人掌握了关键。</p><p>所以古代圣王施政，依德行排定职位，尊崇贤人。即使务农或在作坊，有才也举用。给他高位、厚禄，托付事务，授予决断政令的权力。因为地位不高，民众不尊敬。俸禄不厚，民众不信服。对政令没有决断权，民众不会敬畏。三项一并授给贤人，并非为了赏赐个人，而是想让他把事情办成。那时依德行列位，按官职任事，考核劳绩来定奖赏，衡量功劳分配俸禄。所以在职的没有永远尊贵的，百姓也没有一辈子卑贱的。有才就举用，无能就退下。任用合乎公义的人，排开私怨，说的就是这个。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上篇 · 人从哪里选出来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故古者尧举舜于服泽之阳，授之政，天下平；禹举益于阴方之中，授之政，九州成；汤举伊尹于庖厨之中，授之政，其谋得；文王举闳夭、泰顚于罝罔之中，授之政，西土服。故当是时，虽在于厚禄尊位之臣，莫不敬惧而施；虽在农与工肆之人，莫不竞劝而尚意。故士者，所以为辅相承嗣也。故得士则谋不困，体不劳，名立而功成，美章而恶不生，则由得士也。</p><p>是故子墨子言曰：得意，贤士不可不举；不得意，贤士不可不举。尚欲祖述尧舜禹汤之道，将不可不以尚贤。夫尚贤者，政之本也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">阳：</span>地名中的方位词，通常指山南或水北。这里按服泽的北面理解。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">罝罔：</span>捕兽的网，罔同网。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">承嗣：</span>此处指辅佐和承继事务。孙诒让指出，这里并不指后嗣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前尧从服泽北面举荐舜，把政务交给他，天下安定。禹从阴方中举荐益，交给他政务，九州治理有成。商汤从厨房里举荐伊尹，交给他政务，谋划合宜。周文王从设网狩猎的人中举荐闳夭、泰颠，交给他们政务，西方归服。那时即使位尊禄厚的臣子，也没有不谨慎勤勉的。农夫与作坊里的人也都竞相努力，立意向上。士是可以辅佐、承当事务的人。得到贤士，就能让谋划畅行，身不劳累，名声建立，功业做成，美德显扬，恶事不生。这是得到贤士的结果。</p><p>所以墨先生说，志向得到施展，贤士不可不举。志向未得到施展，贤士也不可不举。要继承尧、舜、禹、汤的治道，就不能不尊重贤人。尊崇贤人是治理的根本。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《墨子·尚贤上》。</p><p>组篇导读　《尚贤》三篇都讨论如何使贤能者得到任用。上篇讲用人的共同标准，中篇说明官位、俸禄和决断权为何须与职责相称，下篇以裁衣、治马、用人作对照，讨论人们如何回应奖惩。</p><p>组篇校读　底本为维基文库《墨子·尚贤》上、中、下三篇，全录分篇录文，转为简体。参校孙诒让《墨子闲诂》卷二。上篇篇首保留旧本「古者」，《闲诂》依《群书治要》作「今者」。中篇「者以贤者众」的第一个「者」，俞樾主张读作「是」，今译据之。下篇末段底本与《闲诂》所载校后语序相同。「灰于常阳」「乃热照无有及」等因字句难通，保留底本，并标出试译所在。各篇所引典籍文字，照本篇录文理解。</p><p>分节标题为编者所加。组篇词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%B0%9A%E8%B3%A2%E4%B8%8A">维基文库《墨子·尚賢上》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%B0%9A%E8%B3%A2%E4%B8%AD">维基文库《墨子·尚賢中》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%B0%9A%E8%B3%A2%E4%B8%8B">维基文库《墨子·尚賢下》</a>：底本录文</li><li><a href="https://ctext.org/mozi-jiangu/shang-xian-shang">孙诒让《墨子闲诂·尚贤上》</a>：对校篇首及「承嗣」</li><li><a href="https://ctext.org/mozi-jiangu/shang-xian-zhong/zh">孙诒让《墨子闲诂·尚贤中》</a>：参校「者以」</li><li><a href="https://ctext.org/mozi-jiangu/shang-xian-xia">孙诒让《墨子闲诂·尚贤下》</a>：参校篇末句序</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

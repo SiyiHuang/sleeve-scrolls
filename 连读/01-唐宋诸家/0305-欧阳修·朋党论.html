@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>朋党论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">朋党论</h1>
+  <p class="book-meta">北宋　欧阳修</p>
+  <p class="book-intro">欧阳修上奏主张辨别君子之朋与小人之朋。读他的历史举例，可以看出他以什么标准衡量朝臣之间的合作。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>真朋与伪朋</span></a></li><li><a href="#section-002"><span>任用贤士与清除清流</span></a></li><li><a href="#section-003"><span>辨明贤不肖</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">真朋与伪朋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻朋党之说，自古有之，惟幸人君辨其君子小人而已。大凡君子与君子，以同道为朋；小人与小人，以同利为朋。此自然之理也。</p><p>然臣谓小人无朋，惟君子则有之。其故何哉？小人所好者禄利也，所贪者财货也。当其同利之时，暂相党引以为朋者，伪也。及其见利而争先，或利尽而交疏，则反相贼害，虽其兄弟亲戚，不能相保。故臣谓小人无朋，其暂为朋者，伪也。</p><p>君子则不然，所守者道义，所行者忠信，所惜者名节。以之修身，则同道而相益；以之事国，则同心而共济。终始如一，此君子之朋也。故为人君者，但当退小人之伪朋，用君子之真朋，则天下治矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">朋党：</span>此篇总称因道义或利益而形成的群体，随后才区分其真伪。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">党引：</span>结党并相互引荐或援引。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">贼害：</span>加害。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">共济：</span>合力办成共同的事务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣听说关于朋党的议论自古就有，只希望君主分辨其中谁是君子、谁是小人。一般说来，君子彼此因奉行同一种道义而结为同伴，小人彼此因谋求同一种利益而结为同伴。这是自然的道理。</p><p>可是臣认为小人没有真正的同伴，只有君子有。这是为什么呢？小人喜好的是俸禄和利禄，贪求的是财货。利害一致时，他们暂且结党互相引荐，看起来成了同伴，其实是假的。见到利益争着抢先，或者利益到头、交情转淡，反而相互残害。哪怕是兄弟亲戚，也不能互相保全。因此臣说小人没有真正的同伴，暂时结成的朋党是假的。</p><p>君子的做法不同。他们守的是道义，行的是忠诚守信，珍惜的是声名和节操。拿这些原则修养自身，他们就能志同道合而互相增益。拿这些原则效力国家，他们就能协同一心，共同办成事情。从头到尾都一样，这就是君子的结合。所以做人君的，只要罢退小人的伪朋，任用君子的真朋，天下就能治理好。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">任用贤士与清除清流</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>尧之时，小人共工、讙兜等四人为一朋，君子八元、八凯十六人为一朋。舜佐尧，退四凶小人之朋，而进元、凯君子之朋，尧之天下大治。及舜自为天子，而皋、夔、稷、契等二十二人并列于朝，更相称美，更相推让，凡二十二人为一朋，而舜皆用之，天下亦大治。</p><p>《书》曰：「纣有臣亿万，惟亿万心。周有臣三千，惟一心。」纣之时，亿万人各异心，可谓不为朋矣，然纣以亡国。周武王之臣三千人为一大朋，而周用以兴。</p><p>后汉献帝时，尽取天下名士囚禁之，目为党人。及黄巾贼起，汉室大乱，后方悔悟，尽解党人而释之，然已无救矣。唐之晚年，渐起朋党之论，及昭宗时，尽杀朝之名士，或投之黄河，曰：「此辈清流，可投浊流。」而唐遂亡矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">八元、八凯：</span>古史传说中贤才各八人，凯同“恺”。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">四凶：</span>此处承接共工、讙兜等四人。不同先秦文献的“四凶”合称及名单有差别。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">皋、夔、稷、契：</span>分别指皋陶、夔、后稷、契。这里的“契”读 xiè。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">黄巾贼：</span>汉末以张角为首而起兵的黄巾军。“贼”是作者所用史家称谓。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">清流、浊流：</span>清流指以名节自许的士人。浊流在这句里以浑浊的黄河为双关。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>尧的时候，小人共工、讙兜等四个人结成一朋，君子八元、八凯十六个人结成一朋。舜辅佐尧，罢退四个凶人的小人之朋，提拔八元、八凯的君子之朋，尧的天下治理得很好。等舜自己当天子，皋陶、夔、后稷、契等二十二人一同在朝任职，互相称赞，互相推举、礼让。这二十二人结成一朋，舜都任用了他们，天下也治理得很好。</p><p>《尚书》说：「商纣王有臣子亿万，就有亿万条心。周有臣子三千，却只有一条心。」纣王那时，亿万人各有各的心思，可以说不结朋了，可纣王因此亡国。周武王的三千名臣子结成一个大群体，周凭这个兴盛起来。</p><p>文章所说的后汉献帝时，朝廷把天下名士全抓起来囚禁，指他们为党人。到黄巾起兵，汉朝大乱，后来才醒悟，把党禁全部解除并释放了这些人，可那时已经无可挽救了。唐朝末年，朋党的议论逐渐兴起，到了所谓昭宗时期，朝廷名士惨遭杀害，有的被丢进黄河。有人说：「这帮人是清流，可以投到浊流里去。」唐朝便灭亡了。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">辨明贤不肖</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫前世之主，能使人人异心不为朋，莫如纣；能禁绝善人为朋，莫如汉献帝；能诛戮清流之朋，莫如唐昭宗之世，然皆乱亡其国。更相称美推让而不自疑，莫如舜之二十二臣，舜亦不疑而皆用之。然而后世不诮舜为二十二人朋党所欺，而称舜为聪明之圣者，以辨君子与小人也。周武之世，举其国之臣三千人共为一朋，自古为朋之多且大莫如周，然周用此以兴者，善人虽多而不厌也。夫兴亡治乱之迹，为人君者可以鉴矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">诮：</span>讥讽、责怪。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">聪明：</span>本指耳聪目明，此处指善于观察和判断。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">厌：</span>满足，此处“不厌”即不以为足、不嫌多。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去的君主中，最能让人人各怀心思而不结朋的，没有超过纣王的。最能禁止好人结朋的，没有超过汉献帝的。诛灭清流之朋最厉害的，没有超过唐昭宗那个时代的。可他们都让国家陷于动乱并走向灭亡。能互相赞扬、推举礼让而不疑忌的，没有超过舜的二十二名臣子的，舜也毫不怀疑地任用了他们。后人没有讥笑舜给这二十二人的朋党欺骗了，反而称他是耳聪目明的圣人，因为他能辨别君子和小人。周武王的时候，全国三千名臣子合起来成为一朋，自古结朋的人数之多、规模之大，没有超过周朝的。周却依靠这个而兴盛，因为好人再多，周也不嫌多。国家兴亡治乱的这些往事，做君主的可以把它们当作镜鉴了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以识典古籍《欧阳文忠公文集》所载《朋党论》为底本，参校维基文库单篇。底本有「禄利」「所行者忠信」「夫兴亡治乱之迹」，对校文作「利禄」「所行者忠义」「嗟乎！治乱兴亡之迹」。采用底本「忠信」，使道义与践行忠诚守信分列。</p><p>本文把东汉党锢列在「献帝时」，而《后汉书·党锢列传》所记两次党锢始于桓帝、灵帝，黄巾起时解除党禁亦在灵帝时。又以「昭宗时」概括唐末诛戮清流，白马驿之祸实际在哀帝时。本文按奏议原文保留叙述，译文照原句理解，史实差异单列于此。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6f8bstnp">《欧阳文忠公文集·朋党论》</a>：识典古籍录文，本册所据</li><li><a href="https://zh.wikisource.org/wiki/%E6%9C%8B%E9%BB%A8%E8%AB%96_%28%E6%AD%90%E9%99%BD%E8%84%A9%29">《朋党论》</a>：维基文库单篇，对校</li><li><a href="https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B767">《后汉书》卷六十七《党锢列传》</a>：核查东汉党锢及赦免的时序</li><li><a href="https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2/%E5%8D%B735">《新五代史》卷三十五</a>：欧阳修另叙白马驿之祸，核查上奏文中的历史举例</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

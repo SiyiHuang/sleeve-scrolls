@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>论正体之道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论正体之道</h1>
+  <p class="book-meta">南宋　陈亮<span class="book-subtitle">《中兴五论》组篇之 6／6</span></p>
+  <p class="book-intro">本篇属于指南所列《中兴五论》。从「论正体之道」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>论正体之道</span></a></li><li><a href="#section-002"><span>论正体之道｜和议中君臣各有所任</span></a></li><li><a href="#section-003"><span>论正体之道｜君主有大计，大臣有担当</span></a></li><li><a href="#section-004"><span>论正体之道｜附记 追思进论经过</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">论正体之道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻君以仁为体，臣以忠为体。徧覆包含，如天地之大，仁也。公家之事，知无不为，忠也。故君行恩而臣行令。庆历间，杜衍辅政，遇有内降，辄封还之。仁宗以「杜衍不可」告之，而止者，又多于所封还。治平初，任守忠离间两宫，韩琦乘间开悟上心，斥之远方，仍放谢辞，即日押出国门。君当其善，臣当其怨，君臣之体也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">内降：</span>未经常规程序，直接自宫中发下的诏令。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">任守忠：</span>北宋宦官。治平时两宫指宋英宗与曹太后。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">谢辞：</span>离京赴任、贬谪等事中，向皇帝谢恩辞行。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣听说君主以仁爱为本，臣子以忠诚为本。像广大的天地一样，普遍庇护、包容万物，是仁。国家公事，只要知道该做，就没有不去做的，是忠。所以君主施恩，臣下执行法令。庆历年间杜衍辅政，遇到从宫中直接下来的命令，往往封还。仁宗把「杜衍认为不可」作为答复、据此取消的命令，还多于杜衍亲手封还的。治平初年，任守忠离间两宫，韩琦借机会开导君主，把任守忠斥往远方，又免了离任谢辞，当天就把他押出京城。善名由君主承担，怨责由臣下承受，这就是君臣各自的本分。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">论正体之道｜和议中君臣各有所任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>澶渊之役，自寇准而下，均欲追战，章圣皇帝独恻然许和。及其议岁币也，章圣不欲深较，而准戒曹利用以不得过三十万。天圣初，契丹借兵伐高丽，明肃太后微许其使，吕夷简坚以为不可而塞之。其后刘六符来求割地，夷简召至殿庐，以言折之。君任其美，臣任其责，君臣之体也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">章圣皇帝：</span>北宋真宗。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">明肃太后：</span>即刘太后，仁宗前期曾垂帘听政。天圣为仁宗年号。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">曹利用、刘六符：</span>前者为宋方澶渊议和使臣，后者为辽方使臣。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">殿庐：</span>殿旁可以候朝、议事的房舍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>澶渊战事时，寇准以下都想追击，独真宗皇帝心怀怜悯，准许议和。谈到每年给对方的岁币，真宗不想计较太深，寇准却告诫曹利用，商定的数目不能超过三十万。天圣初年，契丹借兵去攻高丽，明肃太后稍表同意，吕夷简却坚决认为不可，挡下了请求。后来刘六符来求割地，吕夷简把他召到殿旁官署，出言驳回。美名由君主承担，责难由臣下承担，这就是君臣的本分。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">论正体之道｜君主有大计，大臣有担当</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今则不然，陛下锐意于有为，不顾浮议，而群臣持禄固位，多务收恩。陛下慨然立计，不屈强敌；而群臣动欲随顺，图塞溪壑。使陛下孤立以主大计，群臣安坐而窃美名，是尚为得君臣之体乎？臣愿陛下总揽大柄，端己责成，畏天爱民，以德自护，明诏大臣，使当大任，不辞小怨，不辞大艰，使天下戴陛下之恩，而严大臣之执守，敌人服陛下之德，而惮大臣之忠果，则何事之不济，何功之不成！此祖宗养人心以行德义，正君臣之体，而为百世不易之家法也。故愿陛下仰法祖宗，而大臣以寇准、吕夷简、杜衍、韩琦为法，天下有不足为者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">收恩：</span>收取施恩给人所带来的声望。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">图塞溪壑：</span>谋求用财物满足对方像沟壑一样难以填满的贪欲。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">端己责成：</span>端正自身，并要求受委任的人对结果负责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>眼下却不是这样。陛下锐意作为，不顾浮议，群臣却保住俸禄、稳住职位，往往忙于收取施恩的声名。陛下慨然确立大计，不肯向强敌退让，群臣动辄想顺从强敌，谋求用财物填其沟壑般的欲望。让陛下孤身主持大计，群臣安坐而窃取美名，还能算恰当的君臣本分吗？臣愿陛下总揽大权，端正自身，让所委任的人办出结果。敬畏上天，爱护百姓，以德自持。明白诏告大臣，让他们担起重任，不推辞小的怨责，不推辞大的艰难。让天下人蒙受陛下恩泽，又尊重臣下所坚持的法度。让敌人心服陛下的德行，又畏惧大臣忠诚果决。这样又有什么事不能办成、什么功业不能成就？这就是祖宗培养人心以推行德义、端正君臣各自职责的办法，是百世不变的祖传准则。愿陛下效法祖宗，大臣效法寇准、吕夷简、杜衍、韩琦，天下的事也就没有什么难办的了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">论正体之道｜附记 追思进论经过</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>此己丑岁余所上之论也。距今能几时，发故箧读之，已如隔世。追思十八九岁时，慨然有经略四方之志。酒酣，语及陈元龙、周公瑾事，则抵掌叫呼以为乐。间关世途，毁誉率过其实，虽或悔恨，而胸中耿耿者终未下脐也。一日读杨龟山语录，谓人住得然后可以有为，才智之士，非有学力，却住不得。不觉恍然自失。然犹上此论，无所遇，而杜门之计始决，于是首尾盖十年矣。虚气之不易平也如此。孟子曰：诡遇而得禽，虽若丘陵弗为。自视其几矣。又曰：五谷者，种之美者也，苟为不熟，不如荑稗。岂不为大忧乎？引笔识之，掩卷兀坐者良久。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">己丑：</span>依孝宗即位年及「今八年」推为乾道五年（1169）。四库电子本作「已丑」，影本作「己丑」。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">陈元龙、周公瑾：</span>东汉末陈登字元龙，周瑜字公瑾。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">杨龟山：</span>北宋杨时，号龟山。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">诡遇、荑稗：</span>都是《孟子》语。诡遇指不按正道猎取，荑、稗为可用来同成熟五谷比较的草类。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这是我己丑年呈上的奏论。到现在才隔了多久，打开旧书箱读它，已像隔了一世。回想十八九岁时，慨然有经营四方的志向。酒喝得尽兴，说到陈元龙、周公瑾的事，就拍手呼喊，以此为乐。后来在世途上辗转艰难，毁谤或称誉多越过实际。虽然有时悔恨，胸中这一念梗梗在怀，始终没沉静下来。有一天读杨龟山语录，说人要先能使自己定得住，才可以有所作为。有才智的人，若没有为学的功夫，反而定不住。我不觉恍然自失。不过到底还是呈上了这组奏论，没有遇到赏识，然后才下定闭门的决心，前后已大约十年。浮躁之气多么难平定，竟是这样。孟子说，用不正当的办法猎取禽兽，哪怕所得堆得像丘陵也不做。照见自己的隐微心迹，大概有几分接近这话所说的问题了。孟子又说，五谷的品种本来很好，如果不成熟，还不如荑草、稗草。这岂不大可忧虑？我提笔记下，合上书卷，独自静坐了很久。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《论正体之道》。</p><p>组篇导读　陈亮在序中提出，治国有大体，谋敌有大略。五篇分别讨论中兴全局、以诚任人、君主掌要、激励群臣、厘清君臣责任。组末附陈亮自跋。</p><p>组篇校读　据《四库全书》本《龙川集》卷二，参校《龙川文集》影印第21至30页（所链 PDF 第79–88页）与史朝富编刻《龙川先生文集》。影本卷二先以「中兴论」总标这一组文章，下列《中兴五论序》和五篇正文，末附陈亮自跋。组篇照此篇界。四库所改「敌主」「边地」「外裔」等称谓，保留底本；影本分别用「虏酋」「狄」「夷狄」。据影本校「可跷足」「纵虏人」「及光、黄」「荆襄之帅」「四川之帅」「臣謏人也」「己丑岁」「自视其几矣」等。最后一篇附记两处引《孟子》的句子见影本，史朝富本录文第二引有漏。段标题为编者所加。正文关于军队进退属于陈亮就宋、金战局提出的历史设想。</p><p>注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SK2596/chapter/1k0aua3jiehvt">四库本《龙川集》卷二《中兴五论序》</a>：底本，后续篇章可逐篇导航</li><li><a href="https://www.shidianguji.com/book/SK2596/chapter/1k0aua3jieuix">四库本《龙川集》卷二《中兴论》</a>：首篇底本</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/3/3c/SSID-13149741_%E9%BE%8D%E5%B7%9D%E6%96%87%E9%9B%86_1.pdf#page=79">《龙川文集》卷二影印</a>：第79–88页存五篇、序、跋</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902346848044/chapter/1lozqgb9mep0o">明刊《龙川先生文集》卷二</a>：篇界与传本参校</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%AE%8B%E5%8F%B2/%E5%8D%B7436#%E9%99%B3%E4%BA%AE">《宋史》卷四百三十六《陈亮传》</a>：记《中兴五论》呈进及不得答复</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李世民"/>
+<title>帝范·建亲 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">帝范·建亲</h1>
+  <p class="book-meta">唐　李世民</p>
+  <p class="book-intro">本篇从周、秦、汉、魏的宗室制度得失入手，向太子李治说明怎样让宗亲辅卫朝廷，又节制其权势。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>分守天下，亲疏相持</span></a></li><li><a href="#section-002"><span>封国势力的两端</span></a></li><li><a href="#section-003"><span>博达施政，敦睦九族</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">分守天下，亲疏相持</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫六合旷道，大宝重任。旷道不可偏制，故与人共理之；重任不可独居，故与人共守之。是以封建亲戚，以为藩卫，安危同力，盛衰一心。远近相持，亲疏两用。并兼路塞，逆节不生。昔周之兴也，割裂山河，分王宗族。内有晋郑之辅，外有鲁卫之虞。故卜祚灵长，历年数百。秦之季也，弃淳于之策，纳李斯之谋。不亲其亲，独智其智，颠覆莫恃，二世而亡。斯岂非枝叶不疏，则根柢难拔；股肱既殒，则心腹无依者哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">六合：</span>天地和东西南北四方，泛指天下。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">大宝：</span>帝王之位。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">虞：</span>防备、护卫。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">卜祚：</span>以占卜问国运，此处指帝业的年祚。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">淳于：</span>淳于越，以封建子弟、功臣为守国之策。李斯主张维持郡县。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">股肱：</span>大腿与胳膊，喻君主赖以任事的屏障和辅臣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天地四方是广大的治理范围，帝位是沉重的责任。范围太广，不能由一人包揽，所以和别人共同治理；责任太重，不能由一人独担，所以同别人一起守成。于是分封宗亲，作为王室的屏障。安危之时都共同出力，兴盛衰微都同心一致。远近相互扶持，亲近和疏远者兼用。兼并的道路堵住了，叛逆之事就不会发生。昔日周兴起时划分山河，分封宗族为诸侯。在内有晋、郑辅助，在外有鲁、卫护卫，因此国运长久，延续数百年。秦朝末期，舍弃淳于越的建议，采纳李斯的主张，不亲近宗亲，独信自己的见识，国家将倾覆时无可依仗，到了第二代便灭亡了。这正说明，枝叶还茂盛，根就难以拔起，辅弼已丧失，君主便失去了凭依。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">封国势力的两端</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉初定关中，诫亡秦之失策，广封懿亲，过于古制。大则专都偶国，小则跨郡连州。末大则危，尾大难掉。六王怀叛逆之志，七国受鈇钺之诛。此皆地广兵强积势之所致也。魏武创业，暗于远图。子弟无封户之人，宗室无立锥之地。外无维城以自固，内无盘石以为基。遂乃大器保于他人，社稷亡于异姓。语曰：「流尽其源竭，条落则根枯。」此之谓也。</p><p>夫封之太强，则为噬脐之患；致之太弱则无固本之基。由此而言，莫若众建宗亲而少力。使轻重相镇，忧乐是同。则上无猜忌之心，下无侵冤之虑。此封建之鉴也。斯二者，安国之基。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">偶国：</span>势力足以与朝廷相匹。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">尾大难掉：</span>《左传·昭公十一年》有「末大必折，尾大不掉」。掉是摇动。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">六王、七国：</span>指汉景帝时吴楚七国之乱。六王指吴王之外相应的六国之王。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">鈇钺：</span>刑斧，借指刑诛。鈇读 fū。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">维城：</span>《诗经·大雅·板》有「宗子维城」，以宗室为屏障。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">噬脐：</span>自己咬自己的肚脐，喻追悔不及。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉朝刚平定关中时，把亡秦的失策当作教训，广封亲族，超过了古代的制度。大的封国独占大都，足与朝廷相匹敌，小的封国也跨郡连州。枝梢太大，根干便危险；尾巴过大，便难以摆动。六王心怀叛逆，七国遭到诛讨。这都是因为封地广大、军队强盛，势力逐步积累的结果。魏武帝开创基业，却没有看清长远之计。他的子弟没有实际归辖的封户，宗室没有一小块立足之地。外面没有藩屏可以自保，内部没有稳固如巨石的基业，结果朝廷大权落在他人手中，国家被异姓夺走。俗话说：「水流尽了，原来是源头枯竭；枝条凋落，根也随之枯萎。」说的就是这个道理。</p><p>给宗亲的封国太强大，就会酿成后悔莫及的灾祸；使封国太弱，又失去稳固王室的基础。这样看来，最好多封宗亲而使每一国的势力都有限，使强弱相互制衡，忧患与安乐共同承受。这样，君上不猜忌封国，封国也没有蒙受侵凌冤屈的顾虑。这是实行封建所应汲取的教训。过强过弱两端都要防范，安国才有根基。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">博达施政，敦睦九族</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君德之宏，唯资博达。设分县教，以术化人。应务适时，以道制物。</p><p>术以神隐为妙，道以光大为功。括苍旻以体心，则人仰之而不测；包厚地以为量，则人循之而无端。荡荡难名，宜其宏远。且敦穆九族，放勋流美于前；克谐烝乂，重华垂誉于后。无以奸破义，无以疏间亲。察之以德，则邦家俱泰，骨肉无虞，良为美矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">县教：</span>县读 xuán，同「悬」，公布教令。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">苍旻：</span>苍天。旻读 mín。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">放勋、重华：</span>前者为帝尧名，后者为帝舜名。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">克谐烝乂：</span>本《尚书·尧典》关于舜能以孝使家庭和谐的叙述。克，能；谐，和谐；烝乂，进于善治。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君主之德要弘大，全靠宽广通达。确立各种名分，公开发布教令，凭治术教化人。处理事务顺应时宜，用合乎道理的原则规范各种事情。</p><p>治术以精妙隐微为长，治道以广被万物为功。取苍天的广大来体会应有的胸怀，人们仰望它而无从测量；取厚地的广博作为度量，人们沿着它寻行而找不到尽头。这样浩荡无从形容，自然宏大深远。尧亲厚和睦九族，美德早已流传；舜能以孝感化一家，使之和顺向善，美誉也垂于后世。不要让奸邪破坏道义，不要让疏远的人离间亲族。以德来审察处理这些事，邦国和家族就都安泰，骨肉之间也可以免于忧患，实在是美事。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《帝范》「建亲第二」为底本，以四库全书本卷一及所附旧注对校。「盛哀」从四库本「盛衰」，「诚亡秦之失策」从四库本「诫亡秦之失策」。保留「县教」的「县」，读如「悬」。</p><p>周秦兴亡与宗室强弱的联系是李世民的政治解释。篇中「魏武」为曹操，曹魏正式代汉是在曹丕时，此处说他奠基。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E5%B8%9D%E7%AF%84">《帝范》〈建亲第二〉单篇录文</a>：底本</li><li><a href="https://zh.wikisource.org/wiki/%E5%B8%9D%E7%AF%84_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B71">四库全书本《帝范》卷一</a>：对校及旧注</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

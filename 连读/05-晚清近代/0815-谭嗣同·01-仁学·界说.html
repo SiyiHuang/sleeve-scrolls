@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="谭嗣同"/>
+<title>仁学·界说 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">仁学·界说</h1>
+  <p class="book-meta">清　谭嗣同<span class="book-subtitle">《仁学》组篇之 1／8</span></p>
+  <p class="book-intro">本篇属于指南所列《仁学》。从「仁、通与平等」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>《界说》第一至十二条 · 仁、通与平等</span></a></li><li><a href="#section-002"><span>《界说》第十三至二十二条 · 生灭与破对待</span></a></li><li><a href="#section-003"><span>《界说》第二十三条 · 以代数演生灭</span></a></li><li><a href="#section-004"><span>《界说》第二十四至二十七条 · 仁学的读书范围</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">《界说》第一至十二条 · 仁、通与平等</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>一、仁以通为第一义。以太也，电也，心力也，皆指出所以通之具。</p><p>二、以太也，电也，粗浅之具也，借其名以质心力。</p><p>三、通之义，以「道通为一」为最浑括。</p><p>四、通有四义：中外通，多取其义于《春秋》，以太平世远近大小若一故也；上下通，男女内外通，多取其义于《易》，以阳下阴吉，阴下阳吝，《泰》、《否》之类故也；人我通，多取其义于佛经，以「无人相，无我相」故也。</p><p>五、「仁」亦名也，然不可以名名也。恶名名者，故恶名；知恶名，几无仁学。</p><p>六、不识仁，故为名乱；乱于名，故不通。</p><p>七、通之象为平等。</p><p>八、通则必尊灵魂；平等则体魄可为灵魂。</p><p>九、灵魂，智慧之属也；体魄，业识之属也。</p><p>十、智慧生于仁。</p><p>十一、仁为天地万物之源，故唯心，故唯识。</p><p>十二、仁者寂然不动，感而遂通天下之故。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">以太：</span>十九世纪物理学曾设想以太是光等波动传递的介质。谭用以太、电类比心力。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">道通为一：</span>语出《庄子·齐物论》，说由道来看，万物相通为一。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">泰、否：</span>《易》二卦。泰为乾下坤上，天地相交。否为坤下乾上，天地不交。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">无人相，无我相：</span>《金刚经》有「无我相、无人相、无众生相、无寿者相」等语。相指被执为固定实有的分别。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">业识：</span>佛教语，指随业而起、染着分别的识。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">感而遂通：</span>用《周易·系辞上》之语。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>一、仁的首要意义是通达。以太、电和心的力量，都提示了使万物相通的媒介。</p><p>二、以太和电是比较浅近的媒介。借它们的名称，使人对心的力量有个可以凭据的理解。</p><p>三、说到通，以「从道来看，万物相通为一」这一句话包举得最完整。</p><p>四、通有四层意思。中国与外国相通，多取义于《春秋》，因为在太平之世，远近、大小都同等看待。上与下相通，男女之间和内外相通，多取义于《易》，因为阳居阴下为吉，阴居阳下则难行，例如泰卦和否卦。人与我相通，多取义于佛经，因为不执著于人相，也不执著于我相。</p><p>五、「仁」也是一个名称，然而不能用名称去限定它。厌恶以名强加限定的人，因而也厌恶这些名称。懂得放下名称，也就近于可以不立一门叫作「仁学」的学说了。</p><p>六、不识得仁，就会被名称搅乱。被名称搅乱，就不能相通。</p><p>七、通所表现出来的是平等。</p><p>八、能通，就一定会尊重灵魂。达到平等，连形体也可以取得和灵魂同等的地位。</p><p>九、灵魂属于智慧一类，形体属于随业而起的识一类。</p><p>十、智慧从仁生出。</p><p>十一、仁是天地万物的根源，所以说唯心，也所以说唯识。</p><p>十二、仁寂静而不动，一有所感应，便贯通天下万事万物的道理。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">《界说》第十三至二十二条 · 生灭与破对待</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>十三、不生不灭，仁之体。</p><p>十四、不生与不灭平等，则生与灭平等，生灭与不生不灭亦平等。</p><p>十五、生近于新，灭近于逝；新与逝平等，故过去与未来平等。</p><p>十六、有过去，有未来，无现在；过去、未来皆现在。</p><p>十七、仁一而已；凡对待之词，皆当破之。</p><p>十八、破对待，当参伍错综其对待。</p><p>十九、参伍错综其对待，故迷而不知平等。</p><p>二十、参伍错综其对待，然后平等。</p><p>二一、无对待，然后平等。</p><p>二二、无无，然后平等。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">不生不灭：</span>佛教用语。此处指仁本体本无生灭，后文据此消解生与灭作为固定两端的分别。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">参伍错综：</span>语本《周易·系辞上》「参伍以变，错综其数」。这里说把成对的分别交互互参，穷究其相待关系。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">无无：</span>连执著于一个「无」也去掉。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>十三、不生不灭，是仁的本体。</p><p>十四、不生和不灭平等，那么生和灭平等，生灭和不生不灭也平等。</p><p>十五、生近于新来，灭近于逝去。新来和逝去平等，所以过去和未来平等。</p><p>十六、可以说有过去、有未来，而没有可以孤立出来的现在。过去和未来又都可以成为现在。</p><p>十七、仁只有一个。凡把事物划为彼此对立、相待而立的说法，都应当打破。</p><p>十八、要打破对立，应当把相对的两端反复参照、交错考察。</p><p>十九、相对的两端交错纠结，所以人容易迷惑，看不出它们的平等。</p><p>二十、把相对的两端反复参照、交错推究，才能通到平等。</p><p>二十一、去掉对立，才能平等。</p><p>二十二、连对「无」的执著也去掉，才能平等。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">《界说》第二十三条 · 以代数演生灭</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>二三、平等生万化，代数之方程式是也。其为物不贰，故生物不测。不贰则无对待，不测则参伍错综其对待。代数如权衡然，参伍错综之不已，必平等，则无无。</p><p>试依第十四条「不生与不灭平等，则生与灭平等，生灭与不生不灭亦平等」之理，用代数演之。命生为甲，命灭为乙，不字为乘数，列式如左。</p><p>甲＝生</p><p>乙＝灭</p><p>乘＝不</p><p>不×甲＝不×乙</p><p>乙＝（不×乙）／不</p><p>甲乙＝（不×乙）（不×甲）／（不不）</p><p>不×（甲乙）＝不×乙不×甲</p><p>不×（甲乙）＝不×（乙甲）</p><p>甲乙＝乙甲</p><p>甲＝二乙甲</p><p>乙＝二甲乙</p><p>甲＝乙</p><p>不×甲不×乙＝不×乙不×甲</p><p>不×乙＝二不×乙不×甲</p><p>不×乙＝二不×甲不×乙</p><p>不×甲甲＝不×乙乙</p><p>不×甲＝不×〔乙〕甲</p><p>甲＝不×乙〔乙〕不×甲</p><p>乙＝不×甲〔甲〕不×乙</p><p>乙甲＝不×甲不×乙</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">权衡：</span>秤锤与秤杆。作者以天平两端平衡比拟方程两边相等。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">图式转录：</span>二十行算式据国家图书馆藏本扫描第17—18页转录。将分数横线写作「／」，以圆括号表示部分分组，以〔〕表示原印方框标记的单字。原印上下横线与部分分组的细竖线见影印。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>二十三、平等能够生出万般变化，代数的方程式就是例子。它本身没有彼此相分的两体，所生发的东西却不可穷尽。没有两体，就没有固定的对立。变化无穷，则让我们看到相对两端的种种交错。代数好比秤，交错推求下去，两边终归平衡，连对「无」的执著也消除了。</p><p>试按第十四条所说的道理，用代数来演示。设生为甲，灭为乙，把「不」当成乘数，列式如下。</p><p>甲＝生</p><p>乙＝灭</p><p>乘＝不</p><p>不×甲＝不×乙</p><p>乙＝（不×乙）／不</p><p>甲乙＝（不×乙）（不×甲）／（不不）</p><p>不×（甲乙）＝不×乙不×甲</p><p>不×（甲乙）＝不×（乙甲）</p><p>甲乙＝乙甲</p><p>甲＝二乙甲</p><p>乙＝二甲乙</p><p>甲＝乙</p><p>不×甲不×乙＝不×乙不×甲</p><p>不×乙＝二不×乙不×甲</p><p>不×乙＝二不×甲不×乙</p><p>不×甲甲＝不×乙乙</p><p>不×甲＝不×〔乙〕甲</p><p>甲＝不×乙〔乙〕不×甲</p><p>乙＝不×甲〔甲〕不×乙</p><p>乙甲＝不×甲不×乙</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">《界说》第二十四至二十七条 · 仁学的读书范围</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>二四、平等者，致一之谓也。一则通矣，通则仁矣。</p><p>二五、凡为仁学者，于佛书当通《华严》及心宗、相宗之书；于西书当通《新约》及算学、格致、社会学之书；于中国书当通《易》、《春秋公羊传》、《论语》、《礼记》、《孟子》、《庄子》、《墨子》、《史记》，及陶渊明、周茂叔、张横渠、陆子静、王阳明、王船山、黄梨洲之书。</p><p>二六、算学即不深，而不可不习几何学，盖论事办事之条段在是矣。</p><p>二七、格致即不精，而不可不知天文、地舆、全体、心灵四学，盖群学群教之门径在是矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">心宗、相宗：</span>这里的心宗指重在明心见性的禅宗，相宗指研求诸法相状与识的唯识一系。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">公羊传：</span>解释《春秋》的三传之一。近代今文经学家常引其据乱、升平、太平三世说。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">六位儒者：</span>周茂叔为周敦颐，张横渠为张载，陆子静为陆九渊，王阳明为王守仁，王船山为王夫之，黄梨洲为黄宗羲。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">格致、全体、心灵：</span>格致在晚清常指自然科学。全体、心灵约指研究人体形体或机能的学问、研究心智的学问。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>二十四、平等，就是使所分别的归到一体。归到一体就能通，能通就是仁。</p><p>二十五、研究仁学的人，在佛书中应通晓《华严经》和禅宗、唯识一系的书。在西书中应通晓《新约》和数学、自然科学、社会学的书。在中国的书中应通晓《易》《春秋公羊传》《论语》《礼记》《孟子》《庄子》《墨子》《史记》，以及陶渊明、周敦颐、张载、陆九渊、王守仁、王夫之、黄宗羲的著作。</p><p>二十六、数学即使学得不深，也必须学几何，因为讨论和处理事情所需的步骤条理，可以从中学到。</p><p>二十七、自然科学即使学得不精，也必须了解天文、地理、人体和心智四门学问，因为它们是进入各门学问和各种教说的途径。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《仁学·界说》。</p><p>组篇导读　谭嗣同从「仁以通为第一义」出发，以平等为通之象，由此重估君臣、父子与夫妇关系。这里全收《界说》二十七条，选收卷上第八、二十九、三十篇与卷下第三十一、三十七、三十八、四十一篇，每篇均收全文。可将第二十九篇引录、反驳的君臣民三句与韩愈《原道》对读，再读第三十一篇所谓「君末也，民本也」。</p><p>组篇校读　指南要求《界说》及政治相关篇章，未指定篇号。所选七篇按原书次序排列，涉及名教、君统、君的公举公废、三纲、交友自主与兴学民权。</p><p>据维基文库《仁学》录文整理，以国家图书馆藏《仁学》影印核补《界说》第二十三条的图式，并在所选政治篇章中抽校明显误字。原本纵排，原文简体横排。原书无组篇小标题，标题和分段由整理者所加。</p><p>原文有关孔学传承、王朝兴亡、族群和欧洲宗教政治的说法，属于谭在晚清的论辩。今译依原意，注释说明典故与必要的历史背景。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/仁學界說">维基文库《仁学界说》</a>：正文二十七条的工作录文，代数图式另参纸本。</li><li><a href="https://zh.wikisource.org/zh-hant/仁學/1">维基文库《仁学》卷上</a>：第八、二十九、三十篇正文及篇次。</li><li><a href="https://zh.wikisource.org/zh-hant/仁學/2">维基文库《仁学》卷下</a>：第三十一、三十七、三十八、四十一篇正文及篇次。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/c/c9/NLC416-15jh008538-76105_%E4%BB%81%E5%AD%B8.pdf#page=17">国家图书馆藏《仁学》影印</a>：核补《界说》代数算式，见扫描件第17—18页（原书第3—4页）。并参见第76—80页校第二十九、三十篇人名及误字。</li><li><a href="https://ctext.org/wiki.pl?if=gb&amp;res=84836">中国哲学书电子化计划《仁学》</a>：国民报社本的卷次与文字参照。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

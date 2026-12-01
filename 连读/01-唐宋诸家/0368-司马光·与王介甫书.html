@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="司马光"/>
+<title>与王介甫书 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAU4AA8AAAAACigAAATmAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYRGGyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGGx0JSB4Hdgz5IpRMdUKk5Z7P+x7vTfpAYoD0SaRbd9arNd0kJQes2i0iPOwnF7j9+bsvkGRhajwq0akxFQYJcne/Z31PIKitUFrKGXe1pvZ2TkVlXsjQ+J8IF2UjXFz2QvsbACqDRPCsG6NKChWgqq58YVqhbR/qrJKZMaPUSU3P2bVvAgEggxq2JEhHRM2tQV3v9eIwMNooBgOzVIahTgkhljBevEu1hAEpAAAKCRgpUeHpIXC3KUBFjhtEPATCheGrpkACWpJqyx3Tvnha2MQeJ2SinmtEgQVOdMwSeDl6AhIUhBCtpGbNq4ZUozOzyqr/QROSZgng9XmD6QpGvCHhjShvzPE6EoKdAnfI72/hn5eSRnboPqsVjA0BoqhQwi4ps6sKlnyFggW7oYpUQqSUyvsft1x5xS/0DteSosXex3CciShPObQZ/bCpG6UPVdMp2zqZSNyK/wapqhpf4wi8TtOJbbIaWKgHoduH6eHorkitntlY/Y/G1uChP7aC+Mf3/68CgP4FCCghdL7SU/6j5pWSu3FbC08f16k/Gnk18YAMW1+rGc+XXJcWOlm/ZrKw7kp40v9QwvdQ5Mddti7ywV0TucvS/9L/1ZvK3WHfNOOYv/SoYFXnI1jmLx9e0zq/n3lf2v91CQuWYbJCl1T0ip47RkuvTl+qf2nlVqY417hnTtPCgcUy5lMnD3Ze7zyO6ndOnr3OmHWxqBvSSqCEyKryJgpWc/g+Nd4UTx1W+zug8VtzkZ6jzjG5dCqbeE2YKK8p1EZ/mwmVUsV9Owebq+8ZOrdOnTy/U3/dzrq2Z+PSO6+HmbL+bxY5Z8494xmrFm2bt1Jm1EKwGxcU9AUJ73kHYo1r13Su7FkkIw8CQA4GCgWa7GNpkAAAUQQAMA9HmGjSskN2yA7ZITt26ogG8DDH3SdzIAnQaTQHgHj8K1KElogEUHlJHKwyWIzotjgJQ/Xp/gjXIk4BJKYQEwAIAFBj+hKAiRQQgGsBAKAAOAAaQiCWlgQTkBBkJOKJIsDtuAMCAPBWSqQSn5zJLU4P+CXDcW8B4MWeWZ7mI7V/N3eViwWAA0XAKRJT/r8BAvzBXlFeBQFwIEJShXoppAAKQBZtQiASsgAywK2LwMKai0IJPVs5aquE6ZJEhRuXFEx8uRTpIiL3FCV45BpsZaJFk2Zt6oFazK+iYTZmIqhKhKa5ejRqdHJsNDB4T21gYQmNqjVYFUfIcQS0SpvBw+LiFDTFIK0gYb44g2cD8SgCk1CLBk2atOkVwTQL6NiUzdSAS826ODMTDDHEnOsgpygSajepA/V0aNIqbAUIwsiaCCFSm8Cs5c9kDu1EKEatWP6ANsFCL1WIDfkkG/EgLZL50rQ5XFnk8pdFvn0uEqhbsRigGc8Hh+LYxprmjZl8WiJwBRkbfYlhq9D0SAk08ggB6m7eNG3NlEXr1kz9sBUrhi1Upo0Hp8XtTWjUogVjpkm8DWxhAoPM3IZmTfMw+goRBaSKSlUXuxlgBcyEJiQqcWLDDdk9e0JF24scXC2sgo1YBIfN2AhZNkcyUKA6pAuJhKqUmCrCmN0EkHFeM2g1EsaOg4PEiPXoDPN5MV9WhTmwzordqaHzsWq6NsGluUFeJa4hmxTmYOF35oRw8CqOw81MooLAz/8KA5Ov1irzLADiR4Y1AA==) format("woff2");unicode-range:U+44D5;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">与王介甫书</h1>
+  <p class="book-meta">北宋　司马光</p>
+  <p class="book-intro">司马光先从条例司、青苗法和役法逐项批评王安石的新政，再用两封续书追问义利、官署职责以及改法时如何处理反对意见。第三书可与王安石《答司马谏议书》对读。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第一书｜朋友之义与和而不同</span></a></li><li><a href="#section-002"><span>第一书｜天下对介甫的期待</span></a></li><li><a href="#section-003"><span>第一书｜批评为何难以上达</span></a></li><li><a href="#section-004"><span>第一书｜条例司与职分</span></a></li><li><a href="#section-005"><span>第一书｜派使推行与地方怨情</span></a></li><li><a href="#section-006"><span>第一书｜侵官、贷款和役法</span></a></li><li><a href="#section-007"><span>第一书｜自信太过便远了正直之士</span></a></li><li><a href="#section-008"><span>第一书｜历代从谏事例</span></a></li><li><a href="#section-009"><span>第一书｜诸葛亮听杨颙规劝</span></a></li><li><a href="#section-010"><span>第一书｜吕岱以直言者为益友</span></a></li><li><a href="#section-011"><span>第一书｜事上与接下应同持恕道</span></a></li><li><a href="#section-012"><span>第一书｜用孟子批评青苗与均输</span></a></li><li><a href="#section-013"><span>第一书｜用《老子》批评频繁更张</span></a></li><li><a href="#section-014"><span>第一书｜国有大事须听民议</span></a></li><li><a href="#section-015"><span>第一书｜青苗异议与辞位风波</span></a></li><li><a href="#section-016"><span>第一书｜请罢条例司并召回使者</span></a></li><li><a href="#section-017"><span>第一书｜以益友之义相告</span></a></li><li><a href="#section-018"><span>第一书｜听谁的劝告</span></a></li><li><a href="#section-019"><span>第一书｜直言而俟命</span></a></li><li><a href="#section-020"><span>第二书｜蒙温厚答复，仍议义利</span></a></li><li><a href="#section-021"><span>第二书｜忧在常平破坏与数年之后</span></a></li><li><a href="#section-022"><span>第三书｜执政与有司各尽其职</span></a></li><li><a href="#section-023"><span>第三书｜泉府赊贷与强散取息</span></a></li><li><a href="#section-024"><span>第三书｜盘庚迁都也须晓谕臣民</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第一书｜朋友之义与和而不同</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>二月二十七日，翰林学士兼侍读学士、右谏议大夫司马光惶恐再拜介甫参政谏议阁下。光居常无事，不敢涉两府之门，以是久不得通名于将命者。春暖，伏惟机政余裕，台候万福。孔子曰：“益者三友，损者三友。”光不才，不足以辱介甫为友。然自接侍以来，十有余年，屡尝同僚，亦不可谓之无一日之雅也。虽愧多闻，至于直谅，不敢不勉，若乃便佞，则固不敢为也。孔子曰：“君子和而不同，小人同而不和。”君子之道，出处语嘿，安可同也？然其志则皆欲立身行道，辅世养民，此其所以和也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">两府：</span>北宋中书门下与枢密院。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">将命者：</span>传递命令、通报来客的人。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">一日之雅：</span>一点旧交。雅指平素的交谊。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">直谅、便佞：</span>见《论语·季氏》。谅，信实。便佞，巧言奉承。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>二月二十七日，翰林学士兼侍读学士、右谏议大夫司马光惶恐再拜，致书参知政事、谏议大夫介甫阁下。</p><p>我平时无事，不敢登两府的门，所以很久没有向传达事务的人通报姓名。时值春暖，敬愿您在繁忙的机务之余，身体康健，万事安顺。孔子说：「有三种有益的朋友，也有三种有害的朋友。」我没有什么才能，不足以有幸与您为友。但自从与您交往，已有十多年，好几次同朝做官，也不能说没有一点旧交情。我惭愧见闻浅薄，但在正直诚信上不敢不自勉，至于巧言讨好，更不敢做。孔子说：「君子团结相处而各有见解，小人附同而不能真心相处。」君子的出仕与退处、开口与沉默，怎么可能都一样？他们都想立身行道、辅佐时政、养育百姓，这就是彼此相和的缘故。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第一书｜天下对介甫的期待</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>向者与介甫议论朝廷事，数相违，未知介甫之察不察，然于光，向慕之心未始变移也。窃见介甫独负天下大名三十余年，才高而学富，难进而易退。远近之士，识与不识，咸谓介甫不起则已，起则太平可立致，生民咸被其泽矣。天子用此起介甫于不可起之中，引参大政，岂非欲望众人之所望于介甫邪？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">难进而易退：</span>不轻易求进，不留恋官位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去我和您讨论朝廷政事，意见几次相左，不知您是否察觉。至于我对您的敬慕，从来没有变过。我看到您独享天下盛名三十多年，才能高、学问广，不肯轻易做官，却能毫不留恋地退去。远近士人，认识您的或不认识您的，都说您若不出仕便罢，一旦出仕，很快可使天下太平，人人都会蒙受恩泽。天子正因此起用原本很难请出山的您，并让您参与大政，难道不是期待您实现众人寄托在您身上的愿望吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第一书｜批评为何难以上达</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今介甫从政始期年，而士大夫在朝廷及自四方来者，莫不非议介甫，如出一口。下至闾阎细民，小吏走卒，亦窃窃怨叹，人人归咎于介甫。不知介甫亦尝闻其言而知其故乎？光窃意门下之士，方日誉盛德而赞功业，未始有一人敢以此闻达于左右者也。非门下之士则皆曰：“彼方得君而专政，无为触之以取祸，不若坐而待之，不过二三年，彼将自败。”若是者，不唯不忠于介甫，亦不忠于朝廷。若介甫果信此志，推而行之，及二三年，则朝廷之患已深矣，安可救乎？如光则不然，忝备交游之末，不敢苟避谴怒，不为介甫一一陈之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">期年：</span>满一年。期读 jī。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">小吏、走卒：</span>小吏为微末官吏，走卒指奔走供差使的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>您执政刚满一年，在朝的士大夫和各地来朝的人，几乎异口同声非议您。下至里巷百姓、小吏和奔走的差役，也在暗中怨叹，人人归咎于您。我不知道您是否也听到了这些话、了解其中缘故。我估计依附您的人，正天天赞扬您的美德和功绩，从未有人敢把这些话报告给您。至于不依附您的人，则都说：「他现在受君主信任、独掌政事，何苦触犯他惹祸？不如坐着等，至多两三年，他自会失败。」这些人既对您不忠，也对朝廷不忠。您要是真信自己这套想法，继续推行，等过了两三年，朝廷受害已经深了，还怎么挽救？我的看法不同。我有幸列在您的旧交末座，不敢为了避开责怒，就不替您逐一说出这些事情。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">第一书｜条例司与职分</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今天下之人恶介甫之甚者，其诋毁无所不至，光独知其不然。介甫固大贤，其失在于用心太过，自信太厚而已。何以言之？自古圣贤所以治国者，不过使百官各称其职，委任而责成功也。其所以养民者，不过轻租税，薄赋敛，已逋责也。介甫以为此皆腐儒之常谈，不足为，思得古人所未尝为者而为之。于是财利不以委三司而自治之，更立制置三司条例司，聚文章之士及晓财利之人，使之讲利。孔子曰：“君子喻于义，小人喻于利。”樊须请学稼，孔子犹鄙之，以为不知礼义信，况讲商贾之末利乎？使彼诚君子邪，则固不能言利；彼诚小人邪，则固民是尽，以饫上之欲，又可从乎？是知条例一司，已不当置而置之。又于其中不次用人，往往暴得美官。于是言利之人，皆攘臂圜视，衒鬻争进，各斗智巧，以变更祖宗旧法。大抵所利不能补其所伤，所得不能偿其所亡，徒欲别出新意，以自为功名耳。此其为害已甚矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">已逋责：</span>停止追收积欠。责同「债」。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">三司：</span>北宋掌财赋的盐铁、度支、户部三司，非后世三法司。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">樊须请学稼：</span>樊须即樊迟，事见《论语·子路》。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">衒鬻：</span>自炫求售，引申为炫耀才干以求任用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>当今天下极厌恶您的人，诋毁您几乎无所不用。我知道您并非他们讲的那样。您原是大贤，错在用心过了头、自信过了头。怎样说呢？自古圣贤治国，无非让百官都能胜任职务，把事情交给他们，并依成绩考核。养育百姓，无非是减轻租税、少加征收、免掉欠债。您把这些视为迂儒的老生常谈，认为不值得做，想出古人没做过的事来做。于是原来应委给三司的财利之事由您亲自管理，另立制置三司条例司，集合擅长文章和熟悉财利的人，使他们谋划财利。孔子说君子通晓道义，小人通晓利益。樊须请求学种庄稼，孔子尚且轻视他，认为这是不懂礼、义、信，何况是谋取商贾的微利呢？若他们真是君子，自不会专谈财利。若他们真是小人，便会搜尽百姓所有，满足上面的欲望，这又怎么能听从？所以条例司本不当设，却设了。又在其中不按常规任人，往往突然给人可羡慕的官职。于是谈财利的人捋臂瞪目，炫示才能来争着进身，各斗聪明，以改动祖宗旧法。大体上得到的利益不能补偿伤害，所得到的不足以偿还所丧失的，不过各想标新立异，成全自己的功名罢了。这样的弊害已经很严重了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">第一书｜派使推行与地方怨情</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又置提举句当常平广惠仓，使者四十余人，使行新法于四方。先散青苗钱，次欲使比户出助役钱，次又欲更搜求农田水利而行之。所遣者虽皆选择才俊，然其中亦有轻佻狂躁之人，陵轹州县，骚扰百姓者。于是士大夫不服，农商丧业，故谤议沸腾，怨嗟盈路。迹其本原，咸以此也。书曰：“民不静，亦惟在王宫邦君室。”伊尹为阿衡，有一夫不获其所，若己推而内之沟中。孔子曰：“君子求诸己。”介甫亦当自思所以致其然者，不可专罪天下之人也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">提举、句当：</span>提举为主管，句当为经管承办。常平仓用于调节粮价等，广惠仓用于赈给等。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">比户：</span>家家户户。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">民不静：</span>见《尚书·君奭》。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">阿衡：</span>商代辅相之称，这里指伊尹。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>又任派监管、承办常平仓和广惠仓事务的使者四十多人，令他们去各地推行新法。先发放青苗钱，再想使家家出助役钱，接着还想进一步寻访各地可兴办的农田水利，加以兴办。派出的人虽经过挑选，其中也有轻浮急躁的人欺压地方官、骚扰百姓。于是士大夫不服，农业和商业谋生的人失业，批评沸腾，怨叹满路。追究根源，都是因此而起的。《尚书》说，百姓不安，根源就在君主的宫廷、各邦君主的家室。伊尹做辅相时，有一个人无处安生，便仿佛是自己把他推入沟中一样。孔子说，君子从自己身上找原因。您也应想一想造成当前局面的原因，不能只把罪过推给天下人。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">第一书｜侵官、贷款和役法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫侵官，乱政也，介甫更以为治术而先施之；贷息钱，鄙事也，介甫更以为王政而力行之；繇役，自古皆从民出，介甫更欲敛民钱雇市佣而使之。此三者，常人皆知其不可，而介甫独以为可，非介甫之智不及常人也，直欲求非常之功，而忽常人之所知耳。夫皇极之道，施之于天地，人皆不可须臾离。故孔子曰：“道之不明也，我知之矣，智者过之，愚者不及也；道之不行也，我知之矣，贤者过之，不肖者不及也。”介甫之智与贤皆过人，及其失也，乃与不及之患均，此光所谓用心太过者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">侵官：</span>越过按制度应由某官署或官员负责的职分。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">贷息钱：</span>借出钱款并收取利息，指青苗贷款。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">皇极：</span>见于《尚书·洪范》，此处指处事不偏的最高准则。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">道之不明：</span>所引见《礼记·中庸》，原篇「不行」在前、「不明」在后，本册保留文集次序。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>越过百官职分本来会扰乱政务，您却拿它作治国办法，先实行起来。借钱取息本来是鄙俗之事，您却当作王政努力推行。徭役自古由百姓出力承担，您却要向百姓收钱，到市上雇人供役。这三件事，普通人都知道不可行，只有您认为可行。并非您的智慧赶不上普通人，只因为想求得不同寻常的功效，竟轻忽普通人都懂得的道理。合乎中正标准的道理，放之于天、地、人，一刻也不能离开。所以孔子说：「道不能明行，我知道原因了。智慧出众的人做过头，愚昧者做得不够。道不能实行，我知道原因了。贤者做过头，不肖者做得不够。」您的智慧和贤能都超过众人，一旦失误，所造成的弊害却和做得不够一样。这就是我所说的用心过度。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">第一书｜自信太过便远了正直之士</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自古人臣之圣者，无过周公与孔子，周公、孔子亦未尝无过，未尝无师。介甫虽大贤，于周公、孔子则有间矣。今乃自以为我之所见，天下莫能及。人之议论与我合则善之，与我不合则恶之。如此，方正之士何由进？谄谀之士何由远？方正日疏，谄谀日亲，而望万事之得其宜，令名之施四远，难矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">有间：</span>有距离、尚有不及。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>自古臣子中的圣贤，没有超过周公和孔子的，但周公、孔子也不是从无过错，从来不需要老师。您虽是大贤，离周公、孔子仍有距离。如今您认为自己的见解天下无人能及，旁人的议论与您相同就赞许，不相同就厌恶。这样，品行方正的人从哪里获得进身机会，谄媚的人又怎么会被疏远？方正的人日益受疏远，谄媚的人日益受亲近，却希望万事得宜、美名远播四方，那就难了。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">第一书｜历代从谏事例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫从谏纳善，不独人君为美也，于人臣亦然。昔郑人游于乡校，以议执政之善否，或谓子产毁乡校，子产曰：“其所善者，吾则行之，其所恶者，吾则改之，是吾师也，若之何毁之？”䓕子冯为楚令尹，有宠于䓕子者八人，皆无禄而多马。申叔豫以子南、观起之事警之，䓕子惧，辞八人者，而后王安之。赵简子有臣曰周舍，好直谏，日有记，月有成，岁有效。周舍死，简子临朝而叹曰：“千羊之皮，不如一狐之腋。诸大夫朝，徒闻唯唯，不闻周舍之鄂鄂，吾是以忧也。”子路，人告之以有过则喜。酂文终侯相汉，有书过之史。诸葛孔明相蜀，发教与群下曰：“违覆而得中，犹弃敝蹻而获珠玉。然人心苦不能尽，惟董幼宰参书七年，事有不至，至于十反。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">蒍子冯：</span>蒍读 wěi，原录作异体「䓕」。楚国令尹。后文子南、观起事见《左传·襄公二十二年》。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">乡校：</span>郑国供人聚会和议论的地方。子产故事见《左传·襄公三十一年》。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">酂文终侯：</span>萧何，封酂侯，谥文终。酂读 zàn。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">董幼宰、敝蹻：</span>董和，字幼宰，为诸葛亮属僚。蹻音 juē，草鞋。语见《三国志·董和传》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>听从规劝、接受善言，君主这样做可贵，臣子这样做也一样。过去郑国人在乡校聚集，评论执政做得好不好。有人劝子产拆掉乡校，子产说：「他们认为好的，我便实行。他们认为坏的，我便改正。他们就是我的老师，怎么能毁掉乡校？」楚国令尹蒍子冯有八个宠臣，没有官俸却拥有很多马匹。申叔豫以子南和观起的往事警醒他。蒍子冯害怕了，辞退八个人，楚王这才安下心来。赵简子有臣子周舍，喜欢直言规劝，每日有记录，每月有成果，每年有效验。周舍死后，赵简子临朝叹息：「千张羊皮抵不上一件狐腋毛裘。大夫们来上朝，只听见附和的答应声，听不见周舍那样的直言，所以我忧虑。」子路听人告诉自己有过错，就很高兴。酂文终侯做汉相时，特设一位记录自己过错的属吏。诸葛孔明任蜀相时，向官属发布教令：「反复驳议而得当，就像丢掉破鞋而得到珠玉。可是人总苦于无法充分表达其意见，只有董幼宰参议文书七年，事情一有不妥，甚至反复说上十次。」</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">第一书｜诸葛亮听杨颙规劝</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔明尝自校簿书，主簿杨颙谏曰：“为治有体，上下不可相侵。请为明公以作家譬之。今有人使奴执耕稼，婢典爨，鸡主司晨，犬主吠盗，私业无旷，所求皆足。忽一旦尽欲以身亲其役，不复付任，形疲神困，终无一成。岂其知之不如奴婢鸡狗哉？失为家主之法也。”孔明谢之。及颙卒，孔明垂泣三日。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">杨颙：</span>蜀汉官员，任主簿。故事见《三国志·诸葛亮传》裴注引《魏氏春秋》。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">典爨：</span>掌管做饭。爨读 cuàn。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔明有一次亲自核对文书和账簿。主簿杨颙规劝说：「治理政事有一定的大体，上下不能互相侵越职分。请让我用治家比方。现在有人让男仆耕田，让婢女做饭，让鸡报晓，让狗看家防盗，凡家中的事务都没有荒废，所需要的一切也都能得到。忽然有一天，他想亲手做完各种差事，不再分派出去，结果身体疲劳，精神困顿，终究办不成一件事。难道他的智力还不如奴婢鸡狗吗？他违背了做家主的办法。」孔明感谢他。等到杨颙去世，孔明流泪三天。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">第一书｜吕岱以直言者为益友</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吕定公有亲近曰徐原，有才志，定公荐拔至侍御史。原性忠壮，好直言，定公时有得失，原辄谏争，又公论之。人或以告定公，定公叹曰：“是我所以贵德渊者也。”及原卒，定公哭之尽哀，曰：“德渊，吕岱之益友，今不幸，岱复于何闻过哉？”此数君子者，所以能功成名立，皆由乐闻直谏，不讳过失故也。若其余骄亢自用，不受忠谏而亡者，不可胜数。介甫多识前世之载，固不俟光言而知之矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">吕定公：</span>三国吴将吕岱，字定公。徐原字德渊。事见《三国志·吕岱传》裴注引《吴书》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>吕定公亲近的人中有一位徐原，有才干、有志向，定公举荐提拔他做到侍御史。徐原为人忠诚刚直，喜欢明白说话。定公有了做得当或不当的事，徐原立即规劝争论，也公开加以评论。有人把这事告诉定公，定公感叹说：「这就是我看重德渊的原因。」徐原死后，定公痛哭，尽其哀情，说：「德渊是我吕岱的益友，如今不幸去世，我还从哪里知道自己的过失呢？」这些君子成就功业、建立声名，全由于愿听直谏，不忌讳过错。至于其他因骄傲专断、不听忠言而败亡的人，数都数不完。您读过很多前代的记载，本不必等我说才知道。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">第一书｜事上与接下应同持恕道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子称：“有一言而可以终身行之者，其恕乎！”诗云：“伐柯伐柯，其则不远。”言以其所愿乎上交乎下，以其所愿乎下事乎上，不远求也。介甫素刚直，每议事于人主前，如与朋友争辨于私室，不少降辞气，视斧钺鼎镬无如也。及宾客僚属谒见论事，则唯希意迎合，曲从如流者，亲而礼之。或所见小异，微言新令之不便者，介甫辄艴然加怒，或诟骂以辱之，或言于上而逐之，不待其辞之毕也。明主宽容如此，而介甫拒谏乃尔，无乃不足于恕乎？昔王子雍方于事上，而好下佞己，介甫不幸亦近是乎？此光所谓自信太厚者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">伐柯：</span>出自《诗经·豳风·伐柯》。柯指斧柄。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">艴然：</span>当即变色发怒。艴音 fú。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">王子雍：</span>三国魏王肃，字子雍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说，有一个字可以终身奉行，那就是「恕」吧。《诗》说，砍木做斧柄，斧柄的样式就在手边。这是说，用自己希望上级对待自己的办法对待下级，用自己希望下级对待自己的办法侍奉上级，无须到远处求准则。您向来刚直，每次在君主面前议论政事，如同在家中同朋友辩论，一点也不放低语气，好像斧钺与鼎镬这些刑具根本不存在。等宾客和同僚下属来进见论事，只有揣摩心意、开口迎合、随事顺从的人，您才亲近而以礼相待。有人见解稍有不同，委婉地说新令不便，您就脸色陡变发怒，有时责骂羞辱，有时报告皇帝、将人逐走，不等人把话说完。明君这样宽容您，而您这样拒谏，恐怕有欠恕道吧？过去王子雍对上司刚正，却喜欢部下讨好自己，您不幸近乎如此吗？这就是我所说的自信太过。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">第一书｜用孟子批评青苗与均输</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>光昔从介甫游，于诸书无不观，而特好孟子与老子之言。今得君得位而行其道，是宜先其所美，必不先其所不美也。孟子曰：“仁义而已，何必曰利？”又曰：“为民父母，使民盻盻然，将终岁勤动，不得以养其父母，又称贷而益之，恶在其为民父母也？”今介甫为政，首制置条例，大讲财利之事。又命薛向行均输法于江淮，欲尽夺商贾之利。又分遣使者散青苗钱于天下而收其息，使人人愁痛，父子不相见，兄弟妻子离散，此岂孟子之志乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">盻盻：</span>音 xì，劳苦愁怨之貌。两段孟子话分别见《孟子·梁惠王上》《滕文公上》。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">称贷：</span>借贷。称读 chēng。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">薛向、均输：</span>薛向是推行新法的财务官员。均输法由官方经营、调配特定物资的采购转运。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我从前与您交往，知道您各种书都读过，尤其喜欢孟子和老子的话。如今受到君主信任，得到职位来实行主张，理应先行自己称许的办法，无论如何不该率先采用自己不称许的办法。孟子说：「只讲仁义便够了，何必讲利？」又说：「身为百姓的父母，却让他们愁苦地劳作一整年，还不足以奉养父母，要借债并加上利息，这哪里像百姓的父母呢？」如今您主持政务，先设条例司，大谈财利，又命薛向在江淮推行均输法，想尽取商贾之利。您分派使者到各地放发青苗钱，索取利息，让人人愁苦，父子不能相见、兄弟与妻儿离散，这难道是孟子的意愿吗？</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">第一书｜用《老子》批评频繁更张</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>老子曰：“天下神器，不可为也。为者败之，执者失之。”又曰：“我无为而民自化，我好静而民自正，我无事而民自富，我无欲而民自朴。”又曰：“治大国若烹小鲜。”今介甫为政，尽变更祖宗旧法，先者后之，上者下之，右者左之，成者毁之，弃者取之，矻矻焉穷日力，继之以夜而不得息。使上自朝廷，下及田野，内起京师，外周四海，士、吏、兵、农、工、商、僧、道，无一人得袭故而守常者，纷纷扰扰，莫安其居，此岂老氏之志乎？何介甫总角读书，白头秉政，乃尽弃其所学，而从今世浅丈夫之谋乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">天下神器、我无为、治大国：</span>分别见《老子》第二十九、第五十七、第六十章。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">矻矻：</span>忙碌不止。矻音 kū。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">总角：</span>古代儿童束发如角，这里指童年。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>老子说：「天下是神圣的器物，不能妄加作为。妄加作为就使它败坏，强行把持就会失去它。」又说：「我不以私意有所作为，百姓就会自行教化。我好静，百姓就自行端正。我不兴事，百姓就自行富足。我没有欲求，百姓就自然淳朴。」又说：「治理大国，好像烹煮小鱼。」如今您当政，全面变更祖宗旧法。原先排前的放到后面，在上的移到下边，在右的改到左边，已经办成的拆掉，已被舍弃的又捡起来。忙忙碌碌用尽白天的时间，到了夜里接着干，不得休息。上从朝廷，下到田野，内从京师，外至四海，士人、吏员、军士、农人、工匠、商贾、僧人、道人，没有一人能照常依旧处事，扰扰攘攘，谁也不能安居。这难道是老子的本意吗？您从小读书，满头白发的时候执政，为什么尽弃所学，倒去听从当世浅薄之人的主意呢？</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">第一书｜国有大事须听民议</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古者国有大事，谋及卿士，谋及庶人。成王戒君陈曰：“有废有兴，出入自尔师虞，庶言同则绎。”诗云：“先民有言，询于刍荛。”孔子曰：“上酌民言，则下天上施；上不酌民言，则下不天上施。”自古立功立事，未有专欲违众而能有济者也。使诗、书、孔子之言皆不可信则已，若犹可信，则岂得尽弃而不顾哉？今介甫独信数人之言，而弃先圣之道，违天下人之心，将以致治，不亦难乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">37　</span><span class="note-term">师虞、绎：</span>所引为《尚书·君陈》语。师指众人，虞是商量。绎在此作寻绎、进一步推求。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">询于刍荛：</span>见《诗经·大雅·板》。刍荛指割草、砍柴的人，也泛指普通百姓。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">天上施：</span>语见《礼记·缁衣》。天作动词，果然信受上施如同天道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代国家有大事，要同卿士商量，也要同百姓商量。成王告诫君陈说：「有所废止或兴办，出入政令都要和众人商量，众说一致再加以推寻。」《诗》说：「前人曾说，要向砍柴割草的人请教。」孔子说：「上面斟酌百姓的意见，下面便把上面的施政看得像天意。上面不斟酌百姓的意见，下面便不会将其施政视作天意。」自古建功立业，没有一意违逆众人还能取得成效的。《诗》《书》和孔子的话都不可信，那就罢了。倘若还可信，怎么能全部抛开不顾？如今您只信几个人的意见，抛弃先圣之道，违背天下人心，想靠这种办法达到善治，不是很难吗？</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">第一书｜青苗异议与辞位风波</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>近者藩镇大臣有言散青苗钱不便者，天子出其议以示执政，而介甫遽悻悻然不乐，引疾卧家。光被旨为批答，见士民方不安如此，而介甫乃欲辞位而去，殆非明主所以拔擢委任之意，故直叙其事，以义责介甫，意欲介甫早出视事，更新令之不便于民者，以福天下。其辞虽朴拙，然无一字不得其实者。窃闻介甫不相识察，颇督过之，上书自辩，至使天子自为手诏以逊谢，又使吕学士再三谕意，然后乃出视事。出视事诚是也，然当速改前令之非者，以慰安士民，报天子之盛德。今则不然，更加忿怒，行之愈急。李正言言青苗钱不便，诘责使之分析。吕司封传语「祥符知县未散青苗钱，劾奏乞行取勘。」观介甫之意，必欲力战天下之人，与之一决胜负，不复顾义理之是非，生民之忧乐，国家之安危。光窃为介甫不取也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">藩镇大臣：</span>这里指任职外地的重要大臣。参《续资治通鉴》卷六十七所记韩琦论青苗等事。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">引疾、批答：</span>引疾是称病。批答指皇帝答复奏章的文书，可由学士奉命起草。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">视事：</span>到官署处理政务。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">取勘：</span>调查、质问，以案情或公文核实有关情节。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>近来地方大臣中有人说发放青苗钱不方便。天子把意见拿给执政看，您立即不高兴，称病待在家里。我受命起草诏答，见士民这样不安，您却想辞了官位而去，恐怕不是英明的君主提拔任用您的本意。所以我陈述实情，以道义规劝您，想让您早些出来办公，改掉新令中给百姓添麻烦的部分，为天下造福。用词虽然朴拙，却没有一字不符合实情。听说您没能明察这番用意，责备颇重，又上书自辩，直到天子亲自写手诏谦逊致意，还让吕学士再三代为说明，您才出来理事。出来理事诚然是对的，但该赶快改掉先前命令中不妥的部分，抚慰士民，以报答天子的厚德。如今情形却不同，您更加恼怒，推行也更加急迫。李正言说青苗钱不便，您责问他，让他解释。吕司封传话说，祥符知县还没发放青苗钱，应弹劾上奏，请求查问。从这些事看，您好像一定要同天下人拼力争斗、决一胜负，再也顾不得道理的是非、人民的苦乐、国家的安危。我以为您不该这样做。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">第一书｜请罢条例司并召回使者</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>光近蒙圣恩过听，欲使之副贰枢府。光窃惟居高位者，不可以无功，受大恩者，不可以不报。故辄敢申明去岁之论，进当今之急务，乞罢制置三司条例司，及追还诸路提举常平广惠仓使者。主上以介甫为心，未肯俯从。光窃念主上亲重介甫，中外群臣无能及者，动静取舍，唯介甫之为信。介甫曰可罢，则天下之人或被其泽；曰不可罢，则天下之人咸被其害。方今生民之忧乐，国家之安危，唯系介甫之一言，介甫何忍必遂己意而不恤乎？夫人谁无过，君子之过，如日月之食，过也，人皆见之；更也，人皆仰之，何损于明？介甫诚能进一言于主上，请罢条例司，追还常平使者，则国家太平之业，皆复其旧，而介甫改过从善之美，愈光大于前日矣。于介甫何所亏丧而固不移哉？光今所言，正逆介甫之意，明知其不合也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">副贰枢府：</span>指任枢密副使。枢府即掌管军政事务的枢密院。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">君子之过：</span>见《论语·子张》，原话为子贡所说。食同「蚀」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>近来蒙天子过分看重，要我出任枢密院副职。我以为身在高位不能没有功效，受到重大恩惠不能不报答，因而再陈去年所论，奏明时下急务，请罢制置三司条例司，并召回各路提举常平、广惠仓的使者。皇上以您的意见为主，还不肯答应。我想皇上对您的亲信器重，朝内外群臣无人能及，决策取舍唯独信任您。您说可罢，天下人或许就能受益。您说不可罢，天下人都会受害。如今百姓的苦乐、国家的安危，都系在您一句话上，您怎能忍心一定要遂了自己的意愿，不顾及他们呢？谁能没有过失？君子的过失像日蚀、月蚀，有过，人人都看得到，改过，人人仍然敬仰，又哪里损伤了它的光明？您诚能进言，请求罢了条例司，召回常平使者，国家太平的基业就能恢复原状，您改过从善的美誉又比以前更光大。对您有什么亏损，为什么这样坚持不改呢？我现在说的恰好与您的想法相反，我知道您很难同意。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">第一书｜以益友之义相告</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然光与介甫趣向虽殊，大归则同。介甫方欲得位以行其道，泽天下之民；光方欲辞位以行其志，救天下之民，此所谓和而不同者也。故敢一陈其志，以自达于介甫，以终益友之义。其舍之取之，则在介甫矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">46　</span><span class="note-term">大归：</span>主要旨趣和最终目标。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>不过，我同您的趋向虽不同，最后所要达到的目的是相同的。您正要凭职位实行自己的主张，施惠天下百姓。我正要辞去职位来实行自己的志向，以救天下百姓。这就是所说的和而不同。因此我冒昧陈述志向，向您表明心意，以尽有益朋友的义务。采纳还是舍弃，全由您决定。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">第一书｜听谁的劝告</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>诗云：“周爰咨谋。”介甫得光书，傥未赐弃掷，幸与忠信之士谋其可否，不可以示谄谀之人，必不肯以光言为然也。彼谄谀之人，欲依附介甫，因缘改法，以为进身之资，一旦罢局，譬如鱼之失水，此所以挽引介甫，使不得由直道行者也。介甫柰何徇此曹之所欲，而不思国家之大计哉？孔子曰：“巧言令色，鲜矣仁。”彼忠信之士，于介甫当路之时，或龃龉可憎，及失势之后，必徐得其力。谄谀之士，于介甫当路之时，诚有顺适之快，一旦失势，必有卖介甫以自售者矣。介甫将何择焉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">47　</span><span class="note-term">周爰咨谋：</span>语见《诗经·小雅·皇皇者华》，指广泛周询。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">当路：</span>居于权位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《诗》说：「广泛向人咨询商议。」您收到我的信，倘若没有把它丢掉，请同忠信的人商量说得对不对。不要拿给谄媚的人看，他们一定不肯承认我的话有道理。谄媚的人想依附您，借改法作为晋身资本。一旦撤掉他们做事的机构，就像鱼失了水。所以他们拽住您，使您无法依公正的道理行事。您为什么顺从这帮人的愿望，而不考虑国家大计呢？孔子说：「花言巧语、满脸讨好的，很少有仁德。」忠信之士在您掌权时，有些话刺耳可憎，等到失势后，您渐渐能得到他们的帮助。谄媚之人在您掌权时，确能让人感到顺耳舒畅，一旦您失势，一定有人出卖您来给自己找出路。您打算怎样选择呢？</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">第一书｜直言而俟命</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国武子好尽言以招人之过，卒不得其死。光常自病似之，而不能改也。虽然，于善人亦何忧之有？用是故敢妄发而不疑也。属以辞避恩命，未得请，且病膝疮不可出，不获亲侍言于左右，而布陈以书，悚惧尤深。介甫其受而听之，与罪而绝之，或诟詈而辱之，与言于上而逐之，无不可者。光俟命而已。不宣。光惶恐再拜。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">国武子：</span>齐国大夫国佐，谥武。事见《左传·成公十八年》。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">不宣：</span>书信末语，意谓不尽陈述。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国武子喜欢毫无保留地指出别人的过失，结果没有得到善终。我常担忧自己同他相像，却也改不了这个毛病。即使如此，面对良善之人又有什么可忧虑的？所以我才敢这样直说，不再怀疑。眼下我正辞谢任命，还未获允，又生了膝疮，不能出门，没法在您面前亲自陈说，便用书信陈述这些，越发惶恐。您接受并听取，或因之加罪而断绝往来，或痛骂加以羞辱，或上奏将我驱逐，都可以。我只等您的答复。言不能尽。司马光惶恐再拜。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">第二书｜蒙温厚答复，仍议义利</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>光以荷眷之久，诚不忍视天下之议论恟恟，是敢献尽言于左右。意谓纵未弃绝，其取诟辱必矣。不谓介甫乃赐之诲笔，存慰温厚，虽未肯信用其言，亦不辱而绝之，足见君子宽大之德，过人远甚也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">51　</span><span class="note-term">荷眷：</span>承受关爱。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">恟恟：</span>骚动议论不安。恟音 xiōng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我长久受到您的关爱，确实不忍坐看天下纷纷争议，所以敢在您面前把话全说出来。我本以为即使您不弃绝我，挨骂也在所难免。不料您还赐信指教，安慰体恤，态度温和宽厚。纵然您还不肯信从我的意见，也没有侮辱我或与我绝交，足见您作为君子的宽宏大量远过常人。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">第二书｜忧在常平破坏与数年之后</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>光虽未尽晓孟子，至于义利之说，殊为明白。介甫或更有他解，亦恐似用心太过也。传曰：作法于凉，其弊犹贪；作法于贪，弊将若何？今四方丰稔，县官复散钱与之，安有父子不相见、兄弟离散之事？光所言者，乃在数年之后，常平法既坏，内藏库又空，百姓家家于常赋之外更增息钱、役钱。又言利者见前人以聚敛得好官，后来者必竞生新意，以朘民之膏泽，日甚一日。民产既竭，小值水旱，则光所言者，介甫且亲见之，知其不为过论也。当是之时，愿毋罪岁而已。感发而言，重有喋喋，负罪益深。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">53　</span><span class="note-term">作法于凉：</span>语出《左传·昭公四年》。此处「凉」指于财利上俭薄节制。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">内藏库：</span>宋朝内廷财库。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">朘民之膏泽：</span>朘音 juān，剥削。膏泽指民力产生的财物。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">罪岁：</span>归罪于年成、天时。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我虽未能完全懂得孟子，但义与利的说法却十分明白。您或许另有解释，我还是担心这像是用心太过。古书记载：「立法时即使主张淡薄财利，末流还有贪婪的弊病。要是从贪利出发立法，后来的弊病会怎么样呢？」现在各地丰收，官府又发钱给百姓，眼下哪里会有父子不能相见、兄弟离散的事？我说的是几年以后的局面。常平制度一旦破坏，内藏库又空了，百姓家家要在常赋之外多缴利钱、役钱。倡议财利的人看到前人由聚敛获得美官，后来者一定竞出新点子，搜刮人民辛劳所得，一天比一天厉害。民产一被耗尽，稍遇水旱灾害，您就会亲见我说的情况，知道这些论断并未夸大。到了那时，希望您不要将责任归给年成罢了。我受感触才说这些，又一次絮叨，所负的罪过也更深了。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">第三书｜执政与有司各尽其职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>光惶恐再拜。重辱示谕，益知不见弃外，收而教之，不胜感悚，不胜感悚！夫议法度以授有司，此诚执政事也。然当举其大而略其细，存其善而革其弊，不当无大无小，尽变旧法，以为新奇也。且人存则政举，介甫诚能择良有司而任之，弊法自去。苟有司非其人，虽日授以善法，终无益也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">57　</span><span class="note-term">议法度以授有司：</span>直接回应王安石《答司马谏议书》的「议法度而修之于朝廷，以授之于有司」。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">人存则政举：</span>见《礼记·中庸》「其人存，则其政举」一段。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>司马光惶恐再拜。劳您再行指教，更知道您没有抛弃我或把我当外人，还接纳我来加以教诲，实在又感激，又惶恐！讨论法度，再交给有关官署实行，这确实是执政的职责。但是应兴办其中重要的事，略去琐细的事，保存良好的部分，改掉弊端。不能不论大小就全改旧法，以求新求奇。何况只要能任事的人还在，政事便能办好。您确实能选到合适的官员并委任他们，弊法自然就会去掉。如果主事的官员不合格，纵使天天交给他们好法令，最终也没有用。</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">第三书｜泉府赊贷与强散取息</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>介甫所谓先王之政者，岂非泉府赊贷之事乎？窃观其意，似与今日散青苗之意异也。且先王之善政多矣，顾以此独为先务乎？今之散青苗钱者，无问民之贫富，愿与不愿，强抑与之，岁收其什四之息，谓之不征利，光不信也。至于辟邪说，难壬人，果能如是，乃国家生民之福也。但恐介甫之座，日相与变法而讲利者，邪说、壬人为不少矣。彼颂德赞功、希意迎合者皆是也，介甫偶未之察耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">59　</span><span class="note-term">泉府：</span>《周礼·地官》所载官名，相关记录有赊与贷、收购剩滞物等事项。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">岁收其什四之息：</span>司马光在这封信中对实际取息的指控。「什四」为十分之四，需和法令规定及地方执行情形参读。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">壬人：</span>巧言谄媚之人。难读 nàn，指驳斥、质责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>您所谓先王的政令，难道不是《周礼》里泉府赊贷的事吗？我看那办法的用意，似乎和如今发放青苗钱不同。而且先王留下的好政令多了，为什么单把这一条看成紧急之务？现在发放青苗钱，不问百姓贫富，也不问他们愿不愿意，强迫他们接受，每年收取十分之四的利息。说这不是征利，我无法相信。至于驳斥错误的言论、责难奸佞之人，如果真能如此，倒是国家和人民的福分。只怕您身边那些每天一起谈论变法和财利的人中，错误论调和巧言奸佞之人已不少。那些称颂您的品德、赞扬您的功绩、看您的意思来迎合的人都是如此，只是您偶然没有察觉。</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">第三书｜盘庚迁都也须晓谕臣民</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盘庚曰：今我民用荡析离居。又曰：予岂汝威，用奉畜汝众。又曰：无或敢伏小人之攸箴。又曰：非废厥谋，吊由灵。盖盘庚遇水灾而迁都，臣民有从者，有违者，盘庚不忍胁以威刑，故勤劳晓解，其卒也，皆化而从之，非谓废弃天下人之言，而独行己志也。光岂劝介甫不恤国事而同俗自媚哉？盖谓天下异同之议，亦当少垂意采察而已。幸恕其狂愚。不宣。光惶恐再拜。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">62　</span><span class="note-term">盘庚语：</span>四句分别见《尚书·盘庚》上、中、上、下。司马光用迁都故事主张认真晓谕并听取臣民意见。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">弔由灵：</span>底本简作「吊由灵」。弔可解为至，由为用，灵为善。这里按采择善言理解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>盘庚说：「现在我的百姓因此离散，不能聚居。」又说：「我哪里是要用威势逼迫你们？是想养护你们众人。」又说：「谁也不许隐瞒百姓的劝告。」又说：「我并非废弃他们的谋议，而是取其中善的。」盘庚遇到水患而迁都，臣民有顺从的、有违背的。盘庚不忍用威势刑罚胁迫他们，所以不辞辛劳反复晓谕，最后众人都心悦诚服地跟从。这不是把天下人的意见丢在一边、独行自己的意志。我怎么会劝您不顾国事、附和世俗来求人的好感呢？我只是觉得，对天下种种同意或不同意的议论，您也该稍加留心、采纳察看。望您原谅我的狂妄愚昧。言不能尽。司马光惶恐再拜。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>指南列《与王介甫书》，本册依《传家集》篇序，收司马光第一、第二、第三书全文。第一书据四部丛刊《司马文正公传家集》，以《司马文正公传家集》另一影印版本与维基文库录文参校。第二、第三书据四库本《传家集》。保留书题、书信顺序和正文，段题为编者所加。</p><p>第一书「先者后之」参校本修正底本电子录文「生者后之」，「询于刍荛」同。《论语》三损友另本补「便辟、善柔」，本册从底本只录「便佞」。「民是尽」另本作「民是虐」，从底本。第三书「吊由灵」保留简体录文作法，所引《尚书》可另查。</p><p>与王安石《答司马谏议书》对读时，可将王书的「议法度」「举先王之政」「为天下理财」「辟邪说、难壬人」与第三书相应说法相互对照，也可比较两人对盘庚迁都的不同解释。第二书记王安石复书态度温厚，文字不足以据此断定所指即今传王书。书中有关地方怨情、取息以及政策后果的说法是司马光的观察、指控和预判。王书在本项目另有独立卷册，文末也列出原集链接。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK195/chapter/SBCK195_1590">四部丛刊《司马文正公传家集·与王介甫书》</a>：第一书底本，保留书首、书尾</li><li><a href="https://www.shidianguji.com/zh/book/HY1106/chapter/1kuzwegm2ae56">《司马文正公传家集·与王介甫书》</a>：另一传本及影印，参校正文</li><li><a href="https://zh.wikisource.org/zh-hant/%E8%88%87%E7%8E%8B%E4%BB%8B%E7%94%AB%E6%9B%B8">维基文库《与王介甫书》</a>：第一书汇校录文，供比对异文</li><li><a href="https://www.shidianguji.com/book/SK2342/chapter/1m1hkk6fzr1my">四库本《传家集·与王介甫第二书》</a>：第二书全文</li><li><a href="https://www.shidianguji.com/zh/book/SK2342/chapter/1m1hkk6fzrea2">四库本《传家集·与王介甫第三书》</a>：第三书全文</li><li><a href="https://zh.wikisource.org/zh-hant/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7073#%E7%AD%94%E5%8F%B8%E9%A6%AC%E8%AB%AB%E8%AD%B0%E6%9B%B8">《王临川集》卷七十三《答司马谏议书》</a>：王安石的立场，可与司马光第三书逐项对读</li><li><a href="https://zh.wikisource.org/zh-hant/%E7%BA%8C%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7067">《续资治通鉴》卷六十七</a>：载熙宁三年变法背景和双方书信往复</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

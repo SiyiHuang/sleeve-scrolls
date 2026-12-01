@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>正统辨上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">正统辨上</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">《正统论及诸篇辩论》组篇之 13／14</span></p>
+  <p class="book-intro">本篇属于指南所列《正统论及诸篇辩论》。从「不应为续统而轻授名位」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>正统辨上｜不应为续统而轻授名位</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">正统辨上｜不应为续统而轻授名位</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>正统曰：「统天下而得其正，故系正焉。统而不得其正者，犹弗统乎尔。继周而后，帝王自高其功德，自代统而得其正者，难乎其人哉！必不得已而加诸人，汉、唐之主乎？」</p><p>曰：「甚哉，吾子之说其隘也！以汉、唐之盛烈，犹曰不得已而加之焉，为魏、晋之主，则将奈何乎？」</p><p>曰：「不然。是乌得苟加诸人？『一箪食，一瓢饮』，其义弗直而取诸人，君子且从而恶之。以天下之广，而被乎太公之实，苟非其人，则阙之可已。必若曰应天而顺人，则继周之后，桀、纣之恶常多，而汤、武之仁义未尝等也。若是，其苟加诸人，何哉？予以谓正统之不常在人，率与言神圣者相类，必待择人而后加焉。是仁王义主不足贵，而奸雄篡弑之臣得以济也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">系正：</span>在「统」这一名号上附加「正」字。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">盛烈：</span>显赫的功业。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">苟加：</span>轻率授予名号。末句据前文，将「是」理解为苟加所导致的结果。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">被乎太公之实：</span>涉及最公正的实际情形。太公，至公。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>谈到正统，有人说：「统一天下又取得应有的正当名位，才在『统』上加一个『正』字。虽统一天下却没有取得正当名位，也就无所谓统了。周以后，帝王都说自己的功德高，取代前朝，真正得到正当名位的，难得其人啊！一定要把这名分给谁的话，汉、唐的开国君主大概可以吧？」</p><p>有人说：「您的说法太狭隘了！汉、唐功业这样盛大，您还说只是不得已才给它们这名分，要是换了魏、晋的君主，又该怎么办呢？」</p><p>答道：「不是这样。怎么能随便把这名分给人呢？哪怕只是一筐饭、一瓢水，用不正当的办法向人索取，君子也会因此厌恶这种行为。天下如此广大，事关最为公正的实际情形。如果没有合适的人，让这名分空缺就可以。一定要讲顺应天意和人心，那么周朝以后，像桀、纣一样残暴的人常常有，能比得上商汤、周武王那般仁义的人却没有。在这种情形下，又何必随便给人这个名分？我认为正统并非一直有归属，大略和评定谁是神圣一样，必须选准人然后才授予。苟且授予的结果，是仁义君主得不到应有的尊重，奸雄和篡位弑君的臣子却能成事。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《正统辨上》。</p><p>组篇导读　欧阳修区分政治名位的正当性与天下统一，从宋代官修史书和历法的抵牾入手，以秦、东晋、北魏和五代检验这一尺度。《或问》和《魏梁解》继续追问史书怎样承认一国之君而如实记其罪。附录收入七篇初稿与《正统辨》上下，可对照曹魏、五代等政权在各稿中的不同位置。</p><p>组篇校读　《正统论》序、上、下、或问以维基文库《欧阳修集》卷十六为底本，校以识典所载《欧阳文忠公文集》。「假穷」「居正」「安予奋」分别据识典校作「假窃」「居上」「安予夺」。《魏梁解》以识典古籍《居士集》卷十七为底本，「不待贬其为王」从所据底本，维基卷十七作「不得贬其为王」。</p><p>在欧阳修后来修订的《正统论》中，秦、西晋、隋列入正统，曹魏与五代被排除。《或问》《魏梁解》又从实际当过国君的意义出发，拒绝称梁为伪，不抹去篡弑违法的事实。</p><p>附录依次收录正统论七篇初稿及《正统辨》上下。《原正统论》《明正统论》的校记见组篇对应词注及独立阅读册。其余五篇以维基文库《欧阳修集》卷十六为底本，与识典古籍《居士外集》卷九对校。《秦论》采用「五十三年」，《梁论》据别本补入「昇」字，详见对应词注。《正统辨》据维基文库《居士外集》卷十，保留录文小注。两篇撰年未定，论断也与七篇初稿、定稿有别。</p><p>《居士集》卷末编者曾另提及《正统后论》二篇，所查通行内外集未见同名单篇。关于这一题名，何泽恒提出可能与《正统辨》相涉。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7016">《欧阳修集》卷十六</a>：序、上下篇、或问的底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_564">《欧阳文忠公文集·正统论三首》</a>：定稿参校，正「假窃」「居上」「安予夺」</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_567">《欧阳文忠公文集·或问》</a>：参看卷尾识语，记录早稿与增删</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6f8bt6at">《欧阳文忠公文集·魏梁解》</a>：《魏梁解》底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7017">《欧阳修集》卷十七</a>：参校《魏梁解》</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_1214">《欧阳文忠公文集·正统论七首》</a>：四部丛刊本《居士外集》卷九，校初稿</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7060">《欧阳修集》卷六十《正统辨》上下</a>：《居士外集》卷十，两篇底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_1216">《欧阳文忠公文集·正统辨下》</a>：对照下篇正文，识典录本无三条小注</li><li><a href="https://tdr.lib.ntu.edu.tw/retrieve/043696d5-0355-4a71-918e-f9525d1e41bf/ntu-113-2.pdf">〈欧阳修的正统论〉</a>：页95、144—145，参看定稿与初稿及《正统辨》的分别和撰年争议</li><li><a href="https://ctext.org/shiji/qin-ben-ji/zh">《史记·秦本纪》</a>：对照《秦论》涉及周归秦的纪年</li><li><a href="https://nccur.lib.nccu.edu.tw/retrieve/79333/102401.pdf">《正统后论》题名考辨</a>：页33注157引何泽恒关于存佚的判断</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7016">《欧阳修集》卷十六附论七首</a>：整理底本，卷内有前后两稿</li><li><a href="https://zh.wikisource.org/wiki/%E6%96%87%E5%BF%A0%E9%9B%86_%28%E6%AD%90%E9%99%BD%E4%BF%AE%2C_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7059">四库全书本《文忠集》卷五十九</a>：初稿七篇并见，参校小注</li><li><a href="https://www.shidianguji.com/zh/book/HY1103/chapter/1kp3uaz8fssv9">《欧阳文忠公全集·正统论七首》</a>：参校初稿七篇</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

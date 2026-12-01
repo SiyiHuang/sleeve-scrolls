@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="叶适"/>
+<title>法度总论一 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">法度总论一</h1>
+  <p class="book-meta">南宋　叶适<span class="book-subtitle">《法度总论》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《法度总论》。从「古今可相参」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>其一｜古今可相参</span></a></li><li><a href="#section-002"><span>其一｜沿袭旧法与独断之失</span></a></li><li><a href="#section-003"><span>其一｜观众器而成良匠</span></a></li><li><a href="#section-004"><span>其一｜封建和郡县各有法度</span></a></li><li><a href="#section-005"><span>其一｜今之法度如何去害</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">其一｜古今可相参</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>欲自为其国，必先观古人之所以为国。论者曰：“古今异时，言古者常不通于今。”此其为说亦确而切矣。虽然，天下之大，民此民也，事此事也，疆域内外，建国立家，下之情伪好恶，上之生杀予夺，古与今皆不异也。而独曰“古今异时，言古则不通于今”，是摈古于今，绝今于古，且使为国者无所斟酌，无所变通，一切出于苟简而不可裁制矣。故古今异时之论虽不可废，然臣有献于此，愿陛下深思之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">裁制：</span>依事理裁断、制定秩序。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>想治理好自己的国家，先要考察古人是怎样治国的。议论的人说：「古今相隔很远，谈论古代往往无法通用于今天。」这话不无道理，也切合实际。然而天下虽大，民众还是这样的民众，政事还是这样的政事。疆界内外、立国建家，下民的真诚与伪诈、喜好与厌恶，在上者生杀、给予和剥夺的权力，古今并无区别。一味说时代不同、古事不能用于今天，就会把古代排斥于今天之外，使今天与古代断绝联系，也会使治国者失去斟酌和变通的依据，一切流于苟且简陋，终于无法整治。所以古今时势不同的说法虽然不能废弃，我仍有意见奉献给陛下，希望您深入考虑。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">其一｜沿袭旧法与独断之失</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖陛下之欲自为其国者，必将因其已行，袭其旧例，听其已然，而不加振救之术，以日入于积坏，则不可谓之自为其国。苟为不因已行，不袭旧例，不听已然，而加之以振救之术，则如之何而可？必将以意行之，以心运之，忽出于一人之智虑，而不合于天下之心，则其谋愈谬而政愈疏矣。故臣所谓有献于此，请陛下先观古人之所以为国。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">02　</span><span class="note-term">听：</span>听任，任由如此。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陛下想亲自治理国家，倘若一定要沿袭已经施行的办法，照搬旧例，任凭现状延续，不采取振兴挽救的措施，天天陷入积累的弊病，那就算不上亲自治国。假如不沿袭成法和旧例，不放任现状，还要想法振兴挽救，应该怎样做才合适？若仅依一己意见实行，凭一己心思运筹，仓促出于一人的智虑，无法契合天下人心，那么计谋会更加乖谬，政事也会更加疏失。所以我所要奉献的，就是请陛下先考察古人如何治国。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">其一｜观众器而成良匠</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫观古人之所以为国，非必遽效之也。故观众器者为良匠，观众病者为良医，尽观而后自为之，故无泥古之失，而有合道之功。且古之为国具在方册而已，其观之弗难也。陛下幸进臣而教之指数策画，不终朝食，而古人为国之大概，森然见于目中矣；陛下深览太息，作而深惟，以断自圣志，则不待食顷，而所以自为其国者，可决意行之而无难矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">方册：</span>书籍，古时以简牍书写，编连为册。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">指数策画：</span>逐项指明、数说制度与谋略。「指数」在这里读作指陈、数说。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>考察古人治国的办法，无须立刻仿效。见过各种器物的人才能成为良匠，见过各种疾病的人才能成为良医。充分考察之后再亲自实践，就能免去拘泥于古代的过失，同时取得合乎治道的成效。古人的治国办法全记在书里，考察它们并不难。陛下若召进我并加以指示，让我逐一指出旧时的制度和施政谋划，不到吃完早饭的时候，古人治国的大要就能清清楚楚呈现在眼前。陛下仔细察看，有所感叹，再起而深思，以自己的意志作出决断，那么不需一顿饭的工夫，就能决定怎样亲自治国，并付诸实行。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">其一｜封建和郡县各有法度</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫以封建为天下者，唐、虞、三代也；以郡县为天下者，秦、汉、魏、晋、隋、唐也。法度立于其间，所以维持上下之势也。唐、虞、三代，必能不害其为封建，而后王道行；秦、汉、魏、晋、隋、唐，必能不害其为郡县，而后霸政举。故制礼作乐、文书正朔、律度量衡、正名分、别嫌疑、尊贤举能、厚民美俗，唐、虞、三代之所谓法度也。至于国各自行其政，家各自专其业，累世而不易，终身而不变，考察缓而必，黜陟简而信，此所以不害其封建而行王道也。秉威明权，簿书期会，课计功效，核虚实，验勤惰，令行禁止，役省刑清，秦、汉、魏、晋、隋、唐之所谓法度也。至于以一郡行其一郡，以一县行其一县，赏罚自明，予夺自专，刺史之问有条，司隶之察不烦，此所以不害其郡县而行霸政也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">唐、虞、三代：</span>「唐」指陶唐氏尧，「虞」指有虞氏舜，「三代」为夏、商、周。后一个「隋、唐」的唐则是李唐。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">国、家：</span>封建语境下，国为诸侯的封国，家为卿大夫的封邑与宗族。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">正朔：</span>定岁首、月首的历法，也含统一颁行历法之意。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">期会：</span>簿书、事务有规定的递交、会核期限。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">刺史、司隶：</span>古代承担地方或京畿监察的官员，具体职掌随时代而变。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>用分封制度治理天下的是尧、舜和夏、商、周，用郡县制度治理天下的是秦、汉、魏、晋、隋、唐。法度设立在这些制度之中，用来维持各级之间的关系。尧、舜和三代不妨害封建制度，王道才得以推行。秦至唐不妨害郡县制度，霸政才得以兴举。制定礼仪音乐，颁行文书历法，统一音律与度量衡，端正名分，分清容易产生嫌疑的界限，尊重贤德之人，提拔有才干的人，厚养民生，改善风俗，这些是尧、舜和三代所说的法度。诸侯国各自主理本国政务，卿大夫家各自执掌本家的世业，数代不改，终身不变。考察间隔虽长，一定实行。罢免和升迁程序简明，结果可信。这些办法使封建制度得以运转，王道得以实行。掌稳威柄，明确权限，文书定期会办，按实绩考核，核实真伪，查验勤惰，命令必须实行，禁令必须遵守，减少徭役，清明刑罚，这些是秦、汉、魏、晋、隋、唐所说的法度。具体到一个郡、一个县，各依本地职责施政，各有明确的赏罚，并能自主处理权限之内的予夺。刺史按条项过问，司隶的监察不繁琐。这些办法使郡县制度得以运转，霸政得以实行。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">其一｜今之法度如何去害</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>论者所谓“古今异时，言古不通于今”者，谓王霸之未易分，唐、虞、三代之未易复而已。若将得其法度以制四海之命，不去其所以害是者，而劫劫然、惴惴然，害之愈深，守之愈固，胶而不解，滞而不通，此岂有古今之异时哉？盖古人之所以为国者，虽各系其德之厚薄，化之浅深，世祚之长短，然陛下即而观之，岂有欲其行之而乃从而害之者乎？然则今世之法度，其害之者重大而难去，深远而难知矣。视古之无害，而求去今之害，则陛下之国，其大方数千里，举而自为，以复祖宗之旧，雪百年之耻，无不可者矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">世祚：</span>朝代延续的年数。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">复祖宗之旧、雪百年之耻：</span>指宋朝恢复北方失地及靖康以来的国政目标。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓古今时代不同、谈古不足以通今，说的是王道与霸政不容易辨明，尧、舜和三代的制度也不容易恢复，如此而已。如果想依靠法度主宰天下的命运，却不清除妨害法度的因素，反而惶恐不安，弊害越深就固守越紧，把它弄得胶结不解、阻塞不通，这与古今时代不同有什么关系呢？古人治国的办法，虽受各朝德泽深浅、教化程度和国运长短影响，陛下考察他们的做法，可曾见过一心要让一项制度施行，却又跟着做出妨害它的事情？当今法度所受的妨害，正是重大而难以消除，根深而不容易察觉。看古人怎样免于这些妨害，再寻求清除今天的弊害，陛下的疆土纵横几千里，要振作起来，自主治理，以恢复祖宗旧有的疆土，洗刷百年的耻辱，原是可以做到的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《法度总论一》。</p><p>组篇导读　三篇奏议依次讨论怎样取法古人、宋朝为何陷入繁密的防弊法令，以及铨选、学校、役法等具体制度怎样偏离原先的目的。</p><p>组篇校读　依四部丛刊《水心先生文集》卷三的次序全收《法度总论》一、二、三，以四库本《水心集》卷三互校。段题为编者所拟，保留三篇原序。</p><p>据四库本改四部丛刊电子录文「方无」为「方册」，「尼古」为「泥古」，「儒弛」为「懦弛」，「学事立法」为「举事立法」。罕用异体依通行字形处理。「司隶之察不烦」「吏之从，而胥吏为害」从底本，四库本在第三篇首段末作「吏胥为害」。</p><p>注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK228/chapter/SBCK228_39">《水心先生文集》卷三《法度总论一》</a>：四部丛刊本，附影印，可复核分篇</li><li><a href="https://www.shidianguji.com/book/SBCK228/chapter/SBCK228_40">《水心先生文集》卷三《法度总论二》</a>：四部丛刊本，第二篇</li><li><a href="https://www.shidianguji.com/book/SBCK228/chapter/SBCK228_41">《水心先生文集》卷三《法度总论三》</a>：四部丛刊本，第三篇</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%B0%B4%E5%BF%83%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B703">《水心集》四库本卷三</a>：收三篇，可对校「方册」「懦弛」「举事立法」等处</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

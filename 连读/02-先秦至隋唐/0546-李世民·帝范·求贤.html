@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李世民"/>
+<title>帝范·求贤 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">帝范·求贤</h1>
+  <p class="book-meta">唐　李世民</p>
+  <p class="book-intro">李世民以历代君臣际遇说明，君主访求人才时，须穿透门第、职业和一时遭际去识别才具。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>明君访求微贱之士</span></a></li><li><a href="#section-002"><span>贤才出身与功业各异</span></a></li><li><a href="#section-003"><span>勤于求贤，逸于任人</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">明君访求微贱之士</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫国之匡辅，必待忠良。任使得人，天下自治。故尧命四岳，舜举八元，以成恭己之隆，用赞钦明之道。士之居世，贤之立身，莫不戢翼隐鳞，待风云之会；怀奇蕴异，思会遇之秋。是明君旁求俊乂，博访英贤，搜扬侧陋。不以卑而不用，不以辱而不尊。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">四岳：</span>《尚书·尧典》中的称谓，旧注以为职掌类似三公。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">八元：</span>《左传》所载高辛氏的八位才子，舜曾举用。元是善。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">恭己：</span>《论语·卫灵公》以舜「恭己正南面」说明任贤而治。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">赞：</span>辅佐、促进。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">戢翼隐鳞：</span>戢读 jí，收敛。比喻才士隐藏锋芒。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家要得到匡正和辅佐，必得依靠忠诚贤良的人。能任用合适的人，天下就自然治理得好。所以尧任命四岳，舜举用八元，成就君主端正自身、万事有序的盛治，发扬恭敬明察的治道。士人在世，贤者立身，莫不如收拢翅膀、收敛鳞甲的鸟和龙，等待风云聚会的时机。他们怀着卓异的才具，盼望机会来到。因此明君广泛寻访杰出贤良的人，搜求并举荐隐没在乡野的人才。不因其地位低微而不用，也不因其遭遇屈辱而不尊重。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">贤才出身与功业各异</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔伊尹，有莘之媵臣；吕望，渭滨之贱老。夷吾困于缧绁；韩信弊于逃亡。商汤不以鼎俎为羞，姬文不以屠钓为耻，终能献规景亳，光启殷朝；执旌牧野，会昌周室。</p><p>齐成一匡之业，实资仲父之谋；汉以六合为家，是赖淮阴之策。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">媵臣：</span>媵读 yìng，随女子出嫁的臣仆。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">夷吾困于缧绁：</span>管仲名夷吾，曾被囚禁，后为齐桓公所用。缧绁读 léi xiè，捆绑犯人的索具。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">鼎俎：</span>煮肉的鼎和置肉的俎。相传伊尹曾以烹调接近商汤。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">执旌牧野：</span>吕望辅佐周武王在商都郊外牧野战胜商军。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">仲父：</span>齐桓公对管仲的尊称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前伊尹是有莘氏随嫁的臣仆，吕望是在渭水边过着贫贱生活的老人。管夷吾受过监禁，韩信也曾困顿出逃。商汤不以伊尹从事烹调为羞，周文王也不以吕望干过屠宰、垂钓为耻。终于伊尹能在景亳进献谋策，发扬光大殷商的开国基业；吕望也能在牧野执旗出征，襄助周室昌盛。</p><p>齐国成就匡正天下的霸业，实在有赖于管仲的谋略；汉朝将天下纳入一统，也有赖于淮阴侯韩信的方策。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">勤于求贤，逸于任人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故舟航之绝海也，必假桡楫之功；鸿鹄之凌云也，必因羽翮之用；帝王之为国也，必藉匡辅之资。故求之斯劳，任之斯逸。照车十二，黄金累千，岂如多士之隆，一贤之重。此乃求贤之贵也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">绝海：</span>横渡海面。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">桡楫：</span>桨。桡读 ráo，楫读 jí。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">羽翮：</span>羽的硬梗，借指羽翼。翮读 hé。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">照车十二：</span>《史记·田敬仲完世家》载梁惠王夸有照车前后各十二乘的珠宝，齐威王以人才为宝相答。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此舟船横渡大海，必得借助船桨；天鹅直上云霄，必得依靠羽翼；帝王治理国家，也必须有能够扶助自己的人。所以寻访贤才时要费辛劳，任用人才后便能从容理政。能照亮十二辆车的宝珠和堆积成千的黄金，哪里比得上众多人才相聚的盛况，哪里比得上一名贤者的分量。这就是访求贤才可贵的地方。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《帝范》「求贤第三」为底本，对校四库全书本卷一。底本录文作「景毫」，从四库本作「景亳」，亳是商都之名。篇内伊尹、吕望事有多种古代传说，本文依李世民所引解释。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E5%B8%9D%E7%AF%84">《帝范》〈求贤第三〉单篇录文</a>：底本</li><li><a href="https://zh.wikisource.org/wiki/%E5%B8%9D%E7%AF%84_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B71">四库全书本《帝范》卷一</a>：对校及旧注</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

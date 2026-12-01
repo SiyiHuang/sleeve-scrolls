@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>原性 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原性</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">性、情、习与善恶</span></p>
+  <p class="book-intro">本文既反对把几项德目当作性，也反对以善恶判定性的本体。关键是理解「有情然后善恶形焉」中的先后。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>孟、荀、扬、韩之说为何相反</span></a></li><li><a href="#section-002"><span>以太极和五行之别比性与情</span></a></li><li><a href="#section-003"><span>为什么只就某些情感论性会失偏</span></a></li><li><a href="#section-004"><span>性相近与上智下愚不移</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">孟、荀、扬、韩之说为何相反</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：“孟、荀、扬、韩四子者，皆古之有道仁人。而性者，有生之大本也，以古之有道仁人，而言有生之大本，其为言也宜无惑，何其说之相戾也？吾愿闻子之所安。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">孟、荀、扬、韩：</span>孟轲、荀况、扬雄、韩愈。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">相戾、所安：</span>彼此抵触；信服并采纳的说法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：「孟子、荀子、扬雄、韩愈，都是古代懂得道义的仁人。人性是有生命者的根本。古代有德有道的人来说生命的根本，所言按说不会糊涂，他们的说法为什么互相抵触呢？我愿听您所信服的说法。」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">以太极和五行之别比性与情</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：吾所安者，孔子之言而已。夫太极者，五行之所由生，而五行非太极也。性者，五常之太极也，而五常不可以谓之性。此吾所以异于韩子。且韩子以仁、义、礼、智、信五者谓之性，而曰天下之性恶焉而已矣。五者之谓性而恶焉者，岂五者之谓哉？孟子言人之性善，荀子言人之性恶。夫太极生五行，然后利害生焉，而太极不可以利害言也。性生乎情，有情然后善恶形焉，而性不可以善恶言也。此吾所以异于二子。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">太极：</span>此处指具有根源作用的本体，五行由此而生。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">五常：</span>仁、义、礼、智、信。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">形：</span>显现。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我答：我所信服的是孔子的话。太极是五行产生的根由，五行却不是太极。性是五种恒常德目的根由，五种德目却不可叫作性。这是我不同于韩愈的地方。韩愈把仁、义、礼、智、信五者叫作性，却又说天下人有性恶罢了。既把这五种德目称为性，所谓性恶，难道是说这五项是恶吗？孟子说人性善，荀子说人性恶。太极产生五行，然后才有利害产生，太极本身不可用利害来讲。性产生情，有了情，然后才显出善恶。性本身不可用善恶来讲。这是我与孟子、荀子不同之处。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">为什么只就某些情感论性会失偏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟子以恻隐之心人皆有之，因以谓人之性无不仁。就所谓性者如其说，必也怨毒忿戾之心人皆无之，然后可以言人之性无不善，而人果皆无之乎？孟子以恻隐之心为性者，以其在内也。夫恻隐之心与怨毒忿戾之心，其有感于外而后出乎中者，有不同乎？荀子曰：“其为善者，伪也。”就所谓性者如其说，必也恻隐之心人皆无之，然后可以言善者伪也，为人果皆无之乎？荀子曰：“陶人化土而为埴，埴岂土之性也哉？”夫陶人不以木为埴者，惟土有埴之性焉，乌在其为伪也？且诸子之所言，皆吾所谓情也、习也，非性也。扬子之言为似矣，犹未出乎以习而言性也。古者有不谓喜、怒、爱、恶、欲情者乎？喜、怒、爱、恶、欲而善，然后从而命之曰仁也、义也；喜、怒、爱、恶、欲而不善，然后从而命之曰不仁也、不义也。故曰，有情然后善恶形焉。然则善恶者，情之成名而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">恻隐：</span>同情他人遭遇的心。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">怨毒忿戾：</span>怨恨、盛怒和暴戾的心情。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">埴：</span>黏土。此处指可制陶器的泥料。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">成名：</span>到情的层面才确定的名称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子因为人人都有怜悯同情之心，便说人的性没有不仁的。就依他的说法来解释性，也必须人人都没有怨恨、愤怒、暴戾之心，才能说人性无不善。其实人果真都没有这些心情吗？孟子把恻隐之心当成性，是因为它在内心。恻隐之心与怨恨暴戾之心，同样是为外事所触发、然后从心中显出来，在这一点上有不同吗？荀子说：「人的善是后天人为做成的。」按他的说法来称说性，也必须人人都没有恻隐之心，才可以说所有善都出自后天人为。人果真都没有恻隐之心吗？荀子说：「陶工改变泥土，做成陶泥，陶泥可算是土的本性吗？」陶工不用木头做陶泥，只有因为土有做成陶泥的禀性，哪里全是后天造作呢？各家所说的，都是我说的情、说的习，不能叫作性。扬雄说得比较接近了，却仍没有超出从后天习染来谈性的做法。古人有不把喜、怒、爱、恶、欲叫作情的么？喜、怒、爱、恶、欲发得合宜，然后命名为仁、为义；发得不合宜，然后命名为不仁、不义。所以说要先有情，善恶才表现出来。那么善恶只是情已经表现出来之后得到的名称罢了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">性相近与上智下愚不移</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子曰：“性相近也，习相远也。”吾之言如此。然则“上智与下愚不移”有说乎？曰：此之谓智愚，吾所云者，性与善恶也。恶者之于善也，为之则是；愚者之于智也，或不可强而有也。伏羲作《易》，而后世圣人之言也，非天下之至精至神，其孰能与于此？孔子作《春秋》，则游、夏不能措一辞。盖伏羲之智，非至精至神不能与，惟孔子之智，虽游、夏不可强而能也，况所谓下愚者哉？其不移明矣。或曰：“四子之云尔，其皆有意于教乎？”曰：是说也，吾不知也。圣人之教，正名而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">性相近也，习相远也：</span>《论语·阳货》语，以下「上知与下愚不移」在原典接近此章。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">游、夏：</span>孔门弟子子游、子夏。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">正名：</span>厘清名目，使概念与所指相合。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：「性本相近，因习染而相去很远。」我的意思就是这样。那么「最有智慧的和最愚笨的不能改变」又该怎么讲呢？我说：那说的是智愚，我所讲的是本性和善恶。行为恶的人对于善，肯照着做就是了；愚的人对于智，却有时不能靠勉强求得。伏羲作《易》，加上后世圣人的解说，若不是天下最精微神明的人，谁能够参与这种工作？孔子作《春秋》，即使子游、子夏也不能添改一句。有伏羲那样的智慧，非最精微最神明的人不能参与其事；孔子那样的智慧，即使子游、子夏也不能强求做到，何况所说最愚笨的人？不能改变，明白得很。有人问：「那四人的话，都是有意要教导世人吗？」我说：「他们的用意，我不知道。圣人教人，不过是辨正名目罢了。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《王临川集》卷六十八录文为底本，与四库录文同卷对校，两处「杨」均按四库及扬雄通行姓名改作「扬」。韩愈在人性论中分上、中、下三品，本篇「天下之性恶焉而已矣」所述是王安石批驳时所抓取的命题，宜与韩愈《原性》对读。荀子陶土譬喻在《性恶》是揉治泥土成为瓦器，本篇「化土为埴」按王安石表述译出。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7068#%E5%8E%9F%E6%80%A7">《王临川集》卷68 · 原性</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7068">《临川文集》（四库全书本）卷68</a>：同卷对校录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%AB%96%E8%AA%9E/%E9%99%BD%E8%B2%A8%E7%AC%AC%E5%8D%81%E4%B8%83">《论语·阳货》</a>：性相近、习相远及上知下愚。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%8D%80%E5%AD%90">《荀子》</a>：《性恶》的人性论及陶器譬喻。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

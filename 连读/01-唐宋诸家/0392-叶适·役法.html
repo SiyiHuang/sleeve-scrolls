@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="叶适"/>
+<title>役法 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">役法</h1>
+  <p class="book-meta">南宋　叶适</p>
+  <p class="book-intro">本文从熙宁募役法说到南宋的实际派役。叶适指出，名义上公开招募的乡役变成强迫摊派，既引起诉讼，也耽搁了地方治理。他提出恢复合理的经费来源、减税招募与就近调解。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从募役到实际强派</span></a></li><li><a href="#section-002"><span>经费变化和地方摊派</span></a></li><li><a href="#section-003"><span>争讼根源在名募实差</span></a></li><li><a href="#section-004"><span>用减税和经费吸引自愿任职</span></a></li><li><a href="#section-005"><span>从基层调解来减少刑罚</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从募役到实际强派</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自熙宁为募役法，尽官府之役，官自募之，官受其病而民获其利，官当其劳而民居其逸。虽然，官岂能自为其病与劳哉？故差役之患虽去，而募役之患方兴。故役钱者，募役之患，而今之保副正长者，又募役所不能行之患也。役钱则不可复论，保副正长者，乃役法之一事耳，而今为大患，穷天下之能言者，日夜相与谋之，而不能自出一说也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">熙宁：</span>宋神宗年号。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">募役、差役：</span>募役指由官府募集并雇人承担乡役。差役指按规定指定民户出人服役。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">保副正长：</span>保甲组织各级首领的合称，文中主要论保正、保副。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>自从熙宁年间推行募役法，官府的一切差役都由官府自己招募。这样看，官府承担难处，民众得到好处，官府负担辛劳，百姓可以安闲。可是官府难道真能自己承担这些难处和辛劳吗？因此旧差役的祸害虽已除去，募役的祸害却正随之兴起。所以征收役钱是实行募役带来的祸害，今天设置的保正、保副等首领，却又成了募役无法实行所带来的祸害。役钱就不再谈了，保正、保副等不过是役法中的一件事，现在却成了大问题。天下能说会道的人都日夜筹划，还是提不出一个自己的办法。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">经费变化和地方摊派</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>盖昔者保伍其民，而有保正副，将以兵法部勒其下，而其法曰：“募有材勇及一都之内物力最高者，户长则以催科，耆长则以追胥，而皆有雇直。”熙、丰之法，其分画详明如此，然犹纷纷而不能定。其后艰难，用度日缺，讲利源者无所取财，以为耆户长雇钱者，官未尝尽支，而为耆户长者亦不愿请，故取其窠名以起发上供，而耆户长之役，尽以归于保正副。然则今之保正副，募法未尝不存，而未尝不强差之也。其计较物力，推排先后，流水鼠尾，白脚歇替之差，乡胥高下其手，而民不惮出死力以争之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">保伍：</span>把民户组织成相互督察的基层保甲单位。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">熙、丰：</span>宋神宗的熙宁、元丰两个年号。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">耆长、户长：</span>宋代地方乡役。此处按文中所述，分别承担追捕和催税。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">窠名：</span>经费的项目名。起发上供指把钱财发运解交上级。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">流水鼠尾、白脚歇替：</span>当时涉及排定服役次序、接替休役的术语。具体操作原文未展开。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前把百姓编入保伍，设保正、保副，用军事组织的办法编管部属。制度规定，招募有才勇的人以及一都之内财力最雄厚的人，户长负责催缴税赋，耆长负责追捕，官府都付给雇钱。熙宁、元丰的制度区分得这样细致清楚，然而实行起来仍纷乱不定。后来时势艰难，开销日益不足，搜罗财源的人找不到别处的钱，认为用于雇请户长、耆长的款项官府从来没有全数发给，担任这些职务的人也不愿主动申领，就把这项经费的名目挪作向上解送的款项，而原来归耆长、户长的差役全压在保正、保副身上。于是，今天的保正、保副名义上还有招募制度，实际向来靠强制派定。乡吏可以在评估户产、排定服役顺序以及流水鼠尾、白脚歇替等派役办法中任意上下其手，百姓也不惜拼上性命去争。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">争讼根源在名募实差</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今天下之诉讼，其大而难决者，无甚于差役。盖朝廷之上，其于庶事条目，纤悉委曲，动有法禁，而所谓保正副者，乃独无法。何为其无法也？名募而实差，是以若此其不齐也。而近世浅夫庸人之论，不过仇疾于官户，诛抉于诡产，其说有自宰执而与编户齐役矣，而诡产半天下，其弊安可绝？且不咎州县之以差保正副长困民，而区区然姑欲治官户诡产，何哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">官户、编户：</span>官户指有官身、一般可享一定赋役优免的家庭。编户指编入户籍的一般民户。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">诡产：</span>为规避赋役，虚托、隐匿自己的产业。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">宰执：</span>宰相及执政大臣的统称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在各地的诉讼，重大又难裁决的，没有超过差役纠纷的。朝廷处理各项事务的条文详尽周密，动辄就有规定和禁令，唯独对于保正、保副没有合适的规则。为什么说没有规则？名义上是招募，实际上是派差，所以各处如此不一致。近来有些见识肤浅平常的人，只知道怨恨有官员身份的家庭，责问、查究隐匿户产的人。他们的主张甚至要求从宰执之家起，一律与普通编户同等服役。但假托隐匿户产的情况遍及半个天下，这个弊病怎么杜绝？况且不去责问州县强派保正、保副等职位困扰百姓，却一味想去整治官户和隐匿的产业，又是什么道理？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">用减税和经费吸引自愿任职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今复以耆户长雇钱还州县，使二税呼集之役有所分，而隶之于保正副，则差役之害大半已去矣。使一都之内，诚有材力可以服众，智勇可以率人者，遵用旧法，使为保正若副，而除其一户二税之半，要使保正副者，人欲争为之而不可，而不使强委己而不愿也。夫如是，天下岂复以差役为患哉？又如是，则虽官户，无问新故，亦皆可为之，而何以此督责官户哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">二税：</span>宋代的夏税与秋税。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">都：</span>地方保甲组织的单位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今若把雇用耆长、户长的经费还给州县，让催缴夏秋两税等需要召集民众的差务有人分担，并受保正、保副管领，差役的危害就已经去掉一大半了。若一都之内确有才能和力量足以服众、智慧和勇气足以率领别人的人，就照旧办法让他担任保正或保副，并免除他一户应纳的夏秋两税的一半。这一做法的目标是让保正、保副的职位有人争着担任还不一定得上，避免硬叫不情愿的人来做。这样实行，天下还会把差役视为祸患吗？同样，如果做到这一点，即便是官户，无论新旧，也全都可以去担任，又何必用服役来督责官户呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">从基层调解来减少刑罚</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且今世为民之意何其薄，而办官之事何其至也！且京师有诸道，诸道有诸州，诸州有诸县，自县而后亲及于民也。其势宜使什、伍、比、闾、里、党而后达于县令，则择其人而为保正副者，正所以亲切于民，服习其小争而无使至于大斗，教民使不犯，省刑罚之先务也。若此者，其官事何所不可办？而今顾未尝为之，施甚陋之意，以与民较至下之策，民愈争而不知悔，则鞭笞随其后，是独何益哉？是其行之非有所难，而不思去者，何也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">什、伍、比、闾、里、党：</span>历代基层组织名称，此处泛举，说明基层事务可以分级上达。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">服习：</span>此处据上下文理解为安抚、平息。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再说，当今替民众着想的心意何等淡薄，办理官家事务却何等尽力。以京师统领各道，各道统领各州，各州有各县，到县这一级往下，才直接接触百姓。按照这种形势，百姓的事适宜通过什、伍、比、闾、里、党这些地方组织，然后通报给县令。所以选合适的人做保正、保副，正是为了贴近百姓，把小纠纷调服，不让它酿成大的争斗，教育民众不去犯法。这是减少刑罚应优先做的事。照这样做，哪一件官府的事会办不成呢？现在却不曾这样做，只用极为浅陋的想法，以最下等的办法与百姓计较，百姓越发争闹，不知悔悟，鞭笞的惩罚又跟在后面，这有什么益处呢？这办法实行起来没有什么难处，为什么就不想把弊病除掉呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文以四库本《水心集》卷三《役法》为底本，和四部丛刊《水心先生文集》卷三对校。本篇起于「自熙宁为募役法」迄于「而不思去者，何也」。据四部丛刊本「强委己而不愿也」顺读，四库电子转录断为「强委，已而不愿也」。四库「熙、丰」「用度日缺」与四部丛刊电子转录的「熙礼」「用度日鈌」相异，本册从四库。又据四部丛刊录「遵用」，四库作「尊用」。段题为编者所加。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SK2566/chapter/1lyf3d2j57ggr">《水心集》卷三《役法》</a>：四库底本</li><li><a href="https://www.shidianguji.com/book/SBCK228/chapter/SBCK228_50">《水心先生文集》卷三《役法》</a>：四部丛刊对校</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

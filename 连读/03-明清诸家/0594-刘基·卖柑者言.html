@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘基"/>
+<title>卖柑者言 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">卖柑者言</h1>
+  <p class="book-meta">元末明初　刘基</p>
+  <p class="book-intro">一只外表光鲜而内里枯败的柑橘，引发买者与卖者的争辩。顺着卖者的反问读，可见文章怎样从交易上的欺诈转入对官场的讽刺。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>买柑与诘问</span></a></li><li><a href="#section-002"><span>卖者借柑论世</span></a></li><li><a href="#section-003"><span>退而思其言</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">买柑与诘问</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>杭有卖果者，善藏柑，涉寒暑不溃。出之烨然，玉质而金色。置于市，贾十倍，人争鬻之。予贸得其一，剖之，如有烟扑口鼻。视其中，则干若败絮。予怪而问之曰：「若所市于人者，将以实笾豆，奉祭祀、供宾客乎？将衒外以惑愚瞽乎？甚矣哉，为欺也！」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">涉寒暑不溃：</span>经一段冷暖交替的时日而不腐败。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">烨然：</span>光亮鲜明的样子。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">贾、鬻、贸：</span>贾读 jià，价钱。鬻通常指卖，此处依下文「予贸得其一」理解为争相买取。贸，交易、买取。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">若、市：</span>若，你。市，卖给。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">笾豆：</span>盛放祭品或宴飨食品的古代器具。笾以竹编成，豆多为高足有盖的盛器。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">衒、瞽：</span>衒，炫示。瞽，盲，此处借指无从辨别的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>杭州有个卖水果的人，善于贮藏柑橘，柑橘经过冷暖交替仍不腐坏。拿出来时光彩明亮，质地如玉，色泽如金。摆在市场上，价钱比普通柑橘贵十倍，人们争着购买。我买得一只，剖开它，像有一股烟扑向口鼻。看那里面，已经干得像破败的棉絮。我觉得奇怪，便问他：「你卖给别人的东西，是拿来装在笾豆里，奉祀祖先、款待宾客的吗？还是只把外表显摆得好看，好去迷惑愚昧而看不清的人呢？你这欺骗做得太过分了！」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">卖者借柑论世</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>卖者笑曰：「吾业是有年矣，吾赖是以食吾躯。吾售之，人取之，未尝有言；而独不足于子乎？世之为欺者不寡矣，而独我也乎？吾子未之思也！今夫佩虎符、坐皋比者，洸洸乎干城之具也，果能授孙、吴之略耶？峨大冠、托长绅者，昂昂乎庙堂之器也，果能建伊、皋之业耶？盗起而不知御，民困而不知救，吏奸而不知禁，法斁而不知理，坐糜廪粟而不知耻。观其坐高堂、骑大马、醉醇醴而饫肥鲜者，孰不巍巍乎可畏，赫赫乎可象也！又何往而不金玉其外、败絮其中也哉？今子是之不察，而以察吾柑！」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">食吾躯：</span>食读 sì，供养。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">虎符、皋比：</span>虎符是调兵用的虎形符节。皋比读 gāo pí，虎皮，此处指武将坐席。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">洸洸、干城：</span>洸洸，武猛的样子。干，盾牌。干城比喻保卫国家。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">孙、吴：</span>孙武、吴起，古代著名的军事家。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">峨、托长绅：</span>峨，高戴。长绅是长衣带。托，《复瓿集》录文作「拖」，取曳着长带之意。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">伊、皋：</span>伊尹、皋陶，作者用作贤臣的典范。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">斁、廪粟：</span>斁读 dù，败坏。廪粟是公家粮食，此处指俸禄。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">饫、象：</span>饫读 yù，饱食。象，效法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>卖柑的人笑道：「我做这个行当已经多年了，全靠它养活自己。我卖，人家买，向来没人说什么，偏偏就不能让您满意吗？世上行骗的人不少，难道只有我一个？您还没想过这个问题。如今那些佩虎符、坐虎皮的武将，威风凛凛，好像是保国守城的人才，他们真能运用孙武、吴起的谋略吗？那些高戴大冠、曳着长带的文官，气宇昂扬，好像是朝廷的栋梁，他们真能建立伊尹、皋陶那样的功业吗？盗贼起来，他们不知道抵御。百姓困苦，他们不知道救济。官吏奸邪，他们不知道制止。法度败坏，他们不知道整治。白白耗费公家的俸禄，也不觉得羞耻。看那些坐高堂、骑大马、喝美酒喝到醉、吃好肉好鱼吃到饱的人，哪一个不显得高高在上、令人敬畏，声势赫赫、足供效法？可他们哪一处不是外表像金玉，里面像破棉絮？现在您不去察看这些，却来挑察我的柑橘！」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">退而思其言</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>予默然无应。退而思其言，类东方生滑稽之流。岂其愤世疾邪者耶？而托于柑以讽耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">东方生：</span>汉代东方朔，见《史记·滑稽列传》褚少孙补述。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">滑稽：</span>此处指善于用诙谐、机敏的言辞议论或劝谏。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">疾邪：</span>痛恨邪恶。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我默默地没有答话。离开后想起他的话，觉得有些像东方朔那样擅长诙谐讽谏的人。难道他是一位愤恨世道、痛恶邪行的人，借卖柑这件事来讽刺世情吗？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《古文观止》录文为底本，全文起「杭有卖果者」，止「而托于柑以讽耶」。对看识典古籍所载《诚意伯刘先生文集·复瓿集》卷十二的录文。别集中「拖长绅」「无以应」，所用《古文观止》录文分别作「托长绅」「无应」，本册保留底本文字，在注译中按长带曳垂理解。</p><p>「人争鬻之」两录均有。全句依买卖情境译作人争相购买，保留原字。《复瓿集》数字录文另有明显识字噪声，未取作改字依据。结尾是叙述者对卖柑人动机的猜测，今译保留疑问。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/賣柑者言">《古文观止·卖柑者言》</a>：底本，维基文库录文</li><li><a href="https://www.shidianguji.com/book/HY5198/chapter/1ksims2ujuhpf">《诚意伯刘先生文集·复瓿集》卷十二</a>：别集对校</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

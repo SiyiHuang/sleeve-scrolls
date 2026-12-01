@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>养才 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">养才</h1>
+  <p class="book-meta">北宋　苏洵</p>
+  <p class="book-intro">苏洵区分可以勉力养成的德行与难以强求的才干。他讨论怎样发现、任用和约束不合常规的人才。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>才具与习行可否互相替代</span></a></li><li><a href="#section-002"><span>现行标准为什么可能遗漏人才</span></a></li><li><a href="#section-003"><span>怎样平日安置和约束英才</span></a></li><li><a href="#section-004"><span>如何辨认真正有才之士</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">才具与习行可否互相替代</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫人之所为，有可勉强者，有不可勉强者。煦煦然而为仁，孑孑然而为义，不食片言以为信，不见小利以为廉，虽古之所谓仁与义、与信、与廉者，不止若是，而天下之人亦不曰是非仁人，是非义人，是非信人，是非廉人，此则无诸已而可勉强以到者也。在朝廷而百官肃，在边鄙而四夷惧，坐之于繁剧纷扰之中而不乱，投之于羽檄奔走之地而不惑，为吏而吏，为将而将，若是者，非天之所与，性之所有，不可勉强而能也。道与德可勉以进也，才不可强揠以进也。今有二人焉，一人善揖让，一人善骑射，则人未有不以揖让贤于骑射矣。然而揖让者，未必善骑射，而骑射者，舍其弓以揖让于其间，则未必失容。何哉？才难强而道易勉也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">煦煦然：</span>和悦亲善的样子。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">孑孑然：</span>孤立自守的样子。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">羽檄：</span>插羽示急的军书。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">揠：</span>拔，取「揠苗」之意。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人的作为，有可以勉力做到的，有不能勉强做到的。一团和气地表现仁，独自守节地表现义，不轻易收回片言体现信用，不贪一点小利显示廉洁。古人所说的仁、义、信、廉虽然不止于此，天下人也不会说这样的人不仁、不义、无信、不廉。这些原来不具备，也可以通过勉力而达到。在朝廷上使百官肃然，在边境使外族惧怕，置身繁重纷扰的事务而不忙乱，投到紧急军书奔走之地而不迷惑，做官像个官，做将领像个将领。这样的才干，并非天生禀赋、自性所具，勉强也做不到。道与德可以勉力求进，才干不能强拔以求长进。现在有两人，一个擅长行礼揖让，一个擅长骑马射箭，没有人不认为善于揖让者比善于骑射者贤。可善揖让的未必会骑射，善骑射的放下弓，与人揖让，却未必失礼。为什么？才干难以强求，践行规范较易勉力。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">现行标准为什么可能遗漏人才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾观世之用人，好以可勉强之道与德，而加之不可勉强之才之上，而曰我贵贤贱能。是以道与德未足以化人，而才有遗焉。然而为此者，亦有由矣。有才者而不能为众人所勉强者耳。何则？奇杰之士，常好自负，疏隽傲诞，不事绳检，往往冒法律，触刑禁，叫号欢呼，以发其一时之乐而不顾其祸，嗜利酗酒，使气傲物，志气一发，则倜然远去，不可羁束以礼法。然及其一旦翻然而悟，折节而不为此，以留意于向所谓道与德可勉强者，则何病不至？奈何以朴樕小道加诸其上哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">贵贤贱能：</span>重视通常认定的德行，轻视特殊能力。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">绳检：</span>约束行为的礼法。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">折节：</span>改变旧习操守。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">朴樕：</span>丛生小木，比喻琐小。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我看世人用人，喜欢把能够勉力做到的道与德，放在不能勉强做到的才干之上，还说自己重贤贱能。因此道德没有充分教化人，才干倒遗漏了。当然，这样做也有缘由，有才干的人有时连一般人能勉力办到的事都不做。为什么？奇杰往往自负，疏放俊逸，傲慢不守常规，不理会约束，动辄冒犯法律、触及刑禁，喊叫欢呼发泄一时快乐，全不顾其祸患，嗜利酗酒，任性傲人。意气一发，洒脱远去，不能用礼法拘束。可一旦忽然醒悟，改掉旧习不再这样，专心做前面说那些可以勉力做到的道德之事，又忧虑有什么达不到？怎么能把琐小的约束放在他们的才干上呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">怎样平日安置和约束英才</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫其不肯规规以事礼法，而必自纵以为此者，乃上之人之过也。古之养奇杰也，任之以权，尊之以爵，厚之以禄，重之以恩，责之以措置天下之务，而易其平居自纵之心，而声色耳目之欲又已极于外，故不待放肆而后为乐。今则不然，奇杰无尺寸之柄，位一命之爵，食斗升之禄者过半，彼又安得不越法、逾礼而自快耶。我又安可急之以法，使不得泰然自纵耶。今我绳之以法，亦已急矣。急之而不已，而随之以刑，则彼有北走胡，南走越耳。噫！无事之时既不能养，及其不幸，一旦有边境之患，繁乱难治之事，而后优诏以召之，丰爵重禄以结之，则彼已憾矣。夫彼固非纯忠者也，又安肯默然于穷困无用之地而已耶。周公之时，天下号为至治，四夷已臣服，卿大夫士已称职。当是时，虽有奇杰无所复用，而其礼法风俗尤复细密，举朝廷与四海之人无不遵蹈，而其八议之中犹有曰议能者。况当今天下未甚至治，四夷未尽臣服，卿大夫士未皆称职，礼法风俗又非细密如周之盛时，而奇杰之士复有困于簿书米盐间者，则反可不议其能而恕之乎？所宜哀其才而贳其过，无使为刀笔吏所困，则庶乎尽其才矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">一命之爵：</span>最低一级任官，此处泛指微职。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">八议：</span>传统法律中八类应特别议处的身份或资格，议能是其中之一。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">簿书米盐：</span>账簿文书和琐屑事务。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">贳：</span>宽免。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>他们不肯循规蹈矩遵守礼法，偏要放纵自己做这些事，是在上者的过错。古来养奇杰，授以权力，以爵位使他们尊贵，给厚俸，对他们施重恩，责成他们经办天下事务，换掉平时放纵自己的心思。他们声色耳目之欲已在外得了充分满足，不必再靠放肆求快乐。如今不同，奇杰没有一点权柄，只居极小官位、吃微薄俸禄的超过一半，他们又怎么能不违礼越法求个快意？我们又怎能把法令逼得那么紧，叫他们一点不能放开自己？如今已经用法管得很急，再逼个不休，又跟上刑罚，他们只好向北奔胡、向南奔越。唉，无事时不能养他们，万一出了边境祸患，或者繁难混乱的事，才用优厚的诏令来召他，用高官厚禄来笼络，他早已怨恨了。这种人本来不都是纯忠之臣，哪肯一直困在无用的地位默不作声？周公当政时，天下号称治理得最好，四夷已服，卿大夫士已称职。那时即使有奇杰也不再有施展之地，礼法风俗又极细密，从朝廷到四海人人遵行。这样的八议里还有依才能特别议处一条。何况当今天下未臻大治，四夷未全服，卿大夫士没有都称职，礼法风俗又不如盛周细密，奇杰中还有陷在簿书琐事中的人，反倒不可考虑其才能、宽容他们吗？应该爱惜其才、宽免其过，不使受舞文的狱吏困窘，大概就能尽其才了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">如何辨认真正有才之士</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：奇杰之士有过得以免，则天下之人孰不自谓奇杰而欲免其过者，是终亦溃法乱教耳。曰：是则然矣，然而奇杰之所为，必挺然出于众人之上，苟指其已成之功以晓天下，俾得以赎其过，而其未有功者，则委之以难治之事，而责其成绩，则天下之人不敢自谓奇杰，而真奇杰者出矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">俾：</span>使。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">责其成绩：</span>以实际办成的结果考核。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说，奇杰犯了过失可以宽免，天下谁不自称奇杰，想免自己的过失？最终也会破坏法令、扰乱教化。回答说，这话有道理。但是奇杰所做的事必定卓异，超出众人。若把他已经成就的功业明白告知天下，让他凭此补过，尚无功业的便交给他难办的事，责成他交出成绩，那么天下人不敢乱自称奇杰，真正的奇杰就能出来了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷五，与《四库全书》本卷五对照。底本「折而不为此」少「节」，「议其能而怒之」误「恕」为「怒」，均从四库本改。本文把道德看作可习、才干看作禀赋，并主张以能力和实绩区分人才；这是苏洵的人才观。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%BA%94%C2%B7%E8%A1%A1%E8%AB%96%E4%B8%8B">维基文库《嘉祐集》卷五·衡论下</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

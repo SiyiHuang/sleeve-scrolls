@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="唐甄"/>
+<title>潜书·大命 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAQwAA0AAAAABoQAAAPkAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYRkHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhudBUAuBuzWhyPmSI+0CSPUspVWDFvGMMT4qNfgeVpL35/Z7ASIVRRaJBYqVXXoWBGqsqpioUgB3/FP+7k3OcSaNX6cmWN6E/fEaoDYcGTIveWYKDS2pnivlsoBs5owSKqZLhONQBqCLpDr1T//59J92iyB8vlUB5TFX7e+KKCbjfAIqznS4IAOEA/UztwaMpwUDGZsnEMNIwhfzRcshYgE1U9kn9yJrEGmlDpSHKmnDjocafLRoc57648m67npZucHSj+h/B+cpwHcM9T3/C+LeF8P7Xd8Osj9XxMFSMQOL6qO7HYztzONdaM+qi77hdyyphv5+Gca478Gq92PNHPZHOFe/bIRGsYTsRv/TgBceqwCUApByRnY56IzPe59cI5JYaHvUcNbQS+btfMjA5PGRt+o7s9Xw6cgnYnAy+XtfRh7M/bKbPMSehp/nE7nQaTiu3O8Mr5Wv5F+BJ6B0eNBnBZH7w120HN3Xns0p8FLwdxlvyVd+nG+sqfsKaiqzCp2XNXWvBV3xVV2Zi5e8UMCna1cliKN2abiy4cy4UQsmvIlScacI2fL2vsqoQCLKBeL1Xx98mbz2LwWLzD7TQFDCOjDuqgmJreD7zHb/t73n+zuMvb3TMueo6z4vzGzWzv/cPvy8vkI3nxPutUlyEVah+1v9t3C5Xn+7979nqG47ron7Sn6SqaarePp+HqhHujvuEbCkwikQokISCCpSCYCCkgpAq/QtfeoAC3E+o660NM36I1GD/3EHRLnTrY5RFKykR52tfMoLdwONy0DlcFVsd2A/8uO47j3jHeC7fPcnNdEP3Czu44+FO59T9lsrCAYIhLk6AwdOP31K9p1HPv1Ow4SEEw+GnJ1rSsER/MT2QScoQL4/ehirT9LAQjUSc0hQJNVgYwiQCYALBRXiOjZhQfA/wad98+hd9gACID8rXFWIRMZAb0eDqx2LArBRB4AnQragroovKreOQIEmuvIxn89FrH2N1Drr4APO5yyTlP9ib5VOwegUQAIjMf+imOkqtTVEcxRToV2oIBAZlEQKwjoBJ4g5AoIinB2mxppWkkI4NhYsMlM1aJwKtOFAA+PFJvvzSdDsEpryIu7kJCSwEHQS0sjBCTExJWVxMHWIVhRFfaKIygNw1IRgl5QLxetRrRtnmTjhmMq0p5wJgIrwoQcH0aQ4eAR4lGKyyl74XYVgZ8gB58cSRnNeJKC24lEYXUYCIAYSojrN+WECCZmEWYuXj5uZh6h8dbZYHWmw2V5Ctwaxe4NWnNyUWQMl0l4gdslGCf2oxlpFADw31NIByUS0p+/0ENbGVJlTVSBxHodFQ==) format("woff2");unicode-range:U+2A389;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">潜书·大命</h1>
+  <p class="book-meta">清　唐甄<span class="book-subtitle">唐甄从一家饥寒追问天下何以失衡</span></p>
+  <p class="book-intro">唐甄写荒年吃糠、织帛人没有一张好席和自己一家迟迟不能葬亲。他在这些日常经历里追问，天下为何有人享宴，便有人不得温饱。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>荒年与涸泽</span></a></li><li><a href="#section-002"><span>织帛人家的敝席</span></a></li><li><a href="#section-003"><span>天地本平，人间失衡</span></a></li><li><a href="#section-004"><span>丧葬、饥病与老聃</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">荒年与涸泽</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>岁饥，唐子之妻曰：食无粟矣，如之何？唐子曰：以粞。他日，不能具粞，曰：三糠而七粞。他日，犹不能具。其妻曰：三糠七粞而犹不足，子则奚以为生也？曰：然则七糠而三粞。邻有见之者，蹙额而吊之曰：子非仕者与，何其贫若此也，意者其无资身之能乎？唐子曰：不然。鱼在江河，则忘其所为生，其在涸泽之中，则不得其所为生。以江河之水广，涸泽之水浅也。今吾与子在涸泽之中，故无所资以为生也。子曷以吊我者吊天下乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">粞：</span>碎米。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">蹙额而吊之：</span>皱着眉来慰问他。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">涸泽：</span>干涸的水泽。比喻赖以维生的条件已普遍丧失。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这一年闹饥荒。唐子的妻子说：「家里已经没有小米吃了，怎么办？」唐子说：「吃碎米吧。」过些日子，连碎米都凑不齐了，他说：「三份糠掺七份碎米。」又过些日子，连这样也凑不齐。妻子说：「三份糠掺七份碎米都不够，你靠什么活下去呢？」唐子答：「那就用七份糠掺三份碎米。」</p><p>邻人见了，皱着眉来慰问，说：「你曾做过官吧？怎么穷到这种地步？莫非没有养活自己的本领？」唐子说：「不是这样。鱼在江河中，用不着挂念靠什么活命。到了干涸的水泽里，便找不到赖以生存的东西。江河水多，涸泽水少。如今我们都陷在涸泽中，没有东西可以凭借来维生。与其同情我，何妨把这份同情推及天下？」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">织帛人家的敝席</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐子行于野，见妇人祭于墓而哭者。比其反也，犹哭。问：何哭之哀也？曰：是吾夫之墓也。昔也吾舅织席，终身有余帛；今也吾夫织帛，终身无完席。业过其父，命则不如，是以哭之哀也。唐子慨然而叹曰：是天下之大命也夫！昔之时，人无寝敝席者也；今之时，人鲜衣新帛者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">比其反也：</span>等到唐子返回的时候。反，同「返」。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">舅：</span>丈夫的父亲。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">命：</span>所遭际的生活境况，唐甄由一家之贫推及天下的共同处境。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐子走在野外，看到一个妇人在墓前祭奠哭泣。等到他回来，她还在哭。他问：「为什么哭得这么哀痛？」她说：「这是我丈夫的坟。从前我公公织席，一辈子还有多余的帛。如今我丈夫织帛，一辈子连张完整的席都没有。手艺超过父亲，日子却赶不上父亲，所以我哭得这么伤心。」唐子感慨地说：「这是全天下人的大命运啊！从前，没有人要睡在破席子上。如今，很少有人能穿上新帛做的衣服。」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">天地本平，人间失衡</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐子曰：天地之道故平，平则万物各得其所。及其不平也，此厚则彼薄，此乐则彼忧，为高台者必有洿池，为安乘者必有茧足。王公之家一宴之味，费上农一岁之获，犹食之而不甘。吴西之民，非凶岁为𪎉粥，杂以荍秆之灰；无食者见之，以为是天下之美味也。人之生也，无不同也，今若此，不平甚矣！提衡者权重于物则坠，负担者前重于后则倾，不平故也。是以舜禹之有天下也，恶衣菲食，不敢自恣。岂所嗜之异于人哉，惧其不平以倾天下也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">洿池：</span>低洼积水的池塘。与高台相对。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">茧足：</span>脚上生茧，此处指为富贵者奔走的人。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">𪎉粥：</span>粗粮粥。𪎉是古书所用的粮食字形。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">荍秆：</span>荞麦秸秆。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">权：</span>秤砣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐子说：「天地的常道原本平衡。平衡，万物就各得其所。一旦失衡，这里占得多，那里就分得少。这边享乐，那边就受苦。有人修起高台，就有人面对低洼积水的池塘。有人坐车安行，就有人为此奔走，脚底磨出厚茧。王公之家一席酒宴的花费，抵得上勤劳农人一年的收成，他们吃了还嫌滋味不好。吴西的百姓，即使没有遭灾，也吃掺着荞麦秸灰的粗粮粥。没有饭吃的人见了，还把它当成天下的美味。人原有相同的生存需要，如今差到这般地步，实在太不平了！拿起秤来，秤砣重过秤上的东西，秤就会下坠。挑担时前头重过后头，担子也会倾倒。都是失去平衡的缘故。所以舜和禹治理天下，穿粗衣，吃薄食，不敢恣意享受。难道他们爱好的东西和别人不同吗？他们怕的是一旦失衡，天下就会倾覆。」</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">丧葬、饥病与老聃</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐子之父死三十一年而不能葬，母死五年而不能葬，姊死三十年而不能葬，弟死二十九年而不能葬。乃游于江西，乞于故人之宦者，家有一石一斗三升粟，惧妻及女子之饿死也。至于绣谷之山而病眩，童子问疾，不答。登楼而望，慨焉而叹曰：容容其山，旅旅其石，与地终也！吁嗟人乎！病之蚀气也，如水浸火。吾闻老聃多寿，尝读其书曰：吾惟无身，是以无患。盖欲窃之而未能也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">宦者：</span>在这里指任官的人。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">一石一斗三升：</span>古代量粮的容量单位。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">容容、旅旅：</span>分别写山势绵延和群石成列。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">蚀气：</span>侵蚀人的元气。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">无身：</span>语见《老子》第十三章。唐甄借以反观身体所受的困厄。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐子的父亲死了三十一年还没有安葬，母亲死了五年还没有安葬，姐姐死了三十年还没有安葬，弟弟死了二十九年还没有安葬。他于是出游江西，向做官的旧友求助。出行时家里只有一石一斗三升粟，他忧虑妻女会饿死。到了绣谷的山中，他病得头晕。童子来问病情，他没有回答。他登楼远望，感慨道：「山势绵延，石块成列，与大地一道长存啊！唉，人呢？病损耗人的元气，犹如水浸熄了火。我听说老聃长寿，曾读到他书上说：『我正因为没有这个身体，所以没有祸患。』我大概也想从他那里学来这一点，只是还没有做到罢了。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《潜书》上篇下录本篇全文。底本中的「碎米」、「疑指庐山」是编辑夹注，前者移入词注，后者仅留供地名考订。保留「𪎉」字。分段照电子底本。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/潛書/上篇下#大命">《潜书》上篇下</a>：原文底本。</li><li><a href="https://www.shidianguji.com/zh/book/CADAL02091840/chapter/1lcn6kamy66gm">识典古籍《潜书》</a>：古籍影印本与卷次。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

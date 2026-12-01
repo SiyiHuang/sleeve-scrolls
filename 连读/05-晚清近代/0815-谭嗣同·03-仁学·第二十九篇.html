@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="谭嗣同"/>
+<title>仁学·第二十九篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">仁学·第二十九篇</h1>
+  <p class="book-meta">清　谭嗣同<span class="book-subtitle">《仁学》组篇之 3／8</span></p>
+  <p class="book-intro">本篇属于指南所列《仁学》。从「重读孔荀与君统」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>卷上第二十九篇 · 重读孔荀与君统</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">卷上第二十九篇 · 重读孔荀与君统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔之不幸，又不宁惟是。孔虽当据乱之世，而黜古学，改今制，托词寄义于升平、太平，未尝不三致意焉。今第观其据乱之雅言，既不足以尽孔教矣。况其学数传而绝，乃并至粗极浅者，亦为荀学搀杂，而变本加厉，胥失其真乎。孔学衍为两大支，一为曾子传子思而至孟子，孟故畅宣民主之理，以竟孔之志；一由子夏传田子方而至庄子，庄故痛诋君主，自尧、舜以上，莫或免焉。不幸此两支皆绝不传，荀乃乘间冒孔之名，以败孔之道。曰：「法后王，尊君统。」以倾孔学也。曰：「有治人，无治法。」阴防后人之变其法也。又喜言礼乐政刑之属，惟恐箝制束缚之具之不繁也。一传而为李斯，而其为祸亦暴著于世矣。</p><p>然而其为学也，在下者术之，又疾遂其茍富贵取容悦之心，公然为卑谄侧媚奴颜婢膝而无伤于臣节，反以其助纣为虐者名之曰「忠义」；在上者术之，尤利取以尊君卑臣愚黔首，自放纵横暴而涂锢天下之人心。故秦亡而汉高帝术之于上：「从吾游者吾能尊显之」，君主之潜施其饵也。叔孙通术之于下：「今而后知皇帝之贵」，绵蕞之导君于恶也。汉衰而王莽术之于上，竟以经学行篡弑矣；刘歆术之于下，又窜易古经以煽之矣。新蹶而汉光武术之于上：「吾以柔道治天下」，盖渐令其驯扰，而己得长踞之焉。桓荣术之于下：「车服，稽古之力也」，挟《尚书》以为稗贩，无所用耻焉。如是者四百年，安得不召三国虎争，五胡汤沸，南北分割之乱哉？</p><p>至唐一小康矣，而太宗术之于上：「天下英雄，皆入吾彀中矣。」此其猜忌为何如耶？韩愈术之于下：「君者出令者也，臣者行君之令而致之民者也，民者出粟米麻丝作器皿通货财以事其上者也。」竟不达何所为而立君，显背民贵君轻之理，而谄一人，以犬马土芥乎天下。至于「臣罪当诛，天王圣明」，乃敢倡邪说以诬往圣，逞一时之谀悦，而坏万世之心术，罪尤不可逭矣。</p><p>至宋又一小康，而太宗术之于上，修《太平御览》之书，以消磨当世之豪杰；孙复术之于下，造《春秋尊王发微》，以割绝上下之分，严立中外之防，惨鸷刻核，尽窒生民之灵思，使不可复动，遂开两宋南北诸大儒之学派，而诸大儒亦卒莫能脱此牢笼，且弥酷而加厉焉。呜呼，自生民以来，迄宋而中国乃真亡矣！天乎，人乎，独不可以深思而得其故乎？至明而益不堪问，等诸自郐以下可也，类皆转相授受，自成统绪，无能稍出宋儒之胯下，而一睹孔教之大者。其在上者，亦莫不极崇宋儒，号为洙泗之正传，意岂不曰宋儒有私德大利于己乎？悲夫，悲夫！民生之厄，宁有已时耶！</p><p>故常以为二千年来之政，秦政也，皆大盗也；二千年来之学，荀学也，皆乡愿也。惟大盗利用乡愿；惟乡愿工媚大盗。二者交相资，而罔不托之于孔。执托者之大盗乡愿，而责所托之孔，又乌能知孔哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">据乱、升平、太平：</span>今文家据《公羊传》及传注所作的历史分期。谭认为孔子表面上处于据乱之世，立说中已寄托后两世的原则。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">民主、君统：</span>「民主」在本篇体现为以民为政治主体，「君统」指尊奉单一君权的统治秩序。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">有治人，无治法：</span>语见《荀子·君道》，其上下文在讨论治道所依靠的贤能之人。将这句话解释为预防后人变法，是谭的批评。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">术之、绵蕞：</span>「术之」是把这套学说用作术。「绵蕞」指叔孙通临时划定界线训练朝仪的故事。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">稽古之力：</span>桓荣在教授太子经学后受赏，向诸生展示车马印绶，谓此为研治经书的结果。见《后汉书·桓荣传》。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">韩愈《原道》：</span>文中直接引《原道》君出令、臣推行、民供给三句。「臣罪当诛，天王圣明」是谭在此引作韩愈的表态，反映其所批评的君臣关系。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">自郐以下、乡愿：</span>前者用《左传》季札观乐事，指低到无可评说。后者是外貌谨厚、随俗取悦之人，见《论语·阳货》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子遭遇的不幸，还不止于此。孔子虽处在据乱之世，却要排除旧学，改变当时制度，借措辞把意思寄托在升平和太平两世，曾经反复留意于此。今天只看他在据乱之世明白说出来的话，已不足以了解整个孔教。何况孔子的学问传了几代便断绝了，连那最粗浅的部分都被荀学掺杂，变本加厉，一概失了本真。孔学衍生出两大支。一支由曾子传给子思，再到孟子。孟子充分阐发人民当家作主的道理，想要完成孔子的志向。另一支由子夏传给田子方，再到庄子。庄子痛斥君主，上溯到尧、舜，也没有一个免于批评。不幸两支都断了传承，荀子便乘隙冒用孔子的名声，败坏孔子的道。他说效法后世的王、尊崇君统，以此倾覆孔学。他说有能治理的人，并没有凭自身就可使天下治的法，暗中防止后人改变这套法。他又喜欢谈礼乐刑政之类，唯恐用来控制和约束人的工具不够多。传了一代到了李斯，祸害便昭著于天下。</p><p>下位的人拿这一门学说为手段，恰好顺遂自己苟取富贵、向上取悦的念头。公开卑屈献媚，奴颜婢膝，也无损于所谓臣节，还把助纣为虐的行径叫作忠义。上位的人拿它为手段，更便于尊君卑臣，使百姓愚昧，自己恣意横暴，把天下人的思想封在里面。因此秦亡以后，汉高帝居上位而用这套术，说「跟随我的人我能使他尊荣显达」，是君主暗中放出诱饵。叔孙通居下位用这套术，说「从今往后我才知道皇帝是何等尊贵」，是借排演朝仪把君主导向坏处。汉朝衰弱，王莽居上位用这套术，竟然借经学篡位、杀人。刘歆居下位用这套术，还改窜古经推助他。新朝倒台，汉光武帝居上位用这套术，说「我用柔和的办法治理天下」，是渐渐使百姓驯服，自己可以长期占据君位。桓荣居下位用这套术，说「我的车马服饰，全靠研治古经得来」，把《尚书》拿来作谋利的货物，也毫不知耻。这般过了四百年，怎么能不招来三国如虎相争、五胡纷扰如沸水和南北分裂的乱局？</p><p>到了唐朝，天下暂得安定。唐太宗居上位用这套术，说「天下英雄全进入我布下的范围了」，可见他的猜疑防备到什么地步。韩愈居下位用这套术，说「君是发号令的人，臣是执行君的号令传达给百姓的人，民是出产粮食、麻丝，制造器具，交换财货来供奉上位的人」。他竟不明白为了什么才设立君，显然背弃了民贵君轻的道理，讨好一个人，而把天下人当作犬马和草芥。到了说臣的罪本当处死，天子的作为圣明的地步，他竟然敢倡导邪说，歪曲先圣，以博得一时的欢心，败坏万代人心，他的罪更无法逃脱了。</p><p>到了宋朝，天下又有一段小康。宋太宗居上位用这套术，编《太平御览》以消磨当世的才俊。孙复居下位用这套术，作《春秋尊王发微》，绝割上下，严立华夏与外族的界限，用严酷苛刻的办法堵绝百姓的灵思，使其不能再活动。由此开启两宋南北诸大儒的学派，大儒们终究也没能走出牢笼，且日益严酷。唉，自有人民以来，到了宋朝，中国才真正亡掉了！苍天啊，人啊，难道不能深入一想，找出其中的缘故吗？到明代更加不堪过问，几乎低到无可评说的地步。一辈辈承接传授，自成一条学脉，无人稍能跳出宋儒的门下，看一眼孔教的广大处。居上位的人也无不推崇宋儒，号称那是洙泗孔学的正传。他们的想法，难道不就是宋儒有偏私之德，对自己大为有利吗？可悲啊，人民的困厄，什么时候才能了结？</p><p>所以我常说，两千年来的政治都是继承秦的政治，行这种政治的都是大盗。两千年来的学问都是继承荀子的学问，做这种学问的都是貌似道德的乡愿。大盗专利用乡愿，乡愿专善于谄媚大盗。二者互相扶持，无不借托孔子的名号。把冒名的大盗和乡愿的罪责算到被借名的孔子头上，又怎么能了解孔子呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《仁学·第二十九篇》。</p><p>组篇导读　谭嗣同从「仁以通为第一义」出发，以平等为通之象，由此重估君臣、父子与夫妇关系。这里全收《界说》二十七条，选收卷上第八、二十九、三十篇与卷下第三十一、三十七、三十八、四十一篇，每篇均收全文。可将第二十九篇引录、反驳的君臣民三句与韩愈《原道》对读，再读第三十一篇所谓「君末也，民本也」。</p><p>组篇校读　指南要求《界说》及政治相关篇章，未指定篇号。所选七篇按原书次序排列，涉及名教、君统、君的公举公废、三纲、交友自主与兴学民权。</p><p>据维基文库《仁学》录文整理，以国家图书馆藏《仁学》影印核补《界说》第二十三条的图式，并在所选政治篇章中抽校明显误字。原本纵排，原文简体横排。原书无组篇小标题，标题和分段由整理者所加。</p><p>原文有关孔学传承、王朝兴亡、族群和欧洲宗教政治的说法，属于谭在晚清的论辩。今译依原意，注释说明典故与必要的历史背景。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/仁學界說">维基文库《仁学界说》</a>：正文二十七条的工作录文，代数图式另参纸本。</li><li><a href="https://zh.wikisource.org/zh-hant/仁學/1">维基文库《仁学》卷上</a>：第八、二十九、三十篇正文及篇次。</li><li><a href="https://zh.wikisource.org/zh-hant/仁學/2">维基文库《仁学》卷下</a>：第三十一、三十七、三十八、四十一篇正文及篇次。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/c/c9/NLC416-15jh008538-76105_%E4%BB%81%E5%AD%B8.pdf#page=17">国家图书馆藏《仁学》影印</a>：核补《界说》代数算式，见扫描件第17—18页（原书第3—4页）。并参见第76—80页校第二十九、三十篇人名及误字。</li><li><a href="https://ctext.org/wiki.pl?if=gb&amp;res=84836">中国哲学书电子化计划《仁学》</a>：国民报社本的卷次与文字参照。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

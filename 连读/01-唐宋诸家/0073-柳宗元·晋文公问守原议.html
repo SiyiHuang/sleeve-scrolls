@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>晋文公问守原议 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">晋文公问守原议</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">晋文公选出了一位贤能的地方长官，柳宗元仍责怪他失当。文章将任用的结果与求取意见的途径分别检验。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>选对了人，问错了人</span></a></li><li><a href="#section-002"><span>齐桓公的前鉴</span></a></li><li><a href="#section-003"><span>任用的结果不能抹去过错</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">选对了人，问错了人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>晋文公既受原于王，难其守。问寺人勃鞮，以畀赵衰。余谓守原，政之大者也，所以承天子，树霸功，致命诸侯，不宜谋及媟近，以忝王命。而晋君择大任，不公议于朝，而私议于宫；不博谋于卿相，而独谋于寺人。虽或衰之贤足以守，国之政不为败，而贼贤失政之端，由是滋矣。况当其时不乏言议之臣乎？狐偃为谋臣，先轸将中军，晋君疏而不谘，外而不求，乃卒定于内竖，其可以为法乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">原：</span>周王室的邑，周襄王赐给晋文公。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">寺人勃鞮：</span>晋国宫中内侍。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">畀：</span>交给，授予。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">媟近：</span>关系亲狎的近侍，「媟」读 xiè。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">内竖：</span>宫中近侍，这里指勃鞮。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>晋文公从周王那里受赐原邑，觉得选谁驻守很难决定。他询问内侍勃鞮，随后把驻守的任务交给赵衰。我认为治理原邑是一件大政，关系到承奉天子、建立霸业、向诸侯转达天子之命，不宜拿它同狎近的内侍商议，以免辱没王命。晋君为大任择人，不在朝中公开议论，却在宫里私下商议；不广问卿相，偏偏只问一个内侍。即使赵衰足够贤能，能够守原，国政并未因此败坏，伤害贤人、败坏政务的苗头却由此滋长。何况那时并不缺少善于出谋议事的臣子呢？狐偃是谋臣，先轸统率中军，晋君都疏远他们、没有询问，也没有向宫外的人求取意见，最后却凭宫中近侍决定。这可以拿来作准则吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">齐桓公的前鉴</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且晋君将袭齐桓之业以翼天子，乃大志也。然而齐桓任管仲以兴，进竖刁以败。则获原启疆，适其始政，所以观视诸侯也，而乃背其所以兴，迹其所以败。然而能霸诸侯者，以土则大，以力则强，以义则天子之册也。诚畏之矣，乌能得其心服哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">翼：</span>辅佐。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">竖刁：</span>齐桓公的近侍。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">迹：</span>遵循旧迹。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">册：</span>册命，周王授予的正式命令。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>况且晋文公想接续齐桓公的事业，辅佐天子，这是远大的志向。然而齐桓公因为任用管仲而兴盛，因为提拔竖刁而败坏。晋君取得原邑开拓疆域，正在他执政开端，可以借此向诸侯展示自己如何做事，他却背离齐桓公兴盛的做法，重走齐桓公败坏的旧路。他仍能对诸侯称霸，是因为土地广大、力量强盛，在名义上又有天子的册命。诸侯当然怕他，却怎能发自内心地服他呢！</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">任用的结果不能抹去过错</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其后景监得以相卫鞅，弘、石得以杀望之，误之者晋文公也。呜呼！得贤臣以守大邑，则问非失举也，盖失问也。然犹羞当时陷后代若此，况于问与举又两失者，其何以救之哉？余故著晋君之罪，以附《春秋》许世子止赵盾之义。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">景监：</span>秦孝公的近侍，《史记·商君列传》载商鞅通过他求见孝公。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">卫鞅：</span>即商鞅，原为卫国人。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">弘、石：</span>汉元帝时的宦官弘恭、石显。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">望之：</span>萧望之，和弘恭、石显等发生政治冲突，最终自杀。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">许世子止赵盾：</span>许世子名止，止与赵盾都被《春秋》书为「弑君」。柳宗元借经文说明臣君的责任可由名分、行为后果等判定。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后来景监得以让卫鞅为相，弘恭和石显得以置萧望之于死地，开这条歧路的是晋文公。唉！选到贤臣驻守大城，可见他是问错了人，所举荐的人却没错。即便如此，它已经使当时蒙羞，又让后世陷入祸患。何况询问和举荐两头都错了，又拿什么挽救呢？所以我写下晋文公的过失，把它系在《春秋》追究许世子止和赵盾责任的义例之下。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本用维基文库《柳河东全集》卷四录文。参校识典古籍《柳文》和《唐宋八大家选》影印，「馀调」据文意及两本改「余谓」，「盖失问世」据《柳文》改「盖失问也」。「弘」为萧望之事的当事人弘恭，据《柳文》改「宏」为「弘」。各本「误之」「设之」异，取底本「误之」。柳宗元所谓晋文公开误后世，是他从选任方式推演出来的史论。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%99%89%E6%96%87%E5%85%AC%E5%95%8F%E5%AE%88%E5%8E%9F%E8%AD%B0">《晋文公问守原议》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://www.shidianguji.com/book/HY0620/chapter/1km2gz0mb7pju">《柳文·晋文公问守原议》</a>：参校「余谓」「盖失问也」</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/f/f0/NJlib-0132421-0003_%E5%94%90%E5%AE%8B%E5%85%AB%E5%A4%A7%E5%AE%B6%E9%81%B8%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8D%B7.pdf">《唐宋八大家选》影印</a>：篇题下标事见《左传》僖公二十五年</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

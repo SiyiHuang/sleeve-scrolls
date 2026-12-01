@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>正统论·辩论二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">正统论·辩论二</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《正统论》组篇之 2／3</span></p>
+  <p class="book-intro">本篇属于指南所列《正统论》。从「魏为何可列入正统」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>辩论二 · 魏为何可列入正统</span></a></li><li><a href="#section-002"><span>辩论二 · 不宜轻断天下无君</span></a></li><li><a href="#section-003"><span>辩论二 · 与篡者同名会辱及圣人吗</span></a></li><li><a href="#section-004"><span>辩论二 · 一身之正与天下之正</span></a></li><li><a href="#section-005"><span>辩论二 · 比喻所看的是谁</span></a></li><li><a href="#section-006"><span>辩论二 · 欧阳修重授，苏轼轻授</span></a></li><li><a href="#section-007"><span>辩论二 · 文王没有得到的是什么</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">辩论二 · 魏为何可列入正统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>正统之论，起于欧阳子，而霸统之说，起于章子。二子之论，吾与欧阳子，故不得不与章子辨，以全欧阳子之说。欧阳子之说全，而吾之说又因以明。章子之说曰：“进秦梁，得而未善也。进魏，非也。”是章子未知夫名实之所在也。夫所谓正统者，犹曰有天下云尔，名耳。正统者，果名也，又焉实之知！视天下之所同君而加之，又焉知其他！章子以为，魏不能一天下，不当与之统。夫魏虽不能一天下，而天下亦无有如魏之强者，吴虽存，非两立之势，奈何不与之统。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">欧阳子、章子：</span>欧阳修、章望之。章主张区分正统与霸统。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">进：</span>把某政权列入较高的 历史名分。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>正统说出自欧阳修，霸统说出自章望之。两人的说法，我赞同欧阳修，便不能不与章望之争辩，以保全欧阳修的论点。欧阳修的论点成立，我的看法也会因而明白。章望之说：“认可秦、梁为正统，虽有所得，却还不妥；认可魏，就错了。”这是他还没弄清名与实各处什么位置。所谓正统，无非叫作拥有天下，只是一种名号。既然是名号，又怎么能从这里知道实情？看天下大体共同奉谁为君而给他名号罢了，又怎么由此知道别的？章望之以为，魏没有统一天下，不应给它正统。魏虽然不能统一天下，天下却也没有和魏一样强的。吴虽存在，不能与魏形成两强并立的局势，为什么不给魏正统？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">辩论二 · 不宜轻断天下无君</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>章子之不绝五代也，亦徒以为天下无有与之敌者而已。今也绝魏，魏安得无辞哉！正统者，恶夫天下之无君而作也。故天下虽不合于一，而未至乎两立者，则君子不忍绝之于无君。且夫德同而力均，不臣焉可也。今以天下不幸而不合于一，德既无以相过，而弱者又不肯臣乎强，于是焉而不与之统，亦见其重天下之不幸，而助夫不臣者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">绝：</span>切断正统，不给某一政权以承统地位。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">不臣：</span>不肯以臣下身份归附。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>章望之没有断绝五代的统，也只因为天下没有能与这几个王朝抗衡的。现在却断绝魏的正统，魏怎么能没有辩解呢？提出正统的名分，是厌恶天下没有共主。所以天下虽未统一，只要还不到势均力敌、两方并立的地步，君子就不忍径直断作天下无君。如果德行相等、力量均衡，不屈作臣下可以。如今不幸未能统一，德行上彼此没有谁超过谁，而弱的又不肯臣服于强的，这时如果不给强的一方正统，只会加重天下的不幸，又帮了不肯称臣的人。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">辩论二 · 与篡者同名会辱及圣人吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>章子曰：“乡人且耻与盗者偶，圣人岂得与篡君同名哉？”吾将曰：是乡人与是为盗者，民则皆民也，士则皆士也，大夫则皆大夫也，则亦与之皆坐乎？苟其势不得不与之皆坐，则乡人何耻耶？圣人得天下，篡君亦得天下，顾其势不得不与之同名，圣人何耻耶？吾将以圣人耻夫篡君，而篡君又焉能耻圣人哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">偶：</span>并列，相伴；“与盗者偶”指与行窃者相提并列。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">盖其势：</span>依事理，当处在同一社会身份或地位时，不得不承认共性。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>章望之说：“一个乡里中人尚且羞于跟盗贼并列，圣人怎能和篡位的君主用同一个名号？”我要说，这乡人和盗者，同是民，便都算民；同是士，便都算士；同是大夫，便都算大夫，照样要坐在一起吗？既照他们的身份不得不同时列坐，乡人有什么可羞的？圣人得了天下，篡君也得了天下，情势使他们不得不有同一个名号，圣人有什么羞耻？我只知道圣人可以使篡君惭愧，篡君怎么能使圣人惭愧呢？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">辩论二 · 一身之正与天下之正</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>章子曰：“君子大居正，而以不正人居之，是正不正之相去未能相远也。”且章子之所谓正者，何也？以一身之正为正耶？以天下有君为正耶？一身之正，是天下之私正也。天下有君，是天下之公正也。吾无取乎私正也。天下无君，篡君出而制天下，汤武既没，吾安所取正哉。故篡君者，亦当时之正而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">大居正：</span>尊重能使政治秩序确立的正位，古代经学用语。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">私正、公正：</span>个人品行的端正，与天下是否拥有共同的政治秩序。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>章望之说：“君子以居于正位为大，用不正的人来居正位，正与不正便相差不远了。”章先生所谓正，是什么呢？是把一身之正当作正，还是把天下有共主当作正？一身之正，是天下的私人之正；天下有君，是天下的共同之正。我不取个人品德之正来定这个名分。天下无君，篡君出来控制天下，商汤、周武王早已不在，我又能向谁求正呢？所以篡君也只算得到当时那个正位而已。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">辩论二 · 比喻所看的是谁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>章子曰：“祖与孙虽百岁，而子五十，则子不得为寿。汉与晋虽得天下，而魏不能一，则魏不得为有统。”吾将曰：其兄四十而死，则其弟五十为寿。弟为寿乎其兄，魏为有统乎当时而已。章子比之妇谓舅嬖妾为姑。吾将曰舅则以为妻，而妇独奈何不以为姑乎？以妾为妻者，舅之过也。妇谓之姑，盖非妇罪也。举天下而授之魏、晋，是亦汉、魏之过而已矣。与之统者，独何罪乎。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">寿：</span>年长。这里讨论该与谁比较，才算得寿。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">舅、姑：</span>古称公公、婆婆。嬖妾指受宠的妾。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>章望之说：“祖父、孙子即使都活一百岁，儿子只有五十岁，也不算长寿。汉与晋虽然得到天下，魏不能统一，便不能说魏有正统。”我要说，如果哥哥四十岁死了，弟弟五十岁就可算长寿。弟弟是比其兄长寿，魏是与它当时的政权相较才有正统。章先生把给魏正统比作媳妇称公公的宠妾为婆婆。我要说，公公已把她立为妻，媳妇怎么能不称她婆婆呢？把妾立为妻是公公的错，媳妇叫她婆婆，不是媳妇的罪过。把天下交给魏、晋，也是汉、魏的过失而已，认可这些政权得到统继的人，又有什么罪过？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">辩论二 · 欧阳修重授，苏轼轻授</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，欧阳子之论，犹有异乎吾说者。欧阳子之所与者，吾之所与也。欧阳子之所以与之者非吾之所以与之也。欧阳子重与之，而吾轻与之。且其言曰：“秦、汉而下，正统屡绝，而得之者少。以其得之者少，故其为名甚尊而重也。”呜呼，吾不善夫少也。幸而得之者少，故有以尊重其名。不幸而皆得，欧阳子其敢有所不与耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">重与之、轻与之：</span>承认给出同一个正统名号，二人却认定此名的价值不同。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">少：</span>指获得正统名号的情况少。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>即使如此，欧阳修的论点还是有与我的不同之处。他认可的，也是我认可的；但他认可的理由，却不是我的理由。欧阳修慎重地给那个名号，我把这个名号看轻而给出去。他说：“秦汉以下，正统屡次断绝，得到的人少，正因为少，这个名号才很尊很重。”唉，我不赞成以稀少为标准。幸而得到的人少，就可以尊重这名号。倘若不幸人人都符合，欧阳修还能不给其中某人吗？</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">辩论二 · 文王没有得到的是什么</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且其重之，则其施于篡君也，诚若过然，故章子有以启其说。夫以文王而终身不得，以魏、晋、梁而得之，果其为重也，则文王将有愧于魏、晋、梁焉。必也使夫正统者，不得为圣人之盛节，则得之为无益。得之为无益，故虽举而加之篡君，而不为过。使夫文王之所不得，而魏、晋、梁之所得者，皆吾之所轻者也，然后魏、晋、梁无以愧文王，而文王亦无所愧于魏、晋、梁焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">愧：</span>既可指自觉羞惭，也可指使对方羞惭。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">盛节：</span>最高的德行名节。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如果把这个名号看得重，把它给篡位者便真显得过分，所以章望之才有机会提出异说。连文王一辈子都没得到，魏、晋、梁却得到了。果真看得很重，文王就会对着魏、晋、梁感到惭愧。一定要使所谓正统不能算作圣人的最高节操，得到了也就没有增加什么。既然得了没有增加什么，即使把这名号加给篡位者，也不算过分。让文王没有得到、魏晋梁所得到的，都是我看得轻的名号，然后魏晋梁便无从让文王惭愧，文王也没有什么可对他们惭愧的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《正统论·辩论二》。</p><p>组篇导读　欧阳修把正统和统一天下的名分相联，章望之另设“霸统”来区别取得政权的方式。苏轼在总论和两篇辩论中各走一步：先说明名分为什么不能由个人德行直接决定，再用曹魏、五代等例子对答，最后追问“霸统”会不会反过来缩小后世评价夺权行为的空间。</p><p>组篇校读　总论及两篇辩论均据《东坡全集》所录，三篇全文同收。总论题附“至和二年作”，按公元纪年为1055年。</p><p>第三篇两处括注依底本保留。二、三篇语及多个称“晋”“汉”的政权，译文在语境能确定处补全后晋、后汉等称号。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%AD%A3%E7%B5%B1%E8%AB%96%E4%B8%89%E9%A6%96%C2%B7%E7%B8%BD%E8%AB%96%E4%B8%80%EF%BC%88%E8%87%B3%E5%92%8C%E4%BA%8C%E5%B9%B4%E4%BD%9C%EF%BC%89">维基文库录文｜《正统论三首·总论一》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%AD%A3%E7%B5%B1%E8%AB%96%E4%B8%89%E9%A6%96%C2%B7%E8%BE%AF%E8%AB%96%E4%BA%8C">维基文库录文｜《正统论三首·辩论二》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%AD%A3%E7%B5%B1%E8%AB%96%E4%B8%89%E9%A6%96%C2%B7%E8%BE%AF%E8%AB%96%E4%B8%89">维基文库录文｜《正统论三首·辩论三》</a>：原文底本</li><li><a href="https://zh.wikisource.org/wiki/原正統論">欧阳修《原正统论》</a>：欧阳修论正统所用的正、一两项标准。</li><li><a href="https://zh.wikisource.org/wiki/東坡全集">《东坡全集》总目</a>：核对苏轼《正统论三首》篇序。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

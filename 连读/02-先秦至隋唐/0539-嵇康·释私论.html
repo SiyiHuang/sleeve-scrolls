@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="嵇康"/>
+<title>释私论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">释私论</h1>
+  <p class="book-meta">曹魏　嵇康</p>
+  <p class="book-intro">嵇康把公私与是非分开考察。公开承认有偏的人仍可能有过，做了合乎善名的事的人也可能藏私。篇末以东汉第五伦答人问私为例。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>虚心无措，通达物情</span></a></li><li><a href="#section-002"><span>直陈其心便可去私</span></a></li><li><a href="#section-003"><span>身临危险，仍把实情说出</span></a></li><li><a href="#section-004"><span>循用心考察似是与似非</span></a></li><li><a href="#section-005"><span>藏意求名，终于失去本性</span></a></li><li><a href="#section-006"><span>在坦荡中安置是非</span></a></li><li><a href="#section-007"><span>第五伦有偏爱，也能公开承认</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">虚心无措，通达物情</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫称君子者，心无措乎是非，而行不违乎道者也。何以言之？夫气静神虚者，心不存于矜尚；体亮心达者，情不系于所欲。矜尚不存乎心，故能越名教而任自然；情不系于所欲，故能审贵贱而通物情。物情顺通，故大道无违；越名任心，故是非无措也。是故言君子则以无措为主，以通物为美；言小人则以匿情为非，以违道为阙。何者？匿情矜吝，小人之至恶；虚心无措，君子之笃行也。是以大道言：「及吾无身，吾又何患？」无以生为贵者，是贤于贵生也。由斯而言，夫至人之用心，固不存有措矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">无措：</span>心不刻意安置、标举自己所执的成见，不因顾惜名声而掩藏真实。下文仍以是非评判行为。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">矜尚：</span>自以为高，刻意标举某种价值以自持。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">名教：</span>以名分、礼法为纲的教化。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓君子，心里不在是非上有所矜持执取，而行为不违背大道。为什么这么说？气息安静、心神虚明的人，心里不存自夸和执意推崇的想法。体性坦明、心胸通达的人，感情不被自己的欲望牵住。心里没有矜尚，所以能超越名分礼教，顺任自然。感情不被欲望牵住，所以能辨清贵贱，通晓事物实情。顺畅地通晓实情，行为就不违背大道。超越名教，顺任本心，就不会在是非上有所执取。因此说到君子，以无所执取为主，以通晓实情为美德。说到小人，则以藏起真情为过失，以违背大道为缺点。为什么？隐瞒真情、自矜吝惜，是小人最大的恶。虚心而不执取，是君子笃实的实践。所以《老子》说：「到了忘掉自身的地步，我还有什么忧患？」不拿自己的生命当作最要紧的事，这比执意珍重生命高明。由此说来，体道至深的人，用心本来就不存执取。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">直陈其心便可去私</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故伊尹不惜贤于殷汤，故世济而名显；周旦不顾嫌而隐行，故假摄而化隆；夷吾不匿情于齐桓，故国霸而主尊。其用心岂为身而系乎私哉！故《管子》曰：「君子行道，忘其为身。」斯言是矣！君子之行贤也，不察于有度而后行也；任心无邪，不议于善而后正也；显情无措，不论于是而后为也。</p><p>是故傲然忘贤，而贤与度会；忽然任心，而心与善遇；傥然无措，而事与是俱也。故论公私者，虽云志道存善，〔缺字〕无凶邪，无所怀而不匿者，不可谓无私；虽欲之伐善，情之违道，无所抱而不显者，不可谓不公。今执必公之理，以绳不公之情，使夫虽为善者，不离于有私；虽欲之伐善，不陷于不公。重其名而贵其心，则是非之情不得不显矣。是非必显，有善者无匿情之不是，有非者不加不公之大非。无不是则善莫不得，无大非则莫过其非，乃所以救其非也。非徒尽善，亦所以厉不善也。夫善以尽善，非以救非，而况乎以是非之至者，故善之与不善，物之至者也。若处二物之间，所往者必以公成而私败。同用一器，而有成有败。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">伊尹、周旦、夷吾：</span>伊尹辅佐商汤。周旦即周公，周成王年幼时摄政。夷吾是管仲的名。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">不顾嫌而隐行：</span>「隐行」与下文「假摄」相连，这里指周公摄政时有未能公开说明的行为。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">非以救非：</span>这一组句子传文较晦，下文承以善与不善为两端，居中者取决于公私。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以伊尹不因为避讳贤过商汤而自我收敛，治世得以成功，声名显明。周公旦不顾别人的嫌疑，行事有未公开之处，代行君权而教化昌盛。管仲对齐桓公不隐瞒真情，使国家称霸，君主受尊崇。他们的用心，难道是为了自身而系在私利上吗！所以《管子》说：「君子行道，忘了为自己考虑。」这话是对的。君子做出贤德的事，并非先审查是否有尺度才去做。任从本心而无邪，并非先议定何为善才归于正。显露真实感情而无执取，并非先议论何为是才去做。</p><p>因此，径直忘掉自己在行贤德之事，贤德自然合于尺度。径直顺任本心，本心自然碰合于善。任其自然而无执取，行事便与是相合。论公私，哪怕说立志求道、心在善上，并无凶邪，但心里所怀无不藏起，便不能说没有私。哪怕欲望损害善、感情违背道，但心里所怀无不显露，便不能说他不公。现在坚持公的标准来衡量失却公正的实情。即使做善事，仍可能有私。即使欲望损害善，也未必陷于不公。郑重对待公私的名义，又重视人的真实用心，是非的实情就不得不显露。有善的人免于隐匿真情的过错，有过的人不会再添上不公的大错。没有这层过错，善就能充分做到。没有添上这项大错，过失就止于原来的过失，这才可以补救。这样既能尽量成全善，也能督促不善的人。善原可成全善，本为不同于弥补过失的事，何况讲到极端的是非。善与不善，正是事情的两个极端。介于二者之间，无论走哪条路，总会因坦诚而成、因藏私而败。同样使用一种器具，结果有成有败。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">身临危险，仍把实情说出</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫公私者，成败之途而吉凶之门也。故物至而不移者寡，不至而在用者众。若质乎中人之性，运乎在用之质，而栖心古烈，拟足公涂，值心而言，则言无不是；触情而行，则事无不吉。于是乎同之所措者，乃非所措也；俗之所私者，乃非所私也。言不计乎得失而遇善，行不准乎是非而遇吉，岂公成私败之数乎？夫如是也，又何措之有哉？故里凫显盗，晋文恺悌；勃鞮号罪，忠立身存；缪贤吐衅，言纳名称；渐离告诚，一堂流涕。然数子皆以投命之祸，临不测之机，表露心识，犹以安全；况乎君子无彼人之罪，而有其善乎？措善之情，亦甚其所病也。「唯病病，是以不病」，病而能疗，亦贤于疗矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">勃鞮：</span>晋国寺人披，一名勃鞮。《左传》僖公二十四年记他曾受命追杀重耳，后来向已经即位的晋文公报告政变。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">缪贤：</span>赵国宦者令。《史记·廉颇蔺相如列传》记他向赵王自陈得罪、欲逃燕的经过，借以举荐蔺相如。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">渐离：</span>高渐离。《史记·刺客列传》记他藏身为佣，后来在堂上公开身份，并击筑使听众感动落泪。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公和私是成败的两条路，也是吉凶的关口。达到极处而不再改变的人少，尚未达到极处、才质还可转用的人多。一个人如果具备中等的资性，善用自己能发挥的才质，心向古人的高节，想走公正的路，依照本心开口，说的便无不合宜，顺着真情行事，事情便无不吉利。于是常人以为有意经营的是非，其实并非刻意经营。世俗以为私的感情，其实并非私。说话不计算个人得失却碰上善，行事不先比较是非却碰上吉，难道不就是公成私败的道理吗？这样，又有什么执取呢？从前里凫说出偷盗之事，晋文公仍和悦相待。勃鞮自己说出旧罪，表明忠心而得以活命。缪贤说出过失，劝言被采纳，声名受到称许。高渐离吐露实情，满堂的人都落泪。这几个人都面对危及性命的祸患，处在无法预测的关头，表露心中所知所想，还获得了保全。何况君子没有他们的罪，却有他们的善呢？刻意经营行善的感情，反会使自己的毛病更加严重。《老子》说：「只因把毛病看成毛病，才会没有毛病。」有毛病能够治疗，也是懂得自治的好处。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">循用心考察似是与似非</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然事亦有似非而非非，类是而非是者，不可不察也。故变通之机，或有矜以至让，贪以致廉，愚以成智，忍以济仁。然矜吝之时，不可谓无廉，情忍之形，不可谓无仁；此似非而非非者也。或谗言似信，不可谓有诚；激盗似忠，不可谓无私，此类是而非是也。故乃论其用心，定其所趣；执其辞而准其理，察其情以寻其变。肆乎所始，名其所终。则夫行私之情，不得因乎似非而容其非；淑亮之心，不得蹈乎似是而负其是。故实是以暂非而后显，实非以暂是而后明。公私交显，则行私者无所冀，而淑亮者无所负矣。行私者无所冀，则思改其非；立功者无所忌，则行之无疑，此大治之道也。故主妾覆醴，以罪受戮；王陵庭争，而陈平顺旨。于是观之，非似非非者乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">情忍：</span>一作「猜忍」，此处按表现出忍心理解。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">主妾覆醴：</span>说法凝缩，典出《战国策·燕策一》。侍妾佯装跌倒洒掉有毒的酒，自己遭到鞭打。本文的「戮」可泛指责罚。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">王陵庭争，而陈平顺旨：</span>据《史记·吕太后本纪》，吕后议封诸吕为王，王陵公开反对，陈平暂且附和。下朝后陈平以日后保全汉室回应王陵的责问。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>事情也有表面像错却并没有错、表面像对却并不对的，不能不仔细考察。情势发生转折时，有时从自矜走到谦让，从贪取走到廉洁，从愚钝走到智识，从忍心走到成全仁义。有所矜吝时，不能便说成没有廉洁的心。显得狠心时，也不能便说没有仁。这些是看似有错而实际未必有错的事。又好比谗言听着可信，不能就说发言人有诚信。挑动盗贼的人看似忠诚，不能就说他无私。这些是看似正确而实际不正确的事。因此要考量他的用心，看究竟走向何处。依据说出的话核对其道理，观察实际情形，考查其中变化。从开头追查，按最终结果给出名义。这样，怀私的人便不能借貌似过错的表象为真实的过错求得纵容，心地善良坦白的人也不能陷在何为正确的表象中，背离真正正确的事。真正正确的事经过暂时像错才显现，实际错误的事经过暂时像对才辨明。公私都显明了，行私的人无从指望得利，善良坦白的人也不会辜负其本心。行私的人无从指望得利，就会想改过。立功的人不必顾虑，就会果决地行动。这是达到大治的办法。所以有侍妾故意倾覆毒酒，却因洒酒受罚。王陵在朝廷上争辩，陈平却顺从旨意。从这里看，不正是看起来有错而实情有别吗？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">藏意求名，终于失去本性</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>明君子之笃行，显公私之所在，阖堂盈阶莫不寓目而曰：「善人也！」然背颜退议而含私者，不复同耳！抱〔缺字〕而匿情不改者，诚神以丧于所惑，而体以溺于常名；心以制于所慑，而情有系于所欲，咸自以为有是而莫贤乎己。未有功期之惨，骇心之祸，遂莫能收情以自反，弃名以任实。乃心有是焉，匿之以私；志有善焉，措之为恶。不措所措，而措所不措，不求所以不措之理，而求所以为措之道。故明时为措而暗于措，是以不措以致为拙，措为工。唯惧隐之不微，唯患匿之不密。故有矜忤之容，以观常人；矫饰之言，以要俗誉。谓永年良规，莫盛于兹；终日驰思，莫窥其外。故能成其私之体，而丧其自然之质也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">功期之惨：</span>功期，所预期的功名，传文语意晦，今译据下文取欲求遇挫之义。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">要俗誉：</span>要读 yāo，求取。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如果君子切实的实践得到彰明，公私所在公开显露，满堂的人都看到，齐说：「这是个善良的人！」然而转过脸退下议论，心怀私意的人，便不再赞同。心怀所图、把真情藏着而不肯改变的人，心神确实已经在所迷惑的事物上丧失，身体沉溺在寻常名声中。心受惧怕的事控制，情感被渴求的东西牵系，都自以为有道理，以为无人比自己贤能。未经感到所求功名落空的惨痛、令人吃惊的祸事，便不能收回情思反省自身，放下名声回归实情。于是心里有合宜的见解，竟因为私心而藏起来。志向原有善的一面，刻意布置却把它变成恶。不把心思用在该用的地方，却用在不该用的地方。一味寻找如何刻意经营的门路，忘了探求何以应当放下执取。明明时时刻意经营，却不知道自己已经如此。这样就把不刻意看成笨拙，把刻意布置看成精巧。只怕隐藏得不够细微，只怕藏匿得不够严密。故意给常人看一副矜持抗俗的面孔，用矫饰的话换取俗众的声誉。还以为长久有效的办法没有比这更好的，终日奔波思虑，没能看出这一套之外有别的可能。于是他们的私心成熟成形，终于丧失了自然的本性。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">在坦荡中安置是非</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>于是隐匿之情，必存乎心；伪怠之机，必形乎事。若是，则是非之议既明，赏罚之实又笃。不知冒阴之可以无景，而患景之不匿；不知无措之可以无患，而患措之不巧，岂不哀哉！是以申侯苟顺，取弃楚恭；宰嚭耽私，卒享其祸。由是言之，未有抱隐顾私而身立清世，匿非藏情而信著明君者也。是以君子既有其质，又观其鉴。贵夫亮达，希而存之；恶夫矜吝，弃而远之。所措一非，而内愧乎神；贱隐一阙，而外惭其形。言无苟讳，而行无苟隐。不以爱之而苟善，不以恶之而苟非。心无所矜，而情无所系，体清神正，而是非允当。忠感明天子，而信笃乎万民；寄胸怀于八荒，垂坦荡以永日。斯非贤人君子高行之美异者乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">景：</span>通「影」。比喻根除遮掩的念头，就不用为遮掩技巧发愁。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">申侯：</span>楚人，先仕楚、后入郑。《左传》僖公七年记楚文王曾警告，他迎合专宠的结局必是失宠受祸。文中称「楚恭」与传记记事有异。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">宰嚭：</span>吴国太宰伯嚭。传世史籍一般因其受越国财货、排挤伍子胥而归以亡国之责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此，隐瞒的心思必然留在心里，虚伪怠惰的迹象必然会在行事中显露。既如此，是非的评议就可以澄清，实行赏罚也可以有切实依据。不知道躲到荫处就能消掉影子，却担心自己的影子藏不起来。不知道放下执取可以没有祸患，却担心自己的经营不够巧妙，难道不可悲吗！所以申侯只求迎合，最终被楚君舍弃。太宰嚭沉溺私心，终究招致祸殃。由此说来，从未有过把隐情埋在心里、顾惜私利却能立身清明之世的人，也从未有过藏起过错和真情却能在明君面前建立信誉的人。所以君子既有相称的资质，又观察可以拿来做借鉴的事。他看重坦白通达，向往并保持它。他厌恶矜持吝惜，放弃并远离它。但凡自己刻意经营一件错事，便内心有愧。即使只在隐处行一件卑下的事，也会在外表上显出惭色。言语不随便避讳，行动不随便隐瞒。不因为喜欢一个人就随便说他好，不因为厌恶一个人就随便说他有过。内心没有所夸持，感情不受私欲牵累。体性清明，精神端正，对是非的评断便公平恰当。忠诚感动明察的天子，信用深植于众人。把胸襟放在广阔天下，使坦荡的风范长久留存。这不就是贤人君子的高行格外美好的地方吗？</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">第五伦有偏爱，也能公开承认</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或问曰：「第五伦有私乎哉？曰：『昔吾兄子有疾，吾一夕十往省，而反寐自安；吾子有疾，终朝不往视，而通夜不得眠。』若是，可谓私乎非私也？」答曰：「是非也，非私也。夫私以不言为名，公以尽言为称，善以无名为体，非以有措为负。今第五伦显情，是非无私也；矜往不眠，是有非也。无私而有非者，无措之志也。夫言无措者，不齐于必尽也；言多吝者，不具于不言而已。故多吝有非，无措有是。然无措之所以有是，以志无所尚，心无所欲，达乎大道之情，动以自然，则无道以至非也。抱一而无措，而无私无非，兼有二义，乃为绝美耳。若非而能言者，是贤于不言之私，非无情，以非之大者也。今第五伦有非而能显，不可谓不公也；所显是非，不可谓有措也；有非而谓私，不可谓不惑公私之理也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">第五伦：</span>东汉人，第五为复姓。《后汉书·第五伦传》有此问答，传中的第五伦自承有私。嵇康区分偏爱与藏私，另立对此事的判断。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">矜往不眠：</span>这里连称前文探侄的频繁与担心儿子的失眠，把为亲人感受不同视为有非。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">抱一：</span>语出道家，守住统摄事物的本原或一贯之道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：「第五伦有私吗？他说：『从前我的侄子生了病，我一晚上去探看了十次，回来还能安睡。我的儿子生病，我整个早上没有去探望，却一整夜睡不着。』这样，可以说有私，还是说没有私？」回答说：「这是有偏，有过，不能算藏私。私是该说而不说，公在于说尽真情，善本来不用虚名来标举，过失会因刻意经营而负累。现在第五伦把实情说了出来，他所说的这件过失并无隐匿。探问侄子时勉力多往，牵挂儿子时一夜不眠，这种有轻重之分的心情是有偏失的。无隐私而有偏失，是因为他没有刻意遮盖的心思。说人无执取，并不要求每个人无事不能说尽。说人多吝惜，也不限于一概不出声。所以多所吝惜会有过失，无所执取则有对的地方。无所执取之所以有对的地方，是因为志无所强求，心不被欲望牵累，能够通达大道的实情，依自然而动，就没有通向过失的路。抱守一贯之道而无执取，既无隐私，又无偏失，这两个条件都做到才是极美。有过失而能说出来，就比闭口藏私高明。遮掩自己的真情，过失就更大了。如今第五伦有偏失而能让人知道，不能说他不公。他所告白的恰是自己的偏失，不能说他在有意经营名声。只见他有过就说他藏私，便是没有弄明白公私的道理。」</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《嵇中散集》单篇标点录文为底本，参校四部丛刊本。开头「物情顺通，故大无违」据四部丛刊本补「道」。「无道以至非」旧文存疑，今译依上下文解作「没有通向过失的路」。「〔缺字〕无凶邪」「抱〔缺字〕而匿情」二处缺字两本均见，本文保留，并据存文翻译，不臆补阙字。四部丛刊本有「周旦不顾贤」「准其礼」「申侯苟顺，取弃楚泰」等异文，依底本保留「嫌」「理」「楚恭」。底本行内小字校记移入说明。「无措」处《太平御览》引作「无情」，「抱隐顾私」处《艺文类聚》引作「抱伪怀奸」。</p><p>分节标题为编者所加，注释和今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E9%87%8B%E7%A7%81%E8%AB%96">《嵇中散集·释私论》</a>：标点录文，底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK114/chapter/SBCK114_31">四部丛刊本《嵇中散集·释私论》</a>：异文与两处缺字参校</li><li><a href="https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B741">《后汉书》卷四十一《第五伦传》</a>：第五伦事的参照</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

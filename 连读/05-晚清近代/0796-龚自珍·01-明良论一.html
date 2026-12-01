@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="龚自珍"/>
+<title>明良论一 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAATkAA0AAAAAB2gAAASWAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYZFHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBht+BlGUQ04D/EjI3PTRLO2QbWqyKB4WPGlxKK7tWPwx5Ywg2o/97B1q0SQFt2oS8URINFKhaSpEknaxL8+n3+ZDE0de/HGmVjGdWd1UXsVODuafQHYAdTziCv4e/Xgp2ctW3dWl/OlWgep4SAMakf3vm66t0OWSDpK3J4xgJlSrlcqPIQyZRWNt5NA+2uqX00NJEhGVY+u+NLP8T+5ux2T5ufw8fNwCfn4yvyClemwqPytt4PC/PcMdYAFM/S90zDu2bNwSbutEbse45cN945ZxuycngaB4MbPn3Ndu0udMfaPhdtXI+hNybf8TVfqDxzTifw3mRt+lxp5hi45u/eBM7J6e5PrkJIn6Pw6PlBBn/SbwQ/x0uk4BOAnS2tp/ESiEY6jjqu2M+VKwZc23WNGwNP4sjiVEmZJMWY48R5mnytdk6k7feJqBZYlyJHnyfEWBukhbYiy1FgMdYrwlPff44s2rZ27tf7ABc3neVAzUNNWW1oOcpkgzmweEewnuEUJQbDvZQdaCZYjLqZarupRCToZLlTYmlBvOAQXNwSxuC2Su68/0RBlv6yOPRgmB0DvSmN4lsRmtrM1ktpgsRm/KYeApqI+fWIhuDoPwe9RNsARD0CRHirTTNANah405R1wTa20uqfCzINt7DlTAG85bzjv2e/aH1keWp2bMJIIEcCEuQk6yUQAiTtJBmGkDY2BbvXgyPTnuPHchU0yX0hVkNVkDSlFhOXL79sXW4rwYV9KvDxm1NpWQAF+QfI4DwrkEdx4Rbo/8mg5JSAMCdbEuygl1CpBoZyANCadPQgwH6B0s4tNJkIoyCTbTk+cp8JX4ygO0+ZHyqTpdK9HJDSqTxmKxW6VA5wfKnunxU1gH4GfwE6eTKsgCEmVRSAD21HRIyy7oBwTKDBvEWRQ23VLopEjSmu0jogRJZhVk5WfmZeQmcmL0b8qOZgXijLvxLqtWEnabQiqXyaRAIpFIRRJMojdWU9xM9itVS4A6xBrQJjSZqmxFDsvmKrNVmcq4KqoKq0Mqv9qrdqsdUqVeRutiMOAI2iKWCLB7za6blpvWG7Yb1pv26zYhRWdWA/VEEVH53SH0X/w8b/o9a+HfpoNClX5B9NDIdAtxb923EMBCUSCzc36MdTjSeTqCSTdBrEjHDYASwp4EWZ48zIHiA/lcOCGf+IKA+Eg/6EQL8v4AmBLaglElnQLuVqAhXffanP+SQEX55V33v7/X66sfFTm/AvetugfRVSs6ckWeUneW8sEUKa8pbIpcqyYYsQjjwRykRRV2MKKkEgvgD4Re60BS51Sb47QlPFDqzD9QpjPMqjMQRFpSUkEMm6cUEQOujzPTgcVhiccwLeIi1ug1mO5uIai5iebqCVRT4waoUS4MCaji6pSfy0OHJH5OYnhwpfNqj9cUacsJuxFFcUkZSRWmkzsF+OTGFMbdAMyn6fVIHFpK1GX6TeNMmsml83L8lyUZRFfPXs/UwtJMz9x2itUQwc0rGHJWlqBJY+lYX3jK5zQkPBaFRm808dw9HheDhC2upLVHA+r9/7iyml91t42QEJWcrgsAAA==) format("woff2");unicode-range:U+2B624;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">明良论一</h1>
+  <p class="book-meta">清　龚自珍<span class="book-subtitle">《明良论》组篇之 1／4</span></p>
+  <p class="book-intro">本篇属于指南所列《明良论》。从「俸禄与官员体统」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>其一　俸禄与官员体统</span></a></li><li><a href="#section-002"><span>其一　贫困如何牵制政务</span></a></li><li><a href="#section-003"><span>其一　足禄之后责以公事</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">其一　俸禄与官员体统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>三代以上，大臣、百有司无求富之事，无耻言富之事。贫贱，天所以限农亩小人；富贵者，天所以待王公大人君子。王公大人之富也，未尝温饱之私感恩于人主，人主以大臣不富为最可嘉可法之事，尤晚季然也。《洪范》五福，二曰富；《周礼》八枋，一曰富。臣之于君也，急公爱上，出自天性，不忍论施报。人主之遇其臣也，厚以礼，绳以道，亦岂以区区之禄为报？然而禹、箕子、周公然者，王者为天下国家崇气象，养体统，道则然也。孟子曰：“无恒产而有恒心，惟士为能。”虽然，此士大夫所以自律则然，非君上所以律士大夫之言也。得财则勤于服役，失财则怫然愠，此诚厮仆之所为，不可以概我士大夫。然而卒无以大异乎此者，殆势然也。士大夫岂尽不古若哉？廉耻岂中绝于士大夫之心哉？然而古之纤人俗吏少于今者，诚贵有以谋之至亟矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">三代：</span>夏、商、周。「三代以上」包含三代及此前。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">八枋：</span>《周礼·天官·大宰》称「以八柄诏王驭群臣」，其中有「富以驭其禄」。「枋」为柄，本文「一曰富」就其中一项立论，不表示排在第一。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">绳以道：</span>用道义约束。绳本是校直的工具。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">无恒产而有恒心：</span>引《孟子·梁惠王上》。孟子原句「无恒产而有恒心者，惟士为能」，龚自珍把这句话用于区分自律与人君责任。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">纤人：</span>器量狭小、计较细利的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>夏商周三代及其以前，大臣和各级官员，本没有追求富足一事，也没有把谈论富足当成可耻的事。贫贱是上天用来限定田间平民处境的，富贵是上天用来等待王公大人君子的。王公大人的富足，从来不把能吃饱穿暖当作君主给的私恩；君主把大臣不富有当作最值得称赞效法的事，尤其是后世衰乱时才这样。《尚书·洪范》列五种福，第二是富；《周礼》所说驾驭臣下的八种权柄中，有一条是让人富。臣下对君主，急于公事、敬爱君上，出于天性，不忍拿施予和报答来计较。君主对待臣下，厚之以礼，约之以道，岂会用区区俸禄做回报呢？然而大禹、箕子、周公仍提倡使臣下富足，是因为王者要让天下国家气象庄严，维持政体的体统，这是治道本该如此。孟子说：「没有稳定产业而仍有恒久志向的，只有士能够做到。」不过，这是士大夫自律才遵从的话，不能成为君主要求他们的话。得到钱财就勤于服役，得不到就愤懑发怒，这的确是仆役的所作所为，不该一概拿来指说我们的士大夫。然而他们终究也难有很大不同，大概是处境使然。难道士大夫全都不如古人吗？难道廉耻中途在士大夫心中消失了吗？古代器量狭小的人、庸俗的人做官少于今天，实在很有必要赶紧想办法改变啊！</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">其一　贫困如何牵制政务</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>三代、炎汉勿远论，论唐、宋盛时，其大臣魁儒，大率豪伟而疏闳，其讲官学士，左经右史，鲜有志温饱、察鸡豚之行；其庸下者，亦复优游书画之林，文采酬酢，饮食风雅。今士大夫，无论希风古哲，志所不属，虽下劣如矜翰墨，召觞咏，我知其必不暇为也。今上都通显之聚，未尝道政事谈文艺也；外吏之宴游，未尝各陈设施谈利弊也；其言曰：地之腴瘠若何？家具之赢不足若何？车马敝而责券至，朋然以为忧，居平以贫故，失卿大夫体，甚者流为市井之行。崇文门以西，彰义门以东，一日不再食者甚众，安知其无一命再命之家也？远方之士，未尝到京师，担笈数千里而至，乐瞻士大夫之气象丰采，以归语田里。今若此，殆非所以饰四方之观听也！谓外吏富乎？积逋者又十且八九也。夫士辞乡里，以科名通籍于朝，人情皆愿娱乐其亲，赡其室家；廪告无粟，厩告无刍，索屋租者且至相逐，家人噭噭然呼。当是时，犹有如贾谊所言“国忘家，公忘私”者，则非特立独行以忠诚之士不能。能以概责之六曹、三院、百有司否也？内外大小之臣，具思全躯保室家，不复有所作为，以负圣天子之知遇，抑岂无心，或者贫累之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">鸡豚：</span>鸡和小猪，代指家庭琐事。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">责券：</span>债券。「责」通「债」。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">一命再命：</span>用古代册命等级指代低阶官职，并非清代一品、二品。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">积逋：</span>拖欠日久，形成积债。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">科名通籍：</span>通过科举取得出仕资格；「通籍」原指列名于名籍，可出入朝廷。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">噭噭：</span>高声叫喊。「噭」读 jiào。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">国忘家，公忘私：</span>化用《汉书·贾谊传》所载「国而忘家，公而忘私」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>不必远论夏商周和汉朝，只说唐宋盛时。那时主政的大臣、杰出的儒士，大多才气豪迈、胸襟开阔；给君主讲学的讲官和学士，左右都是经书史书，很少有人把心思放在自己的衣食上，去做细察家里几只鸡、几头猪这类的事。就是庸常些的人，还能自在地赏书法、读诗画，酬答有文采，饮食也不失风雅。今天的士大夫，不消说仰慕古代哲人并非他们所留意的事情；即使低一层的卖弄笔墨、饮酒赋诗，我知道他们也没有闲暇做。当今京师达官显贵聚在一起，没有谈论政事、文艺的；外地官员酒宴游赏，从未各自说说怎样办事、有什么利弊。他们谈什么？田地肥瘦怎么样，家中用度有余还是不足？车坏马疲，债券上的催讨又来了，大家都为这发愁。平日就因贫穷失去了卿大夫的风度，严重的甚至行为如市井之徒。京城里从崇文门到彰义门之间，一天吃不上两顿饭的人很多，怎知其中没有身在低级官位的人家呢？远方的士人没到过京城，背着书箱走几千里而来，想瞻仰士大夫的气度风采，回去讲给乡人听。现在这个样子，大概不能给四方的人留下好印象吧！要说做外官的富有么？累欠债务的人又占十之八九。士人离开家乡，凭科举功名名列朝班，照人情都愿意让父母生活安乐，供养妻子儿女；可是米仓说没粮了，马厩说没草了，收房租的人快催逼得他们要搬走，家人急得大叫。这时还能像贾谊所讲的，为国家忘了小家，为公事忘了私事，只有忠诚而能独立持守的人才做得到。难道可以用同样的要求来责成六部各院、所有职司的官员吗？朝廷、地方大小官员都只想保全自身和家人，再也不求做成什么事，因此辜负了天子的赏识提拔，难道他们全无用心吗？或许是受了贫困的拖累。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">其一　足禄之后责以公事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《鲁论》曰：“季氏富于周公。”知周公未尝不富矣。微周然，汉、唐、宋之制俸，皆数倍于近世，史表具在，可按而稽。天子富有四海，天子之下，莫崇于诸侯，内而大学士、六卿，外而总督、巡抚，皆古之莫大诸侯。虽有巨万之赀，岂过制焉？其非俭于制，而又黩货焉，诛之甚有词矣！今久资尚书、侍郎，或无千金之产，则下可知也。诚使内而部院大臣、百执事，外而督、抚、司、道、守、令，皆不必自顾其身与家，则虽有庸下小人，当饱食之暇，亦必以其余智筹及国之法度、民之疾苦。泰然而无忧，则心必不能以无所寄，亦势然也。而况以素读书、素识大体之士人乎？夫绳古贤者，动曰是真能忘其身家以图其君。由今观之，或亦其身家可忘而忘之尔。内外官吏皆忘其身家以相为谋，则君民上下之交，何事不成？何废不举？汉臣董仲舒曰“被润泽而大丰美”者，此也。朝廷不愈高厚，宇宙不愈清明哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">季氏富于周公：</span>《论语·先进》以季氏比周公，原话是「季氏富于周公，而求也为之聚敛而附益之」。龚自珍由比较对象反推周公并非贫穷。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">微周然：</span>不单单是周代如此。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">黩货：</span>贪取财物，以货财败坏操守。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">司、道、守、令：</span>司可指布、按二司等；道为道员；守为知府；令为知县。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">被润泽而大丰美：</span>见《汉书·董仲舒传》所载对策。被，蒙受。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《论语》说：「季氏比周公还富。」可见周公本来就富。也不只是周代如此，汉唐宋订定的俸禄，都比近代多好几倍，史书表册具在，可以查证。天子富有四海，在天子之下，地位最高的是诸侯。朝中的大学士、六卿，外地的总督、巡抚，其地位都相当于古代最高等级的诸侯。即使有万贯家产，哪里算超过制度的限度呢？如果制度给得并不吝啬，他还贪求财物，再去惩处便很有道理！现今资历很久的尚书、侍郎，有人甚至没有千金家产，职位更低者的情况可以想见。果真能使朝中部院大臣和各级官员，外地总督、巡抚、司、道、知府、知县，都不必为自己的生活和家庭忧虑，那么即便是平庸浅薄的人，在饭后空闲时，也总会用剩下的一点聪明去想国家的法度、百姓的疾苦。安然无忧，心思就不可能没有寄托，这也是常情。何况平日读书、懂得大体的士人呢？用古代贤人作标准的人动不动就说，古人真正能忘记自身和一家，替君主谋求好处。以今天看来，也许不过是因为他们的身家原就处在能够忘掉的境地，所以才忘掉罢了。朝中和地方的官员如果都能放下自己的身家，共同谋划，那么在调和君民上下关系方面，什么事不能做好，什么废弛的事不能恢复？汉臣董仲舒说的「受到润泽而大为丰盛美好」，指的就是这种情形。这样一来，朝廷岂不更加尊重宽厚，整个天下岂不更加清明？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《明良论一》。</p><p>组篇导读　四篇各有一个题眼：官俸、廉耻、用人年资和办事权责。把各篇所举的朝廷和地方官场细节同其制度主张一起读，可以看出龚自珍怎样从君臣相遇转到行政成效。</p><p>组篇校读　据维基文库《明良论》（版本 1310400）读通四篇，与《定盦文拾遗》影像 PDF 第 3 至 13 页核对篇界及疑字。第二篇网录「气愈俞」按影像第 5 页校作「气愈媮」；第 6 页「及据季也」旁注「一本作其」，采用「及其季也」以接上文朝代盛衰。第三篇网录「石𫘤矣子」按影像第 9 页校作「石騃子」。第四篇末收段玉裁评语与龚氏自记。刻本所附异文小字、评语以外的后人释义属于校释层，不入正文。</p><p>龚自珍借传统君臣秩序立论，其贫富等差、古今官俸倍数和对历代政治的推断属于作者论说，不宜直接视为历史统计。他以古例反对凡事以细碎成例牵制办事，同时保留君主掌纲纪、裁断重罪的权力。四篇原有次序照录，副标题、篇内分节、词句注释和现代汉语翻译为新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/w/index.php?title=%E6%98%8E%E8%89%AF%E8%AB%96&amp;oldid=1310400">维基文库《明良论》版本 1310400</a>：四篇录文底本。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/3/32/CNTS-00047977522_4_%E5%AE%9A%EC%95%94%E6%96%87%E9%9B%86_-_%28%E9%99%84%29%E5%B9%B4%E8%AD%9C.pdf#page=3">《定盦文拾遗》影像</a>：第 3 至 13 页，四篇与篇后文字。</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7056">《汉书》卷五十六《董仲舒传》</a>：查「被润泽而大丰美」语。</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%88%B0%E5%9C%8B%E7%AD%96/%E5%8D%B729">《战国策》卷二十九《燕策一》</a>：核看郭隗说燕昭王的语境。</li><li><a href="https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B766">《魏书》卷六十六《崔亮传》</a>：核看停年格。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

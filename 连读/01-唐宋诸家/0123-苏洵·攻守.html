@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>攻守 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">攻守</h1>
+  <p class="book-meta">北宋　苏洵</p>
+  <p class="book-intro">苏洵把古代攻守中的道路分为正、奇、伏，以历史事例和防盗比喻说明，只守显眼的要冲会留下什么空隙。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>兵力为什么不能尽投一处</span></a></li><li><a href="#section-002"><span>正、奇与伏的差别</span></a></li><li><a href="#section-003"><span>古史中的三种道路</span></a></li><li><a href="#section-004"><span>攻守一国为何更需兼顾</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">兵力为什么不能尽投一处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之善攻者，不尽兵以攻坚城，善守者，不尽兵以守敌冲。夫尽兵以攻坚城，则钝兵、费粮，而缓于成功。尽兵以守敌冲，则兵不分，而彼间行袭我无备。故攻敌所不守，守敌所不攻。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">敌冲：</span>敌方最可能直冲而来的要地。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">钝兵：</span>使军队疲钝。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">间行：</span>从小路隐蔽前来。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代善于进攻的人，不把全部兵力用来进攻坚城。善于防守的人，不把全部兵力放在敌军正面进袭的地方。把全军耗在坚城下，就会使士卒疲钝、耗费粮食，迟迟得不到成功。把全军部署在敌军要冲，就不能分兵设防，对手从别处绕来，便会袭击我方没有准备之处。所以宜攻对手不守的地方，守对手以为不会攻打的地方。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">正、奇与伏的差别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>攻者有三道焉，守者有三道焉。三道：一曰正，二曰奇，三曰伏。坦坦之路，车毂击，人肩摩，出亦此，入亦此，我所必攻，彼所必守者，曰正道。大兵攻其南，锐兵出其北，大兵攻其东，锐兵出其西者，曰奇道。大山峻谷，中盘绝径，潜师其间，不鸣金，不挝鼓，突出乎平川以冲敌人腹心者，曰伏道。故兵出于正道，胜败未可知也，出于奇道，十出而五胜矣，出于伏道，十出而十胜矣。何则？正道之城，坚城也，正道之兵，精兵也。奇道之城，不必坚也，奇道之兵，不必精也。伏道则无城也，无兵也。攻正道而不知奇道与伏道焉者，其将木偶人是也。守正道而不知奇道与伏道焉者，其将亦木偶人是也。今夫盗之于人，抉门斩关而入者有焉，他户之不扃键而入者有焉，乘坏垣坎墙趾而入者有焉。抉门斩关而主人不之察，几希矣。他户之不扃键而主人不之察，大半矣。乘坏垣坎墙趾而主人不之察，皆是矣。为主人者宜无曰门之固，而他户墙隙之不恤焉。夫正道之兵，抉门之盗也，奇道之兵，他户之盗也，伏道之兵，乘垣之盗也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">车毂击：</span>车轮中央的毂互相碰撞，写交通繁忙。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">挝鼓：</span>击鼓。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">扃键：</span>关门加上门闩。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">坎墙趾：</span>掘穿墙脚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>进攻有三条路，防守也有三条路。三条路，一叫正，二叫奇，三叫伏。平坦大路，车辆交错相碰、人们擦肩来往，出入都走它，我方必攻、对方必守，这叫正道。大军进攻南边，精锐却从北边出动，大军进攻东边，精锐却从西边出动，这是奇道。大山深谷有陡绝小路盘绕其间，军队偷偷从那里经过，不鸣金，也不击鼓，突然从平原杀出直击敌军腹心，这叫伏道。所以出正道，胜败还难说。出奇道，十次能胜五次。出伏道，十次能胜十次。为什么？正道的城池坚固，正道的士兵精锐。奇道的城未必坚固，奇道的兵未必精锐。伏道没有城，也没有守兵。攻正道而不知奇道、伏道的将领，是个木偶。守正道而不知奇道、伏道的将领，也是个木偶。盗贼到人家来，有撬门砍门闩进去的，有从别的没闩牢的门进去的，还有趁墙坏挖穿墙脚进去的。撬门砍闩而主人还未察觉，很少见。别的门没闩牢，主人没有察觉的，多半如此。趁墙坏挖墙脚，主人没有察觉的，几乎都是。主人不该光说门很坚固，就不顾别门与墙缝。正道的兵，像撬门的盗贼。奇道的兵，像从别门进去的盗贼。伏道的兵，像钻墙的盗贼。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">古史中的三种道路</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>所谓正道者，若秦之函谷，吴之长江，蜀之剑阁是也。昔者六国尝攻函谷矣，而秦将败之；曹操尝攻长江矣，而周瑜走之；锺会尝攻剑阁矣，而姜维拒之。何则？其为之守备者素也。刘濞反，攻大梁，田禄伯请以五万人别循江淮，收淮南、长沙、以与濞会武关。岑彭攻公孙述，自江州溯都江，破侯丹兵，径拔武阳，绕出延岑军后，疾以精骑赴广都，距成都不数十里。李愬攻蔡，蔡悉精卒以抗李光颜而不备愬。愬自文成破张柴，疾驰二百里，夜半到蔡，黎明擒元济。此用奇道也。汉武攻南越，唐蒙请发夜郎兵，浮船牂牁江，道番禺城下，以出越人不意。邓艾攻蜀，自阴平由景谷攀木缘磴，鱼贯而进，至江油而降马邈，至绵竹而斩诸葛瞻，遂降刘禅。田令孜守潼关，关之左有谷曰禁而不之备，林言、尚让入之，夹攻关而关兵溃。此用伏道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">刘濞：</span>西汉吴王，七国之乱首领。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">公孙述：</span>东汉初据蜀称帝，岑彭奉刘秀命伐蜀。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">李愬：</span>唐将，曾夺蔡州擒吴元济。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">田令孜：</span>唐末宦官，林言、尚让为黄巢军将领。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓正道，就像秦的函谷关、吴的长江、蜀的剑阁。往昔六国曾攻函谷，被秦将打败。曹操曾攻长江，被周瑜击退。钟会曾攻剑阁，被姜维拒住。为什么？对方平时便做好了防守。刘濞叛乱攻大梁，田禄伯请求另带五万人沿江淮进军，收取淮南、长沙，到武关同刘濞会合。岑彭进攻公孙述，从江州逆都江而上，击溃侯丹，直取武阳，绕到延岑军后面，又迅速率精骑奔到广都，距成都不到几十里。李愬攻蔡州，蔡州军把精锐都调去抵抗李光颜，没有防李愬。李愬从文成出发，攻破张柴，急驰二百里，半夜到蔡州，天亮俘获吴元济。这是运用奇道。汉武帝进攻南越，唐蒙请求调夜郎军，乘船浮行牂牁江，前往番禺城下，出越人意外。邓艾进攻蜀，从阴平经景谷攀树沿石阶，鱼贯行进，到江油使马邈投降，到绵竹斩诸葛瞻，最终使刘禅投降。田令孜守潼关，关左有一条谷道名叫禁谷，没有设防，林言、尚让从此进入，两面夹攻，守关军溃败。这是运用伏道。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">攻守一国为何更需兼顾</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾观古之善用兵者，一阵之间，尚犹有正兵、奇兵、伏兵三者以取胜，况守一国、攻一国，而社稷之安危系焉者，其可以不知此三道而欲使之将耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">社稷：</span>代指国家政权。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">使之将：</span>让他担当将帅。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我看古代善于用兵的人，一个军阵中尚需正规兵、出奇的兵、埋伏的兵三种，才能取胜。何况守一国或攻一国，社稷安危系于此处，难道可以在一个人不懂这三条路时就让他当将领吗？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷二。对照《四库全书》本，此版开头「尽兵以守坚城」依上文「攻坚城」校作「攻」。《四库全书》校回「公孙述」「李愬」及「愬」底本衍脱的一处，并以「挝鼓」代「挞鼓」。四库本「江南」与「油江」不取，依底本「淮南」与「江油」。诸战引作论据，文中胜率是说理用的断语。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%BA%8C%C2%B7%E6%AC%8A%E6%9B%B8%E4%B8%8A">维基文库《嘉祐集》卷二·权书上</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>秦拙取楚 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">秦拙取楚</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《东坡志林》卷五 · 论古</span></p>
+  <p class="book-intro">苏轼在秦统一史上分辨部署与侥幸。他认为秦能够长期安抚齐国、拆散三晋的联盟，却在攻取楚国时动用重兵，把后方暴露给仍有实力的齐国。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>秦兼并六国</span></a></li><li><a href="#section-002"><span>统一中的巧与幸</span></a></li><li><a href="#section-003"><span>先安齐而取三晋</span></a></li><li><a href="#section-004"><span>倾国攻楚留下空当</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">秦兼并六国</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦始皇帝十八年，取韩；二十二年，取魏；二十五年，取赵、取楚；二十六年，取燕、取齐，初并天下。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">取赵：</span>这里指攻灭代国、俘代王嘉。秦灭赵都邯郸早于此。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">三晋：</span>韩、赵、魏，由晋国卿族分立而来。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦始皇十八年攻取韩国，二十二年攻取魏国，二十五年攻取赵、楚，二十六年攻取燕、齐，至此首次统一天下。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">统一中的巧与幸</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>苏子曰：秦并天下，非有道也，特巧耳，非幸也。然吾以为巧于取齐而拙于取楚，其不败于楚者，幸也。乌乎，秦之巧，亦创智伯而已。魏、韩肘足接而智伯死，秦知创智伯而诸侯终不知师韩、魏，秦并天下，不亦宜乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">创智伯：</span>从智伯覆亡吸取教训。智伯联合韩、魏围攻赵氏，韩、魏最后倒向赵氏。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">肘足接：</span>表示秘密相约。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>苏子说：秦统一天下，凭的是机巧，并没有实行王道，整体上也并非侥幸。然而我认为，秦对齐国用计巧妙，对楚国用兵笨拙。它没有败在楚国手里，实属侥幸。秦的机巧也只是从智伯身上得到了教训。韩、魏秘密约定联手，智伯就因此覆亡。秦知道从智伯身上吸取教训，诸侯却始终不知道学习韩、魏联合自救。秦能统一天下，难道不应该吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">先安齐而取三晋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐湣王死，法章立，君王后佐之，秦犹伐齐也。法章死，王建立六年而秦攻赵，齐、楚救之，赵乏食，请粟于齐，而齐不予。秦遂围邯郸，几亡赵。赵虽未亡，而齐之亡形成矣。秦人知之，故不加兵于齐者四十馀年。夫以法章之才而秦伐之，建之不才而秦不伐，何也？太史公曰：“君王后事秦谨，故不被兵。”夫秦欲并天下耳，岂以谨故置齐也哉！吾故曰“巧于取齐”者，所以慰齐之心而解三晋之交也。齐、秦不两立，秦未尝须臾忘齐也，而四十馀年不加兵者，岂其情乎？齐人不悟而与秦合，故秦得以其间取三晋。三晋亡，齐盖岌岌矣。方是时，犹有楚与燕也，三国合，犹足以拒秦。秦大出兵伐楚伐燕而齐不救，故二国亡，而齐亦虏不阅岁，如晋取虞、虢也，可不谓巧乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">法章：</span>齐襄王，齐湣王之子。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">君王后：</span>齐襄王之后，齐王建之母。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">虞、虢：</span>晋先向虞借道灭虢，还军时又灭虞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐湣王死后，法章继位，君王后辅佐他，秦国仍攻打齐国。法章死后，齐王建即位第六年，秦攻赵，齐、楚去救赵。赵国缺粮，向齐国求粮，齐国不肯给。秦于是围困邯郸，赵国几乎灭亡。赵国虽然尚未灭亡，齐国的亡国之势却已经形成。秦国知道这一点，四十多年没有出兵打齐国。为什么法章有才能，秦国反而攻他，王建没有才能，秦国反而不攻他？太史公说，因为君王后谨慎地侍奉秦国，齐国才没有遭到攻击。秦国要的是兼并天下，难道会因为齐国待它谨慎就放过齐国吗？所以我说，秦取齐的机巧，在于安抚齐国，使三晋同齐国的联系瓦解。齐、秦势不两立，秦国从来没有一刻忘掉齐国，四十多年不动兵，难道是秦的真心吗？齐国人看不明白，反同秦国结交，秦才得以乘这段时间吞并三晋。三晋灭亡，齐国已经岌岌可危。当时还有楚和燕，三国联手，仍足以抵御秦国。秦国大举出兵攻楚、攻燕，齐国不救，于是两国灭亡，齐国不到一年也被俘灭，如同晋国攻取虞、虢。这难道称不上机巧吗？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">倾国攻楚留下空当</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>二国既灭，齐乃发兵守西界，不通秦使。呜呼，亦晚矣！秦初遣李信以二十万人取楚，不克，乃使王翦以六十万攻之，盖空国而战也。使齐有中主具臣知亡之无日，而扫境以伐秦，以久安之齐而入厌兵空虚之秦，覆秦如反掌也。吾故曰“拙于取楚”。然则奈何？曰：“古之取国者必有数，如取龆齿也必以渐，故齿脱而儿不知。”今秦易楚，以为龆齿也可拔，遂抉其口，一拔而取之，儿必伤，吾指为啮。故秦之不亡者，幸也，非数也。吴为三军迭出以肄楚，三年而入郢。晋之平吴，隋之平陈，皆以是物也。惟苻坚不然，使坚知出此，以百倍之众，为迭出之计，虽韩、白不能支，而况谢玄、牢之之流乎！吾以是知二秦之一律也：始皇幸胜；而坚不幸耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">具臣：</span>聊备其位的臣子。这里和“中主”相对，说明即使平常君臣也有机会。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">龆齿：</span>儿童更换的乳牙。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">肄楚：</span>反复出兵使楚军疲于应对。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">韩、白：</span>韩信与白起。牢之是东晋将领刘牢之。二秦指秦始皇的秦与苻坚的前秦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>楚、燕灭亡以后，齐国才派兵守西部边界，拒绝秦国使者，唉，太晚了。秦起初派李信带二十万人攻楚，没有打下来，才让王翦率六十万人进攻，几乎用上了全国兵力。假设齐国有一位才干平常的君主和一班寻常臣子，明白亡国已近，便可尽发本国兵力攻打秦国。让久安的齐国打入疲于战争、内部空虚的秦国，颠覆秦国易如反掌，所以我说秦攻楚笨拙。那该怎么办？我说，古人夺取别国有方法，如同让孩子换乳牙，必定逐渐进行，牙掉了孩子都不知道。秦国看轻楚国，以为乳牙可以一拔了事，撬开孩子的嘴就拔，孩子势必受伤，我的手指也会遭咬。所以秦国没亡，是运气好，谈不上算得准。吴国把军队分成三支，轮流出兵使楚国疲困，三年便攻入郢都。晋灭吴、隋灭陈，也用了这种办法。只有苻坚反着来。假使苻坚知道轮番出兵，拥有百倍兵力，即便韩信、白起也抵挡不住，何况谢玄、刘牢之之辈？因此我说秦始皇与苻坚的打法是同一类，秦始皇侥幸取胜，苻坚运气不及罢了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《东坡志林》卷五录文，参校明焦竑评本。纪年按苏文照录，与《史记·秦始皇本纪》叙各国覆灭细节有出入。“扫境”指动用全境人力，译文照此义。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%9D%B1%E5%9D%A1%E5%BF%97%E6%9E%97/%E5%8D%B7%E4%BA%94#%E7%A7%A6%E6%8B%99%E5%8F%96%E6%A5%9A">维基文库录文｜《东坡志林·秦拙取楚》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902079142293/chapter/1ln2dzvvaemnm">明焦竑评本｜《东坡先生志林》卷五</a>：异本核校，在线识读中的评语及错行未入正文</li><li><a href="https://zh.wikisource.org/wiki/史記/卷006">《史记·秦始皇本纪》</a>：核对秦并诸国的年代和前后事件</li><li><a href="https://zh.wikisource.org/wiki/史記/卷073">《史记·白起王翦列传》</a>：参读李信、王翦伐楚情节</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

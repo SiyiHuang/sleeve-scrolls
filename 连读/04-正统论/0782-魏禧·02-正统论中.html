@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="魏禧"/>
+<title>正统论中 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">正统论中</h1>
+  <p class="book-meta">明末清初　魏禧<span class="book-subtitle">《正统论》组篇之 2／3</span></p>
+  <p class="book-intro">本篇属于指南所列《正统论》。从「魏禧自记」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>中 · 魏禧自记</span></a></li><li><a href="#section-002"><span>中 · 秦为什么不入正统</span></a></li><li><a href="#section-003"><span>中 · 唐高祖与其他受禅者的差别</span></a></li><li><a href="#section-004"><span>中 · 五代诸君能否同论</span></a></li><li><a href="#section-005"><span>中 · 东晋、南宋何以列入正统</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">中 · 魏禧自记</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或问：以东晋兴复为正统，是矣，元帝为牛氏子，非司马子孙也。曰秦政以吕易嬴，未尝有绝之于秦者，而独绝元于晋乎？且元帝与始皇尤不同，不韦初进孕妇，后乱太后，始终事迹，凿肰可据。牛氏之通，出于暧昧，庸或有污蔑以快私怨者。故寻常闺门，君子所不道，况执此莫须有之事而绝人之宗、削人之国哉！是非良史之法矣。自记。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">晋元帝：</span>司马睿。《晋书·元帝纪》载「牛继马后」传说，魏禧质疑凭此作断。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">秦政：</span>秦始皇嬴政。关于吕不韦和赵姬的记述见《史记·吕不韦列传》，子嗣传闻属古史争议。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">绝其宗、削其国：</span>抹去原有的宗嗣身份和政治名分。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，因东晋恢复晋室而认作正统，原也不错，但晋元帝是牛氏的儿子，算不得司马家的子孙。我说，秦始皇据说也以吕姓取代了嬴姓，可没听说有人因此断绝他的秦室宗统，何以唯独把元帝从晋室剔除？况且元帝和秦始皇的情况尤其不同。吕不韦先献出已经怀孕的妇人，后来又与太后私通，始末经过都说得具体，似乎可以据此考证。牛氏私通的事则出于暗昧之间，也可能有人出于私怨而污蔑他。寻常人家内室之事，君子尚且不谈，哪里可以拿这莫须有的事来断绝别人的宗嗣、剥夺别人的国家？这样做不是良史的法度。魏禧自记。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">中 · 秦为什么不入正统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦何以不为正统也？欧阳子曰：“诸侯共起而弱周，非独秦之暴也。”且夫周弃丰、镐以赐襄公，赧王稽首献邑自归于秦，秦虽有灭周之罪，亦与后世之弑君篡国者异矣。秦何以不为正统也？魏子曰：诸侯不敢灭周，而秦卒灭周。周无幽、厉之罪，而秦有桀、纣之恶，取之以诈力，守之以残暴，恶在其为正统也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">丰、镐：</span>周在关中的都邑。襄公，秦襄公，护送周平王东迁，受封为诸侯。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">赧王（nǎn）：</span>周赧王，周朝末代君主。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">幽、厉：</span>周幽王、周厉王，常被古人作为失德的周王来议论。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦为什么不算正统？欧阳修说，各诸侯都起来削弱周室，并非秦一家暴虐。况且当年周放弃丰、镐一带，把土地赐给秦襄公，周赧王又亲自叩头献地归附秦。秦虽有灭周之罪，毕竟与后来弑君篡国不同。秦为什么不能算正统？魏子说，诸侯不敢灭周，秦最终却灭了周。周室没有幽王、厉王那种过失，秦却有夏桀、商纣的恶，用欺诈和强力夺来天下，又用残暴的手段维持，哪里配得上正统？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">中 · 唐高祖与其他受禅者的差别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐高祖废酅国公，与晋武废陈留王，隋文废介公，宋太祖废郑王同一篡也，何以不为窃统？魏子曰：陈留、介公郑王初无罪，不足以失天下，其臣又皆以勋戚居中用事，为先君所依托，一旦欺人孤寡而攘夺之，故虽晋武、隋文，成混一之业，息南北之兵，宋太祖禅受之后，奉其故君与子孙无失礼，深仁厚德，浃数百年，而其得国之不正，终不可以贳。隋之淫虐，过于桀、纣，李氏兴兵而诛，汤、武之业也，而惜乎其立侑而禅之，以汤、武始而以莽、操终，谋之不善，非其本志，固不可以为篡。混一之功比晋隋，而仁恩之在天下者等宋祖，故予之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">酅国公（xī）：</span>隋恭帝杨侑禅位李渊后所受封号。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">陈留王、介公、郑王：</span>分别是魏元帝曹奂、北周静帝宇文阐、后周恭帝柴宗训退位后的封号。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">贳（shì）：</span>宽赦。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">莽、操：</span>王莽、曹操，在这里代指篡夺政治权力者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐高祖废酅国公，和晋武帝废陈留王、隋文帝废介公、宋太祖废郑王，是一样的篡位，为什么不列于窃统？魏子说，陈留王、介公、郑王本来没有足以丢掉天下的罪过，夺取他们政权的臣下又都以有功或有亲缘的身份在中央掌权，受上一代君主倚重托付，却忽然欺负孤儿寡母，攘夺国家。所以即便晋武帝、隋文帝完成统一，使南北停战，宋太祖接受禅让之后，敬待旧君及其子孙从不失礼，深仁厚德延续几百年，他们得国不正的过失也始终不能宽免。隋朝的荒淫暴虐超过夏桀、商纣，李氏起兵讨伐它，原是商汤、周武王一类的事业。可惜李渊立了杨侑，又接受他的禅让，起初像汤武，末了仿佛王莽、曹操。那是谋划得不好，有违一开始的志向，不宜据此定为篡逆。唐的统一之功可与晋、隋相比，给予天下的恩义又等同宋太祖，所以认它为正统。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">中 · 五代诸君能否同论</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后唐、后汉何以不为窃统也？朱温灭唐，而李存朂帝邺；契丹灭晋，而刘智远帝晋阳。欧阳子曰「李氏、朱氏共起窥唐，而梁先得之，李氏因之」者，非也。克用忠唐，志在灭梁。存朂后虽自帝，始未尝不欲承父志而报国仇，故欲并之于梁者非也。欧阳子曰：“刘智远始不与契丹战，以幸其败后不能奉从，益以存晋，与梁晋无异。”夫灭梁不自帝，与奉从益以存晋，此圣贤之用心，忠臣之盛节，而可责诸五代之君乎？今夫责人以圣贤为忠臣不得，而遽同之于乱贼，此学者欲苟成其说而文致之，非天下之公论。故欧阳子之说不可训也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">李存朂：</span>即后唐庄宗李存勖，克用之子。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">刘智远：</span>五代后汉高祖。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">从益：</span>后晋高祖石敬瑭之子石从益。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">文致：</span>通过曲折附会罗织成某种定论。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后唐、后汉为什么不归窃统？朱温灭唐，而李存勖在邺称帝；契丹灭后晋，而刘智远在晋阳称帝。欧阳修认为李家、朱家同时崛起，都在窥伺唐天下，只是后梁抢先取得，李氏随后取而代之。这样的说法是不对的。李克用忠于唐，志在消灭后梁。李存勖后来虽自己称帝，起初并非不想继承父志，报国家的仇。所以把他和后梁混同也不对。欧阳修又说，刘智远起初不跟契丹交战，以便指望它失败，后来不能尊奉石从益保存后晋，跟后梁、后晋并无不同。然而在消灭后梁以后不自己称帝，或尊奉石从益维持晋祚，这是圣贤的心意、忠臣的大节，怎么能这样要求五代时期的君主？若拿圣贤乃至忠臣的标准去责人，对方达不到，便立刻归他为乱臣贼子，这是学者牵强附会，以求其说得以成立，不是天下的公论。所以欧阳修这样的主张不宜奉为准则。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">中 · 东晋、南宋何以列入正统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>东晋统承西晋，南宋统承北宋，何以祖宗之一统者为窃，而子孙仅有天下之半得为正也？曰：晋、宋之君天下，天下奉为共主久矣。虽其始不正，前后相承，而元帝、高宗当灭亡之馀，有特起之势，又以子孙复其祖业，义不得不进之于正统。楚子僣王，灭诸姬，罪在不赦，至昭王失国而复之，则圣人有取焉。欧阳子之黜东晋，亦不可训也。且夫义得为正统者，其子孙虽甚微弱，不可不存以为正。故三十六邑一日未献，不可不书周。禅宋之笔一日未操，不可不书晋。崖山之舟一日未覆，不可不书宋。奈何既以正统予西晋，而其子孙尚有天下之半者，乃以偏安斥乎？革姓受命之事，非天心所欲，势也。君子必不得已而后绝其统，所以不伤忠臣孝子之心、仁人之志也。吾故曰，正统绝而后归之偏统，偏统绝而后归之窃统也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">元帝、高宗：</span>晋元帝司马睿、宋高宗赵构。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">诸姬：</span>周为姬姓，这里指姬姓诸侯国。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">三十六邑：</span>周赧王向秦献上的城邑。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">崖山：</span>今广东江门新会一带，南宋最后失守之地，亦称厓山。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>东晋承继西晋的统，南宋承继北宋的统，为什么统一天下的祖宗归窃统，只据半个天下的子孙反算正统？回答说，晋与宋统治天下，天下奉它们为共主已经很久。虽说初得天下时手段不正，后来一代接一代传下来。到了晋元帝、宋高宗，在国家覆亡之后重新崛起，又是以子孙身份恢复祖宗的基业，按义理就不能不把他们升为正统。楚君僭称为王，灭掉不少姬姓诸侯国，本来罪在不赦，及至楚昭王失国而重新恢复它，圣人也有肯定的地方。欧阳修废黜东晋正统的主张，也难以奉为准则。况且，依义理该算正统的政权，子孙即使极其弱小，也应该承认它的名分。所以周赧王只要还有一天没有献出三十六邑，就不能不书写为周；把晋室之统禅给刘宋的文书一天没有拿起笔写，就不能不书写为晋；崖山之舟一天没有倾覆，就不能不书写为宋。怎么能把正统授予西晋，它的子孙还有半个天下，却只照偏安贬退？另一个姓氏承受天命并不是天意乐见的，而是形势所迫。君子一定等到万不得已才断掉它的统，是为了不伤忠臣孝子的心和仁人的志愿。所以我说，正统断绝才归偏统，偏统断绝才归窃统。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《正统论中》。</p><p>组篇导读　魏禧从欧阳修、苏轼、郑思肖的争论入手，提出正统、偏统、窃统。上篇立判准，中篇用秦唐、五代、东晋和南宋检验，下篇讨论如何记述篡权、子孙继位以及君主暴行。</p><p>组篇校读　收入《魏叔子文集外篇》卷一《正统论》上、中、下全文，保留中篇魏禧自记和下篇魏禧自识。上、中据维基文库标点录文，与《宁都三魏全集》第八册卷一影像对看；下篇据同一影像叶十三至十五手工转录并标点。中篇引欧阳修「李氏因之」处，参照欧阳修原议，将底本引号后的裁断归回魏禧。文集另载丘邦士等人附评，属他人评论。分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://upload.wikimedia.org/wikipedia/commons/7/73/NLC892-GBZX0301015700-298073_%E5%AF%A7%E9%83%BD%E4%B8%89%E9%AD%8F%E5%85%A8%E9%9B%86_%E7%AC%AC8%E5%86%8A.pdf#page=24">《宁都三魏全集》第八册《魏叔子文集外篇》卷一</a>：国家图书馆古籍影像。上篇始于 PDF 第24页；下篇正文及自识见第31—33页。</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%AD%A3%E7%B5%B1%E8%AB%96%E4%B8%8A_%28%E9%AD%8F%E7%A6%A7%29">维基文库《正统论上》</a>：上篇标点录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%AD%A3%E7%B5%B1%E8%AB%96%E4%B8%AD">维基文库《正统论中》</a>：中篇标点录文及作者自记。</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_1214">欧阳修《正统论》附论</a>：参看对后唐的原议。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

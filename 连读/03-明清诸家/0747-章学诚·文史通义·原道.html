@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="章学诚"/>
+<title>文史通义·原道 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAVkAA8AAAAAClwAAAUQAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYR+GyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGG1EJUZRMTo3kx4Hd8BXKMix1gkVJSQSb8oPBlBN8EqcRZMM2e/utArLGY2StuhcjPyiFFcQTj7/l115TINiWIsL793JAOWzZDoUhZ+b0hMGj/tjPPDgLt/owcIN2a4P//b2m786jUKVgHf+gIQ1YLOel3X9TqG1pzWvxzhuhbVSpFtrxD7LEC4a76CZuYVKCB/Nzdu2bBNChk1JlrOduHkLn7WNgw/RjQBZMPwlXg05VGepViXu/iciFaekARaq36jX7+pDyolyFSr2H9SjMTNg/naBcDDx3UhPHLzIkccCOW2nsdlXp0q1Ovg8IDwGpBZICbUs54gPhbhcurG+EStcPmsB0SjJ1os6zDFfqgtSVo248tRdYoMHvSW2ua3ouugZCwop1hpsLQHs16slVM3LD8KH7DG9y2wJkRMm006gv26+/4pd5h2tW32LzsUMuIiZRGf0PP8x1u8NDM3caA0LdKa7Gf4M0Y43XOFKv03QV9FW6UWgGo9yDVVkoz8tauLWFrh+NLSJBb0Fn4h/f/+tCAD93AAQOkXtr6qWxXUdtWDmbUkIq5IqCwaIM48fY9YOWjnpy6NOj648VlvaAJMhXc14VPurmrqXvjL1aeUshVTfYGFIuXW/5YTOimq8VTfzosKpx5eota3eu3aWwSKbZXB5+aeiFoUX60FDGj102evmA+cOIw7ofO56cftP9cfcLfc5csK/dlr07ZdfRo9vPr7urEP4muykt37xsy5JNGSvsx/cbYz87mSy3+LeXNKDBSwRmZkvUAZsdGe/3Ezz9+5TDqLueDSI5LhP+ocR4D40Z2RIx2FOpftjlg/qaaQocompB3Q3f+fSKJfWAE29aNo+2/m+jOW++FQiIipln8tLVGzavXK6TEdn/R0j6ApsRHfRNX/4cZL9t3+5LO84oOi1s2mmzpWF32Ypu17bbj9rd42r/Iwr5X6/pNoQkoKfWW0lz/aZMqYDaDgCzc9HyWtDDelgP62E9vN5wMeT6zEcxH0RQvrl6AHvwV3EB/ZEDUPoieO7CYutoZwVm6w/wXvt00JihO4AAlBXuDbAqXRLIrxyoMbQgRbbgzQX+RTAUkn9YiFtPEnhkSDnR16ihIPmfwvPfAb/75w4Jf0R9PZSXMhtASgYI0Ji1vQf5x1NTXoI8DuZ7OqsHx6AAXYEUSQ0VwDkQo0kaHUaT5XtYnWKtTuWjaaT30XToVzSvLEXtNvkGcz3s4K5frz6DuhTu51+L5kgsgaBWukjEM65Hj3u/rZvAOaubgjl6tOl2wEbIHYIOKALMZguhVYJrH9HEbELgGAmEDMwlxd2q6j3HBB2LKEy+U3Ufd8OGPqOYqQ7BQsiZKvKACuEhnodB3bBeA8TmUdLK0CGdQdK7jDm6oQNS5Z4oijaoZMagQUH3DREJxVwSCaCI3vqGNZtW0w4PP6fwtZuFUOe8/UB9CLcPyYmE3kgwkhCLKBI3IWFZ6805gNaG6qH5R1Co8/wTaw6t2nHkkLfO2bdvznbTmqXsvGP3owU7DJdFMHGbsmkZWaaeQRvWcCi+iRg9ZPrKjJd4LZBQEWZ4DU6TzbCku72HT6hv65GKx0XCbEMKg4oWnIXizkcWIDUe2iOnFI5KIezDgpwDQByNCJE6pGF32clFwVb0iMWCQkwLowdriSO7Xvfqk3DuBg2eSLrpNdm629mo6en9IZtSeHHrJJGmxgSS/tuMnSnRYB15BkAkgb0GAAAA) format("woff2");unicode-range:U+2A8FB;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">文史通义·原道</h1>
+  <p class="book-meta">清　章学诚<span class="book-subtitle">《文史通义》内篇二 · 上、中、下三篇</span></p>
+  <p class="book-intro">章学诚从三人同住一室所需的分工写起，追问道怎样随人群的生活逐渐显现。上篇论周公与孔子所逢的时会，中篇论道与器、职官与师承，下篇论经学传承和著述。他两次直接引用韩愈同题《原道》，重估制度、政治实践与立言的关系。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇 · 道如何逐渐显现</span></a></li><li><a href="#section-002"><span>上篇 · 车轮与轨辙</span></a></li><li><a href="#section-003"><span>上篇 · 圣人从众人处见道</span></a></li><li><a href="#section-004"><span>上篇 · 周公怎样集大成</span></a></li><li><a href="#section-005"><span>上篇 · 怎样用一句话理解孔子</span></a></li><li><a href="#section-006"><span>上篇 · 治统与立教</span></a></li><li><a href="#section-007"><span>中篇 · 治教相合，官师一体</span></a></li><li><a href="#section-008"><span>中篇 · 六经皆为可见之器</span></a></li><li><a href="#section-009"><span>中篇 · 百家怎样各以己见为道</span></a></li><li><a href="#section-010"><span>下篇 · 经师何以各立门户</span></a></li><li><a href="#section-011"><span>下篇 · 立言何以出于不得已</span></a></li><li><a href="#section-012"><span>下篇 · 义理、博学与文章</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇 · 道如何逐渐显现</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>道之大原出于天，天固谆谆然命之乎？曰：天地之前，则吾不得而知也。天地生人，斯有道矣，而未形也。三人居室，而道形矣，犹未著也。人有什伍而至百千，一室所不能容，部别班分，而道著矣。仁义忠孝之名，刑政礼乐之制，皆其不得已而后起者也。</p><p>人生有道，人不自知；三人居室，则必朝暮启闭其门户，饔飧取给于樵汲，既非一身，则必有分任者矣。或各司其事，或番易其班，所谓不得不然之势也，而均平秩序之义出矣。又恐交委而互争焉，则必推年之长者持其平，亦不得不然之势也，而长幼尊卑之别形矣。至于什伍千百，部别班分，亦必各长其什伍，而积至于千百，则人众而赖于干济，必推才之杰者理其繁，势纷而须于率俾，必推德之懋者司其化，是亦不得不然之势也；而作君作师，画野分州，井田封建学校之意著矣。故道者，非圣人智力之所能为，皆其事势自然，渐形渐著，不得已而出之，故曰天也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">道之大原出于天：</span>用语见《汉书·董仲舒传》所载对策。章学诚转而解释社会规制如何随人群扩大而渐生。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">什伍：</span>以十人、五人编组。这里泛指最初的小群体。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">饔飧、樵汲：</span>饔飧读 yōng sūn，早晚饭。樵汲是砍柴、取水。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">交委、干济、率俾：</span>交委是互相推托。干济指能处理事务。率俾指带领、使令。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">井田、封建：</span>井田指传统所说的古代土地制度。封建指封邦建国、分封诸侯。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>道的根源出于天，难道是上天谆谆告诫人，要人这样行吗？我说，天地形成以前的事，我无法知道。天地生出人，就有了道，却还没有显出形迹。三个人同住一室，道就有形迹了，却还不彰明。人聚到十个、五个，再到百人千人，一间屋子容纳不下，便分部编组，道就显著了。仁、义、忠、孝这些名称，刑罚、政事、礼制、音乐这些制度，都是事情发展到无法再不作规定时，才出现的。</p><p>人在世上就有道，可是自己并不知觉。三个人同住一室，朝夕必定要开门关门，每天的饭食也要靠砍柴、取水。既然有好几个人，就必定有人分担。或者各管自己的事，或者轮班做事，都是情势使然。公平与秩序的原则就这样产生了。又怕大家彼此推诿、互相争执，便必定推举年长的人出来主持公道，也是情势使然。长幼、尊卑的分别也就有了形迹。等到人数从十个五个增加到成千上百，分部编组之后，就得每组各有首领。人数增多，繁杂的事务需要能办事的人，必定会推举才干出众的人料理。形势纷繁，需要有人带领和使唤，必定会推举德行卓著的人负责教化。这也是事情发展到一定地步必须有的做法。设立君主和师长、划分土地和州域，实行井田、封建、学校，这些制度的意图也就显明了。所以说，道并非圣人凭才智和力量造出来的。事势自然而然，逐渐有了形迹，渐渐变得显明，到势不得已才出现，所以说它出于天。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇 · 车轮与轨辙</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《易》曰：“一阴一阳之谓道。”是未有人而道已具也。继之者善，成之者性。是天著于人，而理附于气。故可形其形而名其名者，皆道之故，而非道也。道者，万事万物之所以然，而非万事万物之当然也。人可得而见者，则其当然而已矣。人之初生，至于什伍千百，以及作君作师，分州画野，盖必有所需而后从而给救之。羲、农、轩、颛之制作，初意不过如是尔。法积美备，至唐、虞而尽善焉；殷因夏监，至成周而无憾焉。譬如滥觞积而渐为江河，培塿积而至于山岳，亦其理势之自然；而非尧、舜之圣，过乎羲、轩，文、武之神，胜于禹、汤也。</p><p>后圣法前圣，非法前圣也，法其道之渐形而渐著者也。三皇无为而自化，五帝开物而成务，三王立制而垂法，后人见为治化不同有如是。当日圣人创制，则犹暑之必须为葛，寒之必须为裘，而非有所容心，以谓吾必如是而后可以异于前人，吾必如是而后可以齐名前圣也。此皆一阴一阳往复循环所必至，而非可即是以为一阴一阳之道也。一阴一阳往复循环者，犹车轮也。圣人创制，一似暑葛寒裘，犹轨辙也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">一阴一阳之谓道：</span>以下引“继之者善，成之者性”，均见《周易·系辞上传》。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">所以然、当然：</span>所以然指事物如此的根据。当然在这里指事物呈现为如此、按理或按势应当如此的样子。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">羲、农、轩、颛：</span>伏羲、神农、轩辕黄帝、颛顼。唐、虞指尧、舜。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">殷因夏监：</span>殷商承继并取鉴于夏朝。监通鉴。成周在这里指政教典章完备的周代。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">滥觞、培塿：</span>前者指水浅仅能浮起酒杯，后者读 pǒu lǒu，指小丘。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">轨辙：</span>车轮留下的痕迹。作者借以说明具体制度可以见，而促成制度的道无形。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《易》说：“一阴一阳的交替称作道。”这是说还没有人时，道已经具备了。接续它的是善，由它成就的是性。这是天在人身上显现，理附于气。所以能为它描出形状、命定名称的，都是道所以留下的情状。道是万事万物之所以成为如此的根据，万物所表现的当然形态并不能就叫作道。人能够见到的，也只是这些形态而已。从人刚出现，到十数人、成百上千，乃至设立君主和师长、划分州域土地，大约必是先有了需要，才随之去供给和补救。伏羲、神农、黄帝、颛顼创设制度，起初的用意不过如此。成法不断累积，日益完善，到唐尧、虞舜时达于善美。商继承并鉴取夏代之制，到周代制度成备时，便没有欠缺了。就像最初只能漂起酒杯的细流积成江河，小土丘累积成为高山。这是事理和情势的自然演变，无须说尧舜的圣德超过伏羲、黄帝，或文王、武王的神明胜过禹、汤。</p><p>后来的圣人效法前面的圣人，所取法的是他们那里逐渐有形而日益显明的道。三皇少有作为而百姓自行受化，五帝启发人认识事物、办成事务，三王设立制度并留下成法。后人见到的治理和教化就有这些不同。当日圣人创立制度，和夏热时要穿葛衣、冬寒时要穿皮袄一样，是情势所需。他们没有存心想，我一定要这么做，才可以不同于前人，才可以与前圣齐名。这些都由一阴一阳的来回循环所促成，却不能就把它们当作一阴一阳的道。一阴一阳往复循环，如同车轮转动。圣人的创制好比暑穿葛、寒穿裘，好比车轮行过留下的辙迹。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上篇 · 圣人从众人处见道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>道有自然，圣人有不得不然，其事同乎？曰：不同。道无所为而自然，圣人有所见而不得不然也。圣人有所见，故不得不然；众人无所见，则不知其然而然。孰为近道？曰：不知其然而然，即道也。非无所见也，不可见也。不得不然者，圣人所以合乎道，非可即以为道也。圣人求道，道无可见，即众人之不知其然而然，圣人所借以见道者也。故不知其然而然，一阴一阳之迹也。学于圣人，斯为贤人。学于贤人，斯为君子。学于众人，斯为圣人。非众可学也，求道必于一阴一阳之迹也。</p><p>自有天地，而至唐、虞、夏、商，迹既多而穷变通久之理亦大备。周公以天纵生知之圣，而适当积古留传，道法大备之时，是以经纶制作，集千古之大成，则亦时会使然，非周公之圣智能使之然也。盖自古圣人，皆学于众人之不知其然而然，而周公又遍阅于自古圣人之不得不然，而知其然也。周公固天纵生知之圣矣，此非周公智力所能也，时会使然也。譬如春夏秋令各主一时，而冬令告一岁之成，亦其时会使然，而非冬令胜于三时也。故创制显庸之圣，千古所同也。集大成者，周公所独也。时会适当然而然，周公亦不自知其然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">不知其然而然：</span>指众人日常行事自然如此，却说不出其根据。与圣人因有所见而“不得不然”相对。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">穷变通久：</span>用《周易·系辞下传》“穷则变，变则通，通则久”的意思。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">天纵生知：</span>天赋而生来有知。参见《论语·子罕》“固天纵之将圣”及《季氏》“生而知之者，上也”。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">时会：</span>累积条件适逢其时，非一人意愿所能使然。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">显庸：</span>指彰显功业。庸，功。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>道有它的自然，圣人有不得不如此的作为，这两件事一样吗？答道：不同。道没有什么作为就自然如此，圣人看出了情势，因而不得不这样做。圣人有所见，所以知道必须如此。众人没有这种认识，只是并不知道为什么会这样，却自然这样行了。哪一种近于道呢？答道：不知道为什么如此而自然如此，就是道的呈现。并非有一个可以看见的道而众人没有看见，是道本来就不可见。圣人不得不如此，是他用以合道的办法，不能说他的作为就是道。圣人求道，道无从直接看见。众人不知道为什么如此而自然如此，正是圣人借以见道的地方。所以，不知如此而自然如此，就是阴阳循环留下的迹象。向圣人学习，就成了贤人。向贤人学习，就成了君子。向众人学习，才成了圣人。这里说的是，求道一定要从阴阳运行所留下的迹象入手。</p><p>从有天地起，到唐尧、虞舜、夏、商，道的迹象已经很多，面对困局、变通而使事物持久的道理也积累得很完备。周公有天赋的圣智，又恰逢历代积累流传、道和制度齐备的时机，所以治理天下、创制立法，得以集千古之大成。这也是他所处的时机使然，周公一人的圣智无法使它凭空如此。从古以来，圣人都从众人不知而自然如此的行事中学习。周公又遍察历代圣人各自不得不如此的情形，懂得了其中的道理。周公固然有天赋的圣智，这成就，凭他的才智和力量还不足以办到，也是时机使然。好比春夏秋各主管一个季节，到冬天才告一年的完成。这也是时序使然，冬天无需胜过其余三个季节。历代都有立下制度、显有功绩的圣人，只有周公集其大成。时机到了，自然而然如此，连周公也不会知道自己正逢这样的时机。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">上篇 · 周公怎样集大成</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟子曰：“孔子之谓集大成。”今言集大成者为周公，毋乃悖于孟子之指欤？曰：集之为言，萃众之所有而一之也。自有天地，而至唐、虞、夏、商，皆圣人而得天子之位，经纶治化，一出于道体之适然。周公成文、武之德，适当帝全王备，殷因夏监，至于无可复加之际，故得藉为制作典章，而以周道集古圣之成，斯乃所谓集大成也。孔子有德无位，即无从得制作之权，不得列于一成，安有大成可集乎？非孔子之圣，逊于周公也，时会使然也。孟子所谓集大成者，乃对伯夷、伊尹、柳下惠而言之也。恐学者疑孔子之圣，与三子同，无所取譬，譬于作乐之大成也。故孔子大成之说，可以对三子，而不可以尽孔子也。以之尽孔子，反小孔子矣。何也？周公集羲、轩、尧、舜以来之大成，周公固学于历圣而集之，无历圣之道法，则固无以成其周公也。孔子非集伯夷、尹、惠之大成，孔子固未尝学于伯夷、尹、惠，且无伯夷、尹、惠之行事，岂将无以成其孔子乎？夫孟子之言，各有所当而已矣，岂可以文害意乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">孟子论集大成：</span>见《孟子·万章下》。孟子称伯夷为“圣之清者”，伊尹为“圣之任者”，柳下惠为“圣之和者”，孔子为“圣之时者”，并以乐的起调与收束为喻。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">经纶：</span>安排、治理。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">三子：</span>指伯夷、伊尹、柳下惠。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">以文害意：</span>拘泥辞句以至误解本意。可参《孟子·万章上》“不以文害辞，不以辞害志”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子说：“孔子就叫作集大成。”现在说周公才是集大成的，岂不违背孟子的本意吗？答道：“集”的意思是汇聚众人所有而统一起来。从天地出现起，到唐尧、虞舜、夏、商，历代都有圣人得到天子的地位，治理天下、施行教化，都出于道在当时适宜的运行。周公完成文王、武王的德业，正值前代帝王的制度完备、商已继承和取鉴夏制，几乎无可增添。他借这些成果制定典章，以周代的道汇集古代圣人的成果，这才是这里所说的集大成。孔子有德而没有相应的地位，无从取得创设制度的权力，因而不能列为在位成就政制的一人，又哪里能汇集政制的大成？孔子的圣德并不逊于周公，是所处时机不同。孟子说的集大成，是把孔子同伯夷、伊尹、柳下惠来比较。他怕学者以为孔子的圣德与三人一样，又找不到合适的譬喻，就借演奏音乐的圆满完备来打比方。所以说孔子集大成，可以用于与三人的比较，却不能说尽孔子。把这话当成了说尽孔子，反而看小了孔子。为什么？周公汇集伏羲、黄帝、尧舜以来的成果，的确是从历代圣人那里学习而后汇成的，缺了历代圣人的道和制度，周公也就无以成就。孔子并没有汇集伯夷、伊尹、柳下惠的成就，也没有向他们学习。就算没有这三人的行事，难道就无以成就孔子了吗？孟子的话各有适用之处，哪里可以拘泥文字而损害它的意旨呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">上篇 · 怎样用一句话理解孔子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>达巷党人曰：“大哉孔子！博学而无所成名。”今人皆嗤党人不知孔子矣，抑知孔子果成何名乎？以谓天纵生知之圣，不可言思拟议，而为一定之名也，于是援天与神，以为圣不可知而已矣。斯其所见，何以异于党人乎？天地之大，可一言尽。孔子虽大，不过天地，独不可以一言尽乎？或问：何以一言尽之？则曰：学周公而已矣。周公之外，别无所学乎？曰：非有学而孔子有所不至；周公既集群圣之成，则周公之外，更无所谓学也。周公集群圣之大成，孔子学而尽周公之道，斯一言也，足以蔽孔子之全体矣。</p><p>“祖述尧、舜”，周公之志也。“宪章文、武”，周公之业也。一则曰：“文王既没，文不在兹。”再则曰：“甚矣吾衰，不复梦见周公。”又曰：“吾学周礼，今用之。”又曰：“郁郁乎文哉！吾从周。”哀公问政，则曰：“文、武之政，布在方策。”或问“仲尼焉学？”子贡以谓“文、武之道，未坠于地”。“述而不作”，周公之旧典也。“好古敏求”，周公之遗籍也。党人生同时而不知，乃谓无所成名，亦非全无所见矣。后人观载籍，而不知夫子之所学，是不如党人所见也。而犹嗤党人为不知，奚翅百步之笑五十步乎？故自古圣人，其圣虽同，而其所以为圣，不必尽同，时会使然也。惟孔子与周公俱生法积道备无可复加之后，周公集其成以行其道，孔子尽其道以明其教，符节吻合，如出于一人，不复更有毫末异同之致也。然则欲尊孔子者，安在援天与神，而为恍惚难凭之说哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">达巷党人：</span>见《论语·子罕》。党是古代的地方编制。成名在此指以特定专长获得名声。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">祖述尧、舜；宪章文、武：</span>语见《礼记·中庸》，原文用来描述仲尼，章学诚从中申述孔子接受周公志业。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">吾学周礼，今用之：</span>见《礼记·中庸》。本段“郁郁乎文哉”见《论语·八佾》，“文王既没”见《子罕》，“不复梦见周公”见《述而》。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">布在方策：</span>见《礼记·中庸》。方策指记录文字的木版和竹简。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">子贡论仲尼之学：</span>参《论语·子张》“文武之道，未坠于地，在人”。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">百步之笑五十步：</span>取《孟子·梁惠王上》五十步笑百步故事而反用其方向。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">符节：</span>古代用作身份或命令凭证的物件，可以分为两半验合。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>达巷地方的人说：“孔子真伟大！学问渊博，却没有专长可以成名。”今人都笑这个人不懂孔子，可他们真知道孔子究竟成了什么名吗？他们说孔子是天赋而生知的圣人，超出言语思虑可以揣度和议论的范围，所以不能给一个确定的名字。于是，援引天和神，说圣人不可认识。这样的见解和达巷那人有什么区别？天地那样大，可以用一句话说尽。孔子虽伟大，毕竟没有大过天地，怎么偏就不能用一句话说尽呢？有人问：“要用什么话来概括呢？”我说：“学习周公。”在周公之外，孔子就没有别的要学了吗？答道：并非另有可学的而孔子没有达到。周公既然集了群圣之大成，在周公之外，便没有另一些学问可说了。周公汇集群圣的成果，孔子学习而尽得周公的道。这句话足以概括孔子的整个学问。</p><p>“尊尧舜为祖而传述其道”，是周公的志向。“取法文王、武王”，是周公的事业。孔子一次说：“文王已经去世，这文化不就在我这里吗？”又说：“我衰老太厉害了，很久没有再梦见周公。”又说：“我学周礼，如今实行的就是它。”又说：“文采多么盛大啊！我遵从周代。”鲁哀公问政，孔子说：“文王、武王的政教都记录在典册里。”有人问仲尼从哪里学习，子贡说，文武之道还没有在世间湮没。孔子所传述而不自创的，是周公的旧典。所爱好古代而勤敏寻求的，是周公的遗籍。达巷人和孔子同时，却找不出孔子凭什么得名，也并非全无见识。后人看了那么多典籍，还弄不懂孔子学的是什么，见识便赶不上达巷人了。仍旧拿他的无知取笑，何止是逃一百步的人笑只逃了五十步的人！所以自古的圣人，虽然都是圣人，成其为圣人的缘由不必完全相同，这是各自所处的时机使然。只有孔子和周公都生在历代制度累积、道已完备、没有什么可增添的时代，周公集其成而推行其道，孔子尽得其道而阐明教化，彼此如符节般吻合，如同出自一个人，没有丝毫不同。既然如此，想尊崇孔子的人，又何必援引天神，作恍惚难以凭信的解释呢？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">上篇 · 治统与立教</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：孔子既与周公同道矣，周公集大成，而孔子独非大成欤？曰：孔子之大成，亦非孟子所谓也。盖与周公同其集羲、农、轩、顼、唐、虞、三代之成，而非集夷、尹、柳下之成也。盖君师分而治教不能合于一，气数之出于天者也。周公集治统之成，而孔子明立教之极，皆事理之不得不然，而非圣人异于前人，此道法之出于天者也。故隋唐以前，学校并祀周、孔，以周公为先圣，孔子为先师，盖言制作之为圣，而立教之为师。故孟子曰：“周公、仲尼之道一也。”</p><p>然则周公、孔子，以时会而立统宗之极，圣人固藉时会欤？宰我以谓夫子“贤于尧、舜”，子贡以谓“生民未有如夫子”，有若以夫子较古圣人，则谓“出类拔萃”，三子皆舍周公，独尊孔氏。朱子以谓事功有异，是也。然而治见实事，教则垂空言矣。后人因三子之言，而盛推孔子，过于尧、舜，因之崇性命而薄事功，于是千圣之经纶，不足当儒生之坐论矣。〈伊川论禹、稷、颜子，谓禹、稷较颜子为麤。朱子又以二程与颜、孟切比长短。盖门户之见，贤者不免，古今之通患。〉夫尊夫子者，莫若切近人情。不知其实，而但务推崇，则玄之又玄，圣人一神天之通号耳，世教何补焉？故周、孔不可优劣也，尘垢秕穅，陶铸尧、舜，庄生且谓寓言，曾儒者而袭其说欤？故欲知道者，必先知周、孔之所以为周、孔。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">气数：</span>当世的形势与历史条件。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">治统：</span>历代实际施政治理所形成的传承，与孔子阐明先王典教的工作相对说。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">宰我、子贡、有若：</span>三人为孔子弟子。三人论孔子之语见《孟子·公孙丑上》。同篇有“周公、仲尼之道一也”。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">尘垢秕穅，陶铸尧舜：</span>出自《庄子·逍遥游》，意谓神人遗下的微末之物都足以造就尧舜。穅同糠。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">伊川：</span>北宋程颐，字正叔，世称伊川先生。二程指程颢、程颐。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说：“孔子既然与周公同道，周公集大成，难道只有孔子未集大成？”答道：“孔子的大成，也和孟子在比较四位圣人时说的不同。他和周公所汇集的是同一份成果，都从伏羲、神农、黄帝、颛顼，经尧、舜，直到夏商周三代，所集汇的并非伯夷、伊尹、柳下惠三个人。担任君主与担任师长的人已经分开，政治治理与教化无法合在一起，这是历史情势自然形成的。周公集历代治理之大成，孔子把立教的准则阐明到极处，这都是事理发展到不得不如此的地步，并不能据此说哪里的圣人超过了前人。这正是道和制度出于天的意思。隋唐以前，学校同时祭祀周公和孔子，以周公为先圣，孔子为先师，就是说周公在创制立法上为圣，孔子在建立教化上为师。所以孟子说，周公和仲尼的道相同。”</p><p>那么，周公和孔子因其所遇时机而树立传承的最高准则，难道圣人也必须借助时机吗？宰我认为孔子胜过尧舜，子贡认为人间从来没有像孔子这样的人，有若把孔子与古圣人相比，认为他出类拔萃。三人都撇开周公，独尊孔子。朱熹认为，在政治事业上的实绩有所不同，这话是对的。政事表现在实际事务中，教化则留下话语来传授。后人因子贡等三人的话大力推崇孔子，把他看得高过尧舜，从此尊崇性命之学而看轻实际功业，历代圣人的治理之功，就不值得和坐而议论的儒生相比了。〈程颐论禹、后稷和颜回，认为禹和稷比颜子粗浅。朱熹又用程氏兄弟与颜回、孟子认真比较长短。看来门户成见，贤者也难免，是古今共有的弊病。〉想尊崇孔子，最合适的是切近人情来认识他。不知实际情况而只顾推崇，结果玄而又玄，圣人就只成了与天神相通的名号，于世间的教化又有什么补益？所以周公、孔子不能排出谁优谁劣。把尧舜说成受圣人锻造后产生的尘垢秕糠，连庄子都称其为寓言，怎么儒者反倒袭用这样的说法？想了解道，必须先弄明白，周公为什么成为周公，孔子为什么成为孔子。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">中篇 · 治教相合，官师一体</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩退之曰：“由周公而上，上而为君，故其事行；由周公而下，下而为臣，故其说长。”夫说长者，道之所由明，而说长者，亦即道之所由晦也。夫子明教于万世，夫子未尝自为说也。表章六籍，存周公之旧典，故曰：“述而不作，信而好古。”又曰：“盖有不知而作之者，我无是也。”“子所雅言，《诗》、《书》执《礼》”，所谓明先王之道以导之也。非夫子推尊先王，意存谦牧而不自作也，夫子本无可作也。有德无位，即无制作之权。空言不可以教人，所谓无征不信也。</p><p>教之为事，羲、轩以来，盖已有之。观《易‧大传》之所称述，则知圣人即身示法，因事立教，而未尝于敷政出治之外，别有所谓教法也。虞廷之教，则有专官矣；司徒之所敬敷，典乐之所咨命；以至学校之设，通于四代；司成师保之职，详于《周官》。然既列于有司，则肄业存于掌故，其所习者，修齐治平之道，而所师者，守官典法之人。治教无二，官师合一，岂有空言以存其私说哉？儒家者流，尊奉孔子，若将私为儒者之宗师，则亦不知孔子矣。孔子立人道之极，岂有意于立儒道之极耶？儒也者，贤士不遇明良之盛，不得位而大行，于是守先王之道，以待后之学者，出于势之无可如何尔。人道所当为者，广矣，大矣。岂当身皆无所遇，而必出于守先待后，不复涉于人世哉？学《易》原于羲画，不必同其卉服野处也；观《书》始于《虞典》，不必同其呼天号泣也。以为所处之境，各有不同也。然则学夫子者，岂曰屏弃事功，预期道不行而垂其教邪？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">33　</span><span class="note-term">由周公而上：</span>韩愈《原道》结尾文字。章学诚在此直接与韩愈的同题文章对话。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">述而不作：</span>本段两次孔子直接自述均见《论语·述而》，“子所雅言”亦见该篇。雅言为合乎规范的正式语音或言语。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">羲、轩：</span>伏羲、轩辕黄帝。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">司徒敬敷、典乐咨命：</span>《尚书·舜典》述舜命契作司徒、敬敷五教，命夔典乐、教胄子。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">官师合一、掌故：</span>以实际掌管政典的人教授其用法；掌故指官署所掌的旧典和成例。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">卉服野处、呼天号泣：</span>前者描写古代的衣着和居处，后者借《孟子·万章上》虞舜号泣于旻天之事。号读 háo。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈说：“从周公上溯，身居君位，所以实际作为得以施行。从周公往下，身居臣位，所以阐发的学说增长。”学说增长，可以借此把道说清，也会因此把道遮蔽。孔子给后世阐明教化，没有自己另造一套学说。他彰明六种典籍，保存周公的旧典，所以说：“我只传述，不创作，相信并爱好古代。”又说：“大概有人不懂就创作，我没有这样的事。”孔子在读《诗》《书》、执行礼制时使用雅正的言语，这正是把先王的道阐明来引导人的意思。孔子推尊先王，本来就没有可以自行创设的东西。只有德行而没有地位，就没有创制的权力。空泛的话不能拿来教人，就是所谓没有证验就不能得到信从。</p><p>教人的事，从伏羲、黄帝以来就已经有了。从《易传》的称述来看，圣人用自己的为人行事给人示范，顺着具体事务立教法，从来没在施政理事之外另设教法。到了虞舜的朝廷，教人有了专职官员。舜叫司徒谨慎推行五教，命典乐教导贵族子弟。后来历经虞、夏、商、周四代都有学校，司成、师保等官职在《周官》中有详细的记载。既已列为官署的事务，修业的范本就存在有关职官所掌的旧典里，学生学的是修身、齐家、治国、平天下的办法，任教的是负责掌管典法的官员。治理和教化融为一体，官员和老师是同一回事，哪里容得下专拿空言传授一己私说？儒家尊奉孔子，若把他看作儒家独有的宗师，就是不懂孔子了。孔子确立的是整个人道的最高准则，哪里有意只确立儒家一门的最高准则？所谓儒，是有才德之士遇不到君明臣良的盛世，未得其位而无法把道大加推行，于是守存先王的道以待后学，不过情势使他们不得不如此。人道中该做的事广大得很，难道每个人一生都没有际遇，非得守着先王旧典等待后人，不再参与世上的事务吗？学《易》从伏羲画卦开始，不必学他身穿草木做的衣物、住在野外。读《尚书》从《虞典》开始，不必跟虞舜一样呼天哭泣，这是因为各人所处的境地不同。那么，学习孔子的人，难道就该抛开现实的事业，预先认定道不能推行，只想把教化留给后世吗？</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">中篇 · 六经皆为可见之器</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《易》曰：“形而上者谓之道，形而下者谓之器。”道不离器，犹影不离形。后世服夫子之教者自六经，以谓六经载道之书也，而不知六经皆器也。《易》之为书，所以开物成务，掌于《春官》太卜，则固有官守而列于掌故矣。《书》在外史，《诗》领大师，《礼》自宗伯，《乐》有司成，《春秋》各有国史。三代以前，《诗》、《书》六艺，未尝不以教人，不如后世尊奉六经，别为儒学一门，而专称为载道之书者。盖以学者所习，不出官司典守，国家政教；而其为用，亦不出于人伦日用之常，是以但见其为不得不然之事耳，未尝别见所载之道也。夫子述六经以训后世，亦谓先圣先王之道不可见，六经即其器之可见者也。后人不见先王，当据可守之器而思不可见之道，故表章先王政教，与夫官司典守以示人，而不自著为说，以致离器言道也。夫子自述《春秋》之所以作，则云：“我欲托之空言，不如见诸行事之深切著明。”则政教典章，人伦日用之外，更无别出著述之道，亦已明矣。</p><p>秦人禁偶语《诗》、《书》，而云“欲学法令，以吏为师”。夫秦之悖于古者，禁《诗》、《书》耳。至云学法令者，以吏为师，则亦道器合一，而官师治教，未尝分歧为二之至理也。其后治学既分，不能合一，天也。官司守一时之掌故，经师传授受之章句，亦事之出于不得不然者也。然而历代相传，不废儒业，为其所守先王之道也。而儒家者流，守其六籍，以谓是特载道之书耳。夫天下岂有离器言道，离形存影者哉？彼舍天下事物、人伦日用，而守六籍以言道，则固不可与言夫道矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">形而上、形而下：</span>语见《周易·系辞上传》。这里的器包括可以见到、学习和传承的政教典制与经典。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">外史、宗伯：</span>为《周礼》所列职官。大师的“大”读 tài，此处掌诗乐。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">托之空言：</span>见《史记·太史公自序》所引孔子言。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">禁偶语《诗》《书》：</span>事见《史记·秦始皇本纪》李斯请禁“偶语《诗》《书》”等。偶语指二人相对议论。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《易》说：“形而上的叫作道，形而下的叫作器。”道离不开器，如同影离不开形。后代服从孔子教诲的人从六经入手，以为六经是寄存道的书，却不懂六经本身都是器。《易》用来启发人认识事物、办成事务，在《周礼·春官》中由太卜主管，自然有具体的职官掌管，并列于官署旧典。《书》由外史掌管，《诗》由大师掌领，《礼》归宗伯，《乐》有司成，《春秋》各国有自己的史官。直到夏商周三代，人们都用《诗》《书》一类的六艺教人。后世才推尊六经，把它们另立为儒学一门，专称“载道之书”。古时候学者所修习的，在官署掌管的法度和国家政教的范围之内，用于日常的伦理和日用行事。因此学者见到的只是不得不如此的事，并未另外见到什么被载负的道。孔子传述六经来教诲后世，也认为先圣先王的道不能直接见到，六经就是其中能看见的器。后人见不到先王，应当根据可以掌握的器去思索看不见的道。所以孔子彰明先王的政教和官署所掌，拿给人看，没有自己另写一套理论，以至于离开器来谈道。孔子自述为什么作《春秋》，说：“我想把道理寄托在空泛的言论里，倒不如让它见于切实的行事，那样深切显明。”可见，在政教典章以及日用人伦以外，并没有另一种写出来便可自立的道。</p><p>秦朝禁人相聚谈论《诗》《书》，说“要学法令，就以官吏为老师”。秦违背古代的地方，在禁绝《诗》《书》。至于学习法令应当拜吏为师，也是道器合一、官师和治教从未分作两路的根本道理。再往后，治理与学问已经分开，无法合一，这是情势使然。官员掌管本朝的成例，经师传授师承的章句，也是事势不得不如此。不过经学代代相传，儒业不曾废弃，因为儒者守存的是先王之道。而有些儒者守着六经，以为这是特意用来载道的著述。天下哪里有离了器还能说出道、离了形还能留住影子的事？抛开世上种种实际事务和日常伦理，只守着六经来谈道，那就无法和这样的人谈道了。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">中篇 · 百家怎样各以己见为道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《易》曰：“仁者见之谓之仁，智者见之谓之智，百姓日用而不知矣。”然而不知道而道存，见谓道而道亡。大道之隐也，不隐于庸愚，而隐于贤智之伦者纷纷有见也。盖官师治教合，而天下聪明范于一，故即器存道，而人心无越思。官师治教分，而聪明才智不入于范围，则一阴一阳，入于受性之偏，而各以所见为固然，亦势也。夫礼司乐职，各守专官，虽有离娄之明，师旷之聪，不能不赴范而就律也。今云官守失传，而吾以道德明其教，则人人皆自以为道德矣。故夫子述而不作，而表章六艺，以存周公旧典也，不敢舍器而言道也。而诸子纷纷，则已言道矣。庄生譬之为耳目口鼻，司马谈别之为六家，刘向区之为九流，皆自以为至极，而思以其道易天下者也。由君子观之，皆仁智之见而谓之，而非道之果若是易也。</p><p>夫道因器而显，不因人而名也。自人有谓道者，而道始因人而异其名矣。仁见谓仁，智见谓智，是也。人自率道而行，道非人之所能据而有也。自人各谓其道，而各行其所谓，而道始得为人所有矣。墨者之道，许子之道，其类皆是也。夫道自形于三人居室，而大备于周公、孔子，历圣未尝别以道名者，盖犹一门之内，不自标其姓氏也。至百家杂出而言道，而儒者不得不自尊其所出矣。一则曰尧、舜之道，再则曰周公、仲尼之道，故韩退之谓“道与德为虚位”也。夫“道与德为虚位”者，道与德之衰也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">43　</span><span class="note-term">仁者见之、智者见之：</span>见《周易·系辞上传》。“百姓日用而不知”一并引自同段。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">离娄、师旷：</span>相传离娄目力敏锐，师旷精通音律，分别用此比喻视觉与听觉才能。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">耳目口鼻：</span>《庄子·天下》以耳、目、鼻、口各有所明而不能相通比拟诸子各有所长。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">六家、九流：</span>司马谈《论六家要指》见《史记·太史公自序》。此处把九流归于刘向，分类见《汉书·艺文志》所述《七略》学术分类。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">许子：</span>许行，事见《孟子·滕文公上》。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">道与德为虚位：</span>语见韩愈《原道》。韩愈随后区分儒家所说的道德与老子所说的道德。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《易》说：“仁者见到它就称它是仁，智者见到它就称它是智，百姓日常用它而不知道。”百姓不知道，道还在那里。把所见称为道，反倒失了道。大道之所以隐而不见，问题出在自以为各有见解的贤智之人，而不是平常百姓没有专门的见解。官师合一，治理和教化相合，天下聪明之士都在同一套规范之内，所以就着器保存了道，人心也没有逾出规范的想法。官与师、治理与教化分开，聪明才智便不再受共同规范的约束，一阴一阳就通过每个人禀性的偏向表现出来，人人各以自己的见解为必然，也是情势使然。礼和乐各有专官，即使有离娄的眼力、师旷的耳力，也不能不遵守礼的规矩、符合乐的音律。现在说官守已经失传，我来用自己体认的道德显明教化，这样人人都会以自己的主张为道德了。所以孔子只是传述，没有自行创制，彰明六艺，是为了保存周公的旧典，不敢舍了器另说一个道。诸子纷纷立说，则已经把道当作可以这样说的对象了。庄子把他们比作耳、目、口、鼻，司马谈把他们分为六家，刘向把他们区分为九流。他们都把自己的见解当作至极，想用自己的道改变天下。在君子看来，各家无非出于仁者或智者之所见，并没有那么容易就能说出道。</p><p>道是凭借器而彰显的，本来不用按人而得名。自从有人开始把什么称作道，道才顺着不同的人有了不同的名字。仁者见了叫仁，智者见了叫智，就是这样。人本来循着道行事，道原来无从被个人占有。自从人们各称自己认定的道，各按自己所说的来做，道就仿佛成了个人的所有之物，墨家和许行的道都属于这一类。道从三个人同住一室开始有形，到周公和孔子那里极为完备，历代圣人从未特意把道另立一个名目。如同在一家人中间，不会特意标明自己的姓氏。等到百家繁多，纷纷谈起道来，儒者就不得不推尊自己的来处了。一会儿说尧、舜之道，一会儿说周公、仲尼之道，所以韩愈说“道和德只是两个空出的名目”。要分出谁的道与德来，正可见道德已经衰落。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">下篇 · 经师何以各立门户</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人之萃处也，因宾而立主之名。言之庞出也，因非而立是之名。自诸子之纷纷言道，而为道病焉，儒家者流，乃尊尧、舜、周、孔之道，以为吾道矣。道本无吾，而人自吾之，以谓庶几别于非道之道也。而不知各吾其吾，犹三军之众，可称我军，对敌国而我之也；非临敌国，三军又各有其我也。</p><p>夫六艺者，圣人即器而存道；而三家之《易》，四氏之《诗》，攻且习者，不胜其入主而出奴也。不知古人于六艺，被服如衣食，人人习之为固然，未尝专门以名家者也。后儒但即一经之隅曲，而终身殚竭其精力，犹恐不得一当焉，是岂古今人不相及哉？其势有然也。古者道寓于器，官师合一，学士所肄，非国家之典章，即有司之故事，耳目习而无事深求，故其得之易也。后儒即器求道，有师无官，事出传闻，而非目见，文须训故而非质言，是以得之难也。</p><p>夫六艺并重，非可止守一经也；经旨闳深，非可限于隅曲也；而诸儒专攻一经之隅曲，必倍古人兼通六艺之功能，则去圣久远，于事固无足怪也。但既竭其心思耳目之智力，则必于中独见天地之高深，因谓天地之大，人莫我尚也，亦人之情也。而不知特为一经之隅曲，未足窥古人之全体也。训诂章句，疏解义理，考求名物，皆不足以言道也。取三者而兼用之，则以萃聚之力，补遥溯之功，或可庶几耳。而经师先已不能无抵牾，传其学者又复各分其门户，不啻儒墨之辨焉；则因宾定主，而又有主中之宾，因非立是，而又有是中之非，门径愈歧，而大道愈隐矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">各吾其吾：</span>把各自尊奉的事物都称为“我们的”。两个“吾”的用法不同，前者活用为动词。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">三家之《易》、四氏之《诗》：</span>通常指汉代施、孟、梁丘三家《易》，鲁、齐、韩、毛四家《诗》。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">入主而出奴：</span>只承认本家为正宗，排斥别家。可与韩愈《原道》“入于彼，必出于此；入者主之，出者奴之”对照。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">肄、质言：</span>肄读 yì，学习。质言指浅近朴实、可直接领会的言辞。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">隅曲：</span>幽僻的角落，借指研究范围偏狭。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">训诂、名物：</span>训诂为解释古代字词。考求名物指核明器物、制度等名称和实况。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>众人聚在一起，因为有宾客，才有了主人的名称。议论纷杂，因为有所非，才有了“是”的名称。诸子纷纷谈道，给道带来了弊病，儒家人于是推尊尧、舜、周公、孔子的道，把它叫作“我们的道”。道本来没有“我”的归属，人却自己把它归给自己，以为这样大概能把道同不合于道的说法区别开来。殊不知各人以自己所属为“我”，好比三军合称我军，是对着敌国才这么称。没有面对敌国时，三军又会各有各的“我”了。</p><p>六艺中，圣人就具体的器把道保存下来。后来讲《易》有三家，讲《诗》有四家，专治这些经学的人，往往尊自己的学派为主，把别的贬为奴仆。古代的人采用六艺，就如衣食一样，人人原本就会，从未以专门治哪一经名世。后代儒者只攻一部经的偏僻侧面，终生用尽精力，还怕没有一处讲得妥当。难道今人天资赶不上古人吗？不同的情势造成了不同的条件。古时道寓于器，官师合一，学士修习的都是国家的典章或官署的成例，耳熟目见，不用费力深求，所以容易掌握。后代儒者凭器求道，有老师而不在掌其事的官署学习，典章旧事来自传闻，没有亲眼看过，文辞又须经过训诂才能明白，无法直接读懂，所以难以掌握。</p><p>六艺并重，不能只守住一经。经的意旨深且大，不能限于偏僻的一个角落。可是儒者专攻一经的偏僻之处，就须花费成倍于古人通晓六艺的功夫。距圣人年代久远，这种情形并不奇怪。只是一个人用尽心思、耳目和才智，必然觉得自己在里面独见了天地的高深，因而认为天地虽大，没有谁的见识超过自己，这也合乎常人的情感。却不知自己所见只是一部经的一个角落，不足以看见古人的整体。训诂章句、疏通义理、考订名物，各自都不足以用来谈道。三者一同使用，借汇集之力来补逆溯古代的不足，也许才稍稍接近。然而经师先已有分歧，传授其学的人又各分门户，几乎成了儒墨之争。原先因为宾而定主，后来主里面又分出了宾。因为有所非而立其是，而“是”的一方也有了“非”。各家门径分歧愈多，大道也愈发隐晦。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">下篇 · 立言何以出于不得已</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>“上古结绳而治，后世圣人易之以书契，百官以治，万民以察。”夫文字之用，为治为察，古人未尝取以为著述也。以文字为著述，起于官师之分职，治教之分途也。夫子曰：“予欲无言。”欲无言者，不能不有所言也。孟子曰：“予岂好辨哉？予不得已也。”后世载笔之士，作为文章，将以信今而传后，其亦尚念欲无言之旨，与夫不得已之情，庶几哉言出于我，而所以为言，初非由我也。夫道备于六经，义蕴之匿于前者，章句训诂足以发明之。事变之出于后者，六经不能言，固贵约六经之旨，而随时撰述，以究大道也。太上立德，其次立功，其次立言，立言与立功相准。盖必有所需而后从而给之，有所郁而后从而宣之，有所弊而后从而救之，而非徒夸声音采色，以为一己之名也。</p><p>《易》曰：“神以知来，智以藏往。”知来，阳也。藏往，阴也。一阴一阳，道也。文章之用，或以述事，或以明理。事溯已往，阴也。理阐方来，阳也。其至焉者，则述事而理以昭焉，言理而事以范焉，则主适不偏，而文乃衷于道矣。迁、固之史，董、韩之文，庶几哉有所不得已于言者乎？不知其故，而但溺文辞，其人不足道已。即为高论者，以谓文贵明道，何取声情色采以为愉悦，亦非知道之言也。夫无为之治而奏薰风，灵台之功而乐钟鼓，以及弹琴遇文，风雩言志，则帝王致治，贤圣功修，未尝无悦目娱心之适；而谓文章之用，必无咏叹抑扬之致哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">55　</span><span class="note-term">结绳、书契：</span>见《周易·系辞下传》。书契为文字和刻记，可用于记录、凭证。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">予欲无言、予岂好辨：</span>前者见《论语·阳货》，后者见《孟子·滕文公下》。“辨”通“辩”。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">太上立德：</span>德、功、言三者次第见《左传》襄公二十四年。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">神以知来：</span>同句见《周易·系辞上传》，经文后半通常作“知以藏往”，此从底本作“智”。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">迁、固；董、韩：</span>司马迁、班固、董仲舒、韩愈。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">薰风、灵台：</span>前者指相传为舜所奏的《南风》歌，后者指周文王的灵台及《诗经·大雅·灵台》所咏钟鼓之乐。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">弹琴遇文、风雩言志：</span>前者指孔子从琴曲体会周文王，见《史记·孔子世家》。后者指曾皙以在舞雩台吹风唱歌述志，见《论语·先进》。雩读 yú。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>“上古用结绳来治理事务，后来的圣人把它改成文字和契约，百官因此能够办事，百姓因此能够明察。”文字用来理事，用来辨明，古人并不拿它来著述立说。用文字著述，是从官员和老师各任一职、施政和教化各走一路的时候开始的。孔子说：“我想不说话。”想不开口，却不能不有所言。孟子说：“难道我爱辩论吗？我是不得已。”后世著书的人写文章，要在当世取信、向后世流传，是否也该常想孔子想不开口的意思，以及孟子不得已的情形？这样，他们说的话虽然出自自己，需要说这些话的缘由却原不由自己。道在六经里已经完备，其中原来隐而未显的义蕴，可以借分析章句和训诂发明出来。后来新出现的事和变化，六经不能预先说出，这就要提取六经的旨意，随时代的需要写作来探究大道。首先是立德，其次是立功，再其次是立言。立言的准则和立功一样，都是有了需要才去供给，有了郁结才去疏通，有了弊害才去补救。只夸文辞的声调和文采来取得一己的名声，就没有立言的实质。</p><p>《易》说：“用神妙的领悟来预知将来，用智识保存已往。”知道将来，属阳。保存已往，属阴。一阴一阳，就是道。文章有的记述事情，有的阐明义理。事情向过去追溯，属阴。义理向将来阐发，属阳。做到极处，叙事可以显示义理，讲义理可以用事情作规范，所重的方面没有偏向，文章便合于道了。司马迁、班固的史书，董仲舒、韩愈的文章，大概是不得不说时才说的吧？不懂他们为什么写，只沉迷在文辞上，这样的人不值得一谈。就算有人听上去见识很高，声称文章贵在阐明道理，何必用声音、情调、色彩来悦人，也算不得确实懂得道。舜以无为治理天下，又弹奏《南风》。文王修成灵台，也以钟鼓为乐。还有孔子弹琴，从琴音中领会文王的为人，曾皙说出到舞雩台吹风的志趣。可见帝王治世，圣贤修立功业时，不乏悦目娱心的情形，怎么能说文章中一定不能有咏叹和抑扬的情致呢？</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">下篇 · 义理、博学与文章</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子贡曰：“夫子之文章，可得而闻也。夫子之言性与天道，不可得而闻也。”盖夫子所言，无非性与天道，而未尝表而著之曰，此性此天道也。故不曰性与天道，不可得闻；而曰言性与天道，不可得闻也。所言无非性与天道，而不明著此性与天道者，恐人舍器而求道也。夏礼能言，殷礼能言，皆曰“无征不信”。则夫子所言，必取征于事物，而非徒托空言，以为明道也。曾子真积力久，则曰：“一以贯之。”子贡多学而识，则曰：“一以贯之。”非真积力久，与多学而识，则固无所据为一之贯也。训诂名物，将以求古圣之迹也，而侈记诵者，如货殖之市矣。撰述文辞，欲以阐古圣之心也，而溺光采者，如玩好之弄矣。异端曲学，道其所道，而德其所德，固不足为斯道之得失也。记诵之学，文辞之才，不能不以斯道为宗主，而市且弄者之纷纷忘所自也。</p><p>宋儒起而争之，以谓是皆溺于器而不知道也。夫溺于器而不知道者，亦即器而示之以道，斯可矣。而其弊也，则欲使人舍器而言道。夫子教人博学于文，而宋儒则曰：“玩物而丧志。”曾子教人辞远鄙倍，而宋儒则曰：“工文则害道。”夫宋儒之言，岂非末流良药石哉？然药石所以攻脏腑之疾耳。宋儒之意，似见疾在脏腑，遂欲并脏腑而去之。将求性天，乃薄记诵而厌辞章，何以异乎？然其析理之精，践履之笃，汉唐之儒，未之闻也。孟子曰：“义理之悦我心，犹刍豢之悦我口。”义理不可空言也，博学以实之，文章以达之，三者合于一，庶几哉周、孔之道虽远，不啻累译而通矣。顾经师互诋，文人相轻，而性理诸儒，又有朱、陆之同异，从朱从陆者之交攻，而言学问与文章者，又逐风气而不悟，庄生所谓“百家往而不反，必不合矣”，悲夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">62　</span><span class="note-term">夫子之文章：</span>语见《论语·公冶长》。文章在这里包括可听闻的礼乐教诲和言辞。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">无征不信：</span>可参《礼记·中庸》“无征不信，不信民弗从”。孔子论夏礼、殷礼而叹文献不足见《论语·八佾》。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">一以贯之：</span>孔子对曾参、子贡分别谈“一以贯之”，事见《论语·里仁》《卫灵公》。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">博学于文、辞远鄙倍：</span>前者见《论语·雍也》及《颜渊》，后者见《泰伯》。倍通“背”，指背理。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">药石：</span>古人用来治疗的药物和砭石，比喻对弊病有矫治作用的言论。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">刍豢：</span>以草料、谷物饲养的牲畜，这里指其肉食。引语见《孟子·告子上》，章学诚略有改写。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">累译：</span>经辗转翻译而通晓。此处比喻跨越古今而相互理解。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">百家往而不反：</span>见《庄子·天下》。反，回转、返本。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>子贡说：“老师的文章和礼乐教诲，可以听到。老师谈性和天道，却不能听到。”其实，孔子的话都关乎性和天道，只是没有特意标明说，这叫作性，这叫作天道。所以子贡没有说性和天道不能听到，而说孔子谈性和天道的话不能听到。说的无不涉及性和天道，却不明白标示这是性与天道，是怕人离开器去求道。夏礼他能讲，殷礼也能讲，却都说没有证验就不足取信。可知孔子所言，一定从实际事物中取证，没有仅凭空说就想阐明道。曾子切实积累学力已有很久，孔子便告诉他：“用一个道理贯通。”子贡广泛地学习并记在心里，孔子也说：“用一个道理贯通。”没有长久地实际积累和博学强记，就没有用一个道理贯通的凭据。训释字词、考求名物，本是要寻找古代圣人留下的踪迹。夸耀记诵的人，所学却像商人摆在市上的货物。著书作文，本是要阐明古代圣人的用心。沉溺于辞采的人，却把用来玩赏的物件当成目标。异端与偏曲的学说，各认定自己的道和德，对这里所说的道无所谓得失。只有记诵的学问和文章的才华，本来都离不开这个道，现在拿来当货物买卖、当器具玩弄的人纷纷忘了它们的来处。</p><p>宋儒起来争论，认为这些人沉溺于器物而不知道。对沉迷于器却不知道的人，就着器给他指明道便可以了。宋儒的弊病却在于想让人舍了器来谈道。孔子教人广泛学习典章文献，宋儒说“玩物使人丧志”。曾子教人言辞远离粗野与悖谬，宋儒说“钻研文辞会妨害道”。宋儒的话，确是治前述流弊的一剂良药。但药石用来攻治脏腑的疾病，宋儒仿佛看见病在脏腑，便想把脏腑也一起去掉。要探求性和天道，却因此鄙薄记诵、厌弃辞章，和这样的治病办法又有何区别？但是宋儒辨析义理那样精细，亲身实践那样诚笃，是汉唐的儒者未曾做到的。孟子说：“义理使我心里喜悦，就像好的肉食使我口中喜悦。”义理不能空谈，需要用广博的学问充实，用文章表达，把三者合为一体，才有望隔着长久的年代，仍能了解周公、孔子的道，如同经多次转译还能沟通一样。可惜经师互相诋毁，文人彼此轻视。讲性命义理的儒者又争论朱熹、陆九渊的异同，从朱、从陆的人互相攻击。讲学问和文章的人也一味跟随风气，不知醒悟。这就是庄子所说的“百家各自向前，不回顾反省，必定无法会合”，真可悲！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>全收维基文库《文史通义》卷二的《原道上》《原道中》《原道下》。以国家图书馆藏影印本参核篇界，“符节匢合”依其字样作“符节吻合”。“培𪣻”用通行字形“培塿”。“集大成者者”删显见叠字，“元玄之又元玄”按用典取“玄之又玄”。部分异本在“必有所需”后展开“有所郁”“有所弊”数句，底本上篇作“而后从而给救之”，本版保留其读法，下篇有完整三层铺陈。中华典藏在正文后附邵晋涵、章廷枫两则评语，底本正文止于“悲夫”，本版收章学诚三篇正文及篇内夹注。节题为编者所加。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%96%87%E5%8F%B2%E9%80%9A%E7%BE%A9/%E5%8D%B72#%E5%8E%9F%E9%81%93%E4%B8%8A">维基文库《文史通义》卷二</a>：三篇正文及夹注的底本。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/3/34/NLC416-09jh004302-40972_%E6%96%87%E5%8F%B2%E9%80%9A%E7%BE%A9_%E7%AC%AC1%E5%8D%B7.pdf">国家图书馆藏《文史通义》第一册影印</a>：参校内篇二所含三篇的篇界及上篇“符节吻合”。</li><li><a href="https://www.diancangwang.cn/lishizhuanji/ed3b5bc18fa2/c7b3e7acd3f5.html">中华典藏《文史通义》卷二</a>：参校正文、“事溯已往”句处异读及后人评语。</li><li><a href="https://ctext.org/wiki.pl?chapter=822256&amp;if=gb">中国哲学书电子化计划《文史通义》卷二异本</a>：上篇“有所郁”“有所弊”一段的另本电子录文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

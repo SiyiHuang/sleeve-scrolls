@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>贞符 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAT4AA8AAAAACewAAASnAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYQQGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGG+MICK4HbGM02o8hh0yJCW2RkpWKeq1vZLmy6PjrTARP4/jm7X7i7AhXMhsRRkh3KTPCEcD+Kfe+5AuVOBFbO0MYJcyQNur2XlJu6t5XAWDqqQg0+iUKPLBytlPakMZ2GNbe3n7oS3z9fbABJ4ZJkMlGt4FExZHeH7o3XIi2V2tqb+dUFKpIHP/CRtkIF5e90P0GAIroETzrxqiSQoWgOr6yrGyFUjWxTUTs8LSFsPlTX3shAdSIZUvFmTh5bQ/alp+rOEysVhSDiTVCutDmMp+tZ+LCG4SRMCEdIGFSV6PBZwvkw4QklboTpchucQcV5POmtcudyM4zvk2sOCEXdtzCKjXM2fzDgJAbwEyAAskHseFdIfXsyqq22n/ShMBbcaUqVLVSqE7VEFXHVINBFZk/xkLGpENOX5esXsYwfK1XqKEGUEpDDdmW+LEnHEiThLrkUEpGILY4Ysfzjd3X/HzvcY3ZXrwCqe1PI6JjCpvugHi6q6JFnD755g6kORf/D1Lwja9yeF6paSxLqwNEUSTarbg7i/aE7ZNLHGr/2dgUOrUt28Q/v/+XNIBPIwABB8JdYhpK78v9yeb8iPb+jNb/z+nVVTSZ27abe/eWH70bSX0NuQjbf/6s/PyxdV/uY78IifjZ12fNVcSCnHH+GZE7uQ3tez0b1dkzM9OzY4tcknEuQDPb/3+L3FfHcCcZ97LrJePlvT95YZffZNLhlCyHqBJ878/IH1RzUa9f/9YxnPDN4cVlLwo71tdv44oBB+JJUU2hfh09oFr+4KNWKPsjp8c/ZLC78qXZHeNtEy0TXEHIle29q+p3CAABdVRVSToBT8vEBJQC6Ks9LJygfIAP8AE+wAcWGpgKnJzzRZyFSpCO4zBgRvlHsUhPeIJUz4KMNlGYMmdzEabKK+SgoOIo0gQQgNQb36CPdAjkLaNARXcHKfiGPhcYe4DugG9NyD8VBASkYN/9X1VbXOD6yc2Md3jSaTv9j8BiHmZ4ARkGCFBx9P8FyC/1MZuHIWRkAA9ZAcFckIBa6VKgCh6AhaDOjujas2NiuXMZ0VymbmeJdGdn0/RtF6UWxD+LmG3ug5v66NGlW592R/bod0XTbCyCoCYewwiM6NTpNFfpIND30MHCEjo167ArjpATBO2yKCwuTkNLBGkHcYXiBOUAUTQfk1CPDl269BnlYYYFdJ9A3a7sKB/cbcioBCGG4NEOcoYmkv26HCg1DejSS24Cx+t07/H4RPULmIwMw5nDOCWL03vAh8f5LETSiA2FJBtRkOFtwO+XrUGbAkQuMH9tImibcCugG/MrhwTJLusN1RsRMjSBC0hEyhrTdqHl7hpoph4daDv40LI9Szbt29OV03bsmLZRWDY/hdyMD0KzNm2YswxgnSeGBRw2/BhatYziEgXib5LYLsEZBVKQdohb9b5EIc6PqEPmrSe0vc3IwdyQHtpt8TkDCE9EkqekFCUPJzyAREQzE9LbGLJPA4S2G4Jxu13sZAqQOLkSnWMhFQqpIYMYTZPdhTouQNKnr9kXMNRBsRDXIWve1clAtzUpMk7LAcMNjxZI+vrfcHNydZi6vIlwl9Rh) format("woff2");unicode-range:U+2CB3B;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">贞符</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">柳宗元以问答序文交代写作缘起，再从人群如何形成秩序说起，论证王朝取得拥护所凭的是仁政，末尾用雅诗重申。全篇收录序、正文与诗。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>并序 · 为什么要续成《贞符》</span></a></li><li><a href="#section-002"><span>政权怎样从争斗中产生</span></a></li><li><a href="#section-003"><span>祥瑞说怎样遮蔽真正的政绩</span></a></li><li><a href="#section-004"><span>唐初受欢迎的实际原因</span></a></li><li><a href="#section-005"><span>赋、赈、刑与安民</span></a></li><li><a href="#section-006"><span>民心与仁政是正大的征验</span></a></li><li><a href="#section-007"><span>雅诗一 · 德泽救民</span></a></li><li><a href="#section-008"><span>雅诗二 · 后嗣守仁</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">并序 · 为什么要续成《贞符》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>负罪臣宗元惶恐言：臣所贬州流人吴武陵为臣言：‘董仲舒对三代受命之符，诚然非耶？’臣曰：‘非也。何独仲舒尔。自司马相如、刘向、扬雄、班彪、彪子固，皆沿袭嗤嗤，推古瑞物以配受命。其言类淫巫瞽史，诳乱后代，不足以知圣人立极之本，显至德，扬大功，甚失厥趣。’</p><p>臣为尚书郎时，尝著〈贞符〉，言唐家正德受命于生人之意，累积厚久，宜享年无极之义，本末闳阔。会贬逐中辍，不克备究。武陵即叩头邀臣：‘此大事，不宜以辱故休缺，使圣王之典不立，无以抑诡类，拔正道，表核万代。’臣不胜奋激，即具为书。念终泯没蛮夷，不闻于时，独不为也；苟一明大道，施于人世，死无所憾，用是自决。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">负罪臣：</span>贬谪之臣上言的自称。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">吴武陵：</span>唐文人，当时谪居永州，与柳宗元有交往。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">董仲舒对：</span>汉代董仲舒对策。此处针对以瑞应说明三代受命的一类说法。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">受命之符：</span>王朝取得统治权的征验。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">嗤嗤：</span>形容不明事理而相互沿袭。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">淫巫瞽史：</span>作妖妄言的巫者、乐官及记载征兆的史官。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">立极：</span>立下天下所依循的政教准则。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">尚书郎：</span>尚书省郎官。柳宗元贬前曾任礼部员外郎。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">生人：</span>百姓、世人。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">表核：</span>表明而核实，使有可考的准则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>获罪之臣柳宗元惶恐奏言：臣所贬居的州里，流人吴武陵对臣说：「董仲舒对策所说三代受命的征验，果真不对吗？」臣说：「不对。哪里只董仲舒一个人如此？从司马相如、刘向、扬雄到班彪和班彪之子班固，都昧然因袭前说，把古来传说中的祥瑞拿来配合各朝受命的故事。他们说话像妖妄的巫师、瞽官、史官，只会欺惑后世。要借此了解圣人建立最高准则的根本，表明最高的德行，宣扬重大的功业，就完全失了本意。」</p><p>臣做尚书郎时，曾写《贞符》，阐明大唐以端正的德行从百姓那里取得受命的根据。德行积累得深厚长久，国祚也理应长久无极。这道理的起讫很广大。遇上贬逐，文章中断了，没能完全说明。吴武陵于是叩头，恳请臣道：「这是件大事，不该因个人受辱就搁下，让圣王的典章无由成立，使人没有根据遏制诡说、彰显正道、为万代树立可考的准则。」臣不胜奋激，便将它写全。想到自己终将埋没在边远之地，不能闻名于世，难道就不写了吗？只要能明白阐述一次大道，使之在世间有所用，死也没有遗憾。臣就此下了决心。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">政权怎样从争斗中产生</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣宗元稽首拜手以闻。曰：</p><p>孰称古初朴蒙空侗而无争，厥流以讹，越乃奋敚斗怒振动，专肆为淫威？曰：是不知道。惟人之初，总总而生，林林而群。雪霜风雨雷雹暴其外，于是乃知架巢空穴，挽草木，取皮革；饥渴牝牡之欲驱其内，于是乃知噬禽兽，咀果谷，合偶而居。交焉而争，睽焉而斗。力大者搏，齿利者啮，爪刚者决，群众者轧，兵良者杀。披披藉藉，草野涂血。然后强有力者出而治之，往往为曹于险阻，用号令起，而君臣什伍之法立。德绍者嗣，道怠者夺。于是有圣人焉曰黄帝，游其兵车，交贯乎其内，一统类，齐制量，然犹大公之道不克建。于是有圣人焉曰尧，置州牧四岳，持而纲之，立有德有功有才有能者，参而维之，运臂率指，屈伸把握，莫不统率。年老，举圣人而禅焉，大公乃克建。由是观之，厥初罔匪极乱，而后稍可为也。非德不树，故仲尼叙《书》：于尧曰‘克明俊德’；于舜曰‘浚哲文明’；于禹曰‘文命祗承于帝’；于汤曰‘克宽克仁，彰信兆民’；于武王曰‘有道曾孙’。稽揆典誓，贞哉！惟兹德实受命之符，以奠永祀。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">稽首拜手：</span>古代臣下上奏行礼的用语。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">朴蒙空侗：</span>质朴蒙昧，空然浑成，尚无分辨。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">敚：</span>duó，同「夺」。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">牝牡：</span>pìn mǔ，雌雄，这里指男女相求的欲望。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">睽：</span>kuí，不合、背离。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">披披藉藉：</span>散乱而相互枕藉。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">为曹：</span>结成群体。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">什伍：</span>以十人、五人为单位组织治理。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">德绍者嗣：</span>能继承已有德业的人继位。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">州牧四岳：</span>古传说中尧所任的地方长官及参与统理四方之官。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">禅：</span>shàn，主动把君位传给他人。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">稽揆：</span>查考、推求。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">典誓：</span>指《尚书》中典、誓等篇。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">永祀：</span>长久祭祀，指王朝绵延。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣柳宗元叩首拜手，奏报如下：</p><p>是谁说远古的人质朴未开而毫无争斗，后来逐渐败坏，才竞相争夺、激荡暴怒、肆行强暴？我说，这样说的人不明白道理。人类初生时纷然并起，聚集成群。外有霜雪风雨、雷电冰雹侵袭，人才知道搭巢居穴、牵取草木、使用皮革。内有饥渴和男女相求的欲望驱动，人才知道吃鸟兽、果实、谷物，结成配偶同住。彼此接触就有争夺，彼此不合就斗起来。力大者搏斗，牙利者撕咬，爪硬者抓开，人数多者碾压，兵器好的人杀害对手。死伤者纷乱地横卧，草野涂满鲜血。此后强有力的人出来治理，常在险要之地结党成群，凭号令兴起，于是形成君臣关系和什伍之法。能继承德业的就继位，不能勤守正道的就被取代。这时有一位圣人叫黄帝，驾着战车巡行，联络贯通各地，统一人群，使制度尺度一致，但还未能建立天下为公的道。又有一位圣人叫尧，设置州牧和四岳，由他们掌管纲纪，任用有德、有功、有才、有能的人共同维系秩序。像手臂带动手指，屈伸抓握，没有哪一处不受统率。他年老时推举圣人，禅让君位，天下为公的道才得以建立。由此看来，最初原极混乱，之后才逐渐可以治理。没有德便立不住政权。所以孔子编《尚书》，论尧说能彰显大德，论舜说深明而文德光著，论禹说以文德恭敬地承受帝命，论汤说能宽能仁，把信义明示给万民，论武王说他是有道的商族之曾孙，奉命讨商。查考《尚书》典、誓的说法，确实正大！只有德才是受命的征验，可为长久国祚奠定根基。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">祥瑞说怎样遮蔽真正的政绩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后之妖淫嚚昏好怪之徒，乃始陈大电、大虹、玄鸟、巨迹、白狼、白鱼、流火之乌以为符。斯皆诡谲阔诞，其可羞也，而莫知本于厥贞。汉用大度，克怀于有氓，登能庸贤，濯痍煦寒，以瘳以熙，兹其为符也。而其妄臣乃下取虺蛇，上引天光，推类号休，用夸诬于无知之氓。增以驺虞神鼎，胁驱纵臾，俾东之泰山石闾，作大号，谓之封禅，皆《尚书》所无有。莽述承效，卒奋骜逆。其后有贤帝曰光武，克绥天下，复承旧物，犹崇赤伏，以玷厥德。魏、晋而下，尨乱钩裂，厥符不贞，邦用不靖，亦罔克久，驳乎无以议为也。积大乱至于隋氏，环四海以为鼎，跨九垠以为𬬻，爨以毒燎，煽以虐焰，其人沸涌灼烂，号呼腾蹈，莫有救止。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">嚚昏：</span>嚚读 yín，奸妄昏昧。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">大电、大虹、玄鸟、巨迹：</span>古传帝王出生或受命时的神异征兆。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">白狼、白鱼、流火之乌：</span>与周代兴起、受命等相联系的瑞征。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">有氓：</span>民众。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">濯痍煦寒：</span>洗净创伤，温暖受寒的人，喻抚恤。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">虺蛇：</span>虺读 huǐ，蛇。此句指附会汉高祖斩蛇等事。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">驺虞：</span>古传仁兽，被视为祥瑞。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">纵臾：</span>同「怂恿」。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">石闾：</span>泰山附近古地名，古书记有在此举行封禅之礼。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">赤伏：</span>赤伏符，东汉光武帝时所传的符命。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">尨乱钩裂：</span>尨读 máng，纷杂混乱、分崩离析。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">九垠：</span>辽阔疆域。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">𬬻：</span>简化字形，同「炉」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后世那些妖妄昏昧而喜好怪异的人，才开始把巨大的电光、彩虹、玄鸟、巨人的足迹以及白狼、白鱼、带着流火的乌鸦，说成受命的征验。这都诡诈荒诞，可羞之至，却没有人懂得根本在正德。汉朝凭恢宏的气度使百姓归附，提拔有才能的人，任用贤者，洗净伤口，温暖受寒者，使社会恢复生机，使人民安乐。这才是汉的征验。它的妄臣却往下取斩蛇故事，向上援引天光异象，把相似的事凑在一起，宣称都是祥瑞，用来向缺少见识的百姓夸说并欺骗他们。再加上仁兽、神鼎的说法，威逼怂恿，令君王向东到泰山石闾举行隆重典礼，叫作封禅。所说这些征验在《尚书》中都找不到。王莽沿袭仿效这些说法，终于起而悖逆。之后有位贤明的皇帝叫光武，能安定天下，恢复旧朝基业，却仍推崇赤伏符，使他的德政有了瑕疵。魏、晋以下，纷杂混乱，分崩离析，符命不真，国家不安宁，也没能长久。纷驳至此，不必再说什么了。长久积乱到了隋朝，好似把四海围起来当作鼎，横跨辽阔疆域作为炉，用剧毒浓烈的火添烧，以暴虐之焰鼓动。百姓如在沸鼎里翻涌，灼伤溃烂，呼号奔跳，没有人来救止。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">唐初受欢迎的实际原因</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>于是大圣乃起，丕降霖雨，浚涤荡沃，蒸为清氛，疏为泠风。人乃漻然休然，相睎以生，相持以成，相弥以宁。琢斮屠剔，膏流节离之祸不作，而人乃克完平舒愉，尸其肌肤，以达于夷途。焚坼抵掎，奔走转死之害不起，而人乃克鸠类集族，歌舞悦怿，用祗于元德。徒奋袒呼，犒迎义旅，讙动六合，至于麾下。大盗豪据，阻命遏德，义威殄戮，咸坠厥绪，无刘于虐。人乃并受休嘉，去隋氏，克归于唐，踯躅讴歌，灏灏和宁。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">霖雨：</span>久降的大雨，此处喻新政救难。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">漻：</span>liáo，清静。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">睎：</span>xī，望。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">斮：</span>zhuó，斩断。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">尸其肌肤：</span>尸，主。这里指能自主保全身体。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">焚坼抵掎：</span>焚烧、折裂、扯掣，形容战乱中侵害。掎读 jǐ，牵引。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">祗：</span>zhī，敬。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">无刘：</span>不加杀戮。刘，杀。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">灏灏：</span>hào hào，浩荡广阔。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这时，大圣人兴起，像给天下降下一场大雨，洗涤污浊，广泛浸润，蒸腾为清新的气息，散布为清凉的风。百姓于是宁静舒适了，彼此有所盼望而生存，相互扶持而成事，互相弥补扶助而得安宁。斩截屠杀、脂血横流、肢体分离的灾祸不再发生，人们得以平安舒畅，保全自己的身体，走上平坦的道路。房屋焚毁、居民被拖拽殴害、四处逃亡直至毙命的苦难不再出现，人们又能重新团聚，唱歌跳舞，欢喜地敬仰伟大的德政。人们敞臂呼喊，带着慰劳物资迎接义军，欢声震动天地，直达军旗下。那些大盗和强豪占据一方，阻挠政令和德化，义军用正义的威势铲除他们，使其势力无以为继，却不因暴虐而滥杀。百姓于是都得到好处，离开隋而归于唐，踊跃踏步，唱出歌谣，天下广大和宁。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">赋、赈、刑与安民</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>帝庸威栗，惟人之为。敬奠厥赋，积藏于下，是谓丰国。乡为义廪，敛发谨饬，岁丁大侵，人以有年。简于厥刑，不残而惩，是谓严威。小属而支，大生而孥，恺悌祗敬，用底于治。凡其所欲，不谒而获；凡其所恶，不祈而息。四夷稽服，不作兵革，不竭货力。丕扬于后嗣，用垂于帝式。十圣济厥治，孝仁平宽，惟祖之则。泽久而逾深，仁增而益高。人之戴唐，永永无穷。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">47　</span><span class="note-term">威栗：</span>威严而戒惧。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">奠厥赋：</span>确定赋税的制度。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">义廪：</span>乡里为救灾而立的公仓。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">大侵：</span>大饥荒。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">有年：</span>过得了荒年，有所收成或给养。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">小属而支：</span>较小的亲属支系能够依附存续。此句训释存异，译从上下文安民义。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">孥：</span>nú，家眷，亦可专指子女。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">底：</span>至、达到。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">稽服：</span>稽首顺服。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">帝式：</span>帝王治理的法式。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">十圣：</span>赞颂唐朝前后诸帝的概称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君王施用威严而心怀戒惧，考虑的是百姓的事。审慎定下赋税，把积蓄留在民间，这叫使国家富足。乡里建立义仓，谨慎收纳和发放，遇到大饥荒，百姓也能度年。刑罚从简，无须残酷也能使人知戒，这叫有节制的威严。细小的亲族支系有所依持，家户能生养度日，大家和乐亲爱，恭谨敬重，终于达到大治。人们想要的，不必求告就能得到。人们厌恶的，不必请愿就会消除。四方远族归服，无须发动战争、穷尽财力。把这些政绩充分发扬给后嗣，留作帝王管理国家的法式。前后诸帝使治道有所成就，以孝、仁、公平、宽厚为祖宗法则。恩泽传得越久越深，仁政发展得越来越盛。百姓拥戴唐朝，就会久远无尽。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">民心与仁政是正大的征验</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故受命不于天，于其人；休符不于祥，于其仁。惟人之仁，匪祥于天；匪祥于天，兹惟贞符哉！未有丧仁而久者也，未有恃祥而寿者也。商之王以桑谷昌，以雉雊大，宋之君以法星寿；郑以龙衰，鲁以麟弱，白雉亡汉，黄犀死莽，恶在其为符也？不胜唐德之代，光绍明浚，深鸿厖大，保人斯无疆。宜荐于郊庙，文之雅诗，祗告于德之休。</p><p>帝曰：‘谌哉！’乃黜休祥之奏，究贞符之奥，思德之所未大，求仁之所未备，以极于邦治，以敬于人事。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">58　</span><span class="note-term">休符：</span>美好的征验。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">贞：</span>正、可信。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">桑谷：</span>桑树与谷树，古传同生于商太戊朝廷，太戊修德而国兴。谷在此可指构树一类。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">雉雊：</span>gòu，雄雉啼叫，古传殷高宗祭时遇见，后修德。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">法星：</span>此处联系宋景公遇荧惑守心的故事，以君德化解灾象。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">白雉：</span>白色雉鸟，在汉末一度被当作祥瑞。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">黄犀：</span>当时被归作祥瑞的黄色犀牛。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">鸿厖：</span>广大。厖读 máng。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">郊庙：</span>天子祭天地、祖先的礼仪场所。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">谌：</span>chén，诚然可信。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">黜：</span>chù，屏退、摒弃。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>因此，接受统治的委托，所凭的是人民。美好的征验，在于仁政。使人民受到仁爱，哪里要到天上寻找祥瑞？不把天象当祥瑞，这才是正大的征验！失去仁而能长久的，从来没有。依仗祥瑞而能延寿的，也从来没有。商王遇到桑、谷并生而兴盛，遇到雄雉啼叫而强大，宋国国君遇到异常星象反而延寿。郑国却遇龙而衰落，鲁国得麟而衰弱，献白雉之后汉室亡了，见黄犀之后王莽也死了。这些现象哪里称得上可凭的征验？没有哪一朝的德政超过唐朝，它光大继承前代的政教，深广宏大，对人民的保护没有穷尽。应当在郊庙祭礼上进献颂词，写成雅诗，恭敬地昭告德政之美。</p><p>皇帝说：「诚然！」于是撤下诸般报告祥瑞的奏章，穷究正大征验的深意，反思德政还未扩充的地方，寻找仁爱还未周备的地方，以使国家达到大治，对人事越发恭谨。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">雅诗一 · 德泽救民</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其诗曰：于穆敬德，黎人皇之。惟贞厥符，浩浩将之。仁函于肤，刃莫毕屠。泽熯于爨，沸炎以浣。殄厥凶德，乃驱乃夷，懿其休风，是煦是吹。父子熙熙，相宁以嬉。赋彻而藏，厚我糗粻。刑轻以清，我肌靡伤。贻我子孙，百代是康。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">69　</span><span class="note-term">于穆：</span>于读 wū，赞叹词。穆，庄美。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">皇之：</span>敬奉他为皇。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">将：</span>奉持。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">函：</span>包容、保护。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">熯：</span>hàn，干热、焦渴。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">爨：</span>cuàn，烧火做饭，此处借指隋政如灶煎熬百姓。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">浣：</span>huàn，洗涤。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">糗粻：</span>qiǔ zhāng，干粮和米粮。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>诗说：啊，恭敬的德政何其庄美，众民奉他为皇。正大的征验啊，浩浩众人共同扶持。仁爱庇护百姓的身体，刀剑不能把他们屠尽。德泽润及被灶火熬干的人，洗去沸腾的灼焰。灭绝那凶恶的政令，将它赶走，将它平除。美好的政风温暖人心，像和风吹拂。父子和乐，彼此安然嬉游。征纳的赋税有储藏，使我们的食粮丰足。刑罚轻简而清明，我们的身体不受摧伤。使我们的子孙，百代都安康。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">雅诗二 · 后嗣守仁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>十圣嗣于治，仁后之子。子思孝父，易患于己。拱之戴之，神具尔宜。载扬于雅，承天之嘏。天之诚神，宜鉴于仁。神之曷依？宜仁之归。濮铅于北，祝栗于南。幅员西东，祗一乃心。祝唐之纪，后天罔坠。祝皇之寿，与地咸久。曷徒祝之，心诚笃之。神协人同，道以告之。俾尔亿万年，不震不危。我代之延，永永毗之。仁增以崇，曷不尔思？有号于天，佥曰呜呼！咨尔皇灵，无替厥符。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">77　</span><span class="note-term">易患于己：</span>使患难归于自己，有己任其难的意味，古义不易确指。</p>
+      <p class="note"><span class="note-index">78　</span><span class="note-term">嘏：</span>gǔ，福祉。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">曷：</span>hé，何，哪里。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">濮铅于北，祝栗于南：</span>濮铅、祝栗是古书中的边远地名。《尔雅·释地》列濮铅于南、祝栗于北，与此篇传文相反。正文从底本，译用其统指远地的意思。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">罔坠：</span>不会中断、衰落。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">毗：</span>pí，辅佐。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">替：</span>废失、衰替。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>诸位圣明的帝王相继治国，都是仁君的后嗣。子辈尽心孝敬父辈，愿把祸患承担在自己身上。众人敬奉拥戴，神明也都以此为宜。把这种美德写入雅诗，承受上天的福祉。天若真有神明，应当明察仁德。神明将依归何处？理当归向仁德。濮铅、祝栗直到南北边陲，西至东无论多广大，都敬重你这一心。祝唐朝的纪运直到天地之后也不会衰坠，祝皇帝的寿命与大地一样久长。哪里只是口头祝愿？众人的心诚恳而笃实。神意和人心相合，用这道理向你宣告。愿你亿万年，不震动，不危殆。此朝国祚绵延，永久有人扶持。仁德越积越高，怎能不时时念着它？众人向天呼告，一同叹道：啊，神明的皇帝，请别让这正大的征验失落！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《贞符并序》，参校四部丛刊系统《柳宗元集》与《文苑英华辨证》。据《柳宗元集》改「茍」为「苟」、「饥肤」为「肌肤」；其所录诗句「濮沿」与底本「濮铅」有异，正文保留「濮铅」。方位次序见注。按文意分节，诗的节段为本版编辑所分。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%B2%9E%E7%AC%A6%E4%B8%A6%E5%BA%8F">《贞符》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://www.shidianguji.com/zh/book/SBCK148/chapter/SBCK148_23">《柳宗元集》所收《贞符》</a>：平行古籍录文，核对序与全文、结尾诗，参校「肌肤」及「濮沿」。</li><li><a href="https://ctext.org/wiki.pl?chapter=4777821&amp;if=en">《文苑英华辨证》卷四</a>：据《尔雅·释地》以及别集、《唐书》等校「濮铅」。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

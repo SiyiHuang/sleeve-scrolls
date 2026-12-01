@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>汉高帝 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">汉高帝</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第七篇</span></p>
+  <p class="book-intro">刘邦入秦之利来自将帅的判断，还是局势恰好发生了变化？苏辙先叙章邯转兵河北，再叙楚怀王选将，区分战略选择与时机。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>章邯北去，秦国内空</span></a></li><li><a href="#section-002"><span>楚怀王选将</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">章邯北去，秦国内空</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>高帝之入秦，一战于武关，兵不血刃，而至咸阳。此天也，非人也。秦之亡也，诸侯并起，争先入关。秦遣章邯出兵击之。秦虽无道，而其兵方强，诸侯虽锐，而皆乌合之众，其不敌秦明矣。然诸侯皆起于群盗，不习兵势，陵藉郡县，狃于亟胜，不知秦之未可攻也。于是章邯一出而杀周章，破陈涉，降魏咎，毙田儋，兵锋所至，如猎狐兔，皆不劳而定。</p><p>后乃与项梁遇，苦战再三，然后破之。梁虽死，而秦之锐锋亦略尽矣。然邯以为楚地诸将不足复虑，乃渡河北击赵。邯既北，而秦国内空。至是秦始可击，而高帝乘之。此正兵法所谓避实而击虚者。盖天命，非人谋也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">武关：</span>秦设在东南方向的关隘，在今陕西丹凤一带。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">陵藉：</span>欺凌、践踏。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">狃于亟胜：</span>习惯于屡次取胜，因之轻敌。狃，习惯并有所依恃；亟读气，多次。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">河北：</span>此处为黄河以北。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉高帝攻入秦地，在武关打一仗，兵刃没有染血，就到达了咸阳。这是天意使然，并非人力所致。秦朝将亡时，各地诸侯一齐起来，争先入关。秦派章邯带兵出击。秦虽无道，兵力却正强；诸侯虽锐气十足，却只是临时聚集之众，显然抵挡不了秦。可是各诸侯原先都是从反秦群盗中起来，不熟悉用兵形势，肆意践踏郡县，倚仗屡次取胜，以为秦也可以攻。于是章邯一出兵，就杀周章、破陈涉、降魏咎、毙田儋。兵锋到处，如同追捕狐狸兔子，毫不费力地平定下来。</p><p>后来章邯才遇上项梁，屡经苦战，才打败他。项梁虽然死了，秦军的锐气也大抵用尽。然而章邯觉得楚地各将不足再虑，于是渡过黄河往北攻赵。章邯既到了北面，秦国内部空虚。至此秦国才可以攻，汉高帝乘上了这个机会。这正是兵法所谓避实击虚。大概是天命，并非人的谋略。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">楚怀王选将</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>项梁之死也，楚怀王遣宋义、项羽救赵。羽愿与沛公西入关。怀王诸老将皆曰：「项羽为人慓悍祸贼，尝攻襄城，襄城无噍类，所过无不残灭。且楚数进取，前陈王、项梁皆败，不如更遣长者扶义而西，告谕秦父兄。秦父兄苦其主久矣，诚得长者往，无侵暴，宜可下。」</p><p>卒不许项羽，而遣沛公。沛公方入关，而项羽已至河北，与章邯相持。邯虽欲还兵救秦，势不得矣。怀王之遣沛公固当，然非邯、羽相持于河北，沛公亦不能成功。故曰：此天命，非人谋也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">宋义：</span>随项羽救赵的楚国将领，后来为项羽所杀。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">襄城无噍类：</span>襄城没有活下来的人。噍，嚼食。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">陈王：</span>起事称楚王的陈涉。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">秦父兄：</span>秦地的父老。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>项梁死后，楚怀王派宋义、项羽救赵。项羽情愿同沛公向西入关。怀王手下诸位老将都说：「项羽为人剽悍残暴，曾攻襄城，使襄城没有活下来的人，所过之处无不遭到残灭。况且楚国屡次进攻，先前陈王和项梁都失败了。不如另派忠厚长者秉持正义向西进军，晓谕秦地父老。秦地父老苦于他们的君主已经很久，若果真有宽厚的人前往，不侵扰暴掠，应当可以攻下秦地。」</p><p>怀王终于没有答应项羽，而派了沛公。沛公刚入关，项羽已经到黄河以北，同章邯相持。章邯即使想回师救秦，也不可能了。楚怀王派沛公固然合宜，但如果不是章邯、项羽在黄河以北相持，沛公也无法成功。所以说，这是天命，并非人谋。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库标点本《历代论》卷一，参校四库本《栾城后集》卷七。项羽一段「栗悍」据四库本及《史记·高祖本纪》作「慓悍」（《史记》不同录本有「僄悍」），意为剽勇强暴；「告论」据四库本改作「告谕」。苏辙说的「天命」结合全文包括章邯、项羽在河北相持造成的时机，不是为所有人事决策开脱。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B701#%E6%BC%A2%E9%AB%98%E5%B8%9D">《历代论》卷1·漢高帝</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B707">《栾城后集》卷7</a>：四库全书本，参校篇目及正文</li><li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7008">《史记》卷八</a>：高祖本纪载怀王选将</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

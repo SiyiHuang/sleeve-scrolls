@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="司马迁"/>
+<title>史记·循吏列传 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">史记·循吏列传</h1>
+  <p class="book-meta">西汉　司马迁<span class="book-subtitle">《史记》卷一百一十九·列传第五十九</span></p>
+  <p class="book-intro">五则传记从货币、市场、礼俗和官民利益谈到官员如何承担判断失误的责任。篇首以「奉职循理」提出尺度，篇末逐人回看施政的结果。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>序 · 奉职循理</span></a></li><li><a href="#section-002"><span>孙叔敖 · 币制复旧与顺势高车</span></a></li><li><a href="#section-003"><span>子产 · 治郑五年与百姓归心</span></a></li><li><a href="#section-004"><span>公仪休 · 奉禄者不争民利</span></a></li><li><a href="#section-005"><span>石奢 · 亲亲与奉法</span></a></li><li><a href="#section-006"><span>李离 · 错判由长官承担</span></a></li><li><a href="#section-007"><span>史评 · 五人各见其效</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">序 · 奉职循理</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太史公曰：法令所以导民也，刑罚所以禁奸也。文武不备，良民惧然。身修者，官未曾乱也。奉职循理，亦可以为治，何必威严哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">文武：</span>此处承上兼指法令的引导作用和刑罚的禁制作用。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">身修：</span>自身行为得到修养、整饬。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">循理：</span>依从事理分寸。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太史公说：法令用来引导百姓，刑罚用来禁止违法为恶。文治和刑威不完备，守法的百姓就会惧怕。官员自身的行为修饬，他管理的官府未曾陷入纷乱。恪尽职守、遵循事理，同样能够取得治理的成效，何必一定要凭借威势严刑呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">孙叔敖 · 币制复旧与顺势高车</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孙叔敖者，楚之处士也。虞丘相进之于楚庄王，以自代也。三月为楚相，施教导民，上下和合，世俗盛美，政缓禁止，吏无奸邪，盗贼不起。秋冬则劝民山采，春夏以水，各得其所便，民皆乐其生。</p><p>庄王以为币轻，更以小为大，百姓不便，皆去其业。市令言之相曰：「市乱，民莫安其处，次行不定。」相曰：「如此几何顷乎？」市令曰：「三月顷。」相曰：「罢，吾今令之复矣。」后五日，朝，相言之王曰：「前日更币，以为轻。今市令来言曰『市乱，民莫安其处，次行之不定』。臣请遂令复如故。」王许之，下令三日而市复如故。</p><p>楚民俗好庳车，王以为庳车不便马，欲下令使高之。相曰：「令数下，民不知所从，不可。王必欲高车，臣请教闾里使高其梱。乘车者皆君子，君子不能数下车。」王许之。居半岁，民悉自高其车。</p><p>此不教而民从其化，近者视而效之，远者四面望而法之。故三得相而不喜，知其材自得之也；三去相而不悔，知非己之罪也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">处士：</span>尚未出仕的士人。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">春夏以水：</span>《集解》引徐广说，借春夏涨水之便运出木竹。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">市令：</span>管理市场的职官。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">次行：</span>按次序排列的市场摊位和行列。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">庳：</span>低矮，读 bì。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">梱：</span>门槛，读 kǔn。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">三得／三去：</span>三次得到／离开相位，叙述反复为相和罢相。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孙叔敖是楚国一位未出仕的士人。楚相虞丘把他荐给楚庄王，让他接替自己的职务。孙叔敖任楚相三个月，施行教化引导人民，上下和睦，社会风俗淳美，政事宽缓而禁令得以施行，官吏没有奸邪，盗贼不再兴起。秋冬劝百姓上山采集，春夏就利用水路。各项生计因时得便，百姓都喜欢自己的生活。</p><p>庄王认为货币太轻，把小币改为大币。百姓觉得不便，都离开了原有的营生。掌管市集的官对楚相说：「市场混乱，百姓无法安心留在原处，商贩行列没有安定下来。」楚相问：「这样有多长时间了？」市令答：「约三个月。」楚相说：「回去吧，我就让它恢复原样。」过了五天，上朝时楚相对庄王说：「前些时候因嫌币轻改换货币。如今市令来报告说，市场混乱，百姓无法安心留在原处，商贩行列也不安定。请让我下令恢复旧币制。」庄王答应了。下令三天，市场就恢复了原来的样子。</p><p>楚地习俗喜欢低车，庄王认为低车不便于用马，想下令让大家造高些。楚相说：「命令接连颁发，百姓不知道该听从哪一道，这样不行。大王一定要用高车，我请求教各里把里门的门槛抬高。坐车的都是有身份的人，他们不会频繁下车。」庄王答应了。过了半年，百姓都自行把车改高了。</p><p>这是没有直接下教令，百姓自然顺着变化而行。近处的人看到了便仿效，远处的人闻风而效法。因此，孙叔敖多次当上楚相也不欢喜，知道是凭才干自然得来的；多次离开相位也不后悔，知道不是自己有过失。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">子产 · 治郑五年与百姓归心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子产者，郑之列大夫也。郑昭君之时，以所爱徐贽为相，国乱，上下不亲，父子不和。大宫子期言之君，以子产为相。为相一年，竖子不戏狎，斑白不提挈，僮子不犁畔。二年，市不豫贾。三年，门不夜关，道不拾遗。四年，田器不归。五年，士无尺籍，丧期不令而治。治郑二十六年而死，丁壮号哭，老人儿啼，曰：「子产去我死乎！民将安归？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">列大夫：</span>具有大夫位列的官员。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">大宫子期：</span>传文写法，旧注以大宫为官号或据本篇解释子期的身份。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">犁畔：</span>犁地越过田界，「畔」即田界。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">豫贾：</span>「豫」通预。「贾」通价。旧注解释为预先定价。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">尺籍：</span>用约一尺长的简牍记录军士名籍。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">丧期：</span>守丧的礼制期限。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>子产是郑国列位的大夫。郑昭君时，任用宠信的徐贽为相，国中混乱，上下不亲近，父子不和睦。掌大宫的子期向国君进言，任用子产为相。子产任相一年，小孩子不再轻佻嬉闹，头发花白的人不必提携重物，童仆耕田不犁过田界。第二年，市场不预作价格。第三年，夜间不用关门，路上失物无人捡取。第四年，农具用完不必收回家。第五年，不必用尺籍约束士人，服丧的期限也不用下令便能依制遵行。他治理郑国二十六年而死，壮年人放声号哭，老人像小孩一样哭，说：「子产离开我们死了吗！百姓将归依谁呢？」</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">公仪休 · 奉禄者不争民利</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公仪休者，鲁博士也。以高弟为鲁相。奉法循理，无所变更，百官自正。使食禄者不得与下民争利，受大者不得取小。</p><p>客有遗相鱼者，相不受。客曰：「闻君嗜鱼，遗君鱼，何故不受也？」相曰：「以嗜鱼，故不受也。今为相，能自给鱼；今受鱼而免，谁复给我鱼者？吾故不受也。」</p><p>食茹而美，拔其园葵而弃之。见其家织布好，而疾出其家妇，燔其机，云：「欲令农士工女安所雠其货乎？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">博士：</span>古代掌传授、典学等事务的官号。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">高弟：</span>高第，成绩列在高等。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">遗：</span>赠送，读 wèi。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">茹：</span>蔬菜。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">雠：</span>货物售出，通「售」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公仪休是鲁国的博士。因考评居高等而任鲁相。他遵奉法令、依循事理，没有任意改动，百官自行归于正当。他使领取俸禄的人不能同平民争夺利益，已经获得丰厚利益的人不能再伸手取小利。</p><p>有位客人送鱼给公仪休，他不接受。客人问：「听说您爱吃鱼，送鱼给您，为什么不收呢？」公仪休回答：「正因为爱吃鱼，所以不收。如今做相，能自己买鱼吃。如果收鱼而丢了官，还有谁会给我鱼呢？所以我不收。」</p><p>他吃到好吃的蔬菜，便把自家菜园的葵菜拔去扔了。他看见家里织的布好，便赶快把家中织布的妇人赶出去，烧了织机，说：「这样下去，叫务农的人和做织工的妇女到哪里卖他们的货物呢？」</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">石奢 · 亲亲与奉法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>石奢者，楚昭王相也。坚直廉正，无所阿避。行县，道有杀人者，相追之，乃其父也。纵其父而还自系焉。使人言之王曰：「杀人者，臣之父也。夫以父立政，不孝也；废法纵罪，非忠也；臣罪当死。」王曰：「追而不及，不当伏罪，子其治事矣。」石奢曰：「不私其父，非孝子也；不奉主法，非忠臣也。王赦其罪，上惠也；伏诛而死，臣职也。」遂不受令，自刎而死。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">阿避：</span>迎合和回避。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">以父立政：</span>拿父亲依法处罪以确立政令。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">私：</span>偏护。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>石奢是楚昭王的相。他坚毅正直、廉洁公正，从不曲意迎合或避开该管的事。巡视各县时，路上有人杀人，石奢追上去，发现凶手竟是自己的父亲。他放父亲走了，回去把自己拘禁起来。他派人报告楚王：「杀人的是我的父亲。拿父亲来确立政令的威信，是不孝；废置法度、放走犯人，是不忠。我所犯的罪当处死。」楚王说：「追了没追上，不应当服罪，你回去办事吧。」石奢说：「不偏护自己的父亲，就不是孝子；不奉行君主的法令，就不是忠臣。大王赦免我的罪，是您的恩惠；服从诛罚而死，是我的职责。」于是他没有接受命令，自刎而死。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">李离 · 错判由长官承担</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>李离者，晋文公之理也。过听杀人，自拘当死。文公曰：「官有贵贱，罚有轻重。下吏有过，非子之罪也。」李离曰：「臣居官为长，不与吏让位；受禄为多，不与下分利。今过听杀人，傅其罪下吏，非所闻也。」辞不受令。文公曰：「子则自以为有罪，寡人亦有罪邪？」李离曰：「理有法，失刑则刑，失死则死。公以臣能听微决疑，故使为理。今过听杀人，罪当死。」遂不受令，伏剑而死。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">理：</span>掌司法刑狱之官。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">过听：</span>审理案件时判断有误。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">傅：</span>附会、转加于人。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">听微决疑：</span>审断细微之处，裁决有疑问的案件。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李离是晋文公掌管刑狱的官员。他误判而杀了人，把自己拘禁起来，判自己当死。文公说：「官职有高低，处罚有轻重。下属办错了事，不是你的罪。」李离说：「我身为长官，没把地位让给下属；所得俸禄最多，没把利益分给下属。现在误判杀人，把罪责归到下属头上，这不是我所听过的做法。」他推辞，不接受命令。文公说：「你既自认为有罪，那我也有罪了吗？」李离说：「掌刑狱有法则。误判给人施刑的就受刑，误判把人判死的就受死刑。您认为我能审明细节、裁决疑案，所以让我管刑狱。如今误判杀人，我的罪当处死。」于是他不接受命令，伏剑而死。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">史评 · 五人各见其效</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太史公曰：孙叔敖出一言，郢市复。子产病死，郑民号哭。公仪子见好布而家妇逐。石奢纵父而死，楚昭名立。李离过杀而伏剑，晋文以正国法。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">郢：</span>楚都。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">楚昭／晋文：</span>楚昭王／晋文公。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">以正国法：</span>借此伸明并维系国法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太史公说：孙叔敖进了一句话，郢都的市场恢复如常。子产病死，郑国百姓放声号哭。公仪休见家中织了好布，就把织布的妇人赶了出去。石奢放走父亲而承担死罪，楚昭王由此立下声名。李离错杀了人，便伏剑自死，晋文公借此端正了国法。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库点校录文《史记》卷一百一十九，收篇首序、五位循吏传文和篇末史评。中国哲学书电子化计划《史记三家注》同卷提供《集解》《索隐》《正义》及各家解释。另参日本国立公文书馆藏《史记》影印卷首，取底本「未曾」，在「惧然」后断句，理解为法令刑罚不能毕具时良民有所惧，而自修之吏能使官府有序。</p><p>子产一节的「田器不归」「士无尺籍」沿底本字面解释。传记所列一年至五年是本篇的叙述次序。石奢和李离之死是古代史传对忠孝与执法责任的叙写。</p><p>分节标题、注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/史記/卷119">《史记》卷一百一十九《循吏列传》</a>：录文底本</li><li><a href="https://ctext.org/wiki.pl?chapter=760517&amp;if=en">《史记三家注·循吏列传》</a>：对照录文及旧注</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/2f/NAJDA-279-0016_%E5%8F%B2%E8%A8%9823.pdf">日本国立公文书馆藏《史记》影印</a>：核对卷首文字</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

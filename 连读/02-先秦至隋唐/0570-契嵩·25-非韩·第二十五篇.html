@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="契嵩"/>
+<title>非韩·第二十五篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">非韩·第二十五篇</h1>
+  <p class="book-meta">北宋　契嵩<span class="book-subtitle">《非韩》组篇之 25／30</span></p>
+  <p class="book-intro">本篇属于指南所列《非韩》。从「论佛骨表与寿祚、礼谏」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下卷 · 第二十五 · 论佛骨表与寿祚、礼谏</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下卷 · 第二十五 · 论佛骨表与寿祚、礼谏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩子论佛骨表，以古之帝王运祚兴亡、其年寿长短校之，谓无佛时其寿祚自长，事佛则乃短。指梁武、侯景之事，谓其事佛求福，迺更得祸，以激动其君也。当南北朝时，独梁居江表垂五十年，时稍小康，天子寿八十六岁，其为福亦至矣。春秋时，杀其君者谓有三十六，彼君岂皆祸生于事佛乎？韩子不顾其福，而专以祸而诬佛，何其言之不公也！自古乱臣窃发，虽天地神祇而无如之何，岂梁必免耶？此韩子未识乎福之所以然也。夫祸福报应者，善恶为之根本也。佛之所以教人修福，其正欲天下以心为善，而不欲其为恶也。犹曾子曰：人之好善，福虽未至，去祸远矣。人之为恶，凶虽未至，去祸近矣。佛之意正尔。但以三世而校其报施者，曾氏差不及佛言之远也。故其祸福之来，自有前有后，未可以一世求。苟以其寿祚之短，谓事佛无效，欲人不必以佛法为则，洪范以五福皇极教人，合极则福而寿，反极则祸而凶。短折如汉之文、景，最为有王之道。何则？孝文为天子才二十三载，年四十七而死。孝景即位方十六载，年四十八而死。其历数也，皆未及一世。其寿考也，皆未及下寿。岂谓孔子所说无验，而即不从其教耶。呜呼圣人为教设法，皆欲世之为善而不为乱，未必在其寿祚之短长也。</p><p>韩子谓：假如其身至今尚在，奉国命来朝，陛下接之不过宣政一见，礼宾一设，赐衣一袭，卫而出境，不令惑众也。况其身死已久，枯朽之骨，凶秽之余，岂可直入宫禁云云。此韩子蔑佛之太过也。佛虽非出于诸夏，然其神灵叡智，亦真古之圣人也，又安可概论其舍利与凡秽之骨同校也？虽中国之圣人如五帝三皇者，孰有更千岁而其骨不朽，况复其神奇殊异，有以与世为祥为福耶？此韩子亦宜稍思而公论也。昔有函孔子之履与王莽之首骨者，累世传之，至晋泰熙之五载，因武库火，遂燔之。夫大善者，莫若乎孔子之圣人也。大恶者，莫若乎王莽之不肖也。前世存其迹而传之，盖示不忘其大善也，留诫其大恶也。古今崇佛灵骨者，其意盖亦慕乎大善也。若前所谓不过礼宾一设者，是乃示其不知礼而待人无品也。借令佛非圣人，固亦异乎异域之众人者，安可止以一衣一食而礼之也？昔季札、由余入中国，而中国者以贤人之礼礼之。彼季札、由余，第世之人耳，未必如佛神灵而不测者也。至使其君待佛而不若乎季札、由余者也。</p><p>孔子曰：事君欲谏不欲陈。谓不可扬君之过于外也。假或唐之天子以佛而为恶也，韩子乃当婉辞而密谏，况其君未果为恶，乌得讦激而暴扬其事乎？昔魏征能谏，不能忘其言，书之以示史官，而识者少之。马周垂死，命焚其表草，曰：管、晏彰君之过，以求身后之名，吾弗为也。而君子贤之。若韩子之谏，比魏征则未必为当，留其表，使世得以传，其为谬，固又过于征也。而全君之美，不及马周之贤远矣。又况君之所为，未至为恶，而暴表论之，乃见斥流放，抑留其说以自影其识智肤浅，播极丑于后世也。呜呼！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">佛骨：</span>佛教视为舍利。唐宪宗元和年间迎佛骨入宫，韩愈上表以谏。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">五福：</span>《尚书·洪范》列寿、富、康宁、攸好德、考终命。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">泰熙之五载：</span>照 CBETA 底本。“泰熙”本为晋武帝年号，只有元年，故译文只说“泰熙年间”，不以年次为准。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈在《论佛骨表》里，比较古代帝王的国运兴亡和他们的寿命，认为没有佛的时候帝王的寿命、国祚自然长，奉佛便短。他指着梁武帝遭遇侯景，说他事佛求福，反而得祸，要以此激动君主。南北朝时，独梁国立国江南近五十年，较为安定，皇帝寿至八十六岁，所得的福也大。春秋时，有三十六次臣下杀害君主的记载，这些国君的祸难道都因为奉佛？韩愈不看梁武帝的福，一味拿祸患为借口来诬蔑佛，多么不公！自古乱臣突然起事，即使天地神明也无计可施，难道梁朝一定可以免除？韩愈不懂福的来由。祸福报应，以善恶为根本。佛教人修福，正是想让天下的人从心里行善，不要作恶。正如曾子说，人喜好善，福虽没到，已离祸患远了。人作恶，凶祸虽还没到，已经很近了。佛的意思正是如此，只是曾子的说法及不上佛用三世来考察报应那样深远。所以祸福的到来有早有晚，不能在一世内求验。若以帝王的寿命国运短说奉佛无效，劝人不必把佛法作为规范，那么《洪范》也以五福和皇极教人，合于皇极便有福长寿，违背皇极便有祸短命。汉文帝、景帝最有王道，可是文帝在位才二十三年，四十七岁去世，景帝即位才十六年，四十八岁去世。两人的国运都不到一世，寿命都不到所谓下寿。难道说明孔子的说法无验，从此就不从儒教了吗？圣人设教都是希望世人行善不作乱，未必表现在帝王寿命、国运的长短。</p><p>韩愈说，假使佛现在还活着，奉国命来我国朝见，陛下最多在宣政殿见他一次，礼宾设一席饮食，赐一套衣服，由人护送出境，不让他迷惑群众，何况他已经死去很久，枯朽的骨头是凶秽的残留，怎么能径直进入宫禁？韩愈太轻蔑佛了。佛虽不出于华夏，神灵睿智，实在是古时的圣人，怎么能把他的舍利和寻常污秽骨头一概而论？就算是中国的圣人，如五帝三皇，谁的骨过了千年还不朽？何况还有种种神奇，给世人带来祥瑞和福祉。这些韩愈也该稍加考虑，公正地讨论。以前还有人用匣子收藏孔子的鞋与王莽的头骨，世世相传，晋泰熙年间武库失火才烧掉。大善莫过于孔子这样的圣人，大恶莫过于王莽这样的不肖者。传存孔子的遗迹是要人不忘大善，留下王莽的遗骸是要人警惕大恶。古今崇敬佛的遗骨，大概也是出于仰慕至善之意。韩愈说最多设一次礼宾宴，表明他不知礼、待人不分品第。即便佛并非圣人，也是异域的不寻常的人，怎么只给一套衣、一顿饭就算尽礼了？从前季札、由余来到中原，中原人以待贤才的礼仪对待他们。他们只是世间的人，未必如佛那样神妙不可测，韩愈却要国君对待佛还不如对待季札、由余。</p><p>孔子说事奉君主可以谏诤，但不要陈列君主的错误，是说不能向外宣扬君主的过失。假如唐朝天子真因奉佛做错了事，韩愈该用和缓的话在私下劝谏，何况国君还没有做错，怎么可以用激烈攻讦的话大加宣扬？魏征能进谏，但不舍得丢掉自己的话，写下来给史官看，有见识的人因此看轻他。马周临终叫人焚烧自己的奏草，说管仲、晏婴公开君主的过错，是为了谋身后的名声，我不干这种事，君子因此认为他贤。韩愈的谏诤和魏征相比未必妥当，偏留下表章流传，错得比魏征还厉害。论保全君主的美德，他比马周差得远。何况君主做的事还说不上错，他就在表章里到处揭扬，以致受到贬斥流放，又把这番话留下来，适足显出自己的知识浅薄，把丑事传给后人。唉！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《非韩·第二十五篇》。</p><p>组篇导读　北宋僧人契嵩以经史为据，逐篇评议韩愈《原道》《原性》《原人》等论说，也评到书信、表奏、碑志及仕宦行事。第一篇专辩《原道》，涉及道德与仁义的次序、道的传授及儒释道对人伦和治理的作用。全书为上、中、下三卷，本册收自序和三十篇全篇。</p><p>组篇校读　以 CBETA《大正藏》T52 no. 2115《镡津文集》卷十四至十六为文字底本，与《钦定四库全书》本《镡津集》卷十七至十九逐篇核定范围、对齐正文和参照标点。上卷包含自序及第一篇，中卷第二至第十三篇，下卷第十四至第三十篇。</p><p>古籍原以数字编号。组篇按议题为各篇补题，第一篇另分小节。原文繁转简，个别底本夹注加〔〕，移除电子版脚注回指标记。保留底本用字及分歧。如第一篇《说卦》前有“昧或作衰”夹注，第六篇“杀或救字”，第十四篇“马遂”，第十五篇“汉孝景”，第二十五篇“晋泰熙之五载”，相关疑义见各篇注释。引文按契嵩书录。今译按组篇原文编写，书中宗教论述和史例均依作者论证语境理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2115/14">CBETA《大正藏》T52 no. 2115 卷十四</a>：《非韩上》，含自序及第一篇。</li><li><a href="https://deerpark.app/cbeta/T2115/15">CBETA《大正藏》T52 no. 2115 卷十五</a>：《非韩中》，第二至第十三篇。</li><li><a href="https://deerpark.app/cbeta/T2115/16">CBETA《大正藏》T52 no. 2115 卷十六</a>：《非韩下》，第十四至第三十篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1k05yw3cdzeau">《钦定四库全书》本《镡津集》卷十七</a>：异本对照，自序及第一篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m1ff2j685j5a">《钦定四库全书》本《镡津集》卷十八</a>：异本对照，第二至第十三篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m12r1dei30oe">《钦定四库全书》本《镡津集》卷十九</a>：异本对照，第十四至第三十篇。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

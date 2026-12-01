@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>宇文融 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUgAA8AAAAACigAAATNAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYRFGyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGGxwJUZRLTkTwxQFP5jQSVW9b1/lZHswWO9ywI4HwE3MQIggIL5tNLqidgi8Lm5oH/u/V+0bmxJwQheYEW52AWMH6v9RpeJh6u0oUIhgV622WfJIcmAvD3GsAFOz/X/ea7pulUGYB08b/BCykAYv9t2nvvxTqS0m/WrAW73wRukaVUvWs4YHcER6Q3pabqIe/EDyYj7Wpb4QA0ycJqcy747Xv43Hltq/6wcHyVT8x1XwfpjDEj8B9/2JJfVURAEU2cefJHwLqY01dN35FsV+kpn/XRIex0JeiHtWbJw0CjDOHNhz6qUki0EV2OqwI+megwKEghPCvzvr2qNOqe58ylav0aZPtJ01I+C5F7RA7dIpruB0m7HDFjlDtQEdqkqu6vUhK6eStWngShRatcI0Ig6LrnTzvIS+5xtpbXWPkVS8MIXT3NkOmbLz4ml/8Pa4144sHkJPtMaIz5qyECxDXu9MK0eunnJjd4rnX+j9IPd/4Kkf0lZpaJdomOxG7QpbesOq0LH1DfPMep7P9bGwLmZqVSLseP78fsQ8Y5YOAIoTyxN0eaz/zkw+ypz7Q5ThHCuR4z7Iyi19q2gOjY7na5So2XTxydf/5wzeuWL927Xrzq94yS/FsOar8j1rVf/6In/ee/zsqncy3eodUtwqpWo7S6r+1pt+84ebPl3elzx5pmXf0YalVh5UeOMAcNXr05KEhQ2DKjNYR8wfO7jl1wP5Je6esnrp++tLZS5dv2LL09RI5ynJOy6+v2LRsy+Itprwp0/T07+kV/RaXfrVRGjskO4JG37Q6heV04/ctPUb2kE63Uq+Wk36pPfRUo5wujdQ1ev3BjYe1GWm6owjh5GVbrnEz7dPediSce8E7Zajvfz+rMtMHQevKnDpv2qopwS4IUCeUcMSyfc3EARQB+XRZyi9rmV/ml/llfpn/oPxVgZeTekfMRIM4WWkIdvBHoTm5RTmILhoRd5XVVjVqVKBk8Sf6l6g9MydCnigsEIAYoTwDU3QEpJ6ACBIYoiIU5cCCLMTE7ElmjKBTcQhg2Cj0G8+0ny08iv4zVfUj8Gd6PvmvRmdSt6uBIKEAAuSJGS8hfSSawup2BKgUCNTW7JczRFCjNyrC4QTuIAoIYqgbUHBn4F4V3+uQAxptGR/QsfgccFPmC+du3MmrrmQTFrnJSS7yks2g3PIoaiANwo6AvNCldItiMeXcjMJUW7EqzIl5/eqVDXACZKVwZtsC6WO6BM2zMd8CFwajzChqivgDSnQmFQKdTJmgKHw4Ia/EwRaQl6pwgYooI1MWdGTFpdhtYMSMibVuMFVdxrIPC5kqz2yxek20C3sMBfoVQBCPEuCI1Efg94MxMnOBNrB/XBF8bDgWkMD4ySGGTKCSfOroSZ7ADII9653GChlM3EGaYjTg4+HdYN2fbdaytbFcNqZm0KmCZv5DSGs2bQ8IKIr60MViCw/IaEDFJgwYo6THS88Zu71gYTBDleEY2/A42uerBxjfTkRlc8Oi6IRiqAUYrUSma5IwiM6JdMHJiplJi3FMk3WApOsSS3NCY6cqgGLlVuTKPJ72uBmmGtuc3YOiO5DF+vUYruQoR2NH+1rWYjMwMQ6KhM38ym2h6Pr/M1xPp0gbvqSTIGzgNAQAAA==) format("woff2");unicode-range:U+3EDB;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">宇文融</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第三十九篇</span></p>
+  <p class="book-intro">从《易》无妄卦读出治理有时应容许细小偏差，再用宇文融的括户政策说明追求登记数字可能损害民生。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>小处求全怎样妨碍大处</span></a></li><li><a href="#section-002"><span>户口税额与实际负担</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">小处求全怎样妨碍大处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>开元之初，天下始脱中、叡之乱。玄宗厉精政事，姚崇、宋璟弥缝其阙，而损其过，庶几贞观之治矣。在《易》：「天下雷行，物与无妄。」开元之初，无妄之世也。无妄之为言，无一不正之谓也。君子之处此也，亦全其大正，而略其小不正而已。盖详其小，必废其大。古语有之：「铢铢而称之，至石必差；寸寸而量之，至丈必过。石称丈量，径而寡失。」故《无妄》之二曰：「不耕获，不菑畬，则利有攸往。」其三曰：「无妄之灾，或系之牛，行人之得，邑人之灾。」其五曰：「无妄之疾，勿药有喜。」夫必耕而后获，必菑而后畬，小人之所谓无妄也。而君子不然，于义可获，不必其所耕也，于道可畬，不必其所菑也，然后无所不行。今有失牛于此，得之者行人也，而责得于邑人，其意亦以求无妄也，而邑人罹其横，故无妄之疾，虽勿药可也。药之，其损或有甚于病者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">无妄：</span>《周易》卦名。下文“二、三、五”指六二、六三、九五爻。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">菑、畬：</span>开垦初年的田、耕作数年渐熟的田。此作动词用。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">铢、石：</span>重量单位，一细一粗。石读 dàn。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>开元之初，天下刚脱离中宗、睿宗时期的动乱。玄宗勤于政事，姚崇、宋璟补其缺失、减其过差，几乎重现贞观之治。《易》说，雷行天下，万物各归无妄。开元初年就是无妄的时代。无妄，意谓没有一样不正。君子处在这样的世道，也只保全大处的正，略过小处的不正。小处详查，势必荒废大处。古语说，一铢一铢称，合到一石必有差；一寸一寸量，合到一丈必过。按石称、按丈量，简便而少失。所以无妄第二爻说，不亲自耕作而收获，不初垦而耕熟田，前往有利。第三爻说，无妄之灾，有人系牛，过路人牵走，邑人遭殃。第五爻说，无妄之病，不用药也会有好转。以为非自己耕不可收获、非自己开荒不可有熟田，是小人眼里的无妄。君子却认为合义便可收获，并非非自己所耕不可；合道便可用熟田，不必所开垦，这才处处走得通。此地丢了一头牛，是路人得到，却责令本地人交牛，意思也是追求无妄，邑人却遭无辜的灾患。莫名的轻病，可以不服药；服药可能比病更伤身。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">户口税额与实际负担</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>开元之初，虽号富庶，而户口未尝升降。监察御史宇文融得其隙而论之，请治籍外羡田逃户，命摄御史分行括实。玄宗喜之，朝臣莫敢言其非者。惟阳翟尉皇甫憬、户部侍郎杨玚，以为籍外取税，百姓困弊，得不偿失，而二人皆坐左迁。诸道所括，凡得客户八十馀万，田亦称是，然州县希旨，多张虚数，以正田为羡，编户为客，岁终籍钱数百万缗，其名似是，而实失民心。浅言之，则失在求详，深言之，则失在贪利。时帝方以耳目之奉，责得于人，行之不疑，于是群臣争为聚敛，以迎侈心。天宝之乱，实始于此。吾观近世士大夫多有此病。贤者不忍天下有小不平，而欲平之。小人侥幸其利，以为进取之计。故天下每每多弊。宰相李沆，近世之贤相也，尝言：「吾在朝廷十有馀年，无功可纪，惟四方之言利者，未尝有一施行，持此聊以报国。」古之善言医者，患医之难，以为有病不服药，常得中医。盖良医不可必得，而愚医举目皆是。愚医类能杀人，而不服药者未必死。李公之言，盖类此也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">羡田：</span>登记额外的土地。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">左迁：</span>降官。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">客户：</span>寄居异乡、未经当地正式编籍的住户。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>开元初年虽号富庶，登记人口却没显著变动。监察御史宇文融看出机会，建议查治没入籍的额外田地和外逃户口，命代理御史分路清查。玄宗喜欢，朝臣不敢说不对。只有阳翟尉皇甫憬、户部侍郎杨玚说，册外加税让百姓贫困，得不偿失，两人都被贬。各地清查，共报客户八十余万、田地相应增多。然而州县迎合上意，多报虚数，把原有登记田当额外田、原有编户当客户，年底收钱几百万缗。名目看似正确，实际失去民心。浅处说错在过于细密，深处说错在贪财。玄宗正要求臣民供应享乐，毫不迟疑地推行，群臣争着搜刮，迎合奢欲；天宝的动乱从此开始。我看近世士大夫多有此病。贤者不忍小处不平就想弄平，小人从中侥幸牟利作为进身之计，所以天下常生弊病。宰相李沆是近世贤相，说我在朝十余年，没有可记的功劳，只有各地进言敛财的人，我没有给任何一项建议施行，姑且用这个报国。善谈医道的人担心医生难求，说有病而不吃药，通常就等于得到中等医生。好医生没把握请到，庸医举目皆是。庸医往往能害死人，不服药却未必死。李沆的话大概也是这个道理。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>四库本“中、睿”，底本“中、叡”，通用。底本“杨玚”，四库录文作“杨㻛”，据史名取“杨玚”。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B705#%E5%AE%87%E6%96%87%E8%9E%8D">《历代论》卷5·宇文融</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B711">《栾城后集》卷11</a>：四库全书本，参校篇目及正文</li><li><a href="https://ctext.org/book-of-changes/wu-wang/zh">《周易·无妄》</a>：核对卦象及第二、三、五爻引文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

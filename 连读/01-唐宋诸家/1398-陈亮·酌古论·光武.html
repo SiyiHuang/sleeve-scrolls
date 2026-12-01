@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陈亮"/>
+<title>酌古论·光武 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">酌古论·光武</h1>
+  <p class="book-meta">南宋　陈亮</p>
+  <p class="book-intro">陈亮以刘秀重建汉朝为例，论证既定方略、实际形势和将领任用怎样共同促成中兴。他把刘秀的用兵次序与唐肃宗相比，再列出刘秀处置降众和功臣的两件事与汉高祖对照。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>重建政权需要既定方略</span></a></li><li><a href="#section-002"><span>从昆阳到河北和河内</span></a></li><li><a href="#section-003"><span>先巩固根基，再平定关中</span></a></li><li><a href="#section-004"><span>若提前西进，会失去什么</span></a></li><li><a href="#section-005"><span>唐肃宗的次序可作对照</span></a></li><li><a href="#section-006"><span>安降众与用功臣</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">重建政权需要既定方略</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自古中兴之盛，无出于光武矣。奋寡而击众，举弱而覆强，起身徒步之中，甫十馀年大业以济，算计见效，光乎周宣。此虽天命，抑亦人谋乎？何则？有一定之略然后有一定之功，略者不可以仓卒制，而功者不可以侥幸成也。略以仓卒制，其略不可久；功以侥幸成，其功不可继。犯此二患，虽运奇奋斗，所当者破，而旋得旋失，将以济中兴，难矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">光武：</span>东汉开国皇帝刘秀。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">徒步：</span>指从平民地位起家。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">周宣：</span>周宣王，传统史学称其在位时为“宣王中兴”。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">仓卒：</span>仓促。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>自古以来，恢复旧朝功业的盛况，没人超过光武帝。他以少兵击败大军，依靠弱小的力量推翻强敌，起于平民，才十多年就完成了大业，谋划见了成效，连周宣王的功业也被他掩盖了。这固然可说是天命，难道不也有赖于人的谋划吗？为什么这样说？方略一定，才有相应的功业。方略不能仓促拟定，功业也不能凭侥幸取得。仓促制定的方略不能长久，碰运气得到的成绩也无法延续。犯了这两个毛病，即使施展奇谋、奋力作战，能够打破当面的敌手，也会得而复失。靠这样来完成中兴，太难了。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">从昆阳到河北和河内</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人有常言：“光武料敌明，遇敌勇，豁达大度，善御诸将。其中兴也固宜。”吾则曰：“此特光武中兴之一术也。使其中兴止在于此，则是其功有时而穷也。西都之末，莽盗神器，群雄并起相与图之。光武因思汉之民，举大义之师，发迹昆阳，遂破寻邑，百战以有天下。彼其取乱诛暴或先或后，未尝无一定之略也。何以明之？光武自昆阳之胜，持节河北，镇慰郡县，破王郎，击铜马，收复故地。凡所以经营河北而取河内为之根本也。河北平，河内服。自常情观之，当此之时，更始暗弱，可以西取关辅，疾据其地，俯首东瞰以制天下。光武乃身徇燕赵，止命邓禹乘衅西征。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">神器：</span>帝位、国家权柄。莽指篡汉建新朝的王莽。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">寻邑：</span>王寻与王邑，王莽部将。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">持节：</span>持代表君主授权的符节。此指刘秀奉更始帝刘玄命到河北安抚各地。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">河内：</span>黄河北岸、太行山以南一带，汉河内郡。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">关辅：</span>此指函谷关以西、长安周边地区。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人们常说：“光武帝判断敌情明白，遇敌勇敢，豁达宽宏，又善于驾驭诸将，所以他能中兴，本来就顺理成章。”我却说：“这只是光武成就中兴的一种本领。假如他的本领到此为止，那么他的功业终有一日也会走到尽头。西汉末年，王莽窃取帝位，群雄一起起兵谋求推翻他。光武顺应百姓思念汉朝的心情，举起正义之师，从昆阳崛起，攻破王寻、王邑的军队，经过许多次战斗才取得天下。他打击作乱和残暴的势力，先做什么、后做什么，都有既定方略。怎么看得出来呢？昆阳得胜以后，光武持节到河北，安抚郡县，击破王郎，攻打铜马军，收回原有的土地。这些都是为经营河北，并夺得河内作立足根基。河北平定，河内归服；依常人想法，当时更始政权昏弱，正可以向西拿下关辅，迅速占领那里，居高临下向东控制天下。光武却亲自去燕赵巡行、略定地方，只让邓禹找准时机向西进军。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">先巩固根基，再平定关中</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其意岂以燕赵为可急而关辅为可后哉？吾尝筹之：关辅虽形胜之地，而隗嚣在陇西，公孙述据巴蜀，赤眉群盗蜂起山东。嚣述犹虎狼之据穴也，有物以阻其穴，则彼不敢骋，不然将何所惮？赤眉犹长蛇之螫草也，以物而肆其螫则其毒无馀，不然将何所不至？光武之未取关辅，所以阻嚣述之穴而肆赤眉之螫也。故且身徇燕赵，使之速定，则自河以北民心已一，而吾之根本固矣。及赤眉破长安，志满气溢，兵锋已挫，而邓禹得乘衅以并关中，冯异继之遂破赤眉，而长安平。洛阳固，而景弇且定齐矣。当此之时，天下略平。嚣述虽有觊觎之心，而不得复骋。光武定都洛阳，命将讨嚣平述，而天下遂一矣。此其有一定之略，而后有一定之功也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">螫草：</span>蛇在草中蜇咬，螫读 shì。作者把赤眉的进攻比作蛇释放其毒。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">徇燕赵：</span>巡视、征取古燕、赵所在的区域。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">景弇：</span>即耿弇，光武部将。两录皆作“景弇”，依原字，史传正名见《后汉书》。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">觊觎：</span>企求取得自己原来没有的地位、土地等。读 jì yú。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>他的意思难道只是燕赵可以先取、关辅可以后取吗？我试着推算这件事。关辅虽然地势险要，可是隗嚣在陇西，公孙述据巴蜀，赤眉各部又在关山以东四处兴起。隗嚣、公孙述如占着洞穴的虎狼，有东西堵着洞口，他们就不敢逞强；否则他们有什么可怕的？赤眉好比草里的长蛇，有东西让它尽情咬上一口，它的毒就放尽了；不然它会窜到什么地方去，谁也说不准。光武没有亲自去取关辅，就是要借关辅阻挡隗嚣、公孙述，并让赤眉把毒用尽。因此他先亲赴燕赵，迅速将它平定，黄河以北民心归一，自己的立足根基也就稳固了。等到赤眉攻破长安，志得气满，兵锋已经挫损，邓禹才得以利用这个时机去收并关中。冯异接着打破赤眉，长安平定。洛阳巩固，耿弇也将平定齐地。到这时天下已大体平定，隗嚣、公孙述虽有非分的企图，也再无法逞强。光武在洛阳建都，命将征讨隗嚣、公孙述，天下终于统一。这就是先有既定方略，而后取得预定的功业。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">若提前西进，会失去什么</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>使燕赵未平而光武西取关辅，则遂与嚣述为敌，而赤眉无所骋其锋矣。与嚣述为敌则欲徇燕赵而彼乘其虚；赤眉无所骋其锋，则已服郡县而或罹其毒。是燕赵未可以卒平，关辅未可以卒守，河北河内未可以卒保，而天下纷纷，将何时而一也？虽料敌明，遇敌勇，豁达大度，善御诸将，顾亦何用哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">彼乘其虚：</span>指假如光武回师经营燕赵，隗嚣、公孙述便可能乘其空虚。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">卒平：</span>仓促平定。卒读 cù。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>假如燕赵还没平定，光武就西取关辅，便会立即同隗嚣、公孙述为敌，而赤眉也无处释放它的攻势。同隗嚣、公孙述为敌，等想征取燕赵时，他们就会乘虚进攻；赤眉没有方向可以逞其兵锋，已经归服的郡县又可能遭它侵害。如此，燕赵不能很快平定，关辅不能仓促守住，河北和河内也不能立即保住，天下纷争不已，到什么时候才能统一呢？即使能明察敌情、勇敢迎战、豁达宽宏、善于驾驭将领，又有什么用？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">唐肃宗的次序可作对照</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾以是知中兴之君略之不定而侥幸于或成，则我欲东而盗据其西，我欲前而敌随其后，智谋勇斗无一可者。今夫道路之人侥幸而得千金，得之于此则必失之于彼。何者？千金不可以常侥幸也。千金之子则不然，致之有术，取之有方，成之有次第，不终年而其富百倍，此光武所以为中兴也。唐肃宗起兵灵武，不能先图范阳而急取关中，卒使盗据其穴，不能尽取河北，裂为藩镇。终唐之世为大患者，皆藩镇也。此无他，不能立一定之略，则不能成一定之功。中兴之不终，宜哉！吾以是知光武之果不可及也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">千金之子：</span>已有千金财产的人，借指善于安排积累财富的富家。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">灵武：</span>今宁夏灵武一带，唐肃宗在此即位。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">范阳：</span>安禄山的基地，在今北京、河北一带。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">藩镇：</span>本指重要军政辖区及长官，本文指安史之乱后据地自治的藩镇。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>由此我知道，中兴之主如果没定下方略，只想侥幸做成，那么我要向东，乱军就会占据西面；我要前进，敌人就会跟在身后。这时候，智谋和勇斗都无济于事。路人碰巧得了千金，在这里得到的，必会从别处漏失，因为千金不能靠经常碰运气来得到。富家子弟的情形不同。他用合适的办法求财，有章法地获取，一步一步做成，不满一年，财富便可以增至百倍。光武中兴的道理也是这样。唐肃宗在灵武起兵，没能先打范阳，反而急于收复关中，终于让叛军占住巢穴，唐朝不能尽得河北，河北便分裂为藩镇。直到唐代结束，构成重大祸患的，都是这些藩镇。这没有别的缘故。没能定下一贯的方略，也就没能完成相应的功业。唐朝的中兴有始无终，本来可以料到。由此我知道，光武果真难有人及得上。”</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">安降众与用功臣</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且吾又闻：自古服群叛，驱英豪者，无如汉高帝。而光武之行事，有高帝之所未能为者二焉。光武降铜马，封其渠帅。降者未安，将有他变。此何异于沙上之谋乎？光武勒使归营，单骑按行，示以赤心，而降者悉服。不必封雍齿而后诸将安也。冯异镇关中，人或言其威权太重，恐有异志，此何异于萧何之事乎？光武不信言者，而以其章示异，异惶恐称谢。复赐诏慰谕，信任愈笃，不必系诸狱而后明其无他也。且使后世人君用此术以成功者多矣。吾始读高帝之书至此，未尝不窃疑其计之过而未有所处。及得光武二术，则欣然而笑曰：“天下之事未尝无奇术，而人不能发之。光武发高帝之所未能为，而中兴之功远过古人者，虽天命，抑人谋也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">渠帅：</span>部众首领。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">沙上之谋：</span>《史记·留侯世家》载刘邦见诸将坐沙上私语，张良以为诸将忧惧将反，建议先封刘邦素所憎恶的雍齿。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">按行：</span>巡行。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">萧何之事：</span>萧何为百姓请求开放皇家园地，刘邦怀疑他借机收揽民心，把他下狱，见《史记·萧相国世家》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我还听说，从古以来，能使纷纷叛离的人臣服、驱使各方豪杰的人，没人比得上汉高祖。但光武有两件事，做到了汉高祖没能做到的地步。光武使铜马军投降，封赏其首领。降众还没有安心，随时可能有别的变故。这与汉高祖所见诸将坐在沙地议论，又有什么不同？光武命他们回营，独自骑马到各部巡查，以真诚相示，降众全都服了。他无须先封赏雍齿那样自己一向讨厌的人，诸将便已经安下心来。冯异镇守关中，有人说他的威权太重，怕有异心。这与萧何被怀疑的事又有什么区别？光武没信那人的话，反把奏章拿给冯异看。冯异惶恐谢罪，光武又下诏安慰，对他更加信任。他也无须先把冯异关进牢狱，才确认他没有异心。后世君主用这些办法取得功业的也很多。我起初读到汉高祖的有关记载，常暗想他处置失当，却想不到如何处置。看到光武这两种办法，就欣然笑道：“天下事哪会没有巧妙的办法，难在没人发现。光武发现了高祖未能用出来的办法，所以重建汉室的功业远超前人。是天命吗？也有人谋吧。”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>四库本《龙川集》卷五与《酌古论一》在此篇所录文字相合。本册在“成之有次第，不终年”“封其渠帅。降者未安”“冯异镇关中，人或言”等处按句意另断。“景弇”两本同，注出《后汉书》作“耿弇”。河北、关中和诸将事迹据《后汉书》可对读。</p><p>注释和今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/龍川集_%28四庫全書本%29/卷05">《龙川集》卷五《光武》</a>：四库本电子转录，核正文与篇界。</li><li><a href="https://zh.wikisource.org/zh-hans/酌古論/酌古論一">《酌古论一·光武》</a>：独立标点本，参校断句与字词。</li><li><a href="https://zh.wikisource.org/zh-hans/後漢書/卷1上">《后汉书》卷一上《光武帝纪》</a>：对读昆阳、河北与东汉建国叙事。</li><li><a href="https://zh.wikisource.org/zh-hans/後漢書/卷19">《后汉书》卷十九《耿弇列传》</a>：对读耿弇姓名及平齐，底本“景弇”为原录。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

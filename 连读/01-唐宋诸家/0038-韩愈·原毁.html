@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>原毁 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原毁</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">韩愈从责己与待人的两把尺度谈起，用舜、周公作对照，再分析为什么称赞或批评别人会激起不同反应。篇末把日常毁誉与政治治理联系起来。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>古之君子怎样责己待人</span></a></li><li><a href="#section-002"><span>今之君子怎样倒转尺度</span></a></li><li><a href="#section-003"><span>毁谤如何从怠惰和妒忌生出</span></a></li><li><a href="#section-004"><span>执政者可以从毁誉中明察什么</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">古之君子怎样责己待人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之君子，其责己也重以周，其待人也轻以约。重以周，故不怠；轻以约，故人乐为善。闻古之人有舜者，其为人也，仁义人也。求其所以为舜者，责于己曰：“彼人也，予人也。彼能是，而我乃不能是。”早夜以思，去其不如舜者，就其如舜者。闻古之人有周公者，其为人也，多才与艺人也。求其所以为周公者，责于己曰：“彼人也，予人也。彼能是，而我乃不能是。”早夜以思，去其不如周公者，就其如周公者。舜，大圣人也，后世无及焉；周公，大圣人也，后世无及焉。是人也，乃曰：“不如舜，不如周公，吾之病也。”是不亦责于身者重以周乎！其于人也，曰：“彼人也，能有是，是足为良人矣；能善是，是足为艺人矣。”取其一，不责其二；即其新，不究其旧，恐恐然惟惧其人之不得为善之利。一善易修也，一艺易能也，其于人也，乃曰：“能有是，是亦足矣。”曰：“能善是，是亦足矣。”不亦待于人者轻以约乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">重以周、轻以约：</span>严格周备、宽厚简约。「以」在这里近于「而」。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">病：</span>缺点、所患。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">即其新：</span>只就其现在的新表现来看。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">恐恐然：</span>惟恐的样子。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">为善之利：</span>行善应得的好处，如认可与成就。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代的君子责求自己，严格而周全，对待别人，宽和而简约。由于严格而周全，他不会懈怠。由于宽和而简约，别人乐于行善。听说古人有个舜，他是个仁义的人，便探究他何以成为舜，并责问自己：「他是人，我也是人。他能做到，我却不能。」早晚思考，去掉自己不如舜的地方，做自己能做得像舜的事。听说古人有个周公，他才艺很多，便探究他何以成为周公，并责问自己：「他是人，我也是人。他能做到，我却不能。」早晚思考，去掉自己不如周公的地方，做自己能做得像周公的事。舜是大圣人，后世没有人赶得上。周公也是大圣人，后世没有人赶得上。这位君子却说：「比不上舜，比不上周公，是我的缺点。」他对自己的要求，难道还不严格周全吗？对别人，他却说：「那个人有这一项善行，就足以称作好人了。他擅长这一件事，就足以称作有技艺的人了。」他认可一项长处，并不因此责求还有第二项。只看这人现在的新表现，不追究其已经过去的行为，唯恐别人得不到行善应得的好处。修成一种善行较容易，学会一种技艺也较容易。他待人却说，能有这一点，就足够了。也说，善于这一项，就足够了。他待人的要求难道还不宽和简约吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">今之君子怎样倒转尺度</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今之君子则不然。其责人也详，其待己也廉。详，故人难于为善；廉，故自取也少。己未有善，曰：“我善是，是亦足矣。”己未有能，曰：“我能是，是亦足矣。”外以欺于人，内以欺于心，未少有得而止矣。不亦待其身者已廉乎！其于人也，曰：“彼虽能是，其人不足称也；彼虽善是，其用不足称也。”举其一，不计其十；究其旧，不图其新，恐恐然惟惧其人之有闻也。是不亦责于人者已详乎！夫是之谓不以众人待其身，而以圣人望于人，吾未见其尊己也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">详：</span>苛细而详尽。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">廉：</span>少，指要求低。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">举其一，不计其十：</span>专抓一项不足，不计其余多方面的长处。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">有闻：</span>得到声名。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在的君子却不是这样。他们责求别人苛细，对自己的要求很少。因为太苛细，别人难以得到善名。因为对自己要求少，自己获得的进益也少。自己还没有什么善行，便说：「我在这点上做好了，这就足够。」自己还没有什么本领，便说：「我会这一项，这就足够。」对外欺骗别人，在内欺骗自己的心，还没有一点所得便停住了。这样的自我要求，难道还不低吗？他们对别人却说：「他即使能做这件事，人也不值得称道。他即使擅长这一项，本领也不值得称道。」专举人家一处不足，不计别处多项长处。追究过去，不看现在的改变，唯恐那人得到声誉。这难道还不算对别人要求太苛细吗？自己连普通人的标准也不用，却拿圣人的标准要求别人，我看不出这样有什么自尊可言。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">毁谤如何从怠惰和妒忌生出</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，为是者有本有原，怠与忌之谓也。怠者不能修，而忌者畏人修。吾尝试之矣，尝试语于众曰：“某良士，某良士。”其应者，必其人之与也；不然，则其所疏远不与同其利者也；不然，则其畏也。不若是，强者必怒于言，懦者必怒于色矣。又尝语于众曰：“某非良士，某非良士。”其不应者，必其人之与也；不然，则其所疏远不与同其利者也；不然，则其畏也。不若是，强者必说于言，懦者必说于色矣。是故事修而谤兴，德高而毁来。呜呼！士之处此世，而望名誉之光、道德之行，难已！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">本有原：</span>都有根由。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">与：</span>同伙、亲近的人。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">畏：</span>畏惧被评论的人。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">说：</span>读 yuè，同「悦」。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">事修：</span>所做的事办得好。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>虽然如此，这种做法有根由，就是怠惰和妒忌。怠惰的人不能自我修养，妒忌的人怕别人修养进步。我曾试过，在众人面前说：「某人是好人，某人是好人。」肯应和的，必是同他亲近的人。不然，就是同他疏远、利益不相冲突的人。再不然，就是畏惧他的人。若不属这几类，强势的人一定在言语中露出怒意，懦弱的人一定在脸色上露出不满。我又曾对众人说：「某人并不是好人，某人并不是好人。」不肯应和的，必是同他亲近的人。不然，就是同他疏远、利益不相冲突的人。再不然，就是畏惧他的人。若不属这几类，强势的人一定在言语中露出喜悦，懦弱的人一定在脸上显出高兴。所以，事情办好了，诽谤便起来，德行高了，毁谤便到来。唉，士人处在这样的世上，想让名声显扬、道德施行，真难啊！</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">执政者可以从毁誉中明察什么</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>将有作于上者，得吾说而存之，其国家可几而理欤！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">有作于上：</span>在上位而有作为。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">存之：</span>把这一说法留在心上。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">理：</span>治理、安定。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>将来若有在上位而有作为的人，知道我的说法并记在心上，他的国家也许就接近治理好了吧！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷558所收独立篇页，参校朱熹校《昌黎先生集》卷十一。朱校本识典录文「自取也少」作「目取也少」，疑形近误识，取底本「自」；「吾尝试之矣」的「尝」录作「常」，本文叙一次当众试验及对照，取底本。「不以众人待其身」由前文「待己也廉」领会为自待甚薄，未按常人应有之标准要求自己。关于毁誉因怠、忌而起，是韩愈对其所见风气的归因。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%8E%9F%E6%AF%80">《全唐文》卷558《原毁》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/SBCK147/chapter/SBCK147_331">朱熹校《昌黎先生集》卷十一</a>：识典古籍四部丛刊本录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%A4%E6%96%87%E8%A7%80%E6%AD%A2/%E5%8D%B77">《古文观止》卷七</a>：收录《原毁》，并有夹评</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

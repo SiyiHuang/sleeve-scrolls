@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>知人 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">知人</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">识别借美德谋私的行为</span></p>
+  <p class="book-intro">王安石以三例说明，短期显露的节制、廉让或直言，也可能服务于长远的私利。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>伪饰的三种手法</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">伪饰的三种手法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>贪人廉，淫人洁，佞人直，非终然也，规有济焉尔。王莽拜侯，让印不受，假僭皇命，得玺而喜，以廉济贪者也。晋王广求为冢嗣，管弦遏密，尘埃被之，陪扆未几，而声色丧邦，以洁济淫者也。郑注开陈治道，激昂颜辞，君民翕然，倚以治平，卒用奸败，以直济佞者也。於戏！“知人则哲，惟帝其难之”，古今一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">规有济：</span>谋求达到某一目的。济，成事。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">王莽、拜侯、得玺：</span>王莽受封新都侯，后来代汉建新；得玺指取得传国玉玺。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">晋王广、冢嗣：</span>杨广为晋王时谋求成为皇太子。冢嗣，嫡长继承人。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">管弦遏密、尘埃被之：</span>让乐声止息，乐器任尘土覆盖。遏密语出《尚书》。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">陪扆：</span>临近帝位。扆，帝座后的屏风，这里借指帝位。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">郑注：</span>唐文宗时臣，参与甘露之变，事败被杀。翕然，众人一齐响应。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">知人则哲，惟帝其难之：</span>源自《尚书·皋陶谟》的问答，意谓识人是明智的表现，尧亦以之为难。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>贪利的人忽然廉洁，纵欲的人忽然清谨，巧言媚上的人忽然刚直，这些行为并不会一直保持，他们是打算借此办成别的事罢了。王莽受封侯爵时推辞印信不受，后来假托皇命僭越称制，一得到玉玺就高兴。这是借廉让来遂其贪心。晋王杨广谋求成为太子时，停掉音乐，让乐器积满灰尘。登上帝位没多久，就因贪图歌舞女色丢掉了国家。这是借清谨来遂其纵欲。郑注畅陈治国方案，神情辞气激昂，君民一致赞许，指望靠他实现治平，到头来因奸邪而败。这是借刚直来遂其谄佞。唉！能够识别人才称得上明智，连尧帝都把它视为难事，古今都是如此。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《王临川集》卷六十九录文为底本，对照四库本。四库本「求为嗣，管遏密」较底本少「冢」「弦」；「知人则」后缺「哲」。底本语义完整，且「知人则哲」与《尚书》相合，照录。郑注的显达与败亡见唐代史传，原文对他言行目的的判断是作者分析。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7069#%E7%9F%A5%E4%BA%BA">《王临川集》卷69 · 知人</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7069">《临川文集》（四库全书本）卷69</a>：同卷对校录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%B0%9A%E6%9B%B8">《尚书·皋陶谟》</a>：「知人则哲」的出处。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

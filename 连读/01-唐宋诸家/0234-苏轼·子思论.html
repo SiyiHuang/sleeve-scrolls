@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>子思论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">子思论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">围绕性善、性恶的争论会怎样生长？苏轼从「道」和「立论」的区别，比较子思与孟子。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>孔子何以未尝立论</span></a></li><li><a href="#section-002"><span>立论何以引出争论</span></a></li><li><a href="#section-003"><span>儒家的外攻与内争</span></a></li><li><a href="#section-004"><span>性善、性恶与善恶混</span></a></li><li><a href="#section-005"><span>把性善立作靶子</span></a></li><li><a href="#section-006"><span>由日常能行之处说起</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">孔子何以未尝立论</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者夫子之文章，非有意于为文，是以未尝立论也。所可得而言者，唯其归于至当，斯以为圣人而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">文章：</span>言辞和著述。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">至当：</span>最恰当的境地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前孔子的言辞著述，并没有刻意作文的意思，所以他没有专门树立一套论说。可以说出来的，只在于他的言行都归于最合宜之处，这便是他成为圣人的理由。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">立论何以引出争论</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫子之道，可由而不可知，可言而不可议。此其不争为区区之论，以开是非之端，是以独得不废，以与天下后世为仁义礼乐之主。夫子既没，诸子之欲为书以传于后世者，其意皆存乎为文，汲汲乎惟恐其汩没而莫吾知也，是故皆喜立论。论立而争起。自孟子之后，至于荀卿、扬雄，皆务为相攻之说，其余不足数者纷纭于天下。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">由：</span>循着实行。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">汩没：</span>沉没，引申为湮没无闻。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">莫吾知：</span>即「莫知吾」，无人理解我。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子的道，可以循着它行，却难以穷尽它，可以述说，却不宜争论。他不争着作这种区区立论，也就不开辟争是非的端绪，因此其道得以独不废弃，留给天下后世作仁义礼乐的主宰。孔子死后，想著书流传后世的诸子都在作文上用心，急切地怕自己被埋没，无人知道，所以都爱立论。论说一立，争辩就生起来。从孟子以后直到荀子、扬雄，都竭力作互相攻击的论说，其余不必一一列举的人议论纷纷，遍于天下。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">儒家的外攻与内争</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>嗟夫！夫子之道，不幸而有老聃、庄周、杨朱、墨翟、田骈、慎到、申不害、韩非之徒，各持其私说以攻乎其外，天下方将惑之，而未知其所适从。奈何其弟子门人，又内自相攻而不决。千载之后，学者愈众，而夫子之道益晦而不明者，由此之故欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">田骈、慎到：</span>先秦思想家，《庄子·天下》将二人同列评议。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">所适从：</span>选择跟从哪一方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，孔子之道，不幸有老聃、庄周、杨朱、墨翟、田骈、慎到、申不害、韩非等人，各持自己的学说从外部攻击它，天下人正要因此迷惑，不知应归向哪一说。无奈孔门的弟子后学又从内部相互攻击，不能决出是非。千年以后，学习的人更多，孔子之道反而更晦暗不明，是不是因为这样呢？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">性善、性恶与善恶混</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔三子之争，起于孟子。孟子曰：“人之性善。”是以荀子曰：“人之性恶。”而扬子又曰：“人之性，善恶混。”孟子既已据其善，是故荀子不得不出于恶。人之性有善恶而已，二子既已据之，是以扬子亦不得不出于善恶混也。为论不求其精，而务以为异于人，则纷纷之说，未可以知其所止。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">三子：</span>孟子、荀子、扬雄。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">据：</span>占据、先提出一个论说的位置。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前三子的争辩，起于孟子。孟子说人的性是善的，所以荀子说人的性是恶的，而扬雄又说人性中善恶混杂。孟子既先占「善」的说法，荀子便不得不提出「恶」。人的性只有善恶，两人既已各据一端，扬雄也不得不提出善恶混杂。立论时不求精确，务求跟别人不同，这么纷乱的说法，就不知道到哪里才会停止。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">把性善立作靶子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且夫夫子未尝言性也，盖亦尝言之矣，而未有必然之论也。孟子之所谓性善者，皆出于其师子思之书。子思之书，皆圣人之微言笃论，孟子得之而不善用之，能言其道而不知其所以为言之名。举天下之大，而必之以性善之论，昭昭乎自以为的于天下，使天下之过者，莫不欲援弓射之。故夫二子之为异论者，皆孟子之过也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">微言笃论：</span>精微的言辞、切实的议论。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">的：</span>读 dì，射箭的靶子。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">援弓：</span>执弓、取弓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再说，孔子不曾谈性吗？也曾谈过，只是没有一条断然不变的定论。孟子所谓性善，都出于他所师承的子思之书。子思的书全是圣人精微而切实的论说。孟子得到它，却不会妥善运用，能说出那个道理，却不知道该用什么名目来表达。把天下这样大的人事都以性善论来断定，分明是把自己立作全天下的靶子，使经过的人无不想拿弓来射它。所以荀子和扬雄会作出不同的论说，都是孟子造成的。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">由日常能行之处说起</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若夫子思之论则不然，曰：“夫妇之愚，可以与知焉。及其至也，虽圣人亦有所不知焉。夫妇之不肖，可以能行焉。及其至也，虽圣人亦有所不能焉。”圣人之道，造端乎夫妇之所能行，而极乎圣人之所不能知。造端乎夫妇之所能行，是以天下无不可学。而极乎圣人之所不能知，是以学者不知其所穷。夫如是，则恻隐足以为仁，而仁不止于恻隐。羞恶足以为义，而义不止于羞恶。此不亦孟子之所以为性善之论欤！子思论圣人之道出于天下之所能行，而孟子论天下之人皆可以行圣人之道。此无以异者。而子思取必于圣人之道，孟子取必于天下之人。故夫后世之异议皆出于孟子。而子思之论，天下同是而莫或非焉。然后知子思之善为论也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">夫妇之愚：</span>平常夫妻即使愚昧。引文见《中庸》。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">与知：</span>参与理解，多少有所知。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">造端：</span>发端、起始。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">恻隐、羞恶：</span>怜人不幸、羞己之恶和厌人之恶。《孟子·公孙丑上》以二者为仁、义之端。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>子思立论却不这样。他说：「普通夫妇哪怕愚昧，也可知道一部分。至于深远精微之处，即使圣人也有不知道的。普通夫妇即使不贤，也可以实行一部分。至于深远精微之处，即使圣人也有做不到的。」圣人之道从普通夫妇能够做到的事发端，向上可至于圣人也不能尽知的境地。从普通夫妇能够做到的事开始，因此天下没人不能学；深远到圣人也不能尽知，因此学习的人不知它穷尽于何处。这样说来，同情怜悯足以成为仁的发端，仁却不止于同情怜悯；羞耻厌恶足以成为义的发端，义却不止于羞耻厌恶。这不也正是孟子立性善论的根据吗？子思说圣人之道出于全天下人能够实行的事，孟子说全天下人都能实行圣人之道，两者没有不同。然而子思把可以肯定的根据放在圣人之道，孟子把它放在全天下的人。因此后世的异议都从孟子的立论产生，天下人却都认可子思之论，无人非议。这样才知道子思善于立论。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文取维基文库《东坡全集》单篇，与四部丛刊《经进东坡文集事略》录文对读。底本「可由而不可知，可言而不可议」，对校录文作「可由而不可言，可知而不可议」，两说互易「言」「知」。本册采用底本，按可循行可述说、难穷尽不宜争辩理解。末节底本有「造端乎夫妇之所能行，是以天下无不可学」一组复沓，对校录文无，保留底本的完整论证层次。</p><p>苏轼说孟子的性善论出自子思，属于他对学说源流的推断。分节标题、注释、今译为本册所编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%AD%90%E6%80%9D%E8%AB%96">维基文库录文｜《子思论》</a>：原文底本</li><li><a href="https://www.shidianguji.com/book/SBCK205/chapter/SBCK205_50">四部丛刊《经进东坡文集事略·子思论》</a>：对校录文</li><li><a href="https://ctext.org/liji/zhong-yong/zhs">《礼记·中庸》</a>：核对所引夫妇与圣人章句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

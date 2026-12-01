@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="张载"/>
+<title>西铭 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">西铭</h1>
+  <p class="book-meta">北宋　张载</p>
+  <p class="book-intro">张载把天地视作父母，由共生关系说到照料孤弱、培养人才与安处死生。留意文中如何把事亲的伦理推广到天下。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>天地父母与民胞物与</span></a></li><li><a href="#section-002"><span>顺天地之性与事亲典故</span></a></li><li><a href="#section-003"><span>顺事天地与安于死生</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">天地父母与民胞物与</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>乾称父，坤称母。予兹藐焉，乃混然中处。故天地之塞，吾其体；天地之帅，吾其性。民，吾同胞；物，吾与也。</p><p>大君者，吾父母宗子；其大臣，宗子之家相也。尊高年，所以长其长；慈孤弱，所以幼其幼。圣，其合德；贤，其秀也。凡天下疲癃、残疾、茕独、鳏寡，皆吾兄弟之颠连而无告者也。于时保之，子之翼也；乐且不忧，纯乎孝者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">乾、坤：</span>《周易》中表征天、地的卦；此处取其生育万物之义。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">塞、帅：</span>塞指充满天地的气，帅（shuài）是主导之义。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">与：</span>同伴、同类。张载分别称人为「同胞」、称物为「吾与」。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">宗子、家相：</span>宗子是按宗法主持一族祭祀等事务的人，家相是辅佐其治家者。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">疲癃、颠连：</span>疲癃（lóng）指年老衰病，颠连指困顿流离。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">子之翼：</span>翼，敬慎、辅佐，此处指为人子者谨敬尽责。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>称乾为父，称坤为母。我这样微小，却融然处在天地之间。所以，充塞于天地之间的构成我的身体，主导天地之气的成就我的本性。天下的人都是我的同胞，万物都是我的同伴。</p><p>君主是天地父母主持宗族的继承人，大臣是这位宗子的家政辅佐者。敬重高龄者，便是以尊长之礼对待天地的长者；慈爱孤弱者，便是以爱幼之心对待天地的幼小者。圣人与天地之德相合，贤人则是天地所生的杰出者。天下一切衰病、残疾、孤单、丧偶的人，都是我们困顿无助的兄弟。此时保护他们，是为人子应尽的恭敬职责；乐于顺天而不忧，才是纯全的孝。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">顺天地之性与事亲典故</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>违曰悖德，害仁曰贼。济恶者，不才；其践形，惟肖者也。知化，则善述其事；穷神，则善继其志。不愧屋漏，为无忝；存心养性，为匪懈。</p><p>恶旨酒，崇伯子之顾养；育英才，颍封人之锡类。不弛劳而底豫，舜其功也；无所逃而待烹，申生其恭也。体其受而归全者，参乎；勇于从而顺令者，伯奇也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">济恶：</span>帮助、促成恶行。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">践形：</span>语本《孟子·尽心上》「惟圣人然后可以践形」。把禀受于天的本性落实于形体行为。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">屋漏：</span>屋内幽隐处。语本《诗经·大雅·抑》「尚不愧于屋漏」。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">恶旨酒：</span>恶（wù），厌恶。崇伯为鲧，子指禹。《孟子·离娄下》有「禹恶旨酒而好善言」。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">颍封人之锡类：</span>指颍谷封人颍考叔，见《左传·隐公元年》。他设法劝郑庄公与母亲复和。锡，赐予；锡类，推恩及同类。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">底豫：</span>到达欢悦。语本《孟子·离娄上》「瞽瞍底豫而天下化」。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">申生：</span>春秋晋献公太子，遭骊姬谗陷而死。待烹为比喻任人处置。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">参、伯奇：</span>参为曾参，《论语·泰伯》记他病危请门人检视手足。伯奇为传统传说中受父命放逐的孝子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>违背本性叫作悖德，损害仁道叫作贼害。助长恶行的是不成材的人；能在这形体中实践天赋本性的人，才与天地父母相肖。懂得万物变化，才能善于承续天地父母的事业；穷究神妙的根本，才能善于继承他们的志意。独处幽暗之处仍不惭愧，才不辱其所生；保存善心、涵养本性，才是勤勉不懈。</p><p>厌恶味美的酒，体现崇伯之子禹顾念奉养父母的心。培育天下英才，像颍考叔把孝心推及他人那样，使同类都受惠。勤劳而不懈怠，终于使父亲欢喜，这是舜的功夫。无处逃避，只待受死，这是申生的恭顺。体念从父母受来的身体，使它完整地归还的，是曾参吧；敢于服从、遵从父命的，是伯奇。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">顺事天地与安于死生</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>富贵福泽，将厚吾之生也；贫贱忧戚，庸玉汝于成也。存吾，顺事；没吾，宁也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">庸玉汝于成：</span>庸，取用、用以。玉，比喻磨炼培养；汝是向自己言说时的第二人称。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">没：</span>读 mò，死。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>富贵与福泽，是用来使我的生命丰厚的；贫贱和忧患，是用来像磨琢玉石一样成就我的。我活着，就顺从天地而奉事它；我死了，就安宁地归息。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为四库本《陕西通志》卷九十《西铭》录文，与维基文库独立篇录文及《北京大学预科文范》影印本互核，转简并加现代标点。两种录文都止于「没吾宁也」。王夫之《张子正蒙注》解释此篇旧题《订顽》，后改名《西铭》。它在《正蒙》中居《乾称》篇起首，本册收录铭文全篇。</p><p>《陕西通志》作「锡类」，独立篇录文作「赐类」，义同，依底本保留「锡」。底本及维基文库录文作「体其受」，而《北京大学预科文范》影印检索的转写作「体其爱」。上下文呼应曾参「身体发肤，受之父母」的传统解释，取「受」。「底豫」依底本文字，亦作「厎豫」。</p><p>篇中的宗法等级和申生、伯奇尽孝是张载据古事建立的伦理论证。历史叙述与伦理推论可分别考察。程朱一系常从「理一分殊」解释本文，认为共出于天地与具体关系的亲疏等差同时成立。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E9%99%9C%E8%A5%BF%E9%80%9A%E5%BF%97%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7090">《陕西通志》四库本卷九十</a>：底本，「西铭」条</li><li><a href="https://zh.wikisource.org/zh-hant/%E8%A8%BB%E9%A0%91">张载《西铭》</a>：维基文库独立篇对校</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/f/fe/NLC416-16jh007470-100653_%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%B8%E9%A0%90%E7%A7%91%E6%96%87%E8%8C%83.pdf">《北京大学预科文范》影印本</a>：对校</li><li><a href="https://www.shidianguji.com/zh/book/CCSYS025/chapter/1kxpmyl29wawv">王夫之《张子正蒙注·乾称篇上》</a>：查《订顽》《西铭》题名和王夫之注</li><li><a href="https://www.shidianguji.com/zh/book/NGJ892412000007397216442/chapter/1lwxq94qi1sfn">《文献通考》卷二百十</a>：经籍考《张横渠集》条，载「理一而分殊」解释</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

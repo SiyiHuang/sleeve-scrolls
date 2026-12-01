@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="唐甄"/>
+<title>潜书·格君 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">潜书·格君</h1>
+  <p class="book-meta">清　唐甄<span class="book-subtitle">从嘉靖与崇祯谈怎样进言</span></p>
+  <p class="book-intro">唐甄给嘉靖帝拟了一篇劝谏，又用崇祯朝的人事与财政说明劝谏要带着办法。文章最后将一部分责任归给只顾表明刚直的进言者。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从嘉靖所好进言</span></a></li><li><a href="#section-002"><span>借黄帝谈清静与治国</span></a></li><li><a href="#section-003"><span>设想世宗悦纳</span></a></li><li><a href="#section-004"><span>向崇祯提出可行的人选</span></a></li><li><a href="#section-005"><span>借平凉之行说明不得已</span></a></li><li><a href="#section-006"><span>两朝谏臣也有责任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从嘉靖所好进言</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>明之诸帝，难与言者，莫如世宗。然其刚敏之资，亦可为用，若道之有方，入之亦易。宗祀其父，虽为非礼，比于鲁之郊禘则相远矣，犹不失人子尊亲之意焉。当时之臣，可正正之，不可正置之，其勿以此受杖窜可也。至于好神仙，亦人情之常，且未尝以此废政。当时之臣，可止止之，不可止置之，其勿以此犯之可也。推其求仙之意，视人之谏我者，皆杀我者也；人之助我者，皆生我者也。以是之故，虽以严嵩之奸，已发其罪，犹爱而护之，盖德其生我也。其不可夺如是。虽舜禹复生，且拒其言而不纳，乃进谏者皆折以道学之恒言，固其所厌闻者也。其何能济？何不上言曰：诸臣皆非陛下之修玄也，臣惟恐陛下之不修玄也。清静者，道所居也，却尘非清，无欲为清；独处非静，不扰为静。日月照临，氛雾无障，清之象也；深渊冥冥，乔岳安安，静之体也。不清不静，则神不存而气偾，偏于所恶，偏于所嗜，是伐性之刃而败道之贼也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">世宗：</span>明世宗嘉靖帝。「宗祀其父」指其尊奉生父兴献王、议定祭祀名分一事。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">郊禘：</span>郊祭、禘祭。经学家多认为鲁国祭礼僭用天子礼。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">杖窜：</span>受杖责或被放逐。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">修玄：</span>这里指习修道家长生之术。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">气偾：</span>气机受损或逆乱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>明朝历代皇帝，最难向他进言的要数世宗。不过他刚强敏捷的禀赋也用得上，引导有方，劝谏便不难入耳。他把生父兴献王纳入宗庙祭祀，虽然不合礼，比起鲁国僭行郊禘之礼还差得远，也保留了做儿子尊敬父母的本意。当时的臣子，能纠正就纠正，不能纠正就暂搁一旁，用不着为此挨刑杖遭流放。喜欢神仙也是人之常情，他也未曾因此荒废政事。当时的臣子能劝止就劝止，不能劝止就先搁下，用不着在这件事上触怒他。揣摩他求仙的心思，他把劝阻他的人都看成想让他死，把帮助他的人都当成想让他活。因此严嵩虽奸，罪行已被揭发，他还爱护严嵩，因为感激严嵩助他求生。这心思如此难转，即使舜、禹再来，他也会拒听。不料进谏者又一味拿他本来就听腻的道学套话来驳他，怎能办成事？</p><p>为什么不这样上奏呢：「群臣都反对陛下修玄，我却只怕陛下不肯真正修玄。道寓在清静中。避开尘俗未必清，心无贪欲才叫清。一个人独处未必静，心不受扰才叫静。日月照临，没有雾气遮挡，这是清的样子。深渊幽深，大山安稳，这是静的样子。不能清静，精神便不能存守，气也随之乱了。好恶两端只要有所偏颇，就像伤害本性的刀、破坏道的贼。」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">借黄帝谈清静与治国</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>黄帝之遗书，胡云谷神？谷者神所栖也。胡云玄牝？玄者不暴也，牝者不雄也，大生之本也。绵绵若存，恒也；用之不勤，毋躁也。如是则神可以御气，气可以养形，形不坏而长生矣。符箓丹药，道之余也。庶人有身，天子有天下；庶人自养其身，天子以天下为身，兼天下以养身。黄帝治天下如治身，不使有疾害焉。于是总其兵师，与炎帝战于阪泉之野，三战而灭之；蚩尤作乱，行不由义，虔毒民生，举兵征之，禽蚩尤而诛之。当是之时，天下无害，百姓和乐，五谷丰熟，民人养育，日月不失其明，四时不失其序，风雨不失其时，灾害不生，嘉祥并至，麒麟来游，凤鸟来止。于是上帝嘉之，以为不负所托，予之长龄而上仙焉。是岂有异术哉，清静之所致也。陛下诚能学黄帝之道，居心玄漠，静专纯一，不以好恶扰其心，不以喜怒伤其体，上有黄帝之君，下必有风后力牧之臣。陛下垂拱于上，百官修职于下，兵革自强，远人畏服，无为而天下大治，岂复有边境之虞哉！臣闻真人者，逍遥物外，无求于人，不可强致者也。易曰「水流湿，火就燥」，言各从其类也。陛下诚能养心复性，群生并遂，是真人之契也。无俟旁求，必驾羽来朝，指授修治之方矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">谷神、玄牝：</span>语见《老子》第六章。唐甄借古代黄老的说法引出以下解释。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">用之不勤：</span>唐甄训为运用它时不急不躁。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">风后、力牧：</span>传说中辅佐黄帝的臣子。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">水流湿、火就燥：</span>语见《周易·乾·文言》，说明同类相感。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>「黄帝的遗书为什么称谷神？山谷是神栖息的所在。为什么称玄牝？玄是不粗暴，牝是不逞雄强。这是广生万物的根本。连绵不绝，仿佛存在，是说它恒久。运用它而不劳，是说不要急躁。这样，神便能驾驭气，气便能养护身体，身体不坏，便可长生。符箓丹药是道的末节。</p><p>平民有自己的身体，天子有天下。平民自己养身，天子把天下当作自己的身体，以整个天下来养身。黄帝治理天下，就像养护自己的身体，不让病害发生。他于是统兵在阪泉之野与炎帝作战，三战把他消灭。蚩尤作乱，行事不义，残害百姓性命，黄帝便兴兵征讨，擒获并诛杀蚩尤。当时天下没有灾祸，百姓和睦安乐，五谷丰收，人各有养。日月有光，四季有序，风雨适时，灾害不起，各种祥瑞接连出现，麒麟到来遨游，凤凰飞来栖止。上帝赞许黄帝，认为他没有辜负托付，赐他长寿，使他登仙。这哪里靠什么异术？都由清静而来。</p><p>陛下若真能学黄帝之道，把心放在冲淡无著的境地，专一沉静，不让好恶扰心，也不让喜怒伤身。上有黄帝一样的君主，下必有像风后、力牧那样的臣子。陛下垂衣拱手，百官尽本职，军队自然强盛，远方之人敬畏服从，不必多加干预而天下大治，还哪里会有边境的忧患？听说得道真人超然于世物，对人无所求，不能强求他们来。《周易》说，水趋向湿处，火趋向干处。意思是各自从其同类。陛下如果真能养心复性，使众生各遂其生，自然与真人相契。无须四处访求，真人一定会乘羽驾来朝，指点修身理政的办法。」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">设想世宗悦纳</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>世宗闻是言也，必心悦之，可以伐其竞躁之心，消其亢悍之气，而治理可徐进也。焉用矻矻戅言，使君臣之际至于两伤哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">徐进：</span>逐步得到推进。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">矻矻戅言：</span>一味执着、直挺生硬的话。矻，音 kū。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>世宗听到这番话，一定心中喜欢。这样就可以减去他急于求进的心，消解他高亢刚悍的气，治政之事也能逐步推进。何必偏要辛苦地说那些刚直生硬的话，以至君臣两方都受到伤害呢？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">向崇祯提出可行的人选</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>庄烈良于世宗，亦可为之君也。继位之始，罢太监镇守及织造之使，专将率以责効，节俭以足国用，此人臣见功之时也。乃使之治兵而兵无用，使之治赋而用不足，盗寇日张，国势日蹙。于是乃复用太监，横征无艺，此其计无所出、知其不可而为之，诚可悯也！乃当日之臣，不谅其不得已之心，不察其不可转移之故，守诗书之恒训，为无实之美言。第谓奄人不可用，加赋不可为，直言不可拒，虽有善用言者，将何以用之？此陈于太平无事之时，则为美言；言于危急存亡之日，则为敝屣矣。当是之时，若有明达国事之人，谓温体仁不可用，必举孰可为相者；谓杨嗣昌不可用，必举孰可执兵柄者；谓督镇无人，必举孰可以任将帅。其所举之人，进而问其计，明如指掌，实有可行，措之朝廷之上、攻战之场，朝受任而夕见功，则奸佞不攻而自去，横征不谏而自止矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">庄烈：</span>明崇祯帝。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">镇守及织造之使：</span>派宦官担任的地方镇守、督织等差遣。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">横征无艺：</span>横加征敛，没有限度。艺，此处作限度解。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">奄人：</span>阉人，指宦官。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">敝屣：</span>破鞋，比喻在当时毫无用处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>庄烈帝的禀赋比世宗好，也是可以有作为的君主。即位之初，他撤掉宦官镇守及督织等差遣，专任将领并要求实效，又节俭来充足国用。这本是大臣可以显出功效的时候。然而，让人整军，军队仍无战力。让人理财，财用依然不足。盗寇声势日盛，国势日渐窘迫。他于是又起用宦官，横征无度。这是无计可施、明知不可行还得做的处境，确实可叹。当时的臣子不体谅他出于不得已，也不查清为什么局面不能转移，只守着《诗》《书》的常训，说些好听却不能落地的话。他们一味说宦官不可用，赋税不可加，直言不可拒。哪怕遇上擅长采纳意见的君主，这些话又能怎么用呢？在太平无事时陈说，还称得上好话。在存亡危急时说，就不过是破鞋。</p><p>那时若有明晓国事的人，说温体仁不能用，就一定该举出谁能当宰相。说杨嗣昌不能用，就一定该举出谁能掌兵权。说督抚、总兵没有合适人选，就一定该举出谁可任将帅。让所举之人上前陈说计策，条理明白如指掌，且确实行得通。把他放到朝廷或战场上，早上受命，晚上已有可见的成效。这样奸佞无需攻击自然退去，横征无需劝谏自然停下。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">借平凉之行说明不得已</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>我常无食，有可从之而游平凉者，友皆沮之，以为道远难行，又所求不可知。我曰：二三友之爱我也至矣，我非不知此行之非计也，旦夕无炊，妻子饿死，故不得已而为此行也。诸君诚能为我谋食，不坐困以至于死，虽劝行亦不行也。沮者皆默然而止。当日之进言于庄烈者，皆不能救其死而徒沮其行者也，固益增其烦懑而惟恐其言之入耳也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">沮：</span>劝阻。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">坐困：</span>留在原处等待，以致陷入困境。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有一回我家没有粮食，有人可以让我随他去平凉。朋友都阻拦，说道路遥远困难，想求得什么也没有把握。我说：「几位朋友真心爱护我。我何尝不知道此行并非好办法？只是早晚都无米下锅，妻儿快要饿死，我才不得不走。几位若真能替我找到糊口的办法，不至于困守在家里等死，即使你们劝我上路，我也不会去。」劝阻的人便都默然不再说了。当年向庄烈帝进言的人，都是不能救他脱险而徒然阻拦的人，难怪只让他更烦闷，唯恐再听到这样的话。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">两朝谏臣也有责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>我观两朝之臣，无诱君之术，无取信之实，无定乱之才，无致治之学，纷纷然攻权奸，谪横政，彰君过以明己直，惟恐杖之不加于身而烟瘴之不得至也。何昧昧也！诗曰：如蜩如螗，如沸如羹。言虽忠直实，蜩螗沸羹也。是谓以暴益暴，以昏益昏，卒使明不得后亡，亦与有咎矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">诱君：</span>善用说理引导君主。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">烟瘴：</span>借指流放去的偏远地方。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">如蜩如螗，如沸如羹：</span>出自《诗经·大雅·荡》。像蝉虫嘈噪，像汤羹翻滚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我看这两朝的臣子，没有引导君主的方法，没有足以取信他的实际作为，没有平乱的才干，也没有使天下安定的学问。他们纷纷攻击弄权作奸的人，指斥苛政，揭扬君主的过错来证明自己刚直，唯恐挨不到杖、到不了流放的地方。何其糊涂！《诗经》说：「如蝉虫嘈噪，如羹汤沸腾。」他们的话虽说忠直，实际就是这样一片喧腾。这等于用暴躁加重暴躁，用昏乱加重昏乱，结果使明朝连延缓灭亡都办不到，当中也有他们的过失。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《潜书》下篇上篇题起讫录全文，另参照识典古籍所收传本。「兴献王」的括注入词注，叠字「驾[驾]」依句意录一「驾」。「无义[艺]」依原录校字用「无艺」，意为征敛没有限度。将「已直」按语意改为「己直」。文中关于黄帝的叙事从作者设辞理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/潛書/下篇上#格君">维基文库《潜书》下篇上</a>：本篇录文。</li><li><a href="https://www.shidianguji.com/zh/book/CADAL02091840/chapter/1mhb9r1wsxgyi">识典古籍《潜书》下篇上（二）</a>：下篇上分卷，可参看各本编排。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

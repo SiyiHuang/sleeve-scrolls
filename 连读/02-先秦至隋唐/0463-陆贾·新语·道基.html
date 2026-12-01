@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陆贾"/>
+<title>新语·道基 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">新语·道基</h1>
+  <p class="book-meta">西汉　陆贾</p>
+  <p class="book-intro">陆贾从天地生成万物说起，按传说中的圣王次第，叙述农业、居室、舟车、刑法、学校和典籍的形成。篇末集中讨论仁义如何联系天时、百姓生活和国家治理。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>天地生成，圣人成就</span></a></li><li><a href="#section-002"><span>圣人制人伦，农桑与居室渐备</span></a></li><li><a href="#section-003"><span>禹治水，奚仲兴舟车，皋陶立法</span></a></li><li><a href="#section-004"><span>从畏法到讲礼，立经又以乐正俗</span></a></li><li><a href="#section-005"><span>万物可用，圣人兼治情性</span></a></li><li><a href="#section-006"><span>亲近之行与治世之方</span></a></li><li><a href="#section-007"><span>仁义在人伦、政事和经典中的作用</span></a></li><li><a href="#section-008"><span>守仁义，各尽其力</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">天地生成，圣人成就</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>传曰：“天生万物，以地养之，圣人成之。”功德参合，而道术生焉。</p><p>故曰：张日月，列星辰，序四时，调阴阳，布气治性，次置五行，春生夏长，秋收冬藏，阳生雷电，阴成霜雪，养育群生，一茂一亡，润之以风雨，曝之以日光，温之以节气，降之以殒霜，位之以众星，制之以斗衡，苞之以六合，罗之以纪纲，改之以灾变，告之以祯祥，动之以生杀，悟之以文章。</p><p>故在天者可见，在地者可量，在物者可纪，在人者可相。</p><p>故地封五岳，画四渎，规洿泽，通水泉，树物养类，苞植万根，暴形养精，以立群生，不违天时，不夺物性，不藏其情，不匿其诈。</p><p>故知天者仰观天文，知地者俯察地理。跂行喘息，蜎飞蠕动之类，水生陆行，根著叶长之属，为宁其心而安其性，盖天地相承，气感相应而成者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">参合：</span>天、地、圣人三方面彼此配合。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">道术：</span>治理人与万物所依据的原则及方法。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">布气治性：</span>布散阴阳之气，使万物按其本性得到调治。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">斗衡：</span>北斗七星中的衡星，此也泛指用北斗辨定时序。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">六合：</span>天地与东西南北。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">文章：</span>可据以明白变化的有秩序的纹理或征象。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">可相：</span>可以观察。相，看察。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">四渎：</span>古代指江、河、淮、济四条水系。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">洿泽：</span>低洼积水之地，音 wū zé。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">诈：</span>这里指奇异、变动的一面。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">蜎飞：</span>小虫飞动的样子。蜎，音 yuān。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>传文说，上天生出万物，大地养育它们，圣人使它们各尽其用。天、地、圣人的功业和德化相配合，治理的原则和办法就产生了。</p><p>所以说，上天张设日月，排列星辰，使四季按时运转，调和阴阳，散布气息，顺理万物的性情，依次安置五行。春生、夏长、秋收、冬藏，阳气生雷电，阴气成霜雪。养育各种生灵，让它们有的繁茂、有的衰亡。用风雨润泽，用太阳照晒，用节气温养，用降霜使之凋零；借群星辨明位置，以北斗定下时序，在天地四方中包容万物，用有条理的纲纪统摄它们；用灾变促成改变，用祥兆作出告示，以生长和凋亡推动变化，又以有规律的文理启发人去理解。</p><p>所以天象可以看见，地势可以度量，事物可以记录，人的情状可以察看。</p><p>大地有五岳作为疆界，四渎划分地势，低洼水泽被划定，水泉得以贯通。各种植被滋养不同种类的生灵，容纳草木万根，使它们显露形态又保存精气，各种生灵于是得到生长，不违背天时，不改变物性，也不掩蔽事物的情状与奇变。</p><p>懂天的人仰看天象，懂地的人俯察地势。能行走呼吸、飞舞蠕动的东西，水生陆行的生灵，扎根长叶的草木，各得其所，心和性都得以安宁，大概是天地相承、气息互相感应而生成的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">圣人制人伦，农桑与居室渐备</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>于是先圣乃仰观天文，俯察地理，图画乾坤，以定人道，民始开悟，知有父子之亲，君臣之义，夫妇之别，长幼之序。于是百官立，王道乃生。</p><p>民人食肉饮血，衣皮毛；至于神农，以为行虫走兽，难以养民，乃求可食之物，尝百草之实，察酸苦之味，教人食五谷。</p><p>天下人民，野居穴处，未有室屋，则与禽兽同域。于是黄帝乃伐木构材，筑作宫室，上栋下宇，以避风雨。</p><p>民知室居食谷，而未知功力。于是后稷乃列封疆，画畔界，以分土地之所宜；辟土殖谷，以用养民；种桑麻，致丝枲，以蔽形体。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">图画乾坤：</span>将天地的形象划为图式，卦象也可归于此类。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">王道：</span>这里指圣王组织人伦与百官的政治秩序。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">行虫走兽：</span>行走的动物。虫是广义的动物名。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">上栋下宇：</span>上立屋脊正梁，下设屋檐。栋，屋脊主梁，宇，屋檐。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">封疆：</span>划定地界。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">畔界：</span>田地之间的边界。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">丝枲：</span>蚕丝与麻。枲，音 xǐ。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>先圣于是仰看天象，俯察地势，描画天地的法象，以此确立人间应遵循的道理。民众开始懂得父子间有亲情，君臣之间有道义，夫妇有分际，长幼有次序。于是百官设立，王道产生。</p><p>早先人们吃兽肉、饮鲜血，穿兽皮毛。到了神农，他以为靠虫兽难以养活众人，就寻找可吃的食物，尝各种草木的果实，分辨酸苦滋味，教人种食五谷。</p><p>那时人民住在野外和洞穴，没有屋室，与鸟兽共居一地。黄帝就砍树制成木材，建筑屋室，上立屋梁，下搭屋檐，用来遮挡风雨。</p><p>人们知道住屋、食谷，还不知道怎样提高劳作成效。后稷就设疆界、划田畔，按各地条件安排用地，开荒种谷来养育百姓，种桑植麻以取得丝麻，制衣遮身。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">禹治水，奚仲兴舟车，皋陶立法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>当斯之时，四渎未通，洪水为害；禹乃决江疏河，通之四渎，致之于海，大小相引，高下相受，百川顺流，各归其所，然后人民得去高险，处平土。</p><p>川谷交错，风化未通，九州绝隔，未有舟车之用，以济深致远；于是奚仲乃桡曲为轮，因直为辕，驾马服牛，浮舟杖檝，以代人力。</p><p>铄金镂木，分苞烧殖，以备器械，于是民知轻重，好利恶难，避劳就逸；于是皋陶乃立狱制罪，县赏设罚，异是非，明好恶，检奸邪，消佚乱。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">四渎未通：</span>江、河、淮、济水系没有疏通。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">济深致远：</span>渡过深水，到达远方。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">桡曲为轮：</span>弯曲木料做车轮。桡，音 ráo。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">浮舟杖檝：</span>乘舟用桨。檝，同“楫”。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">分苞烧殖：</span>暂从孙诒让所释，谓剖匏为瓢、烧制陶器。苞读如匏，殖读如埴。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">县赏：</span>把赏令公开。县，同“悬”。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">消佚乱：</span>消除放纵和混乱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>那时河流尚未疏通，洪水为害。禹开通长江、疏导黄河，使江河汇流，经过四大水系入海，大小水流相引，上下水道相接，百川顺着地势流，归到各自去处。百姓才得以离开高险之地，居住在平地。</p><p>山川沟谷交错，教令和风俗不能互通，各地隔绝，又没有舟车可用，不能渡深水、走远路。奚仲就弯木作车轮，取直木作车辕，驾马用牛，浮舟持桨代替人的肩负足行。</p><p>熔金刻木，剖葫芦做瓢，烧陶土做器皿，备下所需器具。于是人知道衡量轻重，爱便利、厌困难，避劳趋逸。皋陶就设置听讼的机构，规定罪名，公布奖赏，设立处罚，区分是非，表明何者可取、何者当戒，遏止奸邪，消除放纵混乱。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">从畏法到讲礼，立经又以乐正俗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>民知畏法，而无礼义；于是中圣乃设辟雍庠序之教，以正上下之仪，明父子之礼，君臣之义，使强不凌弱，众不暴寡，弃贪鄙之心，兴清洁之行。</p><p>礼义不行，纲纪不立，后世衰废，于是后圣乃定五经，明六艺，承天统地，穷事察微，原情立本，以绪人伦，宗诸天地，纂修篇章，垂诸来世，被诸鸟兽，以匡衰乱，天人合策，原道悉备，智者达其心，百工穷其巧，乃调之以管弦丝竹之音，设钟鼓歌舞之乐，以节奢侈，正风俗，通文雅。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">中圣：</span>中古的圣人。结合下文辟雍之制，王利器疑指周文王、周公等。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">辟雍庠序：</span>辟雍为古代天子行礼乐、教化之所，庠、序为古代学校。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">众不暴寡：</span>人多的一方不虐待人少者。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">五经：</span>在这里泛指被尊奉的经书。所指具体篇目随汉代传统而异。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">六艺：</span>此处与五经相连，可泛指古代典籍及其教习。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">原情立本：</span>推究事物情状，从根本确立治理原则。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">被诸鸟兽：</span>教化的影响延及鸟兽。被，读 pī。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">天人合策：</span>人的办法与天道相合。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人们懂得害怕法令，还没有礼义可循。于是在中古有圣人设立辟雍和庠序一类的学校教育，端正上下的仪节，阐明父子怎样以礼相待、君臣怎样按义相处，使强者不欺凌弱者，多数人不虐待少数人，弃绝贪婪鄙吝的心，发扬清明洁正的行为。</p><p>礼义不能施行，纲纪没有立起来，后世衰败，后来又有圣人制定《五经》，阐明《六艺》，上承天道、下理地事，穷究事务并明察细微，追究实情以树立根本，条理人伦，取法天地，编修篇章，传给后来世代，使教化及于鸟兽，用来纠正衰乱。人的办法与天道相合，根本道理都已具备。智者通晓这些用心，工匠尽其技巧，又以管弦丝竹的声响调和，安排钟鼓歌舞，用来节制奢侈、端正风俗，使人通习文雅。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">万物可用，圣人兼治情性</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>后世淫邪，增之以郑、卫之音，民弃本趋末，技巧横出，用意各殊，则加雕文刻镂，傅致胶漆丹青、玄黄琦玮之色，以穷耳目之好，极工匠之巧。</p><p>夫驴骡骆驼，犀象玳瑁，琥珀珊瑚，翠羽珠玉，山生水藏，择地而居，洁清明朗，润泽而濡，磨而不磷，涅而不淄，天气所生，神灵所治，幽闲清净，与神浮沈，莫不效力为用，尽情为器。故曰，圣人成之。所以能统物通变，治情性，显仁义也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">郑、卫之音：</span>郑、卫地方的音乐，古人常以其代表放纵的乐风。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">傅致：</span>附着，用在器物表面。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">琦玮：</span>珍异华美。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">翠羽：</span>翠鸟的羽毛。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">磨而不磷，涅而不淄：</span>磨了不会变薄，染了不会变黑。《论语·阳货》有相近说法。磷读 lín，涅读 niè，淄同“缁”。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">神浮沈：</span>同看不见的神妙变化一起升降、显隐。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后来世风放纵，又增加了郑、卫的声乐，百姓抛开根本事务追逐末业，各种技巧纷繁涌现，追求各异，于是增添雕饰刻镂，把胶漆、丹青、青黑、黄色和珍异的色彩装饰在器物上，用来满足耳目喜好，穷尽工匠的巧思。</p><p>驴、骡、骆驼，犀、象、玳瑁，琥珀、珊瑚、翠羽、珠玉，有的生在山中，有的藏在水下，各得相宜的环境。其中有些材料洁净明亮、光润细腻，磨而不薄，染而不黑。这些事物由天气生成，由神灵调理，身处幽静清洁之地，随神妙变化而浮沉，莫不能发挥效用，尽其本性制成器物。所以说由圣人成就。圣人因此能统摄事物、顺通变化、调理人的情性，并使仁义显明。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">亲近之行与治世之方</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫人者，宽博浩大，恢廓密微，附远宁近，怀来万邦。故圣人怀仁仗义，分明纤微，忖度天地，危而不倾，佚而不乱者，仁义之所治也。行之于亲近而疏远悦，修之于闺门之内而名誉驰于外。故仁无隐而不著，无幽而不彰者。虞舜蒸蒸于父母，光耀于天地；伯夷、叔齐饿于首阳，功美垂于万代；太公自布衣升三公之位，累世享千乘之爵；知伯仗威任力，兼三晋而亡。</p><p>是以君子握道而治，据德而行，席仁而坐，杖义而强，虚无寂寞，通动无量。故制事因短，而动益长，以圆制规，以矩立方。圣人王世，贤者建功，汤举伊尹，周任吕望，行合天地，德配阴阳，承天诛恶，克暴除殃，将气养物，明〔缺一字〕设光，耳听八极，目睹四方，忠进谗退，直立邪亡，道行奸止，不得两张，〔缺二字〕本理，杜渐消萌。</p><p>夫谋事不并仁义者后必败，殖不固本而立高基者后必崩。故圣人防乱以经艺，工正曲以准绳。德盛者威广，力盛者骄众。齐桓公尚德以霸，秦二世尚刑而亡。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">闺门：</span>家内。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">蒸蒸：</span>德行日日进进。此形容舜奉养父母诚孝。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">太公：</span>吕尚，又称姜太公、吕望。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">知伯：</span>春秋末年晋国知氏首领，又作智伯。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">席仁而坐，杖义而强：</span>以仁为坐席，以义为凭杖。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">明〔缺一字〕设光：</span>“明”后传本缺一字，《新语校注》不补。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">两张：</span>两方面并存、同时伸张。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">〔缺二字〕本理：</span>“本理”前两字传本缺失。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">杜渐消萌：</span>及早遏止事端，消除祸乱萌芽。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">并仁义：</span>靠近、依循仁义。并读 bàng。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">准绳：</span>准用来测平，绳用来定直。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人的心性可以宽广博大，也能细密入微，可以使远人归附、近人安定，使各国来归。所以圣人怀仁守义，辨明极细微的情状，推度天地的变化。遇险不致倾覆，安逸不致放纵，都是仁义在发挥治理作用。把仁义施行在亲近的人身上，疏远的人也会喜悦；在家中修养它，好名声就传到外面。仁没有隐而不显、幽而不彰的。虞舜诚笃奉养父母，美名显扬于天地；伯夷、叔齐饿死首阳，德美传给万代；太公从布衣升居三公，子孙世代享有能出千乘战车的诸侯爵位；知伯倚仗威势和武力，想兼并三晋，最终灭亡。</p><p>所以君子执道治理，循德行事，以仁为席而安居，凭义为杖而强健。他内心虚静，却能通达变动，作用广大。处理事务，因其不足而使之进长；凭已知的圆形制成圆规，用方尺定出方形。圣人治理天下，贤能者建立功劳，商汤举用伊尹，周王任用吕望，他们行为合于天地，品德配合阴阳，顺天诛恶，克制暴虐、消除祸患，养气育物；照临以光，听得到八方，看得见四面。忠诚受进用，谗毁被斥退，正直站立，邪曲就消失。行正道就能止住奸邪，两者不能同时伸张。依据事理，在祸乱初起时便堵住苗头。两处缺字只按上下文疏通。</p><p>筹谋不依凭仁义，后来必败；根基没稳就把建筑叠得很高，后来必倒。圣人用经艺预防混乱，工匠用水平和直线纠正弯斜。德行充盛的人威望远播，只靠力量的人凌驾于众人。齐桓公尊德而成就霸业，秦二世只崇尚刑罚而亡国。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">仁义在人伦、政事和经典中的作用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故虐行则怨积，德布则功兴，百姓以德附，骨肉以仁亲，夫妇以义合，朋友以义信，君臣以义序，百官以义承，曾、闵以仁成大孝，伯姬以义建至贞，守国者以仁坚固，佐君者以义不倾，君以仁治，臣以义平，乡党以仁恂恂，朝廷以义便便，美女以贞显其行，烈士以义彰其名，阳气以仁生，阴节以义降，鹿鸣以仁求其群，关雎以义鸣其雄，春秋以仁义贬绝，诗以仁义存亡，乾、坤以仁和合，八卦以义相承，书以仁叙九族，君臣以义制忠，礼以仁尽节，乐以礼升降。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">51　</span><span class="note-term">曾、闵：</span>孔子弟子曾参、闵损，以孝闻名。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">伯姬：</span>春秋宋共公夫人，以守礼见称。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">恂恂：</span>温恭谨慎的样子。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">便便：</span>音 pián pián，指从容善于应对。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">关雎：</span>雎鸠。这里也令人想到《诗经》首篇《关雎》。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">贬绝：</span>根据名分加以贬斥、断绝，指《春秋》的书法。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">存亡：</span>此处可指《诗》以仁义为准赞善、讥恶，彰示国家的存亡之理。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">九族：</span>与父系亲缘相关的亲族总称，历代所指不尽相同。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>行暴虐，怨恨就积聚；布施德政，功业就兴盛。百姓因德归附，骨肉因仁亲近，夫妇因义相合，朋友因义相互守信。君臣按义有序，百官按义各承其职。曾参、闵损因仁成就大孝，伯姬因义成就极坚贞的名节；守国者依仁使国家坚固，辅君者依义使君位不致倾倒。君以仁治理，臣凭义使政务平正；乡里以仁表现恭谨，朝廷以义使应对有度。女子以贞节显其行为，守志者以义彰显名声。阳气以仁生发，阴时以义收降，鹿鸣是以仁寻找同群，雎鸠以配偶有义而鸣求其雄。《春秋》以仁义判断何者该贬斥绝弃，《诗》以仁义明白存亡之理，乾坤以仁调和，八卦以义相承，《尚书》以仁理顺九族，君臣以义建立忠的准则，礼以仁成就节文，乐随礼的节次而升降。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">守仁义，各尽其力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>仁者道之纪，义者圣之学。学之者明，失之者昏，背之者亡。陈力就列，以义建功，师旅行阵，德仁为固，仗义而强，调气养性，仁者寿长，美才次德，义者行方。君子以义相褒，小人以利相欺，愚者以力相乱，贤者以义相治。穀梁传曰：“仁者以治亲，义者以利尊。万世不乱，仁义之所治也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">59　</span><span class="note-term">圣之学：</span>圣人奉行、教习的学问。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">陈力就列：</span>按照所能贡献的才力居于相应职位。《论语·季氏》有此语。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">行阵：</span>军队的行列、阵势。行，音 háng。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">次德：</span>把德行列入品评次序。传本文义较难确定。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">行方：</span>品行方正。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">穀梁传：</span>解释《春秋》的传著。四库提要注意到此处引书名可能与其成书年代有抵牾。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">利尊：</span>以合宜的礼义辅益、敬奉尊长。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>仁是道的纲纪，义是圣人之学。学习它的人明白，丧失它的人昏昧，背弃它的就灭亡。按能力担任职位，凭义成就功业。军队布阵，以德仁使它坚固，仗义使它强盛。调养气息、涵养性情，仁者可以长寿；有善才还须衡量德行，有义的人行为方正。君子凭义彼此称许，小人为利益互相欺骗，愚者以强力使各方混乱，贤者用义处理彼此关系。《穀梁传》说，仁用来理顺亲族关系，义用来敬奉尊长。历久而不乱，正是仁义治理的结果。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文采用维基文库《新语·道基》（传世章全文），核四部丛刊本和四库本，以及王利器《新语校注》。《四部丛刊》有“礼义独行”，校注从别本作“礼义不行”；四库在“穷事”“宗诸天地”“治”等处有缺文，今沿工作本之“察”“纂”“据”，这些补字也见王校。王校仍留“明〔缺一字〕设光”“〔缺二字〕本理”两处空缺，原电子底本用方框表示，本册改为“〔缺一字〕”与“〔缺二字〕”，未作补字。近代《新语校注》的原文、各家意见见校注书，不录长注。末引《穀梁传》年代问题可参四库提要；本册保留传世文本。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%96%B0%E8%AA%9E/01">《新语·道基》</a>：维基文库整理本，主要底本。</li><li><a href="https://zh.wikisource.org/wiki/%E6%96%B0%E8%AA%9E_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E4%B8%8A">《新语》四部丛刊本卷上《道基第一》</a>：复核传世文本、章界与旧本缺字。</li><li><a href="https://zh.wikisource.org/wiki/%E6%96%B0%E8%AA%9E_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7%E4%B8%8A">《新语》四库全书本卷上</a>：复核旧本异文与缺字。</li><li><a href="https://ivantsoi.myds.me/web/schoolebook/pdf/032094.pdf">王利器《新语校注·道基》</a>：对校关键字及存疑文句。</li><li><a href="https://www.shidianguji.com/zh/book/SK0000B/chapter/1kthxf0jrcs1s">《四库全书总目》儒家类一《新语》提要</a>：核末尾引《穀梁传》的传本与年代辨析。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王夫之"/>
+<title>宋论·真宗 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAbUAA8AAAAADBAAAAaDAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYdjGyAcSAZgDggAeAE2AiQDCgQGBYhGByAXJBgKGwYLUVRwAki+SODwLvNyiJYyxW3FDhllrGdFs0G+uVGv9Zng+drvd+7ufl9Ek2gWa2beGNIPEelUqnunk2w61fz975r+lp8fqb1fAB4QyvSSu6aQ3EtyA2FYmAmhpybcCHJ3v2cPkgSC2iqgiAKjjt77dLJNDtqDiALirzB5N2lr8N///7VW5y2eOBOJJmlCJVVCIy33f+TNW0nox3zFIi6dELckrO4m1EL0SAmZZznrRo2SC2mob/7U114JAbxMo4J4ysvJDRT7q5rC2lBsAmuTCAeKrsWtZZFLb2IErAkDoDAkiEv76SR9nCXcnDfiHBuFurSGM48htmSm28OjZzhlUsmZGLXhvLVURLp1/jhACAZGISKxidLIayL09tGxtko/aAL6UfIFvU/9JWsoGIhgqAQjLWgbtLWyWwWTWZLnLkNb6L0Va2QA4LRxuBoGd6yFZLs1h4cRIiLu0LH7vXr9il/rO1xL1hZXH7f0JKIGdWD27odTXd0U1KnTmyujxK34b5Bqr/Eah36dZvRQWGUSpsFoj+P1NtorYqvP1l/60dgaBkwcUiZ/fJ9BA5B8/nY82QAiC/j/ieLRQcmVvqkk7JbsouKqG0IOTBVzbgmrWOxCO4qFLJr1YBK6oKbhipFNrYv6yec3Z/5u+kMwnY3d3HPV8A7zfPEhcF1o1DevfUnvSoJmMyaam/RSmM6xBVuNYJTNYBZfmnvxtC4Us/88auk/l4sXYX/5FYmJDeclnrXilCw53HWUYjJOJEAKmxLjHhdSs2pwfdvSvieHPj26/phg0APwYa9GvIp9VGXMBe/0vJp6i0DaDRyAZOa6+I32pDcVllWVrCpZVbxy9Za1O9fuIuiKHL3cfanzQmdctUcnyg4u61/eMr8LdNZ92/Hk9Jvqx9UXGs5c0M7cFr47YNfRo9vPr7tLQPYm3mSWb162ZcmmkBXaw00D9X0NBCPjwYxpKWouba0lotsBuiPk/X6QPv3zlE7fXdMieTjOguxDBmVNOVQIZ0ABnzLZXfndlQNECWQlK8w4aBVlaRiswkm2z4Try5o5J8Noeeeyyrkd5PGZOct3GO1cvnjzCV1AGHyEg7ASch6K08OhHVeyYrk4Sleu374R8sFydOXQjqkbUMNFW7DA7lBwwI9sUUV116Dhir4NtQu7iJKUjEhPURWMFSznS86qCSYw8ZLaZL/GX+r91vnqUpxIEyVq5RxW0DJn49LVGzavXM5PndY/05CHnnDsYXh6IfduxM6iC+e1645E3s04SXh28c7F+xftJfwC2lNSHd9Sfr5Ne9u+3Zd2nCG8ECvZSbcU7U5aUXVtu3bf7pqrzUcI/LXgeCqMXhVHWejQjI8/xE0GI6w5XhyloHUHtdgYuEHvoEoMA1FyoHkHNVkes8w5SLgjhsVAKDOtZqJyvI7wAiKAnzjLfFeUbFEMgBMAlMPl9q44Oe2cdk47p53T3qnNQ2TW+kbm4wK1qLIBdfBPMqgeEUAFXGTFfi5HVTvfh4268+9o98+DmRdjaY9FJcq8AUgSRkDPAsAAGkhrhsoFkK7SAH4wQZJw12Bg1yD70RUCgAUgl3gQdFkPQa3+1IdCXd/6YZTrKnGHqvn5obD8P0TrRwAe9s/Ng6nxv68v6XAVUmomCWb+/z0QheJSeYlrWcaiP5aqiyuBZmAAH3MCiPEB7aBZKaS5qVSEEtyqsa1Gr3Qx7q3STZLfyhC1LNx5QsnN9axJUldV01RyuK7fF22ipCEGZY0YhquvouI5HywjNK/htEgzFbnZ16YY5onh/a9ZFGlqSkMHCOEK4/BMEcodRtE4SYjiskvV2QMjkmGh/OTm1LgMe2q6lNQZYoIR2Tb6XzAWbhncBmltVQ1hKznaCd0Y4SLtPVKM/FTJZjwLBbciNSuWchZ2tsZQyCPQmUSQMZp9z6ETaM659GXs209YqLjiOlAN5cGhOKHQNlRkyGMkal4hwBm36Ro6DMWhrS44VDz73qEbB87dutGdm65c2XRmDu2q83ncg7ahF6EdoGjqmPagwo/QHDukgb+f4SskqsO8cGcg2hGJ2NzMTPFIyvPF3m342qYjm9wX0WohC2eTsZ9YGZyO/YSzHzkuzYJ6V/x6Df30FACBTedWE4cc0pM6CTA70SvJo/yeLOweonXu7E7li0/0qVvKuYyU5Zmp8jzZoWD1R08EyBp1kC1VwqV8r//tzanpRfk8C0gP0ENwVwE=) format("woff2");unicode-range:U+4A44,U+2A8FB,U+2C8D9;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">宋论·真宗</h1>
+  <p class="book-meta">明末清初　王夫之<span class="book-subtitle">《宋论》卷三 · 全九篇</span></p>
+  <p class="book-intro">北宋真宗一朝，既有赐经书院、澶渊结盟，也有奉天书、行封禅。王夫之用这九篇讨论制度与判断如何相互作用。他从民间讲学补官学说起，先后追问边策为什么失机、寇准何以敢请真宗渡河、王旦又为何屈从真宗。后四篇转论官府勤俭与张弛、隐者的志行、为政者怎样学道择术，以及用罪名排斥异己的后果。第三篇肯定李沆慎听变法之议，第二篇又批评他放弃曹玮的西北建议，两处所论决断各有具体情势。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>一｜扶持私学与“伪学”之禁</span></a></li><li><a href="#section-002"><span>一（续）｜官学的范围与限制</span></a></li><li><a href="#section-003"><span>一（续）｜书院何以补官学之缺</span></a></li><li><a href="#section-004"><span>二｜先声夺人及曹玮之策</span></a></li><li><a href="#section-005"><span>二（续）｜攻瑕与西北形势</span></a></li><li><a href="#section-006"><span>三｜上书求变的私心</span></a></li><li><a href="#section-007"><span>三（续）｜局部利害与大臣之道</span></a></li><li><a href="#section-008"><span>三（续）｜治道一贯而用各异</span></a></li><li><a href="#section-009"><span>四｜渡河为何看似孤注</span></a></li><li><a href="#section-010"><span>四（续）｜寇准的内外凭借</span></a></li><li><a href="#section-011"><span>四（续）｜静镇须有缜密的准备</span></a></li><li><a href="#section-012"><span>五｜王旦为何随从真宗</span></a></li><li><a href="#section-013"><span>五（续）｜处置之道与受命之初</span></a></li><li><a href="#section-014"><span>五（续）｜宰相名位与进退之节</span></a></li><li><a href="#section-015"><span>六｜宋初宽简与治理张弛</span></a></li><li><a href="#section-016"><span>六（续）｜三代礼制与宽简的实际功用</span></a></li><li><a href="#section-017"><span>六（续）｜聚财、用财与俭勤之弊</span></a></li><li><a href="#section-018"><span>七｜隐士的志行与品格</span></a></li><li><a href="#section-019"><span>七（续）｜魏野、林逋的取舍</span></a></li><li><a href="#section-020"><span>七（续）｜隐居的初志与求仕之嫌</span></a></li><li><a href="#section-021"><span>八｜不学无术与寇准的误读</span></a></li><li><a href="#section-022"><span>八（续）｜以学择术、以术行学</span></a></li><li><a href="#section-023"><span>九｜治小人须使罚当其罪</span></a></li><li><a href="#section-024"><span>九（续）｜山陵旧案与罗织之祸</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">一｜扶持私学与“伪学”之禁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>咸平四年，诏赐九经于聚徒讲诵之所，与州县学校等，此书院之始也。嗣是而孙明复、胡安定起，师道立，学者兴，以成乎周、程、张、朱之盛。及韩侂胄立伪学之名，延及张居正、魏忠贤，率以此附致儒者于罪罟之中，毁其聚讲之所，陷其受学之人，钳网修士，如防盗贼。彼亦非无挟以为之辞也。固将曰：“天子作君师，以助上帝绥四方者也。亦既立太学于京师，设儒学于郡邑，建师长，饩生徒，长吏课之，贡举登之，而道术咸出于一。天子之导士以兴贤者，修举详备，而恶用草茅之士，私立门庭以亢君师，而擅尸其职，使支离之异学，雌黄之游士，荧天下之耳目而荡其心。”为此说者，听其言，恣其辩，不核其心，不揆诸道，则亦娓娓乎其有所执而不可破也。然而非妨贤病国，祖申、商以虔刘天下者，未有以此为谋国之术者也。</p><p>孔子之教于洙、泗，衰周之世也。上无学而教在下，故时君不能制焉。而孔子以为无嫌。彼将曰：“今非周纲解纽之代，不得尸上天木铎之权也。”呜呼！佞人之口给，不可胜穷，而要岂其然哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">咸平四年：</span>宋真宗咸平四年，即1001年。此处“书院之始”是王夫之所论宋朝赐经与扶持私学的起点。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">九经：</span>唐宋经书的一种分类，通常以《易》《书》《诗》、三礼、春秋三传为九经。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">孙明复：</span>孙复，字明复，曾讲学泰山，以研治《春秋》著名。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">胡安定：</span>胡瑗，世称安定先生，曾在苏州、湖州讲学。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">周、程、张、朱：</span>周敦颐、程颢与程颐、张载、朱熹，宋代理学的重要人物。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">伪学：</span>南宋庆元党禁中对道学所加的贬称。王夫之将其与晚明限制书院的事并举。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">饩生徒：</span>饩（xì），供给粮食或日常所需。生徒，受业学生。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">雌黄：</span>本为矿物颜料，可用来涂改字迹，后比喻妄加评议。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">祖申、商：</span>效法申不害、商鞅的治术。虔刘，杀戮、残害。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">洙、泗：</span>鲁地的洙水和泗水，借称孔子讲学之所。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">木铎：</span>木舌金铃。《论语·八佾》以它比喻孔子宣扬教化的使命。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>咸平四年，真宗下诏，将九经赐给聚徒讲读的场所，把它们与州县官学等同看待，这是宋代书院的开端。此后涌现了孙明复、胡安定等人，尊师传学的风气确立，求学的人兴起，终于有周敦颐、二程、张载、朱熹学术的兴盛。到韩侂胄创出“伪学”名目，后世张居正、魏忠贤等人，大都用这一套把儒者牵连进刑狱，毁掉他们聚讲的场所，陷害从学的人，用禁制钳束有修养的读书人，好像防盗贼。他们也有一套说辞，无非说：“天子既是君主，也是教师，协助上天安定四方。京师设了太学，郡县设了官学，任命教官、给学生口粮，由地方长官考课，再由贡举进用，学术因此统一。天子督导士人、兴起贤才，制度已如此详备，何需民间士人私立门户，跟兼为君主和教师的天子抗衡，擅自取代他的职分，让支离的异学、妄加臧否的游士，迷惑天下耳目、动摇人心？”只听其话，任其能言善辩，不考察用心、不用道理衡量，还真像说得连贯、有充分依据，驳不倒它。然而不是忌贤误国、继承申不害商鞅办法以残害天下的人，不会把这当作治国方略。</p><p>孔子在洙水、泗水之间教学，是周朝衰败的时候。朝廷没有学术可传，教化兴于民间，所以当时君主无从限制，孔子自己也不觉得有所嫌疑。那些反对书院的人大概会说：“现在不是周朝纲纪解体的时代，不能擅居上天所授的教化职权。”唉，谄佞的人口舌灵巧，可以说个没完，细究要旨，哪真是这样？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">一（续）｜官学的范围与限制</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>三代之隆，学统于上，故其诗曰：“周王寿考，遐不作人。”然而声教所讫，亦有涯矣，吴、越自习文身，杞、莒沦于夷礼，王者亦无如之何也。若太学建于王都，而圻内为方千里，庠序设于邦国，而百里俭于提封；则春弦夏诵，礼射雅歌，远不违亲，而道无歧出；故人易集于桥门，士乐趋于鼓箧。迨及季世，上之劝之也不勤，而下有专师之函丈矣。况乎后世之天下，幅员万里，文治益敷，士之秀者，不可以殚计，既非一太学之所能容。违子舍，涉关河，抑立程限以制其来去，则士之能就学于成均者，盖亦难矣。若夫州县之学，司于守令，朝廷不能多得彬雅之儒与治郡邑，而课吏之典，又以赋役狱讼为黜陟之衡，虽有修业之堂，释菜之礼，而迹袭诚亡，名存实去，士且以先圣之宫墙，为干禄之捷径。课之也愈严，则遇之也益诡；升之也愈众，则冒之也愈多。天人性命，总属雕虫，月露风云，祗供游戏。有志之士，其不屑以此为学也，将何学而可哉？恶得不倚赖鸿儒，代天子而任劳来匡直之任哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">遐不作人：</span>见《诗经·大雅·棫朴》。作人，振起、培养人才。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">桥门：</span>古代太学门外环水，入学须经水上桥门，借指太学。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">鼓箧：</span>《礼记·学记》载“入学鼓箧”。鼓指击鼓，箧是书箱。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">函丈：</span>《礼记·曲礼上》讲席间距之称，后指老师的讲席。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">成均：</span>古代学校名，这里指中央官学太学。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">释菜：</span>以菜蔬祭告先师。黜陟（chù zhì），贬退和升迁。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">宫墙：</span>《论语·子张》中子贡以宫墙比喻孔子的学问，这里借指学校与儒学。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">劳来匡直：</span>语见《孟子·滕文公上》，指慰劳、招徕、匡正、引导。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>夏商周盛时，教育由上层统领，所以诗说：“周王寿长，怎会不培育人材？”然而政教能到的地方也有限，吴、越自有刺纹身体之俗，杞、莒按非周的礼俗行事，君王也奈何不了。那时王都兴建太学，王畿方千里，诸侯国设学校，每国的疆域百里或还不到。春天弹弦，夏天诵读，练礼射、唱雅乐，求学不会远离父母，所传的道始终一致。所以人容易聚到学校，士人乐于循礼入学受教。到衰世，在上的不勤于劝学，民间便有专门从师的讲席。况且后世天下广大，方圆万里，文治愈加普及，优秀士人数不胜数，哪是一所太学能容下的？求学要离家渡关河，学校又用限额课程限制学生进出，士人到中央官学求学，也就很难了。至于州县学校，交由郡守县令主管，朝廷无法广得文雅儒者担任地方官，考核官吏却拿赋税徭役和审理案件衡量升降。虽然有讲堂、有祭祀先师的仪式，都只留外形，诚意已亡，有名而无实。士人还会把先圣的学宫当作求官禄的捷径。统管得越严格，他们便越用欺诳相对，升进的人越多，冒充的人也越多。天人、性命的学问一概成了雕虫小技，月露风云之类只供游戏。有志士人不屑于以此为学，还能学什么？怎么能不依靠大儒，代替天子担任慰勉、招徕、匡正士人的职责呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">一（续）｜书院何以补官学之缺</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>君子于此，以道自任，而不嫌于尸作师之权者，诚无愧也。道不可隐而明之，人不可弃而受之，非若方外之士，据山林以傲王侯也；非若异端之师，亢政教以叛君父也。所造者，一王之小子；所德者，一王之成人。申忠孝之义，劝士而使之亲上；立义利之防，域士而使之靖民。分天子万几之劳，襄长吏教思之倦；以视抡文之典，不足以奖行，贡举之制，不足以养恬，其有裨于治化者远矣。</p><p>当四海一王之世，虽尧、舜复起，不能育山陬海澨之人材而使为君子。则假退处之先觉，以广教思，固其所尸祝而求者也。为君子者，又何愧焉？教行化美，不居可纪之功，造士成材，初无邀荣之志。身先作范，以远于饰文行干爵禄之恶习，相与悠然于富贵不淫、贫贱不诎之中。将使揣摩功利之俗学，愧悔而思附于青云。较彼抡才司训之职官，以诗书悬利达之标，导人弋获者，其于圣王淑世之大用，得失相差，不已远乎？</p><p>然则以书院为可毁，不得与琳宫梵宇之庄严而并峙；以讲学为必禁，不得与丹灶刹竿之幻术而偕行；非妒贤病国之小人，谁忍为此戕贼仁义之峻法哉？宋分教于下，而道以大明，自真宗昉；视梁何胤钟山之教加隆焉，其功伟矣。考古今之时，推邹、鲁之始，达圣王之志，立后代之经，以摧佞舌，忧世者之责也，可弗详与？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">万几：</span>君主日理的各项政务。几，机微或事务。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">抡文：</span>抡（lūn），选拔。抡文指用文章考试甄选士人。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">山陬海澨：</span>陬（zōu），角落。澨（shì），水边。山地角落和滨海地区。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">尸祝：</span>主持祭礼。这里引申为郑重祈求。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">富贵不淫、贫贱不诎：</span>化用《孟子·滕文公下》“富贵不能淫，贫贱不能移”。诎（qū），屈折。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">琳宫梵宇：</span>华丽的道观和佛寺。梵宇为佛寺，刹竿为寺院旗竿。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">何胤：</span>南朝梁学者，曾在钟山讲学。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有道德之人因此自任传道之责，不避擅居教师职分的嫌疑，实在问心无愧。道不应秘而不宣，所以阐明它。有志求学的人不应被弃置，所以接纳并教导他们。他们不同于占山林而傲视王侯的方外之士，也不同于抬高自己以抗拒政教、背叛君父的异端教师。他们培养的是君王治下的青年，教有所成的也是君王治下的成人。他们申明忠孝，勉励士人亲敬在上者。划清义利，让士人有所持守，能使百姓安宁。他们分担天子的万种事务，协助地方长官把教化做到位。仅考文章不足以奖励好的做法，贡举制度不足以养成人不贪进的操守，与之相较，民间讲学对治理教化的补益就大得多了。</p><p>天下统一时，即使尧舜再世，也无法亲将山隅海滨的人才培养为君子。借退处民间的先觉之士以广施教化，本是圣主祈求盼望的事。君子又有什么惭愧的？教导通行、风俗美好，他们不占可记载的功劳。培育士人、使其成材，起初也无求荣耀之心。先亲身做榜样，以远离假饰文辞品行、求官取禄的恶习，安然相处于富贵不能使其放逸、贫贱不能使其屈志的境地。如此能让揣摩功利、谋求进身的俗学之士感到愧悔，想要学高洁之士。比较那些甄选人才、司掌教训的职官，举着诗书挂上富贵显达的标靶，像打鸟一样引人猎取功名。两者对圣王改善世道的作用，成败得失岂不相差很远？</p><p>由此可见，主张把书院全毁了，竟连与华丽的道观、佛寺并立也不许。主张必禁讲学，竟连与炼丹和寺院立幡之类幻术一起行于世上也不行。除了妒贤误国的小人，谁忍立这种戕害仁义的严法？宋朝分一些教育之责给民间，使道大明，由真宗起，比梁朝何胤在钟山讲学的声势还隆盛，功绩真大！考察古今情势，推究孔孟私学的起头处，体会圣王的志向，为后世立一常法，以挫败谄人的舌辩，是忧虑世道的人应负的责任，能不详细查考吗？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">二｜先声夺人及曹玮之策</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉武帝之告匈奴曰：“南越王头已县阙下，单于能战，可来”，而匈奴远遁。是道也，齐桓公用之，逾卑耳，伐山戎，为燕辟地，然后南次陉亭，而楚人服罪。故曰：“不战而屈人之兵。”非不战也，战功成于彼，而威自伸于此也。中国之自寻兵也，则夷狄必乘之以讧。非徒晋之八王争而刘、石起，即汉、唐之始，汉夷秦、项而冒顿益骄，唐平僭伪而突厥方骋。何也？斗不出于其穴，知其力之已疲也。若夫胥为夷狄矣，强弱之情势虽辽绝而不相知，抑以其意揣而类推之。谓犷戾驰突无制之勇，风飘雨骤而不可御者，彼犹我也。中国能以其长，破其阻，歼其众，得其君长，郡县其部落，则我亦犹彼，而何弗惴惴焉？志曰：“先人有夺人之心。”非夺之于方战之谓也。夺之于未战之前，不战而屈，即战而已先馁，其衄败可八九得矣。</p><p>李继迁死，德明嗣立，曹玮上言：“国危子弱，愿假精兵擒德明送阙下，复河西为郡县。”此一时也，固宋室兴替之大机；而庸主具臣畏葸偷安，猥云德致，拒玮之谋，降诏招抚。悲夫！宋之自折入于西北，为千古憾，虽有虎臣，其将如之何哉！玮之为将，非徒言无勇，徒勇无谋，稽其后效，概可睹矣。世为勋臣，宋抑待以肺腑，睥睨孤豚，游其几俎。诚假以精兵，推心授钺，四州斗绝一隅，孺子植根未固，功之夙成在玮心目闲，亦在天下后世心目闲也。德明知其不敌，且敛手归朝，而听我之建置西陲，以掣契丹之右臂；百年逋寇，平以一朝，威震贺兰而声驰朔漠。固将曰：今之中国，非昔之中国也。耶律隆绪其敢轻举以向澶州胁盟要赂乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">南越王头已县阙下：</span>县通“悬”。汉武帝借平定南越的消息威慑匈奴，见《史记·匈奴列传》。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">卑耳：</span>山名，齐桓公救燕并北伐山戎时经过。王夫之用它类比对外用兵形成的威慑。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">陉亭：</span>齐桓公伐楚时驻军之地，见《左传》僖公四年。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">刘、石：</span>刘渊和石勒，西晋末北方政权兴起的代表人物。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">先人有夺人之心：</span>先发可以动摇对方意志。《左传》昭公二十一年引此语。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">李继迁：</span>党项首领，卒后由子李德明承继。李德明之子李元昊后来建西夏。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">曹玮：</span>北宋名将曹彬之子，长期任职于西北边地。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">授钺：</span>授予象征军权的斧钺，指委任统军。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">耶律隆绪：</span>辽圣宗。其年幼即位，早期由母萧太后摄政。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉武帝曾告匈奴：“南越王的首级已悬在宫阙之下，单于能战，可以来战。”于是匈奴远遁。齐桓公用过这个办法。他越过卑耳山，攻伐山戎，为燕国开辟土地，然后南行驻于陉亭，楚人认罪服从。所以说“不交战就降服对方军队”。并非没有交战，是在别处建立战功，威名自然传到这一边。中国若在境内互相兴兵，境外民族必乘乱进犯。不只是晋朝八王争斗，刘渊、石勒兴起。汉、唐的开端，汉打败秦、项，匈奴的冒顿越发骄横，唐平定境内割据者，突厥恰可驰骋。为何如此？见中国争斗不出自己的巢穴，就知道它的兵力已经疲惫。若同属于境外的族群，实力相差很大，彼此也不清楚，但会凭印象推断，认为悍勇无拘、突击像风雨般无从抵挡的人，和自己相像。如果中国能发挥长处，突破对方险阻，消灭其军众，俘得其首领，把其部落设为郡县，那我和他一样，怎不惴惴？古语说：“先敌一步，能夺敌心。”这说的不是开战时才夺其心。要在开战前便使其胆怯，于是不战而使之屈服，即使交战，对方也已先失锐气，其败衄几乎十有八九。</p><p>李继迁死，李德明继位，曹玮上言：“彼国危，继承人弱，愿拨给我精兵，擒得德明送至朝廷，把河西恢复为郡县。”这是关系宋室兴衰的一大时机。但平庸的君主、充位的大臣胆怯偷安，轻率自称用恩德便能招来，不采纳曹玮的计谋，颁诏招抚。可悲！宋朝自损力量而屈于西北，成了千古遗憾，即使有猛将，又能如何？曹玮为将，并非只会说话没有勇气，也不是只有勇气没有谋略，考察他后来功效就看得出。曹家世为功臣，宋朝又待他如心腹，使他瞧准孤弱的对手，从容处置。真给他精兵，放心交付指挥权，对方四州只是边远的角落，年轻的君主还没站稳。很快获胜，曹玮心里已经明白，后世天下人心里也都明白。李德明知不敌，便会束手归朝，听任我们在西境设治，以此牵制契丹的右翼。百年来未平的对手，一朝平定，威震贺兰，声传北方沙漠。对方一定会说，今日的中国不再是当年的中国了。耶律隆绪哪敢轻举军队进向澶州，威胁订盟、索取财物？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">二（续）｜攻瑕与西北形势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>善用兵者，欲其攻瑕也，而又不欲攻其已瑕者也。舍瑕而攻坚，则挫于坚，而瑕者亦玩。怯于坚而攻其已瑕，则胜之不足为武，而坚者谅其无能。夫唯处于瑕不瑕之闲，而乘瑕以破其坚，则足以震勍寇之心，而制之以气。李继迁之强狡，固契丹之所惮也。而暴死之顷，弱子抚不辑之众，人心离而无为之效死，以为坚而有瑕可攻，以为瑕而人知其坚，不知其瑕。则功一就，而震叠迄于遐荒，其必然之势矣。</p><p>且不但此也。宋之所以召侮于契丹者，气先苶也。昔之收巴蜀、入两粤、下江南，皆以众凌寡，乘其瓦解而坐获之。一试之白草荒原、控骑鸣镝之地，边声一起，而气已先夺。夫河西亦塞外矣，引置之凶危之地，而捷报以可就之功，则将视朔漠之骄子，亦犹是可走可馘之虏，气已先增十倍；而又得李氏数世之积，以使趋利而争进。且以士为吾士，人为吾人，士马为吾士马，使若玮者抚而用之，渡一苇以向云中，则幽、燕在其股掌，南取甘、凉，内撤延、环之守，关中固而汴、雒得西面之屏藩。何至澶州之警一闻，盈廷项缩，遽欲走金陵，走巴、蜀，为他日海门窜死之嚆矢哉？</p><p>玮谋不行，德明之诏命一颁，而契丹大举之师逾年即至，其应如响，而宋穷矣。况德明不翦，延及元昊，蕞尔小丑，亢为敌国，兵衄将死，趣奉金缯，祸迄于亡而不已。一机之失，追救末繇。呜呼！谋国如斯，孰谓宋有人邪？周莹、王继英之尸位中枢，不足责也。张齐贤、李沆之咎，又奚辞哉？沆之言曰：“少有忧勤，足为警戒。”此士燮内宁外患之邪说也。沆者，宋一代柱石之臣也，而何是之述焉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">攻瑕：</span>乘对方可攻击的弱点。此处把内部有弱点而表面还称得上强的对手，和已经显露败势的对手分开。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">震叠：</span>震动而惧服。叠在此可读作畏惧。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">苶：</span>苶（nié），疲乏。这里指气势未交战已衰。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">控骑鸣镝：</span>驾驭战马，发射响箭，描写北方骑兵的作战环境。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">延、环：</span>延州与环州，北宋西北边防据点。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">海门窜死：</span>借南宋末帝昺和陆秀夫在崖山海战败亡，批评听到边警即主张迁避。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">元昊：</span>李元昊，李德明之子，1038年称帝，国号大夏。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">少有忧勤：</span>李沆意在使人保持忧患与勤勉。作者在此批评借外患警戒国内，第三篇则肯定李沆处理改革建议的审慎。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">士燮：</span>春秋晋臣范文子，名士燮。《左传》载其曾借外患论国内警惕。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>善于用兵的人想攻取弱点，又不愿打早已全不堪一击的人。弃有缺口的去进攻坚强的目标，不但为坚强者挫折，有缺口的也会轻慢你。畏惧坚强的，只攻已经弱的，即使胜了也显示不了武力，坚强者知你其实无能。只有目标处在似有弱点、又非尽弱之间，乘其弱点破掉表面的坚强，才能震撼强敌的心，用气势制住他。李继迁强悍狡猾，契丹本就忌惮。他猝死时，柔弱的儿子领着并不团结的众人，人心离散，无人为之拼死。说它坚强，又有弱点可攻。说它有弱点，外人还只知道它坚强，不知漏洞何在。取胜一次，震动直到遥远的边外，这是必然的势头。</p><p>还不止如此。宋招契丹欺侮，是先已气弱。从前收巴蜀、入两粤、下江南，都是以众凌寡，乘对方瓦解而取胜。一到白草荒原、骑者张弓、鸣镝呼啸的地方试上一次，边境的消息一起，锐气已丧失了。河西也是塞外。把军士调到险地，报以轻易便可取得的胜利，他们便会看北方骄横的敌人也一样可以击走杀伤，斗志顿长十倍。再得到李氏几代积累的财力，使众人争先趋利，把对方士人、百姓和军马变成我们的，让曹玮那般的人安抚而任用。乘小舟渡河，趋向云中，幽燕即在掌握。向南取甘、凉，撤去内地延州、环州的防守，使关中稳固、汴洛得西面屏障。何至于一听说澶州有警，满朝大臣缩颈，急于逃往金陵、逃往巴蜀，给日后在海口逃死开先例？</p><p>曹玮的计谋不实行，给李德明的诏书一颁，第二年契丹大军就到，应验如回声，宋朝陷入困境。李德明未被消灭，延至李元昊，小小的叛乱首领对抗成了敌国。宋兵败、将领丧命，急拿金帛送去。灾祸一直到亡国还没停止。这次失掉时机，后来无法挽救。唉，如此谋国，谁说宋朝有才人？周莹、王继英占位于中枢却不称职，不必责怪，张齐贤、李沆的罪责，又如何能推辞？李沆说，稍有忧患劳勤，足以警惕防戒。这正是士燮借外患来保持内部安宁的谬说。李沆是宋朝一代的柱石大臣，怎么会说出这话？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">三｜上书求变的私心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡上书陈利病，以要主听，希行之者，其情不一，其不足听则均也。其一，大奸挟倾妒之心，己不言以避指摘，而募事外之人，讦时政之失，以影射执政，激天子以废置，掣任事者之肘而使去，因以得遂大奸之所怀。其一，怀私之士，或欲启旁门以幸进，或欲破成法以牟利，其所欲者小，其言之也大，而借相类之理以成一致之言，杂引先王之正训，诡附于道，而不授人以攻击。其一，小有才而见诎，其牙慧笔锋，以正不足，以妄有馀，非为炎炎娓娓之谈，不足以表异，徼幸其言之庸，而身因以显。此三者，皆怀慝之奸，訹君相以从己，而行其胁持者也。</p><p>非此，则又有闻君之求言也亟，相之好士也甚，踸踔而兴，本无定虑，搜索故纸，旁问涂人，以成其说；叩其中怀，亦未尝信为可行，而姑试言之，以耀人之耳目。非此，则又有始出田野，薄游都邑，受一命而登仕籍，见进言者之耸动当时，而不安于缄默，晨揣夕摩，索一二事以为立说之资，而掇拾迂远之陈言以充幅；亦且栩栩然曰：“吾亦为社稷计灵长，为生民拯水火者也”，以自炫而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">45　</span><span class="note-term">上书陈利病：</span>上奏陈述施政的利益和弊病。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">徼幸：</span>徼（jiǎo），求取。徼幸即侥幸求得。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">訹：</span>訹（xù），以言语诱惑、蛊动。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">踸踔：</span>踸踔（chěn chuō），跳跃。这里形容仓促而起、急于自见。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">一命：</span>初获任命或任命为低级官员。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>凡上书陈说利害，想使君主听从、希望照办的，用心各异，却同样不足以听。第一种是大奸怀着倾轧妒忌之心，自己不说以免遭指斥，就招局外人揭发时政过失，影射当政者，激使天子任免官员，掣肘办事的人使之离职，因而实现他私藏的意图。一种是怀有私心的士人，或想开旁门侥幸求进，或想破坏成法以牟利。所求很小，口气很大，拿相似之理拼成一贯的说法，夹引先王正确的教训，把私意伪装成符合正道，不给旁人留下攻击口实。还有一种略有才气却受抑，伶牙利笔于正用不足、于妄用有余，不作一场夸张动听的议论，便显不出比别人不同，想侥幸让主张被采用、自己因而显达。这三种都包藏坏心，引诱君相顺从自己，从而使他们被私意所控制。</p><p>另有人听说君主求言甚急，宰相很爱士人，便贸然兴起，原无定见，翻检旧纸，向路人打听，凑成主张。问他的内心，也不真信可行，姑且试说以炫耀人耳目。又有刚离田野、初到都市游宦的人，领到一个职位，登了仕籍，见进言者的话轰动一时，自己不甘缄默，早晚揣摩，找一两事当立论的材料，把陈腐迂远的旧话拣来以凑篇幅，还洋洋自得地说：“我也为国家谋划长远，为百姓救出水深火热啊！”不过自我炫耀罢了。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">三（续）｜局部利害与大臣之道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>非此，则抑有诵一先生之言，益以六经之绪说，附以历代之因革，时已异而守其故株，道已殊而寻其蠹迹；从不知国之所恃赖，民之所便安，而但任其闻见之私，以争得失；而田赋、兵戎、刑名、官守，泥其所不通，以病国毒民而不恤。非此，则有身之所受，一事之甘苦，目之所睹，一邑之利病，感激于衡茅，而求伸于言路。其言失也，亦果有失也。其言得也，亦果有得也。而得以一方者，失于天下；得以一时者，失于百年。小利易以生愚氓之喜，隐忧实以怵君子之心。若此者，心可信也，理可持也，而如其听之，则元气以伤，大法以圮，弊且无穷。而况挟前数者之心以诬上行私，而播恶下士者乎？故上书陈利害者，无一言之足听者也。</p><p>李文靖自言曰：“居位无补，唯中外所陈利害，一切报罢，可以报国。”所谓大臣者，以道事君。此可以当之矣。道者安民以定国，至正之经也。秉道以宅心而识乃弘，识唯其弘而志以定，志定而断以成，断成而气以静，气静而量乃可函受天下而不迫。天下皆函受于识量之中，无不可受也，而终不为之摇也。大矣哉！一人之识，四海之藏，非有道者，孰能不惊于所创闻而生其疑虑哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">六经：</span>《诗》《书》《礼》《乐》《易》《春秋》。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">衡茅：</span>横木为门的茅屋，指民间贫居。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">李文靖：</span>李沆，谥文靖，真宗初年任宰相。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">报罢：</span>对上报的建议批复不用，或取消所请。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>还有的人背诵一位先生的说法，加上六经的传述，引来历代制度的沿革。时势已不同，还守旧桩，道路已变，还去找虫蛀般的陈迹。从不知国所依靠、百姓所便利安适之事，只凭个人见闻争论得失。田赋、军事、刑名、官守上，对不通的硬以成见塞住，伤国害民也不在意。另有亲身接触过一事的苦乐、亲眼见过一地的利弊，在草野深受感动，想借进言说出来的。这些人的话真有错处，也真有对处。可对一地有利的，有害天下。对一时有利的，有害百年。些小好处容易讨得愚民欢喜，隐伏的忧患才会使君子胆惊。这种人的用心可信、道理有据，但若听从，国家的元气也会受损，大法也会毁坏，弊害无穷。何况那些怀前几类心思来欺君行私、把坏处播到士林的人？所以上书陈说利害者，没有一句该听。</p><p>李文靖自己说：“居这个位置没有什么补益，惟有朝廷内外所陈说的利害，一概回复而驳回，这可以报国。”所谓大臣，要用正道事奉君主，他做到了。道在安民而定国，是最公正不变的法则。守道来安顿本心，见识便宏广。见识宏广，志向就稳定。志向定，判断能果决。判断果决，心气就平静。心气平静，度量便容受天下而不迫促。天下尽在他的识量之内，无所不容，却始终不为所摇动。多么广大！一人的见识可以装下四海，若非有道，谁能不被不曾听过的话惊动，因而生出疑虑呢？</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">三（续）｜治道一贯而用各异</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫天下有其大同，而抑有其各异，非可以一说竟也久矣。其大同者，好生而恶死也，好利而恶害也，好逸而恶劳也。各守其大经，不能无死者，而生者众矣；不能无害者，而利者长矣；不能无劳者，而逸者达矣。天有异时，地有异利，人有异才，物有异用。前之作者，历千祀，通九州，而各效其所宜；天下虽乱，终亦莫能越也。此之所谓伤者，彼之所自全；此之所谓善者，彼之所自败。虽仁如舜，智如禹，不能不有所缺陷以留人之指摘。识足以及此矣，则创制听之前王，修举听之百执，斟酌听之长吏，从违听之编氓，而天下各就其纪。故陈言者之至乎吾前，知其所自起，知其所自淫；知其善而不足以为善，知其果善而不能出吾之圜中。蝉噪而知其为夏，蛩吟而知其为秋，时至则鸣，气衰则息，安能举宗社生民以随之震动？而士自修其素业，民自安其先畴，兵自卫其职守，贤者之志不纷，不肖之奸不售。容光普照，万物自献其妍媸，识之所周，道以之定。故曰：“天下之动，贞于一者也。”文靖之及此，迥出于姚元之、陆敬舆、司马君实之表，远矣。</p><p>前乎此者丙吉，后乎此者刘健，殆庶几焉。其他虽有煌炫之绩，皆道之所不许也。以安社稷不足，而况大人之正物者乎？有姚元之，则有张说；有陆敬舆，则有卢杞；有司马君实，则有王安石；好言而莠言兴，好听而讼言竞。唯文靖当国之下，匪徒梅询、曾致尧之屏息也；王钦若列侍从而不敢售其奸；张齐贤、寇准之伉直而消其激烈；所以护国家之元气者至矣。文靖没，宋乃多故，笔舌争雄，而郊原之妇子，不能宁处于枲园瓜圃之下矣。诗曰：“高山仰止，景行行止。”高者，不易攀也；景者，无有歧也；道之所以覆冒万物而为之宗也。岂易及哉！岂易及哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">54　</span><span class="note-term">百执：</span>百执事，即分掌各项政务的众官。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">编氓：</span>列入户籍的平民。先畴，先辈经营的田地。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">妍媸：</span>妍媸（yán chī），美和丑。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">天下之动，贞于一者也：</span>引《周易·系辞下》，说天下变化可依一贯的正道审察。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">姚元之、陆敬舆、司马君实：</span>唐代姚崇、陆贽及北宋司马光。元之为姚崇旧名，敬舆、君实分别为陆、司马之字。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">丙吉：</span>西汉宰相。刘健为明弘治朝重臣。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">高山仰止，景行行止：</span>引《诗经·小雅·车舝》。景行可解作大道，后常用来称贤者德行。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下有总体相同处，也各有不同，早就不是一句话能说尽的。总体相同的，是人都爱生恶死、好利恶害、爱安逸而恶劳苦。各依基本的常法，并非没有死亡，但活下来的多。并非没有损害，但利益得以持久。并非没有劳苦，但安逸得以普及。天有不同时令，地有各异出产，人有不同才能，物有不同用途。前人所制的规则，经过千年，通行九州，各就情势发挥所宜的作用。天下纵使乱过，终无法越此另立尺度。于此被当作伤害的，是彼处用来自保的。在此被当作好事的，是彼处走向败亡的原因。即使像舜那样仁、禹那样智，也不能不留缺点给人指斥。见识足以明白这些，就把创制交给先王，完善实施交给官吏，斟酌权衡交给地方长官，采纳与否听便于百姓，天下各归于自己的纲纪。因此当建言的人到眼前，我知道其说从哪儿起、从哪儿失度，知道它看似有善却不足为善，知道它真的有善却未出我的原则之内。蝉叫便知夏天，蟋蟀鸣便知秋天。时节至就响，气衰就停，怎么能把宗庙社稷、百姓举起来跟着震动？这样士人该修的各修，百姓安于旧有的田地，军士守各自职责，贤人心志不会纷乱，不贤者的奸谋卖不出去。光照遍各处，美的丑的自行呈现。识见周全，正道便安定。所以说，天下万变，要用不二的原则端正。李文靖能到这种境界，远超姚崇、陆贽、司马光。</p><p>在他以前的丙吉、在他以后的刘健，大约接近这样。其余虽功绩显赫，都不是此道赞许的，连安社稷都不足，何况德行深厚、能端正事物。有姚崇，便有张说。有陆贽，便有卢杞。有司马光，便有王安石。爱听议论，邪说随之兴起。喜欢听人上书，纷争之言便都竞出。只有李文靖当政时，不仅梅询、曾致尧闭口，王钦若身列侍从也不敢行奸，张齐贤、寇准刚直，却被消解了激烈之气。保护国家元气，他做到了极处。文靖一死，宋朝多事，笔舌争胜，郊野妇女孩子连麻田瓜圃下面也安处不得。《诗》说：“高山令人仰望，宽阔大道令人行走。”高是不容易攀及，大道是没有歧路。这是道覆盖万物并为它们根本的缘故。哪里容易企及！</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">四｜渡河为何看似孤注</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>澶州之役，寇平仲折陈尧叟、王钦若避寇之策，力劝真宗渡河决战，而日与杨大年饮博歌呼于帐中。故王钦若之谮之曰：“准以陛下为孤注，”其言亦非无因之诬也。王从珂自将以御契丹于怀州，大败以归而自焚；石重贵自将以追契丹于相州，诸将争叛而见俘于虏；皆孤注也。而真宗之渡河类之。且契丹之兵势方张，而饮谑自如，曾无戒惧，则其保天子之南归，而一兵不损，寸土不失，似有天幸焉，非孤注者之快于一掷乎？则钦若之谮，宜其行矣。</p><p>呜呼！盈宋之庭，铮铮自命者充于班序，曾无一人能知准之所恃，而惊魂丧魄，始挠其谋，终妒其功，高琼、杨亿以外，皆巾帼耳。后之论者曰：“准以静镇之也。”生死存亡决于俄顷，天子临不测之渊，而徒以静镇处之乎？则论者亦冯拯、王钦若之流匹，特见事成而不容已于赞美，岂知准者哉？无所见而徒矜静镇，则景延广十万横磨之骄语，且以速败，而效之者误人家国，必此言矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">61　</span><span class="note-term">澶州之役：</span>景德元年（1004）宋辽在澶州对峙，后订澶渊之盟。寇平仲即寇准，杨大年即杨亿。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">孤注：</span>赌徒输尽后孤注一掷的最后一笔赌本。此处为王钦若用来进谗的比喻。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">王从珂：</span>后唐末帝李从珂本姓王，从养父李嗣源改姓。王夫之在此用其本姓。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">皆巾帼耳：</span>巾帼本是古代妇女头饰。王夫之以之讥斥群臣畏缩，沿用当时的性别贬喻。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">十万横磨：</span>横磨，经过磨砺的军用刀。景延广以“十万口横磨剑”向契丹夸示军力，见《新五代史·晋臣传》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>澶州战役中，寇准驳倒陈尧叟、王钦若避敌的计策，力劝真宗渡过黄河与敌决战，自己每天跟杨亿在帐中饮酒博戏、高歌呼喝。因此王钦若进谗说：“寇准把陛下当成最后一笔赌注。”这话也不是全无缘由的诬陷。王从珂亲自将兵在怀州挡契丹，大败归来而自焚。石重贵亲自统军在相州追契丹，将领争叛，自己被俘。这都是押下最后一笔赌注，真宗渡河和它们相似。况且契丹兵威正盛，寇准饮酒取笑如常，毫不戒惧，却能保天子向南返回，未损一兵、不失寸土，像是天降的侥幸。岂不是押上全部赌注，快意一掷？那么王钦若的谗言能行，也就不怪了。</p><p>唉，宋朝满廷官员，号称刚明出众的站满朝班，除高琼、杨亿外，竟无人了解寇准的凭借，只是惊惶得丧魂失魄，起先妨碍他的计划，成功后又忌妒功劳，都像作者所贬称的妇人一般。后世议论说：“寇准以沉着镇定人心。”生死存亡决于顷刻，天子走到不可测的深渊边，只靠镇定就能处置吗？这样说的与冯拯、王钦若是一类，只因看见事成，不能不称赞，哪里了解寇准？自己无真见，只夸镇静，那景延广夸有十万把横磨刀的骄话反而加速失败，学他的人贻误身家国家，必定如此。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">四（续）｜寇准的内外凭借</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫静镇者，必有所以镇而后能静也。谢安围棋赌墅，而挫苻坚于淝水，非但恃谢玄北府之兵也。慕容垂、朱序、张天锡之撑持实久矣。夫平仲所恃者奚在哉？按事之始终，以察势之虚实，则洞若观火矣。愚者自不察耳。</p><p>观其形势，固非小有所得而遽弭耳以退也。乃增卅万之赂，遂无一矢之加，历之数十年，而无南牧之马。岂萧挞览之偶中流矢，曹利用之口给辩言，遂足戢其戎心哉？兵甫一动，而议和之使先至，利用甫归，而议和之使复来，则其且前且却、徜徉无斗志者，概可知也。契丹之灭王从珂也，石敬瑭为之内主；其灭石重贵也，杜威、赵延寿为之内主，契丹不能无内应而残中国，其来旧矣。此内之可恃者也。</p><p>且今之契丹，非昔之契丹矣。隆绪席十六州之安，而内淫于华俗；国人得志于衣锦食粱，而共习于恬嬉。至是而习战之将如休哥辈者，亦已骨朽。其入寇也，闻李继迁以蕞尔之小丑，陷朔方，胁朝廷，而羁縻弗绝；及其身死子弱，国如浮梗，而尚无能致讨，且不惜锦绮以饵之使安。宋之君臣，可以虚声恐喝而坐致其金缯，姑以是胁之，而无俟于战也。则挟一索赂之心以来，能如其愿而固将引去，虏主之情，将士之志，三军之气，胥此焉耳矣。故其攻也不力，其战也不怒，关南之士，亦可得则得，不得则已之本情；兵一动而使频来，和之也易，而攻之也抑无难。平仲知之深，持之定，特兵谋尚密，不欲昌言于众以启哓哓之辩论耳。使乘其不欲战之情而亟攻之，因其利我之和而反制之，甯我薄人，必胜之道也。平仲曰：“可保百年无事。”非虚语也。此外之可恃者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">66　</span><span class="note-term">谢安围棋赌墅：</span>谢安在淝水战前与谢玄下棋赌别墅，见《晋书·谢安传》。谢玄所统北府兵是东晋劲旅。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">卅万：</span>指盟约约定宋每年给付辽银十万两、绢二十万匹。卅（sà），三十。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">萧挞览：</span>辽将萧挞凛，史籍有不同译写。澶州对峙时中弩身亡。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">曹利用：</span>宋方议和使臣，代表真宗到辽军议定条款。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">杜威：</span>后晋降辽将领杜重威，避石重贵名讳时曾单称杜威。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">十六州：</span>石敬瑭割予契丹的燕云十六州。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">关南：</span>通常指瓦桥关、益津关、淤口关以南之地，后周曾自辽收复相关州县，辽在议和时意欲重取。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓静镇，一定有所凭借来镇局面，才能静得下来。谢安下围棋、以别墅为赌注，而在淝水击败苻坚，不只靠谢玄的北府军。慕容垂、朱序、张天锡等造成的内部抵牾，存在很久了。那么寇准所凭借的在哪里？考察事情的始终，看清形势虚实，便如看火一般明白。愚人自己不详察罢了。</p><p>看来契丹的形势，本不像只要占点小便宜就马上收敛退兵的。竟只增加三十万财物的岁币，他们就不再发一箭，接连几十年，没有南下放牧的军马。难道萧挞览偶然中了飞箭、曹利用靠利口辩说，就能抑制他们开战的心？宋军才动，议和的使者先到。曹利用刚回来，议和使者又来，辽军既想上前又想后退，徘徊不前，没有斗志，由此大致可知。契丹灭王从珂，有石敬瑭在内主持。灭石重贵，有杜威、赵延寿在内主事。辽军需要内应才能残害中原，由来已久。此战宋内无类似内应，这是内部可以依靠之处。</p><p>而且今日的契丹也不是往日的契丹了。辽圣宗耶律隆绪享有十六州的安定，国内沉溺中原的风俗，得意于穿锦衣、吃精粮，都习惯享乐。到这个时候，像耶律休哥那样久经战事的将领已经死去多年。他们来侵时，听说李继迁凭少数兵马攻陷朔方，胁迫朝廷，宋廷仍以羁縻相待。他本人死后，儿子弱，国势像浮草，还没能出兵讨伐，反而不惜拿贵重绢帛安抚。既能虚声恫吓宋君臣，不战而拿到金帛，就姑且胁迫他们，不必等待真的开战。原来是挟着索要财物的心来，得到想要的便会退去。辽主的想法、将士的心志、全军的士气都在这里。他们进攻不全力，交战也不激烈，对关南地面只是能要就要，得不到便罢的本意。一出兵便频繁派使者，议和容易，进攻他们也不难。寇准深知内情，拿得稳，只是军谋宜保密，不想公开说出来，引起喋喋争论。倘乘他们不愿打而及时进攻，趁他们盼我们求和而反过来制住他们，宁由我先迫近对方，便有必胜之道。寇准说“可保百年无事”，并非空话。这是外部可凭借之处。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">四（续）｜静镇须有缜密的准备</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>可恃之情形，如彼其昭著，六军之士，欢呼震野，皆已灼见无疑。唯钦若、尧叟、冯拯之流，闻边情而不警于耳，阅奏报而不留于目；挟雕虫之技，傲将吏而不使尽言；修鹄立之容，迨退食而安于醉梦；羽书洊至，惊于迅雷；金鼓乍闻，茫如黑雾；则明白显易之机，在指掌之闲，而莫之能喻。已而虏兵忽退，和议无猜，且不知当日之何以得此于契丹。则其云孤注者，虽倾妒之口，抑心所未喻，而亿其必然也。</p><p>故体国之大臣，临边疆之多故，有密用焉，而后可以静镇。密者缜也，非徒其藏而不泄也。得将吏之心，而熟审其奏报；储侦谍之使，而曲证其初终；详于往事，而知成败之繇；察其合离，而知强弱之数。故蹲伏匿于遐荒，而防其驰突；飞镝交于左右，而视若虻蠓；无须臾之去于心者，无俄顷之眩于目。其密也，斯以暇也；其暇也，斯以奋起而无所惴也。谢安石之称诗曰：“𬣙谟定命，远犹辰告。”命定于夙而时以告，猷斯远矣。夫岂易言静镇哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">73　</span><span class="note-term">羽书洊至：</span>插羽毛表示紧急的军事文书接连到来。洊（jiàn），再、屡。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">𬣙谟定命，远犹辰告：</span>见《诗经·大雅·抑》，“𬣙”即“訏”（xū），犹通“猷”。语见谢安称引，王夫之解作先定谋略、适时宣示。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>可以凭借的情势那么明显，六军将士欢呼震野，都已看得清楚、没有疑虑。只有王钦若、陈尧叟、冯拯那样的人，听了边境实情不警觉，阅了奏报像没看过。他们仗着玩弄文字小技，傲视带兵的军将和官吏，不许人把话说完。入朝装出像鹄鸟一样站得端直，退朝吃饭就堕进醉梦。军情急报接连而至，像听到迅雷吃惊，忽闻军中金鼓，眼前茫然黑雾。清楚容易辨认的时机，掌指间便看得出，却无一人明白。不多时辽军忽退，和议已定，他们还不知当时靠什么使契丹退让。他们说寇准是押一笔赌注，固是嫉妒之口，也是自己心里不懂却猜一定是那样。</p><p>所以体察国情的大臣，面对边疆多事，定有周密的办法，才能临事静镇。密指缜密，不单是藏而不泄。要得知将吏实情且详审报告，有侦察人员而能查证始末。要通晓旧事而知成败缘由，察看敌人分合而知其强弱。因而纵使对手蹲藏于荒远之地，也能防其驰突。飞箭在左右交错，也看成蚊蝇。没有片刻把这些事放在心外，临事也就没有一刻受眼前情势迷惑。因其缜密，所以从容，因其从容，奋起行动也不害怕。谢安曾称引《诗》说：“宏大的谋划要先定，远虑要及时说出来。”决策早定，时宜一到就宣示，谋划自然深远。哪里是轻易能说静镇二字的？</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">五｜王旦为何随从真宗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>王旦受美珠之赐，而俯仰以从真宗之伪妄，以为荧于货而丧其守，非知旦者，不足以服旦也。人主欲有所为，而厚贿其臣以求遂，则事必无中止之势，不得，则必不能安于其位。及身之退，而小人益肆，国益危。旦居元辅之位，系国之安危，而王钦若、丁谓、陈彭年之徒，侧目其去，以执宋之魁柄。则其迟回隐忍而导谀者，固有不得已于斯者矣。</p><p>真宗之夙有侈心也，李文靖知之久矣。澶州和议甫成，而毕士安散兵归农，罢方镇，招流亡，饰治平之象，弛不虞之防，启其骄心，劝之夸诞，非徒钦若辈之导以恬嬉也。钦若曰：“唯封禅可以镇服四海，夸示外国。”言诚诞矣。然而契丹愚昧，惑于禨祥，以戢其戎心者抑数十年。则旦知其不可，而固有不能遏抑者也。钦若、谓之奸，旦知之矣。陈彭年上文字，旦瞑目不视矣。钦若之相，旦沮之十年矣。奉“天书”而悒怏，死且自愧，激而欲披缁矣。然而终不能已于顺非从欲之恶者，于此而知大臣之不易于任也。</p><p>使旦而为孙奭，则亦可以“天岂有书”对也。使旦而为周起，则亦可以“毋恃告成”谏也。即使旦已处外而为张咏，亦可以乞斩丁谓争也。且使旦仍参政而为王曾，犹可以辞会灵宫使自异也。今既委国而任之我，外有狡虏，内有群奸，大柄在握，君心未厌，可以安上靖邦、息民弭患。而愤起一朝，重违上旨，虚位以快小人之速进，为国计者，亦难言之。故曰大臣不易任也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">75　</span><span class="note-term">王旦受美珠之赐：</span>真宗拟以天书祥瑞举行封禅，赐宰相王旦珍珠。王夫之从王旦怕去位后奸臣乘隙来解释其屈从。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">魁柄：</span>左右大局的权柄，指宰辅重权。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">毕士安：</span>宋真宗朝宰相，与寇准同在澶州事前后任事。</p>
+      <p class="note"><span class="note-index">78　</span><span class="note-term">封禅：</span>皇帝在泰山祭天、于附近山丘祭地，借以宣告功成。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">禨祥：</span>禨（jī），吉凶征兆。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">披缁：</span>披上僧人的黑衣，指出家。缁（zī），黑色。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">孙奭：</span>北宋经学家，以敢于对“天书”直言见称。周起亦曾谏真宗不要倚恃“告成”。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">张咏：</span>字复之，号乖崖，真宗时地方重臣。第八篇称张乖崖。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">会灵宫使：</span>主管会灵观、会灵宫事务的使职，真宗崇奉祥瑞时所设。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>王旦接受珍珠赏赐，就俯仰随顺真宗的欺妄。说他见财心迷而丢掉节操，是不了解王旦，也说服不了他。君主想做一件事，肯拿重礼收买大臣来办成它，这件事势必已经很难叫停。不答应，大臣便必然保不住职位。等他本人退下，小人更放肆，国家更危险。王旦居宰相之位，关系国家安危，王钦若、丁谓、陈彭年一伙正盯着他离去，好掌宋朝大权。他迟疑忍让，以至顺着谄媚的话去做，确实有这种不得已的处境。</p><p>真宗早有夸耀之心，李沆久已知道。澶州和议刚成，毕士安就让士兵归农，撤减地方军镇，招还流亡百姓，造成天下太平的景象，放松防备意外的措施，开启了真宗的骄心，鼓励他夸张欺妄。引他安闲自乐的也就不止王钦若等人。王钦若说，只有封禅能使四海畏服，让外国见识国威。这话确实荒诞。然而契丹人受吉凶征兆迷惑，据说收敛用兵之心也有几十年。王旦知道不可为，又确实不能遏止。王钦若、丁谓的奸邪，他本来清楚。陈彭年呈上文书，他闭眼不看。王钦若拜相，他阻止了十年。捧奉天书时郁郁不乐，到死还觉得羞愧，一度激愤到想披缁出家。然而他终究没能停止顺从君主错误和私欲的做法。从这里便能知道，大臣的职任实在不容易担当。</p><p>假使王旦处在孙奭的位置，也能反问上天哪会有书。身处周起的位置，也能进谏不可倚仗告成典礼。如果已经像张咏那样出任地方官，也能请求杀丁谓来抗争。要是仍像王曾那样担任参知政事，还可以辞去会灵宫使以表明自己的态度。如今国家已经把责任托付给我，外面有狡猾的敌国，朝内有一群奸佞，手里握着国家大权，君主对我尚未生厌，我还能安定君位和国家，让百姓休息，消弭祸患。如果只凭一时愤慨，严重违背君主意旨，空出职位，让小人称心地迅速升上来，替国家着想的人也难轻易说该这样做。所以说，大臣的职任不容易担当。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">五（续）｜处置之道与受命之初</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，旦之处此也，自有道焉。旦皆失之，则彷徨而出于苟且之涂，弗能自拔，其必然矣。澶州受盟纳贿之耻，微钦若言，君与大臣岂能无愧于心？恬然以为幸者，毕士安葸畏之流耳。旦既受心膂之托，所用雪耻而建威者，岂患无术哉？任曹玮于西陲，乘李德明之弱而削平之，以断契丹之右臂，而使詟于威，可决策行也。兵初解而犹可挑，戍初撤而犹可置，择将帅以练士马，慎守令以实岩邑，生聚教训，举天下之全力以固河北而临幽、燕，可渐次兴也。能然，则有以启真宗愤耻自强之心，作朝气以图桑榆之效，无用假鬼神以雪前羞，而钦若不能逞其邪矣。</p><p>如其才不逮，则其初膺爰立之命，不可不慎也。旦之登庸，以寇准之罢相也。钦若不能与同朝，则旦亦不可与钦若并用。乃钦若告旦以祥瑞之说，旦无以处之，而钦若早料其宜无不可。则旦自信以能持钦若，而早已为钦若所持。夫其为钦若持，而料其不能为异者，何也？相位故也。使旦于命相之日，力争寇准之去，而不肯代其位，则钦若之奸不摧而自折，真宗之惑不辨而自释，亦奚至孤立群奸之上，上下交胁以阿从哉？进退之际，道之枉直存焉，旦于此一失，而欲挽之于终，难矣！既乏匡济之洪猷，以伸国威而定主志；抑不审正邪之消长，以慎始进而远佞人；虽有扶抑之微权，而不容不诎。要而言之，视相已重，而不知其重不在位，而在所以立乎其位者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">84　</span><span class="note-term">生聚教训：</span>使人口和生产有所恢复，并施以训练。用《左传》“十年生聚，而十年教训”之意。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">桑榆：</span>日落余光所照之处，借喻较晚取得的成果。</p>
+      <p class="note"><span class="note-index">86　</span><span class="note-term">爰立：</span>用《尚书·说命上》“爰立作相”之语，指任命宰相。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>话虽如此，王旦在这时仍然有可行的办法。他都错过了，便必然迟回犹豫，走上敷衍苟且的道路，不能自拔。澶州立约、纳财的耻辱，即使王钦若不说，君臣难道能毫无愧色吗？安然以为侥幸的，是毕士安这一类怯懦的人。王旦既受君主心腹之托，要洗雪耻辱、建立威信，何患没有办法？委任曹玮守西部边疆，趁李德明力量弱时削平他，斩断契丹的右臂，使其畏服于威势，原可以定策实施。军队刚解散，还可招募。边防驻兵刚撤，还可恢复。选好将帅训练士卒战马，慎选守令充实险要城邑，让百姓繁衍，训练军民，动用全国力量巩固河北，进临幽州、燕地，这些事可以逐步举行。能这样，就能激起真宗因耻辱而自强的心，振作朝廷精神，在尚可补救的时候收效，无须假借鬼神洗雪前耻，王钦若也就不能施展邪说。</p><p>如果才力不足，起初接受册命为相时就不可不慎重。王旦获选拔，是由于寇准罢相。王钦若不能同寇准共事，那么王旦也不该同王钦若并用。王钦若来向王旦说祥瑞的事，王旦没有办法处置，对方早已料定他不敢说不行。王旦自信能够牵制钦若，早已受对方牵制了。钦若为什么料定王旦不能持异议？因为宰相的位置。如果王旦被任命之日力争留下寇准，不肯接他的位置，王钦若的奸计不用摧折也会落空，真宗的迷惑不用辩论也会消解，王旦怎会孤立在一群奸佞之上，被上下共同胁迫，只好顺从？出仕退隐之际，关系到道义能否伸张。王旦在这里走错了一步，想在最后挽回就难了。他既缺乏救济国家、伸展国威、坚定君主心志的大计，又不考察正邪势力的消长，在开始任职时谨慎选择，远离佞人，即使仍有一点扶正抑邪的权力，也不得不屈服。归根结底，他看得太重的是宰相之位，没有明白其分量在于凭什么立在这个位置上。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">五（续）｜宰相名位与进退之节</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>宋之盛也，其大臣之表见者，风采焕然，施于后世，繁有人矣；而责以大臣之道，咸有歉焉。非其是非之不明也，非其效忠之不挚也，非其学术之不正也，非其操行之不洁也，而恒若有一物焉，系于心而不能舍。故小人起从而蛊之，巳从而玩之，终从而制之；人主亦阳敬礼而阴菲薄之。无他，名位而巳矣。夫君子乐则行，方行而忧，忧即违也；忧则违，方违而乐，乐又可行也。内审诸己，而道足以居，才足以胜，然后任之也无所辞。外度诸人，而贤以汇升，奸以夙退，然后受之也无所让。以此求之张齐贤、寇准、王曾、文彦博、富弼、杜衍诸贤，能超然高出于升沈兴废之闲者，皆有憾也。而旦适遇真宗眷注之深，则望愈隆，权愈重，所欲为者甚殷，所可为者甚赜；于是而濡轮曳尾以求济，而不遂其天怀，以抱愧于盖棺，皆此为之矣。</p><p>呜呼！世教之衰，以成乎习俗之陋也。童而习之，期其至而不能必得，天子而下，宰相而已。植根于肺腑，盘结而不可锄。旦之幼也，其父祐植三槐于庭，固已以是为人生之止境，而更何望焉。后世之人材所繇与古异也，不亦宜乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">87　</span><span class="note-term">濡轮曳尾：</span>用渡水时车轮泡水、尾巴拖水的形象，比喻力求渡过难关而进退牵滞。</p>
+      <p class="note"><span class="note-index">88　</span><span class="note-term">植三槐：</span>王祐在庭院种三棵槐树，期望子孙位至三公。古代以三槐为三公位的象征。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>宋朝盛时，大臣中很多人所表现出的风采传之后世。用大臣的道义来要求他们，却都有不足。并非不明是非、不诚于尽忠、治学不正或品行不洁，而是心里总像有一样东西放不下。因此小人一开始便诱惑他们，接着玩弄他们，最终控制他们。君主也表面敬礼，暗地轻视。那样东西就是名声地位。君子乐于合道而行就出仕，出仕后转为忧虑就离职。忧而离职，离职后又有合道可行之乐，还可以出仕。向内审察自己，道义足以立身，才能足以胜任，然后任用他，他就不推辞。向外度量同僚，有贤才可一起进用，有奸人可及早贬退，然后接受任命也不谦让。用这一标准看张齐贤、寇准、王曾、文彦博、富弼、杜衍诸贤，能否超然置身升沉兴废之外，人人都有遗憾。王旦恰逢真宗深加眷顾，大家对他的期望更高，权力更大，想做的事很多，能做的事却艰难复杂。于是他像车轮浸水、兽尾曳水那样勉强求渡，不能实现本来志愿，直到死还抱愧，原因都在这里。</p><p>唉，社会教化的衰败，造成了鄙陋习俗。从童年便受这种习惯影响，人人期望登上所能达到、又不能保证达到的最高处，就是天子之下的宰相。这个念头深植心里，盘结而不能拔去。王旦小时，他父亲王祐在庭院种下三棵槐树，俨然已经把做三公当作人生最高境界，还能有什么更高的期望？后世人才以此不同于古人，也就不足为奇了。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">六｜宋初宽简与治理张弛</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>宋初，吏治疏，守令优闲。宰执罢政出典州郡者，唯向敏中勤于吏事。寇准、张齐贤非无综核之才也，而倜傥任情，日事游宴；故韩琦出守乡郡，以“昼锦”名其堂；是以剖符为休老之地，而不以民瘼国计课其干理也。且非徒大臣之出镇为然矣。遗事所纪者，西川游宴之盛，殆无虚月，率吏民以嬉，而太守有“遨头”之号。其他建亭台，邀宾客，携属吏以登临玩赏，车骑络绎，歌吹喧阗，见于诗歌者不一。计其供张尊俎之费，取给于公帑者，一皆民力之所奉也；而狱讼征徭，且无暇以修职守；导吏民以相习于逸豫，不忧风俗之日偷，宜其为治道之螙也滋甚。然而历五朝、百馀年闲，民以恬愉，法以画一，士大夫廉隅以修，萑苇草泽无揭竿之起。迄乎熙宁以后，亟求治而督责之令行，然后海内骚然，盗夷交起。繇此思之，人君抚有四海，通天下之志以使各得者，非一切刑名之说所可胜任，审矣。</p><p>子曰：“一张一弛，文武之道也。”张弛之用，敬与简之并行不悖者也。故言治者之大病，莫甚于以申、韩之惨核，窜入于圣王居敬之道。而不知其病天下也，如揠苗而求其长也。</p><p>夫俭勤与敬，治道之美者也。恃二者以恣行其志，而无以持其一往之意气，则胥为天下贼。俭之过也则吝，吝则动于利以不知厌足而必贪。勤之亟也必烦，烦则责于人以速如己志而必暴。俭勤者，美行也；贪暴者，大恶也；而毙之流也，相乘以生。夫申、韩亦岂以贪暴为法哉？用其一往之意气，以极乎俭与勤之数，而不知节耳。若夫敬者，持于主心之谓也。于其弛，不敢不张以作天下之气。于其张，不敢不弛以养天下之力。谨握其枢机，而重用天下，不敢以己情之弛而弛天下也，不敢以己气之张而张天下也。故敬在主心，而天下咸食其和。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">89　</span><span class="note-term">昼锦：</span>韩琦在乡郡任官时所建昼锦堂，以富贵归乡之意命名。</p>
+      <p class="note"><span class="note-index">90　</span><span class="note-term">剖符：</span>分授符契，原为任官凭证，这里指任地方长官。</p>
+      <p class="note"><span class="note-index">91　</span><span class="note-term">遨头：</span>宋人对蜀地岁时出游时领头长官的称呼。</p>
+      <p class="note"><span class="note-index">92　</span><span class="note-term">萑苇：</span>萑（huán）与苇皆水边草木。用《左传》萑苻泽群盗故事，泛指盗寇藏身之地。</p>
+      <p class="note"><span class="note-index">93　</span><span class="note-term">熙宁：</span>宋神宗年号，1068—1077年。后文“熙、丰”兼指熙宁、元丰。</p>
+      <p class="note"><span class="note-index">94　</span><span class="note-term">一张一弛：</span>《礼记·杂记下》所载，原以弓弦收放比喻治道须有劳有逸。</p>
+      <p class="note"><span class="note-index">95　</span><span class="note-term">申、韩：</span>战国法术之士申不害、韩非。王夫之借指严酷督责之治。</p>
+      <p class="note"><span class="note-index">96　</span><span class="note-term">敬在主心：</span>王夫之把敬理解为君主的持心与把握时宜，借以区分督责别人和自我约束。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>宋初官场管理宽松，州县长官多从容闲适。宰辅罢职出任地方长官，只有向敏中勤于办地方事务。寇准、张齐贤并非没有统筹考核的才干，却洒脱任性，成日游宴。韩琦回乡做地方长官，还把自家厅堂命名为昼锦。这是把担任地方长官当作休养之所，不用百姓疾苦、国家大计来检验办理政事的成效。这种情形也不只出镇的大臣有。旧事记载，西川宴游之盛，几乎没有哪个月空过。太守带领吏民游乐，得了“遨头”的称号。修亭台、邀宾客、带下属登览游赏，车马往来不绝，乐声鼎沸，这些事在诗歌里屡见不鲜。算算宴饮陈设的花费，取给公库的全由百姓的力量供奉。官员连狱讼、赋役等本职事务也没空办。又带着吏民习惯安闲游乐，不担心风俗日益轻薄，照说危害治理该很深了。然而历经五朝一百多年，百姓安乐，法度统一，士大夫注重自己的节操，草泽之间没有揭竿而起的人。到熙宁以后急切求治，推行督责的命令，然后天下才骚动，盗寇与外患交作。由此想来，君主治理四海，通达天下人的心愿，使各得其所，确实不是一味讲以名责实、用刑惩治就能胜任的。</p><p>孔子说，一紧一松，是周文王、周武王治理天下的办法。张弛的运用，是说敬慎和宽简可以同时实行而互不妨碍。论治理最大的弊病，是把申不害、韩非的严酷考核偷偷放进圣王持敬的办法里。他们不知这会危害天下，正如拔苗想让它长高一样。</p><p>节俭、勤劳和敬慎是治理的美德。仗着俭、勤任意推行自己的意愿，又没有办法约束一味向前的意气，它们都会危害天下。俭过头便吝啬，吝啬就受利益驱动，不知满足，必然贪婪。勤过急便烦琐，烦琐就责别人赶快照自己的意愿去做，必然残暴。节俭、勤劳原是良好品行，贪婪、残暴是大恶，弊端却从追逐那些好处一步步生出来。申不害、韩非难道直接把贪暴当法度？他们只是凭着一往无前的意气，把俭和勤的手段用到极处，不知道节制。所谓敬，是约束并持守君主自身的心。到了松弛的时候，不敢不收紧，以振作天下的精神。到了紧张的时候，不敢不放松，以涵养天下的力量。慎重把握枢纽，不轻易动用天下人的力量，不敢因为自己心绪松懈就使天下松弛，不敢因为自己气势高涨就使天下紧张。因此君主能持敬，天下人都能享其和顺。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">六（续）｜三代礼制与宽简的实际功用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫天有肃，则必有温矣；夫物有华，而后有实矣。上不敢违天之化，下不敢伤物之理，则易简而天下之理得，固非外儒术而内申、韩者之所能与也。以己之所能为，而责人为之，且以己之所不欲为强忍为之，而以责人；于是抑将以己之所固不能为，而徒责人以必为。如是者，其心恣肆，而持一敬之名，以鞭笞天下之不敬，则疾入于申、韩而为天下贼也，甚矣！</p><p>夫先王之以凝命守邦而绥天下也，其道协于张弛之宜，固非后世之所能及。而得其意以通古今之变，则去道也犹近。此宋初之治，所以天下安之而祸乱不作者也。</p><p>三代之治，其详不可闻矣。观于聘、燕之礼，其用财也，如此其费而不吝；饮、射、烝、蜡之制，其游民也，如此其裕而不烦。天子无狗马声色玩好之耽，而不以宵旦不遑者督其臣民；长吏无因公科敛、取货鬻狱之恶，而不以寝处不宁者督其兆庶。故皇华以劳文吏，四牡以绥武臣，杕杜以慰戍卒，卷阿以答燕游，东山咏结缡之欢，芣苜喜春游之乐，皆圣王敬以承天而下宜乎人者。其弛也，正天子之张于密勿以善调其节者也。</p><p>宋初之御天下也，君未能尽敬之理，而谨守先型，无失德矣。臣未能体敬之诚，而谨持名节，无官邪矣。于是而催科不促，狱讼不繁，工役不损，争许不兴。禾黍既登，风日和美，率其士民游泳天物之休畅，则民气以静，民志以平。里巷佻达之子弟，消其嚣凌之戾气于恬愉之下，而不皇皇然逐锥刀于无厌；怀利以事其父兄，斯亦平情之善术也。奚用矫情于所不堪，惜财于所有馀，使臣民迫束纷纭，激起而相攘敚哉？易曰：“乾始能以美利利天下，不言所利。”不言利者，利之所以美也。内申、韩而外儒术，名为以义正物，而实道之以利也。区区以糜财为患者，守瓶之智，治一邑而不足，况天下乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">97　</span><span class="note-term">凝命：</span>用《周易·鼎》象辞“正位凝命”之语，指稳固天命。</p>
+      <p class="note"><span class="note-index">98　</span><span class="note-term">聘、燕：</span>诸侯外交聘问与宴饮。燕通“宴”。</p>
+      <p class="note"><span class="note-index">99　</span><span class="note-term">饮、射、烝、蜡：</span>乡饮酒礼、射礼、冬祭、岁终谢祭百物之礼。烝（zhēng），蜡（zhà）。</p>
+      <p class="note"><span class="note-index">100　</span><span class="note-term">皇华：</span>《诗经·小雅·皇皇者华》的简称，与《四牡》《杕杜》《卷阿》《东山》《芣苢》同见《诗经》。原文写“芣苜”，译文按通行篇名。</p>
+      <p class="note"><span class="note-index">101　</span><span class="note-term">锥刀：</span>用锥、刀之小比喻微薄之利。</p>
+      <p class="note"><span class="note-index">102　</span><span class="note-term">乾始能以美利利天下：</span>引《周易·乾·文言》，讲乾道创始万物，广施其利。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天气有肃杀，必也有温暖。植物先开花，然后结果。在上不敢违逆天的变化，在下不敢损害万物自身的理，就能以平易简约的方式顺应天下之理。表面尊儒、内里奉行申不害韩非之术的人做不到。自己能做，便责别人也做。甚至自己本不想做，勉强忍耐去做了，也拿它责别人。再下去，自己本来就不能做，却还白白责求别人必须做到。这样的人心里放纵任性，凭着一个敬字鞭打天下所谓不敬的人，迅速走入申、韩的路，成为天下的大害。</p><p>先王稳固天命、保守邦国、安定天下的道理，合于张弛的时宜，后世本来不能赶上。如果能够领会它的意思，用来贯通古今变化，就还离道不远。宋初的治理能够使天下安定、祸乱不作，道理就在这里。</p><p>夏商周三代的政事，详细情况已经听不到了。看聘问和宴飨的礼仪，用财这样多而不吝惜。看乡饮、射礼、冬祭和蜡祭的制度，让百姓游憩这样从容而不烦扰。天子不贪狗马、歌舞女色和各种玩物，但不以自己从早忙到晚的样子来督责臣民。长吏没有借公事摊派搜刮、收钱出卖司法裁决的恶行，但也不拿自己寝食不安来督责百姓。所以《皇皇者华》慰劳文吏，《四牡》慰劳武臣，《杕杜》抚慰戍卒，《卷阿》酬答宴游，《东山》咏叹成婚之喜，《芣苢》传出春游之乐。这些都是圣王对上以敬承顺天道、对下使人各得其宜的表现。放宽恰恰是天子勤勉于政事，善于调节张弛的结果。</p><p>宋初治理天下，君主未能尽敬的道理，却谨守先代典范，没有大的失德。臣下未能体会敬的诚意，却谨守名节，没有官员枉法。因而征租催税不急，狱讼不繁，劳役不伤民，争执也不盛。谷物收成了，风和日丽，就带着士民一道享受自然给予的舒畅，百姓心气安静，志意平和。巷里轻狂的年轻人也在安乐之中消去喧嚣欺凌的戾气，不再慌慌张张、无厌足地追逐蝇头小利，把取得的利益用来奉养父兄，这也是顺应人情的好办法。何必强求人做忍受不了的事，在钱财有余的地方一味吝惜，让臣民在紧迫约束中混乱，激得彼此争夺？《易》说，乾道开始生成万物，能够以好的利益利天下，却不明说施了什么利益。它不专谈利，利益所以美善。内用申、韩而外饰儒术，名义上以义匡正事物，实际上以利引导人。仅仅担忧花钱，是守着一个瓶罐的见识，治理一邑都不够，何况天下。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">六（续）｜聚财、用财与俭勤之弊</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫财之所大患者，聚耳。天子聚之于上，百官聚之于下，豪民聚之于野。聚之之实，敛人有用之金粟，置之无用之窖藏。聚之之心，物处于有馀而恒见其不足。聚之之弊，辇之以入者不知止，而窃之以出者无所稽。聚之之变，以吝陋激其子孙，而使席丰盈以益为奢侈。聚之之法，掊克之佥人日进其术，而蹈刑之穷民日极于死。于是而八口无宿舂，而民多穷瘠；馈餫无趋事，而国必危亡。然且曰：“君臣上下如此其俭以勤，而犹无可如何也。”呜呼！劳形怵心以使金死于藏，粟腐于庾，与耳目口体争铢两以怨咨。操是心也，其足以为民上，而使其赤子自得于高天广野之中乎？</p><p>夫官资于民，而还用之于其地，则犹然民之得也。贡税之入，既以豢兵而卫民，敬祀而佑民，养贤而劝民；余于此者，为酒醴豆边特赐之需，而用之于燕游，皆田牧市井之民还得之也。通而计之，其纳其出，总不出于其域，有宽之名，而未尝不惠。较之囊括于无用之地者，利病奚若邪？</p><p>子曰：“奢则不孙。”恶其不孙，非恶其不啬也。传曰：“俭，德之共也。”俭以恭己，非俭以守财也。不节不宣，侈多藏以取利，不俭莫大于是。而又穷日殚夕、汲汲于簿书期会，以毛举纤微之功过，使人重足以立，而自诧曰勤。是其为术也，始于晏婴，成于墨翟，淫于申、韩，大乱于暴秦；儒之驳者师焉。熙、丰以降，施及五百年，而天下日趋于浇刻。宋初之风邈矣！不可追矣！而况采薇、天保雅歌鸣瑟之休风乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">103　</span><span class="note-term">宿舂：</span>过一夜的舂米，此处形容一家连可留到次日的粮食也没有。</p>
+      <p class="note"><span class="note-index">104　</span><span class="note-term">馈餫：</span>餫（yùn），运送粮食。合指输送给养、军需。</p>
+      <p class="note"><span class="note-index">105　</span><span class="note-term">酒醴豆边：</span>醴（lǐ）为甜酒，豆为古代盛食器，边可参看礼器“笾”。</p>
+      <p class="note"><span class="note-index">106　</span><span class="note-term">奢则不孙：</span>见《论语·述而》。孙通“逊”，恭顺。</p>
+      <p class="note"><span class="note-index">107　</span><span class="note-term">俭，德之共也：</span>见《左传》庄公二十四年。共读为“恭”。</p>
+      <p class="note"><span class="note-index">108　</span><span class="note-term">簿书期会：</span>官府文簿及公事必须办成的期限。</p>
+      <p class="note"><span class="note-index">109　</span><span class="note-term">重足：</span>耸惧而不敢迈步。毛举纤微之功过指琐细罗列一切得失。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>财物最大的祸患，是一味聚敛。天子在上聚敛，百官在下聚敛，豪富在乡野聚敛。实际做法，是收走百姓用得着的金钱粮食，搁在派不上用场的仓窖里。聚敛的心态，是财物已经有余，仍老觉得不足。弊端是载货进来的不知道停止，暗中偷出去的无从追查。到后来，又以吝啬鄙陋激反子孙，使他们倚仗积蓄更加奢侈。这些聚敛的办法，让横征暴敛的奸人天天献出新手段，使触犯刑法的穷民天天被逼近死路。结果百姓一家八口没有隔夜的粮食，越来越多人穷困瘦弱。粮饷无法及时送到有事的地方，国家必走向危亡。君臣此时还说，上上下下已经如此节俭勤勉，竟然仍然没有办法。可叹他们劳神苦身，把金钱锁死在库里，让粮食烂在仓中，连自己的耳目口腹和身体也斤斤计较几铢几两，终至抱怨。抱着这颗心，够资格做百姓的长官，使百姓自在地生活在高天旷野之下吗？</p><p>官府从百姓那里取得财物，又把它用回当地，就仍是百姓所得。贡税收入用来养军保卫百姓，敬慎祭祀求福，供养贤者以劝勉百姓。除此以外，有余的钱购置酒饮、食器，备置特别赏赐，花在宴饮游乐，这些钱还是回到农牧、商贩等人手中。合起来看，收与支总没有出这个地区。虽有用度宽裕的名声，实际也有惠于百姓。同把财物全部收进无用之处相比，利弊如何呢？</p><p>孔子说，奢侈就会失于恭顺。他厌恶的是不恭顺，并非不够节省。《左传》说，俭是德行中的恭谨。节俭在于使自己恭谨，并非守财。不加调节也不疏通财货，过度囤积以求利，没有比这更不俭的了。又终日到深夜，急急忙忙处理账册公文，追索办事时限，连细微的功过也一件件列出，使人害怕得不敢移动脚步。自己还夸说这叫勤奋。这套方法从晏婴开始，到墨翟形成，在申不害、韩非那里走向极端，到暴秦造成大乱。有偏失的儒者又学习它。从熙宁、元丰以后，延及五百年，天下风气日趋浇薄苛刻。宋初的风气已经遥远，难以追回了，何况《采薇》《天保》中雅歌鸣瑟的美风？</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">七｜隐士的志行与品格</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>宋之以隐士征者四：陈抟、种放、魏野、林逋。夫隐，非漫言者。考其时，察其所以安于隐，则其志行可知也。以其行，求其志，以其志，定其品，则其胜劣固可知也。</p><p>抟之初，非隐者也。唐末丧乱，僭伪相仍，抟弃进士举，结豪侠子弟，意欲有为。其思复唐祚，与自欲争衡也，两不可知，大要不甘为盗窃之朱温、沙陀之部族屈，而思诛逐之；力不赡，志不遂，退而隐伏，乃测天地之机，为养生之术，以留目而见澄清之日。迨宋初而其术成矣，中国有天子，而志抑慰矣。闲心云住，其情既定，未有能移之者。而天子大臣又以处轩辕集者待抟，则不知抟也弥甚。但留其所得于化机之一端，传之李挺之、穆伯长以及邵氏。虽倚于数，未足以穷神化于易简而归诸仁义，则抑与庄周互有得失而不可废也。抟之所用以隐者在此。使其用也，非不能有为于世，而年已垂百，志不存焉，孰得而强之哉？</p><p>若种放，则风斯下矣。东封西祀，蹑屫以随车尘，献笑益工，䩄颜益厚；则其始授徒山中高谈名理者，其怀来固可知已。世为边将，不能执干戈以卫封疆，而托术于斯，以招名誉；起家阀阅，抑不患名不闻于黼座，诟谇交加，植根自固，恶足比数于士林邪！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">110　</span><span class="note-term">陈抟、种放、魏野、林逋：</span>四位北宋以隐闻名的人。此处种读Chóng，抟读tuán，逋读bū。</p>
+      <p class="note"><span class="note-index">111　</span><span class="note-term">沙陀：</span>唐末五代活跃于北方的族群，后唐、后晋、后汉开国君主均出自沙陀相关政治集团。</p>
+      <p class="note"><span class="note-index">112　</span><span class="note-term">轩辕集：</span>唐武宗、宣宗时期著名道士，有关故事多涉及养生方术。</p>
+      <p class="note"><span class="note-index">113　</span><span class="note-term">李挺之、穆伯长以及邵氏：</span>李之才字挺之，穆修字伯长，邵氏指邵雍及其一系。宋人常据此说象数之学的传承。</p>
+      <p class="note"><span class="note-index">114　</span><span class="note-term">东封西祀：</span>东至泰山封禅，西至汾阴祭祀后土。</p>
+      <p class="note"><span class="note-index">115　</span><span class="note-term">蹑屫：</span>屫（juē），同“屩”，草鞋。䩄（miǎn）颜，厚颜。</p>
+      <p class="note"><span class="note-index">116　</span><span class="note-term">阀阅：</span>世家家望。黼座，天子御座。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>宋朝因隐士之名受到征召的有四人，陈抟、种放、魏野、林逋。隐居不是一个可以随便说的名目。考察他们的时代，弄清为什么他们安于隐居，就能了解他们的志向和行为。根据行为寻求志向，又根据志向评定品格，孰优孰劣自然明白。</p><p>陈抟起先并不是隐士。唐末天下大乱，僭位的政权接连出现。陈抟放弃进士科考，结交豪侠青年，想有所作为。他究竟是想恢复唐朝，还是想自己争雄，两者都不能确定。大体是不甘心屈服于窃国的朱温和沙陀诸部，想诛逐他们。力量不足，志向未成，于是退而隐居，考察天地变化的机微，研求养生之术，想留着双眼看见天下澄清的一日。到了宋初，他的养生之术已成，中原有了天子，志愿也有所安慰。心境闲适，如云停驻，情志已定，没人能使他改移。天子大臣又按对待轩辕集的方式看待他，就更不了解陈抟了。他只把自己在造化机微上所得的一端，传给李挺之、穆伯长以及邵氏。这一门学问虽然倚重象数，未能由平易简约穷尽神妙造化，归本于仁义，但和庄周相较，各有得失，也不能废弃。陈抟之所以能隐在这里。如果用他，他并非不能有所作为，但年龄已近百岁，求用之志已不在，谁能勉强他？</p><p>至于种放，风节便低了。东去封禅、西去祭祀，他穿着草鞋追随御车尘土，越来越会陪笑，脸皮越来越厚。他起初在山上收徒，高谈名理，怀着什么心思，也就可知了。他家世代是边将，不能执干戈守边，却把手段寄托在隐居上以招取名誉。他出身世家，又不担心名声传不到君主耳中。遭到责骂非议，仍用力巩固自己的地位，怎么足以在士林中算数？</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">七（续）｜魏野、林逋的取舍</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>魏野、林逋之视此，则超然矣。名已达于明主，而交游不结轸于公卿；迹已远于市朝，而讽咏且不忘于规谏。质其义也，而安以无求；乐其情也，而顺以自适。教不欲施，非吝于正人也，以求己也。书不欲著，非怠于考道也，以避名也。若是者，以隐始，以隐终。志之所存，行则赴之，而隐以成。与抟异尚，而非放之所可颉颃久矣。</p><p>乃以其时考之。则于二子有憾焉。子曰：“有道则见，无道则隐。”云有道者，岂时雍之代，无待于我，但求明主之知以自荣哉？苟非无道，义不可辱，固将因时之知我不知而进退也。今二子者，当真宗之世，君无败德，相不嫉贤，召命已臻，受禄不诬；而长守荒山，骄称巢、许，不已过乎？前乎此者，郑云叟也；后乎此者，苏云卿、吕徽之也。皆抢攘之世，道在全身，而二子非其时也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">117　</span><span class="note-term">颉颃：</span>颉颃（xié háng），原指鸟上下飞翔，后比喻较量或相匹敌。</p>
+      <p class="note"><span class="note-index">118　</span><span class="note-term">有道则见，无道则隐：</span>《论语·泰伯》之语。见读xiàn。</p>
+      <p class="note"><span class="note-index">119　</span><span class="note-term">巢、许：</span>传说中的隐士巢父、许由。</p>
+      <p class="note"><span class="note-index">120　</span><span class="note-term">郑云叟：</span>唐末隐士郑遨。苏云卿与吕徽之分别为南宋、宋元之际以隐居闻名的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>魏野、林逋与种放相比，就超然多了。声名已到明主耳中，却不跟公卿结交。踪迹早离开市井朝廷，吟咏又不忘规谏。就义理说，他们安然无求。就性情说，他们随顺自适。不想施教，并非吝于帮助别人端正自身，而是要在自身有所求。不想著书，并非怠于考究道理，而是为了避开名声。这样的人以隐居开始，也以隐居终了。志向所在，行动便跟上，隐居的志节也就成了。他们志趣与陈抟不同，却远非种放能够相比。</p><p>从时代考察，我对这两人又有遗憾。孔子说，天下有道就出仕，天下无道就退隐。所谓有道，难道只指时世和美、国家无待于我的时代，只求被明主知道来荣耀自身吗？假如不是天下无道、道义不可受辱，便应该看当世是否了解自己来决定进退。这两人处在真宗时代，君主没有败德，宰相不嫉妒贤人，征召已经到了，接受俸禄也不是欺罔。他们却长守荒山，以巢父、许由自豪，不也太过分吗？在他们之前有郑云叟，之后有苏云卿、吕徽之。这些人都遇上纷乱的时代，道义在于保全自己，这两人所遇的时代却不同。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">七（续）｜隐居的初志与求仕之嫌</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>乃以实考之，抑有不足为二子病者。真宗召命下征之时，宋有天下方五十年，而二子老矣！江南平、太原下之去此也，三十二年尔。则二子志学之始，固犹在割据分争之日也。惩无定之兴亡，恶乱人之去就，所决计以自命者，行吟坐啸于山椒，耿介之志一定，而所学者不及于他。迨天下之既平，二子之隐局已就，有司知而钦之，朝士闻而扬之，天子加礼而愿见之，皆曰：“此隐君子也。”夫志以隐立，行以隐成，以隐而见知，因隐而受爵；则其仕也，以隐而仕，是其隐也，以仕而隐；隐且为梯荣致显之捷径，士苟有志，孰能不耻哉？伊、吕之能无嫌于此者，其道大，其时危，沟中之民，翘首以待其浣涤，故莘野、渭滨，非为卷娄集膻之地。若二子之时，宋无待于二子也。二子之才，充其所能为，不能轶向敏中、孙奭、马知节、李迪而上之也。一日晋立于大廷，无所益于丘山；终身退处于岩穴，无所损于培𪣻。则以隐沽清时之禄，而卒受虚声之诮，二子之所不忍为，念之熟矣。岸然表异，以愧夫炫孤清而徼荣宠者，抑岂非裨益风教以效于天下与来世哉！</p><p>君臣之义，高尚之节，皆君子之所重也。而要视其志之所存。志于仕，则载质策名而不以为辱；志于隐，则安车重币而不足为荣。苟非辱身贱行之伪士，孰屑以高蹈之名动当世而希君相之知乎？嗣是而后，陈烈以迂鄙为天下笑，邵康节志大而好游于公卿之闲，固不如周子之不卑小官，伊川之不辞荐召，为直伸其志而无枉于道也。存乎其心之所可安者而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">121　</span><span class="note-term">伊、吕：</span>伊尹与吕尚，相传伊尹起于有莘之野，吕尚在渭水之滨遇周文王。</p>
+      <p class="note"><span class="note-index">122　</span><span class="note-term">卷娄集膻：</span>语出《庄子·徐无鬼》。该篇以羊肉之膻使蚁群趋聚，比喻舜因德行而使百姓自然归附。这里借其譬喻，论隐处是否意在吸引世人。</p>
+      <p class="note"><span class="note-index">123　</span><span class="note-term">培𪣻：</span>培𪣻（pǒu lǒu），聚为小堆的土，亦作“培塿”。</p>
+      <p class="note"><span class="note-index">124　</span><span class="note-term">载质策名：</span>质通“贽”，携礼投见，策名是把姓名登记在任官名册。</p>
+      <p class="note"><span class="note-index">125　</span><span class="note-term">陈烈：</span>北宋以讲学与道德自持知名的学者，曾被召用。</p>
+      <p class="note"><span class="note-index">126　</span><span class="note-term">周子：</span>周敦颐。伊川指程颐，邵康节为邵雍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再从实际情形考察，又有不足以责怪两人的理由。真宗下命征召时，宋朝得天下不过五十年，两人已经老了。平江南、下太原，离这时也只有三十二年。他们初立志于学，原还在割据争战的时代。有感于兴亡无定，厌恶乱世之人仕退无常，便决意在山上游吟长啸，以清直之志立定一生，所学也不旁涉。等天下已平，他们隐居的定局已成，主管官员知道便敬重他们，朝士听说便褒扬他们，天子加礼求见，都称他们是隐居的君子。既凭隐居立志、成行，因为隐居被人知道，又借此领受官爵，那么他们的出仕是用隐居来求仕，隐居也就以出仕为目标。隐居竟成了登高位、取荣显的阶梯，士人只要真有志气，谁能不以为耻？伊尹、吕尚能无此嫌疑，是因为所行之道大，所处时局危急，陷于沟壑的百姓仰首等他们来洗涤疾苦。所以莘野、渭水之滨，不是借隐居吸引众人归附、求取爵禄的地方。魏野、林逋所处的时代，宋朝并不仰仗他们。即使充分发挥才干，也不能超越向敏中、孙奭、马知节、李迪。一天升上朝廷，无从增益丘山。终身退居岩穴，也不会减损小土丘。以隐居的名声换取清平之世的俸禄，最终招来徒有虚名的讥笑，是两人不忍做的，他们已想得透彻。这样毅然表明自己与众不同，使那些炫耀孤高来求荣宠的人惭愧，难道不也能有益于教化，造福当世和后代吗？</p><p>君臣的义分和隐居的高节，都是君子所重视的，关键看志向在哪里。立志出仕，携礼投谒、列名仕籍，也不以为耻。立志隐居，以安车和厚礼征聘，也不以为荣。如果不是做了辱身卑行的假士人，谁肯凭超脱尘世的名声打动世人，求得君主宰相赏识？从那以后，陈烈因为迂阔鄙陋为天下所笑。邵康节志向虽大，却喜欢同公卿交往。这比不上周敦颐不以担任小官为卑，也比不上程颐不推辞荐举征召。他们直接伸展自己的志向，不委屈道义。所要守的，只是自己内心能够安处的选择。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">八｜不学无术与寇准的误读</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>寇平仲求教于张乖崖，乖崖曰：“霍光传不可不读。”平仲读之，至“不学无术”而悟，曰：“张公谓我。”夫岂知其悟也，正其迷也？故善听言者之难，善读书者之尤难也，久矣。</p><p>班史云学，吾未知其奚以学也；其云术，吾未知其术何若也。统言学，则醇疵该矣；统言术，则贞邪疑矣。若夫乖崖之教平仲也，其云术者，贞也；则其云学者，亦非有疵也。奚以知其然邪？乖崖且死，以尸谏，乞斩丁谓头置国门，罢宫观以纾民命。此乖崖之术，夫岂摧刚为柔，矫直为曲，以希世免祸而邀荣之诡术哉？</p><p>术之为言，路也；路者，道也。记曰：“审端径术。”径与术则有辨。夹路之私而取便者曰径，其共繇而正大者曰术。摧刚为柔、矫直为曲者，径也，非术也。平仲不审乎此，乃惩刚直之取祸，而屈挠以祈合于人主之意欲，于是而任朱能以伪造“天书”进，而生平之玷，不可磨矣。抑亦徒为妖人大逆之媒，而己且受不道之诛，谪死瘴疠之乡。则其惩霍光之失者，祸与光等，而污辱甚焉。术不如其无术，故曰：其悟也，正其迷也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">127　</span><span class="note-term">霍光传：</span>《汉书·霍光金日磾传》。篇末论赞说霍光“不学亡术”；亡通“无”。张咏劝寇准读传之事见《宋史·寇准传》。</p>
+      <p class="note"><span class="note-index">128　</span><span class="note-term">班史：</span>班固所撰《汉书》。</p>
+      <p class="note"><span class="note-index">129　</span><span class="note-term">尸谏：</span>用死亡或身后遗言进谏。张咏以遗表力陈当去丁谓、罢宫观。</p>
+      <p class="note"><span class="note-index">130　</span><span class="note-term">审端径术：</span>语出《礼记·月令》孟春章，讲整治田间道路。径术均指道路，王夫之借此分别众人行走的公道和求取便利的私径。</p>
+      <p class="note"><span class="note-index">131　</span><span class="note-term">朱能：</span>真宗朝将领，曾造“天书”。此篇所论寇准纵任朱能，是作者对天书事件中寇准所负责任的判断。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>寇准向张咏请教。张咏说，《霍光传》不可不读。寇准读到“不学无术”才明白，说张公指的是我。他哪知道，他以为明白了，恰是仍在迷误？善于听别人说话难，善于读书更难，由来已久。</p><p>班固的史书说“学”，我还不知道指学什么。说“术”，不知是怎样的术。笼统说学，便兼指纯正和偏失。笼统说术，就不清楚是正还是邪。张咏教寇准所说的术是正道，所以所说的学也没有偏失。怎么知道？张咏快死时，以死进谏，请砍下丁谓的头置于国门，停止兴建宫观，好缓解百姓的苦难。这便是张咏所用的术，难道是把刚折成柔、把直扭成曲，借以迎合世俗、躲避祸患、邀取荣宠的诡术？</p><p>术这个字本义是路，路就是道。《礼记》说，察明并端正径和术。两者有区别。私下从道路间取近便的，叫径。众人共走、正大开阔的，叫术。把刚折成柔、把直扭成曲，是小径，并非正路。寇准没看清这一点，因为刚直曾招祸，便引以为戒，委曲自己来求合君主的心愿，于是放任朱能把伪造的天书奉上，一生的污点便无法磨灭。这样又白白成了妖妄之人犯大逆的媒介，自己被加上不道的重罪，贬死在有瘴疠的地方。他想避免霍光的过失，所得的祸和霍光相当，受到的污辱还更深。这样的术还不如无术，所以说，他以为明白了，恰是迷误。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">八（续）｜以学择术、以术行学</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫人之为心，至无定矣。无学以定之，则惑于多歧，而趋蹊径以迷康庄，固将以蹊径为康庄而乐蹈之。故君子不敢轻言术，而以学正其所趋。霍光之无术，非无张禹、孔光之术也。其不学，非不如张禹、孔光之学也。浸令霍光挟震主之威，而藏身于张禹、孔光之术，则抑且为“伪为恭谨”之王莽，不待其子而身已膺渐台之天诛。非唯乖崖不欲平仲之为此，即班史亦岂欲霍光之若彼哉？学也者，所以择术也，术也者，所以行学也。君子正其学于先，乃以慎其术于后。大学之道，正身以正家，正家以正天下。正身者，刚而不可挠，直而不可枉，言有物而不妄，行有恒而不迁，忠信守死以不移，骄泰不期而自远。光能以是为术，则虽有芒刺之君，无所施其疑忌；虽有悍妻骄子，不敢肆其凶逆；而永保令名于奕世矣。夫光立非常之功，居危疑之地，唯学可以消其衅。况平仲之起家儒素，进退唯君，无逼上之嫌者乎！伊尹之学，存乎伊训；傅说之学，存乎说命；周公之学，存乎无逸；召公之学，存乎旅獒。张禹、孔光掇拾旧闻，资其柔佞，以正若彼，以邪若此，善读书者其何择焉？平仲怏怏于用舍，一不得当，刓方为圆，扬尘自蔽，与王钦若、丁谓为水火，而效其尤。夫且曰吾受教于张公而知术矣。惜哉！其不得为君子，而自贻窜殛之灾。故曰：其悟也，正其迷也。</p><p>君子之学于道也，未尝以术为讳，审之端之而已矣。得失者，义利之大辨；审之也，毫发不可以差。贞淫者，忠佞之大司；端之也，跬步不可以乱。禄不可怀，权不可怙，君恶不可以逢，流俗不可以徇，妖妄不可姑为尝试，宵小不可暂进与谋。诗云：“周道如砥，其直如矢。”行之家而家训修，行之天下而天下之风俗正，行之险阻而险阻平；可荣可悴，可生可死，而心恒泰然。君子之以学定其心而术以不穷者，此而已矣。乖崖之言术者，此也。则意班史之言术者，亦应未远于此也。平仲所习闻于当世之学者，杨亿、刘筠，彼所谓浮华之士也，则固不足以知学者之术矣。恶足以免于疚哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">132　</span><span class="note-term">张禹、孔光：</span>西汉末期重臣。本文借他们指凭经学名声而专于保位的处世之术。</p>
+      <p class="note"><span class="note-index">133　</span><span class="note-term">渐台：</span>汉长安宫中台名，王莽在新朝灭亡时死于此。</p>
+      <p class="note"><span class="note-index">134　</span><span class="note-term">芒刺之君：</span>用汉宣帝与霍光同车，如芒刺在背的史事，见《汉书·霍光金日磾传》。</p>
+      <p class="note"><span class="note-index">135　</span><span class="note-term">伊训：</span>与《说命》《无逸》《旅獒》一样是通行本《尚书》的篇名。王夫之借这四篇谈出仕之学。</p>
+      <p class="note"><span class="note-index">136　</span><span class="note-term">刓方为圆：</span>刓（wán），磨去棱角。比喻变更正直本色以求自全。</p>
+      <p class="note"><span class="note-index">137　</span><span class="note-term">跬步：</span>跬（kuǐ），古以跨一步的一半为跬。比喻很小的步幅。</p>
+      <p class="note"><span class="note-index">138　</span><span class="note-term">周道如砥，其直如矢：</span>见《诗经·小雅·大东》。砥（dǐ），磨刀石。</p>
+      <p class="note"><span class="note-index">139　</span><span class="note-term">杨亿、刘筠：</span>北宋西昆体诗文的代表人物。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>人的心意极不稳定。没有学问来使它安定，就会被众多岔路弄迷，因走小径而忘了大道，甚至把小径当作大道，乐于走上去。因此君子不敢轻说术，而用学来端正趋向。霍光无术，并非因为他不会张禹、孔光的术。他不学，也不是因为没有张、孔那样的学问。假使霍光凭着足以震慑君主的威势，却用张禹、孔光的手段藏身，那就会成为假装恭敬谨慎的王莽。不待他的子孙获罪，他自己已像王莽在渐台受诛。岂但张咏不想寇准那样做，班固又怎会想霍光变成那样？学是用来选择正路的，术是用来实行所学的。君子先端正所学，再慎择所行之路。大学之道是以自身端正来端正家，再以家正来端正天下。自身端正，就是刚不可屈、直不可枉，言辞有内容而不虚妄，行事有常而不改移，死守忠信，骄纵也会不待刻意努力便自然远去。如果霍光把这当作术，即使有把他视为背上芒刺的君主，也无法把疑忌施之于他。即使有凶悍的妻子和骄纵的儿子，也不敢放纵其凶逆。他就能世世保有美名。霍光立了非同寻常的功，处在危险且受疑忌的位置，只有正学能消除那祸端。何况寇准本以素有儒学出仕，升退都由君主决定，并没有逼迫君上的嫌疑呢？伊尹之学在《伊训》，傅说之学在《说命》，周公之学在《无逸》，召公之学在《旅獒》。张禹、孔光却拾取些旧闻，给自己的顺从谄媚作凭藉。那一边如此正，这一边如此邪，善读书的人会选择哪边？寇准因自己时被任用、时被舍弃而心里不满，一有不如意，便把棱角磨圆，使尘埃遮蔽自己。他和王钦若、丁谓本如水火，却学他们最坏的做法，还说自己从张公受教懂得了术。可惜他没能成为君子，给自己招来流贬以至死去的祸。所以说，他以为明白了，恰是迷误。</p><p>君子学道不曾把术当忌讳，只是辨明它，使它端正。得与失关系义与利的区分，辨析时丝毫不可有差。正与邪是忠与佞的要害，要端正它，半步也不能错乱。不可留恋俸禄、倚仗权势、迎合君主的恶念、曲从流俗，也不能姑且一试妖妄的事，把小人暂时引来共同谋划。《诗》说，周道平得像磨石，直得像箭。把这样的道用于家庭，家教就完备。用于天下，风俗就端正。行在艰险处，艰险也可变平。无论得意或困顿、生或死，内心总能泰然。君子用学问安定自己的心，使所用的术不至困穷，就在这里。张咏说的术是这个意思。我想，班固所说的术也不会离它太远。寇准平日听闻的当世学者是杨亿、刘筠，属于所谓浮华文士，本来不足以懂得治学者的术。他又怎么能免于过失？</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">九｜治小人须使罚当其罪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>小人之不容于君子，黜之、窜之、诛之，以大快于人心，而要必当于其罪。罪以正名，名以定法，法以称情。情得法伸，奸以永惩，天下咸服，而小人亦服于其罪而莫能怨。君子非求免怨于小人也，而怨以其理，则君子固任其愆。且使情不得而怨以其理者勿恤，则深文忮害之门启，而小人操此术以致难于君子也，靡所不至，遂以召罗织于无穷。故君子之治小人也，至于当其罪而止，而权术有所不用。不得，则姑舍而待其自毙。苟己无愆，得失治乱听之于理数，不得而无自失，不治而不酿乱，足以自靖而已矣。正大持理法之衡，刑赏尽忠厚之致，不可不慎也。</p><p>王曾，宋之君子也。丁谓之为小人，天下允之，万世允之者也。真宗崩，嗣君始立，曾与谓分执政柄，两不相容。谓之怨毒满天下，公恶遍朝廷，必不容于执政者，可计日待也。即旦夕不可使尸辅弼之权，号于王庭而决去之，亦岂患无辞？曾欲去之，诱谓留身，密陈其恶于冲主，权也；亦权之不诡于正者也。乃以山陵改作，石穴水出，而为之辞曰：“谓欲葬真宗于绝地，使无后嗣。”致雷允恭于大辟，而窜谓于海外。呜呼！此小人陷君子之术，而奈何其效之邪？舍其兴淫祀、营土木、陷寇准、擅除授、毒民病国、妒贤党奸之大罪，使不得昭著于两观；而以诞妄亡实之疑案，杀不当杀者，以致谓于羽山之殛；则孰得曰曾所为者，君子之道哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">140　</span><span class="note-term">深文忮害：</span>刻意苛用法条、构陷害人。忮（zhì），嫉害。</p>
+      <p class="note"><span class="note-index">141　</span><span class="note-term">自靖：</span>自谋如何在义理上安处，语与《尚书·微子》“自靖，人自献于先王”有关。</p>
+      <p class="note"><span class="note-index">142　</span><span class="note-term">王曾：</span>字孝先，仁宗初曾与丁谓同执政事。</p>
+      <p class="note"><span class="note-index">143　</span><span class="note-term">留身：</span>百官奏事后，某臣特请独留殿上密奏的制度。</p>
+      <p class="note"><span class="note-index">144　</span><span class="note-term">山陵改作：</span>改动真宗陵寝地址。史籍记雷允恭擅徙皇堂，丁谓坐贬崖州。</p>
+      <p class="note"><span class="note-index">145　</span><span class="note-term">大辟：</span>辟读pì，古代指死刑。</p>
+      <p class="note"><span class="note-index">146　</span><span class="note-term">两观：</span>宫门两旁的望楼。公开罪状于两观，指向朝廷明示。</p>
+      <p class="note"><span class="note-index">147　</span><span class="note-term">羽山之殛：</span>用《尚书·舜典》流放或惩处鲧于羽山的典故。殛（jí），惩杀或放逐。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>小人为君子所不容，贬逐乃至诛杀，可以大快人心，但务必使惩罚与罪行相当。根据罪状确定名称，根据罪名确定法度，所用法度要符合情实。事情的真相能在法律处理里得到伸张，奸人长受惩戒，天下人都信服，小人也服他的罪而无可怨。君子并不求小人毫无怨恨，但若有道理可据，那便是君子应当承担的过失。如果查不清情实，又不顾别人怨得有理，便打开了用严苛法条害人的门。小人掌握了这套手段来为难君子，会无所不用，以至招来无穷的罗织罪名。所以君子治理小人，到与其罪相当就停止，有些权术不用。暂时做不到，便先放下，等他自取败灭。自己只要没有过错，就让得失治乱随事理与时势发展。虽未能办成，也不自失本心。暂未处理，也不凭私意酿成大乱，能使自己安于道义就够了。公正地把持理和法的权衡，在赏罚中尽到忠诚宽厚，不能不慎重。</p><p>王曾是宋朝的君子，丁谓是小人，天下人和万世之人都承认。真宗去世，继位的君主刚刚登基，王曾和丁谓分掌政权，彼此不能相容。天下到处是对丁谓的怨愤，朝廷也普遍厌恶他，数着日子等，就能看到他在执政中待不下去。即使朝夕之间也不能让他再尸居辅相之位，在朝廷上公开宣布罪状并坚决去掉他，又何愁没有说辞？王曾想去掉丁谓，诱使他按留身惯例暂留，自己在年轻的君主面前密陈他的坏事，这是权宜，也并不违背正道。后来却凭改作皇陵、穴中出水编了一套罪状，说丁谓要把真宗埋在断绝子孙的地方，使他没有后嗣。结果雷允恭被处死，丁谓被流放海外。唉，这是小人陷害君子的手段，怎么反而去模仿？他丢开兴办不合礼制的祭祀、大兴土木、陷害寇准、擅自任命官员、残害百姓败坏国家、妒贤结奸这些大罪，不让它们在宫门前公开。却用一个荒唐无实的疑案，杀了不当杀的人，使丁谓遭到像鲧被放逐羽山般的惩罚。谁能说王曾所做的是君子之道？</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">九（续）｜山陵旧案与罗织之祸</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>移山陵于水石之穴，以为宜子孙者，司天监邢中和之言也；信而从之者，雷允恭也；谓无能为异而听之，庸人之恒态也。苟当其罪以断斯狱，中和以邪说窜，允恭以党邪逐，谓犹得末减，而不宜以此谴大臣。曾乃为之辞曰：“包藏祸心，移皇陵于绝地。”其不谓之深文以陷人也奚辞？夫穿地而得水石，谓非习其术者，而恶能知之？石藏于土，水隐于泉，习其术者，自谓知之，以术巧惑人，实固不能知也。浸使中和、允恭告曾于石未露水未涌之时，而为之名曰宜子孙，曾能折以下有水石而固拒之乎？真宗既不葬于此矣，仁宗无子，继有天下者，非真宗之裔，又岂曾仍用旧穴之罪乎？中和以为宜子孙，妄也；曾曰绝地，亦妄也。两妄交争，而曾偶胜。中和、允恭且衔冤于地下，勿论谓矣。天下之恶谓怨谓，而欲其窜死也，久矣；一闻抵法，而中外交快。乃谓奸邪病国之辜，不昭著于天下以儆官邪，则君子不以为快。乘母后之怒，以非其罪而死谓于穷发瘴疠之乡，君子且为谓悲矣。谓以是而窜死，谓之荣也，而曾何幸焉？</p><p>呜呼！宋之以“不道”“无将”陷人于罪罟者，自谓陷寇准始。急绝其流，犹恐不息，曾以是相报，而益长滔天之浸。嗣是而后，章惇、苏轼党人交相指摘，文字之疵，诬为大逆，同文馆之狱兴，而毒流士类者不知纪极。君非繈褓之子，臣非拥兵擅土之雄，父子兄弟世相及而位早定，环九州以共戴一王，宗社固若磐石，孰为“无将”？孰为“不道”？藉怀不逞之心，抑又何求而以此为名，交相倾于不赦之罗网？曾欲诛逐小人，而计出于此，操心之险，贻害之深，谁得谓宋之有社稷臣哉！其君子，气而已矣。其小人，毒而已矣。气之与毒，相去几何？君子小人之相去，亦寻丈之闲而已矣。天下后世之欲为君子者，尚于此焉戒之哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">148　</span><span class="note-term">邢中和：</span>掌天文历象事务的司天监官员。这里指他提出改葬所谓宜子孙之地。</p>
+      <p class="note"><span class="note-index">149　</span><span class="note-term">末减：</span>从轻处罚。</p>
+      <p class="note"><span class="note-index">150　</span><span class="note-term">母后：</span>指仁宗即位初听政的刘太后。</p>
+      <p class="note"><span class="note-index">151　</span><span class="note-term">穷发：</span>字见《庄子·逍遥游》，本指土地不生草木的极北远地，此处泛指极远之地。本文说丁谓“窜死”，《宋史·丁谓传》记他从崖州徙雷州、道州，退休后居光州，卒于光州。</p>
+      <p class="note"><span class="note-index">152　</span><span class="note-term">不道：</span>古代重大罪名。“无将”指君亲无将，意为对君父不许有叛逆意图。</p>
+      <p class="note"><span class="note-index">153　</span><span class="note-term">同文馆之狱：</span>宋哲宗绍圣末年，执政者在同文馆追查元祐旧臣，试图以大逆定罪的政治案件。</p>
+      <p class="note"><span class="note-index">154　</span><span class="note-term">寻丈：</span>寻和丈是长度单位，古制一般八尺为寻、十尺为丈，此处形容相隔很近。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>说应把皇陵移到挖出水石的墓穴、这样有利子孙，是司天监邢中和的话。相信他并照办的，是雷允恭。丁谓不能提出异议而听任，是庸人的常态。若按各自罪状断这个案，邢中和因邪说流放，雷允恭因随从邪说被逐，丁谓还可从轻处理，不宜为此谴责大臣。王曾却说他们包藏祸心，把皇陵移向绝后之地。这怎能摆脱苛用法文陷害人的指责？挖地才发现水石，丁谓没有学过这种方术，怎么会事先知道？石藏在土里，水隐在泉下，懂方术的人自称知道，靠这巧术迷惑人，其实根本不能预知。假使邢中和、雷允恭在石未露、水未涌时告诉王曾，说这个地方有利于子孙，王曾能断言下面有水石，坚决拒绝吗？真宗最终没葬在那里，而仁宗没有在世的儿子，后来承继天下的人并非真宗后代，难道又要说是王曾坚持用旧穴的罪过？邢中和说有利于子孙是妄说，王曾说那是绝地也是妄说。两种妄说相争，王曾碰巧得胜。邢中和、雷允恭尚且在地下抱冤，更不必说丁谓了。天下人厌恶丁谓，怨恨丁谓，想让他贬死，已经很久。一听说他获罪，朝野都称快。然而丁谓奸邪害国的罪没有公示于天下，用来告诫为官不正之人，君子不能因此称快。趁皇太后发怒，凭他没有犯的罪把他放逐到荒远瘴乡，使他在那里死去，君子甚至会为他悲哀。丁谓因此获罪被逐，倒成为他的光荣，王曾有什么可庆幸的呢？</p><p>唉，宋朝以“不道”“无将”的名目把人陷入罪网，是从丁谓陷害寇准开始的。赶快堵住这种做法，还怕它止不下来。王曾用同样的做法报复，更助长了滔天的水势。从此以后，章惇、苏轼两派轮番挑摘对方，把文辞的小毛病诬成大逆，同文馆之狱兴起，流毒士人，没个限度。当时君主不是襁褓里的孩子，臣下不是拥兵割地的豪雄，父子兄弟世代相继，君位早定，九州共同拥戴一位君主，宗庙社稷坚如磐石，谁真有谋逆之心？谁真犯了所谓不道？就算怀着不满的心，又何所求，竟要用这罪名把对方推下无可赦免的罗网？王曾想诛逐小人，计划竟出于此，用心如此险恶，留下的伤害如此深，谁说宋朝有真正捍卫社稷的臣子？所谓君子在这里只是凭一股意气，所谓小人只是怀着一股狠毒。意气同狠毒又差多远？君子和小人的距离，也不过咫尺。后代天下想成为君子的人，该从这里得到警戒。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>卷三原有一至九共九篇，本册全录，各节小标题为阅读版所加。正文以维基文库简体录文为底本，原有57个正文段落逐段对应今译。取识典古籍《船山史论》本的卷首及续文作参校。本底本旧字、人名、族群称谓与原作者的评价照录。第一篇“咸平四年”，识典卷首录文作“四季”，此处用底本纪年。</p><p>底本夹校集中列出。第二篇“西北”一作“犬羊”。第四篇“关南之士”中“士”一作“土”，今译按领土义。第六篇“俭勤与敬”一作“俭与勤，于敬为近”，“损”一作“扰”，“许”一作“讦”，“穷”一作“捐”，“宽”一作“费”。“争许”译文从“争讦”之义；“芣苜”按通行诗篇名译作《芣苢》。第七篇“质”一作“贫”。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/宋論/卷03">维基文库《宋论》卷三·真宗</a>：全九篇正文与夹校底本</li><li><a href="https://www.shidianguji.com/zh/book/CADAL02082153/chapter/1l5gk8wy7gy7m">识典古籍《船山史论》本《宋论》卷三</a>：参校卷首及第一篇开头</li><li><a href="https://www.shidianguji.com/book/CADAL02082153/chapter/1l5gk7z7ys0ll">识典古籍《船山史论》本《宋论》卷三续文</a>：参读第一篇以下的续文及句读</li><li><a href="https://www.shidianguji.com/zh/book/LS0020/chapter/LS0020_987">《宋史·丁谓传》</a>：第九篇所论山陵案及丁谓流贬、去世考证</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

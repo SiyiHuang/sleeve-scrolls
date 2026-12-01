@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="传统题管仲撰"/>
+<title>管子·牧民 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">管子·牧民</h1>
+  <p class="book-meta">先秦　传统题管仲撰<span class="book-subtitle">第一篇，原有五段</span></p>
+  <p class="book-intro">《管子》以农时、粮食和民生为治政基础，并讨论礼义廉耻怎样维系社会秩序。篇中「知予之为取」揭示了治民与取用民力之间的关系。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>国颂 · 农时、仓廪与礼节</span></a></li><li><a href="#section-002"><span>四维 · 礼义廉耻的作用</span></a></li><li><a href="#section-003"><span>四顺 · 给民所欲，取民之力</span></a></li><li><a href="#section-004"><span>士经 · 授职、赏罚与民力</span></a></li><li><a href="#section-005"><span>六亲五法 · 君主示范与用人准则</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">国颂 · 农时、仓廪与礼节</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡有地牧民者，务在四时，守在仓廪。国多财则远者来，地辟举则民留处，仓廪实则知礼节，衣食足则知荣辱，上服度则六亲固，四维张则君令行。故省刑之要，在禁文巧；守国之度，在饰四维；顺民之经，在明鬼神，祗山川，敬宗庙，恭祖旧。不务天时则财不生，不务地利则仓廪不盈。野芜旷则民乃菅，上无量则民乃妄。文巧不禁则民乃淫，不墇两原则刑乃繁。不明鬼神则陋民不悟，不祗山川则威令不闻，不敬宗庙则民乃上校，不恭祖旧则孝悌不备。四维不张，国乃灭亡。
+右国颂</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">牧民：</span>治理、养育百姓。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">文巧：</span>浮饰取巧的手段。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">菅：</span>依《管子注》校读为「奸」，指因田荒而滋生不法。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">墇两原：</span>墇，读 zhàng，阻挡。《管子注》本作「璋两原」，释作明示放纵、妄行的根源。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">上校：</span>仿效在上位的人。「校」，效法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>凡拥有土地、治理百姓的人，第一要务是顺应四时，守住国家的关键是充实粮仓。国家财富充足，远方的人就来归附；田地全部开垦，百姓就会留下定居；粮仓充实，百姓就懂得礼节；衣食充足，就懂得荣辱；在上位的人遵守法度，亲属关系就牢固；四项社会准则得到维护，君主的政令就能推行。要减少刑罚，关键在禁止虚饰巧诈；要保全国家，办法在整饬四维；要引导百姓顺从，则应明确鬼神尊卑，尊奉山川，敬重宗庙，恭守祖先旧法。不顺应天时，财货就无从生产；不利用土地，粮仓就不能充盈。田野荒芜，百姓就会走上不正当的路；在上位的人没有准则，百姓就会轻率妄行。不禁虚饰巧诈，百姓就会放纵；不能明示、防堵妄行与放纵的两种根源，刑罚就会繁多。不明确鬼神的地位，见闻狭窄的百姓便不能领悟；不对山川表示敬意，政令的威信就传不开；不敬重宗庙，百姓就会仿效上位者；不恭守祖先旧法，孝亲敬长的风气就不完备。四维不能维系，国家就会灭亡。
+以上为《国颂》。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">四维 · 礼义廉耻的作用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国有四维。一维绝则倾，二维绝则危，三维绝则覆，四维绝则灭。倾可正也，危可安也，覆可起也，灭不可复错也。何谓四维？一曰礼，二曰义，三曰廉，四曰耻。礼不逾节，义不自进，廉不蔽恶，耻不从枉。故不逾节则上位安，不自进则民无巧诈，不蔽恶则行自全，不从枉则邪事不生。
+右四维</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">维：</span>系物的粗绳，比喻维系国家的纲纪。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">错：</span>同「措」，安放。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">自进：</span>不经荐举，自己谋求仕进。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家有四根纲绳。一根断了，国家便倾斜；两根断了，就会危殆；三根断了，就会倾覆；四根全断，国家就灭亡。倾斜可以扶正，危险可以消除，倾覆可以重新立起，灭亡就无法再安置起来。什么是四维？一是礼，二是义，三是廉，四是耻。礼要求不逾越制度的节限，义要求不自行钻营职位，廉要求不掩盖坏事，耻要求不顺从邪曲。所以不逾越节限，在上者的地位就安稳；不自行钻营，百姓就少巧诈；不隐瞒坏事，品行就能保全；不顺从邪曲，坏事就不会产生。
+以上为《四维》。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">四顺 · 给民所欲，取民之力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>政之所兴，在顺民心；政之所废，在逆民心。民恶忧劳，我佚乐之；民恶贫贱，我富贵之；民恶危坠，我存安之；民恶灭绝，我生育之。能佚乐之则民为之忧劳，能富贵之则民为之贫贱，能存安之则民为之危坠，能生育之则民为之灭绝。故刑罚不足以畏其意，杀戮不足以服其心。故刑罚繁而意不恐，则令不行矣。杀戮众而心不服，则上位危矣。故从其四欲，则远者自亲；行其四恶，则近者叛之。故知予之为取者，政之宝也。
+右四顺</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">佚乐：</span>让百姓安逸快乐。「佚」同「逸」。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">予之为取：</span>先保障百姓的生存与利益，才取得他们对治理的配合和服役。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>政令所以能够推行，在于顺应民心；政令所以被废弃，在于违逆民心。百姓厌恶忧愁劳苦，我就使他们安逸快乐；百姓厌恶贫穷卑贱，我就使他们富足显贵；百姓厌恶危险败亡，我就使他们生存安定；百姓厌恶断绝消亡，我就培育他们使其生息。能让百姓安逸快乐，百姓就肯替君主担忧操劳；能使百姓富足显贵，百姓就肯为君主承受贫贱；能保障百姓安定，百姓就肯为君主承担危险；能使百姓生息，百姓就肯为君主牺牲性命。因此，只靠刑罚不足以使人内心敬畏，凭杀戮也不足以使人心里服从。刑罚繁多而人们不怕，政令就推行不了；处死的人很多而人心不服，君主的地位就危险了。所以顺从百姓这四种愿望，远方的人也会主动亲附；强行施加百姓所厌恶的四件事，连近处的人也会反叛。懂得给予正是为了取得，是治政的法宝。
+以上为《四顺》。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">士经 · 授职、赏罚与民力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>错国于不倾之地，积于不涸之仓，藏于不竭之府，下令于流水之原。使民于不争之官，明必死之路，开必得之门。不为不可成，不求不可得，不处不可久，不行不可复。错国于不倾之地者，授有德也。积于不涸之仓者，务五谷也。藏于不竭之府者，养桑麻、育六畜也。下令于流水之原者，令顺民心也。使民于不争之官者，使各为其所长也。明必死之路者，严刑罚也。开必得之门者，信庆赏也。不为不可成者，量民力也。不求不可得者，不彊民以其所恶也。不处不可久者，不偷取一世也。不行不可复者，不欺其民也。故授有德则国安，务五谷则食足，养桑麻、育六畜则民富，令顺民心则威令行，使民各为其所长则用备，严刑罚则民远邪，信庆赏则民轻难，量民力则事无不成，不彊民以其所恶则诈伪不生，不偷取一世则民无怨心，不欺其民则下亲其上。
+右士经</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">下令于流水之原：</span>以源头出水比拟发令顺民心，后文作了明解。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">庆赏：</span>嘉奖赏赐。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">偷取一世：</span>苟求一世之利。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>把国家安置在不至倾覆之处，在不致枯竭的仓中积粮，在不会耗尽的府库里储财，从流水的源头发号施令。把百姓派到不相争的职分上，明示走哪条路一定遭到死罪，开设按规定一定能有所获的门径。不做不能成的事，不谋求不能得的东西，不居于不能长久的位置，不做不能一再施行的事。把国家置于不至倾覆之处，就是把政务交给有德的人。积粮于不会枯竭的仓，就是重视五谷生产。藏财于不会耗尽的府库，就是培育桑麻、饲养六畜。从流水的源头发令，就是政令顺应民心。让民众从事不相争的职分，就是让他们各尽所长。明示一定招致死罪的路，就是严明刑罚。开设一定能有所获的门径，就是使颁发的奖赏可信。不做不能成的事，就是估量民力。不图不能得的东西，就是不勉强百姓去做他们厌恶的事。不居于不能长久的位置，就是不苟取一世的利益。不做不能再做的事，就是不欺骗百姓。所以使有德者任职，国家就安定；重视五谷，粮食就充足；培育桑麻、饲养六畜，百姓就富足；政令顺民心，有威信的政令就能施行；百姓各展所长，各种功用就具备；刑罚严明，百姓就远离邪恶；奖赏可信，百姓就不畏艰难；量力用民，事情就没有不能成的；不强人所厌，就不会滋生欺诈；不苟取一世的利益，百姓就没有怨心；不欺骗百姓，在下的人就亲近在上的人。
+以上为《士经》。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">六亲五法 · 君主示范与用人准则</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>以家为乡，乡不可为也。以乡为国，国不可为也。以国为天下，天下不可为也。以家为家，以乡为乡，以国为国，以天下为天下。毋曰不同生，远者不听。毋曰不同乡，远者不行。毋曰不同国，远者不从。如地如天，何私何亲？如月如日，唯君之节。御民之辔，在上之所贵。道民之门，在上之所先。召民之路，在上之所好恶。故君求之则臣得之，君嗜之则臣食之，君好之则臣服之，君恶之则臣匿之。毋蔽汝恶，毋异汝度，贤者将不汝助。言室满室，言堂满堂，是谓圣王。城郭沟渠不足以固守，兵甲彊力不足以应敌，博地多财不足以有众。唯有道者能备患于未形也，故祸不萌。天下不患无臣，患无君以使之。天下不患无财，患无人以分之。故知时者可立以为长，无私者可置以为政。审于时而察于用而能备官者，可奉以为君也。缓者后于事，吝于财者失所亲，信小人者失士。
+右六亲五法</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">不同生：</span>指不生于同一家庭或宗族。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">言室满室：</span>《管子注》取做事公开、使满室皆知之意。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">备官：</span>使官职有合适的人担任。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>把家庭当作乡里，就治理不好乡里；把乡里当作一国，就治理不好国家；把一国当作天下，就治理不好天下。应按家庭的道理对待家庭，按乡里的道理对待乡里，按一国的道理对待一国，按天下的道理对待天下。不要说「与我不同家出生」，那样关系远的人就不听从；不要说「与我不同乡」，外乡人就不肯照办；不要说「与我不同国」，外邦人就不会跟随。像大地、苍天一样，哪里有偏私亲疏？像月亮、太阳一样普遍照耀，这应成为君主所遵循的尺度。驾驭百姓的缰绳，在于上位者所重视的东西；引导百姓的门径，在于上位者率先做的事；招引百姓的道路，在于上位者喜欢和厌恶什么。所以君主想要某样东西，臣子就为他弄来；君主嗜好什么，臣子就吃什么；君主喜欢什么，臣子就遵从什么；君主厌恶什么，臣子就隐匿什么。不要遮掩你的过错，不要使你的标准前后不同，否则贤人就不会帮助你。谈到室内的事，让全室的人知道；谈到堂上的事，让满堂的人知道，这样才称得上圣王。城郭与沟渠不足以保证防守坚固，铠甲兵器和强悍的力量不足以保证抵御敌人，土地广阔、财富众多不足以保证拥有民众。只有依道治理的人，才能在祸患尚未显形时就加以防备，所以祸患不起。天下不怕没有臣子，只怕没有能够任用他们的君主；不怕没有财货，只怕没有能够恰当分配财货的人。懂得时势的人可以立为首领，没有私心的人可以托付政务。审知时势、明白用途又能配齐各职官员的人，可以推奉为君主。迟缓的人会耽误时机，吝惜财物的人会失去亲附的人，信任小人的人会失去有操守的士人。
+以上为《六亲五法》。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《管子》第一篇通行录文为底本，附录原有五个分段标记「右国颂」等。参考维基文库《管子注》及中国哲学书电子化计划所收录文。底本「墇两原」，《管子注》及哲学书电子化计划作「璋两原」；《管子注》将「璋」释为「章」。保留底本「墇」，译文并参考旧注。底本及旧注正文皆存「民乃菅」，旧注校菅为奸，今译按校说。底本「吝于财者」中的「吝」原用 U+20AE4，本册据中国哲学书电子化计划的平行录文改为通行字。</p><p>《管子》传统题管仲，今本汇有不同时期的著述。「四维」是本篇政治秩序论的一部分。</p><p>分节标题为编者所加。本册词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E7%AE%A1%E5%AD%90/%E7%AC%AC01%E7%AF%87%E7%89%A7%E6%B0%91">维基文库《管子·牧民》</a>：正文录文</li><li><a href="https://ctext.org/guanzi/mu-min/zhs">中国哲学书电子化计划《管子·牧民》</a>：对校录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E7%AE%A1%E5%AD%90%E6%B3%A8/%E7%89%A7%E6%B0%91">《管子注·牧民》</a>：注释及「璋／墇」「菅／奸」</li><li><a href="https://ctext.org/text.pl?if=gb&amp;node=48161&amp;show=parallel">中国哲学书电子化计划《管子·牧民》平行录文</a>：对校「吝于财者」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

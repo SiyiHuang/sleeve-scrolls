@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王祎"/>
+<title>正统论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">正统论</h1>
+  <p class="book-meta">明　王祎</p>
+  <p class="book-intro">王祎用欧阳修的论证处理四次统绪中断与续接，所增的一次是宋金并立与元灭南宋。文中也比较天象和政权各自的说辞为何难作标准。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>《春秋》的王与子</span></a></li><li><a href="#section-002"><span>欧阳修的两项标准</span></a></li><li><a href="#section-003"><span>天象与偏袒都不能定统</span></a></li><li><a href="#section-004"><span>正统可以断绝再续</span></a></li><li><a href="#section-005"><span>南北并立难有所归</span></a></li><li><a href="#section-006"><span>五代不具正与一</span></a></li><li><a href="#section-007"><span>宋金并立与元代承统</span></a></li><li><a href="#section-008"><span>四绝四续</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">《春秋》的王与子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>正统之论本乎春秋，当周之东迁王室衰微夷于列国，而楚及吴徐并僭王号天下之人几不知正统之所在，孔子之作春秋于正必书王，于王必称天，而僭窃之邦皆降而书子，凡以著尊王之义也，故传者曰君子大居正，又曰王者大一统，正统之义于斯肇焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">于正必书王：</span>《春秋》经文「春王正月」是以王所定的历法作纪年基准。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">君子大居正：</span>语见《公羊传》隐公三年。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">王者大一统：</span>参见《公羊传》隐公元年的「大一统」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>正统的议论出于《春秋》。周室东迁之后，王室衰微，地位降到跟列国相当，楚、吴、徐都僭称王号，天下的人几乎不知道正统何在。孔子作《春秋》，在「正月」之前必书「王」，在「王」之前必写「天」，对僭夺名号的邦国都降称为「子」，借此表明尊王的义理。因此传书说君子推重居正，又讲王者以合天下为一为大。正统的义理从这里发端。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">欧阳修的两项标准</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>欧阳修氏曰，正者所以正天下之不正也，统者所以合天下之不一也，由不正与不一，是非有难明，故正统之论所为作也，呜呼三代之下有天下者，大抵皆不正不一，而不能合乎至公大义之所在，是非之际于是难明者多矣，葢当其难眀之际，验之天文则失于妄，稽之人言则失于偏。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">正：</span>下文同时用以评价取天下的道义和君位的名分。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">统：</span>主要指统一天下。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>欧阳修说，正是为了使天下的不正归正，统是为了把各地未合一的天下合一。由于既有取国不正，又有天下不一，是非有难判明的时候，所以有了正统之论。唉，夏商周以下，拥有天下的政权多半不能兼具正与一，不能完全合乎公义，因此难明是非的时候很多。碰到难明之际，拿天象验证，就流于虚妄。根据各方说辞考察，又失于偏私。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">天象与偏袒都不能定统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故荧惑守心，应乎魏文帝之殂，而吴蜀无他故，若可以魏为正矣，然月犯大心，王者所恶，则蜀昭烈之殂实应之，而吴魏无事也，是蜀亦可为正也，此非失于妄哉，自晋之灭，而南为东晋宋齐梁陈，北为后魏后周隋，私东晋者曰，隋得陈而后天下一，则推其统曰晋宋齐梁陈隋，私后魏者曰，统必有所授，则推其统曰隋授之后周，后周授之后魏，此非失于偏哉，呜呼论正统，而不推天下之至公，据天下之大义，而溺于妄于偏，其亦不明于春秋之旨矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">荧惑守心：</span>荧惑指火星，守心指停留在心宿附近，古星占以之为君主之忧。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">殂：</span>帝王去世。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">月犯大心：</span>月亮移近心宿的大星。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>例如荧惑守心的天象，正赶上魏文帝去世，吴、蜀无事，看似可以认定魏为正。可是月亮犯大心也是君王厌恶的天象，蜀汉刘备去世正应此象，吴、魏无事，蜀看起来又可为正。这岂不是虚妄？西晋灭亡后，南方有东晋、宋、齐、梁、陈，北方有后魏、后周、隋。偏袒东晋的人说隋得了陈才统一，因此统绪依次为晋、宋、齐、梁、陈、隋。偏袒后魏的人强调必须有所传授，便推举隋受自后周、后周受自后魏的统系。这岂不是偏私？论正统而不据天下的公义，陷入虚妄和偏私，也就不明白《春秋》的用意了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">正统可以断绝再续</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且欧阳氏正统之论，以谓正统者，听其有绝有续，而后可，不必，猥以假人而使勿绝也猥以假人而使勿绝，则至公大义有所不行矣，故正统之序，厯唐虞夏商周秦汉，至汉建安而绝，魏武窃取汉鼎，得之既不以正，刘氏虽汉裔，崎岖巴蜀，又未尝得志于中国，而孙氏徒保守江表而已，皆不可谓居天下之正，合天下于一者也，及晋有天下，而其统始续，故自泰始元年，复得正其统，至建兴之亡，正统于是又绝矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">猥：</span>随意，轻率。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">泰始：</span>晋武帝年号，元年为 265 年。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">建兴：</span>晋愍帝年号。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>欧阳修的主张是允许正统中断，待有合适的朝代再继续，用不着随意给谁一个名分来维持不断；强行授给谁，公义就不能贯彻。为此，正统历经尧、舜、夏、商、周、秦、汉，到建安中断。曹操夺取了汉的权柄，取得不正。刘氏虽是汉室后人，困在巴蜀，不能在中原实现志向。孙氏也只保守江东。他们都不能称为居天下正位、合天下于一。晋统有天下，统绪才重新接上。由泰始元年算起进入正统，至建兴覆亡，正统又断。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">南北并立难有所归</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>晋氏既南，天下大乱，故自东晋建武之始，止陈贞明之终，二百余年，其间乘时并起，争夺僭窃者不可胜纪，其略可纪者犹十六七家，既而大小强弱，自相并吞，而天下犹为四，东晋宋齐梁陈，又自分为后梁而为二，后魏后周隋，又自分为东魏北齐而为二，离合纷纭，莫适为正，皆不得其统，正统于是又绝矣，及后周并北齐，而授之隋，隋并后周，又并陈，然后天下合为一，而其统复续，故自开皇九年，复得正其统，而唐继之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">建武：</span>东晋元帝即晋王时的年号。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">贞明：</span>底本作「贞明」，此指南陈后主末年年号，通作「祯明」。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">后梁：</span>此指南北朝时在江陵建立的萧氏后梁。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>晋室南迁，天下大乱。从东晋建武初到陈祯明末，两百多年中，乘时争夺、僭号的国家无法一一记录，大略可记的也有十六七家。后来各国按大小强弱互相吞并，天下依然分为几块，南方晋宋齐梁陈的序列又分出后梁成为两支，北方后魏、后周、隋另有东魏、北齐分支，也成两支。离合错综，没有哪一家肯定为正，都没有正统。后周并北齐而传给隋，隋承北周、又兼并陈，天下才重新统一，统绪重新接上。因此由开皇九年得正统，唐接续隋。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">五代不具正与一</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自天祐之亡，正统于是又绝矣，梁氏弑其君，盗其国，以梁为伪固也，后唐之兴，籍曰名正而言顺，实非所以复唐，晋氏受国于契丹，尤无足议，而汉周亦皆取之以非义，况此五代者，皆未尝合天下于一，则其不得以承正统，夫复何疑，及宋有天下，居其正，合于一，而其统乃复续，故自建隆元年，复得正其统。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">朱梁：</span>朱温所建五代后梁。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">建隆：</span>宋太祖年号，元年为 960 年。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐朝天祐年间覆亡，正统又断。朱梁弑君夺位，当然被认为是伪朝。后唐兴起，名义上虽称恢复唐室，实际上并没有恢复。后晋靠契丹取得政权，更不值得一议。后汉、后周也取国不合义。况且五代都未统一天下，它们没有正统，还有什么可怀疑的？宋朝得天下后居于正位，合天下于一，统绪重新接上，因此从建隆元年恢复正统。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">宋金并立与元代承统</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至于靖康之乱，南北分裂，金虽据有中原，不可谓居天下之正，宋既南渡，不可谓合天下于一，其事适类于魏蜀东晋后魏之际，是非难明，而正统于是又绝矣，自辽并于金，而金又并于元，及元又并南宋，然后居天下之正，合天下于一，而复正其统，故元之绍正统，当自至元十三年始也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">靖康：</span>宋钦宗年号。靖康之乱指金攻入汴京、北宋灭亡。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">至元十三年：</span>1276 年，元军入临安。南宋残部此后仍延续到崖山之败。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到靖康之乱，南北分裂。金虽占中原，不能说居了天下的正位，宋已经南渡，不能说统一了天下。这恰如魏蜀、东晋后魏并立的时段，是非难明，正统又断。自辽被金吞并，金又被元吞并，到元兼并南宋，才兼具居正与一统的条件而恢复正统。因此元应当从至元十三年开始接续正统。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">四绝四续</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>由是论之，所谓正统者，自唐虞以来，四绝而四续，惟其有绝而有续，然后是非公，予夺当，而正统明也，呜呼吾之说，至公大义之所存，欧阳氏之所为说也，欧阳氏之说废，则吾之说不行于天下矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">予夺：</span>给予或剥夺正统名分。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>由此看所谓正统，自尧、舜以来四次断绝、四次续接。唯有承认可绝可续，才可以公正分辨是非、得当地给予或收回名分，正统才明白。唉，我这个说法以公义为依据，原是欧阳修的说法。如果废弃欧阳修的主张，我的主张也就不能行于天下了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据四库本《王忠文集》卷四《正统论》，古本无现代标点，按义组分节。目录与全文参校另一录文。原文将陈末纪年写作「贞明」，今译按通常所指解释。至元十三年入临安的历史节点与南宋残部覆亡有先后，王祎所确定的是承统之年。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/王忠文集_%28四庫全書本%29/卷04">四库本《王忠文集》卷四</a>：正文与篇题。</li><li><a href="https://simplelits.com/books/classical/classical-02976-%E7%8E%8B%E5%BF%A0%E6%96%87%E9%9B%86/9">《王忠文集》卷四另一录文</a>：参照篇章边界及字形。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

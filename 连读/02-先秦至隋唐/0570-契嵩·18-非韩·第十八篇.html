@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="契嵩"/>
+<title>非韩·第十八篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAWEAA8AAAAACngAAAUwAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYUZGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGG2wJUZRJUkDw88A2Zj4YPBYb66t8sOwFMsywMIzIAbmbBZiZxzCfIqj2++x5e4gO3f/CHRBaDLEnjZLLx110LPs4YImS4PmP/b2d++DCKYARjK1XxWqY9GdwNKffAYC7EbU8YJDf5AL04W3CMBozacg4DgD/+3tN351HoUrBOv5BQxqwWM5Lu/+mbOnVa/HuEdpGlWrTpZ2ALPGC2argJu4leLGy+anXPkmACoP5NObE5Pw6ad+/b2tk8LCNKhk8Qg2RtNtKVscVvfUJ6hpkUAYgo4lTq9ETQS+QzvIECrWQ8oso1Q37FtOE676j+4Xk4XNlHpnNdGPkyFmKOeSpq68DYTJBy0BB4S1HuWyNGs7Y7JzDdfykCUCpVBfRImaZFydiScQpIl4VTJNZnnq229el9C09LgtVbu/y4mOB/L9Xy18W8jd5qeJOXgp/X8wMMvz7nT09/Pg1v9R7XDO2F1cgO/dpxNSshuY7IE53mxLm9GloyUvguRL+D9LIjVc5Eq/UdM6M5IIg5sJgdsNaPTDnpOdfcK7jZ2MLqNUz0x/Zz+//Nw4JBBlszmLdRUmJoAQphXUffu1IdIT70xfWRVTeMOXdvtbBgzakLeth7s5Ja+feOPToytkLFq89L+z6iJfdT488f4oNOtDkUuej1p/JfDzs/2WmDJknh+rKvI6t849M2jjrxc9dvLiGN26asWXymml71u/ZuHujJX+/eOXXh73mpeadCwdmHZy9dte2vVu2JJ7JvFat8HE367xHb1f4pz5pb159z35sFtfMeSfmDps//v4M9nJ624OtN7sn5MjDN/jeLbl3q4EMGmP+PoTxDW3kvfFNe1KQMc1yWSCo9Rds+vG0/N6xs2eOXzjb48KgSyMsfyhBdpBI8NJWi2clPxOD8a9Lfk8P/QpzfsJVCNQgPabhxoRYN8l5uf/s18u89O6XyKWzg5K3ZN7h8ercsFvDHnc9NOTGXXbyRIvLnY5YZeTb8vv6026HBl+/x05Q1+p42Br997O8GgSqxIhD58JVWTQg/w/AttfH5LmiO3Wn7tSdunOtzr7I5Sm9i9V0yC5nnRHz+V/Flmg0QLJqHQlnFYvpVktTZPj/t6hmvhhKLkYCIICsU/mALgaCdAZBBkpAC5Wjuj3wtsFgUEZ6Y5S5CO4ZRqVwX1avgOq/rKQWwuvTKytof0R6fjw9SI0RiQIIKLn4/z2RPihITg+EBAfAB+xGrKDtVZXGIhWV2IANkLIwSdE+rPA3eaVKr9TUsK4/DsKGBMVhv2xjONfxVz7tdkQLEBUWEddhcVR9LhjhWRJBM8l1zV4hIbup1iCKXjeIY3pIi6A1DdHvhdeQUrCZpjlgmhqrKHoatTfRdmRmgKigsLC4PhJzOYt9VUc4mD89olsfnaoITxdwD3vihMqduaJOYTF2c1hJa3Bdkpm6Jxm7JbRGguyyRf8GjLf2yxze1kEeeAaPNnClDaifmQ8al8w2s0ZYPd8Ttc+5FRRBeuuAofB5t2sPJz2XJ7FGQANrrZE1MDNYC4yWw6L207dm1qeXNtZV68jq6shi48xEH7wU9oGxJdIxDgBliZAm0W7yDpibQTFGI8qbZLbLSCbmIsSxhJFuWW/U5ECCSz54xO0tBgKTRpy2g5wstBA4EcU4JZnmEpJok/SCI0zO2cYcfxoAYpdY6YaDIvP7IAO9W8E+8+ycxw0CIlikuGsFL0BxTl+/bLoS5NioBZfaKIYE6JxPlYiaz4uaHA2Br/+9m1OsRfXpPhHP2UUAAAA=) format("woff2");unicode-range:U+24039;font-display:swap;}
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAQoAA0AAAAABngAAAPbAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYRYHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhuRBRGVnBMAviiwjRmjP8kVF1HJqDgXsekVzNbdRujfbf79KoiDfxtBtYb17AZJEggTloyWQIZVhEKjo+hf+RcKy6P6G7SrmJ0DWbED3MEVyJVzIp5o3zWTvTyu1rZvjSETj2aq9UU0czQ3tHSNoyQybaa43ysikqATEolEBPY+OlXzlNgEGtMSt8/uWFqtfa/bao2FsOJvDXbammLVAhXU+6ZDBkqHYCvVuWEEsavFoSSJiMq57IaXLjdS/N5BbIbNGeqW2EIeWypgS0VsrPQo+t5JtgUs6Yr/1a3MLwl1W+SrhQLUHfB7dXsUrCNXGlFWNxAi73ZLtjPNDBM8qpXyC7m7rUGr9Jkm/q/BwfATqNloRmKrH3cbwfk0k+Z/Cx+1Y3JISUjxrCl7gcPgRgM1xI+w4xHbi+pIaZaGeseuZ4ulbN3qaCORbW5H4zuTGzOL87NL46vDmwDuCA84G4DY00awC5VLvhs07zmLczhvIugQdUl6JH1SugTcdNGYPaxuVh+HzqXz6AAp016QDhDR2onOYIsEWgB4+K8l/mBwbpcPwwRTUDQkHekfgWMD4wOTA7zO2koYoCEaIcCIEEoYZTzMpIqLtf93DmAXYj2CrCn8n9QMni951JzvTJAOs9IYqqAQiW/uR6OHY3vjuxPbUzxO1WztvPMgzKaIZ+3mg1yHmw/pq03/DX2wo7ntkTwgovDR38VjlzUia3nD5pQx1ph8r82uzM/PcThgI4MNdedebbbuNYb8Nl+r2IL9ySR9BmnNyjXSIaxuH9RMdzdD+wbdsEvaCdthK2yBFBII0rNgtGOkfbhtsHXwNsNaYiypAujr1ZPegQyFNYvo7v+s1B15+IvufaM+/mHACkOVfjn41MzpBemzfUOGDBKK/0Bxzl9DQJHu8R+w2CcQOxq6OaCE4BOP7cXvBaC4Q7YKIN9IgID4nWTohAvyeQBUAi0IVU1MIbcCCOkzc94XhEBF+atKuHO0Rr8rFPNPwJc/HdabF+UbkQWyBIKMSj8tOO+As6IasWAcrPGjVzhBiJJKbHBwbYReDyOpc5vPunwJGKXu/I0ynaGozkQgDTU1XWU8d10PsqWJWSRfMpWsApnTaJAHmUjicXma5+I5AnByKp60Ks8EeWL1VdM/8IEdmuFJE/k0NMcnBnHJTP1ySE9FTVPNkMTkYRECSB3aFXUqd2hSR1Pxlh4CXoRHDdTGXG7LX/Y1IStrH2snVzdnaxevjLMYYzBXTMQyUJVNcXXYsGz6iaKqImPxwZpUK95f1WkIoNjSIEajAfbrv/rx0fzNVS+/A4ja6OSWKwA=) format("woff2");unicode-range:U+2B362;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">非韩·第十八篇</h1>
+  <p class="book-meta">北宋　契嵩<span class="book-subtitle">《非韩》组篇之 18／30</span></p>
+  <p class="book-intro">本篇属于指南所列《非韩》。从「阳城其人及五谏」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下卷 · 第十八 · 阳城其人及五谏</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下卷 · 第十八 · 阳城其人及五谏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔阳城以处士被诏，迁谏议大夫。久之，其谏争未见，众皆以虚名讥城，谓其忝也。而韩子遂作谏臣论非之，其意亦以城既处谏官，而使天下不闻其谏争之言，岂有道之士所为乎？逮城出守道州，以善政闻，而韩子为序送太学生何坚还城之州，又特贤城所治为有道之国，特比汉之黄覇为颕川时，感凤鸟集鸣之贺。余小时视此二说，怪韩子议论不定，而是非相反。夫是必是之，非必非之，何其前后混惑如此？古今所论，谓圣贤正以其能知人于未名之间，见事于未然之时也。昔王𤀹有大志，其未效之时，人皆笑之，唯羊叔子谓其必堪大事而善待之，而𤀹果立功于晋。唐征淮西之时，李光颜初碌碌于行伍，人未之识，独裴中立称其才于宪宗，不数日，奏光颜能大破贼兵。晋时戴睎少有才惠，人皆许以有远政。唯嵇侍中谓其必不成器，其后睎果以无行被斥。故唐、晋书称其知人，而稽羊、裴晋公三君子之美，灼灼然照万世矣。韩子贤者，其识鉴人物固宜如此也。使贤城果贤，方其谏争未有所闻之时，韩子当推之以质众人之相讥，岂前既不贤，其后因时之所美而随又贤之？若是，则韩子称其有道无道，是皆因人乃尔，岂韩子能自知之耶？</p><p>余视唐书，见阳子素君子人也，非其贤为太守而不贤于谏官，乃韩子自不知阳耳。韩子谓亢宗居谏官之职，而欲守处士之志，乃引易蛊之上九与蹇之六二交辞以折其行事。此阳氏居官自有王臣謇謇之意，而韩子不见。按唐书。正避后讳元之初，谏官纷纷竞言事，细碎者无不闻达，天子益厌苦之。然当此亢宗自山林以有道诏为谏列，固宜相时而发，乌可如他谏臣龂龂遽骋口舌，以重人主厌恶？详亢宗在官而人不见其谏争者，非不言也，盖用礼五谏之义，而其所发微直，自有次序，不可得而辄见。其五谏也者，曰讽，曰顺、曰闚、曰指、曰陷也。讽谏者，谓知祸患之萌而讽告之也。顺谏者谓出词逊顺，不逆君心。闚谏者，谓视君颜色而谏。指谏者谓质指其事而谏。陷谏者，谓言国之害而忘生为君也。然其事未至亡国，大害于政，则未可以指陷也。指陷谓言直而气厉，激怒于人主，失身多而济事少也。魏文正曰：臣愿陛下使臣为良臣，勿使臣为忠臣。忠臣纵杀身，有直谏之名，而不益其事，更彰君之恶。若是，则讽谏果优隐于直谏，直谏岂不为不得已而用之耶？故古之圣贤多尚讽谏。孔子曰：吾从其讽谏乎？礼曰：为人臣之礼，不显谏。又曰：事君欲谏而不欲陈。此岂不然乎？阳子盖如此之谓也。</p><p>及裴延龄辈用事，邪人为党，倾覆宰相，大害国政。亢宗不得已，遂与王仲舒伏阁下一疏论其奸邪。天子果怒，欲加罪诛城。会顺宗适在东宫，解救仅免。然城谏争法经，紧缓乃随其事宜。始城与其二弟日夕痛饮，客苟有造城，欲问其所以，城知其意，即坐客，强之以酒，醉客，欲其不暇发语。此足见阳子居官，其意有在，虽寻常之士，亦可以揣知阳子之意。韩子何其特昧而遽作论，𫍢𫍢辄引尚书君陈之词，而曰：若书所谓，则大臣宰相之事，非阳子之所宜行也。是又韩子不知经也。若君陈曰：尔有嘉谟嘉猷，则入告尔后于内，尔乃顺之于外，曰：斯谟斯猷，维我后之德也。呜呼！臣人咸若时，惟良显哉！其所以呜呼也者，盖慨叹凡臣于人者，咸皆顺行此入告顺外之道，岂不为良臣？大能昭显其君之德也。孔安国传之亦然也。如此，则入则谏其君，出不使外人知者，何独在大臣宰相者乃得行之耶？阳子立朝为谏议大夫，其位岂甚下？其官岂甚小？入则谏，出则不使人知，岂不宜其所行？孰谓不可耶？夫谏争，自古罕有得其所者。汉之善谏者，袁盎、汲黯，而言事尚忤触人主，所不陷其身者，赖文武贤主而纳谏。其后薛广德、朱云、刘辅辈激怒天子，又其甚矣。方阳氏之谏争，师经有法，在韩子固当推之以教后世可也，更沮之。谬论如此，不亦易乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">阳亢宗：</span>阳城字亢宗，先为谏议大夫，后为道州刺史。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">正避后讳元之初：</span>“正”系“贞”的避讳字，指唐德宗贞元初。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">五谏：</span>本篇分含蓄、顺辞、察色、直指和不顾生死而谏五种，借以说明阳城有缓有急。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前阳城以处士身份奉诏做谏议大夫，很久没有公开的谏诤，众人讥笑他徒有虚名，不配做谏官。韩愈写《谏臣论》加以非议，觉得阳城既做谏官，却让天下听不到自己的谏诤，哪里是有道之士的做法？等到阳城出任道州刺史，以善政闻名，韩愈写序送太学生何坚回到阳城治理的州，又特别赞其政为有道之国，拿他比作汉代黄霸治理颍川，引来凤鸟鸣集的祥瑞。我小时读这两篇文章，奇怪韩愈意见不定，是非相反。是便肯定，非便否定，为什么前后混乱？古今说圣贤能在别人没有名声时知人，在事情还没发生时见事。从前王濬有大志，未立功时人人嘲笑，惟有羊祜说他当得大事而善待他，王濬果然为晋国立了功。唐朝征讨淮西时，李光颜起初在队伍里并不起眼，还无人识得，独有裴度向宪宗称赞他。没几天前线奏报李光颜大破敌兵。晋代戴晞年少时颇有才智，人们都说他日后能治理政事，只有嵇侍中说他不会成器。后来戴晞果因操行不端被排斥。所以《唐书》《晋书》称赞他们善于知人，嵇、羊和裴晋公三位君子的长处昭明于万世。韩愈是贤者，鉴识人本该如此。如果阳城确实贤能，在没人听见他谏诤的时候，就该推许他，纠正众人的讥笑。哪能先责他不贤，后因时人赞美，又跟着说他贤？这样韩愈说他有道或无道，都只是随人而已，岂是自己懂得？</p><p>我看《唐书》，见阳城一向是君子，并非做刺史便贤、做谏官便不贤，而是韩愈不懂他。韩愈说阳亢宗占谏官的职位，却想保持隐士的心志，就把《易》蛊卦上九、蹇卦六二两条爻辞放在一起，来诘难他。阳城为官，自有作为王臣尽忠进谏的意图，韩愈却没看出来。据《唐书》，贞元初年谏官纷纷争着说话，琐碎的事也一一上奏，皇帝越发厌烦。这时亢宗从山林奉召做谏官，理宜审察时机再进言，怎么能像别的谏臣，马上逞口舌，令天子更烦恶？详察亢宗为官，无人见到他谏诤，并非他不说话，而是照礼的五谏，所说的话间接或者直接，自有次序，不能一下见到。五谏是讽、顺、窥、指、陷。讽谏是在危险萌发时含蓄劝告。顺谏是言辞和顺，不逆君心。窥谏是看君主脸色而进谏。指谏是直接指出事情。陷谏是说出国家大患，为君不惜生命。事情未到亡国、严重危害政治，就不能直指或冒死进谏。指、陷两法话说得直，口气凌厉，激怒君主，丧身多、办成事少。魏文贞公要皇帝让他做良臣，不要让他做忠臣，因为忠臣即使丧身，有直谏的名声，却不利于解决事情，反而显扬君主之恶。如此，含蓄的讽谏确实优于直谏，直谏是不得已才使用的。古代圣贤多提倡讽谏，孔子说我采用讽谏吧。《礼记》说为人臣不公开谏诤，又说事奉君主要规劝而不要陈扬他的过错。阳城大概就是这样做的。</p><p>后来裴延龄等人掌权，结党陷害宰相，大害国政，亢宗不得已，便和王仲舒伏在宫阁下，上疏论其奸邪。天子果然发怒，要定罪诛杀阳城，适逢后来的顺宗还在东宫，设法解救，他才幸免。可见阳城的谏法有缓有急，随情况而变。当初阳城与两个弟弟早晚喝酒，有客要来问他原委，他知道用意便请客坐下，劝酒至醉，不给他们开口的机会。从这可以看出阳城做官有他的用意，普通士人都可推知，韩愈何以特别不明白，马上作文嚷嚷？他引用《尚书·君陈》说，书上讲的是宰相大臣的事，阳城不应这么做。这又是不懂经典。《君陈》说，你有好的计谋就在朝内告诉你的国君，在外面则说是国君的美德。唉，做人臣的都能这样，便是贤良显达吧！之所以感叹，是赞叹凡为臣的都能照此内告外顺，岂不就是能彰显君德的良臣？孔安国解释也是这个意思。这样说，在内谏君而不令外人知道，岂独宰相大臣可行？阳城入朝做谏议大夫，地位哪里很低，官职哪里很小？在内劝谏，出来不让别人知道，有什么不宜？进谏自古很少有人得当，汉朝擅谏的袁盎、汲黯进言尚且触犯君主，能不受害是因为统治者肯听取，此后薛广德、朱云、刘辅等激怒天子的程度更深。阳城进谏，效法经典且有成法，韩愈应当推崇他以教后世，却贬低他，做这样错误的评价，不是太随意了吗？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《非韩·第十八篇》。</p><p>组篇导读　北宋僧人契嵩以经史为据，逐篇评议韩愈《原道》《原性》《原人》等论说，也评到书信、表奏、碑志及仕宦行事。第一篇专辩《原道》，涉及道德与仁义的次序、道的传授及儒释道对人伦和治理的作用。全书为上、中、下三卷，本册收自序和三十篇全篇。</p><p>组篇校读　以 CBETA《大正藏》T52 no. 2115《镡津文集》卷十四至十六为文字底本，与《钦定四库全书》本《镡津集》卷十七至十九逐篇核定范围、对齐正文和参照标点。上卷包含自序及第一篇，中卷第二至第十三篇，下卷第十四至第三十篇。</p><p>古籍原以数字编号。组篇按议题为各篇补题，第一篇另分小节。原文繁转简，个别底本夹注加〔〕，移除电子版脚注回指标记。保留底本用字及分歧。如第一篇《说卦》前有“昧或作衰”夹注，第六篇“杀或救字”，第十四篇“马遂”，第十五篇“汉孝景”，第二十五篇“晋泰熙之五载”，相关疑义见各篇注释。引文按契嵩书录。今译按组篇原文编写，书中宗教论述和史例均依作者论证语境理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2115/14">CBETA《大正藏》T52 no. 2115 卷十四</a>：《非韩上》，含自序及第一篇。</li><li><a href="https://deerpark.app/cbeta/T2115/15">CBETA《大正藏》T52 no. 2115 卷十五</a>：《非韩中》，第二至第十三篇。</li><li><a href="https://deerpark.app/cbeta/T2115/16">CBETA《大正藏》T52 no. 2115 卷十六</a>：《非韩下》，第十四至第三十篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1k05yw3cdzeau">《钦定四库全书》本《镡津集》卷十七</a>：异本对照，自序及第一篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m1ff2j685j5a">《钦定四库全书》本《镡津集》卷十八</a>：异本对照，第二至第十三篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m12r1dei30oe">《钦定四库全书》本《镡津集》卷十九</a>：异本对照，第十四至第三十篇。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

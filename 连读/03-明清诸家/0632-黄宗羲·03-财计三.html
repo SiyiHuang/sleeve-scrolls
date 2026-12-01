@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="黄宗羲"/>
+<title>财计三 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">财计三</h1>
+  <p class="book-meta">明末清初　黄宗羲<span class="book-subtitle">《财计》组篇之 3／3</span></p>
+  <p class="book-intro">本篇属于指南所列《财计》。从「抑奢与工商为本」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>财计三 · 抑奢与工商为本</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">财计三 · 抑奢与工商为本</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>治天下者既轻其赋敛矣，而民间之习俗未去，蛊惑不除，奢侈不革，则民仍不可使富也。</p><p>何谓习俗？吉凶之礼既亡，则以其相沿者为礼。婚之筐篚也，装资也，宴会也：丧之含殓也，设祭也，佛事也，宴会也，刍灵也。富者以之相高，贫者以之相勉矣。何谓蛊惑？佛也，巫也。佛一耳，而有佛之宫室，佛之衣食，佛之役使，凡佛之资生器用无不备，佛遂中分其民之作业矣。巫一耳，而资于楮钱香烛以为巫，资于烹宰以为巫，资于歌吹婆娑以为巫，凡斋醮祈赛之用无不备，巫遂中分其民之资产矣。何谓奢侈？其甚者，倡优也，酒肆也，机坊也。倡优之费，一夕而中人之产；酒肆之费，一顿而终年之食；机坊之费，一衣而十夫之暖。</p><p>故治之以本，使小民吉凶一循于礼，投巫驱佛，吾所谓学校之教明而后可也。治之以末，倡优有禁，酒食有禁，除布帛外皆有禁。今夫通都之市肆，十室而九，有为佛而货者，有为巫而货者，有为倡优而货者，有为奇技淫巧而货者，皆不切于民用。一概痛绝之，亦庶乎救弊之一端也。此古圣王崇本抑末之道。世儒不察，以工商为末，妄议抑之。夫工固圣王之所欲来，商又使其愿出于途者，盖皆本也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">筐篚、装资：</span>装礼物的容具；嫁妆所需的财物。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">含殓、刍灵：</span>按旧礼含物并为死者装裹入殓；用草扎制送葬的明器。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">斋醮、祈赛：</span>祈福禳解的仪式；求福与酬神还愿。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">倡优、机坊：</span>卖艺的乐人、演员；这里的织坊指供应奢侈衣物的行当。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">崇本抑末：</span>作者把满足日用的工商业列为本业，将脱离日常所需的奢靡消费及相关生产列为末业。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>治理天下的人即便减轻了赋税，民间的习俗若不能去，惑人的活动若不除，奢侈若不革，民众还是不可能富足。</p><p>什么叫习俗？吉事、凶事的礼制失传，于是人们就沿袭旧习当作礼仪：婚礼要有盛礼物的筐篚、嫁妆、宴席；丧礼要备殓具、设祭、做佛事、设宴、扎草人明器。富户凭办这些事比高下，穷户也勉强跟从。什么叫蛊惑？佛教活动与巫术。佛原只一人，却延伸出佛寺的房屋、衣食、服役的人手、一切供养与用具，无一不备，于是佛事好像分去民间生业的一半。巫原只一个人，却靠各种纸钱和香烛来作法，靠宰煮牲畜来作法，靠吹唱舞蹈来作法，斋醮、祈求、还愿所用的东西一应俱全，于是巫事好像分走百姓资产的一半。什么叫奢侈？最过甚的有歌舞优伶、酒楼和织造作坊。请优伶，一夜耗去中等人家的家产；上酒楼，一餐花掉一年的口粮；做华服，一件耗去十人所需的御寒衣物。</p><p>所以要从根本上治理，让小民吉庆、丧葬一律遵循礼制，驱逐巫者、停止佛事，这便是我所说的要等到学校教化明白推行后才能做。从末端治理，就要对雇用倡优加禁、对酒食消费加禁，除日用布帛外的这一类织物均加禁。看看如今大城的商店，十家有九家在卖供佛事所用的货、供巫事所用的货、供倡优所用的货，或者贩卖奇特华巧的物品，都与民众日用无关。把这一类都断绝，差可救一种弊病。这是古代圣王推崇本业、抑制末业的道理。世儒不能细察，把工匠和商人都算作末业，妄自议论要压制他们。工匠正是圣王要招揽的人，商人也是圣王要使他们愿意出行的，二者都属于本业。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《财计三》。</p><p>组篇导读　第一篇主张不以金银为主要通货，第二篇讨论铜钱和纸钞如何流通，第三篇进一步说明作者想减少哪类消费、保留哪类生业。</p><p>组篇校读　底本采用维基文库《明夷待访录》录文，转为简体并调整引号与分段；保留有训诂意义的旧字。收录《财计一》《财计二》《财计三》三篇。注释与今译为组篇新编。</p><p>对照海山仙馆丛书本及 SimpleLits 录文，「利源者无赖」两对校本均作「利源皆无赖」，取后者；「称提之法具置不讲」从两对校本「俱置」。底本「斋蘸」按礼仪词订「斋醮」。第二篇「岁造[钞]」保留底本括注，[钞] 为录文的语义补字。</p><p>第一篇「宋元丰十二年」在维基文库、海山仙馆丛书本等录文均见，保留原状。元丰止于八年，《宋史·食货志》所叙政策见于徽宗时政和夹锡钱诸事，阅读时须分开。关于金银流失及废银可使贫富收敛、限制风俗消费可使民富，均为作者的论断与政策设想。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84#%E8%B2%A1%E8%A8%88">维基文库《明夷待访录·财计》</a>：录文底本</li><li><a href="https://simplelits.com/books/classical/classical-03881-%E6%98%8E%E5%A4%B7%E5%BE%85%E8%AE%BF%E5%BD%95/12">SimpleLits《明夷待访录·财计》</a>：公版原文简体录文，核对篇章及字句</li><li><a href="https://www.shidianguji.com/book/CADAL01020691/chapter/1kzwzeugyox6x">《海山仙馆丛书》本《明夷待访录》</a>：道光丁未镌本，识典古籍影像及录文</li><li><a href="https://zh.wikisource.org/wiki/宋史/卷180">《宋史》卷一百八十《食货志·钱币》</a>：蔡京、夹锡钱及政和年间史事</li><li><a href="https://ctext.org/book-of-poetry/xiao-wan/zhs">《诗经·小雅·小宛》</a>：「握粟出卜」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

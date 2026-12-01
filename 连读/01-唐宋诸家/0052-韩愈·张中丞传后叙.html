@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>张中丞传后叙 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUcAA8AAAAACiwAAATLAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYRKGyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGGyEJEZWkJRB8cWA7piiSmk4jxCPJ/MEu9Y1m5vcdx0P/9+admd1U7ZTwAsVr514E/wlYEAPUj0fsKYhT5VApBc5K846I6YGRnM+HANhyK6uaDNXrmVYiWq5kwcOw4aRi/6/W1N7OqajMCxka/xPhomyEi8teaH8DCrgAKBE868aokkKFKCsRlOyjNs3GwuZC3PqZr92QACPa0ElMS2Uq1UKmi77dOqDITbd4exS5bd6pNTL5oq14EM0P/Ni8RycUoQCSJCaFNOZ0QG2mcvEZRdoupErAtcaQBEh3LVu1sFdej7Z6vHO3zh07rew6g9BMsoh9FwOhT0BKkCCBKp17dK7ZvFP3khUqdm+Z+SdNiHgohYywERmvxowoMWKCkSgamsQzqOL6Qsklf9+TYxmQ/32xmhgFWtVhp5zsrJraWKSmYhfcMAVRHC37j19z5jW/wHtcffSLVyAj89OI6hmn6e6AeLobzTvU6ZNJn4XSHEv/D1Lxja9y+F6pqSjfqWUWJIpC1K2iNUtSd8DuwSWOZP7Z2BB6VZfX451/fv9augNmP4EgBBEuOrYc8c8t834NC2xjri0JI85yrRWP6Dl6JhgdbvpfV2Zy9hO195zXui9tu0pfc+HpzS+H7tRbqQ0ZJfPNykZmltnHa/yusoHZZDb9Kh+qrPxSdGYXLvqts5dmMaU9t98vz1iKBZVepXtX6FvPzB4q8TqNKjWp0XqVvqLNMvOfEWy0f9605VOZb0GTcs3r9OndId69W68x0/vObDd54JLZG2awuUfGzhu/auJC3l7X7r28y8SLTKq2SevbumfrXm15jFqn95nVZvJAswNCEIvboGqaKcYOj5EE2+71JA/w/fIHdzzFCxIkMkA7/uw4E7f/KL9Oi3N7OR7s2a53m349+o22gYAxETHk1N3NTAJaAG52KWVObZlH5pF5ZB6ZZ6I8c4Gdq66TKZAh34R6gE34qzhGjigN5LiMgnlEb6u7Vcui2GI+917ELv876HWEAgLIOeEhYJ6CQL0CSFBggohYmoRCT5CGxYX/4Tkd+AABjpqhXJ1zZ3RTZ6GfZlF8A/C3ZVJu87/SpjaLZQBFAAT0un9PgPoHlb82g4BNgbiIjsIeJBjVjYj0LIAjaHIQqdRyCBz6jBWTsZLpkOlGORTUO4c9ZxHrXhxy1RKslQEVJWU1/x5VzLOCniaJ4IvHnHYUFT1KJQUC+xEKFMVF3woOEeIdwUFlFEUWTEWyRzePRHbGzPqUgIqCkpKaLo9YIejuyzIVYLqshesYixDRXQ0+cSaqm9QARQ0lVXIDeH6v4ej5RLUxMcvQkQw/yOL8CukdbfEVZi3y2JAnWpomwJ4G/j5bgk2KyQrjlzPB34C6gDKWZw4IsoYaZ00yZ5pAWSASvaN3ALMGB+g3owd/G19mx+nmdDT1vf2+t87ORnPQJt0IDDbr4QyBTb4Uxjiu4w0sZlhcI4u+lpS+FGecSsHWY+rU/Dgb+QkXZF56RP0WA0PcsB3boHwzguFE5OSUJAF8nMgU4phlJmL1GNGnAaKWs2C/waX7HJDg7HrwojyL5NSQQUyGye5EhQuQ7elr8VPmAsVsVJA14xYZaFh+ouC2Da/oGK73H//Um5OnA991+E14gTEA) format("woff2");unicode-range:U+4338;font-display:swap;}
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAT4AA0AAAAAB8AAAASrAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYZuHFoGYA4IADABNgIkAwgEBgWDSAcgFyQYCBvbBlGUTE4A5OdB5qanWYmam9Bkevpn9kJ7QTg5OcWLfPg86/1wILrtgCvxvCf7BCAZK7SmKaGuPGEKTEP9AKgn3Igmd7/Y0paAR9bQmkvHQmmETH4zn4hHfv6aeltbajWOdDidyO4v35IqsULbRjjBbI7EpIFMbIC4Rb0ylWZdm03AUCCEyMeV69Rd0jdugo9oKBotVzIRjYloQulb06Iecylhxmf6MmuyjF5UMjUGLraShRCqKkQpWU//ULIS4tRlCOFUPKNyvnYzf87UMBq0q9qcT8ip2KbIFB/TmP5rMBp9SWzoBtmtX1/h6ulx1zv+bwDk3KkrAICmQEARe+o6O1XECPGr9tV8tne2aO46n9rMih9mQ/jdwiNeLJg7oy2u4DRREVRRZXXa4DResyJ7sHbW0/w3Hmkvtc/KvxX/2Fl/bsqeskGc+jw7/JvC62IrUotzcksn1h4em8/82vhO/Sh/Eb90P5jflc9gVn238Js7euDz2yFd5iqZC468Nx/GJjBZVAlZi7VOrJYUUHZY+97AjNAkRVMMyRAczg8LmDQksUd524jd9mO0boWleJqhGpoe328YYD5UDNC+OrKNRCh21pxfWsFXsbV0I9lMtKFd0r5+Sd/IhOUlbmLndmnWeqdP1JmylDZAWC+E9Gu7tyDCG6ezF8yOz3cLjbyKqCiMatPbqIgI8WgwkkWSeMhj5/SXWSdzvqWtvK60sahpIlxxDc6eW60Xm6QAK1aOtuwYb/ttu6/2bgZmj3K7hbP8ypWKqkhtuQA+Y3BS+tdaxjZXNFZ0tLKrJD+rl5ZkTmR4OpTIIlkoCyS+RO1C+7uX9oWsmDRbrz2xmtMxh13Gja+RFDuyB2d90HRCxrUIG9ip26M1oC6sMrY4NTc3vWRi/f1++m6uze8MD6sX6Sv/A1j3jWuz3i2asrkwRrmYqEVbxtbiwrpE0WsOcuuYUYrIahwShuimgoTVwLjqBOYOT7trT27lAiYp+XRA+YRqgLlr7JjZhQ6pkABbhvxBT+ZKHYnUDUnYbk6yg1XZse4omirZmNNzGjNSLfGPtmxIAFCAl41kVMztC9W6cl1CTRoAFhcBACmI+yKKTYipaGplVOQB8ICpIshhnCktpun3xAkZgFpG5QFIxAlSgk6bNgAMIoOCGrLn9wEsDqHbFgWgu/E/NhHIP2qaZSYZA93WO4FJa0lBoYpVBjhGkCagcuRzVHcKASDHnzq8zF0oVQ36J0fTHwHgyR1yI8N7f6n20e4AaFBDcWJ6rB/b0x2Qa452MiTwpyKkAb1MDjVSIIw8gAyokxFY+ZBRUEFPK92mlcEyFlJ/Mg5mwTwVRMQMHS0tQ3XYvm2EOFJFTKJfEoWk0ZywBtXChy0XiFxOPXAkybH5AGy38AnAJdQECADT1m70jfpIn1D0/pICj1rPsv2A3X4XiUFHjDS0dLVMiQwuph34gtjGc2hTGIhyDUXBdQd8lT0cL3QIoR8Y6KdfjnURO3s/9m6eXu72Hr6mtxlMEBC5SWSaaLqFZUMLwOiLJWiKJAwOLRF7o98yjSqFqHPxIg+FRA2JvwtK6qv0R4Qa1lkAZNsoodvAWgIA) format("woff2");unicode-range:U+25609;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">张中丞传后叙</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">韩愈读到李翰写的《张巡传》，借补阙之机为许远辩护，再以地方老人和张籍的转述补记睢阳守城诸事。前半篇为论辩，后半篇的故事各有见闻来源。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>夜读旧传，发现缺漏</span></a></li><li><a href="#section-002"><span>为许远辨明生死之志</span></a></li><li><a href="#section-003"><span>不能由城破的地点归罪</span></a></li><li><a href="#section-004"><span>守一城以捍江淮</span></a></li><li><a href="#section-005"><span>南霁云求援于贺兰</span></a></li><li><a href="#section-006"><span>城陷时的张巡与南霁云</span></a></li><li><a href="#section-007"><span>张籍转述于嵩所见</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">夜读旧传，发现缺漏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>元和二年四月十三日夜，愈与吴郡张籍阅家中旧书，得李翰所为《张巡传》。翰以文章自名，为此传颇详密。然尚恨有阙者：不为许远立传，又不载雷万春事首尾。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">元和二年：</span>唐宪宗元和二年，即 807 年。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">张籍：</span>唐代诗人，韩愈友人。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">李翰：</span>撰《张巡传》，把守睢阳一役及张巡事迹写入传记。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">雷万春：</span>张巡麾下将领。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>元和二年四月十三日夜，我同吴郡张籍翻阅家里的旧书，找到李翰写的《张巡传》。李翰以文章闻名，这篇传写得很详尽缜密。但我仍遗憾其中有缺漏：没有单独为许远立传，也没有记下雷万春事迹的始末。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">为许远辨明生死之志</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>远虽材若不及巡者，开门纳巡，位本在巡上。授之柄而处其下，无所疑忌，竟与巡俱守死，成功名；城陷而虏，与巡死先后异耳。两家子弟材智下，不能通知二父志，以为巡死而远就虏，疑畏死而辞服于贼。远诚畏死，何苦守尺寸之地，食其所爱之肉，以与贼抗而不降乎？当其围守时，外无蚍蜉蚁子之援，所欲忠者，国与主耳；而贼语以国亡主灭，远见救援不至，而贼来益众，必以其言为信。外无待而犹死守，人相食且尽，虽愚人亦能数日而知死处矣，远之不畏死亦明矣。乌有城坏其徒俱死，独蒙愧耻求活？虽至愚者不忍为。呜呼！而谓远之贤而为之耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">位本在巡上：</span>许远任睢阳太守，张巡入城相守后受其委任主持军事。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">授之柄：</span>把指挥的权力交给张巡。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">通知：</span>完全了解。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">蚍蜉蚁子：</span>极小的蚁类，比喻极微弱的外援。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">数日：</span>可按天日推算。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>许远的才干似乎不及张巡，当初开城接纳张巡，官位本在张巡之上。他把指挥权交给张巡，自己居其下，没有猜疑嫉妒，终于同张巡一道以死守城，成就功名。城陷时他们沦为俘虏，不过许远与张巡死的先后不同罢了。两家的后辈才智浅，不能完全了解两位长辈的志向，以为张巡死了，许远却成了俘虏，就怀疑许远怕死，向叛军屈服。许远如果果真怕死，何苦守着这么一点地方，吃所爱之人的肉来对抗叛军，却不投降？他们被围困时，外面连极微弱的援手也没有，所想尽忠的，只有国家和君主。叛军又告诉他国已亡、君已死。许远见援军不来，敌军却渐多，一定会相信这话。没有外援指望，他仍坚持守到死，城里人相互残食，也快要吃尽了。此时即使愚人，也能按天推算到自己死在何处了。许远不怕死，也就很明白了。哪有城破以后，其部众都死了，他却独自蒙受羞耻以求苟活的道理？即使极愚蠢的人也不忍做这件事。唉，难道能说像许远那样贤明的人反倒会这样做吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">不能由城破的地点归罪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>说者又谓远与巡分城而守，城之陷自远所分始。以此诟远，此又与儿童之见无异。人之将死，其藏腑必有先受其病者；引绳而绝之，其绝必有处；观者见其然，从而尤之，其亦不达于理矣。小人之好议论，不乐成人之美，如是哉！如巡、远之所成就，如此卓卓，犹不得免，其他则又何说。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">诟：</span>指责、辱骂。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">藏腑：</span>「藏」同「脏」，指体内脏腑。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">尤：</span>归罪，责备。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">卓卓：</span>卓然突出。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>还有人说，许远和张巡分区守城，城最先从许远分守的那一段攻破，便据此骂许远。这又和孩子的见识没什么两样。一个人要死了，脏腑中一定有先受病的地方。拉一条绳子直至拉断，也总会有个断点。旁观者见到这样，便把罪责归给那个地方，也太不明事理了。小人喜欢议论，不乐于成全别人的美善，竟到了这地步！像张巡、许远，成就这样卓著，尚且不能免于非议，其他人就更不用说了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">守一城以捍江淮</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>当二公之初守也，宁能知人之卒不救，弃城而逆遁？苟此不能守，虽避之他处何益？及其无救而且穷也，将其创残饿羸之馀，虽欲去，必不达。二公之贤，其讲之精矣。守一城，捍天下，以千百就尽之卒，战百万日滋之师，蔽遮江淮，沮遏其势，天下之不亡，其谁之功也！当是时，弃城而图存者，不可一二数，擅强兵坐而观者相环也，不追议此，而责二公以死守，亦见其自比于逆乱，设淫辞而助之攻也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">逆遁：</span>预先逃走。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">创残饿羸：</span>有创伤、伤残、因饥饿而瘦弱。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">日滋：</span>日渐增加。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">蔽遮江淮：</span>屏护长江和淮河流域。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">淫辞：</span>过当而偏邪的说辞。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>张巡、许远起初守城时，难道能预知别人最终不来援救，就预先弃城逃走吗？如果这里不能守住，即使逃到别处，又有什么用？等到没有援救、陷于绝境，他们带着剩下的受伤、残弱而饥瘦的军士，即使想撤离，也必定到不了目的地。两位贤人对这些想得很周密。守一座城，保卫天下，以成百上千眼看就要死尽的兵卒，对抗日日增加的百万大军，屏护江淮，遏阻敌势。天下没有覆亡，这是谁的功劳？在那时候，弃城保命的人多得数不过来，有强兵却坐视不救的也周围都是。如今不追问这些人，反而因两位守至死地而责备他们，可见议论的人把自己放到作乱者一边，编造邪说助敌攻击罢了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">南霁云求援于贺兰</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>愈尝从事于汴、徐二府，屡道于两府间，亲祭于其所谓双庙者。其老人往往说巡、远时事，云：南霁云之乞救于贺兰也，贺兰嫉巡、远之声威功绩出己上，不肯出师救。爱霁云之勇且壮，不听其语，强留之，具食与乐，延霁云坐。霁云慷慨语曰：‘云来时，睢阳之人不食月馀日矣。云虽欲独食，义不忍，虽食，且不下咽。’因拔所佩刀断一指，血淋漓，以示贺兰。一座大惊，皆感激为云泣下。云知贺兰终无为云出师意，即驰去，将出城，抽矢射佛寺浮图，矢著其上砖半箭，曰：‘吾归破贼，必灭贺兰，此矢所以志也！’愈贞元中过泗州，船上人犹指以相语。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">从事：</span>担任幕府属官。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">汴、徐二府：</span>汴州与徐州的幕府，韩愈先后任职。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">双庙：</span>合祀张巡、许远的庙。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">南霁云：</span>张巡部将。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">贺兰：</span>指贺兰进明，唐将。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">延：</span>邀请。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">浮图：</span>佛塔。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">志：</span>作标记。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我曾在汴州、徐州两个幕府任职，多次经过两府之间，亲到当地所说的双庙祭奠。当地老人常常讲起张巡、许远的往事，说南霁云向贺兰进明请求援兵时，贺兰妒忌张巡、许远的威望、功绩超过自己，不肯出兵相救。贺兰爱惜南霁云勇猛强壮，不听他的请求，却硬要留下他，备饭奏乐，请他入座。南霁云激动地说：「我来时，睢阳百姓已有一个多月没东西吃。我即使想独自吃，于义也不忍。即使吃，也咽不下去。」他拔出佩刀断了一指，鲜血淋漓，给贺兰看。满座震惊，全被他的激愤打动，为他落泪。南霁云知道贺兰终无为他出兵的意思，便骑马飞驰而去。将出城时，拔箭射向佛寺的塔，箭有半截插在塔砖上。他说：「我回去打破叛军后，一定要除掉贺兰。这一箭就是记号。」我在贞元年间经过泗州，船上人还指着那处告诉别人。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">城陷时的张巡与南霁云</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>城陷，贼以刃胁降巡，巡不屈。即牵去，将斩之，又降霁云，云未应，巡呼云曰：‘南八，男儿死耳，不可为不义屈！’云笑曰：‘欲将以有为也。公有言，云敢不死？！’即不屈。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">降巡：</span>使张巡投降。「降」为使动。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">南八：</span>南霁云的排行称呼。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">欲将以有为：</span>想留着性命以便还有所作为。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>城被攻破后，叛军持刀胁迫张巡投降，张巡不屈服。他们把他拉走，打算斩首，又逼南霁云投降。南霁云还没有回答，张巡喊他说：「南八，男子汉不过一死罢了，不能向不义屈服！」南霁云笑着说：「我本想留着性命以便还有所作为。您既这样说了，我怎么敢不死！」终于没有屈服。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">张籍转述于嵩所见</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>张籍曰：“有于嵩者，少依于巡；及巡起事，嵩常在围中。籍大历中于和州乌江县见嵩，嵩时年六十馀矣。以巡初尝得临涣县尉，好学，无所不读。籍时尚小，粗问巡、远事，不能细也。云：巡长七尺馀，须髯若神。尝见嵩读《汉书》，谓嵩曰：‘何为久读此？’嵩曰：‘未熟也。’巡曰：‘吾于书读不过三遍，终身不忘也。’因诵嵩所读书，尽卷不错一字。嵩惊，以为巡偶熟此卷，因乱抽他帙以试，无不尽然。嵩又取架上诸书，试以问巡，巡应口诵无疑。嵩从巡久，亦不见巡常读书也。为文章操纸笔立书，未尝起草。初守睢阳时，士卒仅万人，城中居人户亦且数万，巡因一见问姓名，其后无不识者。巡怒，须髯辄张。及城陷，贼缚巡等数十人坐，且将戮。巡起旋，其众见巡起，或起或泣。巡曰：‘汝勿怖。死，命也。’众泣，不能仰视。巡就戮时，颜色不乱，阳阳如平常。远宽厚长者，貌如其心，与巡同年生，月日后于巡，呼巡为兄，死时年四十九。嵩贞元初死于亳、宋间。或传嵩有田在亳、宋间，武人夺而有之，嵩将诣州讼理，为所杀。嵩无子。”张籍云。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">于嵩：</span>年少时追随张巡，张籍后来访问过他。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">大历：</span>唐代宗年号，766 至 779 年。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">临涣县尉：</span>县尉是掌治安等事的县属官。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">帙：</span>包书的套子，借指书卷。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">立书：</span>马上写成。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">起旋：</span>起身小便。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">阳阳：</span>坦然自若。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">亳、宋：</span>亳州与宋州。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>张籍说，有个叫于嵩的人，年轻时依附张巡。后来张巡起兵，于嵩一直在被围的城里。大历年间，张籍在和州乌江县见到于嵩，他已有六十多岁。据说张巡最早曾做临涣县尉，喜欢学习，什么书都读。张籍当时还小，略问过张巡、许远的事，没能细问。于嵩说，张巡身高七尺有余，胡须浓重，望去像神人。他曾见于嵩读《汉书》，问为什么这部分读了这么久。于嵩说，没记熟。张巡说，我读书不超过三遍，就终身不会忘。随即背诵于嵩读的书，一卷背完，一字不错。于嵩吃惊，以为他恰好熟悉这一卷，便任意抽出其他卷来试他，结果全是如此。于嵩又拿书架上各种书问张巡，张巡随口背出，毫不迟疑。于嵩跟随张巡很久，也不曾见他经常读书。他写文章拿起纸笔立刻写成，从来不打草稿。起初守睢阳时，军士约一万人，城里居民也将近数万户。张巡只见一次，问过姓名，以后就都认得。他一发怒，胡须便张开。到城破时，叛军捆住张巡等几十人，让他们坐着，将要杀他们。张巡起身去小便，部下见他起来，有的跟着站起来，有的哭起来。张巡说，你们别怕，死是命数。众人哭泣，抬不起头看他。张巡就刑时神色不乱，平静得像往常一样。许远是宽厚长者，相貌和他的心地相符。他跟张巡同年出生，月份、日期晚一些，就称张巡为兄，死时四十九岁。于嵩在贞元初年死于亳、宋之间。有人传说，于嵩在亳、宋之间有田，被武人夺去。于嵩要到州府告状，就被杀了。于嵩没有儿子。这些是张籍所讲的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷556所收独立篇页，参校朱熹校《昌黎先生集》卷十三。读本「饿赢」据朱校本与句义改「饿羸」，「䌸」转通行字「缚」。朱校本识典录文开头「四月十三日，𥘉」，底本作「四月十三日夜」，从底本。校本「虽愚人不能数日」与底本「虽愚人亦能数日」有别，从底本，衔接许远预知死地而不弃守的论证。韩愈在文中明确分别追述双庙老人之言与张籍据于嵩所闻，本册通过标点和分节保留两层来源。正文「百万」照译韩愈的表述。关于守睢阳的史传可对读《旧唐书》相关传记。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%BC%B5%E4%B8%AD%E4%B8%9E%E5%82%B3%E5%BE%8C%E6%95%98">《全唐文》卷556《张中丞传后叙》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/SBCK147/chapter/SBCK147_363">朱熹校《昌黎先生集》卷十三</a>：识典古籍四部丛刊本录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%88%8A%E5%94%90%E6%9B%B8/%E5%8D%B7187%E4%B8%8B">《旧唐书》卷一百八十七下</a>：忠义传，有张巡、许远及相关事迹</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

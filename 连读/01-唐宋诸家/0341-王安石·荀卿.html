@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>荀卿 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">荀卿</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">从知己、爱己推及他人</span></p>
+  <p class="book-intro">王安石借看山与看毫毛、衣食与周济乡党作比，重新排列荀子记录的智、仁层次。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>荀卿所载孔门问答</span></a></li><li><a href="#section-002"><span>由近及远，由狭推广</span></a></li><li><a href="#section-003"><span>由知人爱人到被人知爱</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">荀卿所载孔门问答</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>荀卿载孔子之言曰：“‘由，智者若何？仁者若何？’子路曰：‘智者使人知己，仁者使人爱己。’子曰：‘可谓士矣。’子曰：‘赐，智者若何？仁者若何？’子贡曰：‘智者知人，仁者爱人。’子曰：‘可谓士君子矣。’子曰：‘回，智者若何？仁者若何？’颜渊曰：‘智者知己，仁者爱己。’子曰：‘可谓明君子矣。’”是诚孔子之言欤？吾知其非也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">由、赐、回：</span>分别是子路仲由、子贡端木赐、颜渊颜回。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">可谓明君子：</span>按荀子所录问答，这是孔子对三人中颜回的评价。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>荀卿记孔子的话说：「孔子问：『仲由，智者怎么样？仁者怎么样？』子路说：『智者让别人了解自己，仁者让别人爱护自己。』孔子说：『可以称为士了。』孔子问：『端木赐，智者怎么样？仁者怎么样？』子贡说：『智者了解别人，仁者爱护别人。』孔子说：『可以称为士君子了。』孔子问：『颜回，智者怎么样？仁者怎么样？』颜渊说：『智者了解自己，仁者爱护自己。』孔子说：『可以称为明达的君子了。』」这些确是孔子的话吗？我知道不是。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">由近及远，由狭推广</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫能近见而后能远察，能利狭而后能泽广，明天下之理也。故古之欲知人者，必先求知己，欲爱人者，必先求爱己，此亦理之所必然，而君子之所不能易者也。请以事之近而天下之所共知者谕之。今有人于此，不能见太山于咫尺之内者，则虽天下之至愚，知其不能察秋毫于百步之外也，盖不能见于近，则不能察于远明矣。而荀卿以谓知己者贤于知人者，是犹能察秋毫于百步之外者为不若见太山于咫尺之内者之明也。今有人于此，食不足以厌其腹，衣不足以周其体者，则虽天下之至愚，知其不能以赡足乡党也，盖不能利于狭，则不能泽于广明矣。而荀卿以谓爱己者贤于爱人者，是犹以赡足乡党为不若食足以厌腹、衣足以周体者之富也。由是言之，荀卿之言，其不察理已甚矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">谕之：</span>用例子说明这个道理。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">太山、秋毫：</span>泰山；鸟兽入秋后新长的细毛。分别用来比极大和极小的对象。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">厌其腹：</span>使肚子饱足。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">周其体：</span>遮蔽、护住全身。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>能看到近处，然后才能明察远方；能使小范围获益，然后才能使好处广及许多人，这是天下明白的道理。古代想要了解别人，必先求了解自己；希望爱护别人，必先求爱护自己。这也是道理上必然如此、君子不能改变的。且用眼前天下人都知道的事说明它。如今有人连近在咫尺的泰山都看不见，即使天下最愚笨的人也知道他不能看清百步外的细毫。看不到近处便不能明察远处，显然是这个道理。荀卿却认为了解自己的比了解别人的贤明，这等于说，能看清百步外细毫的人，其视力不及看得见眼前泰山的人。如今有人吃不饱，衣不能蔽体，即使天下最愚笨的人也知道他没有办法接济乡里，使他们丰足。不能使小范围获益，便不能把恩泽广推，显然是这个道理。荀卿却认为能爱自己比能爱别人贤明，这等于说能接济一乡的人，还不及一个仅仅能吃饱、能衣服蔽体的人富足。从这些说来，荀卿的话实在太不明事理了。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">由知人爱人到被人知爱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故知己者，智之端也，可推以知人也；爱己者，仁之端也，可推以爱人也。夫能尽智仁之道，然后能使人知己、爱己，是故能使人知己、爱己者，未有不能知人、爱人者也。能知人、爱人者，未有不能知己、爱己者也。今荀卿之言，一切反之，吾是以知其非孔子之言，而为荀卿之妄矣。扬子曰：“自爱，仁之至也。”盖言能自爱之道则足以爱人耳，非谓不能爱人而能爱己者也。噫，古之人爱人不能爱己者有之矣，然非吾所谓爱人，而墨翟之道也。若夫能知人而不能知己者，亦非吾所谓知人矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">端：</span>发端、起点。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">扬子：</span>汉代扬雄。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">墨翟：</span>墨家创始人。本篇将在这里否定的「爱人」归于墨翟。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以了解自己是智的起点，可以由此推及对他人的了解；爱护自己是仁的起点，可以由此推及对他人的爱护。人能充分实践智和仁的道理，然后才能使别人了解自己、爱护自己。因此凡能使别人了解自己、爱护自己的，没有不能了解别人、爱护别人的；凡能了解别人、爱护别人的，没有不能了解自己、爱护自己的。现在荀卿的话把一切次序倒转过来，我因此知道这不是孔子的话，而是荀卿的虚妄之语。扬雄说：「能自爱，是仁的极致。」大概是说真能自行爱护的道理，便足以爱他人，不是说可以不能爱他人而能自爱。唉，古人也有爱他人却不能爱自己的人；只是那不是我所说的爱人，而是墨翟的主张。至于能知道别人却不了解自己，这也不是我所说的知人了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本《王临川集》卷六十八，与四库本同卷校对。四库录文多处以「已」写「己」，如「知已」「爱已」，均依底本。文末「杨子」即扬雄，按史籍常见写法改为「扬子」。篇首对话见《荀子·子道》，王安石据自己对仁智层次的理解怀疑它出自孔子。引文相似可以说明王安石所论对象，无法据本文单独判定对话是否实际发生。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7068#%E8%8D%80%E5%8D%BF">《王临川集》卷68 · 荀卿</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7068">《临川文集》（四库全书本）卷68</a>：同卷对校录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%8D%80%E5%AD%90">《荀子》</a>：查《子道》所载孔子与子路、子贡、颜渊问答。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

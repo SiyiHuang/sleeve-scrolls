@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>强弱 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">强弱</h1>
+  <p class="book-meta">北宋　苏洵</p>
+  <p class="book-intro">苏洵从孙膑赛马说到楚汉相争，比较局部得失和整场胜负。他将「强弱」理解为交战双方具体力量的配合。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>分辨应保全的力量</span></a></li><li><a href="#section-002"><span>赛马比方中的三等兵力</span></a></li><li><a href="#section-003"><span>局部组合改变全局</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">分辨应保全的力量</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>知有所甚爱，知有所不足爱，可以用兵矣。故夫善将者，以其所不足爱者，养其所甚爱者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">甚爱：</span>十分珍惜，文中指应保存的精锐或可供决定胜负的力量。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">不足爱：</span>无须同样惜护，可承受局部损失。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>明白有什么应当特别惜护，也明白有什么不必同样惜护，就可以用兵了。所以善于为将的人，拿那些不必特别珍惜的力量，来保养非常珍惜的力量。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">赛马比方中的三等兵力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>士之不能皆锐，马之不能皆良，器械之不能皆利，固也，处之而已矣。兵之有上、中、下也，是兵之有三权也。孙膑有言曰：“以君下驷与彼上驷，取君上驷与彼中驷，取君中驷与彼下驷。”此兵说也，非马说也。下之不足以与其上也，吾既知之矣，吾既弃之矣。中之不足以与吾上，下之不足以与吾中，吾不既再胜矣乎？得之多于弃也，吾斯从之矣。彼其上之不得其中、下之援也，乃能独完耶？故曰：兵之有上、中、下也，是兵之有三权也。三权也者，以一致三者也。管仲曰：“攻坚则瑕者坚，攻瑕则坚者瑕。”呜呼！不从其瑕而攻之，天下皆强敌也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">权：</span>权衡、调配。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">驷：</span>一车所驾的四马，借指用于较量的一等马匹。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">瑕：</span>罅隙、弱点。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>士卒不能个个精锐，马匹不能匹匹良善，器械不能样样锋利，这是自然的事，只好妥善安排它们。军队有上中下等，就有三种可以权衡的力量。孙膑说，用您的下等马对对方的上等马，用您的上等马对对方的中等马，用您的中等马对对方的下等马。这谈的是用兵，何止谈马。我们的下等不能同对方上等相比，我已知道了，就把这一场舍弃。对方中等不足以当我上等，敌方下等不足以当我中等，我不是已经两胜了吗？所得比舍弃的多，我便按这办法做。敌人的上等得不到其中下两等的援助，还能独自保全吗？所以说，军士有上中下等，是说军队有三种可以调配的力量。所谓三种力量，要用统一的办法使三者协调。管仲说，攻击坚强部分，就使薄弱的也变得坚强，攻击薄弱部分，原本坚强的也出现弱点。唉，不从弱处进攻，天下便都是强敌。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">局部组合改变全局</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉高帝之忧在项籍耳，虽然，亲以其兵而与之角者盖无几也。隋何取九江，韩信取魏、取代、取赵、取齐，然后高帝起而取项籍。夫不汲汲于其忧之所在，而彷徨乎其不足恤之地，彼盖所以孤项氏也。秦之忧在六国，蜀最僻、最小，最先取；楚最强，最后取。非其忧在蜀也。诸葛孔明一出其兵，乃与魏氏角，其亡宜也。取天下、取一国、取一阵，皆如是也。范蠡曰：“凡阵之道，设右以为牝，益左以为牡。”春秋时楚伐隋，季梁曰：“楚人上左，君必左，无与王遇。且攻其右，右无良焉，必败。偏败，众乃携。”盖一阵之间，必有牡牝左右，要当以吾强攻其弱耳。唐太宗曰：“吾自兴兵，习观行阵形势，每战，视敌强其左，吾亦强吾左；弱其右，吾亦弱吾右。使弱常遇强，强常遇弱。敌犯吾弱，追奔不过数十百步，吾击敌弱，常突出自背反攻之，以是必胜。”后之庸将，既不能处其强弱以败，而又曰：吾兵有老弱杂其间，非举军精锐，以故不能胜。不知老弱之兵，兵家固亦不可无。无之，是无以耗敌之强兵，而全吾之锐锋，败可俟矣。故智者轻弃吾弱，而使敌轻用其强。忘其小丧而志于大得，夫固要其终而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">隋何：</span>亦作随何，奉刘邦命出使九江，说服英布离楚归汉。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">牝牡：</span>字面指雌雄，此处比喻阵势柔弱强劲的两部分。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">季梁：</span>随国大夫。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">携：</span>离散。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉高帝所忧就是项籍。但亲自领军与项羽较量，实在没有几次。隋何取得九江，韩信取得魏、代、赵、齐，然后高帝起而击败项籍。他不急着去打自己最忧虑的敌人，却周旋在看似不值得忧虑的地方，那原是为了孤立项氏。秦的忧患是六国。蜀最偏远、最小，最先夺取，楚最强，最后夺取。这并非秦最忧虑蜀。诸葛孔明一出兵，就同魏国直接较量，他的败亡是有道理的。夺取天下、一国或一阵，都一样。范蠡说，布阵时把右边看作弱的一翼，将左翼加强为强势的一翼。春秋时楚国攻随国，季梁说，楚人以左为上，楚君一定在左，不要与楚王相遇，暂且攻其右，右边没有劲旅，必败。一翼失败，全军就会离散。因为一个阵势之内，一定有强弱两翼，关键在我方以强攻其弱。唐太宗说，我起兵以来，习惯观察行阵形势。每次作战，见敌加强左翼，我也加强自己的左翼。见他放弱右翼，我也放弱自己的右翼。使我方弱者常遇对方强者，我方强者常遇对方弱者。敌人攻我方弱翼，追逐败兵不过几十几百步。我方击敌弱翼，常突然从敌军背后反攻，依此取胜。后来的庸将既不会调配强弱去击败敌人，又说我军混有老弱，不都是精锐，所以不能获胜。他们不知老弱之兵也是用兵的人不能没有的。没有他们，便无法耗损敌军强兵、保全我方锋锐，失败就指日可待了。所以有智谋的人舍得弃掉我方弱的部分，使敌人轻率地使用其强兵。忘掉小损失，志在大收获，所求的原是最后的结果。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷二。四库本所引范蠡语以「益左」在「设右」之前，标点本将弱右的设定先说，今依底本次序，均为左强右弱。孙膑赛马见《史记·孙子吴起列传》。此文秦先取蜀、后灭楚，前后相隔数十年，作者按相对强弱排列，用以说明取舍。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%BA%8C%C2%B7%E6%AC%8A%E6%9B%B8%E4%B8%8A">维基文库《嘉祐集》卷二·权书上</a>：标点电子录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">《四库全书》本《嘉祐集》</a>：核对卷内篇次和所列字句</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

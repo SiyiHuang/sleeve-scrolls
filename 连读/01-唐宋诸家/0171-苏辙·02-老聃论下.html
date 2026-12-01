@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>老聃论下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">老聃论下</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《老聃论（上下）》组篇之 2／2</span></p>
+  <p class="book-intro">本篇属于指南所列《老聃论（上下）》。从「老庄如何面对杨墨」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下篇 · 老庄如何面对杨墨</span></a></li><li><a href="#section-002"><span>下篇 · 虚实之分落实到事情上</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下篇 · 老庄如何面对杨墨</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下之道，惟其辨之而无穷，攻之而无间。辩之而有穷，攻之而有间，则是不足以为道。</p><p>昔者六国之际，处士横议，以荧惑天下。杨氏「为我」，而墨氏「兼爱」。凡天下之有以君臣父子之亲而不相顾者，举皆归于杨子；而道涂之人皆可以为父兄子弟者，举皆归于墨子也。夫天下之人，不可以绝其天属之亲而合其无故之欢，此其势然矣。故老聃、庄周知夫天下之不正也，而起而承之。以为「兼爱」、「为我」之不足以收天下，是以不为「为我」，不为「兼爱」，而处乎「兼爱」、「为我」之际。此其意以为，不「兼爱」则天下议其无亲，不「为我」则天下讥其为人。故两无所适处，而泛泛焉浮游于其间，而曰：我皆无所与，以为是足以自免而逃天下之是非矣。</p><p>夫天下之人，惟是其所是，非所非，是以其说可得而考其终。今夫老、庄无所是非，而其终归于无有，此其思之亦已详矣。杨氏之「为我」，墨氏之「兼爱」，此其为道莫不有所执也。故「为我」者，为「兼爱」之所诋；而「兼爱」者，为「为我」之所毁。是二者，其地皆不可居也。然而得其间而固守之，则可以杜天下之异端而绝其口。盖古之圣人，惟其得而居之，是以天下之大服，而其道遂传于后世。今老聃、庄周不得由大道，而见其隙，窃入于其间，而执其机，是以其论纵横坚固而不可破也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">为我：</span>杨朱所代表的伦理主张，在孟子等人笔下常与墨翟兼爱对举。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">天属：</span>天生的亲属关系。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">执其机：</span>抓住关窍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下的道，经论辩不会穷尽，经攻击不会露出缺口。一辩就理屈，一攻就有破绽，便不配称道。</p><p>战国时，未仕之士各发异议，迷惑天下。杨朱主张为我，墨翟主张兼爱。虽有君臣父子之亲却不顾惜的，都归杨朱；能把路上人一概当作父兄子弟的，都归墨翟。人们不能断绝天然的亲情，去结成毫无来由的亲爱，是情势使然。老聃、庄周知道世道不正，继之而起，以为兼爱和为我不能收服天下，所以两边都不认同，站在中间。他们想，不兼爱，别人说不爱人；不为我，别人讥笑为别人牺牲。于是两边都不取，浮游其间，说我谁都不参与，以为这样足以自保，并逃开世间是非。</p><p>天下人肯定他所肯定的，否定他所否定的，便可以追考其主张到底会带来什么。老、庄不肯定也不否定，最后归于无，考虑得已很周详。杨朱为我、墨翟兼爱，都有固定信守的主张。为我受兼爱攻击，兼爱也受为我攻击，这两处都站不稳。不过占住中间而坚守，就可堵住各种不同议论，使它们无从反驳。古来圣人正是占据此处，所以众人服从，道传后世。老、庄未能走大道，却看见其缝隙，进入中间而捉住关窍，所以论说纵横坚固，不容易攻破。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">下篇 · 虚实之分落实到事情上</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且夫天下之事，安可以一说治也。彼二子者，欲一之以「兼爱」，继之以「为我」，故其说有时焉而遂穷。夫惟圣人能处于其间而制其当，然「兼爱」、「为我」亦莫弃也，而能用之以无失乎道，处天下之纷纭而不失其当，故曰：「伯夷、叔齐不降其志，不辱其身；而柳下惠、少连降志而辱身。言中伦，行中虑，虞仲夷逸隐居放言，身中清，废中权，我则异于是，无可无不可。」夫无可无不可，此老聃、庄周之所以为辩也，而仲尼亦云。则夫老聃、庄周，其思之不可以为不深矣。盖尝闻之，圣人之道，处于可、不可之际，而遂从而实之，是以其说万变而不可穷。老聃、庄周从而虚之，是以其说汗漫而不可诘。今将以求夫仲尼、老聃是非者，惟能知虚实之可用与否而已矣。</p><p>盖天下固有物也，有而相遭，则固亦有事矣。是故圣人从其有而制其御有之道，以治其有实之事，则天下夫亦何事之不可为？而区区焉求其有以纳之于无，则其用力不已甚劳矣哉！夫老聃、庄周则亦尝自知其穷矣，夫其穷者何也？不若从其有而有之之为易也。故曰：「常无欲以观其妙。」而又曰：「常有欲以观其徼。」既曰：「无之以为用。」又曰：「有之以为利。」而至于佛者，则亦曰：「断灭。」而又曰：「无断无灭。」夫既曰无矣，而又恐无之反以为穷。既曰：「断灭」矣，而又恐断灭之适以为累。则夫其情可以见矣。仲尼有言曰：「君子之中庸也，君子而时中；小人之中庸也，小人而无忌惮也。」夫老聃、庄周其亦近于中庸而无忌惮者哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">无可无不可：</span>孔子语，见《论语·微子》，这里指不固执于赞成或反对的一端。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">徼：</span>外在可见的端倪。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">时中：</span>随具体情势取其恰当分寸。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下的事怎么能用一种说法处理？杨、墨二人想以兼爱或为我统一全局，所以各自办法总有走尽的时候。圣人处在两者之间，定出合宜的分寸，不丢掉兼爱和为我的某些道理，能借它们而不失其道，处理纷纭的事情而不失其当。孔子说伯夷、叔齐不降志、不辱身，柳下惠、少连屈志辱身，言论合乎条理、行动经过思虑；虞仲、夷逸隐居放言，持身洁净，弃官合乎权宜。我跟他们都不同，没有预定的可和不可。无可无不可是老、庄的辩说办法，孔子也这么说，可见老、庄考虑得很深。圣人的道处在可与不可之间，落实为恰当的实际措施，所以能应万变而不穷；老、庄使之归于虚，所以说法宽泛，无从诘问。要判断孔子和老聃的是非，区分落实与虚悬哪种可以运用就行。</p><p>天下原来有事物，彼此相遇，就发生事情。圣人依据已有事物，建立处理实际事物的道，治理真实发生的事情，天下还有什么事不能做？却一心把已有的东西纳入无，所花力气岂不太大？老、庄也知道自己的困难。什么困难？不如直接承认确有其物来得容易。所以《老子》既说常处无欲以观察幽妙，又说常处有欲以观察端倪；既说空无成就物的用途，又说实有提供物的便利。到了佛家，既说断灭，又说无断无灭。已经说无，又担心无会陷入绝境；既说断灭，又担心断灭反成负担。心迹由此可见。孔子说，君子践行中庸，能随时取中；小人所谓的中庸却无所顾忌。老聃、庄周是不是接近后一种中庸呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《老聃论下》。</p><p>组篇导读　苏辙先问如何同不承认儒家权威的人论辩，再比较儒者与老庄如何处置“有”“无”、公爱和个人之私。上下篇合读，能看见论辩尺度如何落到具体主张。</p><p>组篇校读　四库本《栾城应诏集》题“老耼论上”“老耼论下”，《颍滨文钞》题“老子论·上”“老子论·下”。据标点录文依上、下全录，册名按指南。《庄子》、佛教的观点在这里是苏辙取来立论的概括。</p><p>组篇按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E6%87%89%E8%A9%94%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B703">《栾城应诏集》卷3</a>：四库全书本</li><li><a href="https://zh.wikisource.org/wiki/%E6%BD%81%E6%BF%B1%E6%96%87%E9%88%94/07#%E3%80%90%E8%80%81%E5%AD%90%E8%AB%96%C2%B7%E4%B8%8A%E3%80%91">【老子論·上】</a>：明茅坤所选《颍滨文钞》标点录文。</li><li><a href="https://zh.wikisource.org/wiki/%E6%BD%81%E6%BF%B1%E6%96%87%E9%88%94/07#%E3%80%90%E8%80%81%E5%AD%90%E8%AB%96%C2%B7%E4%B8%8B%E3%80%91">【老子論·下】</a>：明茅坤所选《颍滨文钞》标点录文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

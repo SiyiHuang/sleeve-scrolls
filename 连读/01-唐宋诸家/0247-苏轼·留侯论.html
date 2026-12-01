@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>留侯论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">留侯论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">苏轼把圯桥授书解释为对张良的考验，从一时受辱时的反应，谈到能否保存力量、实现远志。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>大勇在能忍</span></a></li><li><a href="#section-002"><span>授书意不在书</span></a></li><li><a href="#section-003"><span>秦锋方锐时的博浪沙一击</span></a></li><li><a href="#section-004"><span>老人挫折张良的刚锐</span></a></li><li><a href="#section-005"><span>能自处卑下才可成远谋</span></a></li><li><a href="#section-006"><span>高祖收锋以待敌弊</span></a></li><li><a href="#section-007"><span>以太史公的疑问收束</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">大勇在能忍</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之所谓豪杰之士者，必有过人之节。人情有所不能忍者，匹夫见辱，拔剑而起，挺身而斗，此不足为勇也。天下有大勇者，卒然临之而不惊，无故加之而不怒，此其所挟持者甚大，而其志甚远也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">节：</span>节制自己的能力。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">卒然：</span>卒，读 cù，同「猝」，突然。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">所挟持：</span>内心持有的抱负。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代所谓豪杰之士，一定有超出常人的节制能力。人情有忍不住的事，平常人受了侮辱便拔剑挺身搏斗，这称不上勇敢。具有大勇的人，突逢变故不惊，无缘无故受到冒犯也不发怒。这是因为他胸怀甚大，志向甚远。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">授书意不在书</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫子房受书于圯上之老人也，其事甚怪。然亦安知其非秦之世，有隐君子者出而试之。观其所以微见其意者，皆圣贤相与警戒之义；而世不察，以为鬼物，亦已过矣。且其意不在书。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">子房：</span>张良字子房，汉初功臣，封留侯。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">圯：</span>读 yí，桥。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">微见：</span>隐约显露。「见」读 xiàn。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">鬼物：</span>鬼神异物。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>子房从桥上的老人手里得到兵书，这件事非常离奇。但又怎么知道不是秦时有一位隐居的君子出来试探他呢？看老人含蓄表露的用意，都是圣贤相互劝勉和告诫的道理。世人不明察，把他看成鬼神异物，也太离谱了。况且老人的用意并不在于交付那卷书。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">秦锋方锐时的博浪沙一击</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>当韩之亡，秦之方盛也，以刀锯鼎镬待天下之士。其平居无事夷灭者，不可胜数。虽有贲、育，无所获施。夫持法太急者，其锋不可犯，而其末可乘。子房不忍忿忿之心，以匹夫之力，而逞于一击之间；当此之时，子房之不死者，其间不能容发，盖亦危矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">鼎镬：</span>煮物大器，借指用大锅烹人的酷刑。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">贲、育：</span>孟贲、夏育，古代勇士。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">其末可乘：</span>秦政之势末才有可乘的机会。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">间不能容发：</span>间隔窄得容不下一根头发，形容生死只差一线。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩国灭亡、秦势正盛的时候，秦用刀锯鼎镬对待天下士人。平素没有犯事而被诛灭的，多得数不过来。即使有孟贲、夏育之勇，也无法施展。执法过急的统治，它的锋锐正盛时不可触犯，等到衰退时却有机可乘。子房忍不住满心愤恨，用普通人的力量逞勇于一击之间。那时候子房没有死，离死也只差一根头发的空隙，真危险啊。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">老人挫折张良的刚锐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>千金之子，不死于盗贼，何者？其身可爱，而盗贼之不足以死也。子房以盖世之才，不为伊尹、太公之谋，而特出于荆轲、聂政之计，以侥幸于不死，此圯上老人所为深惜者也。是故倨傲鲜腆而深折之。彼其能有所忍也，然后可以就大事。故曰：“孺子可教也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">千金之子：</span>富家子弟，比喻有贵重之身和远大前途者。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">荆轲、聂政：</span>战国著名刺客，分别见《史记·刺客列传》。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">倨傲鲜腆：</span>傲慢少礼，「鲜」读 xiǎn，腆读 tiǎn。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有千金家产的子弟不会为对付盗贼而拼命，为什么？他的身体值得爱惜，盗贼却不值得他以命相拼。子房有盖世才能，却不采取伊尹、太公那样的大谋，只走荆轲、聂政刺杀的路，侥幸得以不死。这正是桥上老人深深惋惜之处。因此老人故意傲慢无礼，大大挫折他的锐气。他能够忍耐了，然后才能成就大事。所以老人说：「这小子可以教导了。」</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">能自处卑下才可成远谋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>楚庄王伐郑，郑伯肉袒牵羊以迎；庄王曰：“其主能下人，必能信用其民矣。”遂舍之。勾践之困于会稽而归，臣妾于吴者，三年而不倦。且夫有报人之志，而不能下人者，是匹夫之刚也。夫老人者，以为子房才有馀，而忧其度量之不足，故深折其少年刚锐之气，使之忍小忿而就大谋。何则？非有平生之素，卒然相遇于草野之间，而命以仆妾之役，油然而不怪者，此固秦皇之所不能惊，而项籍之所不能怒也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">肉袒牵羊：</span>露出上身、牵羊迎接，表示请降。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">臣妾于吴：</span>向吴国称臣，谦卑地事奉吴国。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">素：</span>平时交情。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">仆妾之役：</span>仆婢的劳役，此处指替老人取鞋、穿鞋。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>楚庄王攻打郑国，郑君露着上身牵羊来迎接。庄王说：「国君若能对人恭谦，一定能够取信于民、任用其民。」于是放过郑国。勾践在会稽受困而归，卑下地服事吴国，三年不倦。有志报仇却不能对人谦下，是匹夫的刚暴。老人认为子房才智有余，忧虑他度量不足，所以深深挫折他年少刚锐的气性，让他忍得住小愤，成得了大谋。为什么呢？两人平常没有交情，突然在乡野遇见，老人吩咐他做仆婢的活计，他安然接受而不以为怪。像这样的人，原不是秦皇能使之惊慌、项羽能使之发怒的。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">高祖收锋以待敌弊</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>观夫高祖之所以胜，项籍之所以败者，在能忍与不能忍之间而已矣。项籍唯不能忍，是以百战百胜，而轻用其锋；高祖忍之，养其全锋，以待其弊，此子房教之也。当淮阴破齐而欲自王，高祖发怒，见于辞色。由此观之，犹有刚强不忍之气，非子房其谁全之？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">项籍：</span>项羽，名籍。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">全锋：</span>完整而未受损的锐势。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">淮阴：</span>淮阴侯韩信。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>看汉高祖之所以胜利、项羽之所以失败，只在能忍还是不能忍的区别。项羽不能忍，虽百战百胜却轻率使用自己的锋芒；高祖容忍眼前的局面，保存自己的锐势，等待对方困乏，这是子房教他的。当淮阴侯韩信攻下齐国、想要自立为王时，高祖发怒，神色言辞都显了出来。由此看来，他还存有刚强而不能忍的气性。如果没有子房，有谁能保全他的事业呢？</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">以太史公的疑问收束</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太史公疑子房以为魁梧奇伟，而其状貌乃如妇人女子，不称其志气。呜呼！此其所以为子房欤！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">魁梧奇伟：</span>体貌高大雄伟。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">不称：</span>不相称。「称」读 chèn。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太史公揣想子房，当是个高大魁梧、奇特伟岸的人，但他的容貌竟像女性，和他的志气并不相称。唉，这大概正是子房之所以为子房吧！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库独立《留侯论（苏轼）》的正文七段，另与《古文观止》卷十对读，未纳入选本夹注。选本「无罪夷灭」「其势未可乘」，底本「无事夷灭」「其末可乘」。两组均有文理，本册从底本；尤其「末可乘」与下文等待对方困敝的论点相应。</p><p>《史记·留侯世家》载圯上受书，但老人的真实身份以及他意在挫折张良的解释，属于苏轼的推论。分节标题、注释和今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%95%99%E4%BE%AF%E8%AB%96_%28%E8%98%87%E8%BB%BE%29">维基文库录文｜《留侯论》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%A4%E6%96%87%E8%A7%80%E6%AD%A2/%E5%8D%B710#%E7%95%99%E4%BE%AF%E8%AB%96">《古文观止》卷十《留侯论》</a>：对校录文</li><li><a href="https://ctext.org/shiji/liu-hou-shi-jia/zhs">《史记·留侯世家》</a>：圯桥受书与韩信请王</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

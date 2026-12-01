@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="墨翟及墨家后学"/>
+<title>墨子·兼爱中 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">墨子·兼爱中</h1>
+  <p class="book-meta">先秦　墨翟及墨家后学<span class="book-subtitle">《墨子·兼爱上／中／下》组篇之 2／3</span></p>
+  <p class="book-intro">本篇属于指南所列《墨子·兼爱上／中／下》。从「以兼相爱、交相利去除天下之害」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>中篇 · 以兼相爱、交相利去除天下之害</span></a></li><li><a href="#section-002"><span>中篇 · 君主怎样使人改变日常行为</span></a></li><li><a href="#section-003"><span>中篇 · 禹、文王、武王如何使他人受益</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">中篇 · 以兼相爱、交相利去除天下之害</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子墨子言曰：仁人之所以为事者，必兴天下之利，除去天下之害，以此为事者也。然则天下之利何也？天下之害何也？子墨子言曰：今若国之与国之相攻，家之与家之相篡，人之与人之相贼，君臣不惠忠，父子不慈孝，兄弟不和调，此则天下之害也。然则崇此害亦何用生哉？以相爱生邪？子墨子言：以不相爱生。今诸侯独知爱其国，不爱人之国，是以不惮举其国以攻人之国；今家主独知爱其家，而不爱人之家，是以不惮举其家以篡人之家；今人独知爱其身，不爱人之身，是以不惮举其身以贼人之身。是故诸侯不相爱，则必野战；家主不相爱，则必相篡；人与人不相爱，则必相贼；君臣不相爱，则不惠忠。父子不相爱，则不慈孝；兄弟不相爱，则不和调。天下之人皆不相爱，强必执弱，众必劫寡，富必侮贫，贵必敖贱，诈必欺愚。凡天下祸篡怨恨，其所以起者，以不相爱生也，是以仁者非之。</p><p>既以非之，何以易之？子墨子言曰：以兼相爱、交相利之法易之。然则兼相爱、交相利之法将柰何哉？子墨子言：视人之国若视其国，视人之家若视其家，视人之身若视其身。是故诸侯相爱，则不野战；家主相爱，则不相篡；人与人相爱，则不相贼；君臣相爱，则惠忠；父子相爱，则慈孝；兄弟相爱，则和调。天下之人皆相爱，强不执弱，众不劫寡，富不侮贫，贵不敖贱，诈不欺愚。凡天下祸篡怨恨可使毋起者，以相爱生也，是以仁者誉之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">崇此害：</span>崇有聚集、增多之意，这里就说这许多害处。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">执弱：</span>制伏、压制弱者。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">敖贱：</span>傲慢地对待地位低的人。敖通傲。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>墨先生说，有仁德的人任事，一定为天下兴办有利的事，除去天下的祸害，以此为自己的职责。那么什么是天下的利益，什么是天下的祸害？墨先生说，国与国彼此攻打，采邑与采邑彼此篡夺，人与人彼此伤害，君主不施恩、臣下不尽忠，父亲不慈爱、儿子不孝敬，兄弟不能和睦，这些就是天下的祸害。那这许多害处到底因何发生？是因彼此爱护而发生的吗？墨先生说，因彼此不爱护而发生。现在诸侯只知道爱自己的国家，不爱别人的国家，所以动用国力攻打别国也不顾忌。大夫只知道爱自己的采邑，不爱别人的采邑，所以大举篡夺别人的采邑也不顾忌。人只知道爱护自身，不爱护别人的身体，所以亲自伤害别人也不顾忌。因此诸侯彼此不爱护，就会在原野交战。大夫彼此不爱护，就会相互篡夺。个人彼此不爱护，就会相互伤害。君臣彼此不爱护，就不能施恩尽忠。父子彼此不爱护，就不能慈爱孝敬。兄弟彼此不爱护，就不能和睦。天下所有人都不相爱，强的就制伏弱的，人多的就抢劫人少的，富的就侮辱穷的，地位高的就傲慢地对待地位低的，狡诈的就欺负愚直的。凡天下的祸乱、篡夺、怨恨，都是由于彼此不爱护而发生的，所以有仁德的人反对它。</p><p>既然反对彼此不爱护，用什么来改变它？墨先生说，用大家彼此爱护并互相造福的办法来代替。那办法如何实行呢？墨先生说，待别人的国家，如同待自己的国家。待别人的采邑，如同待自己的采邑。待别人的身体，如同待自己的身体。因此诸侯彼此爱护，就不交战。大夫彼此爱护，就不相互篡夺。人们彼此爱护，就不相互伤害。君臣彼此爱护，就能施恩尽忠。父子彼此爱护，就能慈爱孝敬。兄弟彼此爱护，就能和睦。天下人都彼此爱护，强的不制伏弱的，人多的不抢劫人少的，富的不侮辱穷的，地位高的不傲待地位低的，狡诈的不欺负愚直的。天下的祸乱、篡夺和怨恨可以不起，根由在于人们彼此爱护，所以有仁德的人赞许它。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">中篇 · 君主怎样使人改变日常行为</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然而今天下之士君子曰：然，乃若兼则善矣。虽然，天下之难物于故也。子墨子言曰：天下之士君子，特不识其利、辩其故也。今若夫攻城野战，杀身为名，此天下百姓之所皆难也。苟君说之，则士众能为之。况于兼相爱、交相利，则与此异。夫爱人者，人必从而爱之；利人者，人必从而利之；恶人者，人必从而恶之；害人者，人必从而害之。此何难之有？特上弗以为政，士不以为行故也。</p><p>昔者晋文公好士之恶衣，故文公之臣皆牂羊之裘，韦以带剑，练帛之冠，入以见于君，出以践于朝。是其故何也？君说之，故臣为之也。昔者楚灵王好士细要，故灵王之臣皆以一饭为节，脇息然后带，扶墙然后起。比期年，朝有黧黑之色。是其故何也？君说之，故臣能之也。昔越王句践好士之勇，教驯其臣，和合之，焚舟失火，试其士曰：「越国之宝尽在此！」越王亲自鼓其士而进之，其士闻鼓音，破碎乱行、蹈火而死者，左右百人有余，越王击金而退之。</p><p>是故子墨子言曰：乃若夫少食、恶衣、杀身而为名，此天下百姓之所皆难也。若苟君说之，则众能为之。况兼相爱、交相利与此异矣。夫爱人者，人亦从而爱之；利人者，人亦从而利之；恶人者，人亦从而恶之；害人者，人亦从而害之。此何难之有焉？特上不以为政，而士不以为行故也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">牂羊：</span>母羊，牂读 zāng。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">练帛：</span>煮练过的丝织物。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">击金：</span>战阵中敲击金属乐器，用于指挥退兵。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今世上的士君子却说，好，兼爱确实是好的，然而这是世上难做到的事。墨先生说，世上的士君子只是没有认清它的好处，辨明其中的道理。像攻城野战，拼上性命来赢得名声，这才是天下百姓都觉得难的事。如果君主喜欢，士众就能做到。人人彼此爱护、互相造福，情形又比这不同。爱护别人的，别人定会跟着爱护他。使别人得利的，别人定会跟着使他得利。憎恶别人的，别人定会跟着憎恶他。伤害别人的，别人定会跟着伤害他。这有什么难处呢？问题在于在上位的人没有用它来施政，士人没有照它行事。</p><p>从前晋文公喜欢士人穿粗劣的衣服，他的臣下就都穿母羊皮袍，系着皮带佩剑，戴着熟绢帽子，入宫拜见君主，出宫照样这样穿去上朝。这是为什么呢？君主喜欢，所以臣下就这么做。楚灵王喜欢士人腰细，他的臣下就都以一餐为限，收着气才能勒上腰带，扶着墙才能起身。满了一年，朝堂上都是饿得面色黑黄的人。这是为什么呢？君主喜欢，所以臣下就做得到。越王勾践喜欢士人勇敢，训练臣下，让他们协同进退。越王放火烧船，试验手下的士卒，说越国的财宝全在船上。他亲自击鼓促使他们向前。士卒一听鼓声，就争先闯乱队列，踩入烈火，左右有一百多人烧死。越王敲响金属乐器，他们才退下来。</p><p>因此墨先生说，少吃饭、穿粗劣的衣服、拼命来赢得名声，这些都是天下百姓觉得难做的事。只要君主喜欢，众人就能做到。大家彼此爱护、互相造福，情形比这些不同。爱护别人的，别人也会跟着爱护他。使别人得利的，别人也会跟着使他得利。憎恶别人的，别人也会跟着憎恶他。伤害别人的，别人也会跟着伤害他。哪里有什么难处呢？只因在上位的人没用它来施政，士人没照它行事。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">中篇 · 禹、文王、武王如何使他人受益</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然而今天下之士君子曰：然，乃若兼则善矣。虽然，不可行之物也，譬若挈太山越河济也。子墨子言：是非其譬也。夫挈太山而越河济，可谓毕劼有力矣。自古及今，未有能行之者也。况乎兼相爱、交相利则与此异，古者圣王行之。何以知其然？古者禹治天下，西为西河、渔窦，以泄渠、孙、皇之水。北为防、原、泒，注后之邸、嘑池之窦，洒为底柱，凿为龙门，以利燕代胡貉与西河之民。东方漏之陆，防孟诸之泽，洒为九浍，以楗东土之水，以利冀州之民。南为江、汉、淮、汝，东流之，注五湖之处，以利荆楚、干、越与南夷之民。此言禹之事，吾今行兼矣。昔者文王之治西土，若日若月，乍光于四方，于西土，不为大国侮小国，不为众庶侮鳏寡，不为暴势夺穑人黍稷狗彘。天屑临文王慈，是以老而无子者，有所得终其寿；连独无兄弟者，有所杂于生人之闲；少失其父母者，有所放依而长。此文王之事，则吾今行兼矣。昔者武王将事泰山，隧，传曰：「泰山！有道曾孙周王有事，大事既获，仁人尚作，以祗商夏蛮夷丑貉。虽有周亲，不若仁人，万方有罪，维予一人。」此言武王之事，吾今行兼矣。</p><p>是故子墨子言曰：今天下之士君子，忠实欲天下之富，而恶其贫；欲天下之治，而恶其乱，当兼相爱、交相利。此圣王之法，天下之治道也，不可不务为也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">河济：</span>黄河与济水。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">防孟诸之泽：</span>为孟诸泽设堤。孟诸是古泽名。篇中治水地名存疑处按底本略译。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">天屑：</span>天垂意。屑在这里是以为值得、肯垂顾。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">虽有周亲，不若仁人：</span>即使是周王亲属，也不如有仁德的人可亲信。今本《论语·尧曰》也有此句。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今世上的士君子又说，兼爱是好的，可它绝不能实行，就像举着泰山跨过黄河和济水。墨先生说，这个比方不合适。能举着泰山跨过黄河和济水，可说是使尽非常的气力了。从古到今没人办得到。大家彼此爱护、互相造福就不同，古代圣王实行过。怎么知道呢？古时禹治理天下，西边治理西河和渔窦，疏泄渠、孙、皇的水。北边治理防、原、泒，让水汇入后之邸和呼池的水道，疏通至底柱，凿出龙门，使燕、代、胡貉和西河的百姓受益。在东方的漏地，堤护孟诸泽，疏分九道，治理东土之水，让冀州百姓受益。南边治理长江、汉水、淮水、汝水，使水往东汇入五湖一带，让荆楚、干、越和南夷百姓受益。我今天说这就是禹实行兼爱。从前文王治理西土，像日月照耀四方，光及西土。他不让大国欺侮小国，人多势众的欺侮鳏寡，仗势的人夺取种田人的庄稼、狗和猪。上天垂顾文王的慈爱，老而无子的人有养老的着落，孤单无兄弟的人有人与之共处，幼年失去父母的人有了依靠。我今天说这就是文王实行兼爱。武王将赴泰山举行大事，传辞说，泰山，有道的后世子孙周王前来祭告。大事已成，仁人得到任用，以敬待商夏以及蛮夷、醜貉。虽有周王的亲族，也不及仁人。天下万方有罪，责任由我一人承担。我今天说这就是武王实行兼爱。</p><p>因此墨先生说，如今世上的士君子若真心希望天下富足而厌恶贫困，希望天下安定而厌恶动乱，就应当彼此爱护，互相造福。这是圣王的法则、治理天下的办法，应该尽力去做。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《墨子·兼爱中》。</p><p>组篇导读　《兼爱》三篇都追问，人为什么伤害自己关切范围之外的人。上篇归结祸乱的起因。中篇解释兼相爱、交相利怎样实行，并援引治水与圣王政事。下篇进一步区分「兼」与「别」，检验人们择友、择君的实际选择，也回答兼爱是否会妨碍奉养父母。</p><p>组篇校读　全录传本《兼爱》上、中、下。依维基文库《墨子》分篇录文，转为简体，保留原篇段落。参校孙诒让《墨子闲诂》。中篇「君臣相爱」至「强不执弱」一段，孙诒让引述王念孙移整段次序的意见，底本已依校后语序。中篇「以相爱生也」承接的是前文「祸篡怨恨可使毋起」，照校语解为祸害之所以可以止息。下篇「意不忠亲之利」据《闲诂》读「忠」为「中」。下篇「以水救火」存底本，今译按俞樾脱文说。篇中先王事迹和古书引语都按作者使用的材料处理。各录本有个别用字异同。</p><p>分节标题为编者所加。组篇词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%85%BC%E6%84%9B%E4%B8%8A">维基文库《墨子·兼愛上》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%85%BC%E6%84%9B%E4%B8%AD">维基文库《墨子·兼愛中》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E5%85%BC%E6%84%9B%E4%B8%8B">维基文库《墨子·兼愛下》</a>：底本录文</li><li><a href="https://ctext.org/mozi-jiangu/jian-ai-shang/zh">中国哲学书电子化计划《墨子闲诂·兼爱上》</a>：对校录文</li><li><a href="https://ctext.org/mozi-jiangu/jian-ai-zhong/zh">中国哲学书电子化计划《墨子闲诂·兼爱中》</a>：参校章次及「以相爱生也」</li><li><a href="https://ctext.org/mozi-jiangu/jian-ai-xia/zh">中国哲学书电子化计划《墨子闲诂·兼爱下》</a>：参校「忠亲之利」</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/e/e2/SSID-11321550_%E8%AB%B8%E5%AD%90%E5%B9%B3%E8%AD%B0.pdf">俞樾《诸子平议》卷九</a>：对勘「以水救火」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

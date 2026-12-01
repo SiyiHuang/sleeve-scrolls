@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘基"/>
+<title>郁离子·九难 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AABCkAA8AAAAAF0gAABBRAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDZx2GyAcSAZgDggAgXwBNgIkAxwEBgWIRgcgFyQYHBtBFlEEGwdAQM0eJF8dxNORFy9CmWlpmSojS2Zy1UV+lD3itlXuydfSihcjJJn1+7fru1UP3f4iVmC450ermAzFSAypEDk14x/t3ldoIvMhFvCYO38kB9aTh6XDMJcHvkv7sxPrYBGOx8OlNKDwvoAdyfDVSn6e39dpU3tP6syW4kMYNqAVaS4gm0LfIbaTlAEmn5T2/xDr4J+nOR0U/t0uXaq/TdaGmlExqAnBZRTVxkkgCWJeEbF37AW/b79XuxMAkIjCRsqozfxNzr9vAkQvAFh4ScFXKDTqtwoAXXUji0LbgKqsq+2kJS288dPfnySZxuZUMGs+zXZYYSL6hUAA02qcfkZz5PE1xKeu1oHmUuPb0FxhIkLclay2Cq/eYYNA0yANPFyYzyvoz5fEnVyJpnyga0JxKCIv3OmRuF4mME7jTxOunka7ZKLFR9VcoHrcQoVM1gbITL8PSp9IDXqFib51eKSziQc0ceih6QvkBHK3u/mBPArkc6BABDJluNoV5zpCK4JPVH41KjdH3II8QJxb/D8+Gsh0y3KdiFsaKEnCUCDtL9vw63h4jV/5RVzbUpeXPlbdlogrUiOqXPtxYbeW+LoKT1tVfeFUOtG/Qbpym6/jMNfT9I8hbJLEyQAy/WvcQv1dw/aOb2XiSWNnEGFoDMfTJ9+/hg4jgSzHS8stLq+uN3cc3H54e7ZjOobDkQe2H/Ow7fSus7sOOwd3HLWWsNZBrSr97ZDwl035S1b3/Lj049mPFz9e/ZQ/vZ9lP6cKMEGSAjze18Y+0VV+KSepZvVMXzPempnmaWuYPckPVAdfH+V0e1ituy56fIMobUd4X8xuFiaa3Om+gGY7c+jYZpGKvvxk2CHWml9ES+aRU/ImsiglC2AOo8QQFwxHO+y61GhTqXQAHtDvKqhXQaodjcSIjw3YQ5bCZmVnFCRgat+yqo94YxpKptS9hSeJDUwpY0ImrqxOLfRv5vsM4bCe1L6iXlB3wSSvphiNQ6UwFBMZd723ISx7ySsfGLLDEusHcpkl0WQYVR+PkhndSMl2hlPCykZkrPGDtQz035Y94eqZaAmBDLDkOoMsRBNhR/+OQgqzZ+JsgpkPKcyYiTMI6uRkmzJzhAQ2uHrWZbA6uQ5M5hhIkM1Bm5nIWbXkOuKUmX0vOPi7/hf7EINIQopBl2/VYFDLZEYoZpbWF4uF8tWEptBG6VxJaaLvEHMCY25BFS6ewn1joBz8seSmsP70lRnJXZpmMRpY+B88OpehBz+Q4GTsShcyOOkmAU0fmLsQ5xIHHzodpzDlN9wamACaPg1yH3uCVI4sKRH+79Sxi5q0nXf43OtXth1OvDUxfflJpaHYMwS7KJoNGoU8XbBcAz333ukAPh77UqU0ZUHswtDLwZdCzrgmiY7bnZxxZEbgVK8ZLs7t2XyiKrPnbPv15jt1C8odLH5TO0SLL4Q89n124GnNy5LnYNq81VObpk5TaI3rlVUaR2CkaEWiNUyZFJ2hyJDp9VuTW1Mq5V/t2hhngCY2MD0hI8HQZNQp5YaBVeecJ0uaExRqVv3eCy0cbJKaDVo5yoB72z4Oj/XIFVK5WP7OFvtOGBLabNAr5Om7+37fuzcPVRP1c1QqVqvXF6mx9MVlFWF4fZoklUqD4lVOQoftLLOynHN0AsER7AH2hzbWlZdWgJB35n1pGDTtvYZ++DeFriHYlQS/pEghFSiDBRBPqyPaqt2ymeDmrA5R/VmyAdvSom4W48aKdEmWHBKLC/NT0kNKszFtUbkWb2W+NObXPM2y3AlCpkCTq8nLqM/yaVynrGdrAuSinGI37LUPrI6g1UlvtMbeeJhg7wK088eeVo151mSUBadAXAcB0P9fKGGuhZIGkxut1SGlOB2Sow+gxQ6wIKd3kMgZXFU1jVSZxgSU2frc/rv1TzsK1w3ZZ4dajWaV4u2lDEL1IGM/nnMfCdu9Xdtt3J+REpyUg3IbHF7W4gM6XI179wrFDBBSkJaekq2CVLK6MV+dyWUZfOEm/5uu8eXmy0JgX2t2Y+R06glx52X0pcj/nIViDxCj4xlw/HN24INvwA+/A+bn0RzMPNEMu7tB93mML4bTs2M8CJh/pMfH+BE0hyJ6dqyneq/G/m0LN8Ew2uoys+wV94IX551+JLeWOerFHVtBT4dLyrdRlRV+0AW6MOgEeRRn4xg7GINdmNiSmIJYEdpLYS5Jw56ByCG1bs/iopUZQt/PJ4RuK6DvbrS+hr1/2DUutdoN6jvn7UAYA0NY+O+6KxxAKcwmJh69aT7+9YYjjZNZ2EAyMTxjulrNZudkEImYNqis8hveqEOpdFpbUSvJ08WMQWowFZdqjzVQM4KbRlqBawe3BrBi8bYzFJMc7JmBIw3DWOxB6p6wf6qeg3ALDBvD3eSr6URuEgfbTL0puvGWDLj5MNhrDMxlYOYFnPkBJBewhqy6+LlW9zXZLsRH3JJvTlVkGlbpeDUPj61xoSvM79/dKAK9mHr+Jk1Bs0D868i+Ldser8rmS7hqawPwhOSa3HJwojopx5BVmEKx2qjSyn94o1a6mNLWldQ950yjSfsuTZ2qDoTrYRRtcZ1b+sb2yibOO/1AMUZubxDz7XwAhc0zcDOBFAvHrcZy/GR4wnRuw/6plviCozI9LyVGjNLP0GjYrJzMlZS+qKzq9+eRySltc1ETYaOdtEGmM8KGTepDLdQM52aTJjBrAcd66Gfq+P8yGSQX/zHgYOMYFrsO5eCRyYzq0SoBuXnzRnO79jt7LVcABefeRUGPfjCEVLajYlYLJckus1INtlhWVhmFgxX4XUS/wRJgIe2Sqc1ZUOFhJnhFTK18tnazpExSAcIOiw4vujzS7IsSeleIsjdGd6p3spAALEXLJAxV4fSsmmSkYDKEmXUQtQJ6b2FNuaPoqiiLnzyhe4UoZ3NUm7Ka5S030swwmZMm8phWtHyHrdd8DDCjsw99GP7Z8WBI1UGf4H0jL83cxXa6rB/D8eM+0PYam0SwbioKL1DkqQATXMGfJC9wC8Heqc1GnUKqF8buuDZY8hVg7QVXI6laxfC0A/IJzGxuiVVq5Om+J9YpG/1mQo+K/VVtaTqVTuWLDbqzY2djB7O+3tuTwmJT42RiHF24n28sr63y9Vgb8tMxJM0o1mZm5OkLa5JQstigrjKLhV5VgyTBSZFKbVZUbLJeWcTWpLOJjAHwDT+JTuTGczx0PKYowWgpRKMZukvBHQmqpaDG7/fgOyyaxuEKIBB1HaPADIquu4pAQkyTTXNmckJ+Hkjp4agez9WRXftE8p2ePUHbWZMVb0sLZqUPU7ixx+Srr+vAvPKRL3itpZnuygka3wM6nxVH+XXrVYBOrJ3K8QOsTXNc+Bz+H5PRlZ8xkXT2BB+KPxl0NKAbCnGoVWumTcmmj96tfGZ6UxnU6GqKbz/lo1lj+zN2F9twh7634Ac/GaEtx2/EbHo1+pnX7ujyYz7h26ecdNzGzoO1FG2YGakDMcHTqiVTr0JGAMON9SD49S/YMGjBR1InXHb5lRMaXRgw2pPb14Rl9p/TKf+iK/+yu+kdrqRo6+HOgC8uvgKLweEcwRlPh3EvHVE3DWwJfJtCTf0vwHNowKdX/v+LTszy624QeMa02BNCiUFqKdwCo2ibw/yyD9xbTpx/4a5smNxOL+arX3kunh9lE+XVlutIUGVXDjS8K34MsKCI7pQ2Wy/zGF4nUp/+723EDbYzhh9H89HMOCvSxoRw/XR1oezcjMJkTBuifiVqZTL6ts0ERzsYg1RvchYvuyKHSGYGWbapAU921wkqSDb20OMIw0h2pKTuKQt/re8VNuIB6gpBuI3JKrrJRZXXxSlSmDQ4tb1MZcVXN8hMlX6wHWIuYAyYQ59L+MwZKJozbbyB+qLlELQY5LLEYFIrdWsnllcH9iae3XV45VG/zGLRax+fsLni8Ll1AzzTBweyUwKFbvmeXDc1OVDkmJmVHNqY+i9Nv909KVjNQDRPmmUhCVlV63adwNp0L95tt8cBx7wmk3pogHbRKbpEb+gba07fmzGO5ARsfamdFAkKM0VZJf6kYNOZ7HcidU8RmFW/AAFITqGkqhsmiRBImV+jsCiVsBIAvYxU0JrjiFdmedBWx6klT633c4rzzj1TTlA5G8SCPDQ34mjjJFZAnEBC8YmA1D1jwazqBQgmcULSUV0jBmSOPhasORtO4DWdE1xfF94sClTaKGfqWAEjXaHbsmqHf0qXYteWrr6oGaCtkiM9y84oyksPko8oTcMi8qs4/CLzsv3bysmcgM4zjXDiR6CRySwsTBXpSxaRflR9giKV0cLNfaUKB76uUW6s9gPjKO4OYxoMDdSZEUAZMWKEfiXXkZOdWVgyV/7GG3SyxYktRU2kRVeTnaWaY+2RIODHwH66CGeh+Qj0D27RaxRyrRB9BgRgeRg8WPy6kWp9kt0Tw1tzuARldnFT+bT1PAhmc9UyWltaXEwZKDOtkaq1ZptiQgn2AyUC0gyWzWBXB/1YPO0A+gkcCsZxArL2fGCD5VV0IbM4AUU59gY5A70v059bgYecYNBV2qm89kbw7xAxgrziwhxRXkkiqaKq02U6KhM2LidlaryuyoPJxW7ZwWl6Njc/m0jHjLLSimC8Lt1jqKS23V7UKBXG1vH5gziBxYAAtlwrevZxu4bJd+wLtDLKlcPt7gN7F72L3kXvonfxoCIP4f4ivqE9UMAXng3AOPsf0QDZMALARQXNabtfaFTrbA/WG68Qa+I5yJwK0fQwss7vdUaD7RCnKkmIqCx1Y74LtaP72JH9Ou9mMzFuvArvPey/Am9z/8n99J1jN85f3wSiiVutOtpmFWMyUY+NGQAOGdXOCQGjz5ADEqe8nACFU3lOgMapMifAwKk2J8DEt1U5ARa+35ITsPHLkZyAgz/jjPQpBOCgD52pblk02vvXFOIDAHh3gWmzz1y5Pr4SY0UJIzJna0DsmR7oRoBZ9t2pgUqbg3ifmSEePituHwuL4BhMBh6mNZDZ7gJOANOBO42Uuk5jvrVOEeaU1TRluY80rdB/mpcdInumrzUexbnG2qy0jLyEC1n2hGzgUAye7TCJcZMUVSlvuysJ00oZ7Ea3RoTtKx38FYsBVwrN0VHo2cx9GHGptsjUSSI1t9AO5K4QKCSd0mtrJJSBDYXl3hkkUTvKHekuvoUnQkA4YVhQEBQdxcn+HNjOVllr7JpEhozcRWEQXZEgNihzGxI6CDYD2cILC5OJI63TICV+7YFjyBmFvoN9/zGLiu+eDZRh8/IhOOHskQZtgmEyEA2vYFtRrw1XkAN4UTb9uEVx3NHMa/vO3CDX7Q2XLgGn0n5gRx1nx0a2nBW0zaHsNkPaZRU8II5KpjF/J0/OINF82h1KAkRvCQ2JlHU5kxleksll6c551l6PCKgsoquBbYpAZjk5Y7g8AoORw1uhbrUuCkMyuZIrA0yAkTqNIUQSS10RZi7NyRUTo9LE0ttbOEthD0rOfaKX3SSZwpAkHjrIyYTY4cyX42W3wk3j00ybSzX0/Mfc5VXJg/zxLgCkZWa1PSlhs0OuxQE5toIA) format("woff2");unicode-range:U+39D1,U+4361,U+4759,U+487E,U+2B61D,U+2B626,U+2B628,U+2B62C,U+2C029,U+2C288,U+2C79F,U+2CCFF;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">郁离子·九难</h1>
+  <p class="book-meta">元末明初　刘基<span class="book-subtitle">《郁离子·政治寓言三篇》组篇之 2／3</span></p>
+  <p class="book-intro">本篇属于指南所列《郁离子·政治寓言三篇》。从「随阳公子来访」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>九难｜随阳公子来访</span></a></li><li><a href="#section-002"><span>九难｜深宅盛宴</span></a></li><li><a href="#section-003"><span>九难｜名园游赏</span></a></li><li><a href="#section-004"><span>九难｜四方货殖</span></a></li><li><a href="#section-005"><span>九难｜权位威严</span></a></li><li><a href="#section-006"><span>九难｜游说王侯</span></a></li><li><a href="#section-007"><span>九难｜统兵列阵</span></a></li><li><a href="#section-008"><span>九难｜西方真人</span></a></li><li><a href="#section-009"><span>九难｜黄帝仙诀</span></a></li><li><a href="#section-010"><span>九难｜所愿在救时</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">九难｜随阳公子来访</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>郁离子冥迹山林，友木石而侣猿猱，茅径不开，草屋萧然。随阳公子过焉，坐定，公子作而言曰：“仆不佞，窃闻先生久矣，今幸得覜玉色，趋下风。仆闻有道之士不遗蒭荛之言，愿有陈焉。先生肯听之乎？”</p><p>郁离子曰：“唯唯！愿奉教。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">冥迹：</span>收敛行迹，隐居。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">不佞：</span>无才，不善言辞，自谦。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">趋下风：</span>趋近请教，处在受教的下位。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">蒭荛：</span>刈草砍柴的人，用来谦称自己的意见。蒭同刍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>郁离子隐居在山林，以树木石头为朋友，与猿猴为伴。通向草屋的小路长满茅草，冷落无人。随阳公子来访，坐定后，他起身说道：“我才疏学浅，私下久闻先生的大名，今天有幸见到先生，前来请教。听说有道的人连樵夫的话都愿意听，我想陈述些意见，先生肯听吗？”</p><p>郁离子说：“好，好！愿领教。”</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">九难｜深宅盛宴</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公子曰：“夏屋耽耽，缭以周垣。广庭砥平，翼以飞楼。突室留春，清馆含秋。高櫩楬䡾以翚骞，曾甍馺沓以云浮。虹芳檀以承衡，兽苍珉以负楹。浮柱错落以星罗，碧瓦流离而水波。天华卉𬀩而冬敷，秀木修森以夏凉。流景入而成霞，潜籁动以生风，晃兮如阊阖之开，忽兮若筦弦之音。于是乎曼目蛾眉，窈窕成行，曳结烟之翠绡，鸣锵泉之玉珰。众乐张，华筵启，肆金尊，澄芳醴。炮羔击牛，烹𬊈鹿。臇玉珧，臛比目，脍跃湍之鲂，炙拂云之鹄，羹月窟之兔肺，腼雾谷之豹胎。和以麟髓之酥，芼以赪桂之荑。果则碧华之莲，紫英之梨，霜柑盎蜜，丹荔凝脂，曼倩之桃若壶，安期之枣如瓜。膻肥既饫，清膬乃荐。践笙箫，行组练，迅翔鹍，矫轻燕，熺金釭与绮烛，激妆艳以过电。良宵欲终，娱乐未足，鸡胶胶以叫晨，留嘉宾以终曲。吾愿与先生同之。”</p><p>郁离子曰：“夏《书》曰：‘酣酒嗜音，峻宇雕墙，有一于此，未或不亡。’仆不愿也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">曾甍：</span>重叠的屋脊。甍，méng。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">阊阖：</span>传说中的天门，也可指宫门。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">臇／臛：</span>少汁的肉羹／肉羹。读 juǎn、huò。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">芼：</span>以蔬叶或香草调味，读 mào。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">曼倩／安期：</span>东方朔字曼倩，安期生为传说中的仙人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公子说：“高大的屋宇被环墙围住，宽阔的庭院平如磨石，两边是凌空的楼台。内室温暖如春，清凉的馆舍宛如秋天。高高的屋檐像锦鸡振翼，层层屋脊如浮云重叠。芳香的檀木雕成彩虹来托横梁，苍色的美石雕成兽形来承立柱。浮柱错落如星，碧瓦像流动的水波。鲜花在冬日开放，高树成林，盛夏生凉。日光流入如彩霞，幽处传来的声响像风起，忽然照亮如天门打开，悠忽又仿佛响起弦管。美人长眉秀目，婀娜成行，拖着烟雾般的绿绡，玉耳饰相击如清泉。乐队列开，华筵启席，金杯摆开，甜酒澄澈。烤羊羔，宰牛，煮鲜鹿，煨玉珧，烧比目鱼羹；把跃出急流的鲂鱼切成脍，把飞拂云端的天鹅炙烤，用月窟的兔肺做羹，把雾谷的豹胎煮熟，再以麒麟骨髓做的酥调味，用红桂的嫩芽作香料。水果有碧莲和紫英梨，霜后橘子饱含蜜汁，红荔枝像凝脂，还有东方朔那样大如壶的桃、安期生那样大如瓜的枣。吃足肥美肉味，又端上清脆的菜果。吹起笙箫，舞动丝带，舞姿迅疾如飞翔的大鸟，轻捷如燕。金灯和彩烛把浓丽的妆容映得忽明忽暗，如电光掠过。好夜快过了，兴致还没尽，鸡声已报清晨，仍留佳客听完最后一曲。我愿和先生共享。”</p><p>郁离子说：“《夏书》说，沉迷酒乐，高筑屋宇，雕饰墙壁，有这几样中的一样，没有不败亡的。我不愿。”</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">九难｜名园游赏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公子曰：“百顷之园，树以美木繁华，环以曲沼清池，黑石白沙，黝黝冥冥，岧岧亭亭，密密堂堂，畜阴泄阳。木则女贞、石楠、合欢、棕榈，桐、柏、枫、栌、椒、桂、杉、榆，叶如车轮，实若垂珠。春禽嘤鸣而相求，夏虫鼓腋以呼秋，朝阳发旭以摅虹，夕岚凝晖而欲流。草则鼠姑、玫瑰，芎兰、茝衡，茭蒋、蒲菰，𬞟萍浮生。丹苕抱木以垂翘，薜荔缘崖以舒荣，蔚披离以棽纚，激迅飚以扬馨。鸟则白鵫、黄莺，翠鹬、锦鸡，敷羽翰，摛文章，韡韡煌煌，若彤霞之间矞云。鱼则赤鲤、白鲦，鳜鲫、儵鲨，斑鳞、紫鳍，吹澜生华。于是乎翠盖飘摇，文鹢委蛇，嘉朋远至，冠佩追随，憩芳亭，酌琼卮，携佳人，泛涟漪，扰凫鹥，发棹讴，钓游鲭，弋潜龟，奏艳歌，赋新诗。邀姮娥于洞房，累日夕而忘归。吾愿与先生共之。”</p><p>郁离子曰：“仲尼曰：‘乐佚游，乐宴乐，损矣。’仆不愿也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">砥／涟漪：</span>磨刀石／水面细波。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">鼠姑：</span>牡丹的别名。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">茝衡：</span>白芷、杜衡，皆香草。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">文鹢：</span>绘有鹢鸟的船，鹢读 yì。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">乐佚游，乐宴乐：</span>以无节制的游荡和设宴取乐为快乐。前两个“乐”读 yào，最后一个读 lè。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公子说：“百顷园林，遍植佳木繁花，以曲折的水池环绕。黑石白沙，深暗幽静；林木高耸繁密，积聚阴凉，疏通阳气。女贞、石楠、合欢、棕榈、桐、柏、枫、栌、椒、桂、杉、榆，叶子有的像车轮，果实有的像垂珠。春鸟相鸣寻伴，夏虫鼓动双翅呼唤秋天。早霞喷薄如虹，暮霭含着余光仿佛要流下来。草木有牡丹、玫瑰、芎、兰、白芷、杜衡、茭蒲菰草，浮萍生在水上。红花缠着树，垂下花梢，薜荔沿岩壁伸展枝叶；芳草繁密披拂，疾风把香气送远。白雉、黄莺、翠鹬、锦鸡展开翅膀，羽纹鲜明，光彩如红霞里的祥云。红鲤、白鲦、鳜、鲫等鱼，斑点鳞片、紫色鱼鳍，浮上水面吹起波纹。于是翠色伞盖摇曳，彩绘的船曲折徐行，好友远道而来，冠带整齐地相随。众人歇在香亭，斟美玉杯中的酒，携美人泛舟，惊动野鸭和鸥鸟，划着船唱起歌，钓游鱼，射水龟，奏艳歌，作新诗。在内室约会嫦娥般的美人，几天几夜也忘了回去。我愿与先生同享。”</p><p>郁离子说：“孔子说，爱无节制地游荡，爱设宴取乐，有害。我不愿。”</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">九难｜四方货殖</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公子曰：“五都之市，列肆千区，三川之衢，大车千两，二江之津，舳舻千艘，家僮万人，分方逐利。西极岷陇河源，康居大宛，出马渥洼，流玉昆仑。东穷日本扶桑，玄菟乐浪，海岱青徐，三韩扶馀。南尽百粤七闽，蒙诏傜氓，穿胸交趾，鲛室蜃市。北陟无闾代恒，阴山北庭，卑耳孤竹，万里沙漠。掇天琛，拾坤珍，山藏谷韫之英，蜚潜动植之精，莫不悉致而毕陈。爰有吉量驒𫘬，苍兕文犀，足蹑电而追风，角纳象以成形。火齐玫瑰，琼瑶璆琳，琪树琅玕，王母所栽。备五色，含八音，璀璨珑璁，睒闪虎睛，獓胭旄牛，师类之毛，鬖髿披蓑，以纛以缨。珊瑚海柏，若木非木，若玉非玉，萧森櫒索，葩桠箨落，其采有赩，沉檀罗縠，脑麝之香，郁烈芬芳，苾茀馩馧，螺甲龙涎，腥极返馨。钟乳丹沙，金芽石英，炼而服之，变为神仙。水晶玻璃，辟暑清尘，琉璃木难，的皪晖光，豆蔻胡椒，荜拨丁香，杀恶诛臊，易牙所珍。甘蕉木绵，香葛罗，柔暖轻凉，寒暑攸宜。翡翠鹔鷞，彩羽绣翰，玳瑁之龟，蜡质漆章。鼠毛之布，焚之炎炎，振之如霜。丹虾之须，劲若抽虹，焕烂晶荧，望之欲流，抚之不濡。玄象之牙，厥大盈舟。狼虎熊罴，青貂白狐，文狨青狸，赤豹之皮，獑猢蜼，修毛髬，媕蚺蒙茸，洵美且温。驼毳羔绒，细若游丝，软若春绵。丹参紫芝，地胆天麻，灵药千名，神农所尝，起死回生，旋阴斡阳。蜀锦戎毡，越纸齐纨，跨海逾山，转致流通。自北自东，自西自南，所至成市，所止成廛。于是乎镵山出金，煮海收盐，千锸穿崖，声翻九幽，万灶歊烟，结为苍云。蜑艇蛮舠，出没风涛，罔鰅鰫，曳鲤鲢，举赤鱬，络氐人，钩鼊，缯鰝鰕，止水母，凿蛎蚝，擒化鲲，絷翔鳐，罶鲔䍡鲡，牵鲖罣鲈，系鲟引鳇，掣鳄连鲛，枕丁胶乙，兼取并积。镞骨皮箙，磨鳞刮甲，齿牙锋锷，以函以戟，瓮鲊乘鱐，其利什百。其重宝则有径寸之珠，方尺之璧，腾光吐璟，闪日烁月，匣不能閟，土不能蚀，可以易祸回祥，倾城夺国。吾愿与先生致之。”</p><p>郁离子曰：“《传》曰：‘象有齿以焚其身，贿也。’仆不愿也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">两：</span>同辆，车的量词。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">玄菟、乐浪：</span>古郡名。玄菟的菟读 tú。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">火齐：</span>古代宝物名，此处属珠玉，其确切所指有异说。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">木难：</span>古籍所称的一类珍贵珠宝，其确切所指有异说。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">舳舻／廛：</span>泛指船舶／商铺所在，亦可指场地。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">蜑艇、蛮舠：</span>当地水居人用的小舟，古称，着眼于渔舟能出入浪涛。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">箙／鲊／鱐：</span>箙为箭袋，鲊为腌鱼，鱐为干鱼。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">象有齿以焚其身：</span>《左传》襄公二十四年语。大象因有贵重象牙而被猎杀。贿，财物。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公子说：“大都城的市面铺列上千间商店，三川大道有上千辆大车，两江渡口有上千艘舟船，万名家僮各赴一方逐利。往西到岷陇、黄河源头，再到康居和大宛，渥洼出良马，昆仑出美玉。往东到日本、扶桑、玄菟、乐浪，海、岱、青、徐，三韩和扶余。往南直抵百越、七闽、南诏、瑶人居处，直到传说中的穿胸国、交趾和鲛人之室、海市。往北攀医无闾、过代地恒山，抵阴山、北庭、卑耳、孤竹和万里大漠。搜集天地珍宝、山谷精华，鸟兽鱼虫草木中的珍品，无样搜不全，无样摆不满。</p><p>有吉量、驒𫘬一类的骏马，还有青兕、花纹犀牛。骏马追风逐电，犀角能刻画物象。火齐、玫瑰、琼瑶、璆琳，珍树珍玉据说都是西王母所植，备具诸色，含有多种音响，宝光闪耀犹如虎眼。异兽、牦牛、狮兽的长毛如披着蓑草，可做大旗和帽带。珊瑚、海柏似木又非木，似玉又非玉，枝杈纷繁而色彩鲜红。沉香、檀香、罗纱、龙脑、麝香香气浓郁，螺甲和龙涎浓得近乎腥，反而生出香气。炼服钟乳、朱砂、金芽、石英，据说可以成仙。水晶、玻璃清凉洁净，琉璃和木难珠光彩耀目。豆蔻、胡椒、荜拨、丁香能去异味与腥膻，是名厨易牙看重的调料。蕉纤维、木棉、香葛罗织成布料，有的柔软温暖，有的轻薄凉爽，适合不同的时节。翠鸟、鹔鷞的羽毛像刺绣，玳瑁的壳有蜡光、漆纹。有鼠毛织的布，纵使火势熊熊，取出一抖仍洁白如霜。红虾的须挺劲如抽出的彩虹，晶亮得好像会流动，摸上去却不湿。大黑象的一支牙就能装满一船。狼、虎、熊、罴、青貂、白狐、狨、青狸、赤豹以及各种猿猴的漂亮长毛，蓬松又暖和。骆驼细毛和羊羔绒像游丝一样细，像春蚕丝绵一样软。丹参、紫芝、地胆、天麻等千种灵药，据说神农尝过，能使死人复生，回转阴阳。蜀锦、边地毛毡、越纸、齐国细绢翻山越海转运流通，从北从东、从西从南，所到之处形成市集，驻留之处兴起商铺。</p><p>开山取金，煮海制盐，千锹凿崖，声响翻入深地，万灶冒烟汇成苍云。渔舟出没于风浪，网住形形色色的鱼和异兽，拖回鲤鲢，捞起赤鱬和氐人，钓水龟，缯取大虾，捕水母，凿蚝，擒巨鲲，系飞鳐，装鲔鳗，捉鲈鱼，索住鲟鳇，拉起鳄鲛，品类尽取，堆积起来。骨可为箭镞，皮可做箭袋，鳞片甲壳可以加工，牙齿能做锋刃，造甲也能造戟。腌鱼干鱼成瓮成车，获利十倍百倍。至于真正的重宝，有直径一寸的珠子、方圆一尺的璧玉，光华夺目，胜过日月，盒子盖不住光，埋在土里也烂不了，能把灾祸化为祥瑞，足以倾城夺国。我愿与先生一道弄到这些。”</p><p>郁离子说：“《传》说，大象因有牙而招致牺牲自己的性命，那是因为象牙是财货。我不愿。”</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">九难｜权位威严</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公子曰：“九成之堂，十亩之庭，俯阛阓以当中，岌重门之峥嵘，甃以砻石，植以栝柏，牖以鱼鳞，洞朗八棂，左右蜂房，奕奕翼翼，冬暄夏清。舆马达于陛除，鸣驺导以升阶。高坐华裀，尊严若神，卒列貔貅，吏排雁行，肃肃跄跄，秩秩如也。听欬传声，神㧑鬼诃，发号施令，理诉决讼，出言而侍者辟易，指顾而瞻者跼蹐，千人离立，跂望颜色。其喜也，温若春日之熙，其怒也，凛若秋霜之飞，雷霆起于颊舌，而死生判于笔下。吾愿与先生谋之。”</p><p>郁离子曰：“孔子曰：‘富与贵是人之所欲也，不以其道得之，不处也。’仆不愿也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">阛阓：</span>市门，这里代指街市。读 huán huì。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">陛除：</span>台阶。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">鸣驺：</span>前驱传呼的侍从。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">跼蹐：</span>拘束得缩着身体、不能放开脚步。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公子说：“高堂有九重，庭院足有十亩，正居城市的中心，俯视街市，层叠门户高耸。铺着磨过的石头，植着桧柏，鱼鳞式窗格明亮通透。两边小室像蜂房一样整齐，冬天暖，夏天凉。车马直达阶下，前驱高呼引导登堂。坐在华美的席上，尊严如神。兵士像猛兽排列，官吏排成雁行，人人肃敬，进止井然。侍者听到咳嗽便传下声息，呵斥之威如神鬼，发号施令，听诉断案。说一句话，身边人退避；略一指顾，仰望的人就不敢挺身。千人分开站着，踮脚察看脸色。高兴的时候暖如春光，发怒的时候冷如秋霜。舌颊间起雷霆，人是死是活只凭笔下一判。我愿和先生同谋这样的地位。”</p><p>郁离子说：“孔子说，富贵是人人想要的，经由不合道义的途径得到，就不接受。我不愿。”</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">九难｜游说王侯</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公子曰：“款段之马，黑貂之裘，囊无百钱，橐无赢金，慷慨辞家，踊跃远游。曳裾而入公门，掉舌以动王侯，一语之合不觉前席，更仆秉烛，熏心酣骨，执鞭为之骇汗，虎士为之吐舌。于是出辞成法，建画为律，条九章以富国，发六奇以制敌，阳谋阴间，神授鬼伏，指挥而白虹贯日，顾盼而长庚入月，盖樗里不能测其机，孟贲不能当其决也。是以一言贵于千金，一诺重于千钧。吹则猛虎竖毛，嘘则寒谷生春，謦欬折五兵，谭笑却三军，气使燕赵之豪，威詟齐楚之君。吾愿与先生论之。”</p><p>郁离子曰：“孔子曰：‘暴虎冯河死而无悔者，吾不与也。’仆不愿也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">款段：</span>马行迟缓貌。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">前席：</span>听者在席上不觉向前移坐，表示听得入神。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">六奇：</span>汉初陈平辅佐刘邦的六项奇计，此处泛指破敌奇谋。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">白虹贯日：</span>古人视作非同寻常的天象，此处夸张说客的影响。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">樗里／孟贲：</span>秦国以智谋闻名的樗里子与战国著名勇士孟贲。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">暴虎冯河：</span>赤手搏虎、徒步涉河，比喻冒险逞强。冯，píng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公子说：“骑一匹缓步的马，穿一件黑貂衣，袋里没有百文钱，行囊没有余金，慷慨离家，踊跃远游。拖着衣襟走进公侯的门，用口舌说动王侯。一句话投合心意，听者不觉向前移坐。侍从轮换着持烛，听的人动心入骨，掌鞭的惊出汗水，勇士也咋舌。这样，说的话立成条法，提出的谋略立为规章，列设法条使国家富强，发出奇谋制服敌国。明有计谋，暗施反间，仿佛神灵授意，鬼怪也要伏服。一指挥就有白虹贯日，一顾盼就有太白星入月。樗里子也猜不透他的机谋，孟贲也挡不住他的决断。因此一句话贵过千金，一声诺重过千钧。吹一口气，猛虎汗毛直竖；呵一口气，寒谷就能回春。一声咳嗽让敌兵兵刃折断，谈笑间能退敌方三军，凭意气役使燕赵的豪士，凭威势震慑齐楚的国君。我愿和先生共同商量这样的事。”</p><p>郁离子说：“孔子说，赤手搏虎、徒步涉河，死了都不悔的，我不与这样的人为伍。我不愿。”</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">九难｜统兵列阵</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公子曰：“戎卒十万，虎贲三千，犀革之车，驾以𫘝𫘨，服以𫘦𬳿，造父御戎，乌获为右，士如熊罴，马如腾龙，豁阚炰烋，殷谷訇邱，挂以重铠，被以鲛函，炫耀冬冰，烨烨晨星，纯钩太阿，缦理龟鳞，雄戟扬虹，厹矛掣蛇，舒光发辉，上缠斗杓。乃有角端之弓，鱼牙之矢，控弦而满月在手，覆彇而蹲甲吞羽，黄间谿子，时力距黍，九牛引挽，发若雷吼。于是乎白羽如荼，赤羽如荭，大旆锋旗，植以玄戈，建九斿之霓旗，蔚云旋而猋迥，山陵为之低昂，太阳为之寝光。乃布天衡，乃列地冲，风云鸟蛇，龙虎翕张，屹兮如山，俨兮若城，浑浑沌沌，莫窥其形。吾愿与先生将之。”</p><p>郁离子曰：“孔子曰：‘俎豆之事则尝闻之，军旅之事未之学也。’仆不愿也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">33　</span><span class="note-term">虎贲：</span>精锐勇士。贲，bēn。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">造父／乌获：</span>相传善于驾车的造父和秦国的著名力士乌获。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">纯钩／太阿：</span>传说中的名剑。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">角端：</span>传说中的猛兽，角可作弓。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">黄间、谿子、时力、距黍：</span>古代记载的强弩名称。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">九斿：</span>旗上的九条飘带。斿，liú。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">俎豆：</span>祭祀的礼器，此处指礼仪之事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公子说：“十万战士，三千勇锐，犀皮裹的战车驾着骏马，良驹夹在辕旁。造父驾车，乌获在右侧护卫。战士像熊罴，战马像腾龙，吼声震动山谷。披重铠，覆鲛皮甲，亮过冬冰、晨星。纯钩、太阿宝剑如龟鳞有纹，大戟扬起如虹，长矛挥动似蛇，辉光直上北斗。有角端兽角所制的弓、鱼牙装饰的箭，弓一拉满，像手托满月；箭一射出，扎进所对的铠甲，连羽尾也埋没。黄间、谿子、时力、距黍，那些强弩须用九牛拖曳才能张开，发射时像雷吼。白羽如荼花，红羽如荭草，大旗和前锋的旗帜立在黑戈上。九条垂带的霓旗高举，旗群如云卷旋风，仿佛连山陵也随之起伏，太阳失光。于是布天衡、排地冲，变换风、云、鸟、蛇、龙、虎诸阵，或收或张。阵势屹立如山，整肃如城，混茫一片，无人能窥清全貌。我愿与先生一起统率这样的军队。”</p><p>郁离子说：“孔子说，祭器和礼仪的事我曾听过，军旅的事没有学过。我不愿。”</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">九难｜西方真人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公子曰：“西方之域有真人焉，广大神通，浩浩无涯。其力可以斡造化，回天地；其功可以拯垫溺，拔罪苦。起死扶生，剖顽烛冥；窈窈愔愔，荡扫六淫；寂寂默默，涤除百惑。如翦草莱，不遗一荄；如龙用壮，莫我能当。不震不摇，障翳自消；不悚不难，百怪自散。如镜去尘，其光粲新；如莲出水，净无泥滓。以能不灭不生，长存至精；不形不体，无往不在；放之无外，收之无内；幽静恬漠，永享至乐。吾愿与先生求之。”</p><p>郁离子曰：“孔子曰：‘攻乎异端，斯害也已。’仆不愿也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">斡造化：</span>转动天地化育万物的力量。斡，wò。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">拯垫溺：</span>救起沉陷溺没的人。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">六淫：</span>六种侵扰身心的有害因素，此处泛称烦扰。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">荄：</span>草根。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">攻乎异端：</span>“攻”可理解为专门研习；此处郁离子用此语拒绝公子所说的一路。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公子说：“西方有真人，神通广大，无边无际。他们有本领运转造化、挽回天地，有功力救沉溺的人、拔除罪孽和苦楚，使死者复起、生者得助，剖开愚顽，照亮幽冥。静默幽深，就能荡尽一切侵扰；寂静无声，就能洗去种种疑惑。如铲除荒草，一根也不留，如神龙发威，没有什么能抵挡。不用震动摇撼，遮蔽自然消去；不用惊怕为难，百怪自然散失。好比镜去尘垢，光彩焕新；如莲出水，不沾泥滓。因此他们不灭不生，永存最纯之精；没有固定形体，所到无处不在；放开来无所不包，收拢来微细无内；幽静安然，永享至乐。我愿和先生一同求取。”</p><p>郁离子说：“孔子说，专门研习旁出的学说，便有害了。我不愿。”</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">九难｜黄帝仙诀</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公子曰：“太极浑浑，分为乾坤，乾坤翕辟，结为日月，日月代明，播为五精，二五媾真，形而为人，玄黄两间，独为物灵，得天全也。是故轩辕黄帝访于广成子而受诀焉，其诀曰：‘穆清漻兮沕杳冥，洞晃朗兮观吾庭。扫氛埃兮驱虫蛇，部署众神兮集予家。时风雨兮若晦冥，疏不壅兮待其生。调其行兮和厥止，保其受兮为孝子。收六区兮归一握，仁灵芽兮苴乃核，乘应龙兮入寥廓。’吾愿与先生追之。”</p><p>郁离子曰：“语曰：‘死生有命。’仆不愿也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">45　</span><span class="note-term">乾坤翕辟：</span>天地闭合、开启。翕，xī。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">五精／二五：</span>五行的精气／阴阳二气与五行。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">广成子：</span>传说中黄帝向他请问至道的人。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">六区：</span>上下四方，泛指整个宇宙。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">苴乃核：</span>培护它的种核，比喻保养性命根本。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公子说：“太极浑然，分化为天地。天地合开，凝结为日月。日月交替照耀，散布五行精气；阴阳和五行交合精纯之气，形成了人。天地之间，唯有人是万物中最灵的，因为得了上天完全的禀赋。轩辕黄帝因此访求广成子，得了秘诀。秘诀说：‘宁静清远，恍惚幽深；通体明朗，观我内庭。扫净尘氛，驱逐虫蛇，布置众神，聚到我家。时有风雨、如同昏夜，疏导无阻，等它生发。调匀运行，协调止息，保全禀赋，如同孝子。把上下四方收拢于一握，培植仁的灵芽，养实它的种核，乘应龙飞入辽阔太空。’我愿和先生一道追求。”</p><p>郁离子说：“古话说，死生有命。我不愿。”</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">九难｜所愿在救时</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公子曰：“愿闻先生之志。”</p><p>郁离子愀然曰：“公子！三王既没，孔子道塞；九流杨墨，百家并出；淫辞横说，从横反复；惨害阴毒，恫疑恐惑，变幻白黑。如猋之发，可使晦日；如水之激，可使漂石。萦纡回遹，以蟊以贼，此其章章者也。其矫者则谓天地为蘧庐，黔首为虫蛆，文章礼乐皆不足为，以耀以夸，使人染之如膏，吞之如钩，虚浮谲诡，诳生罔死，舍形索影，慢弃伦理，此皆迷生之曲蹊，蠹世之巨蝎也。方今威弧绝弦，枉矢交流，旬始欃枪，降魄流精，为䝙为豺，为蛟为蛇。犬失其主，化为封狼，奋爪张牙，饮血茹肉，淫淫灂灂，沉膏腻穷渊，积骸连太陵，无人以救之，天道几乎熄矣。而欲以富乐为乐，娭游为适，不亦悲乎？仆愿与公子讲尧、禹之道，论汤、武之事，宪伊、吕，师周、召，稽考先王之典，商度救时之政，明法度，肄礼乐，以待王者之兴。若夫旁途捷岐，狙诈诡随，鸣贪鼓愚，侥幸一时者，皆不愿也。”</p><p>于是公子赧然，颐颊发赤，目眊舌强，再拜受教，曰：“鄙人不学，乃今日始闻先生之言，如垢得涤。愿为弟子，幸甚至哉，服膺无斁。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">三王：</span>一般指夏禹、商汤、周文王或武王等开国圣王。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">九流杨墨：</span>九流泛指诸学派，杨、墨指杨朱、墨翟。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">蘧庐：</span>旅舍，读 qú lú。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">威弧、枉矢、旬始、欃枪：</span>此处以星象和传说灾异写当时乱象。欃枪，chán chēng。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">伊、吕、周、召：</span>伊尹、吕尚、周公、召公。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">服膺无斁：</span>牢记奉行，毫不厌倦。斁读 yì。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公子问：“请讲讲先生的志向。”</p><p>郁离子神色顿变，说：“公子！三代圣王亡故之后，孔子的道也阻塞了。九流、杨朱和墨翟、诸子百家竞相出现，夸张离经的辞说纵横反复，阴险毒害，惊吓和迷惑人，能把黑白变换。就像疾风陡起，使太阳昏暗；就像水流激荡，连石头都能冲走。它们曲折隐蔽，钻蚀破坏，这是其中较明显的情形。更矫激的说法，竟把天地当暂住的客舍，把百姓当蛆虫，说文章礼乐一概不值得做，再用夸耀的辞说，使人沾染之后像粘上油膏、吞下钩子。荒诞虚浮，欺骗活人和死人，放着真形去找影子，轻慢抛弃伦常，都是引人迷途的小路，都是危害世界的大蛀虫。</p><p>如今像天弓断弦，妖星邪矢交驰，恶气降落流散，化出恶兽和蛟蛇。狗失去主人，变成大狼，张牙舞爪，饮血生啖，溅流不止，油膏沉到深渊，尸骨堆连山陵，竟无人拯救，天道几乎熄灭。这时候还想把富贵当快乐，把遨游当享受，岂不可悲？我愿和公子讲论尧、禹的道，讨论商汤、周武王的事，效法伊尹、吕尚，师事周公、召公，考察先王典章，商量救治时局的办法，彰明法度，习行礼乐，等候有道的王者兴起。至于旁门捷径，投机欺诈，助长贪欲愚昧，只图一时侥幸，我一概不愿。”</p><p>公子于是惭愧得满面通红，目光发昏，舌头也僵了，再拜受教，说：“我粗鄙无学，到今天才听到先生这番话，仿佛洗去身上的污垢。愿做您的弟子，荣幸至极。我一定牢记奉行，永不厌倦。”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《郁离子·九难》。</p><p>组篇导读　《郁离子》以郁离子为主要人物，借问答、直论和寓言讨论人事与政治。这里按指南次序收《楚人养狙》《九难》《千里马》，分别关乎役使与服从、士人所愿和按产地判断才能。</p><p>组篇校读　本合编完整收录指南明确点名的三篇。《楚人养狙》据明刊《太师诚意伯刘文成公集》卷二“瞽聩第五”中对应段落标点，篇名从指南，转录“众徂”“与日”校作“众狙”“与？曰”。《九难》据维基文库独立条目，参照《四部丛刊》影明刊本，将“闾阖”“辟署”“白书如荼”分别校作“阊阖”“辟暑”“白羽如荼”，以“馩”排录原转录以组件说明的香旁字。《千里马》据维基文库独立条目收马与鹊两段，明刊“千里马第一”为包含更多故事的上位分类。独立条目以对读本校“志峭”为“志凤”、“乃以”为“乃易以”、“敬”为“苟”、末句“幽”为“幽旻”。《九难》及《千里马》有若干僻见物名和异文，今译在难以确定具体物种处保留旧名或译其类别。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/HY1167/chapter/1mb91n0qbsox5">明刊《太师诚意伯刘文成公集》卷二｜识典古籍</a>：《楚人养狙》排录底本，亦供《千里马》参校。</li><li><a href="https://zh.wikisource.org/zh-hans/郁離子/九難">《郁离子·九难》｜维基文库</a>：《九难》排录本。</li><li><a href="https://www.shidianguji.com/book/SBCK259/chapter/SBCK259_50">《四部丛刊》影明刊《诚意伯文集》卷四｜识典古籍</a>：对校《九难》。</li><li><a href="https://zh.wikisource.org/zh-hans/郁離子/千里馬">《郁离子·千里马》｜维基文库</a>：《千里马》排录本。</li><li><a href="https://zh.wikisource.org/zh-hans/劉基集/02卷">《刘基集》卷二｜维基文库</a>：对校《千里马》。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

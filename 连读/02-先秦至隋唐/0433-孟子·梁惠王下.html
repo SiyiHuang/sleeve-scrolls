@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="孟轲及其弟子"/>
+<title>孟子·梁惠王下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">孟子·梁惠王下</h1>
+  <p class="book-meta">先秦　孟轲及其弟子<span class="book-subtitle">与民同乐、君主问责与战争的限度</span></p>
+  <p class="book-intro">尽管篇名叫《梁惠王下》，前十一章主要写孟子与齐宣王问答，后五章涉及邹、滕、鲁。本篇从君主怎样分享快乐和资源，谈到用人与问责，再以武王伐纣、齐国攻燕和滕国自守检验政治权力是否符合仁义。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第01章 · 独乐与众乐</span></a></li><li><a href="#section-002"><span>第02章 · 苑囿大小取决于谁能用</span></a></li><li><a href="#section-003"><span>第03章 · 交邻国与大小之勇</span></a></li><li><a href="#section-004"><span>第04章 · 君主游观能给百姓带来什么</span></a></li><li><a href="#section-005"><span>第05章 · 王政从鳏寡孤独开始</span></a></li><li><a href="#section-006"><span>第06章 · 王顾左右而言他</span></a></li><li><a href="#section-007"><span>第07章 · 听谁的意见，然后如何查证</span></a></li><li><a href="#section-008"><span>第08章 · 一夫之诛与弑君的界限</span></a></li><li><a href="#section-009"><span>第09章 · 为何相信玉工而不相信治国之士</span></a></li><li><a href="#section-010"><span>第10章 · 燕民愿不愿意归附</span></a></li><li><a href="#section-011"><span>第11章 · 取得燕国后怎样避免诸侯交兵</span></a></li><li><a href="#section-012"><span>第12章 · 百姓为何不救官吏</span></a></li><li><a href="#section-013"><span>第13章 · 滕国如何自守</span></a></li><li><a href="#section-014"><span>第14章 · 强为善与成事在天</span></a></li><li><a href="#section-015"><span>第15章 · 迁地保民还是死守</span></a></li><li><a href="#section-016"><span>第16章 · 鲁平公为什么没见成孟子</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第01章 · 独乐与众乐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>庄暴见孟子，曰：「暴见于王，王语暴以好乐，暴未有以对也。」曰：「好乐何如？」</p><p>孟子曰：「王之好乐甚，则齐国其庶几乎！」</p><p>他日见于王，曰：「王尝语庄子以好乐，有诸？」</p><p>王变乎色，曰：「寡人非能好先王之乐也，直好世俗之乐耳。」</p><p>曰：「王之好乐甚，则齐其庶几乎！今之乐，犹古之乐也。」</p><p>曰：「可得闻与？」</p><p>曰：「独乐乐，与人乐乐，孰乐？」</p><p>曰：「不若与人。」</p><p>曰：「与少乐乐，与众乐乐，孰乐？」</p><p>曰：「不若与众。」</p><p>「臣请为王言乐。今王鼓乐于此，百姓闻王钟鼓之声，管龠之音，举疾首蹙頞而相告曰：『吾王之好鼓乐，夫何使我至于此极也？父子不相见，兄弟妻子离散。』今王田猎于此，百姓闻王车马之音，见羽旄之美，举疾首蹙頞而相告曰：『吾王之好田猎，夫何使我至于此极也？父子不相见，兄弟妻子离散。』此无他，不与民同乐也。今王鼓乐于此，百姓闻王钟鼓之声，管龠之音，举欣欣然有喜色而相告曰：『吾王庶几无疾病与，何以能鼓乐也？』今王田猎于此，百姓闻王车马之音，见羽旄之美，举欣欣然有喜色而相告曰：『吾王庶几无疾病与，何以能田猎也？』此无他，与民同乐也。今王与百姓同乐，则王矣。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">庶几：</span>大概接近能够治理好的境地。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">独乐乐：</span>一人欣赏音乐带来的快乐。上「乐」读 yuè，下「乐」读 lè。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">管龠：</span>古代管类吹奏乐器，龠读 yuè。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">疾首蹙頞：</span>头痛而皱眉，这里形容痛苦怨愤。頞读 è，指鼻梁。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>庄暴来见孟子，说，我进见齐王，王跟我说他爱好音乐，我没能回答。爱好音乐，这事情怎么样？</p><p>孟子说，王若非常爱好音乐，齐国就差不多有希望了吧！</p><p>有一天孟子见到齐王，问，王曾和庄先生说自己好乐，有这事吗？</p><p>齐王变了脸色，说，我并不懂得爱好先王的雅乐，只是爱听世俗的音乐罢了。</p><p>孟子说，王若非常爱好音乐，齐国就差不多有希望了吧！就这里讲，今乐同古乐一样。</p><p>齐王问，可以听您说说吗？</p><p>孟子说，独自欣赏音乐的快乐，同别人一起欣赏音乐的快乐，哪一种更快乐？</p><p>齐王说，独自欣赏不如与别人一起。</p><p>孟子说，同少数人一起欣赏音乐，同大家一起欣赏音乐，哪一种更快乐？</p><p>齐王说，同少数人一起不如同大家一起。</p><p>孟子说，请让我给大王讲讲音乐。如今大王在这里奏乐，百姓听见钟鼓、管龠的声音，都头疼似的皱着眉相互诉说，我们的王喜欢奏乐，为什么让我们苦到这般地步，父子不能相见，兄弟、妻儿四散分离？如今大王在这里打猎，百姓听见车马声，看见华丽的仪仗，都头疼似的皱着眉相互诉说，我们的王喜欢打猎，为什么让我们苦到这般地步，父子不能相见，兄弟、妻儿四散分离？这没有别的原因，在于大王不与百姓共享快乐。如今大王在这里奏乐，百姓听见钟鼓、管龠的声音，个个高兴起来，相互说，我们的王想必没有生病吧，要不怎么能奏乐呢？如今大王在这里打猎，百姓听见车马声，看见华丽的仪仗，个个高兴起来，相互说，我们的王想必没有生病吧，要不怎么能打猎呢？这没有别的原因，在于大王与百姓共享快乐。如今大王若与百姓共享快乐，就能以王道治天下。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第02章 · 苑囿大小取决于谁能用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐宣王问曰：「文王之囿方七十里，有诸？」</p><p>孟子对曰：「于传有之。」</p><p>曰：「若是其大乎？」</p><p>曰：「民犹以为小也。」</p><p>曰：「寡人之囿方四十里，民犹以为大，何也？」</p><p>曰：「文王之囿方七十里，刍荛者往焉，雉兔者往焉，与民同之。民以为小，不亦宜乎？臣始至于境，问国之大禁，然后敢入。臣闻郊关之内有囿方四十里，杀其麋鹿者如杀人之罪，则是方四十里为阱于国中。民以为大，不亦宜乎？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">囿：</span>养禽兽、供游猎的园林。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">刍荛：</span>割草打柴，或指从事这种劳作的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐宣王问，周文王的苑囿方圆七十里，有这事吗？</p><p>孟子回答，传书中有这事。</p><p>宣王说，竟有那么大吗？</p><p>孟子说，百姓还认为小。</p><p>宣王说，我的苑囿方圆四十里，百姓还认为大，为什么？</p><p>孟子说，周文王的苑囿方圆七十里，割草打柴的人能去，捕捉野鸡、野兔的人也能去，这叫与民共享。百姓认为小，不也合乎情理吗？我初到国境，先打听齐国重要的禁例，然后才敢进来。听说郊外关卡之内有一座四十里见方的苑囿，杀里面的麋鹿，与杀人的罪一样。这等于在国中设了一个四十里见方的陷阱。百姓认为大，不也合乎情理吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第03章 · 交邻国与大小之勇</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐宣王问曰：「交邻国有道乎？」</p><p>孟子对曰：「有。惟仁者为能以大事小，是故汤事葛，文王事昆夷。惟智者为能以小事大，故太王事獯鬻，勾践事吴。以大事小者，乐天者也；以小事大者，畏天者也。乐天者，保天下；畏天者，保其国。《诗》云：『畏天之威，于时保之。』」</p><p>王曰：「大哉言矣！寡人有疾，寡人好勇。」</p><p>对曰：「王请无好小勇。夫抚剑疾视曰：『彼恶敢当我哉！』此匹夫之勇，敌一人者也。王请大之！《诗》云：『王赫斯怒，爰整其旅，以遏徂莒，以笃周祜，以对于天下。』此文王之勇也。文王一怒而安天下之民。《书》曰：『天降下民，作之君，作之师，惟曰：其助上帝，宠之四方。有罪无罪，惟我在，天下曷敢有越厥志？』一人衡行于天下，武王耻之，此武王之勇也。而武王亦一怒而安天下之民。今王亦一怒而安天下之民，民惟恐王之不好勇也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">獯鬻：</span>古族名，读 xūn yù。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">小勇：</span>匹夫用以对付一人的勇气。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">遏徂莒：</span>《诗经·大雅·皇矣》同章作「遏徂旅」。旧读说法有异，本册据语境译为阻遏进犯之众。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">衡行：</span>横行无忌。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐宣王问，和邻国来往，有什么办法吗？</p><p>孟子回答，有。只有仁德的人能以大国身分礼事小国，所以商汤礼事葛国，周文王礼事昆夷。只有明智的人能以小国身分事奉大国，所以太王事奉獯鬻，勾践事奉吴国。大国礼事小国，这是乐于顺应天道。小国事奉大国，这是敬畏天道。乐于顺应天道的人保有天下，敬畏天道的人保有自己的国家。《诗》说，敬畏天的威严，因此保住它。</p><p>宣王说，这话大得很！可我有个毛病，我爱逞勇。</p><p>孟子回答，请王别爱好小勇。按着剑，怒目而看，说他怎么敢与我为敌，这只是一个普通人的勇气，能抵敌一个人。请王让勇气广大起来！《诗》说，王赫然发怒，于是整治军队，阻止敌兵侵扰，厚厚地增益周的福祚，回应天下的期望。这是周文王的勇。周文王一怒，让天下百姓安宁。《书》说，上天降生下民，为他们设立君主、设立教导者，说要辅佐上帝，爱护四方。有人有罪或无罪，责任在我，天下谁敢逾越上天的意志？有一人横行天下，武王以此为耻，这是武王的勇。周武王也是一怒便安定天下百姓。如今天下百姓只怕大王不爱好这种勇。大王若也能一怒而安定天下的百姓，他们是乐意的。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">第04章 · 君主游观能给百姓带来什么</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐宣王见孟子于雪宫。王曰：「贤者亦有此乐乎？」</p><p>孟子对曰：「有。人不得，则非其上矣。不得而非其上者，非也；为民上，而不与民同乐者，亦非也。乐民之乐者，民亦乐其乐；忧民之忧者，民亦忧其忧。乐以天下，忧以天下；然而不王者，未之有也。昔者齐景公问于晏子曰：『吾欲观于转附、朝舞，遵海而南，放于琅邪；吾何修而可以比于先王观也？』晏子对曰：『善哉问也！天子适诸侯曰巡狩。巡狩者，巡所守也。诸侯朝于天子曰述职。述职者，述所职也。无非事者。春省耕而补不足，秋省敛而助不给。夏谚曰：『吾王不游，吾何以休？吾王不豫，吾何以助？一游一豫，为诸侯度。』今也不然：师行而粮食，饥者弗食，劳者弗息；睊睊胥谗，民乃作慝。方命虐民，饮食若流；流连荒亡，为诸侯忧。从流下而忘反，谓之流；从流上而忘反，谓之连；从兽无厌，谓之荒；乐酒无厌，谓之亡。先王无流连之乐，荒亡之行。惟君所行也。景公说，大戒于国，出舍于郊。于是始兴发补不足。召大师曰：『为我作君臣相说之乐。』盖徴招、角招是也。其诗曰：『畜君何尤？』畜君者，好君也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">雪宫：</span>齐宣王的离宫。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">睊睊胥谗：</span>侧目相看，彼此怨谤。睊读 juàn，胥为相互。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">方命：</span>违命，此处指违背王命正令。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">畜君：</span>节止君主欲望。畜读 xù，朱熹依畜止义解释。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐宣王在雪宫见孟子，问，有德的人也有这样的快乐吗？</p><p>孟子回答，有。人若得不到，就容易责怪在他上面的人。自己得不到享受就责怪君主，不对。身为君主却不愿和百姓共享快乐，也不对。把百姓的快乐当作快乐，百姓也会为君主的快乐而快乐。把百姓的忧苦当作忧苦，百姓也会为君主的忧苦而忧苦。与天下人同乐同忧，做到这样还不能以王道治天下，从来没有过。从前齐景公问晏子，我打算游览转附、朝舞，沿海往南，一直到琅邪，我怎样做才能与先王的游历相比？晏子回答，问得好！天子到诸侯的地方叫巡狩，就是巡看诸侯所守的土地。诸侯朝见天子叫述职，就是陈述自己掌管的职责。没有无事而往的。春天查看耕作，为百姓补不足。秋天查看收成，帮助不够的人。夏时的谚语说，君王不出来游历，我们哪能得到休息？君王不出来巡游，我们哪能得到帮助？他出游一次、巡行一次，都成为诸侯效法的准则。今时不是这样。大队随行，要百姓供应干粮，饥者得不到吃的，劳者得不到休息。百姓侧目而视，彼此怨责，心里就起了怨恨。诸侯背弃天子的正令，残害百姓，饮食享用没个尽头。流、连、荒、亡，都是诸侯的忧患。顺流而下忘了回来叫流，逆流而上忘了回来叫连，追逐禽兽而不厌叫荒，饮酒取乐而不厌叫亡。过去的圣王没有流连之乐、荒亡之行。现在怎么做，就看您了。景公听了高兴，在国内郑重告谕，自己出住城郊，开始开仓弥补百姓的不足。他召来乐官，说，给我做君臣相悦的乐曲。这大概就是《征招》《角招》。曲辞说，能节止君主的过度欲求，有什么过错？能节止君主，是爱护君主。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">第05章 · 王政从鳏寡孤独开始</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐宣王问曰：「人皆谓我毁明堂，毁诸？已乎？」</p><p>孟子对曰：「夫明堂者，王者之堂也。王欲行王政，则勿毁之矣。」</p><p>王曰：「王政可得闻与？」</p><p>对曰：「昔者文王之治岐也，耕者九一，仕者世禄，关市讥而不征，泽梁无禁，罪人不孥。老而无妻曰鳏，老而无夫曰寡，老而无子曰独，幼而无父曰孤。此四者，天下之穷民而无告者。文王发政施仁，必先斯四者。诗云，『哿矣富人，哀此茕独。』」</p><p>王曰：「善哉言乎！」</p><p>曰：「王如善之，则何为不行？」</p><p>王曰：「寡人有疾，寡人好货。」</p><p>对曰：「昔者公刘好货，《诗》云：『乃积乃仓，乃裹糇粮，于橐于囊。思戢用光。弓矢斯张，干戈戚扬，爰方启行。』故居者有积仓，行者有裹粮也，然后可以爰方启行。王如好货，与百姓同之，于王何有？」</p><p>王曰：「寡人有疾，寡人好色。」</p><p>对曰：「昔者大王好色，爱厥妃。《诗》云：『古公亶父，来朝走马；率西水浒，至于岐下；爰及姜女，聿来胥宇。』当是时也，内无怨女，外无旷夫；王如好色，与百姓同之，于王何有？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">明堂：</span>古代天子在巡狩时朝会诸侯的殿堂，也见于古礼记载。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">九一：</span>按九分取其一。朱熹以井田制来解释。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">罪人不孥：</span>惩罚不牵连罪人的妻儿。孥读 nú。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">思戢用光：</span>《诗经·大雅·公刘》写迁徙与安顿。戢读 jí，《诗经》通行本写「辑」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐宣王问，大家都劝我拆掉明堂。是拆了呢，还是算了？</p><p>孟子说，那明堂是行王道者的殿堂。大王想行王政，就不用拆。</p><p>宣王问，可以听一听王政是什么吗？</p><p>孟子说，从前周文王治理岐地，耕者按九分之一交税，做官的人世代享受俸禄。关卡和市场只查问，不征税。水泽和鱼梁不设禁。惩罚罪人不连累妻儿。年老无妻的叫鳏，年老无夫的叫寡，年老无子的叫独，年幼无父的叫孤。这四种人是天下生活最困窘、无处申告的人。文王施政行仁，一定先照料这四种人。《诗》说，富人还过得去，困苦而无依靠的人太可怜。</p><p>宣王说，这说法真好！</p><p>孟子说，王若以为好，为什么不实行？</p><p>宣王说，我有个毛病，我爱财货。</p><p>孟子说，从前公刘也爱财货。《诗》说，堆起粮食，修筑仓房，包好干粮，装进袋囊。想把百姓安顿好，把国家发扬光大。张弓搭箭，举起盾牌、长戈、斧钺，于是才启程。因此留居的人有积粮，出门的人有干粮，方能动身。大王若爱财货，又能让百姓也有财货可用，行王道有什么难处？</p><p>宣王说，我有个毛病，我爱女色。</p><p>孟子说，从前周太王爱女色，爱他的妃子。《诗》说，古公亶父一早便乘马奔走，沿西边水岸，到达岐山脚下，和姜氏一起相看住处。那时国内没有因未婚而怨苦的女子，没有无配偶的男子。大王若爱女色，也让百姓能够成家，行王道有什么难处？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">第06章 · 王顾左右而言他</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟子谓齐宣王，曰：「王之臣有托其妻子于其友而之楚游者，比其反也，则冻馁其妻子，则如之何？」</p><p>王曰：「弃之。」</p><p>曰：「士师不能治士，则如之何？」</p><p>王曰：「已之。」</p><p>曰：「四境之内不治，则如之何？」</p><p>王顾左右而言他。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">士师：</span>古代掌刑狱的官名。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">已之：</span>罢免他。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子对齐宣王说，您的臣下若有一人去了楚国，把妻儿托付给朋友，回来时却发现妻儿挨冻受饿，该怎么办？</p><p>宣王说，同那个朋友绝交。</p><p>孟子说，掌管刑狱的士师管不好属官，该怎么办？</p><p>宣王说，免去他的职务。</p><p>孟子说，整个国境之内治理不好，该怎么办？</p><p>宣王环顾左右，说起别的事情。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">第07章 · 听谁的意见，然后如何查证</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟子见齐宣王，曰：「所谓故国者，非谓有乔木之谓也，有世臣之谓也。王无亲臣矣，昔者所进，今日不知其亡也。」</p><p>王曰：「吾何以识其不才而舍之？」</p><p>曰：「国君进贤，如不得已，将使卑逾尊，疏逾戚，可不慎与？左右皆曰贤，未可也；诸大夫皆曰贤，未可也；国人皆曰贤，然后察之；见贤焉，然后用之。左右皆曰不可，勿听；诸大夫皆曰不可，勿听；国人皆曰不可，然后察之；见不可焉，然后去之。左右皆曰可杀，勿听；诸大夫皆曰可杀，勿听；国人皆曰可杀，然后察之，见可杀焉，然后杀之。故曰，国人杀之也。如此，然后可以为民父母。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">世臣：</span>世代在一国任职的臣子。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">国人：</span>这里指国中较广泛的人群，用来对照近臣和诸大夫。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子见到齐宣王说，所谓历史长久的国家，说的并不是国家里有高大的树木，而是有世代效力的臣子。现在大王没有亲信的贤臣了。从前举用的人，到今天连他已不在位也不知道。</p><p>宣王说，我怎样识别没有才干的人，好把他罢免？</p><p>孟子说，国君任用贤人，要谨慎到非如此不可才去做。因为这可能使卑位的超过高位的，关系疏远的超过亲近的，能不慎重吗？近臣都说是贤才，还不可以用。众大夫都说是贤才，还不可以用。国中人都说是贤才，然后亲自考察。发现确实贤能，然后任用。近臣都说这人不行，别就此听信。众大夫都说这人不行，也别就此听信。国中人都说这人不行，然后考察。发现确实不行，然后罢免。近臣都说这人可杀，别就此听信。众大夫都说这人可杀，也别就此听信。国中人都说这人可杀，然后考察。看出他的罪确实该杀，然后才杀。因此才说，是国中人认定该杀他。做到这样，才可以做百姓的父母。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">第08章 · 一夫之诛与弑君的界限</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐宣王问曰：「汤放桀，武王伐纣，有诸？」</p><p>孟子对曰：「于传有之。」</p><p>曰：「臣弑其君可乎？」</p><p>曰：「贼仁者谓之『贼』，贼义者谓之『残』。残贼之人谓之『一夫』。闻诛一夫纣矣，未闻弑君也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">弑：</span>臣杀君或子杀父的特定用语，读 shì。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">一夫：</span>失去君主之实的孤立者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐宣王问，商汤放逐夏桀，周武王讨伐商纣，有这些事吗？</p><p>孟子回答，传书中有。</p><p>宣王问，臣下杀死君主，可以吗？</p><p>孟子说，损害仁的人称为贼，损害义的人称为残。残害仁义的人称为孤立的平常一人。我听说诛杀了名叫纣的一夫，没听说弑君。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">第09章 · 为何相信玉工而不相信治国之士</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟子见齐宣王，曰：「为巨室，则必使工师求大木。工师得大木，则王喜，以为能胜其任也。匠人斫而小之，则王怒，以为不胜其任矣。夫人幼而学之，壮而欲行之，王曰：『姑舍女所学而从我』，则何如？今有璞玉于此，虽万镒，必使玉人雕琢之。至于治国家，则曰：『姑舍女所学而从我』，则何以异于教玉人雕琢玉哉？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">工师：</span>工匠的主管。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">女：</span>通「汝」，你。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">镒：</span>古代重量单位，此处用作衡量贵金属的单位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子见齐宣王说，建造大屋，一定让工匠主管寻找大木料。工匠找到大木料，王会高兴，认为他能胜任。木匠若把大木料砍小了，王会恼怒，认为他不胜任。一个人幼年学习治国的方法，成年想把它实行出来，王却说暂且扔掉你学的，听从我，这怎么样？现在有一块没有琢磨的玉，即使价值万镒，也一定让玉工来雕琢。可是到了治理国家，王却说，先扔掉你所学的，听我的。那同王自己教玉工怎样雕玉有什么分别？</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">第10章 · 燕民愿不愿意归附</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐人伐燕，胜之。宣王问曰：「或谓寡人勿取，或谓寡人取之。以万乘之国伐万乘之国，五旬而举之，人力不至于此。不取必有天殃。取之何如？」</p><p>孟子对曰：「取之而燕民悦，则取之。古之人有行之者，武王是也。取之而燕民不悦，则勿取，古之人有行之者，文王是也。以万乘之国伐万乘之国，箪食壶浆以迎王师，岂有他哉？避水火也。如水益深，如火益热，亦运而已矣。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">万乘：</span>可出动万乘战车，指大国。乘读 shèng。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">五旬：</span>五十日。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">运：</span>转。朱熹解为百姓转而期望别人来救。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐国攻打燕国，打赢了。宣王问，有人劝我不要占领燕国，有人劝我占领。以万乘之国攻打另一个万乘之国，五十天就拿下了，人力达不到这个地步。不占领，必定招来上天的惩罚。占领怎么样？</p><p>孟子答，占领它若使燕国的百姓高兴，就占领。古代这样做过的人是周武王。占领它若使燕百姓不高兴，便别占领，古代这样做过的是周文王。以万乘之国攻另一个万乘之国，当地人用篮子盛饭、用壶装浆来迎接王师，哪里有别的原因？不过是想逃出水深火热。倘若到头来水更深，火更热，他们也不过转而望别处来救罢了。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">第11章 · 取得燕国后怎样避免诸侯交兵</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐人伐燕，取之。诸侯将谋救燕。宣王曰：「诸侯多谋伐寡人者，何以待之？」</p><p>孟子对曰：「臣闻七十里为政于天下者，汤是也。未闻以千里畏人者也。书曰：『汤一征，自葛始。』天下信之，东面而征，西夷怨；南面而征，北狄怨曰：『奚为后我？』民望之，若大旱之望云霓也。归市者不止，耕者不变。诛其君而吊其民，若时雨降。民大悦。书曰：『徯我后，后来其苏。』今燕虐其民，王往而征之，民以为将拯己于水火之中也，箪食壶浆以迎王师。若杀其兄父，系累其子弟，毁其宗庙，迁其重器，如之何其可也？天下固畏齐之强也，今又倍地而不行仁政，是动天下之兵也。王速出令，反其旄倪，止其重器，谋于燕众，置君而后去之，则犹可及止也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">徯：</span>等待，读 xī。后指君主。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">系累：</span>拘系、捆绑。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">旄倪：</span>老人和小儿。旄通耄，读 mào。倪读 ní。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐国攻打燕国并占领它，其他诸侯将要商量救燕。齐宣王说，许多诸侯打算攻打我，用什么办法应对？</p><p>孟子说，我听说商汤以七十里之地主持天下政事，没听说有千里之地还要怕人的。《书》说，汤首次征讨从葛国开始。天下人信任他。他向东征讨，西方的人便抱怨。他向南征讨，北方的人便抱怨，为什么把我们放在后面？百姓盼他，如久旱时盼云霓。逛市集的人照常去，耕地的人照常耕作。他诛罚暴君，抚慰当地百姓，像下了应时雨，百姓高兴。《书》说，等着我们的君主，君主来了我们就得苏息。现在燕国君主虐待百姓，大王去了，百姓以为您是来救他们出水火，所以用篮子盛饭、用壶装浆来迎接王师。如果杀他们的兄父，拘捕他们的子弟，毁他们的宗庙，掠走他们的重器，怎么行？天下本就忌惮齐国强大，现在又扩大一倍国土而不行仁政，就会招来天下的军队。请大王赶快下令，归还掳去的老人和儿童，停止转运宝器，同燕国民众商量，立一个君主，然后撤走。这样还来得及制止交战。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">第12章 · 百姓为何不救官吏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>邹与鲁哄。穆公问曰：「吾有司死者三十三人，而民莫之死也。诛之，则不可胜诛；不诛，则疾视其长上之死而不救，如之何则可也？」</p><p>孟子对曰：「凶年饥岁，君之民老弱转乎沟壑，壮者散而之四方者，几千人矣；而君之仓廪实，府库充，有司莫以告，是上慢而残下也。曾子曰：『戒之戒之！出乎尔者，反乎尔者也。』夫民今而后得反之也。君无尤焉！君行仁政，斯民亲其上，死其长矣。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">哄：</span>争斗、冲突。原作「鬨」，简化作「哄」。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">莫之死：</span>没有人为这些官吏赴死。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">无尤：</span>不要责怪。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>邹国和鲁国发生冲突。邹穆公问，我的官吏死了三十三个，没有一个百姓为他们赴死。杀吧，杀也杀不完。不杀吧，百姓怒眼看着自己的长官死去却不救。怎么办才好？</p><p>孟子答，灾荒年头，您的百姓中老弱辗转死在沟壑里，青壮四散而去的将近几千人。可是您的仓廪满、府库也满，官吏没人上报。这是在上者怠慢而残害在下者。曾子说，警惕啊，警惕啊！从你这里出去的，终会回到你这里。百姓直到现在才有机会回报他们，您别怪他们！您行仁政，百姓便会亲爱自己的上级，肯为自己的长官赴死。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">第13章 · 滕国如何自守</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>滕文公问曰：「滕，小国也，间于齐、楚。事齐乎？事楚乎？」</p><p>孟子对曰：「是谋非吾所能及也。无已，则有一焉：凿斯池也，筑斯城也，与民守之，效死而民弗去，则是可为也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">37　</span><span class="note-term">池：</span>城外的护城河。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">效死：</span>献出生命，此处指以死守国。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>滕文公问，滕是小国，被夹在齐、楚之间，应该事奉齐国还是楚国？</p><p>孟子说，这种谋划不是我能给您的。若非说不可，还有一条，挖好护城河，筑好这城，与百姓一同守卫。君主尽力到可以为国赴死，百姓也不离去，这件事就可以做。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">第14章 · 强为善与成事在天</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>滕文公问曰：「齐人将筑薛，吾甚恐，如之何则可？」</p><p>孟子对曰：「昔者大王居邠，狄人侵之，去之岐山之下居焉。非择而取之，不得已也。苟为善，后世子孙必有王者矣。君子创业垂统，为可继也。若夫成功，则天也。君如彼何哉？强为善而已矣。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">邠：</span>又作豳，周人先祖聚居地。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">垂统：</span>留下可供后人继承的基业与传统。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>滕文公问，齐国要在薛修筑城池，我非常害怕，怎样做才行？</p><p>孟子答，从前太王住在邠地，狄人入侵，他便离开邠，迁到岐山下住。他不是挑中那里才去，是迫不得已。果真行善，后来子孙必有以王道得天下的。君子开创基业、留下系绪，使后人能够继承。至于终能不能成功，那由天决定。您又能把那齐国怎样呢？只须勉力行善。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">第15章 · 迁地保民还是死守</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>滕文公问曰：「滕，小国也；竭力以事大国，则不得免焉，如之何则可？」</p><p>孟子对曰：「昔者大王居邠，狄人侵之。事之以皮币，不得免焉；事之以犬马，不得免焉；事之以珠玉，不得免焉。乃属其耆老而告之曰：『狄人之所欲者，吾土地也。吾闻之也：君子不以其所以养人者害人。二三子何患乎无君？我将去之。』去邠，逾梁山，邑于岐山之下居焉。邠人曰：『仁人也，不可失也。』从之者如归市。或曰：『世守也，非身之所能为也。效死勿去。』君请择于斯二者。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">41　</span><span class="note-term">皮币：</span>皮革与作礼品的帛。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">养人者：</span>指供养百姓的土地。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">邑于：</span>在某处建邑并定居。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>滕文公问，滕是小国，尽全力事奉大国还是免不了威胁，怎么办才行？</p><p>孟子说，从前太王住在邠地，狄人侵扰。用皮革财帛侍奉，免不了。用犬马侍奉，免不了。用珠玉侍奉，还是免不了。太王便召集老者，告诉他们，狄人所要的是我的土地。我听说，君子不用本来养活人的东西来害人。诸位何必忧虑没有君主？我就要离开此地了。他离开邠地，越过梁山，在岐山脚下建城定居。邠人说，这是个仁人，不能失去他。跟从他的人像赶集一样多。也有人说，土地是世代守护的，个人不能自作处置，宁死不能离去。请您在这两种做法中选一种。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">第16章 · 鲁平公为什么没见成孟子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>鲁平公将出，嬖人臧仓者请曰：「他日君出，则必命有司所之。今乘舆已驾矣，有司未知所之，敢请。」</p><p>公曰：「将见孟子。」</p><p>曰：「何哉，君所为轻身以先于匹夫者？以为贤乎？礼义由贤者出；而孟子之后丧逾前丧。君无见焉！」</p><p>公曰：「诺。」</p><p>乐正子入见，曰：「君奚为不见孟轲也？」</p><p>曰：「或告寡人曰，『孟子之后丧逾前丧』，是以不往见也。」</p><p>曰：「何哉，君所谓逾者？前以士，后以大夫；前以三鼎，而后以五鼎与？」</p><p>曰：「否，谓棺椁衣衾之美也。」</p><p>曰：「非所谓逾也，贫富不同也。」</p><p>乐正子见孟子，曰：「克告于君，君为来见也。嬖人有臧仓者沮君，君是以不果来也。」</p><p>曰：「行或使之；止或尼之。行、止，非人所能也。吾之不遇鲁侯，天也。臧氏之子，焉能使予不遇哉？」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">嬖人：</span>受君主宠爱的人。嬖读 bì。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">后丧逾前丧：</span>后一次丧礼超过前一次，旧注以后为母丧、前为父丧。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">尼：</span>阻止，读 nǐ。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>鲁平公要出门，宠臣臧仓说，以往您出门，都要把去处告诉主管的官员。如今车都驾好了，主管还不知道到哪里去，敢请问。</p><p>鲁平公答，要去见孟子。</p><p>臧仓说，为什么降低自己身份，先去拜见一个平民？认为他贤德吗？礼义要从贤者出，可孟子后一次丧礼超过前一次丧礼。请君上不要见他！</p><p>鲁平公说，好。</p><p>乐正子进宫拜见，问，您为什么不去见孟轲呢？</p><p>鲁平公说，有人告诉我，孟子后一次丧礼超过前一次，所以我不去见。</p><p>乐正子问，您说的超过，是说前次按士的规格、后次按大夫规格，前次用三鼎、后次用五鼎吗？</p><p>鲁平公说，不，是说棺椁、衣服和被褥比前一次华美。</p><p>乐正子说，那算不上礼制的逾越，只是前后家境贫富不同罢了。</p><p>乐正子见到孟子说，我告诉了国君，他本来要来看您。宠臣臧仓阻止了他，所以没能成行。</p><p>孟子说，行得成，似乎有人促成。行不成，似乎有人阻止。行与止的根本，并非人所能决定。我没能遇见鲁侯，是天意。臧家的小子又怎么能使我不能相遇呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《孟子·梁惠王下》为底本，收第一至第十六章。转为简体，保留底本对话分段。第四章景公问话漏一闭引号、第十一章引《书》首处闭引号层级错位，参照《孟子集注》补齐或订正。第四章底本写「朝舞」，朱注本作「朝儛」。第十一章底本「兄父」与朱注本「父兄」语序不同，本册存底本。第十、十一章齐伐燕的君主归属在《孟子》与史书中有异，朱熹已指出这一差别，今译随本篇叙述。</p><p>分节标题为编者所加。本册词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%AD%9F%E5%AD%90/%E6%A2%81%E6%83%A0%E7%8E%8B%E4%B8%8B">维基文库《孟子·梁惠王下》</a>：底本录文</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E5%AD%9F%E5%AD%90%E9%9B%86%E6%B3%A8%E5%8D%B7%E4%BA%8C">朱熹《孟子集注》卷二</a>：参校十六章及赵岐旧注</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

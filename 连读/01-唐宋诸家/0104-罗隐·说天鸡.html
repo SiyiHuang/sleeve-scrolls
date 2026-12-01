@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="罗隐"/>
+<title>说天鸡 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">说天鸡</h1>
+  <p class="book-meta">唐　罗隐</p>
+  <p class="book-intro">同一门养鸡术，前后两代养出了不同的鸡。可留意第二代选鸡的标准，以及他失掉了前一代所珍惜的什么。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>外貌平常的天鸡</span></a></li><li><a href="#section-002"><span>择鸡只看羽色和嘴爪</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">外貌平常的天鸡</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>狙氏子不得父术，而得鸡之性焉。其父畜养者，冠距不举，毛羽不彰，兀然若无饮啄意。洎见敌则他鸡之雄也，伺晨则他鸡之先也，故谓之天鸡。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">狙氏子：</span>开头的「狙氏子」承接下句「其父」，指后面改变养鸡办法的儿子。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">冠距：</span>鸡冠与雄鸡胫后突出的趾距。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">兀然：</span>呆立不动的样子。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">他鸡之雄：</span>胜过其他鸡的一只。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">伺晨：</span>守候天明而报晓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>狙氏的儿子没有掌握父亲的养鸡方法，却知道鸡的一般习性。他父亲养的鸡，鸡冠和脚距都不显眼，羽毛也不夺目，静静地立着，仿佛连饮水啄食的意思都没有。等到面对对手，它却胜过别的鸡；到了清晨，它报晓也比别的鸡早。所以人们叫它天鸡。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">择鸡只看羽色和嘴爪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>狙氏死，传其术于子焉。且反先人之道，非毛羽彩错觜距铦利者，不与其栖，无复向时伺晨之俦，见敌之勇。峨冠高步，饮啄而已。吁！道之坏也有是夫。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">反先人之道：</span>违背父亲原先的办法。句中主语承前，为狙氏之子。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">彩错：</span>多种颜色交错。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">觜距铦利：</span>鸡嘴与趾距尖锐。「觜」是嘴，「铦」是锋利。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">俦：</span>同类、比得上的对象。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>狙氏去世，把养鸡的办法传给了儿子。儿子却反着先父的办法做：除了羽毛斑斓、尖嘴利爪的鸡，别的都不留在鸡舍。这批鸡再没有从前那样擅长报晓、见敌勇敢的样子。它们昂着鸡冠，迈着大步，只知道喝水啄食。唉，一门技艺竟会败坏到这个地步！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据《全唐文》卷八九六电子录文。四库本《罗昭谏集》卷七作「徂氏子」「其父畜养者」，本册保留「狙氏」而据对校本补「父」字，使前后两代各有所指。开头「得鸡之性」并非称子取得父术，结尾所写正是他识鸡限于外观而未能延续养鸡之法。可从用人论引申，原文本身未明说鸡对应哪一类官员。</p><p>小标题为编者所加。词句注释与现代汉语译文为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AA%AA%E5%A4%A9%E9%9B%9E">《全唐文》卷八九六《说天鸡》</a>：主要底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%BE%85%E6%98%AD%E8%AB%AB%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD">四库本《罗昭谏集》全览</a>：卷七杂著对校</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

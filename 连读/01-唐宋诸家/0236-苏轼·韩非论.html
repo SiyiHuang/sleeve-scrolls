@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>韩非论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">韩非论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">苏轼认为，思想上的疏离可能为强制政治打开空间。他从老庄谈到申韩，再借《史记》追问两者为何彼此呼应。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从老庄的虚无说谈到刑名</span></a></li><li><a href="#section-002"><span>亲爱与戒惧维持秩序</span></a></li><li><a href="#section-003"><span>轻视仁政怎样滑向轻杀</span></a></li><li><a href="#section-004"><span>学说不谋而相感</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从老庄的虚无说谈到刑名</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣人之所为恶夫异端尽力而排之者，非异端之能乱天下，而天下之乱所由出也。昔周之衰，有老聃、庄周、列御寇之徒，更为虚无淡泊之言，而治其猖狂浮游之说，纷纭颠倒，而卒归于无有。由其道者，荡然莫得其当，是以忘乎富贵之乐，而齐乎死生之分，此不得志于天下，高世远举之人，所以放心而无忧。虽非圣人之道，而其用意，固亦无恶于天下。自老聃之死百余年，有商鞅、韩非著书，言治天下无若刑名之贤，及秦用之，终于胜、广之乱，教化不足，而法有余，秦以不祀，而天下被其毒。后世之学者，知申、韩之罪，而不知老聃、庄周之使然。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">老聃、列御寇：</span>分别是传统所称的老子和列子。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">猖狂浮游：</span>不受拘束而浮游自适。「猖狂」在此兼有纵放、任意义。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">刑名：</span>辨核名实及据此施行赏罚的主张。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">胜、广：</span>陈胜、吴广。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">秦以不祀：</span>秦因此亡国，宗庙断绝祭祀。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人厌恶异端而尽力排斥，并非认为异端本身就能使天下混乱，而在于天下之乱会从这里发端。从前周王朝衰落，老聃、庄周、列御寇一类人相继说些虚无淡泊的话，讲求放任不羁、浮游自适的学说，纷杂颠倒，最终归结于一无所有。沿着这条路走的人，全然没有一定的着落，于是忘了富贵之乐，把生死等量看待。这是不能在世上施展抱负、超越世俗而远离尘事的人放开胸怀、消除忧愁的办法。虽不合圣人之道，他们的本意本来无害于天下。老聃死了一百多年后，有商鞅、韩非著书，说治天下没有比刑名更好的。到秦国奉行他们的办法，最终酿成了陈胜、吴广的乱事，教化不足而法令有余。秦于是亡国，天下受其祸害。后世学者知道申不害、韩非有罪责，却不知这种局面的形成与老聃、庄周有关。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">亲爱与戒惧维持秩序</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何者？仁义之道，起于夫妇、父子、兄弟相爱之间；而礼法刑政之原，出于君臣上下相忌之际。相爱则有所不忍，相忌则有所不敢。夫不敢与不忍之心合，而后圣人之道得存乎其中。今老聃、庄周论君臣、父子之间，泛泛乎若萍浮于江湖而适相值也。夫是以父不足爱，而君不足忌。不忌其君，不爱其父，则仁不足以怀，义不足以劝，礼乐不足以化。此四者皆不足用，而欲置天下于无有。夫无有，岂诚足以治天下哉！商鞅、韩非求为其说而不得，得其所以轻天下而齐万物之术，是以敢为残忍而无疑。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">相忌：</span>彼此顾忌，此处有因义分关系而相敬畏之意。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">适相值：</span>恰巧遇在一起。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">怀：</span>怀柔，使归附。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">轻天下而齐万物：</span>轻看天下事，把万物等量看待。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么呢？仁义之道，起于夫妻、父子、兄弟之间的相爱；礼制、法令、刑罚与政教的根源，在君臣上下彼此敬畏。相爱，就有不忍做的事；相互敬畏，就有不敢做的事。不敢和不忍两种心结合，圣人之道才得以存于其中。如今老聃、庄周讲君臣、父子关系，好像草萍漂在江湖上，茫然无定而偶然遇合。于是父亲不足以爱，君主不足以畏。不敬畏君主，不爱父亲，仁便不足以怀柔，义不足以劝导，礼乐不足以教化。这四项都不够用，却想把天下归于虚无。虚无果真足以治理天下吗？商鞅、韩非想实行这套学说而做不到，只得到轻看天下、齐一万物的办法，所以敢作残忍之事而毫不迟疑。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">轻视仁政怎样滑向轻杀</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今夫不忍杀人而不足以为仁，而仁亦不足以治民；则是杀人不足以为不仁，而不仁亦不足以乱天下。如此，则举天下唯吾之所为，刀锯斧钺，何施而不可？昔者夫子未尝一日敢易其言。虽天下之小物，亦莫不有所畏。今其视天下眇然若不足为者，此其所以轻杀人欤！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">刀锯斧钺：</span>各种刑具，此处代指严刑。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">易：</span>轻易更改、轻率处置。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">眇然：</span>看得极其渺小。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如果不忍杀人也不足以算仁，而仁也不足以治民；那么杀人便不足以算不仁，不仁也不足以扰乱天下。这样一来，全天下只任由我去做，刀锯斧钺在哪儿使不得呢？从前孔子没有一天敢轻易改口，纵是天下的小物，也没有什么不须敬畏。如今他们把天下看得微不足道，一副不值得认真对待的样子，这便是他们轻易杀人的缘故吧！</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">学说不谋而相感</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>太史迁曰：“申子卑卑，施于名实。韩子引绳墨，切事情，明是非，其极惨核少恩，皆原于道德之意。”尝读而思之，事固有不相谋而相感者，庄、老之后，其祸为申、韩。由三代之衰至于今，凡所以乱圣人之道者，其弊固已多矣，而未知其所终，奈何其不为之所也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">太史迁：</span>司马迁，引文出《史记·老子韩非列传》，措辞略有转述。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">绳墨：</span>木匠用来取直的工具，比喻法度准绳。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">惨核少恩：</span>严酷苛察，少有宽厚恩惠。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">道德：</span>这里关联老聃的道德之学。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">为之所：</span>替它设法处置、防范。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太史公司马迁说：「申不害用心细密，着力于核查名实。韩非引法度作准绳，切中事理，辨明是非，走到极端便是严酷苛查、少有恩惠，都本于道德之学的意思。」我曾读其书而思考，事情本有未曾合谋却彼此感发的。老庄之后，祸患表现为申韩的学说。从三代衰落一直到今天，凡是乱了圣人之道的事，已经产生许多弊害，还不知道最终会到哪里，为什么不及早想办法处置呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《东坡全集·韩非论》，参看《详注经史百家杂钞》本篇影印，核对篇首立论。《经史百家杂钞》另本在「有商鞅、韩非著书」处见列「李斯」的写法，本册遵循底本，只列商鞅、韩非。</p><p>《史记》原文作「申子卑卑，施之於名實」，又说「原於道德之意」。苏轼的引语改作「施于名实」并加「皆」字，保留苏文引法。老庄之学导致申韩之「祸」是苏轼的思想史论证，不能直接等同于诸家一脉亲传。分节、注释、今译皆本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E9%9F%93%E9%9D%9E%E8%AB%96">维基文库录文｜《韩非论》</a>：原文底本</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/7/74/NLC511-027032013020489-11043_%E8%A9%95%E8%A8%BB%E7%B6%93%E5%8F%B2%E7%99%BE%E5%AE%B6%E9%9B%9C%E9%88%94_%E7%AC%AC1%E5%8D%B7.pdf">《详注经史百家杂钞》国图扫描影印</a>：卷二《苏轼韩非论》对读</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/4/49/SSID-13345108_%E6%9B%BE%E6%96%87%E6%AD%A3%E5%85%AC%E5%85%A8%E9%9B%86_%E7%AC%AC9%E5%86%8A_%E7%B6%93%E5%8F%B2%E7%99%BE%E5%AE%B6%E9%9B%9C%E9%88%94_1_%E4%BE%9D%E7%85%A7%E5%8E%9F%E6%9C%AC%E7%B2%BE%E6%A0%A1.pdf">《经史百家杂钞》涵芬楼本影印</a>：卷一《苏轼韩非论》另录</li><li><a href="https://ctext.org/shiji/lao-zi-han-fei-lie-zhuan/zhs">《史记·老子韩非列传》</a>：司马迁论赞</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="顾炎武"/>
+<title>郡县论三 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">郡县论三</h1>
+  <p class="book-meta">明末清初　顾炎武<span class="book-subtitle">《郡县论（九篇）》组篇之 3／9</span></p>
+  <p class="book-intro">本篇属于指南所列《郡县论（九篇）》。从「什么才算县令称职」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>郡县论三 · 什么才算县令称职</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">郡县论三 · 什么才算县令称职</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何谓称职？曰：土地辟，田野治，树木蕃，沟洫修，城郭固，仓廪实，学校兴，盗贼屏，戎器完，而其大者则人民乐业而已。</p><p>夫养民者，如人家之畜五牸然：司马牛者一人，司刍豆者复一人，又使纪纲之仆监之，升斗之计必闻之于其主人，而马牛之瘠也日甚。吾则不然。择一圉人之勤干者，委之以马牛，给之以牧地，使其所出常浮于所养，而视其肥息者赏之，否则挞之。然则其为主人者，必乌氏也，必桥姚也。故天下之患，一圉人之足办，而为是纷纷者也。不信其圉人，而用其监仆，甚者并监仆又不信焉，而主人之耳目乱矣。于是爱马牛之心，常不胜其吝刍粟之计，而畜产耗矣。故马以一圉人而肥，民以一令而乐。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">屏：</span>除去，排斥。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">五牸：</span>所养的各种雌畜。牸（zì），雌兽。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">刍豆：</span>喂牲畜的草料和豆类。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">纪纲之仆：</span>总管事务的仆人。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">圉人：</span>管养马匹的人。圉读 yǔ。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">肥息：</span>长得肥壮，并繁殖增多。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">乌氏、桥姚：</span>《史记·货殖列传》所载善于经营畜牧的乌氏倮与桥姚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>什么叫称职？就是土地得到开垦，田野耕治得好，树木繁茂，沟渠修好，城郭牢固，仓库充实，学校兴办，盗贼除去，兵器齐备，最重要的是百姓乐于从事自己的生业。</p><p>负责养育百姓的官员，就像人家养各种牲畜：管牛马的一个人，管草料的另一个人，又派一个主管家事的仆人监督，连一升一斗的用量也得报给主人，可牛马反而一天天瘦下去。我却不这样做。挑一个勤快能干的养马人，把牛马交付给他，给他牧地，使牲畜的产出总超过饲养所费；再看牲畜长得肥壮、繁殖得好就赏他，否则就责罚他。这样，主人一定能成为乌氏倮、桥姚一类的畜牧致富者。所以天下的祸患，就出在一个养马人就能办妥的事，偏要弄得这般烦乱。主人不信养马人，另设仆人监督，到更甚时连监督的仆人也不信，反倒弄乱了自己了解实情的渠道。于是，爱惜牛马之心常常敌不过吝惜草料的盘算，家畜便耗损了。所以一人专责，马才养得壮；一县有一位负责的长官，百姓才能安居乐业。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《郡县论三》。</p><p>组篇导读　从封建与郡县各自的弊病读起，连看九篇，观察顾炎武如何把县令任用、监察、财政、胥吏与教育纳入同一套制度设想。</p><p>组篇校读　底本为维基文库《顾亭林文集》卷一简体录文。该卷自《郡县论一》至《郡县论九》连录，前接《原姓》，后接《钱粮论上》。以识典古籍《亭林诗文集》卷一同组录文对读。首篇「不知秦之亡」一句，两录字同，句读有所差别；组篇依底本断为「不知秦之亡，不封建亡，封建亦亡」，译出顾炎武认为即使恢复封建也不能避免亡秦之意。第九篇识典录「乡舁里选」，底本作「乡举里选」；「乡举里选」是乡里荐举的通称，取底本。在简体正文保留「胙、圉、牸、囷、窌」等影响阅读的字形。</p><p>文中「封建」指封邦建国。第四篇明南畿、播州等例与第八篇官、吏之辨是顾炎武用来论证制度可行性的材料；第六篇五年小康、十年大富属于方案推断。第二篇由任满称职的县令荐子、弟，也允许推荐别人；荐任者仍须试任考绩。不可从「世官」一词直接推断职位自动世袭。</p><p>分节小标题为编者所拟；各篇原题另行保留。词句注释与今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E9%A1%A7%E4%BA%AD%E6%9E%97%E6%96%87%E9%9B%86/1#%E9%83%A1%E7%B8%A3%E8%AB%96%E4%B8%80">《顾亭林文集》卷一（维基文库）</a>：底本，卷内连续收《郡县论》一至九。</li><li><a href="https://www.shidianguji.com/book/SBCK269/chapter/SBCK269_326">《亭林诗文集》卷一《郡县论一》（识典古籍）</a>：对读；页面下方逐篇进入第二至第九。</li><li><a href="https://www.shidianguji.com/book/SBCK269/chapter/SBCK269_334">《亭林诗文集》卷一《郡县论九》（识典古籍）</a>：对读，核对末篇界限。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

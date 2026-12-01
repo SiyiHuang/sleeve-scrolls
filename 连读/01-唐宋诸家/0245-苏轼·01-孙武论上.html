@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>孙武论上 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">孙武论上</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《孙武论》组篇之 1／2</span></p>
+  <p class="book-intro">本篇属于指南所列《孙武论》。从「善谈兵仍有未尽之处」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>上篇 · 善谈兵仍有未尽之处</span></a></li><li><a href="#section-002"><span>上篇 · 决定采用哪一种办法</span></a></li><li><a href="#section-003"><span>上篇 · 不受眼前利益驱使</span></a></li><li><a href="#section-004"><span>上篇 · 先看失败，再看胜算</span></a></li><li><a href="#section-005"><span>上篇 · 守定而后果断</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">上篇 · 善谈兵仍有未尽之处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之善言兵者，无出于孙子矣。利害之相权，奇正之相生，战守攻围之法，盖以百数，虽欲加之而不知所以加之矣。然其所短者，智有余而未知其所以有智，此岂非其所大阙欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">利害相权：</span>权，本为秤锤，这里指权衡。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">奇正相生：</span>基本部署和出奇变化可在行动中相互转化。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">所大阙：</span>最关键的缺欠。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古来擅长谈论用兵，没有超过孙武的。怎样权衡利害，怎样变化奇正，怎样攻战守围，他给的办法有数百种，后人就是想补充，也不知道还能补什么。不过他有一处短处：说尽了许多智谋，却没有说明人靠什么才有这种判断力。这难道不正是他的重大欠缺吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上篇 · 决定采用哪一种办法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫兵无常形，而逆为之形，胜无常处，而多为之地。是以其说屡变而不同，纵横委曲，期于避害而就利，杂然举之，而听用者之自择也。是故不难于用，而难于择。择之为难者，何也？锐于西而忘于东，见其利而不见其所穷，得其一说，而不知其又有一说也。此岂非用智之难欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">逆为之形：</span>逆，预先。用兵虽无固定形态，兵书只能预设各种情境和相应方法。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">所穷：</span>某一种方法的局限和到头处。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>用兵没有恒定的形态，却要预先设想各种形态；取胜也没有固定的地方，就多方设想可取胜之处。因此书中的说法时有变化，不尽相同，纵横曲折，只求避害趋利。它把许多办法摆出来，任使用这些办法的人自己选择。所以难处不在于施行，而在于选择。选择为什么难？锐意向西，就可能忘了东边；看到妙处，却看不到它走不通的时候；学会了一种说法，却不知道它还有另一种说法。这难道不正是运用智谋的难处吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">上篇 · 不受眼前利益驱使</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫智本非所以教人，以智而教人者，是君子之急于有功也。变诈汩其外，而无守于其中，则是五尺童子皆欲为之，使人勇而不自知，贪而不顾，以陷于难，则有之矣。深山大泽，有天地之宝，无意于宝者得之。操舟于河，舟之逆顺，与水之曲折，忘于水者见之。是故惟天下之至廉为能贪，惟天下之至静为能勇，惟天下之至信为能诈。何者？不役于利也。夫不役于利，则其见之也明。见之也明，则其发之也果。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">汩：</span>搅乱。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">五尺童子：</span>年纪很小的孩子，形容争相模仿机诈。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">发之也果：</span>到该出手时行动果断。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>判断力原本不能靠教几条计谋就交给别人。用智巧来教人，是君子急着立功了。权变诡诈在外扰乱人心，内心又没有可以持守的东西，那样连小孩子都会抢着耍这些手段。使人逞勇而不自知，见利而不顾后果，便会陷入困境。深山大泽藏有天地珍宝，反而无意寻宝的人能发现它。驾船渡河，船的顺逆、水道的曲折，驾船的人若不一心想着水，反而看得明白。所以最廉洁的人才真正能有所取，最沉静的人才真正敢果决，最守信的人才真正能用权变。为什么？因为他们不受利益役使。不受利益役使，看得就明白；看得明白，出手就果决。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">上篇 · 先看失败，再看胜算</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之善用兵者，见其害而后见其利，见其败而后见其成。其心闲而无事，是以若此明也。不然，兵未交而先志于得，则将临事而惑，虽有大利，尚安得而见之！若夫圣人则不然。居天下于贪，而自居于廉，故天下之贪者，皆可得而用。居天下于勇，而自居于静，故天下之勇者，皆可得而役。居天下于诈，而自居于信，故天下之诈者，皆可得而使。天下之人欲有功于此，而即以此自居，则功不可得而成。是故君子居晦以御明，则明者毕见；居阴以御阳，则阳者毕赴。夫然后孙子之智，可得而用也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">心闲而无事：</span>心里不先被成败得失占住。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">居晦以御明、居阴以御阳：</span>自己不先暴露意图，由此观察和应付已经表现出来的人与事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古来善于用兵的人，先看到祸害，再看到利益；先看到失败，再看到成功。他们心里闲定，没有预先系住的事情，所以看得清楚。否则，双方还没交锋，心思先系在取胜上，临事就会迷惑，即使眼前有大利，又怎么能看见？圣人不是这样。他让天下那些求利的人有所欲，自己却守廉，所以能任用求利的人；让天下勇于争先的人有所用，自己却保持安静，所以能调动勇于争先的人；让天下善于机诈的人可以派上用场，自己却守信，所以能驱使善于机诈的人。世人如果想借这些人立功，却自己也变成那样的人，功业就不能成。所以君子以晦暗的位置驾驭明处，明处一切都呈现出来；以阴静驾驭阳动，阳动的事物都来到眼前。这样才可以运用孙武所说的智慧。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">上篇 · 守定而后果断</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《易》曰：“介于石，不终日，贞吉。”君子方其未发也，介然如石之坚，若将终身焉者；及其发也，不终日而作。故曰：不役于利，则其见之也明。见之也明，则其发之也果。今夫世俗之论则不然，曰：“兵者，诡道也。非贪无以取，非勇无以得，非诈无以成。廉静而信者，无用于兵者也。”嗟夫，世俗之说行，则天下纷纷乎如鸟兽之相搏，婴儿之相击，强者伤，弱者废，而天下之乱何从而已乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">介于石：</span>《周易·豫》六二爻辞，喻心志坚如石。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">不终日：</span>很快，来不及等到一天结束。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">贞吉：</span>爻辞用语，此处指守正则吉。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《周易》说：“坚如磐石，不到终日便行动。守正则吉。”君子未行动时，坚如石头，仿佛终身都不会改变；等到出手，不到一天就行动。所以说，不受利益役使，看得就清楚；看得清楚，出手就果决。如今世俗不是这样说的。他们说：“用兵是诡诈之道，不贪就无从获取，不勇就无从夺得，不诈就做不成事。廉洁、沉静、守信的人在用兵上没有用处。”唉，如果这样的说法行开，天下纷乱，就像鸟兽互斗、小孩互打，强的受伤，弱的被毁，天下的乱何时才能终止？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《孙武论上》。</p><p>组篇导读　苏轼承认孙武已经说尽许多战术，也追问读《孙子》的人有没有能力在临事时取舍。上篇从贪、勇、诈倒推廉、静、信，认为见利而不受其支配，才可能看清利害。下篇移到君主的位置，讨论将领为何可能留寇自重，国家又如何使民众肯在危急时作战，平时却可以休养。</p><p>组篇校读　两篇均据《东坡全集》录文，整篇收录。下篇“乌喙”依《东坡先生全集录》校，原底本简化页作“鸟喙”。“坠名城”保留底本，古本作“堕名城”，均指拆毁城防。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%AD%AB%E6%AD%A6%E8%AB%96%E4%B8%8A">维基文库录文｜《孙武论上》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%AD%AB%E6%AD%A6%E8%AB%96%E4%B8%8B">维基文库录文｜《孙武论下》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/HY5088/chapter/1ksgv9c01kw0r">《东坡先生全集录》卷一</a>：对照古本上、下篇。</li><li><a href="https://ctext.org/book-of-changes/yu/zh">《周易·豫》</a>：核上篇所引六二爻辞。</li><li><a href="https://ctext.org/art-of-war/attack-by-stratagem/zh">《孙子·谋攻》</a>：参下篇所引“将能而君不御”句。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

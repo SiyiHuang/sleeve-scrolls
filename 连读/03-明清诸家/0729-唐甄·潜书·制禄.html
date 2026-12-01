@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="唐甄"/>
+<title>潜书·制禄 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">潜书·制禄</h1>
+  <p class="book-meta">清　唐甄</p>
+  <p class="book-intro">《省官》说减少官位，《制禄》接着谈怎样按职位的责任与地区粮价定俸禄。篇末再回答俸禄会不会增加国用负担。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>禄制源流与拟议</span></a></li><li><a href="#section-002"><span>六卿品级与兼官</span></a></li><li><a href="#section-003"><span>地方官禄与实俸</span></a></li><li><a href="#section-004"><span>石数等级与世袭</span></a></li><li><a href="#section-005"><span>武臣禄赏与军功</span></a></li><li><a href="#section-006"><span>粮价差异与折钱</span></a></li><li><a href="#section-007"><span>制禄原则与总结</span></a></li><li><a href="#section-008"><span>人性义利与劝忠</span></a></li><li><a href="#section-009"><span>国用充足之辩</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">禄制源流与拟议</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自天子至于县丞史，皆食于农。是以古者班禄，亦起于农夫食人之数。井田既废，田不可分，至于汉，以谷班禄而以石（120斤）差。降及于唐未之有改。其在于今，曷为不可！请用汉制而损益其数：三公，九命一品，禄九千石；三孤，八命二品，为八千石；六卿，七命三品，为七千石；六卿之贰，六命四品，禄降其卿二，为五千石；京尹之品如卿贰，禄降其二，为三千石。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">县丞史：</span>指从中央到地方的各级官吏。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">井田：</span>古代的一种土地制度，此处指代古制基础。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">石：</span>汉代俸禄等级以石命名。原录附有一石一百二十斤的说明，属古代重量制度。文中同时用石来计粮。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">汉制：</span>指汉代以谷物和石数定俸禄的制度。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从天子到县丞史，都依靠农业供养。所以古代颁授俸禄，也是起源于农夫养活他人的数量。井田制废除后，田地不可再分，到了汉代，用谷物颁授俸禄并以石作为等级差别。直到唐代也没有改变。这在当今，为什么不可以呢？请采用汉制并增减其数量：三公为九命一品，俸禄九千石；三孤为八命二品，为八千石；六卿为七命三品，为七千石；六卿的副职，六命四品，俸禄比其卿降二级，为五千石；京尹的品级如同卿贰，俸禄比其降二级，为三千石。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">六卿品级与兼官</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>六卿极尊，为三品者，周制侯七命，虽大勋劳如太公周公，爵不过侯，比于今之三品。以兼三公，故称公。公孤官不备，为兼官，唯六卿得兼，余不得兼。六卿兼三公者，如其命为一品，禄九千石；兼三孤者，如其命为二品，禄八千石。卿之属及诸卿寺国学史官司历之类，则自二千石以五降至千石。其次末之属，则自八百石以二降而至百石。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">周制：</span>指周代的爵命制度，如侯七命。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">石：</span>汉代俸禄等级以石命名。原录附有一石一百二十斤的说明，属古代重量制度。文中同时用石来计粮。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">三孤：</span>指少师、少傅、少保等官职。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">诸卿寺：</span>指九卿及其所属的官署机构。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>六卿极为尊贵，定为三品，是因为周制侯爵七命，即使像太公周公这样有大功勋的人，爵位也不过是侯，相当于现在的三品。因为兼任三公，所以称公。公孤官职不备时，作为兼官，只有六卿可以兼任，其余不得兼任。六卿兼任三公的，按其命数为一品，俸禄九千石；兼任三孤的，按其命数为二品，俸禄八千石。卿的属官及诸卿寺、国学史官司历之类，则从二千石以五降为千石。其次末流的属官，则从八百石以二降而至百石。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">地方官禄与实俸</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>州牧六命四品，比京五品，为三千石；郡守五命五品，比京六品，为二千石；县令四命七品，比京八品，益其禄为千五百石。牧守之贰，则自千五百石以五降至千石；牧守之属、县之丞尉及他末职，则自八百石以二降而至百石。卿贰京尹京令牧守令之禄，皆以实。其余命虽多，品虽崇，无重任，无民责，当如汉法。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">州牧：</span>地方高级行政长官，此处定为四品。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">石：</span>汉代俸禄等级以石命名。原录附有一石一百二十斤的说明，属古代重量制度。文中同时用石来计粮。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">郡守：</span>地方行政长官，此处定为五品。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">县令：</span>县级行政长官，此处定为七品。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>州牧六命四品，比京官五品，俸禄三千石；郡守五命五品，比京官六品，俸禄二千石；县令四命七品，比京官八品，增加其俸禄为一千五百石。牧守的副职，则从一千五百石以五降为千石；牧守的属官、县的丞尉及其他末职，则从八百石以二降而至百石。卿贰京尹京令牧守令的俸禄，都以实数计算。其余命数虽多，品级虽高，若无重任，无管理民众的责任，应当如同汉法。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">石数等级与世袭</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>二千石有中、真、比之分（汉：中二千石，月各180斛谷，真150，比100）。自二千以下，为上中下之等；上二千石则二千石，中二千石则千二百石，下二千石则千石。八百石以下，亦以是差之，百石以实。功臣之子孙继世者，公比卿为七千石，侯比卿贰为五千石，伯比京尹为三千石，皆以实。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">石：</span>汉代俸禄等级以石命名。原录附有一石一百二十斤的说明，属古代重量制度。文中同时用石来计粮。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">中二千石：</span>汉代俸禄等级之一，月领谷 180 斛。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">功臣之子孙：</span>指有功劳官员的后代，享有世袭待遇。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">公比卿：</span>指世袭公爵的俸禄参照卿的标准。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>二千石有中、真、比的区别。自二千石以下，分为上中下三等；上二千石则是二千石，中二千石则是一千二百石，下二千石则是一千石。八百石以下，也以此差别计算，百石以实数为准。功臣的子孙继承世袭的，公比卿为七千石，侯比卿贰为五千石，伯比京尹为三千石，都以实数计算。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">武臣禄赏与军功</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>武臣内属司马，外属州牧，酌以前代之制，定为卫尉、都尉、千夫长、百夫长之号，其禄则自二千石以下，如卿牧守令之属，以三等次降之，百石以实。其有征戍之劳，则益其禄，赡其家。有功则厚其赏赉，有大功则封为侯伯，不为限制。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">卫尉：</span>武官职衔之一，负责宫门警卫等。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">石：</span>汉代俸禄等级以石命名。原录附有一石一百二十斤的说明，属古代重量制度。文中同时用石来计粮。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">封为矦伯：</span>指因大功受封为侯爵或伯爵。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">征戍之劳：</span>指外出征战或守边的辛劳。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>武臣内属司马，外属州牧，斟酌前代的制度，定为卫尉、都尉、千夫长、百夫长的称号，其俸禄则从二千石以下，如同卿牧守令的属官，以三等次序降之，百石以实数为准。其中有征戍的劳苦，则增加其俸禄，赡养其家。有功则厚加赏赐，有大功则封为侯伯，不受限制。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">粮价差异与折钱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>京师石粟，虽贱不下千五百。中原之麦、衡湘之米，非凶岁石不过三百。若准以石数，则一石不过三百，有名而无实，远方之吏，不得赖禄以为家矣。计其值，虽不能如京粟之值，当石以千，准四方，岁报粟之贵贱，而各增益其石。若山岩之邑，不毛之地，则多给以钱，或纯以钱。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">京师石粟：</span>指京城地区的粮食价格基准。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">石：</span>汉代俸禄等级以石命名。原录附有一石一百二十斤的说明，属古代重量制度。文中同时用石来计粮。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">衡湘之米：</span>指湖南衡阳、湘江一带的稻米。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">不毛之地：</span>指贫瘠、不长庄稼的地方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>京师的石粟，即使便宜也不低于一千五百。中原的麦、衡湘的米，不是灾荒年份一石不过三百。如果按石数计算，换成钱，一石也只值三百，有名而无实，远方的官吏，不能依赖俸禄来养家。计算其价值，虽然不能像京粟的价值那样，应当一石以一千为准，衡量四方，每年上报粟的贵贱，而各自增加其石数。如果是山岩的邑，不毛之地，则多给钱，或者纯以钱支付。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">制禄原则与总结</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>六卿得受九命之荣，食上公之禄者，重大臣也。卿贰京尹京令禄以实者，重其任也。牧守令禄以实者，重民命也。县令加五百石者，保赤子也。其它秩从尊而禄从降者，所以别劳逸也。百石不降者，恤小吏也。继世而禄降于爵者，不任事也。武臣有功劳不限赏者，重戎事也。远方之禄，不计石而核其值者，不虚惠也。粟少以钱者，通其变也。如是，则尊卑有别，轻重得宜，而禄可均也。官省则吏役亦省，禄厚则廪食亦厚，可从而定已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">六卿：</span>指朝廷中的主要行政官员。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">石：</span>汉代俸禄等级以石命名。原录附有一石一百二十斤的说明，属古代重量制度。文中同时用石来计粮。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">保赤子：</span>比喻保护百姓，此处指县令职责。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">官省：</span>指官员数量精简。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>六卿能受九命的荣耀，食上公的俸禄者，是重视大臣。卿贰京尹京令俸禄以实数计算者，是重视其职责。牧守令俸禄以实数计算者，是重视民众性命。县令加五百石者，是保护婴儿。其它秩级从尊而俸禄从降的，是用来区别劳逸。百石不降者，是体恤小吏。继承世袭而俸禄低于爵位的，是不任事。武臣有功劳不限赏赐的，是重视军事。远方的俸禄，不计石数而核算其价值的，是不虚施恩惠。粟少以钱支付的，是通变。像这样，则尊卑有别，轻重得宜，而俸禄可以均平。官省则吏役也省，俸禄厚则廪食也厚，可以据此定夺了。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">人性义利与劝忠</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡人之性，上者有义无利，其次见利思义，其下见利忘义。上下少而次者多，厚其禄所以兴义也。上者不德而忠，其次德而后忠，其下虽德不忠。上下少而次者多，厚其禄所以劝忠也。兴义劝忠，所以厚民生也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">见利思义：</span>指见到利益能想到道义。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">厚其禄：</span>指增加官员的俸禄。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">兴义：</span>指弘扬道义。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>大凡人的本性，上等的人有义无利，其次的人见利思义，其下的人见利忘义。上等和下等少而中间层次多，厚加俸禄是用来兴起道义。上等的人不待恩惠而能尽忠，其次受到恩惠之后才肯尽忠，其下即便受到恩惠也不肯尽忠。上等和下等少而中间层次多，厚加俸禄是用来劝勉忠诚。兴义劝忠，是为了厚待民生。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">国用充足之辩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有患此者，谓国用不足，百官之禄骤增十五倍，将焉取给？是殆不然。君臣骄奢，民生殚亡，太仓之粟非其粟，府库之财非其财，而奚啻于百官之禄！君臣恭俭，民生富庶，太仓之粟不可胜食，泉府之钱不可胜用，而何有于百官之禄！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">太仓之粟：</span>指国家粮仓中储存的粮食。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">君臣恭俭：</span>指君主和臣子恭敬节俭。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">泉府：</span>指管理钱财的官府机构。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有担心这个问题的，认为国家用度不足，百官的俸禄突然增加十五倍，将从哪里取给呢？这大概是不对的。君臣骄奢，民生耗尽，太仓的粟不是他们的粟，府库的钱不是他们的钱，又何止于百官的俸禄！君臣恭俭，民生富庶，太仓的粟吃不完，泉府的钱用不尽，而百官的俸禄又有什么呢！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《潜书》所收本篇，按原题范围收全文。以另一传本录文校对下列读法。</p><p>「矦」用通行字「侯」。「石（120 斤）」的折算为数字录文附注，移出正文。另一传本录作「则千石不过三百」，和上文的一石粮价不衔接，仍从底本「一石」。另一传本同见「京令」。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%BD%9B%E6%9B%B8/%E4%B8%8B%E7%AF%87%E4%B8%8A#%E5%88%B6%E7%A5%BF">维基文库《潜书·制禄》</a>：底本电子录文</li><li><a href="https://www.shidianguji.com/book/CADAL02056286/chapter/1me23rzs6rvwf">识典古籍《潜书》另一传本</a>：本篇对读及异文来源。</li><li><a href="https://ctext.org/library.pl?if=gb&amp;res=2589">中国哲学书电子化计划《潜书》影印</a>：影印本备查</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

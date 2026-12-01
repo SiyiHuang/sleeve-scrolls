@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="吕不韦及其门客"/>
+<title>吕氏春秋·察今 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">吕氏春秋·察今</h1>
+  <p class="book-meta">先秦　吕不韦及其门客<span class="book-subtitle">《慎大览》末篇</span></p>
+  <p class="book-intro">文章追问沿用古法的前提，以渡河标记、刻舟求剑和父善游三个故事说明，人和事的条件改变后，原有办法便需要重新检验。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>认识法令所依据的人与时势</span></a></li><li><a href="#section-002"><span>刻记水位与因时变法</span></a></li><li><a href="#section-003"><span>目标可以相通，条件必须重审</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">认识法令所依据的人与时势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>上胡不法先王之法，非不贤也，为其不可得而法。先王之法，经乎上世而来者也，人或益之，人或损之，胡可得而法？虽人弗损益，犹若不可得而法。东、夏之命，古今之法，言异而典殊，故古之命多不通乎今之言者，今之法多不合乎古之法者。殊俗之民，有似于此。其所为欲同，其所为欲异。口惛之命不愉，若舟车衣冠滋味声色之不同，人以自是，反以相诽。天下之学者多辩，言利辞倒，不求其实，务以相毁，以胜为故。先王之法，胡可得而法？虽可得，犹若不可法。凡先王之法，有要于时也，时不与法俱至。法虽今而至，犹若不可法。故择先王之成法，而法其所以为法。先王之所以为法者何也？先王之所以为法者人也。而己亦人也，故察己则可以知人，察今则可以知古，古今一也，人与我同耳。有道之士，贵以近知远，以今知古，以益所见，知所不见。故审堂下之阴，而知日月之行、阴阳之变；见瓶水之冰，而知天下之寒、鱼鳖之藏也；尝一脟肉，而知一镬之味、一鼎之调。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">东、夏之命：</span>东方地区和华夏地区的政令。具体指涉尚有不同说法。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">惛：</span>不明。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">有要于时：</span>要的本义为约束，意指法与时势相应。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">脟：</span>小块肉，读 liè。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">镬：</span>大锅，读 huò。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君主为什么不照搬先王的法令呢？并不是先王不贤明，而是这些法令无从照搬。先王的法令从上古流传下来，有人增添，有人删减，怎么能找到原样来效法？即使没人增删，恐怕也不能直接效法。东方和华夏的政令不同，古代和今天的法令也不同，语言不一样，典章也不一样。因此许多古代号令不能用今天的话说通，今天的许多法令也不符合古代的法令。风俗不同的人们，就有相似的情形。他们作事所追求的有共同之处，具体作法却不一样。彼此听不明白对方的话，就不能沟通；车船、服饰、滋味、声色都各不相同，人人都以自己的习俗为对，反过来非议别人。天下的读书人多好辩论，话说得锋利，论辞颠倒，不求实际，只求彼此诋毁，以胜过对方为目的。先王的法令怎么找得到原样来照搬呢？即使得到，恐怕也不能照搬。先王的法令都切合当时的需要，但是当时的情况并不会随法令一起传下来。法令虽然传到今天，也难以照搬。所以应当选取先王已经施行的法令，效法他们制定法令的依据。先王拿什么作制定法令的依据？他们以人为依据。自己也是人，所以观察自己就可以了解别人，观察现在就可以了解古代。古今在这一点上相同，人与我本有相通之处。懂得道理的人重视从近处推知远处，从当今推知古代，从已经看见的事物进一步推知还没有看见的事物。因此，察看堂前的日影，就能知道日月的运行和阴阳的变化；见到瓶里的水结冰，就能知道天下天气寒冷，鱼和鳖已经潜藏；尝一小块肉，就能知道一锅肉的味道、整鼎调味的情况。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">刻记水位与因时变法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>荆人欲袭宋，使人先表澭水。澭水暴益，荆人弗知，循表而夜涉，溺死者千有余人，军惊而坏都舍。嚮其先表之时可导也，今水已变而益多矣，荆人尚犹循表而导之，此其所以败也。今世之主，法先王之法也，有似于此。其时已与先王之法亏矣，而曰“此先王之法也”而法之以为治，岂不悲哉？故治国无法则乱，守法而弗变则悖，悖乱不可以持国。世易时移，变法宜矣。譬之若良医，病万变，药亦万变。病变而药不变，嚮之寿民，今为殇子矣。故凡举事必循法以动，变法者因时而化。若此论则无过务矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">表：</span>作标记，这里指标出可渡之处。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">澭水：</span>古水名，澭读 yōng。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">坏都舍：</span>以大屋倾塌形容军队惊慌溃散。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">嚮：</span>先前。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">殇子：</span>未成年而死的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>楚人打算袭击宋国，先派人去澭水作了渡水的标记。澭水突然上涨，楚军不知道，夜里依着标记涉水，淹死了一千多人，士兵惊慌溃散，像城里房屋倒塌一般。早先立标记的时候，它确实可以引路。现在水位已经变了，水涨了很多，楚人还照旧靠标记引路，这就是失败的原因。当今的君主照搬先王法令，情形和这相似。时势已经和先王的法令不相合了，却说「这是先王的法令」，把它拿来管理国家，岂不可悲？所以，治国没有法令就会混乱，拘守旧法不变就会违反实际；违反实际又混乱，国家便无法维持。世事变了，时势迁移了，就应改变法令。好比高明的医生，病情千变万化，药方也跟着变。病情变了而用药不变，从前本可以长寿的人，如今就要夭折了。所以办事必须依循法令行动，要改法就根据当时的情况变通。依这样的原则，就不会把事情办错。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">目标可以相通，条件必须重审</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫不敢议法者，众庶也；以死守者，有司也；因时变法者，贤主也。是故有天下七十一圣，其法皆不同，非务相反也，时势异也。故曰良剑期乎断，不期乎镆邪；良马期乎千里，不期乎骥骜。夫成功名者，此先王之千里也。楚人有涉江者，其剑自舟中坠于水，遽契其舟，曰：“是吾剑之所从坠。”舟止，从其所契者入水求之。舟已行矣，而剑不行，求剑若此，不亦惑乎？以此故法为其国与此同。时已徙矣，而法不徙，以此为治，岂不难哉？有过于江上者，见人方引婴儿而欲投之江中，婴儿啼，人问其故，曰：“此其父善游。”其父虽善游，其子岂遽善游哉？此任物亦必悖矣。荆国之为政，有似于此。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">七十一圣：</span>篇中推举的历代有天下者，数字属于古人的历代传述。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">镆邪：</span>传说中的名剑，也写作「莫邪」。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">骥骜：</span>古代的良马。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">契：</span>用刀刻，读 qì。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">任物：</span>依赖事物的某种条件来办事，这里指不当类推。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>不敢议论法令的，是普通百姓；誓死依从法令办事的，是有关官员；能够按时势变更法令的，是贤明君主。因此，从前据有天下的七十一位圣人，法令全不相同。他们并非要相互唱反调，而是时势不同。所以说，好剑重在能斩断东西，不一定要是名剑莫邪；好马重在能日行千里，不一定要是骥、骜那样的名马。成就功业和声名，才是先王所追求的「千里」。有个楚人乘船过江，剑从船上掉进水里。他急忙在船上刻了个记号，说：「这里是我的剑掉下去的地方。」等船停了，他从刻记号的地方下水找剑。船已经走过一段，剑却没跟着走，这样找剑，岂不糊涂？以旧法治理自己的国家，同这个做法一样。时势已经改变，法令还不改变，这样治理，怎么能不困难？有人经过江边，看见一个人拉着婴儿，要把他投进江里。婴儿哭了。旁人问缘故，那人说：「这孩子的父亲擅长游泳。」父亲虽然擅长游泳，孩子难道马上就会游泳吗？凭这样的根据来处置事情，一定违背实际。楚国的政治也有类似的地方。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>依维基文库《吕氏春秋》卷十五《慎大览》末篇，收入自「上胡不法先王之法」至「荆国之为政，有似于此」的全部正文。用中国哲学书电子化计划《四部丛刊初编》影印本目录核查篇章归属，依电子录文保留「脟」「澭」「嚮」，未据影印本逐字校勘。</p><p>通行节本常止于刻舟求剑。本录保留楚人以父善游推及婴儿的末段，以免制度变迁的说理只剩第一层比喻。</p><p>分节标题为编者所加。本册词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%91%82%E6%B0%8F%E6%98%A5%E7%A7%8B/%E5%8D%B7%E5%8D%81%E4%BA%94">维基文库《吕氏春秋》卷十五</a>：《慎大览·察今》全文</li><li><a href="https://ctext.org/library.pl?by_node=47091&amp;if=gb&amp;res=77431">《四部丛刊初编》本《吕氏春秋》</a>：影印本目录，《吕氏春秋三》收《察今》</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

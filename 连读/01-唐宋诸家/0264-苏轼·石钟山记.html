@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>石钟山记 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">石钟山记</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">同一处山为什么名为「石钟」？从旧说、白天听石与夜舟听声三处，跟随苏轼辨析证据。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>郦元、李渤的两种解释</span></a></li><li><a href="#section-002"><span>夜到绝壁下听声</span></a></li><li><a href="#section-003"><span>所见所闻与旧说</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">郦元、李渤的两种解释</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《水经》云：“彭蠡之口，有石钟山焉。”郦元以为下临深潭，微风鼓浪，水石相搏，声如洪钟。是说也，人常疑之。今以钟磬置水中，虽大风浪，不能鸣也，而况石乎？至唐李渤始访其遗踪，得双石于潭上，扣而聆之，南声函胡，北音清越，桴止响腾，馀韵徐歇。自以为得之矣。然是说也，余尤疑之。石之铿然有声者，所在皆是也，而此独以钟名，何哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">彭蠡：</span>今鄱阳湖，湖口通长江。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">郦元：</span>郦道元，北魏地理学家，著有《水经注》。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">函胡：</span>声音浑厚含混。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">桴：</span>读 fú，敲击乐器的小槌。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《水经》记载：「彭蠡湖口有一座石钟山。」郦道元说，山下临着深潭，微风激起波浪，水和石头彼此撞击，声音像一口大钟。人们常常怀疑这个解释。把钟和磬放到水里，即使有很大的风浪也不能使它们发声，何况是石头呢？到唐代，李渤才来寻访它的遗迹，在潭边找到两块石头，敲击着听它们的声音。南边一块声音浑厚，北边一块声音清亮高扬。槌子停了，声音还在扬起，余音徐徐消歇。他自以为找到了缘由。但对于这个说法，我尤其怀疑。敲之铿然有声的石头到处都是，为什么只有此山以钟命名呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">夜到绝壁下听声</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>元丰七年六月丁丑，余自齐安舟行，适临汝，而长子迈将赴饶之德兴尉，送之至湖口，因得观所谓石钟者。寺僧使小童持斧，于乱石间，择其一二扣之，硿硿焉。余固笑而不信也。至莫夜，月明，独与迈乘小舟，至绝壁下。大石侧立千尺，如猛兽奇鬼，森然欲搏人；而山上栖鹘，闻人声亦惊起，磔磔云霄间；又有若老人咳且笑于山谷中者，或曰：“此鹳鹤也。”余方心动欲还，而大声发于水上，噌吰如钟鼓不绝，舟人大恐。徐而察之，则山下皆石穴罅，不知其浅深，微波入焉，涵淡澎湃而为此也。舟回至两山间，将入港口，有大石当中流，可坐百人，空中而多窍，与风水相吞吐，有窾坎镗鞳之声，与向之噌吰者相应，如乐作焉。因笑谓迈曰：“汝识之乎？噌吰者，周景王之无射也；窾坎镗鞳者，魏庄子之歌钟也；古之人不余欺也！”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">齐安：</span>黄州。临汝指汝州。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">德兴尉：</span>饶州德兴县的县尉。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">莫夜：</span>「莫」通「暮」，指天晚。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">鹘：</span>读 hú，猛禽。磔磔为鸟鸣声。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">噌吰：</span>读 chēng hóng，形容钟鼓洪亮的声音。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">穴罅：</span>孔洞和缝隙。罅读 xià。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">涵淡澎湃：</span>水波激荡貌。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">窾坎镗鞳：</span>读 kuǎn kǎn tāng tà，摹写敲击中空器物、钟鼓相应的声响。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">无射：</span>读 wú yì，周景王所铸钟名。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">歌钟：</span>配合歌唱的编钟。《左传·襄公十一年》有魏绛，即魏庄子，受赐歌钟的记载。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>元丰七年六月丁丑日，我从黄州上船，前往汝州。长子苏迈将前去饶州任德兴县尉，我送他到湖口，便得以察看所谓的石钟。寺僧让小童拿着斧头，在乱石中挑一两块敲打，发出空响。我本来就不相信，只是笑了笑。到了晚上，月光明亮，我单独和苏迈乘小舟来到绝壁下。巨石侧立千尺，如同猛兽怪鬼，阴森森地仿佛要扑向人；山上栖息的鹘听到人的声响，也惊飞而起，在云霄中嘎嘎鸣叫。山谷中又有声音像老人边咳边笑，有人说：「这是鹳鹤。」我正心里害怕，想回去，水上突然发出大声，洪亮得如钟鼓连续敲响，船夫十分害怕。慢慢察看，才发现山脚都是石穴和裂缝，不知有多深，水波轻轻进入，激荡着发出这个声响。船转到两山之间，将要进入港口，见一块巨石正在水流中央，上可坐百人，内部中空而有许多孔窍。它与风和水相互吞吐，发出低沉鼓荡的声音，与方才的洪亮声响呼应，好像奏起音乐。我笑着对苏迈说：「你认得这两种声音吗？洪亮的，是周景王的无射钟；有敲击空腔声音的，是魏庄子的歌钟。古人没有骗我啊！」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">所见所闻与旧说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>事不目见耳闻，而臆断其有无，可乎？郦元之所见闻，殆与余同，而言之不详。士大夫终不肯以小舟夜泊绝壁之下，故莫能知；而渔工水师，虽知而不能言；此世所以不传也。而陋者乃以斧斤考击而求之，自以为得其实。余是以记之，盖叹郦元之简，而笑李渤之陋也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">殆：</span>大约。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">水师：</span>水手、船工。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">不能言：</span>苏轼认为他们虽熟悉现场，却未能把所知写出来或传述开来。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">考击：</span>敲击。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>一件事，没有亲眼看见、亲耳听见，就凭想象断定它有还是没有，可以吗？郦道元所见所闻大概同我一样，只是他说得不够详细。士大夫终究不肯乘小船在晚上停泊到绝壁下，所以无人能弄明白。渔夫和船工虽然知道，却不能说出来。这就是世间没有流传此说的缘故。见识浅陋的人竟然拿斧头敲击来找缘由，还自以为得到了真实情况。因此我写下这篇文章，一方面叹郦道元说得简略，一方面笑李渤见识浅陋。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本取维基文库《东坡全集》所收单篇，并与《古文观止》卷十一选文、识典古籍《东坡全集》录文对读。识典本「千仭」「魏献子」，底本「千尺」「魏庄子」。保留「千尺」，并据《左传·襄公十一年》的魏绛受赐歌钟记载保留「魏庄子」。原文「函胡」「莫夜」「窾坎镗鞳」等保留。</p><p>《辨石钟山记》存李渤本人的解释，李渤也反驳了郦道元的说法。苏轼借此文论证夜间实察之必要，其结论属于他对两处水声的解释。分节为今编，注释、今译本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%9F%B3%E9%90%98%E5%B1%B1%E8%A8%98">维基文库录文｜《石钟山记》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/HY0641/chapter/1mb8i4zr06p12">《东坡全集·石钟山记》</a>：对校录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%A4%E6%96%87%E8%A7%80%E6%AD%A2/%E5%8D%B711">《古文观止》卷十一</a>：选本对读</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%BE%A8%E7%9F%B3%E9%8D%BE%E5%B1%B1%E8%A8%98">李渤《辨石钟山记》</a>：李渤实察与论证原文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

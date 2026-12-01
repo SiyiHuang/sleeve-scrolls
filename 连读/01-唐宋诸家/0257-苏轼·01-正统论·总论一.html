@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>正统论·总论一 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">正统论·总论一</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《正统论》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《正统论》。从「名分与实情」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>总论一 · 名分与实情</span></a></li><li><a href="#section-002"><span>总论一 · 轻给名号，着重实情</span></a></li><li><a href="#section-003"><span>总论一 · 贤德不能夺取既有名位</span></a></li><li><a href="#section-004"><span>总论一 · 十家自得，六家可予</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">总论一 · 名分与实情</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>正统者，何耶？名耶？实耶？正统之说曰：“正者，所以正天下之不正也；统者，所以合天下之不一也。”不幸有天子之实，而无其位，有天子之名，而无其德，是二人者立于天下，天下何正何一，而正统之论决矣。正统之为言，犹曰有天下云尔。人之得此名，而又有此实也，夫何议。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">正统：</span>此处指史家对一段政治秩序、其君主或王朝给予的名号。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">有天下：</span>作为天下所承认的君主居其位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>什么是正统？是名号，还是实际？论正统的人说：“正，是纠正天下的不正；统，是合一天下的不一。”不幸的是，有人具备天子之实，却没有天子的地位；有人有天子的名号，却没有相应德行。这样两个人同立于天下，天下怎么正、怎么一，正统之论就分辨清楚了。所谓正统，犹如说某人拥有天下。一个人既得到这名，又有其实，还有什么好议论的？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">总论一 · 轻给名号，着重实情</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下固有无其实而得其名者，圣人于此不得已焉，而不以实伤名。而名卒不能伤实，故名轻而实重。不以实伤名，故天下不争。名轻而实重，故天下趋于实。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">伤名：</span>用对实际品德的评价打乱已有名分。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">趋于实：</span>致力于真正的德行或成就。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>世上本来就有无其实而得其名的人。圣人遇到这种不得已的情况，不以实情去损害名号。名号最后也不能改变实情，所以名轻而实重。不以实情伤名，天下就不因争名位而争夺。名轻实重，天下之人便会追求实在的成就。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">总论一 · 贤德不能夺取既有名位</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下有不肖而曰吾贤者矣，未有贱而曰吾贵者也。天下之争，自贤不肖始，圣人忧焉，不敢以乱贵贱，故天下知贤之不能夺贵。天下之贵者，圣人莫不贵之，恃有贤不肖存焉。轻以与人贵，而重以与人贤，天下然后知贵之不如贤，知贤之不能夺贵，故不争。知贵之不如贤，故趋于实，使天下不争而趋于实，是亦足矣。正统者，名之所在焉而已。名之所在，而不能有益乎其人，而后名轻。名轻而后实重。吾欲重天下之实，于是乎始轻。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">贵、贤：</span>贵是地位名分；贤是本人的德行才识。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">于是乎始轻：</span>要说重实，须先从轻名着手。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下有人并不贤却说自己贤，却没有地位低的人能说自己已经尊贵。天下的争端容易从评谁贤、谁不贤开始，圣人担心这一点，不敢拿这种评价扰乱贵贱，所以天下知道贤不能用来夺贵。天下地位尊贵的人，圣人都承认其贵，因为贤与不贤还有另外的分别。他给人贵的名号看得轻，给人贤的评价看得重，天下才知道贵不如贤。知道贤不夺贵，就不去争夺；知道贵不如贤，就着力于实。能使天下不争位而务实，也就足够了。正统只是名号归属之处。名号虽有归属，却不能给得到它的人增加实际的评价，于是名便轻。名轻而后实重。我希望重天下的实，就从轻看名开始。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">总论一 · 十家自得，六家可予</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>正统听其自得者十，曰：尧、舜、夏、商、周、秦、汉、晋、隋、唐。予其可得者六以存教，曰：魏、梁、后唐、晋、汉、周。使夫尧舜三代之所以为贤于后世之君者，皆不在乎正统。故后世之君不以其道而得之者，亦无以为尧舜三代之比。于是乎实重。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">听其自得：</span>让部分政权依其政治位置自然取得名分。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">存教：</span>保留从历史事例区分德行、功业与不义的教训。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">两处晋、汉：</span>前是统一王朝；后一列的“晋、汉、周”为后晋、后汉、后周，“梁”指后梁。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>听凭他们自然得到正统的有十家：尧、舜、夏、商、周、秦、汉、晋、隋、唐。又把正统给可以得到的六家，以保存可供教诫的历史：魏、梁、后唐、晋、汉、周。要让尧、舜以及夏、商、周比后世君主贤明的地方，都不取决于正统这个名号。这样，后世君主不用正道而得天下的，也不能借正统比作尧、舜、三代。这样实际的德行就有了分量。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《正统论·总论一》。</p><p>组篇导读　欧阳修把正统和统一天下的名分相联，章望之另设“霸统”来区别取得政权的方式。苏轼在总论和两篇辩论中各走一步：先说明名分为什么不能由个人德行直接决定，再用曹魏、五代等例子对答，最后追问“霸统”会不会反过来缩小后世评价夺权行为的空间。</p><p>组篇校读　总论及两篇辩论均据《东坡全集》所录，三篇全文同收。总论题附“至和二年作”，按公元纪年为1055年。</p><p>第三篇两处括注依底本保留。二、三篇语及多个称“晋”“汉”的政权，译文在语境能确定处补全后晋、后汉等称号。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%AD%A3%E7%B5%B1%E8%AB%96%E4%B8%89%E9%A6%96%C2%B7%E7%B8%BD%E8%AB%96%E4%B8%80%EF%BC%88%E8%87%B3%E5%92%8C%E4%BA%8C%E5%B9%B4%E4%BD%9C%EF%BC%89">维基文库录文｜《正统论三首·总论一》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%AD%A3%E7%B5%B1%E8%AB%96%E4%B8%89%E9%A6%96%C2%B7%E8%BE%AF%E8%AB%96%E4%BA%8C">维基文库录文｜《正统论三首·辩论二》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%AD%A3%E7%B5%B1%E8%AB%96%E4%B8%89%E9%A6%96%C2%B7%E8%BE%AF%E8%AB%96%E4%B8%89">维基文库录文｜《正统论三首·辩论三》</a>：原文底本</li><li><a href="https://zh.wikisource.org/wiki/原正統論">欧阳修《原正统论》</a>：欧阳修论正统所用的正、一两项标准。</li><li><a href="https://zh.wikisource.org/wiki/東坡全集">《东坡全集》总目</a>：核对苏轼《正统论三首》篇序。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

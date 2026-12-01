@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>论佛骨表 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论佛骨表</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">韩愈向唐宪宗劝阻迎佛骨，先论信佛能否得福，再论皇帝举动会怎样影响百姓，最后从宫廷礼制提出处置请求。读时可分别考察三层理由。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>古帝王寿考与事佛无涉</span></a></li><li><a href="#section-002"><span>事佛求福的反例</span></a></li><li><a href="#section-003"><span>君主的示范会怎样影响百姓</span></a></li><li><a href="#section-004"><span>外来使者与佛骨入禁</span></a></li><li><a href="#section-005"><span>以礼制进谏，愿承担后果</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">古帝王寿考与事佛无涉</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣某言：伏以佛者，夷狄之一法耳，自后汉时流入中国，上古未尝有也。昔者黄帝在位百年，年百一十岁；少昊在位八十年，年百岁；颛顼在位七十九年，年九十八岁；帝喾在位七十年，年百五岁；帝尧在位九十八年，年百一十八岁；帝舜及禹，年皆百岁。此时天下太平，百姓安乐寿考，然而中国未有佛也。其后，殷汤亦年百岁，汤孙太戊在位七十五年，武丁在位五十九年，书史不言其年寿所极，推其年数，盖亦俱不减百岁，周文王年九十七岁，武王年九十三岁，穆王在位百年。此时佛法亦未入中国，非因事佛而致然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">伏以：</span>奏章用语，表示臣下恭敬地提出理由。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">寿考：</span>长寿。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">太戊、武丁：</span>商王。韩愈依传统纪年推断他们的寿数。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">书史：</span>记载古事的典籍。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣某进言：臣恭敬地认为，佛教只是外族的一种教法，从东汉时才流入中国，上古并没有。过去黄帝在位一百年，终年一百一十岁；少昊在位八十年，终年一百岁；颛顼在位七十九年，终年九十岁；帝喾在位七十年，终年一百零五岁；帝尧在位九十八年，终年一百一十八岁；帝舜和禹的年寿都达到百岁。当时天下太平，百姓安乐而长寿，中国却还没有佛教。后来殷汤也活到百岁。汤的后裔太戊在位七十五年，武丁在位五十九年。古书没有说他们最终活了多少岁，但依在位年数推断，大概也都不下百岁。周文王活了九十七岁，武王活了九十三岁，穆王在位一百年。这时佛法也还没有传入中国。他们的成就和寿数不是因侍奉佛而得来的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">事佛求福的反例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉明帝时始有佛法，明帝在位才十八年耳；其后乱亡相继，运祚不长。宋、齐、梁、陈、元魏以下，事佛渐谨，年代尤促；惟梁武帝在位四十八年，前后三度舍身施佛，宗庙之祭，不用牲牢，昼日一食，止于菜果。其后竟为侯景所逼，饿死台城，国亦寻灭。事佛求福，乃更得祸。由此观之，佛不足事，亦可知矣。高祖始受隋禅，则议除之。当时群臣材识不远，不能深知先王之道、古今之宜，推阐圣明，以救斯弊，其事遂止。臣常恨焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">运祚：</span>王朝的国运和延续年数。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">宋、齐、梁、陈、元魏：</span>南朝四代与北魏。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">舍身施佛：</span>梁武帝在寺中名义上施舍自身，由臣下赎回。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">牲牢：</span>祭祀用的牲畜。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">台城：</span>南朝建康宫城。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">受隋禅：</span>唐高祖接受隋恭帝禅让。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到汉明帝时才开始有佛法，明帝在位才十八年。此后动乱与覆亡接连发生，国运也不长。宋、齐、梁、陈、元魏以下，侍奉佛越来越恭谨，各朝的年数尤其短。只有梁武帝在位四十八年，前后三次舍身施佛，宗庙祭祀不用牲畜，一天只吃一顿，限于蔬菜果品。最后他竟被侯景围逼，饿死在台城，国也不久灭亡。侍奉佛想求福，反而招来祸患。由此看来，佛不值得侍奉。这也就很清楚了。唐高祖刚受隋禅而登基，便议论废除佛教。当时群臣才识见地有限，不能深入理解先王之道以及古今不同的宜忌，也不能发扬圣主的明断以挽救这种弊病，这件事终于中止。臣常为此遗憾。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">君主的示范会怎样影响百姓</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>伏惟睿圣文武皇帝陛下，神圣英武，数千百年已来，未有伦比。即位之初，即不许度人为僧尼、道士，又不许创立寺观。臣尝以为高祖之志，必行于陛下之手，今纵未能即行，岂可恣之转令盛也！今闻陛下令群僧迎佛骨于凤翔，御楼以观，舁入大内，又令诸寺递迎供养。臣虽至愚，必知陛下不惑于佛，作此崇奉，以祈福祥也。直以年丰人乐，徇人之心，为京都士庶设诡异之观，戏玩之具耳。安有圣明若此，而肯信此等事哉！然百姓愚冥，易惑难晓，苟见陛下如此，将谓真心事佛，皆云“天子大圣，犹一心敬信；百姓何人，岂合更惜身命！”焚顶烧指，百十为群，解衣散钱，自朝至暮，转相仿效，惟恐后时。老少奔波，弃其业次，若不即加禁遏，更历诸寺，必有断臂脔身以为供养者。伤风败俗，传笑四方，非细事也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">睿圣文武皇帝：</span>韩愈此处用唐宪宗尊号。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">度人：</span>通过官府认可让人取得出家身份。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">凤翔：</span>佛骨当时所在的凤翔法门寺。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">舁：</span>合力抬起。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">大内：</span>皇宫。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">脔身：</span>割取身上的肉。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣恭敬地想，睿圣文武皇帝陛下神圣英武，百千年来没有谁可以相比。即位之初，您就不允许度人为僧尼、道士，也不许再造寺院和道观。臣曾想，高祖的志愿一定会在陛下手中实行；如今即使暂不能做到，又怎可放任佛教使它更加兴盛呢！如今听说陛下命僧众往凤翔迎接佛骨，亲自登楼观看，又把佛骨抬入宫中，还命各寺轮流迎接供养。臣虽然极为愚昧，也知道陛下并不迷信佛，作这样的礼奉来祈求福佑。不过因为年丰人乐，顺从人情，为京城官民设置一个不同寻常的景象，供他们观赏而已。哪有像陛下这样圣明的人，肯信这些事呢！但百姓蒙昧，容易迷惑而难以晓喻，若见陛下这样，一定说陛下是真心事佛。他们会一同说，天子为大圣人，尚且一心敬信，我们百姓算什么人，又怎该再爱惜自己的性命！于是烧灼头顶和手指，十百成群，施舍衣裳、散发钱财，从早到晚相互仿效，唯恐落在后面。老人、儿童四处奔走，丢下日常生计。如果不立刻禁止，佛骨再走遍各寺，一定会有人砍断手臂、割取身上的肉来作供养。伤害风俗，招来各方讥笑，绝不是小事。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">外来使者与佛骨入禁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫佛本夷狄之人，与中国言语不通，衣服殊制，口不言先王之法言，身不服先王之法服，不知君臣之义、父子之情。假如其身至今尚在，奉其国命，来朝京师；陛下容而接之，不过宣政一见，礼宾一设，赐衣一袭，卫而出之于境，不令惑众也。况其身死已久，枯朽之骨，凶秽之馀，岂宜令入宫禁？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">法言、法服：</span>合乎儒家礼制的言语和服制。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">宣政：</span>唐宫内举行朝会的宣政殿。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">礼宾：</span>安排外宾接待礼节，也指典礼宴设。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">袭：</span>成套衣服的量词。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>佛本来是外族的人，与中国的语言不相通，衣服制度也不同。他嘴上不说先王规范的言语，身上不穿先王规定的服饰，不知君臣的礼义和父子之间的情分。假若他本人现在还活着，奉本国君命来京朝见，陛下容许并接见他，也不过在宣政殿见他一次，依礼款待一次，赐一套衣裳，派人护送他出境，不让他迷惑众人。何况他已经死去多时，那干枯腐朽的骨头是凶秽的遗物，怎适合让它进入皇宫呢？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">以礼制进谏，愿承担后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子曰：“敬鬼神而远之。”古之诸侯行吊于其国，尚令巫祝先以桃茢祓除不祥，然后进吊。今无故取朽秽之物，亲临观之，巫祝不先，桃茢不用，群臣不言其非，御史不举其失：臣实耻之，乞以此骨付之有司，投诸水火，永绝根本，断天下之疑，绝后代之惑，使天下之人知大圣人之所作为，出于寻常万万也。岂不盛哉！岂不快哉！佛如有灵，能作祸祟，凡有殃咎，宜加臣身；上天鉴临，臣不怨悔。无任感激恳悃之至，谨奉表以闻。臣某诚惶诚恐。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">敬鬼神而远之：</span>见《论语·雍也》。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">巫祝：</span>主持祭祀驱邪等礼仪的人员。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">桃茢：</span>桃木与扫帚，古礼用于祓除不祥。可参《周礼·夏官·女巫》及《礼记·檀弓下》相近仪节。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">有司：</span>掌管该项事务的官员。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">恳悃：</span>诚挚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说，敬重鬼神而与之保持距离。从前诸侯在国内行吊礼，尚且让巫祝先用桃木和扫帚驱除不祥，再上前凭吊。现在无缘无故取来腐朽污秽之物，陛下亲自观看，巫祝不先行礼，桃木和扫帚也不用，群臣不说做得不对，御史不指出其中的过失，臣实在感到羞耻。臣请求把这块骨头交给主管官员，投入水火，永绝根由，断除天下的疑虑，消除后代的迷惑，使天下人知道，大圣人的作为比寻常人高出千倍万倍。这岂不是盛举！岂不快意！佛如果有灵，能降下祸害，一切灾殃都应加到臣身上。上天在上明鉴，臣并无怨悔。臣由衷激动，恳切真诚，谨呈此表使陛下知晓。臣某实在惶惧。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷548所收独立篇页，参校朱熹校《昌黎先生集》卷三十九。又题《谏迎佛骨表》。朱校本卷三十九识典录文同有「武丁在位五十九年」；《新唐书·韩愈传》节引处作「武丁在位五十年」，本册从表文正文保留「五十九年」。朱校本该页识典读出「自从汉时流」，底本作「自后汉时流」，与下句「汉明帝」相合，从底本。帝王年寿、佛教传入时间和奉佛导致国祚短促，均按奏表所用的古代记载及其论辩逻辑读。它们不能单独证明奉佛与王朝更迭的因果关系。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AB%96%E4%BD%9B%E9%AA%A8%E8%A1%A8">《全唐文》卷548《论佛骨表》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/NA13023/chapter/1m465k95nfh8q">朱熹校《昌黎先生集》卷三十九</a>：识典古籍传本影像与录文入口</li><li><a href="https://zh.wikisource.org/zh/%E5%94%90%E6%9B%B8_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD7">《新唐书·韩愈传》</a>：迎佛骨上表、贬潮州事及表文节引</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%AB%96%E8%AA%9E/%E9%9B%8D%E4%B9%9F%E7%AC%AC%E5%85%AD">《论语·雍也》</a>：「敬鬼神而远之」出处</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

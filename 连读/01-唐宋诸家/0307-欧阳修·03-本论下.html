@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>本论下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">本论下</h1>
+  <p class="book-meta">北宋　欧阳修<span class="book-subtitle">《本论》组篇之 3／3</span></p>
+  <p class="book-intro">本篇属于指南所列《本论》。从「由向善之心施以渐教」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下篇｜由向善之心施以渐教</span></a></li><li><a href="#section-002"><span>下篇｜地方礼仪与一代人的工夫</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下篇｜由向善之心施以渐教</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔荀卿子之说，以为人性本恶，著书一篇以持其论。予始爱之，及见世人之归佛者，然后知荀卿之说谬焉。甚矣，人之性善也！彼为佛者，弃其父子，绝其夫妇，于人之性甚戾，又有蚕食虫蠹之弊，然而民皆相率而归焉者，以佛有为善之说故也。</p><p>呜呼！诚使吾民晓然知礼义之为善，则安知不相率而从哉？奈何教之谕之之不至也？佛之说，熟于人耳、入乎其心久矣，至于礼义之事，则未尝见闻。今将号于众曰：「禁汝之佛而为吾礼义！」则民将骇而走矣。莫若为之以渐，使其不知而趋焉可也。盖鲧之治水也障之，故其害益暴；及禹之治水也导之，则其患息。盖患深势盛则难与敌，莫若驯致而去之易也。今尧、舜、三代之政，其说尚传，其具皆在，诚能讲而修之，行之以勤而浸之以渐，使民皆乐而趋焉，则充行乎天下，而佛无所施矣。《传》曰「物莫能两大」，自然之势也，奚必曰「火其书」而「庐其居」哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">荀卿：</span>荀子。所说篇章见《荀子·性恶》。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">蚕食虫蠹：</span>像蚕蚀、虫蛀一样逐步侵耗，欧阳修借以评价佛寺对社会的影响。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">鲧：</span>读 gǔn。传说中禹的父亲。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">驯致：</span>逐渐达到。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">火其书、庐其居：</span>韩愈《原道》有「人其人，火其书，庐其居」，欧阳修借其说申明自己取渐化的主张。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前荀卿说，人性本恶，并著一篇文章来论证他的主张。我起先喜欢它，待到见了世上的人如何归依佛教，方知荀卿的说法有误。人向善的本性多明显啊！奉佛的人放下父子亲情，断开夫妻关系，与人的天性很不相合，还有逐步消耗社会财力的弊端。可是百姓还相率归附，是因其中有劝人行善的说法。</p><p>唉！假如真能让人民清楚地知道礼义是善，怎么见得他们不会相率追随呢？怎奈教导与使百姓明白的工作做得到不了位！佛的说法，百姓耳朵听熟了，深入心中已经很久。至于礼义的事，百姓却不曾见闻。现在宣布：「禁掉你们的佛教，来行我们的礼义！」那么百姓将惊惧逃走。不如逐渐推行，使他们不知不觉走向它，这样可行。鲧治洪水，用堵塞的办法，灾害反而更猛烈。到了禹治水，采取疏导办法，水患于是平息。祸患深、势头盛，就难同它硬争，不如通过渐变而去除，较容易些。如今尧、舜、三代的政教义理仍流传，采取的办法也都在。果真能讲明并恢复，勤勉实行，逐渐浸润，使人人喜爱它并趋往它，就能遍行天下，佛教就没有施展的余地了。《传》说「两种事物不能同时壮大」，是自然的趋势，何必要焚烧他们的书、把他们的寺院改成民房呢！</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">下篇｜地方礼仪与一代人的工夫</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者戎狄蛮夷杂居九州之间，所谓徐戎、白狄、荆蛮、淮夷之类是也。三代既衰，若此之类并侵于中国，故秦以西戎据宗周，吴、楚之国皆僭称王。《春秋》书用鄫子，《传》记被发于伊川，而仲尼亦以不左衽为幸。当是之时，佛虽不来，中国几何其不夷狄也！以是而言，王道不明而仁义废，则夷狄之患至矣。及孔子作《春秋》，尊中国而贱夷狄，然后王道复明。方今九州之民，莫不右衽而冠带，其为患者，特佛尔。其所以胜之之道，非有甚高难行之说也，患乎忽而不为尔。</p><p>夫郊天、祀地与乎宗庙、社稷、朝廷之仪，皆天子之大礼也，今皆举而行之。至于所谓蒐狩、婚姻、丧祭、乡射之礼，此郡县有司之事也，在乎讲明而颁布之尔。然非行之以勤，浸之以渐，则不能入于人而成化。自古王者之政，必世而后仁。今之议者将曰：「佛来千余岁，有力者尚无可奈何，何用此迂缓之说为？」是则以一日之功不速就，而弃必世之功不为也，可不惜哉！昔孔子叹为俑者不仁，盖叹乎启其渐而至于用殉也。然则为佛者，不犹甚于作俑乎！当其始来，未见其害，引而内之。今之为害著矣，非特先觉之明而后见也，然而恬然不以为怪者，何哉！夫物极则反，数穷则变，此理之常也。今佛之盛久矣，乘其穷极之时，可以反而变之，不难也。</p><p>昔三代之为政，皆圣人之事业，及其久也，必有弊，故三代之术，皆变其质文而相救。就使佛为圣人，及其弊也，犹将救之，况其非圣者乎？夫奸邪之士见信于人者，彼虽小人，必有所长以取信。是以古之人君惑之，至于乱亡而不悟。今佛之法，可谓奸且邪矣。盖其为说，亦有可以惑人者，使世之君子虽见其弊而不思救，岂又善惑者与？抑亦不得其救之之术也。救之，莫若修其本以胜之。舍是而将有为，虽贲、育之勇，孟轲之辩，太公之阴谋，吾见其力未及施，言未及出，计未及行，而先已陷于祸败矣。何则？患深势盛难与敌，非驯致而为之莫能也。故曰修其本以胜之，作《本论》。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">用鄫子：</span>据《春秋》僖公十九年，宋使邾人杀鄫国之君于社祭。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">被发于伊川：</span>《左传》僖公二十二年以伊川有披发者，载辛有之语，认为当地将变为戎人所居。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">左衽、右衽：</span>衣襟向左或向右覆盖。文中用以表示古人对礼俗差异的辨别。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">必世而后仁：</span>见《论语·子路》，指需一代人才能见到仁政的成效。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">为俑者不仁：</span>《孟子·梁惠王上》引孔子语「始作俑者，其无后乎」。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">质文：</span>质朴与文饰。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">贲、育：</span>孟贲、夏育，传说中的勇士。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">太公：</span>姜尚，亦称太公望。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前戎、狄、蛮、夷在九州之间杂居，例如徐戎、白狄、荆蛮、淮夷。三代衰落以后，这类势力一起进入中原，所以秦以西戎的身份占有周人旧土，吴、楚两国都越礼称王。《春秋》记用鄫国君主作祭品，《左传》记伊川有人披散头发。孔子也认为百姓没有改穿左衽衣服是侥幸。那时佛虽没来，中原离变成被作者称为夷狄的样子能有多远呢？因此说，王道不昭明，仁义废弛，来自夷狄的祸患便出现。到了孔子作《春秋》，推尊华夏而贬抑诸夷，王道又重新显明。如今九州百姓都右衽冠带，这类祸害在我看来只有佛教。要胜过它的道理，并不高深难行，只怕人们忽视它，不肯做。</p><p>郊外祭天、祭地，以及宗庙、社稷和朝廷的仪式，都是天子的大礼，如今都举行。至于田猎、婚姻、丧葬祭祀、乡射，是郡县主管官员要做的，只要讲清礼式、颁行就行。然而不勤勉施行，用渐渐熏陶的方式，便不能深入人心以形成教化。自古王者之政，需要一代的努力才能使仁政见效。当今议论的人会说：「佛教传来已经一千多年，有权势的人尚无可奈何，还要这种迂远缓慢的说法干什么？」这就是嫌一天不能见效，舍弃一代的努力而不肯做，岂不可惜！从前孔子慨叹做俑的人不仁，是感叹他开启一个逐步发展到用活人殉葬的先例。那么引入佛教的，岂不是比做俑还严重？它刚传来时，人们没看到它的害处，引它入内。今天它的害处已经明显，不必有先知先觉的眼力才看得见，可人们安然不觉得奇怪，为什么！事物到了极处便掉转方向，发展到了尽头便改变，这是常理。如今佛教兴盛已久，乘它发展到极点，可以反转、改变这种局面，并不难。</p><p>以前三代的政治，都是圣人的事业，日子久了，也必滋生弊病，所以三代的治政方法，还要改变质朴与文饰的比例来相互匡救。假使佛真是圣人，产生弊病也仍要救治，何况在作者看来他并非圣人呢？奸邪的人得到他人信任，尽管为人卑鄙，一定有些长处能够取信于人。因此古时有的君主受他迷惑，到了动乱败亡还没醒悟。如今这佛法，可以说是奸且邪了。它的说法也有足以惑人的地方，使世上君子虽看到弊病却不想补救。难道它因此可以称为很会蛊惑人吗？还是没有找到救治这种情形的方法？要救治，最好的办法是修复自己的根本来胜过它。舍下这条办法另谋他为，即使有孟贲、夏育的勇力、孟子的辩才、姜太公隐秘的谋略，我看劲还没来得及使，话还没说出口，计策还没实行，便已陷入祸患与失败。为什么？问题根深，势力又盛，很难与其正面相抗，只有靠渐进的办法才能做成。因此说「修其本以胜之」，并作了这篇《本论》。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《本论下》。</p><p>组篇导读　上篇从财用、军队、制度、用人与名节谈国家治理的先后。中篇以治病为喻，追问佛教何以深入社会，并以礼义和教化回应。下篇从人性向善和民众积习出发，论证何以要渐进施教。</p><p>组篇校读　上篇以识典古籍《居士外集》卷十为底本。中、下篇以维基文库《欧阳修集》卷十七为底本，与识典古籍校读。《居士集》四部丛刊本卷末识语说：编集时删原上篇，移录外集；正文把原中篇题作上篇。组篇依三篇全收的顺序，称该篇为中篇。上篇「諰諰」照维基文库通行三篇合录本用字。上篇「立法以制之」据所选底本保留，三篇合录作「立法以制财」。中篇底本「驱／殴」结合上下语义按催驱解；下篇「鄣」依通行写法作「障」。</p><p>中、下篇的排佛立场，及其中关于夷夏、王政、民俗的说法，是欧阳修的历史判断。</p><p>原文使用简体字与现代标点。分节小标题为编者所加，词句注释与今译为组篇新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_1212">《欧阳文忠公文集·居士外集》论</a>：上篇底本，外集卷十</li><li><a href="https://zh.wikisource.org/wiki/%E6%AD%90%E9%99%BD%E4%BF%AE%E9%9B%86/%E5%8D%B7017">《欧阳修集》卷十七</a>：中、下底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6f8bs4dh">《欧阳文忠公文集·本论上》</a>：中篇对校，原刊本标作本论上</li><li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/1kule6f8bsh0l">《欧阳文忠公文集·本论下》</a>：下篇对校</li><li><a href="https://zh.wikisource.org/wiki/%E6%9C%AC%E8%AB%96_%28%E6%AD%90%E9%99%BD%E4%BF%AE%29">《本论》三篇合录</a>：上中下次序与上篇异文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

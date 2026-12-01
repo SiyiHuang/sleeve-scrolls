@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王安石"/>
+<title>杨墨 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">杨墨</h1>
+  <p class="book-meta">北宋　王安石<span class="book-subtitle">先辨为己、为人的次序</span></p>
+  <p class="book-intro">本文用大禹与颜回说明，为人和为己各有成立的条件，再评议杨朱与墨翟何以失之偏执。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>两家各得一端，失在执偏</span></a></li><li><a href="#section-002"><span>为己是起点，为人是扩充</span></a></li><li><a href="#section-003"><span>二人的偏向各有轻重</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">两家各得一端，失在执偏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>杨墨之道，得圣人之一而废其百者是也。圣人之道，兼杨墨而无可无不可者是也。墨子之道，摩顶放踵，以利天下，而杨子之道，利天下拔一毛而不为也。夫禹之于天下，九年之间三过其门，闻呱呱之泣而不一省其子，此亦可谓为人矣。颜回之于身，箪食瓢饮，以独乐于陋巷之间，视天下之乱若无见者，此亦可谓为己矣。杨墨之道，独以为人、为己得罪于圣人者，何哉？此盖所谓得圣人之一而废其百者也。是故由杨子之道则不义，由墨子之道则不仁，于仁义之道无所遗而用之不失其所者，其唯圣人之徒欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">杨子、墨子：</span>分别指杨朱、墨翟。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">无可无不可：</span>不预先固执什么必可或必不可，语出《论语·微子》。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">摩顶放踵：</span>磨损头顶直到脚跟，形容为人竭力。此语与下句「拔一毛」并见《孟子·尽心上》。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">省、箪食瓢饮：</span>探看；用竹筐盛饭、用瓢盛水。《论语·雍也》称赞颜回安贫守道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>杨、墨的道理是从圣人那里得到了一点，却丢掉其余许多方面。圣人的道理能兼有杨、墨的长处，而对事情不执定一律可以或不可以。墨子的主张是从头顶到脚跟都磨损了，只要有益天下也肯做；杨子的主张是即使有益天下，要他拔一根毛也不肯做。大禹为天下治水，九年里三次经过家门，听见孩子哭泣，却一次也不进去探看自己的儿子，这也可说是为他人了。颜回自己用竹筐吃饭、用水瓢喝水，独自住在简陋巷子里而自有乐趣，看见天下动乱仿佛没有看见，这也可说是为自己了。为什么杨、墨的道理反倒因为为人、为己而被圣人判为有失呢？这就是因为他们得到了圣人一端，却抛掉其余许多方面。因此，照杨子的主张走会不合义，照墨子的主张走会缺少仁。仁义的原则没有偏废，而且能用得恰到好处的，大概只有圣人一类的人吧？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">为己是起点，为人是扩充</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>二子之失于仁义而不见天地之全，则同矣，及其所以得罪，则又有可论者也。杨子之所执者为己，为己，学者之本也。墨子之所学者为人，为人，学者之末也。是以学者之事，必先为己，其为己有馀，而天下之势可以为人矣，则不可以不为人。故学者之学也，始不在于为人，而卒所以能为人也。今夫始学之时，其道未足以为己，而其志已在于为人也，则亦可谓谬用其心矣。谬用其心者，虽有志于为人，其能乎哉？由是言之，杨子之道，虽不足以为人，固知为己矣；墨子之志，虽在于为人，吾知其不能也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">本、末：</span>基础和由这基础发展出的后续作为。本文以「为己」为学习起点。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">谬用其心：</span>把心思用错了地方。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>两人在仁义上各有缺失、不能认识天地间完整的道理，这一点是相同的。至于他们何以得失各异，还可以再讨论。杨子坚持的是为己，为己是学习的人先要立定的根本。墨子学习的是为人，为人是学习进展后的事。因此学习的人必须先在自己身上下功夫；为己还有余力，天下的形势又允许为人，便不可以不为人。所以学习者起初着意的不是为人，而学成后正因此能为人做事。一开始学习，所明白的道理还不足以安顿自己，志向却已专在为人，也可称为把心思用错了。心思用错，即使立志为人，真做得到吗？由此说来，杨子的办法虽不足以为人，却知道先为己；墨子的志向在为人，我知道他不能达到。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">二人的偏向各有轻重</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>呜呼，杨子知为己之为务，而不能达于大禹之道也，则亦可谓惑矣！墨子者，废人物亲疏之别，而方以天下为己任，是以所欲以利人者，适所以为天下害患也，岂不过甚哉？故杨子近于儒，而墨子远于道，其异于圣人则同，而其得罪，则宜有间也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">人物亲疏之别：</span>对人、对物及对亲近者、疏远者的分际。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">有间：</span>有差别。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，杨子知道为己是要务，却不能通到大禹那样的道路，也可以说糊涂了。墨子废去人和物、亲和疏的区别，却把整个天下当作自己的责任，于是打算用来使他人获益的做法，恰好造成了天下的祸患，岂不是过头了吗？所以杨子更接近儒者，墨子离道更远。两人都与圣人有异，都有所失，轻重却应有区别。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《王临川集》卷六十八录文为底本。核对四库本同卷，目录写「扬墨」、正文写「杨墨」，本文从底本与正文。四库录文「为已」从底本写作「为己」。墨、杨的极端表述取自《孟子·尽心上》的辩论语境，本文沿用以评议两家，不能据此概括墨家各篇和杨朱全部思想。</p><p>原文采用简体字与现代标点。分节标题为编者所加。注释和逐段今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%8E%8B%E8%87%A8%E5%B7%9D%E9%9B%86/%E5%8D%B7068#%E6%A5%8A%E5%A2%A8">《王临川集》卷68 · 杨墨</a>：分卷电子录文，正文、篇界及分篇依据。</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%87%A8%E5%B7%9D%E6%96%87%E9%9B%86%20%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7068">《临川文集》（四库全书本）卷68</a>：同卷对校录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%AD%9F%E5%AD%90/%E7%9B%A1%E5%BF%83%E4%B8%8A">《孟子·尽心上》</a>：拔一毛与摩顶放踵的思想比较。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

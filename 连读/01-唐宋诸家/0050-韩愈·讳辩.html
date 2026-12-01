@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>讳辩 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">讳辩</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">李贺能否应进士举，牵涉唐人怎样处理父亲名字与考试名称的近音。韩愈依次援引律文、经典和实际惯例，最后回到孝应体现在哪里。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>应试为何引起非议</span></a></li><li><a href="#section-002"><span>先问律文本来怎样规定</span></a></li><li><a href="#section-003"><span>再验经典和国家成例</span></a></li><li><a href="#section-004"><span>以孝行衡量避讳</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">应试为何引起非议</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>愈与李贺书，劝贺举进士。贺举进士有名，与贺争名者毁之曰：“贺父名晋肃，贺不举进士为是，劝之举者为非。”听者不察也，和而唱之，同然一辞，皇甫湜曰：“若不明白，子与贺且得罪。”愈曰：“然”。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">举进士：</span>参加进士科举。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">嫌名：</span>这里涉及「晋」与「进」的近音。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">和而唱之：</span>随声附和，并传播这个说法。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">皇甫湜：</span>唐代文人，韩愈的弟子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我给李贺写信，劝李贺应进士举。李贺因应试有了名声，同李贺争名的人诋毁他说，李贺父亲名叫晋肃，李贺不应进士举才对，劝他应试的人不对。听见的人不仔细分辨，就一同附和、传播，说得一模一样。皇甫湜说，如果不把事情讲明白，您和李贺都要因此获罪。我说，是的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">先问律文本来怎样规定</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《律》曰：“二名不偏讳。”释之者曰：谓若言“征”不称“在”，言“在”不称“征”是也。《律》曰：“不讳嫌名。”释之者曰：谓若“禹”与“雨”，“邱”与“蓲”之类是也。今贺父名晋肃，贺举进士，为犯“二名律”乎？为犯“嫌名律”乎？父名晋肃，子不得举进士，若父名“仁”，子不得为人乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">二名不偏讳：</span>两个字的名，不把单独出现的一个字也列为避讳。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">征、在：</span>借孔子母名「征在」说明双名分用的规则。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">嫌名：</span>同音、近音而字不同的名称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《律》说，两个字的人名，不单独避讳其中一字。解释的人说，这指的是只说「征」而不连说「在」，只说「在」而不连说「征」这类情形。《律》又说，不避讳近音字。解释的人说，这指的是「禹」与「雨」、「邱」与「蓲」这类情形。现在李贺的父亲名叫晋肃，李贺参加进士科考试，违反的是双名的规定呢，还是近音字的规定呢？要是父亲名晋肃，儿子就不能考进士，那么父亲名「仁」，儿子难道不能做人吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">再验经典和国家成例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫讳始于何时？作法制以教天下者，非周公、孔子欤？周公作诗不讳；孔子不偏讳二名；《春秋》不讥不讳嫌名；康王钊之孙实为昭王；曾参之父名皙，曾子不讳“昔”。周之时有骐期，汉之时有杜度，此其子宜如何讳？将讳其嫌，遂讳其姓乎？将不讳其嫌者乎？汉讳武帝名“彻”为“通”，不闻又讳“车辙”之“辙”为某字也；讳吕后名“雉”为“野鸡”，不闻又讳“治天下”之“治”为某字也。今上章及诏，不闻讳“浒”、“势”、“秉”、“饥”也。惟宦者宫妾，乃不敢言“谕”及“机”，以为触犯。士君子言语行事，宜何所法守也？今考之于经，质之于律，稽之以国家之典，贺举进士为可耶，为不可耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">康王钊、昭王：</span>周康王名钊，其孙为周昭王，两字近音。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">曾参、皙：</span>曾参父名曾点，字皙，韩愈以「皙」「昔」音近作例。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">骐期、杜度：</span>姓名存在同音、近音，韩愈追问如严守近音避讳，后人如何称自己的姓。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">浒、势、秉、饥：</span>分别与唐皇室旧讳或帝讳相关字音近。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">谕、机：</span>「谕」近「豫」，「机」近「基」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>避讳是从什么时候开始的？制定法度来教导天下人的，不正是周公、孔子吗？周公作诗不避讳，孔子不单独避讳双名的一字，《春秋》不指责不避讳近音字。周康王名钊，他的孙子却叫昭王。曾参的父亲名皙，曾子也不避「昔」字。周代有骐期，汉代有杜度，他们的儿子该怎样避讳？为了避读音相近的字，连姓也回避吗？还是不避读音相近的字呢？汉朝避汉武帝的名字「彻」，改用「通」，没听说还给「车辙」的「辙」换个字。避吕后名「雉」，改叫「野鸡」，也没听说还把「治理天下」的「治」换个字。现在臣下的奏章和皇帝的诏令，从没听说要避「浒」「势」「秉」「饥」这些字。只有宦官和宫妾不敢说「谕」「机」，以为这样便会犯讳。士君子的言语和行事，应该以什么为准呢？现在从经典考察，从律法检验，从国家典章核实，李贺应进士举，到底可不可以呢？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">以孝行衡量避讳</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡事父母得如曾参，可以无讥矣，作人得如周公、孔子，亦可以止矣。今世之士，不务行曾参、周公、孔子之行，而讳亲之名则务胜于曾参、周公、孔子，亦见其惑也。夫周公、孔子、曾参卒不可胜；胜周公、孔子、曾参，乃比于宦者宫妾：则是宦者宫妾之孝于其亲，贤于周公、孔子、曾参者耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">事父母：</span>奉养、侍奉父母。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">作人：</span>立身为人。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">卒：</span>终究。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>侍奉父母能做到曾参那样，就无可非议了。做人能做到周公、孔子那样，也可以说到顶了。如今的士人，不努力实践曾参、周公、孔子的德行，在避双亲的名字上却一心要超过他们，可见这些人多么糊涂。周公、孔子、曾参终究是超过不了的。若真在避讳上超过周公、孔子、曾参，那也只不过同宦官、宫妾相仿。难道宦官、宫妾对父母的孝，竟比周公、孔子、曾参还可贵吗？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷558所收独立篇页，参校朱熹校《昌黎先生集》卷十二。底本「浒、势、秉」后句读紊乱，且第四字作「机」。朱校本录文作「滸、勢、秉、饑」，采用「饥」，下文仍保留「机」。校本「宦官宫妾」与底本「宦者宫妾」义近，从底本；引律还可对读本篇语义所从的《礼记·曲礼》。李贺最终是否亲自赴进士试，传记与对韩文措辞的解释并不一致，本册仅译韩文论争。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E8%AB%B1%E8%BE%AF">《全唐文》卷558《讳辩》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/SBCK147/chapter/SBCK147_355">朱熹校《昌黎先生集》卷十二</a>：识典古籍四部丛刊本录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%A6%AE%E8%A8%98/%E6%9B%B2%E7%A6%AE%E4%B8%8A">《礼记·曲礼上》</a>：「礼不讳嫌名，二名不偏讳」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

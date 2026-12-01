@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="唐甄"/>
+<title>潜书·辨儒 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">潜书·辨儒</h1>
+  <p class="book-meta">清　唐甄<span class="book-subtitle">从唐甄与大瓠的问答看学问与事功</span></p>
+  <p class="book-intro">唐甄和大瓠都重视修身，争论的却是学问如何见于行事。唐甄先编了两段假想的史事，再借上党人参和朱丹溪用药说明，守有善心还要懂得应事。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>辨儒之问</span></a></li><li><a href="#section-002"><span>古事今喻</span></a></li><li><a href="#section-003"><span>参草之喻</span></a></li><li><a href="#section-004"><span>贵本之譬</span></a></li><li><a href="#section-005"><span>大瓠病故</span></a></li><li><a href="#section-006"><span>正心诚意</span></a></li><li><a href="#section-007"><span>心之动养</span></a></li><li><a href="#section-008"><span>治心之用</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">辨儒之问</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>佛者大瓠过唐子之门而入问焉，唐子喜，炊麦食之，而与之言终日。大瓠曰：子天下之明辨之士也，然而未学道也。唐子曰：学道何如？曰：儒者世之宗也，身者人之表也，心者事之本也。君子欲易世，必立其宗。欲正人，必端其表。欲善人，必务其本。讽诵三诗，定卦索象，秉礼道书，合春秋之邪正，皆所以闲身也，皆所以养心也。审人伦之则，探性命之微，根于诚信之地，而往来仁义之涂。尧舜虽远，趋焉如蹑其迹也，立焉如合其影也。若斯之人，生为生民之师，死配先师之飨。法言矩行，流于无穷，岂非有道君子哉。此古之人所以日夜孳孳，至于老死不倦也。唐子曰：子之言信美矣。虽然，圣贤之言因时而变，所以救其失也。不模古而行，所以致其真也。昔者先师既没，群言乖裂，自宋以来，圣言大兴，乃从事端于昔，树功则无闻焉。不此之辨，则子之美言犹为虚言也夫。大瓠曰：自宋及明，圣言大兴，百家尽灭，不误于异闻。大贤先生，高世可法，功为不少矣。而子独以为无功者，是何说也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">大瓠：</span>指沈麟生，文中与唐子对话的佛学人士。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">大瓠：</span>维基录文括注为沈麟生。下文又说明他原为儒者，后为避祸而入佛门。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">三诗：</span>指《诗经》中的风、雅、颂，或泛指儒家经典。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">先师：</span>指孔子，儒家学派的创始人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>信奉佛学的大瓠（沈麟生）路过唐子家，进来与他论学，唐子很高兴，煮麦子给他吃，并与他谈论了一整天。大瓠说：您是天下明辨之士，然而还没有学道。唐子问：学道是怎样的？大瓠说：儒者是世人效法的对象，自己的行为是端正人事的表率，心是行事的根本。君子想要改变世道，必须确立其宗主；想要端正他人，必须端正其表率；想要完善他人，必须致力于其根本。诵习《诗》，研求《易》的卦象，谨守《礼》，依循《书》，以《春秋》判别邪正。这些都是用来约束行为的，都是用来涵养心的。审察人伦的法则，探求性命的微妙，根植于诚信之地，而往来于仁义之途。尧舜虽然遥远，趋向他们时仿佛踏着他们的足迹，立身时仿佛与他们影形相合。像这样的人，活着是百姓的老师，死后配享先师的祭祀。言行都合乎法度，流传到无穷，难道不是有道君子吗？这就是古人所以日夜勤勉，直到老死也不疲倦的原因。唐子说：您的话确实很美。虽然如此，圣贤之言是随着时代变化的，用来补救他们的过失。不模仿古人而行事，是为了达到真实。从前先师去世后，各种言论乖张分裂，自宋代以来，圣言大兴，于是学者专意于前人的学说，在实际事功上却少有所闻。如果不辨析这一点，那么您的美言还是空话啊。大瓠说：从宋代到明代，圣言大兴，百家都灭绝了，人们不再被异端学说带偏。大贤的成就超出常人，足供效法，功劳不少了。而您唯独认为没有功绩，是什么说法呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">古事今喻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：吾闻鲁哀公之时，齐人大兴师伐鲁，季孙立于朝，属诸大夫谋帅焉。诸大夫皆曰：冉求可使也。于是季孙举以为将，与齐人战。冉求不能将，鲁师大败，丧其戎车三百乘，甲士五千人。季孙欲诛冉求，冉求惧而奔楚。已而田常欲伐鲁，子贡请出救鲁。仲尼止之曰：吾道奚为此也。子贡不听，往说吴晋之君，困齐以存鲁。吴晋之君弗信也，而反私于田常。田常大怒，以子贡来诛，师薄于门。鲁之君臣系颈请降，献三邑以解伐，而后田常乃释之。当是之时也，鲁几亡。大瓠惊曰：吾于书传未闻此也，子于何而闻之也？唐子曰：更有于此。昔者宋国日蹙，窜于吴越，其后诸儒继起，以正心诚意之学匡其君，变其俗，金人畏之，不敢南侵。于是往征之，不戮一士，不伤一卒，不废一矢，不刺一矛，宋人卷甲而趋，金人倒戈而走，遂北取幽州，西定西夏，东西拓地数千里，加其先帝之境土十二三焉。子闻之乎？于是大瓠乃大笑曰：甚矣子之为戏也！唐子曰：非戏也，请为子正言之可也。求赐之学多疾，宜若无功者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">季孙：</span>鲁国大夫，负责谋划军事统帅。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">田常：</span>齐国大夫，曾发动政变。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">子贡：</span>孔子的弟子，擅长言语外交。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐子说：我听说鲁哀公的时候，齐国大规模兴兵讨伐鲁国，季孙站在朝廷上，嘱咐各位大夫谋划统帅。各位大夫都说：冉求可以担任将帅。于是季孙推举他作为将领，与齐国人作战。冉求不能统率军队，鲁军大败，丧失了战车三百辆，甲士五千人。季孙想要诛杀冉求，冉求害怕而逃奔到楚国。不久田常想要讨伐鲁国，子贡请求出使去救鲁国。仲尼阻止他说：我的道为什么要这样做呢？子贡不听，前往游说吴国晋国的君主，困住齐国来保存鲁国。吴国晋国的君主不相信他，反而私下与田常交好。田常大怒，因为子贡而来诛杀鲁国，军队逼近城门。鲁国的君臣系着脖子请求投降，献出三座城邑来解除讨伐，然后田常才放过了他们。在这个时候，鲁国几乎灭亡。大瓠惊讶地说：我在书传中没有听说过这些，您从哪里听说的呢？唐子说：还有更惊人的呢。从前宋国日益缩减，逃窜到吴越，后来各位儒者相继兴起，用正心诚意之学匡正他们的君主，改变他们的风俗，金人害怕他们，不敢向南侵犯。于是前往征讨他们，不杀一个士人，不伤一个士兵，不废一支箭矢，不刺一杆长矛，宋人卷起铠甲而趋行，金人倒转兵器而走，于是向北夺取幽州，向西平定西夏，东西拓展土地数千里，比他们先帝的境土增加了十分之二三。您听说过吗？于是大瓠就大笑说：您开玩笑太过分了！唐子说：不是开玩笑，请让我为您正言可以吗。冉求和端木赐的学问有许多缺点，照理似乎不该有功。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">参草之喻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>诸儒之学，如锡百火，可为百世师，宜若有功者。然而得失相反，功业相远也。吾尝宦于长子矣，闻上党之参，天下之良药也。命医献之。其形槁然而长，其色垩然而白，曰是物之生，其变也久矣，食之虽亦有补，而不能起羸弱之疾。异哉，一山谷一根叶一雨露，昔为良药，今非美草。古之儒，昔之上党之参也。后之儒，今之上党之参也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">上党之参：</span>指产于山西上党地区的人参，文中喻指古代儒者。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">古之儒：</span>指先秦时期的儒家学者，喻为良药。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">后之儒：</span>指宋明以后的儒家学者，喻为今参。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>后世儒者的学问反复磨炼，足以做世代师表，照理似乎该有事功。然而实际表现恰好相反，功业也差得很远。我曾经在长子县做官，听说上党出的人参是天下良药，便请医者拿来。参形干长，颜色如白垩。医者说，这种东西生长的情况已经变了很久。吃了虽然多少有补益，却治不了衰弱的病症。奇怪啊，同一山谷，同样的根叶和雨露，从前是良药，如今已算不得好药材了。古代的儒者，好比从前的上党人参。后世的儒者，好比如今的上党人参。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">贵本之譬</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>大瓠曰：吾闻儒者不计功。曰：非也，儒之为贵者，能定乱除暴安百姓也。若儒者不言功，则舜不必服有苗，汤不必定夏，文武不必定商，禹不必平水土，弃不必丰谷，益不必辟原隰，臯陶不必理兵刑，龙不必怀宾客远人，吕望不必奇谋，仲尼不必兴周，子舆不必王齐，荀况不必言兵。是诸圣贤者，但取自完，何以异于匹夫匹妇乎？子曰心者事之本也，请为贵本之譬：彼树木者，厚壅其根，旦暮灌之，旬候粪之，其不惮勤劳者，为其华之可悦也，为其实之可食也。使树矣不华，华矣不实，奚贵无用之根，不如掘其根而炀之。惟心亦然，事不成，功不立，又奚贵无用之心？不如委其心而放之。木之有根，无长不实。人之有心，无运不成。若今之为学，将使刚者韦弱，通者圜拘，忠信者胶固，笃厚者痹滞，简直者丝棼，天实生才，学则败之矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">吕望：</span>即姜子牙，周朝开国功臣。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">匹夫匹妇：</span>指普通男女，文中作“匹夭”，疑为“夫”之异体或误录。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">贵本之譬：</span>唐子用来比喻心与事关系的道理。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>大瓠说：「我听说儒者不计较事功。」唐子说：「儒者之所以可贵，在于能平定纷乱、去除暴虐、安顿百姓。如果儒者无须谈事功，舜便不必使有苗归服，汤不必平定夏，文王、武王不必平定商，禹不必平治水土，弃不必丰足谷物，益不必开辟高地、低地，皋陶不必管兵与刑，龙不必安抚宾客和远方来人，吕望不必出奇谋，孔子不必谋求复兴周室，孟子不必劝齐国行王道，荀况不必谈用兵。如此一来，这些圣贤也只求保全自己，跟普通男女有什么区别？</p><p>您说心是行事的根本。我拿种树来说明根本何以可贵。种树的人给树根培厚土，早晚浇水，隔些时日施肥。他不怕辛劳，为的是花能赏看，果能吃。假如树长了不开花，开花了不结果，何必贵重这没用的根？还不如掘出来烧掉。心也一样。事情办不成，功业立不住，何必贵重这样没用的心？还不如放下这套治心的做法。树根长好了，最终会结果。心善于运行，事情也能办成。照如今的办法做学问，会把刚强的人变软，把通达的人变拘束，把忠信的人变顽固，把笃厚的人变迟钝，把率直的人搅成一团乱麻。天生有才能，倒被这样的学问败坏了。」</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">大瓠病故</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>大瓠儒者也，好学多闻，善为楚骚之辞。其父不得其死，逋于佛以免难者也。他日唐子往见焉，欲有所言，使权之也，乃大瓠则病且死矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">楚骚之辞：</span>指《楚辞》风格的文学作品。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">逋于佛：</span>指大瓠因父亲去世，逃入佛门避难。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">权之：</span>指权衡、斟酌，此处指唐子欲与大瓠论道。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>大瓠原是儒者，好学博闻，长于写楚辞一类的文章。他父亲非正常死亡，他便遁入佛门以避难。后来唐子去看望他，想说些话请他评量，却见他已病重将死。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">正心诚意</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>正心诚意，学之本也。古之人正心诚意则为圣人，后之人正心诚意则为拘儒。治心之道，曰毋利而思义，毋诈而主诚。义则一义，诚则一诚。诚一也，然有分焉，毋以义与利辨，以义与义辨。毋以诚与诈辨，以诚与诚辨。鸡卵素，雉卵文，此易辨也。鸡卵与鸡卵则无辨。其方伏之时，视之无象，揣之无形，岂有雌雄之分哉。然雌雄则已异矣，伏雄者为圣人，伏雌者为鄙儒。有宋襄之义，有文王之义。有尾生之信，有季路之信。奚必战于泓而后为襄公，战于崇而后为文王哉。其终日默坐，终日事事，终日读书，思之所注，心之所存，宋襄文王之分已种于中矣。未有伏雄成雌，伏雌成雄者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">正心诚意：</span>儒家修身的重要概念，指端正心思，意念真诚。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">拘儒：</span>指受拘束、不通达的儒者。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">宋襄：</span>指宋襄公，以仁义著称。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>正心、诚意是做学问的根本。古人正心诚意而成圣人，后人正心诚意却成了拘泥的儒者。治心，要不求私利而思义，不存欺诈而主诚。说到义，彼此都自称是义，说到诚，也同样自称是诚。然而其中有不同。要比较两种义有何差别，也要比较两种诚有何差别。鸡蛋白，雉蛋带花纹，两者好分。两枚鸡蛋就难分辨。还在孵的时候，看不出形状，猜不出模样，哪里看得出雌雄？然而雌雄已经不同了。比作孵出雄鸡的是圣人，比作孵出雌鸡的是识见浅陋的儒者。</p><p>宋襄公是一种义，周文王又是一种义。尾生是一种信，季路又是一种信。何必等到在泓水一战，才看出是宋襄公，等到讨伐崇国，才看出是周文王？终日默坐，终日办事，终日读书，心思注在哪里，心里面存的是什么，宋襄公和周文王的区别已经由此埋下。还未见过本能孵出雄的却孵成雌，本能孵出雌的却孵成雄。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">心之动养</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>心之动也，有爱恶是非之用，有忠信仁义之道。有用之信必不愚，有用之仁必不懦，有用之义必不固，别若黑白，人未之知，已自知之。阳者伏于穷亥，萌于微子，是震雷澍雨之根也。信者不欺仆妾，不欺童稚，是驯暴服蛮之根也。仁者不忍庖厨，不伤蛰宿，是泽覆四海之根也。义者不食利，不蔽爱，不徇恶，是诛暴乱定天下之根也。君子既得其根，又善其养也。善养则根生，不善养则根腐。丹溪者昔之良医也，治不得前溲者，助其阴，饵以黄檗知母，乌知其用桂三分也。心灵物也，不用则常存，小用之则小成，大用之则大成，变用之则至神，不可使如止水，水止则不清。不可使如凝胶，胶凝则不并。昔者蜀之蒋里有善人焉，善善而恶恶，诚信而不欺人，乡人皆服之。有富者不取券而与之千金，贾于陜洛，以其处乡里者处人，人皆不悦，三年尽亡其赀而反。斯人也，岂不诚善哉，为善而亡人之千金，何则？水止而胶凝，无桂以道之也。此所谓不出乡里之善也。昔者阳明子方少，有后母而数行不善也，阳明子忧之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">丹溪：</span>指朱丹溪，元代著名医学家。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">黄檗知母：</span>中药名，文中指丹溪治疗疾病的药物。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">蒋里：</span>地名，在蜀地。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">穷亥、微子：</span>录文分别附注十月、十一月，按古代以地支纪月的次序，亥尽而阳气在子月渐萌。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>心发动时，能爱、能厌恶、能辨是非，也能表现为忠信仁义。见于行事的信不迂愚，见于行事的仁不怯懦，见于行事的义不顽执。区别像黑白分明，旁人还未察觉，自己已经知道。阳气潜伏于十月末的亥位，萌发于十一月的子位。这是雷震降雨的根本。守信的人不欺侍妾、仆人和幼童，这是能驯服暴人、使远方归服的根本。有仁心的人不忍见厨房宰杀，也不伤害蛰伏的生命，这是恩泽广布的根本。行义的人不贪获利，不因亲爱而蒙蔽，不附从恶行，这是讨平凶暴、安定天下的根本。</p><p>君子既得其根，又善加培植。养得好，根就生发。养不好，根便腐败。朱丹溪是从前的良医。遇到小便不通的病人，他滋补其阴，用黄檗、知母入药，谁知其中还用了三分肉桂呢？心是灵敏的，不用时也在。小用有小成，大用有大成，因情变通则能臻于神妙。不可使它像停水，停水便不清。不可使它像凝胶，胶凝了便不能黏合。</p><p>从前蜀地蒋里有个善人，喜善厌恶，诚信不欺，乡人都敬服。有富人不用字据便给他千金，让他到陕地、洛阳经商。他用在家乡待人的办法待外地人，人家都不喜欢，三年把本钱赔光而归。这个人确实良善，为什么因做好人却损失了别人的千金？因为水停、胶凝，没有朱丹溪的那一点肉桂来引导。这就是走不出乡里的善。从前王阳明还年轻时，后母一再有不妥的行为，他很为此忧虑。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">治心之用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>女巫来，阳明子使告其母曰：今者有神与我言，母毋为不善，为善降之福，为不善降之祸。于是遽改其行，一朝而为贤母焉。是谓以狙待亲，君子病之，乃他日用是道也，以奇用兵，而成禽宁定浰之功。治心之用，于斯可见矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">阳明子：</span>指王守仁，明代著名思想家。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">以狙待亲：</span>指用对待猴子（狙）的方式对待亲人，比喻用权术或技巧。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">禽宁定浰：</span>指平定宁王叛乱和浰头贼寇等军事功绩。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有女巫来，王阳明叫她告诉后母：「神对我说了，母亲不要做不善之事。行善就降福，行恶就降祸。」后母马上改变了行为，一朝成了贤母。这叫以权巧待亲，君子或会认为有过。可是他后来也用这一类变通的方法，以出奇之策治军，取得擒获宁王、平定浰头的功效。治心怎样在实际中发挥作用，从这里就可以看到。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《潜书》所收〈辨儒〉题内全文，另列传本目录。「沈麟生」「十月」「十一月」三条括注已移入词注。「匹夭」依语义用通行的「匹夫」。「子曰心者事之本也」中的「子」指唐子对面的大瓠。鲁军败北、宋人克金是唐甄在对话中有意构拟的反例。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%BD%9B%E6%9B%B8/%E4%B8%8A%E7%AF%87%E4%B8%8A#%E8%BE%A8%E5%84%92">维基文库《潜书·辨儒》</a>：底本电子录文</li><li><a href="https://www.shidianguji.com/zh/book/CADAL02091840/chapter/1lcn6kamy66gm">识典古籍《潜书》卷目</a>：古籍传本及目录。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

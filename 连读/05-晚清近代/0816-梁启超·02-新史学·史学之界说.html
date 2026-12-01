@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="梁启超"/>
+<title>新史学·史学之界说 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">新史学·史学之界说</h1>
+  <p class="book-meta">清末　梁启超<span class="book-subtitle">《新史学》组篇之 2／6</span></p>
+  <p class="book-intro">本篇属于指南所列《新史学》。从「史学之界说 ·循环与进化」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>史学之界说 ·循环与进化</span></a></li><li><a href="#section-002"><span>史学之界说 ·治乱与三世</span></a></li><li><a href="#section-003"><span>史学之界说 ·人群是进化主体</span></a></li><li><a href="#section-004"><span>史学之界说 ·由事实寻求公理公例</span></a></li><li><a href="#section-005"><span>史学之界说 ·过去与未来的责任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">史学之界说 ·循环与进化</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>欲创新史学，不可不先明史学之界说；欲知史学之界说，不可不先明历史之范围。今请析其条理而论述之。</p><p>第一，历史者，叙述进化之现象也。现象者何？事物之变化也。宇宙间之现象有二种：一曰为循环之状者，二曰为进化之状者。何谓循环？其进化有一定之时期，及期则周而复始，如四时之变迁、天体之运行是也。何谓进化？其变化有一定之次序，生长焉，发达焉，如生物界及人间世之现象是也。循环者，去而复来者也，止而不进者也；凡学问之属于此类者，谓之“天然学”。进化者，往而不返者也，进而无极者也；凡学问之属于此类者，谓之“历史学”。天下万事万物，皆在空间，又在时间，（空间、时间，佛典译语，日本人沿用之。若依中国古义，则空间宇也，时间宙也。其语不尽通行，故用译语。）而天然界与历史界，实分占两者之范围。天然学者，研究空间之现象者也；历史学者，研究时间之现象者也。就天然界以观察宇宙，则见其一成不变，万古不易，故其体为完全，其象如一圆圈；就历史界以观察宇宙，则见其生长而不已，进步而不知所终，故其体为不完全，且其进步又非为一直线，或尺进而寸退，或大涨而小落，其象如一螺线。明此理者，可以知历史之真相矣。</p><p>由此观之，凡属于历史界之学，（凡政治学、群学、平准学、宗教学等，皆近历史界之范围。）其研究常较难；凡属于天然界之学，（凡天文学、地理学、物质学、化学等，皆天然界之范围。）其研究常较易。何以故？天然界，已完全者也，来复频繁，可以推算，状态一定，可以试验。历史学，未完全者也，今犹日在生长发达之中，非逮宇宙之末劫，则历史不能终极。吾生有涯，而此学无涯。此所以天然诸科学起源甚古，今已斐然大成；而关于历史之各学，其出现甚后，而其完备难期也。</p><p>此界说既定，则知凡百事物，有生长、有发达、有进步者，则属于历史之范围；反是者，则不能属于历史之范围。又如于一定期中，虽有生长发达，而及其期之极点，则又反其始，斯仍不得不以循环目之。如动植物，如人类，虽依一定之次第，以生以成，然或一年，或十年，或百年，而盈其限焉，而反其初焉。一生一死，实循环之现象也。故物理学、生理学等，皆天然科学之范围，非历史学之范围也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">界说：</span>定义，界定一门学问的对象和范围。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">循环与进化：</span>梁以圆圈比相同周期的复现，以螺旋线说明历史大势前进、局部可以后退。学科划分依梁的论证语境理解。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">平准学：</span>近代对经济学的译称。文后注明“即日本所谓经济学”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>要创立新史学，得先弄清什么是史学；要弄清史学的定义，又得先明白历史的范围。现在分条来谈。</p><p>第一，历史是叙述进化现象的。现象是什么？事物发生的变化。宇宙间的现象分两类，一类是循环，另一类是进化。所谓循环，是变化有一定周期，到时就回到起点再来一遍，像四季轮换、天体运行。所谓进化，是事物按照一定次序生长、发展，生物界和人类世界就有这类现象。循环就是去了又来，回到原地，研究这一类事物的学问叫自然科学。进化就是一去不返，继续向前，研究这一类事物的学问叫历史学。万事万物都处在空间里，也处在时间里。“空间”“时间”是佛典译语，日本人沿用了它们。照中国古义，空间叫“宇”，时间叫“宙”，因为一般人不这样用，就采用这两个译名。自然界与历史界分属这两方面：自然科学研究空间里的现象，历史学研究时间中的现象。从自然界观察宇宙，见到的是万古不变，所以它是完整的，形状像圆；从历史界观察宇宙，见到的是永不停息的生长，不知会走到什么地步，所以它仍在发展，而且走的路也不是直线，有时前进一尺而后退一寸，有时大涨一回再小落一回，像一条螺旋线。懂得这个道理，便能知道历史的实情。</p><p>由此看，政治学、社会学、经济学、宗教学等接近历史学的范围，研究起来往往较难；天文学、地理学、物理学、化学等属于自然科学，研究起来往往较易。为什么？自然现象已经定型，频繁循环，可以推算，状态稳定，可以试验。历史研究的对象尚未定型，每天还在生长发达，宇宙不到尽头，历史便不会完结。人的寿命有限，这门学问却没有尽头。因此自然科学起源很早，今天已有很大的成就；各门与历史相关的学问出现得较晚，也难以预期什么时候能完备。</p><p>有了这个定义，便知道事物只有具备生长、发展和进步这些特征，才属于历史的范围。如果事物在一个周期内虽然成长发展，但到了终点又回到开头，也还只能看作循环。比如动植物以至于人，虽然都按一定顺序出生、长大，但一年、十年或一百年后，到了生命的期限，又一轮从头开始。一生一死，是循环现象。所以物理学和生理学等归入自然科学的范围。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">史学之界说 ·治乱与三世</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟子曰：“天下之生久矣，一治一乱。”此误会历史真相之言也。苟治乱相嬗无已时，则历史之象当为循环，与天然等，而历史学将不能成立。孟子此言盖为螺线之状所迷，而误以为圆状，未尝综观自有人类以来万数千年之大势，而察其真方向之所在；徒观一小时代之或进或退、或涨或落，遂以为历史之实状如是云尔。譬之江河东流以朝宗于海者，其大势也；乃或所见局于一部，偶见其有倒流处，有曲流处，因以为江河之行一东一西、一北一南，是岂能知江河之性矣乎！（《春秋》家言，有三统，有三世。三统者，循环之象也，所谓三王之道若循环，周而复始是也。三世者，进化之象也，所谓据乱、升平、太平，与世渐进是也。三世则历史之情状也，三统则非历史之情状也。三世之义，既治者则不能复乱，借曰有小乱，而必非与前此之乱等也。苟其一治而复一乱，则所谓治者，必非真治也。故言史学者，当从孔子之义，不当从孟子之义。）吾中国所以数千年无良史者，以其于进化之现象，见之未明也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">一治一乱：</span>语出《孟子·滕文公下》。梁以江河局部曲折而大势东流反驳历史循环。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">三统、三世：</span>公羊学解释《春秋》的两种框架。此处以三统代指三代王道轮转，以据乱、升平、太平说明三世递进。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟子说，天下已经存在很久了，治世和乱世交替。这话误会了历史的实情。如果治乱交替、没有尽头，历史便也像自然现象那样循环，历史学也就无法独立成立。孟子大概被螺旋线的形状所迷惑，误以为那是圆。他没有纵观人类有史以来一万多年的大势，察看它的真正方向，只看见一小段时代有时进、有时退，有时涨、有时落，便以为全部历史就是这样。好比江河大势是向东流入海，有人只能看到一段，偶然见到回水和弯流，就以为江河交替地向东向西、向南向北，哪里懂得江河的本性？《春秋》学者有三统、三世之说。三统像循环，即三代王道周而复始；三世像进化，即从据乱、升平到太平，随时世渐进。三世呈现历史情状，三统不呈现它。依三世的意思，已治理好的社会不会回到从前的动乱，即使有小乱，也不同于先前那种大乱。如果一治之后又回到一乱，先前所谓的治就不是真治。因此谈史学应从孔子的意思入手，不该采用孟子的意思。中国几千年来没有好的史书，是因为对进化现象认识不清。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">史学之界说 ·人群是进化主体</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>第二，历史者，叙述人群进化之现象也。进化之义既定矣。虽然，进化之大理，不独人类为然，即动植物乃至无机世界，亦常有进化者存。而通行历史所纪述，常限于人类者，则何以故？此不徒吾人之自私其类而已。人也者，进化之极则也，其变化千形万状而不穷者也。故言历史之广义，则非包万有而并载之，不能完成；至语其狭义，则惟以人类为之界。虽然，历史之范围可限于人类，而人类之事实不能尽纳诸历史。夫人类亦不过一种之动物耳，其一生一死，固不免于循环，即其日用饮食、言论行事，亦不过大略相等，而无进化之可言。故欲求进化之迹，必于人群。使人人析而独立，则进化终不可期，而历史终不可起。盖人类进化云者，一群之进也，非一人之进也。如以一人也，则今人必无以远过于古人。语其体魄，则四肢五官，古犹今也；质点血轮，古犹今也。语其性灵，则古代周、孔、柏（柏拉图）、阿（阿里土多德）之智识能力，必不让于今人，举世所同认矣。然往往有周、孔、柏、阿所不能知之理，不能行之事，而今日乳臭小儿知之能之者，何也？无他，食群之福，享群之利，借群力之相接相较、相争相师、相摩相荡、相维相系、相传相嬗，而智慧进焉，而才力进焉，而道德进焉。进也者，人格之群，非寻常之个人也。（人类天性之能力，能随文明进化之运而渐次增长与否，此问题颇难决定。试以文明国之一小儿，不许受教育，不许蒙社会之感化。沐文明之恩泽，则其长成，能有以异于野蛮国之小儿乎？恐不能也。盖由动物进而为人，已为生理上进化之极点。由小儿进为成人，已为生理上进化之极点。然则，一个人，殆无进化也：进化者，别超于个人之上之一人格而已，即人群是也。）然则历史所最当注意者，惟人群之事。苟其事不关系人群者，虽奇言异行，而必不足以入历史之范围也。</p><p>畴昔史家，往往视历史如人物传者然。夫人物之关系于历史固也，然所以关系也，亦谓其于一群有影响云尔。所重者在一群，非在一人也。而中国作史者，全反于此目的，动辄以立佳传为其人之光宠。驯至连篇累牍，胪列无关世运之人之言论行事，使读者欲卧欲呕，虽尽数千卷，犹不能于本群之大势有所知焉，由不知史之界说限于群故也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">人群：</span>梁用来区别于孤立个人的共同体，重在世代积累、比较和相互影响。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">周、孔、柏、阿：</span>周公、孔子、柏拉图和亚里士多德。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第二，历史叙述人群进化的现象。进化的意思已经说明。进化的道理也适用于动植物，甚至无机世界，可通常的历史却只记人类，这又为什么？因为人类是进化程度最高、变化最繁多的一类，而不只因为人偏爱自己的同类。广义的历史要把万物都记进去才算完备，狭义的历史以人类为限。尽管范围可以限于人类，人类的事实也不能全部纳入。人也是动物，个体的生死没有超出循环，每日饮食、言论和行事也大致一样，谈不上进化的踪迹。因此要找进化，就得看人群。如果人人各自孤立，进化不能指望，历史也不会产生。人类进化是一群人共同进步。只就个人来说，今天的人未必能远超古人：论身体，四肢五官、构成身体的微粒和血球，古今一样；论心智，周公、孔子、柏拉图、亚里士多德的才智，公认不比今天的人差。可是这些人不懂的道理、做不到的事，今天的小孩子常常已经知道、已经会做。为什么？因为小孩子享有群体的好处，借助群体彼此接触、比较、竞争、学习、切磋、激荡、维系和世代传承，智慧、才能、道德都能进步。有进步的是形成整体的人群。人的天生能力是否能随文明发展而增长，还很难断定。试想让一个所谓文明国家的小孩不受教育和社会影响，得不到文明给予的好处，长大后还能与所谓未开化国家的小孩有差异吗？恐怕不能。由动物进为人，由小儿长成大人，作者把这些分别视为生理进化的极限；单独一个人几乎无从进化，进化的是超出个人的共同体，即人群。因此历史最应关注人群；与人群无关，即便言行特别，也不足以列入历史的范围。</p><p>从前史家往往把历史当人物传记来写。人物确实跟历史有关，这种关系在于他给一群人带来了影响，所以要看重这一群。中国史家恰好反过来，动辄把给人立一篇好传记当作对那个人的表彰。书越写越多，罗列了大量与时代运行无关的言行，让读者又想睡、又想吐。读完几千卷，仍不了解自己这个群体的大势。这是因为不知道历史的范围在群体。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">史学之界说 ·由事实寻求公理公例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>第三，历史者，述人群进化之现象，而求得其公理公例者也。凡学问必有客观、主观二界。客观者，谓所研究之事物也；主观者，谓能研究此事物之心灵也。（亦名“所界”、“能界”。“能”、“所”二字，佛典译语，常用为名词。）和合二观，然后学问出焉。史学之客体，则过去现在之事实是也；其主体，则作史、读史者心识中所怀之哲理是也。有客观而无主观，则其史有魄无魂，谓之非史焉可也。（偏于主观而略于客观者，则虽有佳书，亦不过为一家言，不得谓之为史。）是故善为史者，必研究人群进化之现象，而求其公理公例之所在，于是有所谓历史哲学者出焉。历史与历史哲学虽殊科，要之，苟无哲学之理想者，必不能为良史，有断然也。虽然，求史学之公理公例，固非易易。如彼天然科学者，其材料完全，其范围有涯，故其理例亦易得焉。如天文学，如物质学，如化学，所已求得之公理公例不可磨灭者，既已多端；而政治学、群学、宗教学等，则瞠乎其后，皆由现象之繁赜而未到终点也。但其事虽难，而治此学者不可不勉。大抵前者史家不能有得于是者，其蔽二端：一曰知有一局部之史，而不知自有人类以来全体之史也。或局于一地，或局于一时代。如中国之史，其地位则仅述本国耳，于吾国外之现象，非所知也（前者他国之史亦如是）。其时代，则上至书、契以来，下至胜朝之末止矣；前乎此，后乎此，非所闻也。夫欲求人群进化之真相，必当合人类全体而比较之，通古今文野之界而观察之。内自乡邑之法团，（凡民间之结集而成一人格之团体者，谓之法团，亦谓之法人。法人者，法律上视之与一个人无异也。一州之州会，一市之市会，乃至一学校、一会馆、一公司，皆统名为法团。）外至五洲之全局；上自穹古之石史，（地质学家从地底僵石中考求人物进化之迹，号曰石史。）下至昨今之新闻，何一而非客观所当取材者。综是焉以求其公理公例，虽未克完备，而所得必已多矣。问畴昔之史家，有能焉者否也？二曰徒知有史学，而不知史学与他学之关系也。夫地理学也，地质学也，人种学也，人类学也，言语学也，群学也，政治学也，宗教学也，法律学也，平准学也（即日本所谓经济学），皆与史学有直接之关系；其他如哲学范围所属之伦理学、心理学、论理学、文章学，及天然科学范围所属之天文学、物质学、化学、生理学，其理论亦常与史学有间接之关系，何一而非主观所当凭借者。取诸学之公理公例而参伍钩距之，虽未尽适用，而所得又必多矣。问畴昔之史家，有能焉者否也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">公理公例：</span>此处指可概括多种史事的通行原理和规律。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">所界、能界：</span>佛典译语的能、所，被梁引来区分研究的主体与对象。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">法团、石史：</span>法团指法律上视如一人的组织。石史指借化石及地层研究的远古史。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">参伍钩距：</span>把不同材料、知识交错比较并互相验证。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第三，历史叙述人群进化的现象，并从中探索共同的原理和规律。学问有客观、主观两个方面。客观是所研究的事物，主观是能够研究这些事物的心智。佛典译文常把两方面称为“所界”“能界”，用“能”“所”作名词。把两方面结合，才能产生学问。史学的客体是过去和现在的事实，主体是写史的人、读史的人心中持有的哲理。只有客观材料，缺少主观思考，这样的历史有形无神。反过来，偏于主观又省略客观，著作虽好也只成一家之言，难称历史。善于写史，就要研究人群进化，从中求出通行的原则和规律，这才有历史哲学。历史和历史哲学虽是两门学问，没有哲学见解，必写不出好历史。然而要找到共同原理和规律，并不容易。自然科学的材料较完备、范围有限，比较容易找到规律。天文学、物理学、化学已发现许多无法抹去的公理和通例，政治学、社会学、宗教学等还远远落在后面，因为现象复杂，尚在发展中。这事虽难，治史的人却不得不努力。从前史家做不到，有两方面的缺失。第一，只懂一个局部，不懂人类有史以来的整体。有人局限于一地，有人局限于一个时代。中国史书地域上只写本国，不了解国外，以前别国史书也一样。时代上始于文字出现，终于前一个王朝灭亡，在这之前和之后都没有涉及。想弄清人群进化的实情，就该把全人类放在一起比较，贯通古今，也跨越当时所谓文明与未开化的界线。近及乡镇的法人团体：民间集结为一个有统一人格的组织，叫法团或法人，法律把它当作一个人，一州的议会、一市的议会以及一所学校、一家会馆、一家公司都是。远及全球。上自远古岩层中的历史，地质学者从化石探究人与其他生物变化的线索；下到最近的新闻，都可以用作客观材料。综观这些材料以寻求一般规律，就算还不完备，收获也一定很多。从前史家有人做得到吗？第二，只知道史学，忽略史学跟其他学问的关联。地理、地质、人种学、人类学、语言学、社会学、政治学、宗教学、法律学和平准学，也就是日本所说的经济学，都跟史学直接相关。哲学范围内的伦理、心理、逻辑、文章学，还有自然科学范围内的天文、物理、化学、生理，其理论也常与史学间接相关，都是研究者可以借用的工具。用其他学问已经找到的原理和通例，交叉比较、互相检验，虽不能全都适用，也必有很多所得。从前史家有人做得到吗？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">史学之界说 ·过去与未来的责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫所以必求其公理公例者，非欲以为理论之美观而已，将以施诸实用焉，将以贻诸来者焉。历史者，以过去之进化，导未来之进化者也。吾辈食今日文明之福，是为对于古人已得之权利；而继续此文明，增长此文明，孳殖此文明，又对于后人而不可不尽之义务也。而史家所以尽此义务之道，即求得前此进化之公理公例，而使后人循其理、率其例以增幸福于无疆也。史乎史乎，其责任至重，而其成就至难。中国前此之无真史家也，又何怪焉！而无真史家，亦即吾国进化迟缓之一原因也。吾愿与同胞国民，筚路蓝缕以辟此途也。以上说“界说”竟。作者初研究史学，见地极浅，自觉其界说尚有未尽未安者，视吾学他日之进化，乃补正之。著者识。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">筚路蓝缕：</span>驾简陋柴车、穿破衣创业。语出《左传·宣公十二年》，比喻草创艰难。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">著者识：</span>作者附记，向读者交代自己对当前定义的保留。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>之所以要寻求通行的原理和规律，是为了用于实际，也为了留给后人。历史用过去的进化指引未来的进化。我们享有今天文明的成果，这是接受自古人的权利；延续文明、增进文明，让它继续繁衍，则是我们对后人不能不尽的义务。史家要尽这个义务，得找出过去进化的原理和规律，让后人可以依循这些道理和经验，使幸福无限增长。史学责任极重，成就极难。中国以前没有真正的史家，也就不足为怪了。缺少真正的史家，又是我国进化迟缓的一个原因。我愿与同胞一起，克服草创的困难，开辟这条路。以上定义说完了。作者才开始研究史学，见识还浅，自己也觉得这个定义尚有不周全、不妥当的地方，等他日学问有进步再补正。作者记。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《新史学·史学之界说》。</p><p>组篇导读　梁启超在1902年分期刊出《新史学》。他先批评传统史书围绕朝廷、个人和历代征战来写，提出史学应追究人群发展的动力和因果。随后他按当时流行的人种理论议论世界史，再讨论王朝正统、褒贬笔法和年号纪年。六章合读，可以看见他如何把史学变革与晚清国家、国民的议题联系起来。</p><p>组篇校读　全录中华书局1936年《饮冰室合集·饮冰室文集之九》卷页1—32的六章。国立中央图书馆影像 PDF 第3—34页。前三章参校维基文库、集海阁电子录文，后三章据集海阁录文参考影本，已核对六章边界、两幅分类图和一张沿革表，订正部分讹字。正文用简体字，标点和分段为阅读所加，保留作者括注及分期、纪年的原有判断。两幅树图、一张横表按手机屏幕改列为文字，个别层级据影本明示。</p><p>《中国之旧史》底本作“厥有二端”实际有三条，照录。人种图原有三、四两个欧洲分组序号、Iranic、Teutonic、Slavonic 等外文标签，电子录文有错漏，按图补正。通行文字录本可见个别异文，仍可据影印本逐页对勘。</p><p>原文中的人种分类、民族性格比较、殖民地比例和纪年提议保留为梁启超的历史论述。导读和今译在必要处标明时代语境。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://commons.wikimedia.org/wiki/File:NCL-000007150_飲冰室合集_v.4.pdf">《饮冰室合集》第四册影像，中华书局1936年本</a>：国立中央图书馆藏。影像第3—34页对应《文集之九》卷页1—32，核查全篇边界及分类图表。</li><li><a href="https://zh.wikisource.org/zh-hans/新史學">维基文库《新史学》</a>：前三章电子对校本。</li><li><a href="https://jihaige.com/xueshuzaji-9yfvhn0s.html">集海阁《新史学》六章目录</a>：六章电子录文，和影像核对篇次、章界、部分字句。</li><li><a href="https://www.cp.com.cn/book/7e8b4939-9.html">商务印书馆《梁启超中国上古史》目录</a>：六章篇名及次序的现代出版目录。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

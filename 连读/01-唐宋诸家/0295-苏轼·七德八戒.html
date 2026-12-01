@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>七德八戒 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAUIAA8AAAAACggAAAS2AAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYQoGyAcSAZgDggANAE2AiQDBgQGBYhGByAXJBgGG/8ICK4GbGMm8odwhs0NijNeHSE81h/FDyGLh6/9+J27u19UmhiQRDy7JgvlD6FZ9BJpWkkwnekm73It96HgELcIJPN3e/95yN4kubJmYapUhaswVRW6wiBjwDXbYIPS8/qX+Qep8ih64+SxmycJK6ARe5tcc6/Nf9jBQrT9/+9VfTePQjkfMNn6T8BCGrBY7st6/2bQnp3D5vDNjVCXtjQHF4ubtEDaR22ajYXNhbj1M197JYF6F7mi6rbt2DqCrjPXOg0zFzSlYOaiUHHo8plkV5i49FVhFczIBkkxqkGL1w7It2vWrti9qIrsJ1RR9IpeOuPFrINnpUusOaNWdt3ByvXm2ebjEO4ElAQiCFkUWz4UyixubBqn+ydNiHgvHqgKVddzdKiGQDoSMiIjBQXbcsjja38P9Q9Una3xh33NRlpQ4TTADz684VggwTGHn0KQEwSNl3//5eWb1/wC73FN0S9egbS5pxHRM47Wd0A83bXcDnH6ZGzmx2kuxf+DFHzjqxy+V2qqocrpQaIoEt06xi+iO2P37BJHun82NodejVCX+Of3hxsIB0FlYmMaG1uXh4C+TQDR9T+R6lpRhn5TOpu2tLPnxMGUourt9FHRVn3VX2fTRvyGd6XB36046hpGwcYz3PgKixENe9IXX29czB36DfYXb50OZO/n4iYDDea70AxvSG/MKv/jkP1vGtTVVtl1suVuz9MnLx6/qjcQB59gIArEgfThj/0vna8MaHROwxkmLB5IQTCFCDmWLahChOrh4FrR753kpyS4QYsYRIKgixx7dnyz6GwDRwpz8C6m09ixI9qPj/yQX5Pa7CdG/kjY0KZzgE/mcHITCDQaVit0Yp6Vq0AFANzmbVZOXD7CR/gIH+EjK43MBU7P+Spa1JAepBRgL/xVHDcQgSA1UUHBUG+indtdhbm+u29CLqtQVsIYgIA0RnrBuGxBvgmQkNEtIiwlahwKi+5N/wc8p711IATXTUFb/vDmnp3n8Z1LJn/A55vWmH+1pjrv5UAgSyAoK//fgfzFiPa8JyjIQMiz/mXhEEhocFtEFCbgGGiyhmlH1qTVnaW5e2kxrTXOurfWGvdlbUmtwTpPq9W53yvjBvTpN6TbkwPmbdA8F4shqE2CZfkm9Jb4ZbGHwH6EHg6W0atdj0NphFwg6JBDY2lpBlojKAdIXCBN0E4QzZCYggb06NNnyKQEZjmI7guo35c98OR+YyZlCCmEHu0hV2gmOWzKEdAxos8guRk8v9d9JEESVVYwWRmGM491SRbn9yEfnyY5iGIQFwooLqIhK6GB9LotmN3lj5m2wvKtmaBrRl1AP5Y3DgmSCxVL98YELE3gLBKJusG8Q2i9uwFaaEYPuk4+te7Iml3Hjkz1vAMH5u1k1y3PcfKuA2jRrh1LI2E9soOBFUyGn0Ob1rG4RpZILQl9Cc7Il4KMR9ypSJlsmkyoR+a9J6TfTuRhbsiM7XZI3gjCE5HUKSkF8HHCfcjEDDMRo8eIexogar8lWL87jl3MAQpnV6NrLKAjATVkEJN5srtSzwVI5vQ1Sj5LPRSzaT2yZuJ6Gei2JaLgtsqy4dEOQl//ODcnT2e05X2EF2gzAA==) format("woff2");unicode-range:U+40C5;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">七德八戒</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《东坡志林》卷五 · 论古</span></p>
+  <p class="book-intro">管仲劝齐桓公拒绝郑国太子借外力剪除政敌的请求。苏轼由此列举未因猜忌先杀人的盛德与先杀人以防乱的八戒，强调治国要先处理失政本身。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>管仲劝齐桓公不受子华之请</span></a></li><li><a href="#section-002"><span>管仲之德与不足</span></a></li><li><a href="#section-003"><span>七人没有因猜疑预先杀人</span></a></li><li><a href="#section-004"><span>不能以后来的罪回判此前</span></a></li><li><a href="#section-005"><span>八次枉杀与邓侯的事例</span></a></li><li><a href="#section-006"><span>预防祸乱不能先下猛药</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">管仲劝齐桓公不受子华之请</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>郑太子华言于齐桓公，请去三族而以郑为内臣，公将许之，管仲不可。公曰：“诸侯有讨于郑，未捷，苟有衅，从之不亦可乎？”管仲曰：“君若绥之以德，加之以训辞，而率诸侯以讨郑，郑将覆亡之不暇，岂敢不惧？若总其罪人以临之，郑有辞矣。”公辞子华，郑伯乃受盟。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">子华：</span>郑国太子华。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">衅：</span>裂痕、可乘之隙。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">总其罪人：</span>收揽对方国内有罪的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>郑国太子华对齐桓公说，请出兵帮助他除掉三个家族，他愿让郑成为齐的内臣。桓公要答应，管仲认为不行。桓公问：“诸侯讨伐郑国还没取胜，如果它内部有空当，利用一下不也可以吗？”管仲说：“您若用恩德安抚他们，再加以训辞劝戒，然后率领诸侯讨伐郑国，他们恐怕救亡还来不及，岂敢不害怕？若联合他们国内有罪的人临兵相逼，郑国就有了可以为自己辩解的说辞。”桓公谢绝太子华，郑伯于是接受盟约。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">管仲之德与不足</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>苏子曰：大哉，管仲之相桓公也！辞子华之请而不违曹沫之盟，皆盛德之事也，齐可以王矣。恨其不学道，不自诚意正身以刑其国，使家有三归之病而国有六嬖之祸，故桓公不王，而孔子小之。然其予之也亦至矣，曰：“桓公九合诸侯，不以兵车，管仲之力也。如其仁，如其仁！”曰：“仲尼之徒无道桓、文之事者”，孟子盖过矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">曹沫之盟：</span>《史记》载鲁曹沫于盟会挟齐桓公归还鲁地，后赖管仲劝告，桓公守约。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">刑：</span>取法、使效法。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">三归：</span>《论语》言管仲有三归，历来解释不一，有台观或三处家室等说。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">六嬖：</span>齐桓公宠爱的六位女子，后来其子争位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>苏子说：管仲辅佐桓公，成就真大！拒绝太子华的请求，遵守与曹沫所订的盟约，都是体现大德的事，齐国赖此可以成就王业。可惜管仲没有学道，不能端正心意、修养自身，使一国取法，所以他家中有三归之弊，齐国也有六位宠姬所生诸子争位的祸端。齐桓公因此没能成王，孔子也看轻管仲。但孔子称许管仲的话也说到了极处：“桓公多次集会诸侯，没有动用兵车，是管仲的功劳。他的仁德呀，他的仁德呀！”至于“仲尼的门徒没有谈论齐桓公、晋文公的事”，孟子这话大概说过头了。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">七人没有因猜疑预先杀人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾读《春秋》以下史而得七人焉，皆盛德之事，可以为万世法，又得八人焉，皆反是，可以为万世戒，故具论之。太公之治齐也，举贤而上功。周公曰：“后世必有篡弑之臣。”天下诵之，齐其知之矣。田敬仲之始生也，周史筮之，其奔齐矣，齐懿氏卜之，皆知其当有齐国也。篡弑之疑，盖萃于敬仲矣，然桓公、管仲不以是废之，乃欲以为卿，非盛德能如此乎？故吾以为楚成王知晋之必霸而不杀重耳，汉高祖知东南之必乱而不杀吴王濞，晋武帝闻齐王攸之言而不杀刘元海，苻坚信王猛而不杀慕容垂，唐明皇用张九龄而不杀安禄山，皆盛德之事也。而世之论者，则以为此七人者皆失于不杀以启乱，吾以谓不然。七人者皆自有以致败亡，非不杀之过也。齐景公不繁刑重赋，虽有田氏，齐不可取；楚成王不用子玉，虽有晋文公，兵不败；汉景帝不害吴太子，不用晁错，虽有吴王濞，无自发；晋武帝不立孝惠，虽有刘元海，不能乱；苻坚不贪江左，虽有慕容垂，不能叛；明皇不用李林甫、杨国忠，虽有安禄山，亦何能为？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">田敬仲：</span>即陈国公子陈完，逃到齐国后为齐国田氏先祖。周史、齐懿氏分别为他占筮、占卜。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">齐王攸、刘元海：</span>攸是晋齐王司马攸，元海是刘渊的字，后来建立汉赵。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">江左：</span>长江下游以东、以南地区，文中指东晋。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我读《春秋》以下的史书，看到七人做过体现大德的事，可以作为后世的榜样；另有八人的事与他们相反，可以作为后世的警戒，故详加论说。姜太公治齐，举拔贤能，推崇功绩。周公说：“他的后代一定会有篡位弑君之臣。”天下传诵这话，齐国人想必也知道。田敬仲刚出生，周史替他占筮；他逃到齐国以后，齐国懿氏替他占卜，都知道他家终有一天会占有齐国。可能有人要篡位弑君的疑心，集中在敬仲身上，桓公、管仲却不因此废弃他，还想任他为卿。没有深厚的德，能做到这样吗？所以我认为，楚成王知道晋将称霸，却不杀重耳；汉高祖知道东南将有叛乱，却不杀吴王刘濞；晋武帝听了齐王攸的话，却不杀刘元海；苻坚信任王猛，却不杀慕容垂；唐玄宗任用张九龄，却不杀安禄山，都是盛德之事。世上的评论者认为这七人都因没有杀人而引起动乱，我认为并非如此。他们都有各自招来败亡的原因，与先前没有杀人无关。齐景公若不加重刑罚赋税，即使有田氏，也无法夺取齐国；楚成王若不用子玉，即使有晋文公，楚军也不会失败；汉景帝若不伤害吴太子、不用晁错，即使有刘濞，也无从发动叛乱；晋武帝若不立后来即位的惠帝，即便有刘元海，也作乱不得；苻坚若不贪图江左，即便有慕容垂，也无法反叛；唐玄宗若不任用李林甫、杨国忠，即使有安禄山，他又能做什么？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">不能以后来的罪回判此前</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦之由馀，汉之金日䃅，唐之李光弼、浑瑊之流，皆蕃种也，何负于中国哉？而独杀元海、禄山！且夫自今而言之，则元海、禄山死有馀罪，自当时而言之，则不免为杀无罪。岂有天子杀无罪而不得罪于天者？上失其道，涂之人皆敌也，天下豪杰其可胜既乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">金日䃅：</span>又写金日磾，日磾音 mì dī，原匈奴休屠王太子，后为汉臣。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">蕃种：</span>这里指不同于中原的族属。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦的由馀，汉的金日磾，唐的李光弼、浑瑊等人，都出自外族，有哪一点对不起中原？怎么偏要杀刘元海、安禄山？从他们后来的行为说，刘元海、安禄山的罪，死也抵不上。站在当时看，要杀他们，免不了是杀无罪之人。哪里有天子杀无罪的人而不得罪于上天的？当权者丧失正道，路上的人都成敌人，天下豪杰杀得尽吗？</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">八次枉杀与邓侯的事例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>汉景帝以鞅鞅而杀周亚夫，曹操以名重而杀孔融，晋文帝以卧龙而杀嵇康，晋景帝亦以名重而杀夏侯玄，宋明帝以族大而杀王彧，齐后主以谣言而杀斛律光，唐太宗以谶而杀李君羡，武后以谣言而杀裴炎，世皆以为非也。此八人者，当时之虑岂非忧国备乱，与忧元海、禄山者同乎？久矣，世之以成败为是非也！故夫嗜杀人者，必以邓侯不杀楚子为口实。以邓之微，无故杀大国之君，使楚人举国而仇之，其亡不愈速乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">鞅鞅：</span>不满、怨愤。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">晋文帝、晋景帝：</span>分别指司马昭、司马师，晋建立后所追尊。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">王彧：</span>南朝宋王景文，因与宋明帝刘彧同名而用字行世。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">邓侯不杀楚子：</span>《左传》记楚文王过邓，邓国臣子劝杀之，邓侯不听，后为楚灭。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>汉景帝因为周亚夫面露不满而杀他，曹操因为孔融名声大而杀他，晋文帝因为嵇康被称为卧龙而杀他，晋景帝也是因为名声大杀夏侯玄，宋明帝因王彧门族强盛而杀他，北齐后主因谣言杀斛律光，唐太宗因预言杀李君羡，武后因谣言杀裴炎，世人都认为不对。但杀这八人的君主当时考虑，难道不是担忧国事，防备祸乱，同那几位担忧刘元海、安禄山的心情一致吗？世上依成败论是非，已经很久了。所以喜欢杀人的人，必拿邓侯没有杀楚君来当借口。邓国弱小，无故杀大国的君主，使楚人举国视邓为仇敌，邓国不是反而亡得更快吗？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">预防祸乱不能先下猛药</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾以谓为天下如养生，忧国备乱如服药：养生者不过慎起居饮食，节声色而已，节慎在未病之前，而服药于已病之后。今吾忧寒疾而先服乌喙，忧热疾而先服甘遂，则病未作而药杀人矣。彼八人者，皆未病而服药者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">乌喙、甘遂：</span>古时药材名，文中借药性猛烈的药物说明用刑过早的危险。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我以为治天下如同保养身体，忧国防乱如同服药。养生不过是起居饮食谨慎，节制声色欲望。节制和谨慎要在得病以前，服药要在得病以后。现在我担心会得寒病就先服乌喙，担心会得热病就先服甘遂，病还没发作，药已把人害死了。这八位君主，都像还没得病就先用药的人。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文用维基文库《东坡志林》卷五，与焦竑评本、古籍影印录文对校。维基文库的部分单篇版本呈现有缺行，卷五本中“太公之治齐也”以下列七人的部分已收齐。底本作“金日䃅”，通行字形“金日磾”；齐景公减轻刑赋、苻坚不谋江左等未发生的情形是苏轼讨论的历史假设。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%9D%B1%E5%9D%A1%E5%BF%97%E6%9E%97/%E5%8D%B7%E4%BA%94#%E4%B8%83%E5%BE%B7%E5%85%AB%E6%88%92">维基文库录文｜《东坡志林·七德八戒》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902079142293/chapter/1ln2dzvvaemnm">明焦竑评本｜《东坡先生志林》卷五</a>：全文及篇名参校</li><li><a href="https://ctext.org/wiki.pl?chapter=2620629&amp;if=en">《学津讨原》刊《东坡志林》</a>：用以核对夹在大段中的田敬仲、慕容垂等例</li><li><a href="https://zh.wikisource.org/wiki/春秋左氏傳/僖公">《左传·僖公》</a>：僖公七年，齐桓公辞郑太子华之请</li><li><a href="https://zh.wikisource.org/wiki/論語/憲問">《论语·宪问》</a>：孔子称许管仲助齐桓公会诸侯</li><li><a href="https://zh.wikisource.org/wiki/春秋左氏傳/莊公">《左传·庄公》</a>：庄公六年事，邓侯不听臣下劝杀楚文王</li><li><a href="https://zh.wikisource.org/wiki/南史/卷23">《南史·王彧传》</a>：王彧即王景文，避宋明帝讳以字行</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

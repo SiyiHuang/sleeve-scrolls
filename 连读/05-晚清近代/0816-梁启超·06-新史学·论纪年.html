@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="梁启超"/>
+<title>新史学·论纪年 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">新史学·论纪年</h1>
+  <p class="book-meta">清末　梁启超<span class="book-subtitle">《新史学》组篇之 6／6</span></p>
+  <p class="book-intro">本篇属于指南所列《新史学》。从「论纪年 ·纪年为了指明时间」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>论纪年 ·纪年为了指明时间</span></a></li><li><a href="#section-002"><span>论纪年 ·年号何以复杂</span></a></li><li><a href="#section-003"><span>论纪年 ·孔子纪元与正闰之争</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">论纪年 ·纪年为了指明时间</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或问新史氏曰：子之驳正统论，辩矣。虽然，昔之史家说正统者，其意非必皆如吾子所云云也。盖凡史必有纪年，而纪年必借王者之年号，因不得不以一为主，而以余为闰也。司马温公尝自言之矣（《资治通鉴》卷六十九）。新史氏曰：审如是也，则吾将更与子论纪年。</p><p>纪年者何义也？时也者，过而不留者也。立乎今日以指往日，谓之去年，谓之前年，谓之前三年，前十年，再推而上之，则词穷矣。言者既凌乱而难为之名，听者亦瞀惑而莫知所指矣。然人生在世，则已阅数十寒暑，其此年与彼年交涉比较之事，不一而足。而人之愈文明者，其脑筋所容之事物愈多，恒喜取数百年数千年以前之事，而记诵之讨论之。然而年也者，过而不留者也，至无定而无可指者也：无定而无可指，则其所欲记之事，皆无所附丽，故不得不为之立一代数之记号，化无定为有定，然后得以从而指名之，于是乎有纪年。凡天地间事物之名号，其根原莫不出于指代，而纪年亦其一端也。</p><p>凡设记号者，皆将使人脑筋省力也。故记号恒欲其简，不欲其繁。当各国之未相遇也，各自纪年，盖记号必不能暗同，无可如何也。及诸国既已相通，交涉之事日多，而所指之年，其代数记号，各参差不相符，则于人之脑筋甚劳，而于事甚不便。故孔子作《春秋》，首据其义曰：诸侯不得改元，惟王者然后改元。所以齐万而为一，去繁而就简，有精意存焉也（孔子前皆各国各自纪元。详见《纪年公理》）。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">代数之记号：</span>依数字顺序标识年份。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">改元：</span>开始使用一个新年号。梁由统一符号的目的解释诸侯不能自行改元的说法。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问新史氏，你驳正统论已说得很明白。不过过去的史家谈正统，意思未必都像你说的那样。写史总要纪年，纪年总要借君王的年号，于是不得不用一个为主，其余作闰。司马光在《资治通鉴》卷六十九自己也这样说过。新史氏说，果真如此，我便跟你再讨论纪年。</p><p>纪年是什么意思？时间过去便不会停留。人在今天指过去，说去年、前年、三年前、十年前，再往前推，称呼就不够用了。开口的人觉得纷乱难取名，听的人迷惑，不知他指何时。一个人生下来就在世上度过几十年，涉及比较各年份的事很多。随着文明发展，人心记下的事越多，往往爱记诵、讨论几百几千年前的事。但年份一去不返，很不确定，不易指认；若无法确定，想记的事便无处可系。所以需要设下数字记号，使无法确定的变成确定，然后才可指出并命名，于是有了纪年。天下各种事物的名称都起于指称和代指，纪年也是其中一种。</p><p>设记号是为让人的脑力省些，故一般求简忌繁。各国尚无往来时，只能各自纪年，使用的记号无法不约而同。等诸国相通，交涉日多，所指年份各用不同数字记号，就让人费事，处理事情也不便。因此孔子作《春秋》，首取此意，说诸侯不得改元，只有天下共主才可改元。其深意是合多为一，以简代繁。孔子以前各国均各自纪元，《纪年公理》有详论。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">论纪年 ·年号何以复杂</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>既明纪年之性质及其公例矣，然则一地之中，而并时有数种纪年，固为不便，百年之内，而纪年之号屡易，其不便亦相等明矣。何也？一则横繁，一则竖繁也。是故欲去繁而就简者，必不可不合横竖而皆一之。今吾国史家之必以帝王纪年也，岂不以帝王为一国之最巨物乎哉！然而帝王在位之久，无过六十年者（康熙六十一年，在中国数千年中实独一无二也）。其短者，或五年，或三年，或二年一年乃至半年。加以古代一帝之祚，改元十数，瞀乱繁杂，不可穷诘。故以齐氏《纪元编》所载年号，合正统僭伪计之，不下千余。即专以史家所谓正统者论，计自汉孝武建元（以前无年号），以迄今光绪，二千年间，而为年号者，三百十有六。今试于此三百十六之中，任举其一以质诸学者，虽极淹博者，吾知其不能具对也。于是乎强记纪元，遂为谈史学者一重要之学科，其糜脑筋于无用亦甚矣。试读西史，观其言几千几百年，或言第几世纪，吾一望而知其距今若干年矣。或有译本以中国符号易之，而曰唐某号某年，宋某号某年，则棼然不知其何指矣（译西书而易以中国年号，最为无理。非惟淆乱难记，亦乖名从主人之义。若言中国事而用西历，其谬更不待辩矣）。夫中国人与中国符号相习，宜过于习他国矣，然难若天渊焉者何也？一极简，一极繁也。苟通此义、则帝王纪年之法，其必不可以久行于今日文明繁备之世，复何待言！</p><p>西人之用耶稣纪元，亦自千四百年以来耳。古代之巴比伦人，以拿玻纳莎王为纪元（在今西历纪元前747年），希腊人初时，以执政官或大祭司在位之年纪之，其后改以和灵之大祭为纪元（当纪元前767年）。罗马人以罗马府初建之年为纪元（当纪元前753年）。回教国民以教祖摩哈麦德避难之年为纪元（当纪元前622年）。犹太人以《旧约·创世记》所言世界开辟为纪元（当纪元前3761年），自耶稣立教以后，教会以耶稣流血之年为纪元。至第六世纪，罗马一教士，倡议改用耶稣降生为纪元，至今世界用之者过半。此泰西纪年之符号逐渐改良，由繁杂而趋于简便之大略也。要之，苟非在极野蛮时代，断无以一帝一号为纪年者，有之，其惟亚洲中之中国、朝鲜、日本诸国而已（日本近亦以神武天皇开国为纪元）。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">横繁、竖繁：</span>同一时代并用多种纪年是横繁，一地历时多次改号是竖繁。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">齐氏《纪元编》：</span>清代齐召南的纪年著作。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">和灵之大祭：</span>指古希腊的奥林匹亚赛会。梁文原来的年份记载照录，奥林匹亚纪年的传统起年通常作前776年；伊斯兰教纪元始于公元622年，本文影本写作“纪元前”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>既明白纪年的性质和通例，就知道在同一地方并用数种纪年不便，短短百年内一再更换纪年的称号也同样不便。一个是在横向上繁杂，一个是在纵向上繁杂。要将繁复变简易，横向纵向都得统一。我国史家之所以非按帝王纪年，大概因帝王在一国最高。然而帝王在位至久不过约六十年；康熙六十一年，在中国数千年独一无二。短的五年、三年、两年或一年，甚至半年，加上古代一帝在位改元十几次，杂乱之极。按齐氏《纪元编》所载，所谓正统与僭伪合起来有一千多个年号。只论史家所说正统，从汉武帝建元算起，之前没有年号，到今光绪，二千年里有三百一十六个年号。随便挑一个问学者，极博学的人也未必能全答清楚。于是硬记年号成了史学的一门重要功课，脑力白费得太多了。读西方史书，写几千几百年或第几世纪，一望便知距今多久。有的译本换上中国纪年，写唐朝某年号某年、宋朝某年号某年，反而乱得不知所指。梁认为把西书换中国年号，既让记忆更困难，又不合名称从主人之例；他同样反对中国事改用西历。中国人对中国的记号应比对外国的熟，使用难易却像天渊之别，因为一个很简、一个很繁。明白这一点，便知道帝王纪年无法在文明事物繁多的当世长久使用。</p><p>西方采用耶稣纪元，也不过有一千四百来年。古巴比伦人以纳波纳萨尔王为纪元，折合西历纪元前747年。希腊人起初以执政官或大祭司在位之年计算，后来改以奥林匹亚大祭为纪元，原书注明纪元前767年。罗马人从罗马城初建之年起算，即纪元前753年。伊斯兰教国家以教祖穆罕默德避难那年纪元，原书标作“纪元前622年”。犹太人以《旧约·创世记》所言世界开辟为纪元，即纪元前3761年。耶稣立教后，教会以耶稣流血之年纪元。到第六世纪，罗马一名教士倡议改用耶稣出生之年纪元。现在全世界用这种纪年的超过一半。这是西方纪年记号从繁杂逐渐转向简便的大要。梁认为，只有他所说的极未开化的时代才会以一个帝王一个年号来纪年，仍实行的只有亚洲的中国、朝鲜、日本等国，日本近来也用神武天皇开国纪元。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">论纪年 ·孔子纪元与正闰之争</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曰：然则中国当以何纪？曰：昔上海强学会之初开也，大书孔子卒后二千四百七十三年。当时会中一二俗士，闻之舌挢汗下色变，曰：是不奉今王正朔也，是学耶稣也。而不知此实太史之例也。《史记》于《老子列传》大书孔子卒后二百七十五年，而其余各国世家，皆书孔子卒，此史公开万世纪元之定法也。近经学者讨论，谓当法其生，不法其死，以孔子卒纪，不如以孔子生纪。至今各报馆用之者既数家，达人著书，亦往往采用。此号殆将易天下矣。用此为纪，厥有四善：符号简，记忆易，一也。不必依附民贼，纷争正闰，二也。孔子为我国至圣，纪之使人起尊崇教主之念，爱国思想亦油然而生，三也。国史之繁密而可纪者，皆在孔子以后，故用之甚便，其在孔子前者，则用西历纪元前之例，逆而数之，其事不多，不足为病，四也。有此四者，则孔子纪元，殆可以俟诸百世而不惑矣。或以黄族鼻祖之故，欲以黄帝纪；或以孔子大同托始故，欲以帝尧纪；或以中国开辟于夏后故，欲以大禹纪；或以中国一统于秦故，欲以秦纪。要皆以事理有所窒，于公义无所取，故皆不足置辩；然则以孔子生纪元，殆后之作史者所宜同认矣。</p><p>纪元之必当变也，非以正统闰统之辩而始然也。然纪元既不以帝号，则史家之争正统者，其更无说以自文矣。不然，以新莽之昏虐，武后之淫暴，而作史者势不能不以其始建国、天凤、地皇、光宅、垂拱、永昌、天授、长寿、延载、天册、登封、神功、圣历、久视、长安等年号，厕之于建元之下，光绪之上，其为我国史污点也，不亦甚乎！况污点国史者，又岂直新莽、武后乎哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">上海强学会：</span>甲午战后维新人士在上海集会讲学的组织。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">正朔：</span>王朝所颁的岁首和历法，是政治上承认其地位的象征。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">孔子卒后二百七十五年：</span>《史记》卷六十三《老子韩非列传》载太史儋见秦献公，以孔子死后年数为时间参照。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问，那么中国该怎么纪年？我说，从前上海强学会创会时，大书孔子卒后二千四百七十三年。会中一两个俗人一听，惊得舌头都翘起、流汗变色，说这是不奉当朝历法，是学耶稣。殊不知这是司马迁的用例。《史记》在《老子列传》大书“孔子卒后二百七十五年”，记其他各国的世家也写到孔子卒年，这是司马迁开创的能用万世的纪元规则。近来经学家讨论，认为该用生年不用卒年，用孔子卒年不如用他生年。至今已有好几家报馆采用，有见识的人著书也常用。这种纪年大概快流行天下了。用它有四点好处：第一，记号简单，容易记忆；第二，不必依附害民者，争论正统、闰统；第三，孔子是我国的至圣，纪念他能兴起尊崇教主的念头，爱国心也随之产生；第四，国史可记的内容特别多的时期都在孔子以后，因此很便利，孔子以前的事可以照西历纪元前的办法倒数，事情不多，不成问题。四点具备，孔子纪元大约可以等到百世之后，仍站得住。又有人因黄帝是黄族鼻祖，想用黄帝纪年；因孔子所说的大同以尧为起点，想用尧纪年；因中国相传于夏后氏时开辟，想用大禹纪年；因中国在秦统一，想用秦纪年。这些提法都有事理说不通的地方，在公共原则上也无可取，所以不值得多争论。以孔子诞生的年份为纪元，大约是后世作史者应该共同承认的。</p><p>需要改变纪元办法的理由，早已超出正统与闰统的争论。可是纪元一旦不再用帝王年号，史家争正统，也就更没有借口粉饰了。否则，依我看王莽昏庸残虐、武后荒淫暴戾，写史的人还得把他们的始建国、天凤、地皇、光宅、垂拱、永昌、天授、长寿、延载、天册、登封、神功、圣历、久视、长安等年号，插在汉武帝建元以后、今日光绪以前，这不是给我国史留下甚大的污点吗？何况在我国史上留下污点的，又岂止王莽、武后！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《新史学·论纪年》。</p><p>组篇导读　梁启超在1902年分期刊出《新史学》。他先批评传统史书围绕朝廷、个人和历代征战来写，提出史学应追究人群发展的动力和因果。随后他按当时流行的人种理论议论世界史，再讨论王朝正统、褒贬笔法和年号纪年。六章合读，可以看见他如何把史学变革与晚清国家、国民的议题联系起来。</p><p>组篇校读　全录中华书局1936年《饮冰室合集·饮冰室文集之九》卷页1—32的六章。国立中央图书馆影像 PDF 第3—34页。前三章参校维基文库、集海阁电子录文，后三章据集海阁录文参考影本，已核对六章边界、两幅分类图和一张沿革表，订正部分讹字。正文用简体字，标点和分段为阅读所加，保留作者括注及分期、纪年的原有判断。两幅树图、一张横表按手机屏幕改列为文字，个别层级据影本明示。</p><p>《中国之旧史》底本作“厥有二端”实际有三条，照录。人种图原有三、四两个欧洲分组序号、Iranic、Teutonic、Slavonic 等外文标签，电子录文有错漏，按图补正。通行文字录本可见个别异文，仍可据影印本逐页对勘。</p><p>原文中的人种分类、民族性格比较、殖民地比例和纪年提议保留为梁启超的历史论述。导读和今译在必要处标明时代语境。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://commons.wikimedia.org/wiki/File:NCL-000007150_飲冰室合集_v.4.pdf">《饮冰室合集》第四册影像，中华书局1936年本</a>：国立中央图书馆藏。影像第3—34页对应《文集之九》卷页1—32，核查全篇边界及分类图表。</li><li><a href="https://zh.wikisource.org/zh-hans/新史學">维基文库《新史学》</a>：前三章电子对校本。</li><li><a href="https://jihaige.com/xueshuzaji-9yfvhn0s.html">集海阁《新史学》六章目录</a>：六章电子录文，和影像核对篇次、章界、部分字句。</li><li><a href="https://www.cp.com.cn/book/7e8b4939-9.html">商务印书馆《梁启超中国上古史》目录</a>：六章篇名及次序的现代出版目录。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

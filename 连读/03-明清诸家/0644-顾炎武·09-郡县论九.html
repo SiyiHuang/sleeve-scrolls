@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="顾炎武"/>
+<title>郡县论九 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">郡县论九</h1>
+  <p class="book-meta">明末清初　顾炎武<span class="book-subtitle">《郡县论（九篇）》组篇之 9／9</span></p>
+  <p class="book-intro">本篇属于指南所列《郡县论（九篇）》。从「荐举、选试与地方教育」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>郡县论九 · 荐举、选试与地方教育</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">郡县论九 · 荐举、选试与地方教育</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>取士之制，其荐之也，略用古人乡举里选之意；其试之也，略用唐人身言书判之法。县举贤能之士，间岁一人试于部，上者为郎，无定员，郎之高第得出而补令；次者为丞，于其近郡用之；又次者归其本县，署为簿尉之属。而学校之设，听令与其邑之士自聘之，谓之师，不谓之官，不隶名于吏部。</p><p>而在京，则公卿以上仿汉人三府辟召之法，参而用之。夫天下之士，有道德而不愿仕者，则为人师；有学术才能而思自见于世者，其县令得而举之，三府得而辟之，其亦可以无失士矣。或曰：间岁一人，功名之路无乃狭乎？化天下之士使之不竞于功名，王治之大者也。且颜渊不仕，闵子辞官，漆雕未能，曾晰异撰，亦何必于功名哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">乡举里选：</span>在地方考察品行、荐举贤能的选士办法。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">身言书判：</span>唐代铨选考察仪表、口才、书法和判词的四项标准。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">间岁：</span>隔一年。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">郎：</span>中央官署中的郎官。高第，是考评列为优等。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">簿尉：</span>主簿和县尉。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">三府辟召：</span>汉代三公官署辟用属员，文中以此为中央选用人才的另一途径。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">颜渊等四例：</span>《论语》记载颜渊未仕、闵子骞辞费宰、漆雕开说自己未到足以出仕的地步、曾皙所述志向与另外几人不同。异撰，指所陈述的志趣不同。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>选人的制度，推荐大致依照古代乡里举荐的用意，考试大致采用唐人按仪表、言辞、书法和判词取人的办法。每个县推荐有才有德之士，每隔一年推出一人参加中央吏部的考试。列上等的任郎官，不设固定人数；郎官中评为优等的，可以外派补任县令。次一等的做县丞，在邻近郡中任职；再次一等的回到本县，署任主簿、县尉一类职务。地方学校的人选，听凭县令与当地士人自行聘请，称之为老师，不叫做官员，名籍也不隶于吏部。</p><p>在京城，则由公卿以上的官员效仿汉代三公府自行征召的办法，把这些人才和其他渠道所选的人参合任用。天下士人中，有道德而不愿做官的，可以做人的老师；有学问才能而想在世间施展的，县令可以荐举，三府可以征召。这样应当能够不遗漏人才吧。有人说：隔一年举一人，求取功名的路不太窄了吗？教化天下士人，使他们不争逐功名，这是王道政治的大事。再说颜渊没有做官，闵子骞辞去官职，漆雕开自认尚未能够担当，曾皙别有志趣，又何必都去求功名呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《郡县论九》。</p><p>组篇导读　从封建与郡县各自的弊病读起，连看九篇，观察顾炎武如何把县令任用、监察、财政、胥吏与教育纳入同一套制度设想。</p><p>组篇校读　底本为维基文库《顾亭林文集》卷一简体录文。该卷自《郡县论一》至《郡县论九》连录，前接《原姓》，后接《钱粮论上》。以识典古籍《亭林诗文集》卷一同组录文对读。首篇「不知秦之亡」一句，两录字同，句读有所差别；组篇依底本断为「不知秦之亡，不封建亡，封建亦亡」，译出顾炎武认为即使恢复封建也不能避免亡秦之意。第九篇识典录「乡舁里选」，底本作「乡举里选」；「乡举里选」是乡里荐举的通称，取底本。在简体正文保留「胙、圉、牸、囷、窌」等影响阅读的字形。</p><p>文中「封建」指封邦建国。第四篇明南畿、播州等例与第八篇官、吏之辨是顾炎武用来论证制度可行性的材料；第六篇五年小康、十年大富属于方案推断。第二篇由任满称职的县令荐子、弟，也允许推荐别人；荐任者仍须试任考绩。不可从「世官」一词直接推断职位自动世袭。</p><p>分节小标题为编者所拟；各篇原题另行保留。词句注释与今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E9%A1%A7%E4%BA%AD%E6%9E%97%E6%96%87%E9%9B%86/1#%E9%83%A1%E7%B8%A3%E8%AB%96%E4%B8%80">《顾亭林文集》卷一（维基文库）</a>：底本，卷内连续收《郡县论》一至九。</li><li><a href="https://www.shidianguji.com/book/SBCK269/chapter/SBCK269_326">《亭林诗文集》卷一《郡县论一》（识典古籍）</a>：对读；页面下方逐篇进入第二至第九。</li><li><a href="https://www.shidianguji.com/book/SBCK269/chapter/SBCK269_334">《亭林诗文集》卷一《郡县论九》（识典古籍）</a>：对读，核对末篇界限。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

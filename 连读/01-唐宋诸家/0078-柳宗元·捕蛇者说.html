@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="柳宗元"/>
+<title>捕蛇者说 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">捕蛇者说</h1>
+  <p class="book-meta">唐　柳宗元</p>
+  <p class="book-intro">捕毒蛇本是险差，蒋氏却怕失去捕蛇的差事。柳宗元借他的见闻比较两种不得不承担的危险。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>以捕蛇抵租税</span></a></li><li><a href="#section-002"><span>危险的「利」</span></a></li><li><a href="#section-003"><span>蒋氏比较两种危险</span></a></li><li><a href="#section-004"><span>比毒蛇更烈的是什么</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">以捕蛇抵租税</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>永州之野产异蛇，黑质而白章，触草木尽死。以啮人，无御之者。然得而腊之以为饵，可以已大风、挛踠、瘘、疠，去死肌，杀三虫。其始，太医以王命聚之，岁赋其二，募有能捕之者，当其租入，永之人争奔走焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">章：</span>花纹。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">腊：</span>晒干或干制。此处读 xī。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">已：</span>治愈。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">挛踠：</span>手足弯曲、不能伸展。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">岁赋其二：</span>每年征取两次，『赋』为征收。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">当其租入：</span>用捕来的蛇抵所应交的租税。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>永州郊野产一种奇异的蛇，底色黑，有白色的花纹。它碰到草木，草木全会枯死；如果咬了人，也没有办法救治。但捉到之后把它制干做药，可以治大风病、手足挛曲、瘘病和恶疮，还能去掉坏死的肌肉、杀灭体内的寄生虫。起初太医奉君王的命令征集这种蛇，每年征收两次，招募能捕捉它的人，用捕蛇抵应缴的租税。永州人就争着去做这件事。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">危险的「利」</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有蒋氏者，专其利三世矣。问之，则曰：“吾祖死于是，吾父死于是，今吾嗣为之十二年，几死者数矣。”言之，貌若甚戚者。余悲之，且曰：“若毒之乎？余将告于莅是者，更若役，复若赋，则何如？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">嗣：</span>继承。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">毒：</span>怨恨、苦于。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">莅是者：</span>到此任职管事的人，指主管当地的官员。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有个姓蒋的人，独享这份好处已经三代了。我问起他，他说：「我祖父死在这事上，我父亲也死在这事上。现在我接着做了十二年，好几次险些死去。」他说这些话时，脸色显得很悲伤。我同情他，就说：「你苦于这个差事吗？我去告诉管这里的人，给你换个差役，恢复你应交的赋税，怎么样？」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">蒋氏比较两种危险</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>蒋氏大戚，汪然出涕曰：“君将哀而生之乎？则吾斯役之不幸，未若复吾赋不幸之甚也。向吾不为斯役，则久已病矣。自吾氏三世居是乡，积于今六十岁矣，而乡邻之生日蹙。殚其地之出，竭其庐之入，号呼而转徙，饥渴而顿踣，触风雨，犯寒暑，呼嘘毒疠，往往而死者相藉也。曩与吾祖居者，今其室十无一焉；与吾父居者，今其室十无二三焉；与吾居十二年者，今其室十无四五焉，非死即徙尔。而吾以捕蛇独存。悍吏之来吾乡，叫嚣乎东西，隳突乎南北，哗然而骇者，虽鸡狗不得宁焉。吾恂恂而起，视其缶，而吾蛇尚存，则弛然而卧。谨食之，时而献焉。退而甘食其土之有，以尽吾齿。盖一岁之犯死者二焉，其馀则熙熙而乐，岂若吾乡邻之旦旦有是哉！今虽死乎此，比吾乡邻之死，则已后矣，又安敢毒耶？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">病：</span>困苦不堪。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">日蹙：</span>一天比一天窘迫。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">顿踣：</span>困顿而跌倒，踣读 bó。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">相藉：</span>相互枕叠，形容死者众多。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">隳突：</span>冲撞破坏。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">恂恂：</span>提心吊胆的样子。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">缶：</span>盛物的瓦器。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">谨食之：</span>小心喂养它。『食』读 sì。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">齿：</span>年龄，此处指天年。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>蒋氏十分悲伤，眼泪汪汪地说：「您要怜悯我，让我活下去吗？那么我因为这差事遭受的不幸，还远不及恢复缴税那样深重。倘若从前不做这差事，我早就被逼得困苦不堪了。我们三代住在这个乡里，到现在已有六十年，邻里的生活一天比一天艰难。他们交尽地里长的东西，耗光家里所得，哭喊着辗转迁徙，饥渴交迫，困顿跌倒，还要经受风雨寒暑、呼吸有毒的疫气，死去的人接连不断，尸体相互枕压。从前和我祖父住在同一乡里的人家，现在十家之中不剩一家；与父亲同住时的邻居，现在十家不剩两三家；过去十二年和我同住一乡的邻里，现在十家不剩四五家。他们不是死了，就是搬走了。只有我靠捕蛇保全下来。凶悍的差吏来到乡里，东边西边吵吼，南面北面冲撞破坏，喧嚷得人人惊骇，连鸡狗都不得安宁。我提心吊胆地起来，看看瓦罐。如果蛇还在，就能放下心回去躺着。我小心喂养它，到时候献上去。回到家就安心吃地里种出的东西，过完我的一生。我每年冒死不过两次，其余日子便能安安乐乐。哪里像我的邻居，天天都有这般危险呢！如今我即使死在这差役上，比起乡邻的死，也已经晚了，又怎么敢怨恨这差事呢？」</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">比毒蛇更烈的是什么</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>余闻而愈悲。孔子曰：“苛政猛于虎也。”吾尝疑乎是，今以蒋氏观之，犹信。呜呼！孰知赋敛之毒，有甚是蛇者乎！故为之说，以俟夫观人风者得焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">苛政猛于虎：</span>语见《礼记·檀弓下》，孔子借妇人宁居虎患之地的故事说明苛政害人。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">观人风：</span>察访民情。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我听了更悲伤。孔子说：「苛酷的政令比老虎还凶猛。」我曾经怀疑这话，现在从蒋氏的遭遇来看，确实可信。唉！谁会想到，征税的祸害竟有比这蛇的毒性还厉害的呢！所以我写下这篇说，希望察访民情的人能看到它。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本用维基文库《捕蛇者说》录文，参校《古文观止》卷九录文。底本所夹近人按语「杰按：通『予』，下同」移出正文，「恂恂」依底本保留，另本作「恂恂」或「恟恟」，均指提心吊胆。篇首列举蛇的药用属于当时的认识。篇末「观人风」指察访民情，通常认为「人」为避唐太宗名讳改「民」。</p><p>本册采用简体字和现代标点。分节标题为编者所加，词句注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%8D%95%E8%9B%87%E8%80%85%E8%AA%AA">《捕蛇者说》古籍录文（维基文库）</a>：底本录文及篇章定位</li><li><a href="https://www.shidianguji.com/book/SDZJ0641/chapter/1kxuct4f2rxgo">《古文观止》卷九《捕蛇者说》</a>：对校篇界及「岁赋其二」等</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

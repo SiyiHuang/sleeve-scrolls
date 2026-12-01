@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>思治论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">思治论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">嘉祐八年，苏轼写下《思治论》，以国用不足、边防不强、官吏难选三患为例，追问为何新议不断而收效甚少。他要先定一件事的起讫、资源和责任，再专一地做下去，并辨别大声议论与多数人心中共同认可的事。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>许多举措为什么开了头而没有结果</span></a></li><li><a href="#section-002"><span>三患之一 · 财用不丰</span></a></li><li><a href="#section-003"><span>三患之二 · 国防不强</span></a></li><li><a href="#section-004"><span>三患之三 · 官吏难选</span></a></li><li><a href="#section-005"><span>定的是施政的边界、进程和结果</span></a></li><li><a href="#section-006"><span>治理像耕作，也像营建房屋</span></a></li><li><a href="#section-007"><span>朝廷的一条条新政缺少总安排</span></a></li><li><a href="#section-008"><span>更换方针，责任也随之散去</span></a></li><li><a href="#section-009"><span>有一贯的施政，后果可以预见</span></a></li><li><a href="#section-010"><span>人专政一，认真推进已经确定的方略</span></a></li><li><a href="#section-011"><span>贵在把工作收束到结果</span></a></li><li><a href="#section-012"><span>艰险的谋划也曾一一办成</span></a></li><li><a href="#section-013"><span>没有可收的计划，发出的政令会落空</span></a></li><li><a href="#section-014"><span>使人信服，有助于政策成事</span></a></li><li><a href="#section-015"><span>听见许多声音，还须找出多数人的判断</span></a></li><li><a href="#section-016"><span>减任子的例子</span></a></li><li><a href="#section-017"><span>勇于发、专于守、强于达</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">许多举措为什么开了头而没有结果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>方今天下何病哉！其始不立，其卒不成，惟其不成，是以厌之而愈不立也。凡人之情，一举而无功则疑，再则倦，三则去之矣。今世之士，所以相顾而莫肯为者，非其无有忠义慷慨之志也，又非其才术谋虑不若人也，患在苦其难成而不复立。不知其所以不成者，罪在于不立也。苟立而成矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">立、成：</span>立是根本方略确立，成是政事落实见效。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">忠义慷慨：</span>愿以忠义担当，有感愤奋发之志。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>当今天下患在哪里？在开始时不能把方略立定，到了最后也没有成效。正因没成效，人们厌烦，就更不愿立定方略。人之常情，做一回没有功效，就起疑；第二回便疲倦；第三回就放弃了。如今士人相顾，无人肯做，不是没有忠义慷慨之志，也不是才智谋虑不如别人，是怕太难做成，便不再立下计划。他们不知道，做不成的原因恰在开始没有立定。一旦立定，就有可能做成。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">三患之一 · 财用不丰</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今世有三患而终莫能去，其所从起者，则五六十年矣。自宫室祷祠之役兴，钱币茶盐之法坏，加之以师旅，而天下常患无财。五六十年之间，下之所以游谈聚议，而上之所以变政易令以求丰财者，不可胜数矣，而财终不可丰。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">宫室祷祠之役：</span>宫廷营造与祈禳祭祀的事业。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">钱币茶盐之法：</span>关乎币制、茶盐经营及收益的法令。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">师旅：</span>军队和军事行动。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>当世有三大祸患，始终去不掉；它们的起因，已有五六十年了。宫室营建、祈祷祭祀等工程兴起，钱币、茶盐之法坏了，又加上军旅开支，天下常愁没有财用。五六十年间，下边聚在一起议论，上面改政更令来求财用丰足，做法多得数不完，财用到底没能丰足。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">三患之二 · 国防不强</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自澶渊之役，北虏虽求和，而终不得其要领，其后重之以西羌之变，而边陲不宁，二国益骄。以战则不胜，以守则不固，而天下常患无兵。五六十年之间，下之所以游谈聚议，而上之所以变政易令以求强兵者，不可胜数矣，而兵终不可强。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">澶渊之役：</span>1004年宋辽在澶州交兵，随后订盟。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">北虏、西羌：</span>原文对北方辽与西北西夏的称谓，今译用其国名。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">要领：</span>关键条款或形势要点。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>自澶渊那场战事以来，辽国虽求和，宋朝始终没有抓住其中的要害。后来再加上西夏的变乱，边疆不得安宁，两国越发骄横。开战不能取胜，固守不能稳住，天下常愁没有有战斗力的军队。五六十年间，下边聚在一起议论，上面改政更令来求兵强，做法多得数不完，兵力到底没有强起来。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">三患之三 · 官吏难选</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自选举之格严，而吏拘于法，不志于功名；考功课吏之法坏，而贤者无所劝，不肖者无所惧，而天下常患无吏。五六十年之间，下之所以游谈聚议，而上之所以变政易令以求择吏者，不可胜数矣，而吏终不可择。财之不可丰，兵之不可强，吏之不可择，是岂真不可耶？故曰：“其始不立，其卒不成，惟其不成，是以厌之而愈不立也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">选举之格：</span>官吏铨选、迁转所依资格和规定。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">考功课吏：</span>考察官员政绩。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>选官的规则变严，官员为条法束缚，并不志在做出事业；考察官吏功绩的法度坏了，贤人无从得到奖劝，不贤的人也无须畏惧，所以天下常愁没有好官。五六十年间，下边聚在一起议论，上面改政更令来求选出好官，做法多得数不完，好官仍选不出。财不能丰、兵不能强、吏不能选，难道真是事理上做不到吗？所以说：“开始没有立定，最后便做不成；正因做不成，人们厌烦，就更不能在开始时立定。”</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">定的是施政的边界、进程和结果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫所贵于立者，以其规摹先定也。古之君子，先定其规摹，而后从事，故其应也有候，而其成也有形。众人以为是汗漫不可知，而君子以为理之必然，如炊之无不熟，种之无不生也。是故其用力省而成功速。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">规摹：</span>大体规划、行事的尺度与轮廓，摹同模。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">应有候、成有形：</span>回应有可期的时机，完成有可见的形态。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所看重的“立”，是预先定下整体规划。古代君子先把规划定下来，然后从事，事情何时会有回应、最后做成什么样，都可以预料。旁人觉得远漫无边、不可知，君子知道它一定会依道理发生，如同煮饭会熟、下种会生。所以他们耗费的力量少，成事又快。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">治理像耕作，也像营建房屋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者子太叔问政于子产。子产曰：“政如农功，日夜以思之，思其始而图其终，朝夕而行之，行无越思，如农之有畔。”子产以为不思而行，与凡行而出于思之外者，如农之无畔也，其始虽勤，而终必弃之。今夫富人之营宫室也，必先料其赀财之丰约，以制宫室之大小，既内决于心，然后择工之良者而用一人焉，必告之曰：“吾将为屋若干，度用材几何？役夫几人？几日而成？土石材苇，吾于何取之？”其工之良者必告之曰：“某所有木，某所有石，用材役夫若干，某日而成。”主人率以听焉。及期而成，既成而不失当，则规摹之先定也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">子太叔、子产：</span>春秋郑国的太叔游吉和执政子产。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">农之有畔：</span>田有边界，比喻执行有预先考虑的范围。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">赀财、役夫：</span>资金财物与受雇或受役的劳力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前子太叔问子产怎样为政。子产说：“治政像种田，日夜反复思考，既想如何开始，又筹划怎样收尾；早晚持续施行，行动不超出考虑的范围，像田地都有边界。”子产认为，不思考便行动，或者一做就超出所想，如同田地没有边界，起初虽勤快，终究会半途放弃。富人造房子，必先估算自己的资金多少，用来确定房屋大小。心里有了主意，再择一位好工匠任用，并问他：“我打算造若干间屋子，估计要多少材料？需多少工人？几天能完工？土、石、木材、苇草我到哪里取？”好工匠必然告诉他：“某处有木，某处有石，要多少工料，哪天能完工。”主人照他的话去办。到期完工，建成后又不失当，正是因为有预先定下的规划。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">朝廷的一条条新政缺少总安排</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今治天下则不然。百官有司，不知上之所欲为也，而人各有心。好大者欲王，好权者欲霸，而偷者欲休息。文吏之所至，则治刑狱，而聚敛之臣，则以货财为急。民不知其所适从也。及其发一政，则曰姑试行之而已，其济与否，固未可知也。前之政未见其利害，而后之政复发矣。凡今之所谓新政者，听其始之议论，岂不甚美而可乐哉。然而布出于天下，而卒不知其所终。何则？其规摹不先定也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">王、霸：</span>行王道、图霸业，借指官员各有宏大政治目标。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">偷、休息：</span>偷是苟且、懒怠，休息指希望无事少为。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">聚敛：</span>以各类手段向下收取财货。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今治理天下不是这样。百官有司不知道上层究竟想做什么，各有主意：求大功的想行王道，喜权势的想图霸业，苟且的想歇着。擅长文法的官吏到任，就张罗刑狱；善聚财的，便把钱财当作急务。百姓不知道听谁的。颁布一项政策，人们说姑且试行，成不成还不知道。前一项还没见利害，后一项又颁布了。如今所谓新政，听开头的议论，哪个不是美好得令人欣喜？可是发布到天下，最终却不知道结果会怎样。为什么？整体规划没有预先定好。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">更换方针，责任也随之散去</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>用舍系于好恶，而废兴决于众寡。故万全之利，以小不便而废者有之矣；百世之患，以小利而不顾者有之矣。所用之人无常责，而所发之政无成效。此犹适千里不赍粮而假丐于涂人；治病不知其所当用之药，而百药皆试，以侥幸于一物之中。欲三患之去，不可得也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">用舍、废兴：</span>用不用某一政策或人选，停废或施行。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">赍粮、假丐：</span>自带粮食；向别人求借乞讨。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>用不用取决于个人好恶，废不废取决于议论的是多数还是少数。于是有全局之利因一点不便就放弃，也有长期祸害因眼前小利而被忽略。所用的人没有持续承担的责任，颁布的政策也没有成效。这像走千里路不自己带粮，向路人求乞；像治病不知该用哪种药，把所有药都试一遍，指望侥幸有一种有用。这样想去掉三患，是不可能的。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">有一贯的施政，后果可以预见</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者太公治齐，周公治鲁，至于数十世之后，子孙之强弱，风俗之好恶，皆可得而逆知之。何者？其所施专一，则其势固有以使之也。管仲相桓公，自始为政而至于霸，其所施设，皆有方法。及其成功，皆知其所以然，至今可覆也。咎犯之在晋，范蠡之在越，文公、勾践尝欲用其民，而二臣皆以为未可，及其以为可用也，则破楚灭吴，如寄诸其邻而取之。此无他，见之明而策之熟也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">太公、周公：</span>姜太公封于齐，周公封于鲁；实际封国治理另涉及其子孙，此处从文简说。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">咎犯、范蠡：</span>咎犯即狐偃，晋文公谋臣；范蠡辅佐越王勾践。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">逆知、可覆：</span>事先可以判断；过后可以复按验证。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前太公治理齐，周公治理鲁，几十代之后，子孙的强弱、风俗的好恶，都能预先知道。为什么？所施的政令专一，形势自然使它走到这种结果。管仲为齐桓公的宰相，从开始执政到取得霸位，所实施的都有一定办法。成功以后，大家知道何以如此，至今还能追考。咎犯在晋、范蠡在越时，晋文公、越王勾践都曾想动员百姓，两位臣子认为时机还未到。等到他们认为可以动用的时候，打败楚、灭掉吴，像从邻人那里取回寄存的东西一样容易。没有别的原因，只是观察得清楚，下计策周熟。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">人专政一，认真推进已经确定的方略</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫今之世，亦与明者熟策之而已。士争言曰：如是而财可丰，如是而兵可强，如是而吏可择。吾从其可行者而规摹之，发之以勇，守之以专，达之以强，日夜以求合于其所规摹之内，而无务出于其所规摹之外。其人专，其政一，然而不成者，未之有也。财之不丰，兵之不强，吏之不择，此三者，存亡之所从出，而天下之大事也。夫以天下之大事，而有一人焉，独擅而兼言之，则其所以治此三者之术，其得失固未可知也。虽不可知，而此三者决不可不治者可知也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">发、守、达：</span>勇于发起，专一持守，有力推进至完成。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">独擅：</span>单凭一人把若干议题一并说尽。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在也只需要找明白的人周详筹策。士人争说：“照这样就能充足财用，照这样就能增强军队，照这样就能选好官吏。”只要择取其中可行的，拟成总体计划，勇于开始，专一持守，坚强地贯彻，日夜求与原来规划相合，不谋求超越原规划之外。人专一，政也一贯，这样还办不成的，从来没有。财不丰、兵不强、吏不择，这三项关系存亡，是天下大事。若有一个人独担天下大事，兼谈三项，他治理三项的办法有没有得失，固然未必现在知道。虽然这个不知道，三项决不能不治理，却是可以知道的。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">贵在把工作收束到结果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故不可以无术。其术非难知而难听，非难听而难行，非难行而难收。孔子曰：“好谋而成。”使好谋而不成，不如无谋。盖世有好剑者，聚天下之良金，铸之三年而成，以为吾剑天下莫敌也，剑成而狼戾缺折不可用。何者？是知铸而不知收也。今世之举事者，虽其甚小，而欲成之者常不过数人，欲坏之者常不可胜数。可成之功常难形，若不可成之状常先见。上之人方且眩瞀而不自信，又何暇及于收哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">收：</span>把发起的过程收束于应有结果，铸剑喻又关联铸后成器的工序。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">好谋而成：</span>《论语·述而》孔子语，意为周详筹划而把事办成。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">狼戾缺折、眩瞀：</span>剑粗厉缺损；眼花心乱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以不能没有办法。办法并非难懂，而是难让人听进去；并非难听进去，而是难行；并非难行，而是难收功。孔子说：“善谋而能成。”善于筹谋却不能做成，还不如不筹谋。世上有人爱剑，集尽好的金属，熔铸三年，觉得自己的剑天下无敌；造出来，却粗劣缺折，不能使用。为什么？只懂得铸，不知道如何收成好剑。如今有人举事，哪怕非常小，想做成的常不过几人，想坏它的却多得数不清。能做成功的迹象常不易显露，看似不能成的迹象反而先出现。居上者正惊疑混乱，自己都不相信，又哪顾得到收功？</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">艰险的谋划也曾一一办成</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之人，有犯其至难而图其至远者，彼独何术也？且非特圣人而已。商君之变秦法也，撄万人之怒，排举国之说，势如此其逆也。苏秦之为从也，合天下之异以为同，联六姓之疏以为亲，计如此其迂也。淮阴侯请于高帝，求三万人，愿以北举燕赵，东击齐，南绝楚之粮道，而西会于荥阳。耿弇亦言于世祖，欲先定渔阳，取涿郡，还收富平而东下齐，世祖以为落落难合。此皆越人之都邑而谋人国，功如此其疏也。然而四子者行之若易然。出于其口，成于其手，以为既已许吾君，则亲挈而还之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">商君、苏秦：</span>商鞅变法；苏秦是战国合纵说客，传统辑事有争议，文中用其旧说。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">淮阴侯、耿弇：</span>淮阴侯为韩信；耿弇是辅佐汉光武帝刘秀的将领。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">落落难合、疏：</span>计划看来环节遥远，不易接合、落空风险大。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古人有人能顶着最难的局面，图谋最远的大事，他们有什么办法？而且并非只有圣人。商鞅改变秦法，冒犯万人的怒气，顶住全国的议论，形势多不顺。苏秦组织合纵，把观点不同的列国联合起来，把关系疏远的六个王族结成同盟，计划多曲折。淮阴侯向高帝求三万人，愿向北举燕赵，向东击齐，向南断楚粮道，最后向西会师荥阳。耿弇也跟光武帝说，想先定渔阳、取涿郡，再取富平，向东平定齐地。光武帝起初以为计划各端相隔遥远，难以拼合。这都是要越过别人的都邑谋取别人的国家，成功看上去多不容易。这四人做起来却仿佛很容易，说得出口，办得成事，认为既然已经答应自己的君主，就亲手带回成果。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">没有可收的计划，发出的政令会落空</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今吾以自有之天下，而行吾所得为之事，其事又非有所拂逆于天下之意也，非有所待于人而后具也，如有财而自用之，有子而自教之耳。然而政出于天下，有出而无成者，五六十年于此矣。是何也？意者知出而不知收欤？非不知收，意者汗漫而无所收欤？故为之说曰：先定其规摹而后从事。先定者，可以谋人。不先定者，自谋常不给，而况于谋人乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">拂逆：</span>违背、抵触。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">有所待于人而后具：</span>不能自行准备，得等别人协助才办得全。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">自谋常不给：</span>连替自己筹划也常感不足。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今用自己已有的天下，做自己有权做的事，这事又不违背天下人意愿，也不必借外人的帮助才备得齐，就像自己有财自己用，有孩子自己教罢了。可是政令发布天下，有开头而无结果，已经五六十年了。怎么回事呢？恐怕只知发出，不知如何收功吧？或许并非不知道收功，而是事先没有组织好，茫然无从收起吧？所以说：先定规划，再开始做事。能先定规划的人，可以替别人谋划；不能先定，给自己筹划还嫌不够，更何况给别人筹划！</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">使人信服，有助于政策成事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且今之世俗，则有所可患者，士大夫所以信服于朝廷者不笃，而皆好议论以务非其上，使眩于是非，而不知其所从。从之，则事举无可为者，不从，则其所行者常多故而易败。夫所以多故而易败者，人各持其私意以贼之，议论胜于下，而幸其无功者众也。富人之谋利也常获，世以为福，非也。彼富人者，信于人素深，而服于人素厚，所为而莫或害之，所欲而莫或非之，事未成而众已先成之矣。夫事之行也有势，其成也有气。富人者，乘其势而袭其气也。欲事之易成，则先治其所以信服天下者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">笃：</span>深厚、牢固。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">多故：</span>波折多，遭遇的障碍多。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">袭其气：</span>顺着已经造成的有利气氛。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今风气有一处令人忧虑：士大夫不深信服朝廷，人人喜好议论，专以否定上层为事，使人在是非之中感到混乱，不知道从哪边。遵从这类议论，举事便没有什么可做；不遵从，实行起来便常有波折，容易失败。为什么波折多而易败？人人拿私意妨害它，下面擅长争议，盼它做不成的人又多。富人筹利常有收获，世人以为是福气，其实不是这样。富人平日得到的信任深、使人信服的程度高，他们做什么没人妨害，想做什么没人反对，事还没成，旁人已先助它成了。事能行有它的形势，能成有它的气氛，富人正乘形势、顺气氛。要使事容易成功，先建立让天下人信服的条件。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">听见许多声音，还须找出多数人的判断</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下之事，不可以力胜。力不可胜，则莫若从众。从众者，非从众多之口，而从其所不言而同然者，是真从众也。众多之口非果众也，特闻于吾耳而接于吾前，未有非其私说者也。于吾为众，于天下为寡。彼众之所不言而同然者，众多之口，举不乐也。以众多之口所不乐，而弃众之所不言而同然，则乐者寡而不乐者众矣。古之人，常以从众得天下之心，而世之君子，常以从众失之。不知夫古之人，其所从者，非从其口，而从其所同然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">同然：</span>无须相约也共同认为是对的。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">特：</span>只是。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下事不能用力压服。不能靠力压服，最好顺从众人。顺从众人，不是听嗓门多的一群人，而是顺着人们虽没说出口却公认为是的地方，这才是真正从众。传来的许多声音，果真代表多数吗？只是恰好传进我耳中、来到我面前，无非持各自私见。对我仿佛人多，放到天下，只是少数。那些未说出来却共同认可的事，爱发表意见的人都不喜欢。若因为听到的许多人不喜欢，便丢掉天下人虽不说却共同认可的事，喜欢的就少，不喜欢的就多。古人常以从众得民心，现在的君子却常以从众失民心，只因他们不知道，古人所从在于共同认可的判断。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">减任子的例子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何以明之？世之所谓逆众敛怨而不可行者，莫若减任子。然不顾而行之者，五六年矣，而天下未尝有一言。何则？彼其口之所不乐，而心之所同然也。从其所同然而行之，若犹有言者，则可以勿恤矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">任子：</span>宋代官员凭官位等条件为子弟申请入仕的恩荫制度。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">敛怨、勿恤：</span>积起怨恨；不必忧虑。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>怎样证明？当时所谓违逆众意、会招怨而不能做的，莫过于减少子弟凭父兄官位入仕的机会。然而不顾议论而做了五六年，天下竟没有一句怨言。为什么？这是有些人嘴上不喜欢，心里却同样认为合理。顺着他们心里共认的事去做，如果仍有人说话，可以不必忧心。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">勇于发、专于守、强于达</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故为之说曰：“发之以勇，守之以专，达之以强。苟知此三者，非独为吾国而已，虽北取契丹可也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">契丹：</span>这里代指北方辽国。末句设想以极难之事强调执行原则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以我说：“用勇气发起，用专一持守，用坚强贯彻。懂得这三点，岂止能治理自己的国家，即使向北攻取契丹，也有可能。”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>全文据《东坡全集》录文，对照四库本卷四十四。依四库本“齎糧”校录为简体“赍粮”，电子底本误“斋粮”；“茍”写作“苟”。补末段引号，按财、兵、吏三患及下文论证重分义段。</p><p>篇名所附“嘉祐八年作”为1063年。“新政”在本处泛指新颁措施，写作时间早于神宗熙宁变法。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%80%9D%E6%B2%BB%E8%AB%96%EF%BC%88%E5%98%89%E7%A5%90%E5%85%AB%E5%B9%B4%E4%BD%9C%EF%BC%89">维基文库录文｜《思治论（嘉祐八年作）》</a>：原文底本</li><li><a href="https://zh.wikisource.org/wiki/東坡全集_%28四庫全書本%29/卷044">《东坡全集》四库本卷四十四</a>：对照《思治论》全文及“齎糧”字样。</li><li><a href="https://ctext.org/analects/shu-er/zh">《论语·述而》</a>：好谋而成的篇内来源。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="杜牧"/>
+<title>罪言 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">罪言</h1>
+  <p class="book-meta">唐　杜牧</p>
+  <p class="book-intro">杜牧认为唐廷长期不能控制河北，是天下难以息兵的根由。他先以历史说明河北的重要，再列三策。「自治」是他所推崇的上策。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>题记与山东之势</span></a></li><li><a href="#section-002"><span>历代兴亡与占有河北</span></a></li><li><a href="#section-003"><span>安史乱后七十余年</span></a></li><li><a href="#section-004"><span>上策是先治理自己</span></a></li><li><a href="#section-005"><span>中策取魏，得失在地势</span></a></li><li><a href="#section-006"><span>下策是没有审势便出兵</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">题记与山东之势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>〈国家大事，牧不当言，言之实有罪，故作《罪言》。〉</p><p>生人常病兵，兵祖于山东，胤于天下，不得山东，兵不可死。山东之地，禹画九土，曰冀州。舜以其分太大，离为幽州，为并州，程其水土，与河南等，常重十一二。故其人沉鸷多材力，重许可，能辛苦。自魏、晋已下，胤浮羡淫，工机纤杂，意态百出，俗益荡蔽，人益脆弱。唯山东敦五种，本兵矢，他不能荡而自若也。复产健马，下者日驰二百里，所以兵常当天下。冀州，以其恃强不循理，冀其必破弱，虽已破弱，冀其复强大也。并州，力足以并吞也。幽州，幽阴惨杀也。故圣人因其风俗，以为之名。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">生人：</span>百姓。唐人避唐太宗李世民名讳，常以「人」替「民」。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">兵祖、胤：</span>军事祸患发端于某地而又延续扩散。「祖」为发端，「胤」为延续衍生。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">山东：</span>在这里主要指太行山以东的河北及唐代河北诸镇所在，并非今山东省。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">程其水土：</span>比较土地、水域及其条件。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">重十一二：</span>比所比较的地区常多出十之一二。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">许可：</span>答应他人而守诺。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">敦五种：</span>重视五谷种植。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">冀、并、幽：</span>三州名称在文中被用来发挥地方性格，是对字义的联想。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>〈国家的大事，我杜牧本不该发言，发言实在有罪，所以作《罪言》。〉</p><p>百姓常苦于战争。兵患从山东一带开始，并蔓延到天下；不能取得山东，战乱便不能止息。山东一带在大禹划分九州时名为冀州。舜因它面积太大，从冀州划出幽州和并州。比较它的水土条件，与黄河以南同类地区相衡，常常多出十分之一二。所以当地人性情深沉勇猛，有才干气力，重视自己答应的事，能够吃苦。自魏晋以来，风气流于浮华奢淫，工艺机巧纤细驳杂，人的神态举止多有造作，习俗愈加散漫而闭塞，人愈加脆弱。只有山东一带重视种植五谷，以弓矢为本，没有被别处的风气扰乱，仍保有本来面貌。那里又盛产健马，较差的也能一天奔走二百里，所以当地兵力一直足以匹敌天下。之所以叫冀州，是因那里恃强不讲理，人们希望它一定能击破弱者，击破以后又希望它更强大。并州，是说它有力量兼并别处；幽州，是说它阴沉而多杀气。因此，圣人依各地风俗给它们命名。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">历代兴亡与占有河北</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>黄帝时，蚩尤为兵阶，〈阪泉在今妫川县。〉自后帝王，多居其地，岂尚其俗都之邪？自周劣齐霸，不一世，晋大，常佣役诸侯。至秦萃锐三晋，经六世乃能得韩，遂折天下脊，复得赵，因拾取诸国。秦末韩信联齐有之，故蒯通知汉、楚轻重在信。光武始于上谷，成于鄗。魏武举官渡，三分天下有其二。晋乱胡作，至宋武号为英雄，得蜀得关中，尽得河南地，十分天下有其八，然不能使一人渡河以窥胡。至于高齐荒荡，宇文取得，隋文因以灭陈，五百年间，天下乃一家。隋文非宋武敌也，是宋不得山东，隋得山东，故隋为王，宋为霸。由此言之，山东，王者不得，不可为王；霸者不得，不可为霸；猾贼得之，是以致天下不安。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">兵阶：</span>战争的起因。「阶」指引起、引向。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">阪泉：</span>今地有多说。夹注所称妫川为唐县名。关于黄帝、蚩尤和阪泉的关系，见末尾校读。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">佣役：</span>像役使佣工一样役使。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">三晋：</span>韩、赵、魏，出自春秋晋国的三家。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">蒯通：</span>秦汉之际的说客，曾劝韩信自立，与楚、汉鼎足。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">鄗：</span>hào，古县名。刘秀在鄗南即位。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">宋武、高齐、宇文：</span>宋武为南朝宋武帝刘裕；高齐为高氏北齐；宇文为灭北齐的宇文氏北周。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">五百年间：</span>杜牧用约数指汉末以来分裂形势，期间曾有西晋一度统一。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>黄帝时代，蚩尤是兵祸的起端。〈阪泉在如今的妫川县。〉后来的帝王多在这一带立都，难道是看重了那里的习俗而选它作都城吗？周王室衰微以后，齐国称霸。不到一代，晋国强大，常把诸侯当佣工一样役使。后来秦国聚集精锐对付三晋，经过六代才能拿下韩国，从而打断天下的脊梁。又拿下赵国，然后便像捡拾一样拿下诸国。秦末韩信连结齐地，占据这里，所以蒯通明白，汉和楚哪一方占上风，在于韩信。汉光武帝从上谷起事，在鄗成就帝业。魏武帝在官渡取胜，占有天下的三分之二。晋朝陷入动乱，北方各族兴起。到宋武帝号称英雄，占有蜀地和关中，取尽黄河南面的土地，好像拥有天下十分之八，却不能叫一人渡过黄河窥察北方各族。后来高氏北齐荒乱放纵，被宇文氏取得；隋文帝凭借这些条件灭掉南陈，约五百年间天下才又成为一家。隋文帝的才能不是宋武帝的对手。这是因为宋没有取得山东，而隋取得了，所以隋成就统一王业，宋只成就霸业。照这样说，想称王的人没得到山东，不能称王；想称霸的人没得到山东，不能称霸；狡诈作乱的人得了这一带，便会使天下不得安宁。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">安史乱后七十余年</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国家天宝末，燕盗徐起，出入成皋、函、潼间，若涉无人地，郭、李辈常以兵五十万，不能过邺。自尔一百馀城，天下力尽，不得尺寸，人望之若回鹘、吐蕃，义无有敢窥者。国家因之畦河修障戍，塞其街蹊，齐、鲁、梁、蔡，被其风流，因亦为寇。以里拓表，以表撑里，混澒回转，颠倒横斜，未尝五年间不战，生人日顿委，四夷日猖炽，天子因之幸陕、幸汉中，焦焦然七十馀年矣，呜呼！运遭孝武，澣衣一肉，不畋不乐，自卑冗中拔取将相，凡十三年，乃能尽得河南、山西地，洗削更革，罔不顺适，唯山东不服，亦再攻之，皆不利以返。岂天使生人未至于帖泰耶？岂其人谋未至耶？何其艰哉，何其艰哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">燕盗：</span>从范阳起兵的安禄山集团。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">成皋、函、潼：</span>成皋、函谷关、潼关。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">郭、李：</span>郭子仪、李光弼。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">畦河、障戍：</span>沿河划区修筑防御障塞并屯兵。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">混澒：</span>hòng，纷乱而彼此激荡。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">幸陕、幸汉中：</span>帝王离京到陕地、汉中。分别涉及代宗、德宗，其事不在同一时。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">孝武：</span>唐宪宗谥号中的二字。下文从元和事迹立说。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">澣衣一肉：</span>穿洗过的旧衣，吃饭只用一种肉，形容俭约。「澣」通「浣」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>本朝天宝末年，起于燕地的叛军兴起，在成皋、函谷、潼关一带往来，像到了无人之境。郭子仪、李光弼等常握有五十万兵，还不能越过邺地。从此那里的一百多城，朝廷耗尽力量也没能拿回一寸。远远看待他们，如同看待回鹘、吐蕃，按当时的情势竟没人敢去窥察。朝廷于是沿河划区，修防御堡垒，封堵交往的路口。齐、鲁、梁、蔡受到这种风气的侵染，也相继出现叛乱。内地的兵力推向外地，外地的兵力支撑内地，彼此交错激荡，局势横斜颠倒，没有五年之间不打仗。百姓日益困顿流离，四方外族日益猖盛，天子为此一度去了陕地，一度去了汉中。七十多年都在这种忧困中过去了，唉！幸而遇到宪宗，他穿洗过的旧衣，每餐只有一种肉，不打猎，不游乐，从地位卑低、职位闲散的人中提拔将相。用了十三年，才收回黄河以南和山西地方，清除弊病，加以更革，处处渐归顺服。只有山东不服，两次攻打，都失利而回。难道天还不肯让百姓安定吗？难道人谋还不周到吗？何其艰难！何其艰难！</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">上策是先治理自己</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今日天子圣明，超出古昔，志于理平。若欲悉使生人无事，其要在于去兵，不得山东，兵不可去，是兵杀人无有已也。今者上策莫如自治。何者？当贞元时，山东有燕、赵、魏叛，河南有齐、蔡叛，梁、徐、陈、汝、白马津、盟津、襄、邓、安、黄、寿春皆戍厚兵，凡此十馀所，才足自护治所，实不辍一人以他使，遂使我力解势弛，熟视不轨者，无可奈何。阶此蜀亦叛，吴亦叛，其他未叛者，皆迎时上下，不可保信。自元和初至今二十九年间，得蜀得吴，得蔡得齐，凡收郡县二百馀城，所未能得，唯山东百城耳。土地人户，财物甲兵，校之往年，岂不绰绰乎？亦足自以为治也。法令制度，品式条章，果自治乎？贤才奸恶，搜选置舍，果自治乎？障戍镇守，干戈车马，果自治乎？井闾阡陌，仓廪财赋，果自治乎？如不果自治，是助虏为虐，环土三千里，植根七十年，复有天下阴为之助，则安可以取。故曰，上策莫如自治。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">25　</span><span class="note-term">贞元：</span>唐德宗年号。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">燕、赵、魏、齐、蔡：</span>借用旧地名，指当时相关的藩镇。魏指魏博，蔡指以蔡州为中心的淮西。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">阶此：</span>因这一局势。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">迎时上下：</span>随利害趋势俯仰附合。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">品式条章：</span>各种规章的品第、格式、条目。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">井闾阡陌：</span>闾里和田地，泛指治理所及的民户与农业。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在的天子圣明，超过以往，立志使天下治理太平。如果要让百姓都能够安宁，要紧的是停止用兵。但不收回山东，就止不住战争，战争杀人也会无休无止。如今上策没有比先治理自己更好的了。为什么？在贞元时，山东有燕、赵、魏反叛，黄河以南有齐、蔡反叛；梁、徐、陈、汝、白马津、盟津、襄、邓、安、黄、寿春等十余处都驻有厚重的兵力，结果只够保卫治所，竟抽不出一人到别处调用。这使我方兵力分散、形势松弛，眼看对方不守法纪，无可奈何。乘这一局势，蜀地也叛了，吴地也叛了；其他还未反叛的，看时势的高低而随时改变态度，不可以保其可信。从元和初年到如今二十九年，收回蜀地、吴地、蔡地、齐地，合计二百多座郡县城，不能取得的，只有山东那一百座城。土地、人口、钱财武备，与从前相比，难道不是宽裕有余吗？也可以自己以为有了治理的成绩。但是法令制度、条文规式，果真整理好了吗？对于贤能和奸恶，搜访、选用、安置、舍弃，果真处置好了吗？守备、屯兵和兵器车马，果真整治好了吗？乡里田地、粮仓和财税，也果真整顿好了吗？若没有真正治理自己，就是给敌方增添作恶的力量。他们占地纵横三千里，扎根七十年，再有天下人暗中相助，哪里能收回来呢？所以说，上策没有比治理自己更好的。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">中策取魏，得失在地势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>中策莫如取魏。魏于山东最重，于河南亦最重。何者？魏在山东，以其能遮赵也，既不可越魏以取赵，固不可越赵以取燕，是燕、赵常取重于魏，魏常操燕、赵之性命也。故魏在山东最重。黎阳距白马津三十里，新乡距盟津一百五十里，〈黎阳、新乡并属卫州。〉陴垒相望，朝驾暮战，是二津虏能溃一，则驰入成皋不数日间，故魏于河南间亦最重。今者愿以近事明之。元和中，纂天下兵，诛蔡诛齐，顿之五年，无山东忧者，以能得魏也。〈田弘正来降。〉昨日诛沧，顿之三年，无山东忧者，亦以能得魏也。〈史宪诚来降。〉长庆初诛赵，一日五诸侯兵四出溃解，以失魏也。〈田布死。〉昨日诛赵，罢如长庆时，亦以失魏也。〈李听败。〉故河南、山东之轻重，常悬在魏，明白可知也。非魏强大能致如此，地形使然也。故曰，取魏为中策。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">陴垒：</span>城墙上的矮墙以及壁垒，此处泛指两地对峙的工事。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">顿：</span>驻兵、拖延。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">田弘正、史宪诚：</span>均曾任魏博节度使，在下文史例中代表魏博奉顺中央。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">田布死、李听败：</span>杜牧分别用田布之死、李听之败举证当时朝廷未能控制魏博局势。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>中策没有比取得魏地更好的。魏地在山东最重要，对黄河以南也最重要。为什么？对山东说，魏地能够屏蔽赵地。不能越过魏地攻取赵地，自然不能越过赵地攻取燕地。因此燕、赵历来都看重魏，魏掌握燕、赵的命运。所以魏在山东最重要。黎阳离白马津三十里，新乡离盟津一百五十里。〈黎阳、新乡均属卫州。〉双方城垒可以遥望，早上动身，晚上便可能交战。两个渡口，敌人若突破一个，几天之内就能驰入成皋，所以对黄河以南来说魏也最重要。我愿用不远的事来说明。元和年间调集天下兵力，讨伐蔡、齐，驻扎作战五年，没有山东方面的忧患，因为能够得到魏地的支持。〈田弘正来归顺。〉前不久讨伐沧州，屯兵三年，没有山东方面的忧患，也因为得到魏地的支持。〈史宪诚来归顺。〉长庆初征讨赵地，一天内来自五个藩镇的兵往四方溃散，因为失去了魏地。〈田布死。〉前不久征讨赵地，也像长庆年间那样罢兵，因为同样失去了魏地。〈李听败。〉所以黄河以南和山东的安危轻重，常悬在魏地，这一点清楚可见。并非魏地势力强大才做到如此，是地形让它如此重要的。所以说，取得魏地是中策。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">下策是没有审势便出兵</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>最下策为浪战，不计地势，不审攻守是也。兵多粟多，驱人使战者，便于守；兵少粟少，人不驱自战者，便于战。故我常失于战，虏常困于守。山东之人，叛且三五世矣，今之后生所见，言语举止，无非叛也，以为事理正当如此，沉酣入骨髓，无以为非者。指示顺向，诋侵族脔，语曰叛去，酋酋起矣。至于有围急食尽，餤尸以战，以此为俗，岂可与决一胜一负哉。自十馀年来，凡三收赵，食尽且下。尧山败，〈郗尚书。〉赵复振；下博败，〈杜叔良。〉赵复振；馆陶败，〈李听。〉赵复振。故曰，不计地势，不审攻守，为浪战，最下策也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">浪战：</span>轻率地打仗。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">沉酣：</span>深陷、沉溺。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">族脔：</span>诛戮族人、分割其肉，极言报复残暴。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">酋酋：</span>作首领的纷纷起而响应，或形容群起。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">餤尸：</span>餤，tán，吃。此处极言围困之急，也反映作者对当地抵抗的书写立场。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">尧山、下博、馆陶：</span>唐代河北地名，杜牧举三次攻赵失利。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>最下等的策略是轻率出战，也就是不计较地势，不审查该攻该守。兵多粮多，驱使人上阵的，适合守；兵少粮少，人不用驱使便肯自行作战的，适合打。所以我方常在进攻中失利，对方却常在守城时陷于困境。山东人叛离朝廷已经三五代，如今年轻人看惯的言语举止无不是叛离朝廷的态度，以为道理本来就应当这样。他们习以为常，浸入骨髓，不认为有错。有人指点他们归顺，便会遭到斥辱、侵害，甚至家族被杀，肉被割开；说一声要叛离朝廷，聚众的人便纷纷而起。甚至有围得紧、粮吃完的时候，他们还能吃尸体作战。形成了这种风气，难道能靠赌一场胜负对付他们吗？十多年来，三次攻赵，都到粮尽将降的时候。尧山一败，〈郗尚书。〉赵地又振起；下博一败，〈杜叔良。〉赵地又振起；馆陶一败，〈李听。〉赵地又振起。故不计地势、不审攻守就打仗，叫轻率出战，是最下策。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库《樊川文集》卷一及《全唐文》卷七五四相同的标点录文，存序语、原有夹注。对读四部丛刊本《樊川文集》卷五电子录文，序「不当言」与「不当官」有别，后文「二十九年」与「一十九年」有别。正文取前者，读作自元和元年（806）起算，符合《罪言》通常系于大和八年（834）的年代。「黎阳、新卿」参四部丛刊录文校为「黎阳、新乡」。杜牧援引黄帝、蚩尤后夹注阪泉；《史记·五帝本纪》分叙阪泉与炎帝战、涿鹿与蚩尤战。文中的古地理、州名训诂和兵员统计属作者议论与叙述。</p><p>小标题为编者所加。词句注释与现代汉语译文为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%BD%AA%E8%A8%80_%28%E6%9D%9C%E7%89%A7%29">《樊川文集》《全唐文》所载《罪言》</a>：底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%A8%8A%E5%B7%9D%E6%96%87%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%BA%94">四部丛刊本《樊川文集》卷五</a>：对校录文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

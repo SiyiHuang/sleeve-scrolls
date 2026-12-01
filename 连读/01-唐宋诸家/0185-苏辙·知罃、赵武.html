@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>知罃、赵武 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">知罃、赵武</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第六篇</span></p>
+  <p class="book-intro">以晋国长期保持盟主地位为题，区别战胜诸侯和以克制维持联盟的能力。知罃在郑、楚之间不轻启决战，赵武在宋盟不争先。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>知罃疲楚服郑</span></a></li><li><a href="#section-002"><span>赵武于宋盟不争先</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">知罃疲楚服郑</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>齐桓公存三亡国，以属诸侯，其义多于晋文，然桓公没而齐乱，其后不能复伯。文公子孙世为盟主，二百馀年，与春秋相终始。其故何也？虽襄公、悼公之贤，齐所无有，然其所以保伯业而不失者，则有在也。伯者之盛，非能用兵以服诸侯之难，而能不用兵以服诸侯之为难耳。文公之后，前有知罃，后有赵武，皆能不用兵以服诸侯。此晋之所以不失伯也。悼公与楚争郑，三合诸侯之师，其势足以举郑而却楚。晋之群臣中行偃、栾黡之徒欲一战以服楚者众矣。惟知罃为中军将，知用兵之难，胜负之不可必，三与楚遇，皆迁延稽故，不与之战，卒以敝楚而服郑。此则知罃不用兵之功也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">知罃：</span>晋国执政，亦称荀罃、知武子。“罃”读 yīng。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">稽故：</span>拖延时日，寻找理由避免交战。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>齐桓公保全三个濒临灭亡的国家，以此团结诸侯。他做的合乎道义的事比晋文公更多，但齐桓一死，齐国内乱，此后不能恢复霸业。晋文公的子孙却世代做盟主，二百多年，一直到春秋结束。这是为什么？晋襄公、晋悼公的贤能，齐国固然没有，但晋国能长久维持霸业，还有另外的缘由。成就大霸业的难处在于不打仗也能使诸侯服从。晋文公之后，先有知罃，后有赵武，两人都能不用武力而使诸侯服从，因此晋国没有丢掉霸权。晋悼公跟楚国争郑，三次会集诸侯军队，兵势足可以攻取郑国、击退楚国。晋国群臣中，中行偃、栾黡一类想打一仗使楚屈服的人很多。只有中军主将知罃明白用兵艰难，胜负无法担保。他三次与楚方相遇，都延宕回避，避免交战，终于疲惫楚军而使郑国服从。这是知罃不用兵而取得的功劳。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">赵武于宋盟不争先</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>悼公死，平公立。平公非悼公比也，然能属任赵武。武尝与楚屈建合诸侯之大夫于宋，以求弭兵。赵武于此，有仁人之心二焉。方其未盟也，屈建衷甲将以袭武。武与叔向谋之，叔向曰：「以信召人，而以僭济之，人谁与之？安能害我？」武从其言。卒事，而楚不敢动。将盟，晋楚争先。叔向又曰：「诸侯归晋之德只，非归其尸盟也。子务德，无争先。」武亦从而先之。此二者，非仁人不能。何也，人将衷甲以袭我，我亦衷甲以待之，此势之所必至也。不幸不胜，无可言者。虽幸而胜，晋、楚之祸必自是始。晋为盟主，常先诸侯矣。晋未失诸侯，而楚求先之，若与之争，楚必不听，晋、楚之祸亦必自是始。然此二者，皆人情之所不能忍也。忍之近于弱，不忍近于强，而武能忍之。晋、楚不争，而诸侯赖之。故吾以为武有仁人之心二焉。凡晋之所以不失诸侯，而赵氏之所以卒兴于晋者，由此故也。《春秋》书宋之盟，实先晋而后楚，孔子亦许之欤！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">弭兵：</span>息止战争。宋之会见于《左传·襄公二十七年》。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">衷甲：</span>把铠甲穿在衣袍里面。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">尸盟：</span>主持盟誓，在礼仪上居首。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>晋悼公死后，晋平公即位。平公比不上悼公，却能委任赵武。赵武与楚国屈建在宋国会集各国大夫，商议停止战争。赵武有两件事显示他具有仁厚的心。还没盟誓，屈建暗穿铠甲，打算袭击赵武。赵武找叔向商量。叔向说，以信用召集众人，却用欺诈来实现图谋，谁会同他合作？他怎么伤得了我们？赵武照他的话做，事情结束，楚人果然没有下手。将举行盟誓时，晋楚争先。叔向又说，各国归附的是晋国的德行，只是如此；谁主持盟誓并不重要。请您务求德行，别争先。赵武又听从，使楚排在前。这两件事，只有仁厚的人能做到。有人暗穿铠甲将袭击我，我也暗穿铠甲防备，是通常会发生的事。战败自然无话可说；即使侥幸取胜，从此晋楚就结下祸患。晋是盟主，从来排在诸侯之前，诸侯还没离心，楚国要争第一，晋若相争，楚必不肯退让，两个国家的祸患也从此开始。可是这两件事都难以忍让。忍让看起来像弱，不忍让看起来像强，赵武却都忍下。晋楚不争，各国都得到好处。我因此认为赵武这两处有仁人之心。晋国不失诸侯，赵氏最终也在晋国兴盛，都有这个缘由。《春秋》记载宋盟，实际把晋写在楚之前，大概孔子也赞许晋的做法吧！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>《历代论》电子本作“皆能不用兵以服诸矣”，据四库本《栾城后集》卷七补正为“皆能不用兵以服诸侯”。四库本“晋为盟主，尝先诸侯矣”，底本作“常”。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B701#%E7%9F%A5%E7%BD%83%E3%80%81%E8%B6%99%E6%AD%A6">《历代论》卷1·知罃、趙武</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B707">《栾城后集》卷7</a>：四库全书本，参校篇目及正文</li><li><a href="https://ctext.org/chun-qiu-zuo-zhuan/xiang-gong/zh">《左传·襄公二十七年》</a>：参校篇中所引典籍。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

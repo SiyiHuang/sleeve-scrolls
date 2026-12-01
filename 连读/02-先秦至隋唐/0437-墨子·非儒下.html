@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="墨翟及墨家后学"/>
+<title>墨子·非儒下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">墨子·非儒下</h1>
+  <p class="book-meta">先秦　墨翟及墨家后学<span class="book-subtitle">第三十九篇</span></p>
+  <p class="book-intro">墨家从丧礼、婚礼和命定论入手，继而反驳儒者关于服古、述而不作和被问才答的主张。末尾有关孔子及弟子的一组故事属于论争材料，须与别传史料对读。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从丧制与婚礼批评亲疏尊卑</span></a></li><li><a href="#section-002"><span>命定论及儒者谋生的指责</span></a></li><li><a href="#section-003"><span>穿古服、说古话，能否使人成仁</span></a></li><li><a href="#section-004"><span>战法礼让与为臣主动进谏</span></a></li><li><a href="#section-005"><span>以晏子之言指斥孔子</span></a></li><li><a href="#section-006"><span>孔子行事与弟子的责任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从丧制与婚礼批评亲疏尊卑</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>儒者曰：「亲亲有术，尊贤有等。」言亲疏尊卑之异也。其礼曰：「丧父母三年，妻、后子三年，伯父、叔父、弟兄、庶子其，戚族人五月。」若以亲疏为岁月之数，则亲者多而疏者少矣，是妻、后子与父同也。若以尊卑为岁月数，则是尊其妻子与父母同，而亲伯父、宗兄而卑子也。逆孰大焉？其亲死，列尸弗敛，登屋，窥井，挑鼠穴，探涤器，而求其人焉。以为实在，则戆愚甚矣。如其亡也，必求焉，伪亦大矣。</p><p>取妻身迎，祗褍为仆，秉辔授绥，如仰严亲。昏礼威仪，如承祭祀。颠复上下，悖逆父母，下则妻子，妻子上侵。事亲若此，可谓孝乎？儒者迎妻：妻之奉祭祀，子将守宗庙，故重之。应之曰：此诬言也。其宗兄守其先宗庙数十年，死，丧之其，兄弟之妻奉其先之祭祀，弗服。则丧妻子三年，必非以守奉祭祀也。夫忧妻子，以大负絫，有曰：「所以重亲也。」为欲厚所至私，轻所至重，岂非大奸也哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">其：</span>丧期语。同「期」，读 jī，一年。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">后子：</span>承继宗祧的嫡长子。「庶子」与之相对。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">敛：</span>装殓尸体。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">祗褍：</span>底本作此，另本作「袨端」。按盛装、端服理解。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">秉辔授绥：</span>握住马缰，把上车时所牵引的绳带递给新娘。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">昏礼：</span>古「婚礼」也作「昏礼」。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>儒者说：「亲爱亲属有准则，尊敬贤者有等级。」这是说亲近、疏远、尊贵、卑下都有区别。他们的礼制说：「为父母守丧三年，为妻子和继承宗祧的儿子守丧三年；为伯父、叔父、兄弟和庶子守丧一年；为关系较亲的族人守丧五个月。」如果按照关系亲疏定守丧月数，那么越亲近越久，越疏远越短。这样看，妻子、继承宗祧的儿子竟跟父亲一样亲近。如果按地位尊卑确定月数，便是尊敬妻儿如同尊敬父母，同时又亲近伯父、同宗兄长而看轻自己的儿子。哪里有比这更颠倒的事？亲属去世了，把尸体陈放而不入殓，爬上屋顶，向井里窥看，挑开鼠洞，探查洗涤用的器具，要寻找那个死去的人。如果认为这人真在那里，那就愚蠢透顶；如果知道他已经死了仍非找不可，便是极大的虚伪。</p><p>娶妻时要亲自去迎接。新郎穿着盛装充当车夫，手执马缰、把绳带递给新娘，好像敬奉尊严的双亲。婚礼的举止礼节，好像陈设祭祀一样严重。这样岂不把上下颠倒而悖逆父母？父母被降到妻儿的地位，妻儿上侵父母的地位。这样侍奉父母，能叫孝吗？儒者解释亲迎说，妻子主持祭祀，儿子将守宗庙，所以礼遇他们。我回答，这是虚妄之言。同宗兄长守祖先宗庙几十年，死了才为他服丧一年；兄弟的妻子主持祖先的祭祀，死了却并不替她服丧。那么为妻子和继承宗祧的儿子守丧三年，一定不是因为他们主持祭祀、守宗庙。担忧妻子儿女，受这很大的拖累，却说「这是为了尊重父母」，其实是想厚待自己最偏爱的人而轻待最该郑重的人，这不正是大奸吗？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">命定论及儒者谋生的指责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有强执有命以说议曰：「寿夭贫富，安危治乱，固有天命，不可损益。穷达赏罚，幸否有极，人之知力，不能为焉。」群吏信之，则怠于分职；庶人信之，则怠于从事。不治则乱，农事缓则贫，贫且乱政之本，而儒者以为道教，是贼天下之人者也。</p><p>且夫繁饰礼乐以淫人，久丧伪哀以谩亲，立命缓贫而高浩居，倍本弃事而安怠彻。贪于饮食，惰于作务，陷于饥寒，危于冻馁，无以违之。是苦人气，鼸鼠藏，而羝羊视，贲彘起。君子笑之，怒曰：「散人，焉知良儒！」夫夏乞麦禾，五谷既收，大丧是随，子姓皆从，得厌饮食，毕治数丧，足以至矣。因人之家以为翠，恃人之野以为尊，富人有丧，乃大说喜，曰：「此衣食之端也。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">极：</span>预定的准限。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">缓贫：</span>把贫困问题放置不急于处理。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">鼸鼠：</span>鼸读 xiàn，用来摹写鼠藏伏的样子。底本首字原用 U+2A57C，这里依光绪十九年鸿文书局本写作「鼸」。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">羝羊：</span>公羊。「羝」读 dī。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">得厌饮食：</span>厌通「餍」，饱足。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">翠：</span>此处训释有疑，试按凭他人资源取得外表体面解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人坚执命定之说，辩说道：「长寿夭折、贫穷富裕、安定危急、天下治乱，本来都有天命，不能增减。穷困显达、奖赏惩罚、幸运不幸都有定数，不是人的智力或劳力可以改变的。」官吏相信它，就懈怠各自的职责；百姓相信它，就懈怠各自的工作。不治政则国乱，耽误农时则百姓贫困。贫穷加上混乱，本是败坏政事的根源，儒者却用这一套话作道理教人。这是在残害天下的人。</p><p>他们又铺张礼仪音乐以惑乱人，长期居丧、假装悲哀以欺骗亲人；提出定命说，把贫困放着不管，居处高傲；背离根本、抛弃劳动，安于怠惰放逸。贪图吃喝，怠于劳作，陷于饥寒，受到冻饿威胁，却无从避开。这等人气息困窘，好像鼠一样藏着，又像公羊瞪着，像受惊的猪一样跳起来。君子笑他，他便生气地说：「你一个不务正业的人，怎知道什么是好儒者！」他们夏天乞求麦、禾，等五谷收完了，就追随有大丧的人家，子弟亲属都跟着去，得到足够的饮食；办完几场丧事，也就足以过活。靠别人家取得体面，倚仗别人田野出产讨取尊贵。听说富贵人家有丧事，便特别兴奋，说：「这就是我们衣食的来源呀！」</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">穿古服、说古话，能否使人成仁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>儒者曰：「君子必古服言，然后仁。」应之曰：所谓古之服言者，皆尝新矣，而古人服之、言之，则非君子也。然则必法非君子之服，言非君子之言，而后仁乎？</p><p>又曰：「君子循而不作。」应之曰：古者羿作弓，伃作甲，奚仲作车，巧垂作舟。然则今之鲍、函、车、匠皆君子也，而羿、伃、奚仲、巧垂皆小人邪？且其所循，人必或作之，然则其所循皆小人道也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">古服言：</span>穿古服、说古语。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">伃：</span>和羿、奚仲、巧垂一起列为古代器物的创造者，另有传本写作「杼」。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">鲍、函、车、匠：</span>鲍指治皮者，函指制甲者，车指制车者，匠指制木器者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>儒者说：「君子必须穿古代的衣服，说古代的话，然后才有仁德。」我回答，所谓古代的服饰和语言，都曾经是新的事物。那时候的人穿这衣、说这话，按照你们的主张，就不成其为君子。难道必须模仿不是君子的人穿过的衣服、说过的话，然后才有仁德吗？</p><p>他们又说：「君子只遵循已有的作法，不自行创制。」我回答，从前羿造弓，伃造甲，奚仲造车，巧垂造船。照你们的说法，现在制作皮革、做铠甲、做车和做木器的工匠都是君子，而羿、伃、奚仲、巧垂全是小人吗？何况他们所遵循的作法，一定曾有某个创造它的人。这样，他们所遵循的岂不都是小人的办法？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">战法礼让与为臣主动进谏</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>又曰：「君子胜不逐奔，揜函弗射，强则助之胥车。」应之曰：若皆仁人也，则无说而相与。仁人以其取舍是非之理相告，无故从有故也，弗知从有知也，无辞必服，见善必迁，何故相与？若两暴交争，其胜者欲不逐奔，揜函弗射，施则助之胥车，虽尽能犹且不得为君子也。意暴残之国也，圣将为世除害，兴师诛罚，胜将因用儒术令士卒曰：「毋逐奔，揜函勿射，施则助之胥车。」暴乱之人也得活，天下害不除，是为群残父母而深贼世也，不义莫大焉。</p><p>又曰：「君子若钟，击之则鸣，弗击不鸣。」应之曰：夫仁人事上竭忠，事亲得孝，务善则美，有过则谏，此为人臣之道也。今击之则鸣，弗击不鸣，隐知豫力，恬漠待问而后对，虽有君亲之大利，弗问不言。若将有大寇乱，盗贼将作，若机辟将发也，他人不知，己独知之，虽其君亲皆在，不问不言，是夫大乱之贼也。以是为人臣不忠，为子不孝，事兄不弟，交遇人不贞良。夫执后不言之朝，物见利使，己虽恐后言，君若言而未有利焉，则高拱下视，会噎为深，曰：「惟其未之学也。」用谁急，遗行远矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">逐奔：</span>追击逃敌。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">揜函：</span>字有异说。揜通「掩」，函为甲，译文暂取甲衣遮护义。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">胥车：</span>疑有借字。全句依旧说与本文同义互见，理解为遇敌车受阻而协助推行。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">机辟：</span>待发的机械机关。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">会噎：</span>语义难明，依上下文作沉吟语塞、故示深沉解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>他们又说：「君子打了胜仗不追击逃兵，不射杀甲衣掩护下的人；对方车子受阻，就帮助推车。」我回答，如果两边都是仁人，本没有理由彼此交战。仁人拿取舍是非的道理相告，没有根据的一方听从有根据的一方，不知道的一方听从知道的一方；说不出理由就服从，看见好的就向它学习，何必交战？如果两个暴虐的国家相争，获胜的一方想做到不追逃兵，不射甲衣掩护下的人，并帮助行进不便的敌车，即使全办到，也还算不得君子。即便碰上暴虐残害百姓的国家，圣人要替天下除害，兴兵加以惩罚，获胜之后却照儒者的办法对士兵说：「不要追击逃敌，不要射杀甲衣掩护下的人，对方车子行动不便，就帮着推车。」这样作乱的人活了下来，天下的祸害不能除去，就等于使许多人的父母遭到残害、给世间带来深重的灾难，没有比这更不义的。</p><p>他们又说：「君子就像钟，敲就响，不敲便不响。」我回答，仁人事奉君主尽忠，奉养双亲尽孝，遇到好事务必赞美，看见过失就进谏，这是臣子的行为准则。如今一敲才响、不敲不响，藏起自己的知识，保留自己的力量，冷冷淡淡等别人发问才应答，即使事关君主和亲人的大利益，没被问及也不说。譬如大寇将作乱，盗贼就要动手，像机关即将发动，别人都不知道而自己知道，主君和双亲虽都在，也不问不说，这种人就是造成大乱的祸害。这样做臣子不忠，做儿子不孝，侍奉兄长不敬，和别人交往不诚实、不善良。有这种等人先问才开口的人在朝中，见有好处才行事，唯恐说晚了；君主若问到对他没有好处的事，他就拱起双手、眼睛往下看，以语塞装作深沉，说：「这一样我没有学过。」他哪里肯急别人所急？他的所作所为离应有的行为太远了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">以晏子之言指斥孔子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫一道术学业，仁义也。皆大以治人，小以任官，远用徧施，近以修身，不义不处，非理不行，务兴天下之利，曲直周旋，利则止，此君子之道也。以所闻孔丘之行，则本与此相反谬也。齐景公问晏子曰：「孔子为人何如？」晏子不对，公又复问，不对。景公曰：「以孔丘语寡人者众矣，俱以为贤人也。今寡人问之，而子不对，何也？」晏子对曰：「婴不肖，不足以知贤人。虽然，婴闻所谓贤人者，入人之国，必务合其君臣之亲，而弭其上下之怨。孔丘之荆，知白公之谋，而奉之以石乞，君身几灭，而白公僇。婴闻贤人得上不虚，得下不危，言听于君必利人，教行下必于上，是以言明而易知也，行易而易从也，行义可明乎民，谋虑可通乎君臣。今孔丘深虑同谋以奉贼，劳思尽知以行邪，劝下乱上，教臣杀君，非贤人之行也。入人之国，而与人之贼，非义之类也。知人不忠，趣之为乱，非仁义之也。逃人而后谋，避人而后言，行义不可明于民，谋虑不可通于君，臣婴不知孔丘之有异于白公也，是以不对。」景公曰：「呜呼！贶寡人者众矣，非夫子，则吾终身不知孔丘之与白公同也。」</p><p>孔丘之齐，见景公。景公说，欲封之以尼谿，以告晏子。晏子曰：「不可。夫儒，浩居而自顺者也，不可以教下；好乐而淫人，不可使亲治；立命而怠事，不可使守职；宗丧循哀，不可使慈民；机服勉容，不可使导众。孔丘盛容修饰以蛊世，弦歌鼓舞以聚徒，繁登降之礼以示仪，务趋翔之节以观众，博学不可使议世，劳思不可以补民，絫寿不能尽其学，当年不能行其礼，积财不能赡其乐，繁饰邪术以营世君，盛为声乐以淫遇民，其道不可以期世，其学不可以导众。今君封之，以利齐俗，非所以导国先众。」公曰：「善。」于是厚其礼，留其封，敬见而不问其道。孔丘乃志怒于景公与晏子，乃树鸱夷子皮于田常之门，告南郭惠子以所欲为，归于鲁。有顷，闲齐将伐鲁，告子贡曰：「赐乎！举大事于今之时矣。」乃遣子贡之齐，因南郭惠子以见田常，劝之伐吴，以教高、国、鲍、晏，使毋得害田常之乱，劝越伐吴。三年之内，齐吴破国之难，伏尸以言术数，孔丘之诛也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">白公：</span>白公胜，楚国公族。石乞是其部属。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">尼谿：</span>齐国地名，另有录本作「尼溪」。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">趋翔：</span>礼仪所规定的快速行走与展臂从容而行的步态。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">鸱夷子皮：</span>通常见于范蠡传说，本文所指及其事迹不宜径据为史实。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">田常：</span>齐国大臣，亦作田成子。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">高、国、鲍、晏：</span>齐国四个大族。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>诸种立身行道的学问，贯通它们的是仁义。大的方面用来治理人，小的方面用来担任具体官职，用于远处能普遍施行，用于身边则以之修养自身；不义不居，不合道理不做，致力于增进天下的利益，斟酌曲直而往来施行，达到利人的目的就止。这是君子之道。就我们所听说的孔丘行事看，他从根本上与这些准则相反。齐景公问晏子：「孔子为人怎样？」晏子不答，景公又问，还是不答。景公说：「向我谈孔丘的人很多，都觉得他是贤人。我今天问你，你却不回答，为什么？」晏子回答：「我晏婴不才，未必识得贤人。不过，我听说所谓贤人，到别国一定致力于使该国君臣相亲，并消解上下的怨恨。孔丘到楚国，知道白公的谋划，还把石乞引荐给他，君主几乎因此丧命，白公也被戮杀。我听说贤人与君主亲近，不会虚伪；与臣民接近，不会给他们带来危险。他的话若为君主听取，一定造福人民；他的教导在下推行，一定合于君上之道。因此，说的话明白易懂，做的事容易跟从。行义可以向百姓公开，谋划可以让君臣知道。现在孔丘深谋合议以扶助乱贼，费尽心力施行邪事，劝在下者作乱于上，教臣子杀害君主；这不是贤人的行为。到了别人的国家，就同该国的乱臣结交，这一类行为不合义。明知别人不忠，还催促他作乱，也不符合仁义。躲开别人再谋划，避开人群再开口，行动的不义不能让百姓明白，谋虑不能告知君主。我看不出孔丘与白公有什么分别，所以不回答。」景公说：「唉，进言给我的人多了，要不是先生，我一辈子都不能知道孔丘和白公是同类。」</p><p>孔丘到齐国见景公。景公很高兴，想把尼溪封给他，就告诉晏子。晏子说：「不能这样。儒者放任自安，只顺从自己的心意，不能让他们教导百姓；喜爱音乐而惑乱他人，不能让他们亲理政务；讲定命而怠于办事，不能让他们守职；崇尚丧礼，一味悲哀，不能让他们爱护百姓；讲究服饰、刻意装点容貌，不能让他们引导民众。孔丘盛饰容貌迷惑世人，弹弦歌唱、击鼓舞蹈招聚弟子，把登降进退的礼节弄得繁琐来显示仪容，讲究趋步和翔行的规矩来给大家观看。博学的内容无法用来议论世事，费心的问题无法用来帮助民众。好几辈子的寿命学不完这些学问，用尽壮年精力也实行不了这些礼节，积累许多财物也供不起这些音乐。他们繁饰邪术以营求当世的君主，大张声乐以迷惑所遇到的百姓。他们的道不能适合时世，他们的学问不能引导大众。现在您封赏他，想要使齐国风俗得益，这可不是引导国家、为民众作表率的办法。」景公说：「好。」于是只加厚礼遇而搁置封赏，恭敬接见而不问他的学说。孔丘怨恨景公和晏子，便使鸱夷子皮依附田常，告诉南郭惠子自己想做的事，就回鲁国。过了些时日，听说齐国将攻打鲁国，便对子贡说：「赐啊，现在可以干大事了。」于是让子贡入齐，经由南郭惠子见到田常，劝他攻打吴国，并设法使高、国、鲍、晏各族无法阻挡田常作乱，又劝越国攻打吴国。三年内，齐、吴遭受国家被打破的灾难，尸横遍地，是孔丘用游说权谋造成的祸害。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">孔子行事与弟子的责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔丘为鲁司寇，舍公家而于季孙，季孙相鲁君而走，季氏与邑人争门关，决植。</p><p>孔丘穷于蔡陈之闲，藜羹不糂。十日，子路为享豚，孔丘不问肉之所由来而食。褫人衣以酤酒，孔丘不问酒之所由来而饮。哀公迎孔丘，席不端弗坐，割不正弗食。子路进，请曰：「何其与陈蔡反也？」孔丘曰：「来，吾语女。曩与女为苟生，今与女为苟义。」夫饥约则不辞妄取以活身，赢饱则伪行以自饰。污邪诈伪，孰大于此？</p><p>孔丘与其门弟子闲坐，曰：「夫舜见瞽叟就然，此时天下圾乎！周公旦非其人也邪？何为舍亓家室而托寓也？」孔丘所行，心术所至也。其徒属弟子皆效孔丘，子贡、季路辅孔悝乱乎卫，阳虎乱乎齐，佛肸以中牟叛，桼雕刑残，莫大焉。夫为弟子，后生其师，必修其言，法其行，力不足、知弗及而后已。今孔丘之行如此，儒士则可以疑矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">司寇：</span>古代掌刑狱的官职。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">糂：</span>羹中调入米粒。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">褫：</span>夺下，读 chǐ。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">苟生：</span>分别指苟且保全生命、苟且遵行礼义，后者带讽刺。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">佛肸：</span>晋国中牟宰，佛肸读 bì xī。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔丘做鲁国司寇，抛开鲁君的公室，投向季孙家。季孙辅相鲁君而又奔走离去，季氏同邑人争夺门关，折断了门柱。</p><p>孔丘困在陈、蔡之间，野菜羹里都没米。过了十天，子路拿小猪肉做食物，孔丘不问肉是从哪里来的便吃了。有人取走别人的衣服换酒，孔丘不问酒从哪里来便喝了。鲁哀公迎接孔丘时，席不端正他不坐，肉割得不齐整他不吃。子路上前问：「怎么跟在陈、蔡之间的情形正相反？」孔丘说：「来，我告诉你。先前同你只求保命，现在同你姑且讲一讲礼义。」饥饿穷困，就不推辞来路不正的东西，用来保全自己；吃得饱、有了余裕，就以假装合礼的行动修饰自己。还有比这更污邪欺诈吗？</p><p>孔丘同弟子闲坐，说：「舜谦恭地就见瞽叟，当时天下该有多危急啊！莫非周公旦并不是人们说的那种人吗？为什么离开自己的家室寄居在外呢？」孔丘所行，就是他的心术所在。他的弟子都效仿老师：子贡和季路扶助孔悝在卫国作乱，阳虎在齐国作乱，佛肸据中牟反叛，漆雕受到残害肢体的刑罚。没有再严重的了。做弟子的，比老师出生晚，一定要修习他的话、效法他的行为，直到力量不足、智慧赶不上才停。如今孔丘的行为是这样，儒士就值得怀疑了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>取维基文库《墨子·非儒下》第三十九篇全部现存正文。《非儒上》已佚，本册范围依指南只收下篇。参看中国哲学书电子化计划同篇与孙诒让《墨子闲诂》。底本「祗褍为仆」，中国哲学书电子化计划作「袨端为仆」；本册保存底本，按礼服和代作车夫的上下文释读。底本「弗服」与该录本「弗散」不同，取「弗服」，因正论丧服。正文「强则助之胥车」与本段后文「施则助之胥车」不同，按扶助受阻之车暂译。</p><p>篇中孔丘参与白公之谋、授意子贡引起齐吴战乱等，是墨家文本转述的指控。传世史书记白公胜之乱在鲁哀公十六年，同年孔子已卒；《墨子》所录晏子对话还涉及晏子生平年代，不能把人物对话当作同时代现场记录。</p><p>分节标题为编者所加。本册词句注释与今译为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%A2%A8%E5%AD%90/%E9%9D%9E%E5%84%92%E4%B8%8B">维基文库《墨子·非儒下》</a>：现存全篇</li><li><a href="https://ctext.org/mozi/anti-confucianism-ii/zhs">中国哲学书电子化计划《墨子·非儒下》</a>：参校部分异文</li><li><a href="https://ctext.org/mozi-jiangu/fei-ru-xia/zh">孙诒让《墨子闲诂·非儒下》</a>：查旧注与训释</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%93%80%E5%85%AC">维基文库《左传·哀公》</a>：十六年有关孔丘卒与白公作乱的记载</li><li><a href="https://www.shidianguji.com/character/%F0%AA%95%BC">识典古籍「鼸」异体字与《墨子》引例</a>：对校「鼸鼠」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

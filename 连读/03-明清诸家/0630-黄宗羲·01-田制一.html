@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="黄宗羲"/>
+<title>田制一 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">田制一</h1>
+  <p class="book-meta">明末清初　黄宗羲<span class="book-subtitle">《田制》组篇之 1／3</span></p>
+  <p class="book-intro">本篇属于指南所列《田制》。从「先从薄赋论起」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>田制一 · 先从薄赋论起</span></a></li><li><a href="#section-002"><span>田制一 · 军费加税如何留到后代</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">田制一 · 先从薄赋论起</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者禹则壤定赋，《周官》体国经野，则是夏之所定者，至周已不可为准矣。当是时，其国之君，于其封疆之内田土之肥瘠，民口之众寡，时势之迁改，视之为门以内之事也。井田既坏，汉初十五而税一，文、景三十而税一，光武初行什一之法，后亦三十而税一。盖土地广大，不能缕分区别，总其大势，使瘠土之民不至于甚困而已。是故合九州之田，以下下为则，下下者不困，则天下之势相安，吾亦可无事于缕分区别，而为则壤经野之事也。夫三十而税一，下下之税也，当三代之盛，赋有九等，不能尽出于下下，汉独能为三代之所不能为者，岂汉之德过于三代欤？古者井田养民，其田皆上之田也。自秦而后，民所自有之田也。上既不能养民，使民自养，又从而赋之，虽三十而税一，较之于古亦未尝为轻也。</p><p>至于后世，不能深原其本末，以为什一而税，古之法也，汉之省赋，非通行长久之道，必欲合于古法。九州之田，不授于上而赋以什一，则是以上上为则也。以上上为则，而民焉有不困者乎？汉之武帝，度支不足，至于卖爵、贷假、榷酤、算缗、盐铁之事无所不举，乃终不敢有加于田赋者，彼东郭咸阳、孔仅、桑弘羊，计虑犹未熟与？然则什而税一，名为古法，其不合于古法甚矣。而兵兴之世，又不能守其什一者，其赋之于民，不任田而任用，以一时之用制天下之赋，后王因之。后王既衰，又以其时之用制天下之赋，而后王又因之。呜呼！吾见天下之赋日增，而后之为民者日困于前。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">则壤定赋：</span>按土壤情况确定赋税，联系《尚书·禹贡》的分等叙述。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">体国经野：</span>规划国都与田野，语出《周礼》序官。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">下下、上上：</span>九等中的最下一等、最上一等。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">贷假、榷酤、算缗：</span>贷假为贷借官家财物，榷酤为官府专卖酒，算缗为按财产征税。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">东郭咸阳、孔仅、桑弘羊：</span>汉武帝时期参与盐铁、财政事务的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从前禹按照土质等级定赋，《周官》讲划定国都和田野的界域，可见夏代定下的办法到了周代已经不能照办。那时，一国之君视封疆内土地的肥瘠、人口的多寡、时势的改变为自家门里的事。井田废坏以后，汉初每十五份征一份，文帝、景帝每三十份征一份，光武帝起初每十份征一份，后来也每三十份征一份。这是因为国土广大，无法逐一细分，只能统看大势，使贫瘠地区的百姓不至于太困苦。因此，把九州的田地合起来，以最差一等为定税的标准，最差地区的人生活不困，天下就能相安，也不必一一分别土壤、重新划定田野。三十份征一份不过是最下等田地的税率。夏商周最盛时，税赋有九等，不能全按最下一等征收，难道是汉代比夏商周的德政更好吗？古代井田用公家的土地养民。秦以后，土地由民众自己经营和占有，在上者不能供养百姓，要百姓自己养活自己，还对他们征税。这样，即便三十分取一，比古代也未见得轻。</p><p>到了后代，人们不深究这种沿革，以为十份征一份是古法，汉代轻赋不可长期通行，一定要回到古法。天下的田并非由公家分给百姓，若仍照十分取一，就是把最好一等的负担施到所有田地。如此一来，百姓哪里能不困苦？汉武帝财政不够用，卖爵、贷借官财、卖酒专营、征收财产税、官营盐铁，无一不办，到底还不敢加田赋，难道东郭咸阳、孔仅、桑弘羊谋划得不够周密吗？因此，十取其一名为古法，实际和古法已有很大差别。到战事起来，连十取其一也守不住，向人民征赋全看要用多少，不管田地能出多少。前朝为一时开支定下全国税额，后来的君主沿用。后来这个政权衰弱，又为当时的开支增加全国税额，此后的君主又沿用。唉，我所看到的是天下税赋一天比一天重，后世人民也一天比前人更困苦。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">田制一 · 军费加税如何留到后代</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>儒者曰：井田不复，仁政不行，天下之民始敝敝矣。孰知魏、晋之民又困于汉，唐、宋之民又困于魏、晋？则天下之害民者，宁独在井田之不复乎！今天下之财赋出于江南，江南之赋至钱氏而重，宋未尝改；至张士诚而又重，有明亦未尝改。故一亩之赋，自三斗起科至于七斗，七斗之外，尚有官耗私增。计其一岁之获，不过一石，尽输于官，然且不足。乃其所以至此者，因循乱世苟且之术也。吾意有王者起，必当重定天下之赋；重定天下之赋，必当以下下为则而后合于古法也。</p><p>或曰：三十而税一，国用不足矣。夫古者千里之内，天子食之，其收之诸侯之贡者，不能十之一。今郡县之赋，郡县食之不能十之一，其解运至于京师者十之九。彼收其十一者尚无不足，收其十九者而反忧之乎！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">钱氏：</span>唐末五代的吴越政权，以钱镠开国，辖今江浙一带。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">张士诚：</span>元末据有苏州及江南部分地区的割据者。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">起科：</span>开始按定额征税。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">官耗私增：</span>官府征收时加取的折耗与经手人私自增收。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">十、十一、十九：</span>此处「十一」与「十九」分别指十分之一、十分之九。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>儒者说，井田不恢复，仁政就不能施行，人民从此疲敝。可谁又想到，魏晋人民的困苦比汉代深，唐宋人民的困苦又比魏晋深？由此看来，天下残害百姓的原因，岂止井田不能恢复这一件？今天天下财政收入取自江南。江南赋税在钱氏吴越时加重，宋朝没有改；到张士诚时又加重，明朝也未改。每亩赋税起征时是三斗，后来竟到七斗。七斗以外，还有官府征收的损耗和经手人私自增加的数额。算起来，一年收成不过一石，全送给官府还不够。这是后代沿袭乱世权宜征敛造成的。我看，若有能统一天下的王者兴起，一定该重定全国田赋。重定田赋，必须以最下一等田为标准，才能符合古法的用意。</p><p>有人说，三十取一，国家的开支就不够了。古代天子使用方圆千里的王畿的收入，向诸侯收的贡赋不到十分之一。如今郡县征赋，本地能用的不到十分之一，解送到京师的竟有十分之九。从前收十分之一尚且不愁不足，现在收十分之九反倒怕不够吗？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《田制一》。</p><p>组篇导读　《田制》三篇依次讨论税率如何形成、怎样分田，以及怎样按产出和地力定税。黄宗羲以明代的屯田和税役为据，重新衡量古代井田可以取法的部分。</p><p>组篇校读　底本采用维基文库《明夷待访录》录文，转为简体并调整引号与分段；保留有训诂意义的旧字。收录《田制一》《田制二》《田制三》全篇。注释与今译为组篇新编。</p><p>三篇按底本次序合收。海山仙馆本「重定天下之赋」「授田于民」「陆贽」可订底本「复位」「援田」「陆赞」；「虽三十而税」据海山仙馆本补「一」。魏晋与汉、唐宋与魏晋的并举，依文意重断标点。组篇保留「一万七千三十二万」等旧式数字和作者所列税额、田额；有关因果和比例是黄宗羲的论证，个别数率为约数。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84#%E7%94%B0%E5%88%B6">维基文库《明夷待访录·田制》</a>：录文底本</li><li><a href="https://simplelits.com/books/classical/classical-03881-%E6%98%8E%E5%A4%B7%E5%BE%85%E8%AE%BF%E5%BD%95/10">SimpleLits《明夷待访录·田制》</a>：公版原文简体录文，核对篇章及字句</li><li><a href="https://www.shidianguji.com/book/CADAL01020691/chapter/1kzwzeugyox6x">《海山仙馆丛书》本《明夷待访录》</a>：道光丁未镌本，识典古籍影像及录文</li><li><a href="https://zh.wikisource.org/wiki/孟子/滕文公上">《孟子·滕文公上》</a>：贡、助、彻三代田制</li><li><a href="https://zh.wikisource.org/wiki/周禮/地官司徒">《周礼·地官司徒》</a>：大司徒授田和休耕的分类</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

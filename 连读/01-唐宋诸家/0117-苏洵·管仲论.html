@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏洵"/>
+<title>管仲论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">管仲论</h1>
+  <p class="book-meta">北宋　苏洵</p>
+  <p class="book-intro">齐桓公因管仲而称霸，却在管仲死后陷入内乱。苏洵追问这位贤相在生前还能做什么，并拿晋国和汉初的任相经验作比。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>齐国的治乱从何而起</span></a></li><li><a href="#section-002"><span>管仲临终所言有何不足</span></a></li><li><a href="#section-003"><span>晋国凭什么延续霸业</span></a></li><li><a href="#section-004"><span>怎样才算尽到大臣的责任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">齐国的治乱从何而起</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>管仲相桓公，霸诸侯，攘戎狄，终其身齐国富强，诸侯不叛。管仲死，竖刁、易牙、开方用，桓公薨于乱，五公子争立，其祸蔓延，讫简公齐无宁岁。夫功之成，非成于成之日，盖必有所由起。祸之作，不作于作之日，亦必有所由兆。则齐之治也，吾不曰管仲，而曰鲍叔，及其乱也，吾不曰竖刁、易牙、开方，而曰管仲。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">相桓公：</span>担任齐桓公的国相。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">竖刁：</span>亦作竖貂，桓公的宠臣。易牙以厨艺受宠，开方原是卫国公子。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">五公子争立：</span>桓公死后，诸公子争夺君位。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">简公：</span>齐简公。作者以其被杀收束这一连串政治祸乱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>管仲担任齐桓公的国相，使齐桓公称霸于诸侯、驱逐戎狄。直到管仲去世，齐国一直富强，诸侯也没有背叛。管仲一死，竖刁、易牙、开方受到任用，桓公在内乱中死去，五位公子争夺君位，祸患不断蔓延，直到简公时，齐国没有过上太平日子。功业的完成，总有早先的起因，完成之日并非它的开端。祸事的发作，也必有早先的征兆，发作之日并非它的开端。因此说到齐国的治理，我把功劳归于举荐管仲的鲍叔，而说到齐国的混乱，我把责任归于管仲。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">管仲临终所言有何不足</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>何则？竖刁、易牙、开方三子，彼固乱人国者，顾其用之者，桓公也。夫有舜而后知放四凶，有仲尼而后知去少正卯。彼桓公何人也？顾其使桓公得用三子者，管仲也。仲之疾也，公问之相。当是时也，吾以仲且举天下之贤者以对，而其言乃不过曰竖刁、易牙、开方三子非人情，不可近而已。呜呼！仲以为桓公果能不用三子矣乎？仲与桓公处几年矣，亦知桓公之为人矣乎，桓公声不绝乎耳，色不绝乎目，而非三子者则无以遂其欲。彼其初之所以不用者，徒以有仲焉耳。一日无仲，则三子者可以弹冠相庆矣。仲以为将死之言，可以絷桓公之手足耶？夫齐国不患有三子，而患无仲。有仲则三子者，三匹夫耳。不然，天下岂少三子之徒？虽桓公幸而听仲，诛此三人，而其馀者，仲能悉数而去之邪？呜呼！仲可谓不知本者矣。因桓公之问，举天下之贤者以自代，则仲虽死，而齐国未为无仲也，夫何患？三子者，不言可也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">放四凶：</span>舜放逐四个恶人，见《尚书·舜典》等。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">少正卯：</span>孔子诛少正卯是《荀子·宥坐》等所传故事，其史实可信度有争议。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">弹冠相庆：</span>弹去帽上的尘土，互相庆贺将得官位。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">絷：</span>捆缚。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为什么这样说？竖刁、易牙、开方三人当然都是能使人家国家大乱的人，可任用他们的是桓公。有舜那样的人，才懂得放逐四凶。有孔子那样的人，才懂得除掉少正卯。桓公是什么样的人呢？究其根由，使桓公有机会任用这三个人的是管仲。管仲病重时，桓公问他谁可继任国相。这时，我原以为管仲会举出天下的贤者回答，谁知他只说竖刁、易牙、开方三人所作所为有违常情，不能亲近罢了。唉，管仲以为桓公果真能不用他们吗？管仲和桓公共事了多少年，总也该知道桓公是怎样的人了。桓公听音乐、看女色，耳目片刻也不闲着，没有这三个人就无法满足他的欲望。他起初之所以不用他们，不过因为有管仲在罢了。一旦管仲不在，三人就可以弹冠庆贺了。管仲难道以为自己临终的话能捆住桓公的手脚吗？齐国忧虑的是没有管仲。有管仲在，那三人不过是三个普通人罢了。否则，天下哪会缺少这样的人？即使桓公侥幸听了管仲的话，诛了这三人，管仲又能把余下同类一一列举出来，全部除掉吗？唉，可以说管仲没有抓住根本。顺着桓公的问话，举荐天下的贤人接替自己，那么即使管仲死了，齐国也还不能算没有管仲，又有什么可忧虑的？那三个人甚至提也可以不提。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">晋国凭什么延续霸业</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>五霸莫盛于桓、文。文公之才不过桓公，其臣又皆不及仲，灵公之虐不如孝公之宽厚，文公死，诸侯不敢叛晋，晋袭文公之馀威，得为诸侯之盟主者百有馀年。何者？其君虽不肖，而尚有老成人焉。桓公之薨也，一乱涂地。无惑也，彼独恃一管仲，而仲则死矣。夫天下未尝无贤者，盖有有臣而无君者矣。桓公在焉，而曰天下不复有管仲者，吾不信也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">桓、文：</span>齐桓公、晋文公。问鼎春秋的「五霸」历来有不同名单。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">灵公、孝公：</span>晋灵公、齐孝公，分别是晋文公、齐桓公的后继者。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">老成人：</span>年长而有经验、能主持政务的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>五霸之中，再没有比齐桓公、晋文公更强盛的了。晋文公的才干并不超过齐桓公，他的臣下也都赶不上管仲。晋灵公暴虐，又比不得齐孝公宽厚。可晋文公死后，诸侯不敢背叛晋国，晋国继承文公留下的威望，做诸侯的盟主达百余年之久。为什么？晋国的君主虽无才德，还有老成持重的人在啊。齐桓公一死，齐国就一乱涂地。这并不奇怪，齐国只倚仗一个管仲，而他已经死了。天下何尝没有贤人？倒有的是有好臣子却没有好君主。桓公还在位，若说天下不可能再有管仲这样的人，我不相信。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">怎样才算尽到大臣的责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>仲之书有记其将死，论鲍叔、宾须无之为人，且各疏其短，是其心以为是数子者皆不足以托国，而又逆知其将死，则其书诞谩不足信也。吾观史鳅以不能进蘧伯玉而退弥子瑕，故有身后之谏；萧何且死，举曹参以自代，大臣之用心，固宜如此也。夫国以一人兴，以一人亡，贤者不悲其身之死，而忧其国之衰，故必复有贤者而后可以死。彼管仲者，何以死哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">仲之书：</span>指托名管仲的《管子》，其中《戒》等篇记有托付后事的故事。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">宾须无：</span>齐国大夫。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">史鳅：</span>卫国大夫史鱼，名鳅。相传他死前安排以丧礼示警，促使卫灵公进用蘧伯玉、斥退弥子瑕。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">身后之谏：</span>指这种以身后之事进谏。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《管子》记载管仲临死时评议鲍叔、宾须无的为人，逐一列举他们的短处。这等于说，管仲自知将死，又认为这几人都不足以托付国事。这种记载荒诞欺人，不值得相信。我看史鳅因未能让蘧伯玉进用、弥子瑕斥退，安排在死后进谏。萧何将死，举荐曹参接替自己。大臣存心为国，原该如此。一国因一个人兴盛，又因一个人败亡。贤者不为自己将死而悲伤，却忧虑国家衰败，所以必定要再找到贤人，才可以安心死去。那管仲凭什么安心死去呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本据维基文库《嘉祐集》卷九《管仲论》电子录文。另列同站《古文观止》系统的独立篇录文，便于对看。齐桓公死后确有诸子争立，苏洵把直到简公的一系列祸乱都连回管仲未能荐代，是此篇的归责论证。苏洵对《管子》临终故事的怀疑，也属于其论证，今译照录。</p><p>分节标题、注释与今译为本次编写。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%98%89%E7%A5%90%E9%9B%86#%E5%8D%B7%E4%B9%9D%C2%B7%E5%8F%B2%E8%AB%96">《嘉祐集》卷九</a>：底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%AE%A1%E4%BB%B2%E8%AB%96_%28%E8%98%87%E6%B4%B5%29">《管仲论》选本录文</a>：对照文句和标点</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7032">《史记》卷三十二《齐太公世家》</a>：可与桓公死后争立及简公遇害的记载对读</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

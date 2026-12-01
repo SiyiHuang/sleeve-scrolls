@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="叶适"/>
+<title>纪年备遗序 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">纪年备遗序</h1>
+  <p class="book-meta">南宋　叶适</p>
+  <p class="book-intro">叶适通过朱黼《纪年备遗》的序说明，编年处理王朝名分的同时，也能广纳制度和历史事实。篇末追述朱黼如何承继陈傅良的学问。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>统纪之学怎样延续</span></a></li><li><a href="#section-002"><span>朱黼怎样编书</span></a></li><li><a href="#section-003"><span>书既广博，也要合于实用</span></a></li><li><a href="#section-004"><span>文昭传承陈傅良的学问</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">统纪之学怎样延续</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子没，统纪之学废。汉以来，经史文词裂而为三，它小道杂出，不可胜数。殚聪明于微浅，自谓巧智，不足以成德，而人材坏矣。王通二司马缉遗绪，综世变，使君臣德合以起治道。其麤细广略不同，而问学统纪之辨不可杂也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">王通二司马：</span>王通是隋代学者，二司马指汉代司马迁和宋代司马光。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">缉遗绪：</span>把前人留下而未竟的统绪连缀起来。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子去世以后，贯通经义、历史和文章的统纪之学衰落。自汉以来，经学、史学、文章分成三途，旁门小学纷纷出现，多得数不清。学人把聪明都耗在微末浅陋之处，自以为机巧有智，却不能成就德行，人才也因此衰败。王通和两位司马续接前人留下的传统，综观历史变化，使君臣在德行上相合，得以建立治理之道。他们著述的粗细、广略各不相同，学问上统纪的辨别却不能混淆。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">朱黼怎样编书</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>平阳朱黼因通鉴稽古录，章别论著，始尧舜迄五代，三千余篇。述吕武王莽曹丕朱温，皆削其纪年以从正统。曰：吾为书之志也，书法无大于此矣。报讐明耻，尊内攘外，其次也。凡民人家国之用，制度等威之异，皆为说以处之。众言之淆乱则折而一之，讹谬之相承则厘而正之。南北华戎之离合，争夺之碎，人所厌简，亦备论之。该括既多而条目众矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">03　</span><span class="note-term">吕武：</span>这里并列吕后和武则天。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">它小道：</span>统纪之外的各种专门途径。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">等威：</span>礼制所定的名位、等级和相应的威仪。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>平阳人朱黼依照《资治通鉴》《稽古录》，分章著论，从尧舜到五代，共三千多篇。记述吕后、武则天、王莽、曹丕、朱温时，都删去他们作为正统的纪年，使编年从属正统。他说：「我写这部书，志意就在这里。史书的写法以此为最要紧。报仇明耻、尊崇内邦而排拒外患，居于其次。」百姓、家国所用的各类事物，制度和名位礼序的差异，他都立说处理。众说混乱便裁断归一，讹误相传便整治改正。南北、中原与外族的分合，以及争夺的琐细情事，常被人厌弃省略，他也一一论及。涵盖既广，条目就很多。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">书既广博，也要合于实用</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>所以存世次，观兴壊，本经训，原事实，芟理芜蔓，显发精隐，扶树正义，搜举坠逸。不以华为辩，不以意为觉，无偏駮之说，无新特之论。反而约之，知其能费而隐也；时而措之，知其能曲而当也。呜呼，此岂非学者之所当尽其心欤？何后世用力者之难而成功者之少也。自董仲舒推明孔氏，犹不能无讥，况马郑王肃之伦哉。故余于此书窃有叹焉，所谓复而不厌，不知老之将至者，几是欤。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">费而隐：</span>语见《礼记·中庸》。「费」指广大，「隐」指精微。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">曲而当：</span>讲求委曲周详而能适当处置。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为此他保存历代次序，考察兴衰，依据经书训义，追究史事实情。剪除纷芜，揭明精微幽隐之处，扶立正义，搜拾失传的材料。他不把华丽当成有辩才，也不把臆断当成明悟，没有偏驳的说法，也不求新奇独特。把它归纳成简明纲领，可以看见广博之中仍有精微之理。用到适当的时势，可知它虽详于曲折处，却能处处合宜。唉，这不正是治学者应当尽心的事吗？后世用力之难、成功之少，又为何如此？董仲舒推明孔子的学问，还免不了批评，何况马融、郑玄、王肃一类的人呢！因此我读这部书私下很有感慨，所谓翻来覆去读而不厌，连年岁将老也没察觉，大约就是这样吧。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">文昭传承陈傅良的学问</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>黼字文昭。初陈公君举未壮讲学，文昭年差次最先进。及后来取名官，弁冕接踵，而文昭蓬累耕南荡上，山水叠重，声迹落落，人不知其能传陈公之业也。一旦此书出，义理所会，寳藏充斥，遂为成学，而陈公卒久矣。相与论旧事，追念怆然。然则文昭岂徒以博习自是而已哉？后有欲知陈公者，于此书求之可也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">陈公君举：</span>陈傅良，字君举，永嘉学派学者。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">弁冕：</span>古代冠服，此处代指入仕的人。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">蓬累：</span>形容隐居者简陋艰苦的生活。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>朱黼字文昭。陈君举早年讲学，朱文昭按年龄和入门先后，是较早入门的一位。后来有人得名位、做官，戴冠着礼服者接踵而来，文昭却布衣耕作在南荡一带。山水重重，声迹疏落，人们不知道他能够传承陈先生的学问。一旦这部书出来，义理融会，积累丰富，形成了独到的学问，陈先生却已去世很久了。我们一同谈起旧事，追念起来不禁伤感。这样看来，文昭哪里只是凭学问广博来显扬自己？后来想了解陈先生的人，从这部书里找便可以了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以四库本《水心集》卷十二同题一篇为底本，篇末止于「於此書求之可也」。另有《东瓯先正文录》所收本，可见录文差异。书名「通鉴」「稽古录」按宋代史书语境分别读。用常用字替代个别异体，其余随底本，句读自订。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/水心集_%28四庫全書本%29/卷12#紀年備遺序">四库本《水心集》卷十二</a>：底本及同卷篇题。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/5/5f/WZLib-DB-215004_%E6%9D%B1%E7%94%8C%E5%85%88%E6%AD%A3%E6%96%87%E9%8C%84%E5%8D%81%E4%BA%8C%E5%8D%B7%E6%8B%AC%E8%92%BC%E5%85%88%E6%AD%A3%E6%96%87%E9%8C%84%E4%B8%89%E5%8D%B7%E8%A3%9C%E9%81%BA%E4%B8%80%E5%8D%B7%EF%BC%88%E7%AC%AC%E5%9B%9B%E5%86%8A%E6%9D%B1%E7%94%8C%E5%85%88%E6%AD%A3%E6%96%87%E9%8C%84%E5%8D%B7%E5%9B%9B%EF%BC%89.pdf">《东瓯先正文录》卷四</a>：旧本影像，同题同文参核。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

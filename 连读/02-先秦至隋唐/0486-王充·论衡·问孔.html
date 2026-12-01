@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="王充"/>
+<title>论衡·问孔 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">论衡·问孔</h1>
+  <p class="book-meta">东汉　王充</p>
+  <p class="book-intro">王充以辨问考证的方法读《论语》等典籍。他先论为何可以质疑圣贤，而后围绕孝、识人、天命、丧礼、治国等具体问答，查明说话情境，比较前后言论，辨认其中的冲突。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>圣贤也可以问难</span></a></li><li><a href="#section-002"><span>从子游问难说起</span></a></li><li><a href="#section-003"><span>孟懿子所问的孝</span></a></li><li><a href="#section-004"><span>为什么一详一略</span></a></li><li><a href="#section-005"><span>富贵说得，贫贱说去</span></a></li><li><a href="#section-006"><span>公冶长何以可配</span></a></li><li><a href="#section-007"><span>子贡和颜回谁胜</span></a></li><li><a href="#section-008"><span>白日睡觉该受多重的责备</span></a></li><li><a href="#section-009"><span>何以观察言行</span></a></li><li><a href="#section-010"><span>忠而未必仁吗</span></a></li><li><a href="#section-011"><span>颜回是命短还是无命</span></a></li><li><a href="#section-012"><span>借答问指明君主的短处</span></a></li><li><a href="#section-013"><span>见南子后以天作誓</span></a></li><li><a href="#section-014"><span>天能否因行为改定死生</span></a></li><li><a href="#section-015"><span>祥瑞能说明有没有明王吗</span></a></li><li><a href="#section-016"><span>君子居九夷还算不算陋</span></a></li><li><a href="#section-017"><span>子贡富有是命还是术</span></a></li><li><a href="#section-018"><span>颜回之死是 “天丧予” 吗</span></a></li><li><a href="#section-019"><span>为馆主解马，却不给颜回外棺</span></a></li><li><a href="#section-020"><span>孔鲤有棺无椁的疑问</span></a></li><li><a href="#section-021"><span>去食存信与先富后教</span></a></li><li><a href="#section-022"><span>如何明白孔子对使者的评价</span></a></li><li><a href="#section-023"><span>佛肸来召与坚白之说</span></a></li><li><a href="#section-024"><span>求食与行道</span></a></li><li><a href="#section-025"><span>公山来召与“东周”</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">圣贤也可以问难</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>世儒学者，好信师而是古，以为贤圣所言皆无非，专精讲习，不知难问。夫贤圣下笔造文，用意详审，尚未可谓尽得实，况仓卒吐言，安能皆是？不能皆是，时人不知难；或是，而意沉难见，时人不知问。案贤圣之言，上下多相违；其文，前后多相伐者。世之学者，不能知也。
+论者皆云：“孔门之徒，七十子之才，胜今之儒。”此言妄也。彼见孔子为师，圣人传道，必授异才，故谓之殊。夫古人之才，今人之才也。今谓之英杰，古以为圣神，故谓七十子历世希有。使当今有孔子之师，则斯世学者，皆颜、闵之徒也；使无孔子，则七十子之徒，今之儒生也。何以验之？以学于孔子，不能极问也。圣人之言，不能尽解。说道陈义，不能辄形。不能辄形，宜问以发之；不能尽解，宜难以极之。皋陶陈道帝舜之前，浅略未极。禹问难之，浅言复深，略指复分。盖起问难，此说激而深切、触而著明也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">好信师而是古：</span>习惯相信老师，以古人的话为是。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">相伐：</span>彼此抵触、互相否定。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">颜、闵：</span>孔门弟子颜回、闵损，均以德行闻名。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">皋陶：</span>传说中舜的大臣，故事见《尚书·皋陶谟》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>世间儒生做学问，喜欢相信老师、认定古人说得对，以为圣贤说的话绝无不妥，只管专心讲读研习，不知道提疑问难。圣贤动笔作文，即使用意详细审慎，也未必全合实情，何况匆忙开口，怎么能句句正确？他们说错了，当时的人不知道驳难；即使说得对，意思深沉难辨，当时的人也不知道发问。考察圣贤的话，前后往往彼此抵触，文章里的议论也往往互相矛盾，世上的读书人却无从辨识。
+议论的人都说，孔门七十弟子的才智胜过现在的儒生。这说法不实。他们见圣人孔子做老师，便认为他传道必定传给不同寻常的人，才说这些人特别。古人有如今天人的才能，今天叫英杰的，古人就叫圣神，所以有人说七十弟子历代罕见。假使今天有孔子那样的老师，今天的学者也就都有可能成为颜回、闵损之辈；假使没有孔子，七十弟子也就是今天普通的儒生。用什么验证？看他们从孔子学，却不能深入发问。圣人的话，他们有不能充分领解的；圣人讲论道义，也有不能立即讲清楚的。没有立即讲清楚，应该问来阐发；还有没懂的，该用难问探究到底。皋陶在舜面前陈述道理，初说浅略未尽，禹问难他，浅说便深了，简略的旨意便分明了。发起问难，道理才能激发到深切、经触及而显明。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">从子游问难说起</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子笑子游之弦歌，子游引前言以距孔子。自今案《论语》之文，孔子之言多若笑弦歌之辞，弟子寡若子游之难，故孔子之言，遂结不解。以七十子不能难，世之儒生，不能实道是非也。
+凡学问之法，不为无才，难于距师，核道实义，证定是非也。问难之道，非必对圣人及生时也。世之解说说人者，非必须圣人教告，乃敢言也。苟有不晓解之问，〔追〕难孔子，何伤于义？诚有传圣业之知，伐孔子之说，何逆于理？谓问孔子之言，难其不解之文，世间弘才大知，能答问解难之人，必将贤吾世间难问之言。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">子游：</span>言偃，孔子弟子，曾任武城宰。弦歌事见《论语·阳货》。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">距师：</span>反驳老师。距通拒。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">〔追〕难：</span>追问辨难。引号内方括号表示底本校改字。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子笑子游在武城以弦歌施教，子游援引老师从前的话反驳他。如今考察《论语》，孔子的话多有像笑弦歌这样可辩的问题，弟子却少有子游这样的质疑，所以有的话纠结难解。七十弟子不敢驳难，后世儒生也就无法辨明实在的是非。
+做学问的问题不全在缺少才智，也在于难以反驳老师，核明道理与真实义旨，判定是非。问难不必当面对着圣人，也不必与圣人同时。世上阐发道理、劝说别人的人，不必等圣人亲自告诉才敢开口。有尚未理解的地方，追问孔子，哪里会损害义理？真有足以传续圣学的见识，反驳孔子的言论，又哪里违背道理？提问孔子的话，质疑他难解的文字，世上若有才智广博、能够答疑解难的人，一定会认可我们提出这些问题。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">孟懿子所问的孝</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟懿子问孝。子曰：“毋违。”樊迟御，子告之曰：“孟孙问孝于我，我对曰‘毋违’。”
+樊迟曰：“何谓也？”子曰：“生，事之以礼；死，葬之以礼。”问曰：孔子之言毋违，毋违者，礼也。孝子亦当先意承志，不当违亲之欲。孔子言毋违，不言违礼。懿子听孔子之言，独不为嫌于无违志乎。樊迟问何谓，孔子乃言“生，事之以礼；死，葬之以礼，祭之以礼。”
+使樊迟不问，毋违之说遂不可知也。懿子之才，不过樊迟，故《论语》篇中不见言行。樊迟不晓，懿子必能晓哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">孟懿子：</span>鲁国大夫仲孙何忌，又称孟孙。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">樊迟御：</span>孔子弟子樊迟替孔子驾车。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">先意承志：</span>在父母说出想法之前先领会并顺从。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟懿子问孝。孔子说：“不要违背。”后来樊迟驾车，孔子告诉他说：“孟孙向我问孝，我回答‘不要违背’。”樊迟问是什么意思，孔子回答：“活着，按礼奉事；去世，依礼下葬。”
+我问：孔子的“不要违背”，就是说不要违背礼。可是孝子也该预先体察、承顺父母的心意，不违背双亲正当的意愿。孔子只说不要违背，没有明说不要违礼。懿子听了，难道不会以为是在说不要违背父母意愿吗？樊迟追问意思，孔子才明说：“活着，依礼侍奉；去世，依礼安葬，依礼祭祀。”
+倘若樊迟不问，“毋违”的意思就无从了解。孟懿子的才智并未胜过樊迟，《论语》也没有记下他有其他值得注意的言行。樊迟尚且未懂，懿子一定能懂吗？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">为什么一详一略</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟武伯问孝，子曰：“父母，唯其疾之忧。”武伯善忧父母，故曰“唯其疾之忧”。武伯忧亲，懿子违礼。攻其短，答武伯云“父母，唯其疾之忧”，对懿子亦宜言难水火之变乃违礼。周公告小才敕，大材略。子游之大材也，孔子告之敕；懿子小才也，告之反略。违周公之志，攻懿子之短，失道理之宜。弟子不难，何哉？如以懿子权尊，不敢极言，则其对武伯亦宜但言毋忧而已。〔俱〕孟氏子也，权尊钧同，〔敕〕武伯而略懿子，未晓其故也。使孔子对懿子极言毋违礼，何害之有？专鲁莫过季氏，讥八佾之舞庭，刺太山之旅祭，不惧季氏增邑不隐讳之害，独畏答懿子极言之罪，何哉？且问孝者非一，皆有御者，对懿子言不但心服、臆肯，故告樊迟。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">孟武伯：</span>鲁国大夫仲孙彘，孟懿子之子。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">敕：</span>详加告诫。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">八佾之舞庭：</span>季氏在自家庭中表演八佾，以卿大夫身份用天子礼。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">太山之旅祭：</span>指季氏举行祭泰山的旅祭，属于越礼。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟武伯问孝，孔子说：“对父母，惟恐他们生病。”武伯善于替父母忧虑，所以孔子说只须忧其病。武伯忧亲，懿子违礼；既然要针对各自的短处，回答武伯说只忧父母的病，回答懿子也应该说，只有遇上水火等紧急变故，才可以权宜违礼。周公对才小的人详细告诫，对才大的人简略说明。子游才大，孔子详说；懿子才小，反而略说。既违周公的意思，又要针对懿子短处，为何不把道理说清楚，弟子却不问？假如因为懿子位尊而不敢直说，回答武伯同样只说“不用担忧”即可。他们都是孟氏子弟，权位相当，却对武伯细说，对懿子略说，原因不明。孔子若明确回答懿子“不要违背礼”，又有何妨？鲁国专权最甚的是季氏。孔子批评他们庭用八佾、僭祭泰山，尚且不怕季氏更加迫害，怎么偏怕把话对懿子说明白？况且问孝的人不只一位，车上都有驾车的人。他回答懿子之后心里并未完全认可，才再向樊迟把话说明。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">富贵说得，贫贱说去</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子曰：“富与贵，是人之所欲也，不以其道得之，不居也；贫与贱，是人之所恶也，不以其道得之，不去也。”此言人当由道义得，不当苟取也；当守节安贫，不当妄去也。
+夫言不以其道，得富贵不居，可也；不以其道，得贫贱如何？
+富贵顾可去，去贫贱何之？去贫贱，得富贵也。不得富贵，不去贫贱。如谓得富贵不以其道，则不去贫贱邪？则所得富贵，不得贫贱也。贫贱何故当言得之？顾当言贫与贱是人之所恶也，不以其道去之，则不去也。当言去，不当言得。得者，施于得之也。今去之，安得言得乎？独富贵当言得耳。何者？得富贵，乃去贫贱也。是则以道去贫贱如何？修身行道，仕得爵禄、富贵。得爵禄、富贵，则去贫贱矣。不以其道去贫贱如何？毒苦贫贱，起为奸盗，积聚货财，擅相官秩，是为不以其道。七十子既不问，世之学者亦不知难。使此言意不解而文不分，是谓孔子不能吐辞也；使此言意结文又不解，是孔子相示未形悉也。弟子不问，世俗不难，何哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">居：</span>安居或接受已经得到的富贵。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">擅相官秩：</span>擅取宰相等官位和品秩。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：“富和贵是人想要的，不按正当途径得到，就不接受；贫和贱是人厌恶的，不按正当途径得到，就不离开。”他的意思是人应当凭道义获得富贵，不能随便拿取；应守节安于贫穷，不能胡乱摆脱。
+说不循正道而得富贵就不接受，讲得通；说不循正道而得到贫贱，又怎样讲？
+富贵可以放掉，离开贫贱往哪儿去？脱离贫贱就是得到富贵。没有得到富贵，就无法脱离贫贱。如果说获得富贵不循正道，便不离开贫贱，那么说的是得到富贵，哪里是“得到贫贱”？贫贱为什么该说“得之”？应说贫贱是人厌恶的，不能循正道脱离它，就不脱离它。这里该说“去”，因为“得”是用在取得事物上的。要离开它，怎能说“得”？富贵才该说“得”，因为得到富贵，就摆脱贫贱。何为循道摆脱贫贱？修身行道，因做官获得爵禄富贵，然后脱离贫贱。何为不循道摆脱？痛恨贫贱，起来作奸盗窃，聚敛钱财，擅取官位，这就是不循正道。七十弟子没有问，后世学者也不诘难。倘若这话用意不明、文辞不清，便是孔子不能准确表达；即使有内在的用意，话仍说得不清楚，便是孔子没有示人以明白周全。弟子不问，世俗不难，为什么？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">公冶长何以可配</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子曰：“公冶长可妻也，虽在缧绁之中，非其罪也。”以其子妻之。
+问曰：孔子妻公冶长者，何据见哉？据年三十可妻邪，见其行贤可妻也？如据其年三十，不宜称在缧绁；如见其行贤，亦不宜称在缧绁。何则？诸入孔子门者，皆有善行，故称备徒役。徒役之中无妻，则妻之耳，不须称也。如徒役之中多无妻，公冶长尤贤，故独妻之，则其称之宜列其行，不宜言其在缧绁也。何则？世间强受非辜者多，未必尽贤人也。恒人见枉，众多非一，必以非辜为孔子所妻，则是孔子不妻贤，妻冤也。
+案孔子之称公冶长，有非辜之言，无行能之文。实不贤，孔子妻之，非也；实贤，孔子称之不具，亦非也。诚似妻南容云，国有道不废，国无道免于刑戮，具称之矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">公冶长：</span>孔子弟子。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">妻：</span>作动词，读 qì，把女子嫁给某人。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">缧绁：</span>捆犯人的绳索，借指坐牢。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">南容：</span>孔子弟子，孔子把哥哥的女儿嫁给他。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：“公冶长可以把女儿嫁给他。他虽曾坐牢，却没有罪责。”便把自己的女儿嫁给了他。
+我问：孔子把女儿嫁公冶长，凭什么这么判断？是凭他到了三十岁的婚龄，还是凭他品行贤良？如果只是年龄合适，不该说他坐过牢。如果看他品行贤良，也不该只说坐过牢。进入孔门的都有好品行，足以做弟子。如果弟子里面未娶妻的只有他，把女儿嫁给他就行，不用另说理由。若弟子中有多人未婚，公冶长尤其贤能才单独选他，称许时该列举他的好品行，而不用说坐牢。世间无辜受罪的人多，未见得个个贤良。普通人被冤枉的也很多。如果凭无辜便足以当孔子女婿，那就是孔子许婚看冤情，不看贤能。
+考察孔子赞许公冶长的话，只说他无辜，没有叙明德行和才能。若人实不贤，孔子嫁女给他有问题；若他确实贤良，孔子的称述不完整，也有问题。比如谈把侄女嫁给南容，孔子说他国有道时不被弃用，国无道时免于刑戮，这就说得齐备。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">子贡和颜回谁胜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子谓子贡曰：“汝与回也，孰愈？”曰：“赐也，何敢望回？回也，闻一以知十；赐也，闻一以知二。”子曰：“弗如也，吾与汝俱不如也。”
+是贤颜渊试以问子贡也。
+问曰：孔子所以教者，礼让也。子路，为国以礼，其言不让，孔子非之。使子贡实愈颜渊，孔子问之，犹曰不如，使实不及，亦曰不如，非失对欺师，礼让之言宜谦卑也。今孔子出言，欲何趣哉？使孔子知颜渊愈子贡，则不须问子贡。使孔子实不知，以问子贡，子贡谦让亦不能知。使孔子徒欲表善颜渊，称颜渊贤，门人莫及，于名多矣，何须问于子贡？子曰：“贤哉，回也！”又曰：“吾与回言终日，不违如愚。”又曰：“回也，其心三月不违仁。”
+三章皆直称，不以他人激。至是一章，独以子贡激之，何哉？
+或曰：欲抑子贡也。当此之时，子贡之名凌颜渊之上，孔子恐子贡志骄意溢，故抑之也。夫名在颜渊之上，当时所为，非子贡求胜之也。实子贡之知何如哉？使颜渊才在己上，己自服之，不须抑也。使子贡不能自知，孔子虽言，将谓孔子徒欲抑己。由此言之，问与不问，无能抑扬。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">愈：</span>胜过、更好。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">赐：</span>端木赐，即子贡。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">激：</span>借比较刺激或彰显。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子问子贡：“你和颜回谁更好？”子贡说：“我怎敢望颜回？颜回听见一件就能懂十件，我听见一件只能懂两件。”孔子说：“不如啊，我和你都不如。”这是孔子认可颜回贤良，借此试问子贡。
+我问：孔子的教诲重礼让。子路谈依礼治国，话却说得不谦让，孔子批评了他。即使子贡真胜颜回，也应当出于礼让说不如；真不如，也会回答不如。这不是对老师用假话，而是礼要求谦让。孔子这一问的意向何在？若已有判断，就不需问子贡。若真不知道，向谦让的子贡问，也得不出结论。若只是表扬颜回，说其他弟子赶不上他，有的是话可说，何必问子贡？孔子说过“颜回真了不起”，又说“我对颜回说了一天，他都不反驳，像愚笨的人”，还说“颜回的心三个月不离仁”。三条都直接称许，不用别人当陪衬。到了这一条，却挑子贡来比较，为什么？
+也有人说是为了抑制子贡。当时子贡声名超过颜回，孔子怕子贡因此骄傲自满，便要抑制他。但名声超过颜回是时人所致，不是子贡求胜。子贡自己的识见究竟如何？若颜回的才智胜过他，他自会服气，无须抑制。若子贡不自知，孔子这么说，他会以为只是想压他。这样看来，问或不问，都达不到抑扬的效果。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">白日睡觉该受多重的责备</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>宰我昼寝。子曰：“朽木不可雕也，粪土之墙不可圬也，于予予何诛。”是恶宰予之昼寝。
+问曰：昼寝之恶也，小恶也；朽木粪土，败毁不可复成之物，大恶也。责小过以大恶，安能服人？使宰我性不善，如朽木粪土，不宜得入孔子之门，序在四科之列。使性善，孔子恶之，恶之太甚，过也；人之不仁，疾之已甚，乱也。孔子疾宰予，可谓甚矣。使下愚之人涉耐罪，狱吏令以大辟之罪，必冤而怨邪？将服而自咎也？使宰我愚，则与涉耐罪之人同志；使宰我贤，知孔子责人，几微自改矣。明文以识之，流言以过之，以其言示端而已自改。自改不在言之轻重，在宰予能更与否。
+《春秋》之义，采毫毛之善，贬纤介之恶，褒毫毛以巨大，以巨大贬纤介。观《春秋》之义，肯是之乎？不是，则宰我不受；不受，则孔子之言弃矣。圣人之言与文相副，言出于口，文立于策，俱发于心，其实一也。孔子作《春秋》，不贬小以大。其非宰予也，以大恶细，文语相违，服人如何？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">宰我：</span>宰予，字子我，孔门以言语著名的弟子。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">圬：</span>用泥涂抹墙壁。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">耐罪：</span>古代较轻的刑罚，此处与大辟死刑相对。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">纤介：</span>极细微的事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>宰我白天睡觉。孔子说：“腐朽的木头雕不成，粪土的墙粉刷不得。对宰予我还有什么可责备呢？”这是厌恶宰予白天睡觉。
+我问：昼寝只是小过；腐木粪土已坏到无法复成，是很大的过恶。用大的过恶责小过，怎么能使人服？若宰我本性恶劣如腐木粪土，本来不该进入孔门，更不该列在四科之中。若本性好，孔子过度憎恶他就是过错。对不仁的人厌恶过分，就会生乱。孔子厌恶宰予可谓过分。比方才智很低的人犯的是耐罪，狱吏竟处以死刑，他是冤怨，还是心服自责？宰我若愚笨，会和受冤的人一样；若贤，就知道孔子责备人的用心，见一点端倪便自己改过。明显的话只用来提醒，传达责过的言语，用话头示意，他就能自己纠正。能不能改取决于宰予，而非责备的轻重。
+《春秋》的宗旨是采纳细小的善，贬斥轻微的恶。把微小的善褒成大善、把很轻的恶贬成大恶，按《春秋》的义例看，能认可吗？不能，宰我便不接受，孔子的话就被抛在一旁。圣人的言与文应相符，口中说的与写在简册上的都发自内心，实质应相同。孔子作《春秋》，不把小恶判成大恶；斥责宰予却用大恶指斥小过。文章与口语冲突，怎能使人心服？</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">何以观察言行</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子曰：“始吾于人也，听其言而信其行；今吾于人也，听其言而观其行。于予予改是。”
+盖起宰予昼寝，更知人之术也。
+问曰：人之昼寝，安足以毁行？毁行之人，昼夜不卧，安足以成善？以昼寝而观人善恶，能得其实乎？案宰予在孔子之门，序于四科，列在赐上。如性情怠，不可雕琢，何以致此？使宰我以昼寝自致此，才复过人远矣。如未成就，自谓已足，不能自知，知不明耳，非行恶也。晓敕而已，无为改术也。如自知未足，倦极昼寝，是精神索也。精神索至于死亡，岂徒寝哉？
+且论人之法，取其行则弃其言，取其言则弃其行。今宰予虽无力行，有言语。用言，令行缺，有一概矣。今孔子起宰予昼寝，听其言，观其行，言行相应，则谓之贤。是孔子备取人也。毋求备于一人之义，何所施？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">28　</span><span class="note-term">四科：</span>旧指孔门德行、言语、政事、文学四科。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">赐：</span>子贡，《论语·先进》列宰我于子贡之前。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">毋求备于一人：</span>用人不要在一个人身上要求各方面齐备。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：“起初我对人，听他的言语便信他的行为；如今听他的言语，还要观察他的行为。由于宰予，我改变了这一点。”这是因宰予白天睡觉，改了识人的办法。
+我问：白天睡个觉，怎么足以败坏品行？品行已经败坏的人，即使昼夜都不睡，也不足以成就善行。通过白天睡不睡判断人善恶，怎能得到真实情况？宰予在孔门列四科，还在子贡之前。如果性情懈怠，确实朽木不可雕，怎么会有这个成绩？倘若宰我经常白天睡觉仍能达到这一层，他的才能便远超过人。若学业还没成就，以为已满足而不了解自己，只是认识不清，谈不上行恶。晓谕告诫便可，无须改变识人的方法。若知道自己学问不足，实在劳倦才白日歇睡，那只是精神耗尽。精神耗尽甚至会死，哪里只会睡一觉？
+衡量一个人本可就某一长处取用，取他的实行时可以不计言语，取他的言语时可以不计实行。宰予即使力行不够，也有善于言语的长处，发挥善言、容其行有欠缺，是一定的原则。如今孔子因为宰予昼寝而改成听言观行，言行相应才说是贤人，便是要求兼备。“不要对一个人求全”的义理，要用在什么地方呢？</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">忠而未必仁吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子张问：“令尹子文三仕为令尹，无喜色；三已之，无愠色；旧令尹之政，必以告新令尹。何如？”子曰：“忠矣。”曰：“仁矣乎？”曰：“未知，焉得仁？”子文曾举楚子玉代己位而伐宋，以百乘败而丧其众，不知如此，安得为仁？
+问曰：子文举子玉，不知人也。智与仁，不相干也。有不知之性，何妨为仁之行？五常之道，仁、义、礼、智、信也。五者各别，不相须而成。故有智人、有仁人者，有礼人、有义人者。人有信者未必智，智者未必仁，仁者未必礼，礼者未必义。子文智蔽于子玉，其仁何毁？谓仁，焉得不可？且忠者，厚也。厚人，仁矣。孔子曰：“观过，斯知仁矣。”子文有仁之实矣。孔子谓忠非仁，是谓父母非二亲，配匹非夫妇也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">31　</span><span class="note-term">令尹：</span>楚国主管政事的最高官。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">子文：</span>楚令尹斗谷于菟，推荐子玉任令尹。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">三已之：</span>多次离任。已，止、离职。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">五常：</span>这里指仁、义、礼、智、信五种德目。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>子张问：“子文多次做令尹，没有喜色；多次离任，没有怒色。还必将旧任政务交告新令尹。这人怎么样？”孔子说：“够忠了。”子张问：“算仁吗？”答：“不知道，哪里就算仁？”子文曾推荐楚子玉代自己职务，子玉出兵攻宋，以百乘兵车败北丧师。连这样的人都没认清，怎么算仁？
+我问：子文推荐子玉，是不懂识人。智与仁不是一个方面的品质。天资上有不善识人之处，妨碍行仁吗？五常是仁、义、礼、智、信。这五种品性各有分别，并非相互依存才能成立。有智人，也有仁人；有守礼的人，也有行义的人。有信的未必智，有智的未必仁，仁的未必合礼，有礼的未必行义。子文没看准子玉，于他的仁心有什么损害？称他仁，有何不可？再说，忠是厚道，待人厚道就是仁。孔子说看一个人的过失，便可知道他的仁。子文已有仁的实质，孔子还说忠不等于仁，就如同说父母不是两亲、配偶不是夫妇一样。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">颜回是命短还是无命</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>哀公问：“弟子孰谓好学？”孔子对曰：“有颜回者，不迁怒，不贰过，不幸短命死矣。今也则亡，未闻好学者也。”
+夫颜渊所以死者，审何用哉？令自以短命，犹伯牛之有疾也。人生受命，皆全当洁。今有恶疾，故曰无命。人生皆当受天长命，今得短命，亦宜曰无命。如〔命〕有短长，则亦有善恶矣。言颜渊短命，则宜言伯牛恶命；言伯牛无命，则宜言颜渊无命。
+一死一病，皆痛云命。所禀不异，文语不同。未晓其故也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">不迁怒：</span>不把对一个人的愤怒转向别人。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">不贰过：</span>同样的过错不犯第二次。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">伯牛：</span>冉耕，字伯牛，患病而为孔子所叹。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>鲁哀公问哪位弟子好学。孔子回答：“有个颜回，不把气撒在别人身上，不犯第二次同样的过错，不幸命短而死。现在没有了，没听说还有哪位好学。”
+颜回究竟为什么死？若说是因为他寿命短，便与伯牛患病相似。人生所受的命，应当完整洁净。现在有了恶疾，孔子称为“无命”。既然人出生都应当受有长命，现在寿命短，也应称“无命”。如说命有长短，也便有好坏；说颜回是短命，就应说伯牛害病是恶命；说伯牛无命，则应说颜回无命。
+一个死，一个病，都痛惜而归因于命；所受的本性没有差异，把事记下所用的语词却不同，不明白缘故。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">借答问指明君主的短处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>哀公问孔子孰为好学。孔子对曰：“有颜回者好学，今也则亡。不迁怒，不贰过。”何也？曰：并攻哀公之性，迁怒、贰过故也。因其问则并以对之，兼以攻上之短，不犯其罚。
+问曰：康子亦问好学，孔子亦对之以颜渊。康子亦有短，何不并对以攻康子？康子，非圣人也，操行犹有所失。成事，康子患盗，孔子对曰：“苟子之不欲，虽赏之不窃。”由此言之，康子以欲为短也。不攻，何哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">康子：</span>季康子，鲁国掌权大夫季孙肥。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">苟子之不欲：</span>如果你自己不贪求财货，语出《论语·颜渊》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>鲁哀公问孔子谁好学，孔子回答：“有个颜回好学，现在死了。他不迁怒，不重犯同样的过错。”为什么加上后两项？一种解释是同时针对哀公素来迁怒、重犯过错。就着他的问话回答，也趁机指出君主短处，还不招致惩罚。
+我问：季康子也曾问谁好学，孔子也以颜回作答。季康子也有过错，为什么不趁答话指出来？他并不是圣人，品行有所缺失。已有事实是，季康子曾为盗贼忧愁，孔子说：“假使您不贪，即使奖赏盗窃，百姓也不偷。”由此知道贪欲是康子的短处。这一次为什么不一起指出？</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">见南子后以天作誓</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子见南子，子路不悦。
+子曰：“予所鄙者，天厌之！天厌之！”南子，卫灵公夫人也，聘孔子，子路不说，谓孔子淫乱也。孔子解之曰：“我所为鄙陋者，天厌杀我。”至诚自誓，不负子路也。
+问曰：孔子自解，安能解乎？使世人有鄙陋之行，天曾厌杀之，可引以誓；子路闻之，可信以解；今未曾有为天所厌者也，曰天厌之，子路肯信之乎？行事，雷击杀人，水火烧溺人，墙屋压填人。如曰雷击杀我，水火烧溺我，墙屋压填我，子路颇信之；今引未曾有之祸，以自誓于子路，子路安肯晓解而信之？行事，适有卧厌不悟者，谓此为天所厌邪？案诸卧厌不悟者，未皆为鄙陋也。子路入道虽浅，犹知事之实。事非实，孔子以誓，子路必不解矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">南子：</span>卫灵公的夫人。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">鄙：</span>此处指卑鄙不检的行为。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">厌：</span>按王充的解释训为压杀，亦有训厌弃者。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">卧厌不悟：</span>睡眠中受魇而不能醒来。悟通寤。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子会见南子，子路不高兴。孔子说：“我若做了卑鄙之事，天就压死我！天就压死我！”南子是卫灵公夫人，邀见孔子。子路不悦，疑孔子有不正当的行止。孔子为自己解释，说如果有卑鄙行为就让天压死，以至诚发誓没有辜负子路的信赖。
+我问：孔子自辩，但能解开子路的疑惑吗？假使世上真有行为卑鄙而被天压死的人，才可以用作誓言；子路听见，也才可能相信。如今没听说有谁被天压死，以这种事发誓，子路肯信吗？现实中有雷击人，有水火淹人、烧人，墙屋倾倒压人。假如说雷击死我、水火害死我、墙屋压死我，子路还容易相信。如今拿从未出现过的灾祸向子路发誓，子路怎么愿理解并相信？实际有人睡着受魇醒不来，能说是天压死的吗？考察这类人，并非都做了卑鄙的事。子路理解大道虽浅，还知道实情。孔子以不实之事发誓，子路一定不会释疑。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">天能否因行为改定死生</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子称曰：“死生有命，富贵在天。”若此者，人之死生自有长短，不在操行善恶也。成事，颜渊蚤死，孔子谓之短命。由此知短命夭死之人，〔未〕必有邪行也。子路入道虽浅，闻孔子之言，知死生之实。
+孔子誓以“予所鄙者，天厌之”！独不为子路言：夫子惟命未当死，天安得厌杀之乎？若此，誓子路以天厌之，终不见信。不见信，则孔子自解，终不解也。《尚书》曰：“毋若丹朱敖，惟慢游是好。”谓帝舜敕禹毋〔私〕不肖子也。重天命，恐禹私其子，故引丹朱以敕戒之。禹曰：“予娶若时，辛壬癸甲，开呱呱而泣，予弗子。”
+陈已行事以往推来，以见卜隐，效己不敢私不肖子也。不曰天厌之者，知俗人誓好引天也。孔子为子路所疑，不引行事效己不鄙，而云天厌之，是与俗人解嫌引天祝诅，何以异乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">44　</span><span class="note-term">〔未〕必：</span>传世本多无“未”，与上下文相抵触；本册作疑补。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">丹朱：</span>传说中尧的儿子。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">敖：</span>通傲。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">开：</span>禹的儿子启。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">卜隐：</span>从往事推知尚隐的用心。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：“死生有命，富贵在天。”照此，人的寿数有长有短，并不由品行善恶决定。颜回早死，孔子称为短命，可见寿短早夭的人未必做过邪恶的事。子路懂道虽不深，却听过孔子的话，知道死生的道理。
+孔子发誓说做过卑鄙事就让天压死，难道不怕子路问：“老师只要命中还不该死，天怎么能够压死您？”这样一来，对子路说“天压死我”，到底也得不到信任。得不到信任，孔子便无法自解。《尚书》说：“不要像丹朱那样傲慢，只喜欢放纵游荡。”这是帝舜劝禹不要私爱不肖的孩子。舜看重天命，怕禹偏袒儿子，所以以丹朱为戒。禹说：“我结婚之后，为治水只有辛、壬、癸、甲四天留在家里。启呱呱哭，我也不以私子的心态照顾他。”
+禹举出已经做过的事，由过去来推测将来，使人看到深处的用心，证明自己不敢偏袒不肖之子。他不说“让天压死我”，知道寻常人发誓才喜欢抬出天。孔子被子路怀疑，不以做过的事证明没有卑鄙的行为，却说要天压死，与普通人为了自解嫌疑搬出上天祝诅，有什么不同？</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">祥瑞能说明有没有明王吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子曰：“凤鸟不至，河不出图，吾已矣夫。”夫子自伤不王也。己王，致太平；太平则凤鸟至，河出图矣。今不得王，故瑞应不至，悲心自伤，故曰“吾已矣夫”。
+问曰：凤鸟、河图，审何据始起？始起之时，鸟、图未至；如据太平，太平之帝，未必常致凤鸟与河图也。五帝、三王，皆致太平。案其瑞应，不皆凤皇为必然之瑞；于太平，凤皇为未必然之应。孔子，圣人也，思未必然以自伤，终不应矣。
+或曰：孔子不自伤不得王也，伤时无明王，故己不用也。凤鸟、河图，明王之瑞也。瑞应不至，时无明王；明王不存，己遂不用矣。
+夫致瑞应，何以致之？任贤使能，治定功成；治定功成，则瑞应至矣。瑞应至后，亦不须孔子。孔子所望，何其末也！不思其本而望其末也。
+不相其主而名其物，治有未定，物有不至，以至而效明王，必失之矣。孝文皇帝可谓明矣，案其本纪，不见凤鸟与河图。使孔子在孝文之世，犹曰“吾已矣夫”。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">凤鸟：</span>传说中的凤凰，传统将其视为祥瑞。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">不王：</span>不能取得王者地位。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">河图：</span>传说从黄河出现的图象，亦被视为王者之瑞。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">孝文皇帝：</span>汉文帝。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：“凤凰不来，黄河不出图，我大概无望了！”这是为自己无法做王而伤心。自己能做王便会达到太平；太平则凤凰来，黄河出图。现在做不成王，所以祥瑞不来，忧伤之下说自己无望。
+我问：凤鸟和河图，起初是依据什么被看作祥瑞的？在关于太平的认识刚有时，凤鸟河图也还未必出现。如果根据太平，那么治世的帝王也未必常招来凤凰和河图。五帝三王都使天下太平，考察他们那个时期的祥瑞，凤凰并非必然出现。就太平而言，凤凰只是一种非必然的应验。孔子是圣人，为不一定出现的事伤心，最终不会得到相应的结果。
+有人说，孔子不为自己做不成王而伤心，而是伤感世上没有明王，所以自己不被任用。凤鸟和河图是明王的瑞兆；瑞兆不来，说明没有明王，没有明王，就不会用自己。
+可是祥瑞怎样到来？任用贤人和能人，治理安定、功业成功，瑞应才来。等瑞应来了，也已经不需孔子。孔子的盼望怎么反而落在末节，忘了它的根本！不去观察君主，却只说某种祥瑞，要知道治理有尚不能确定的，瑞物有不到来的，把出现瑞物作为判定明王的标准，一定会误判。汉文帝可算明君；考察有关本纪也不见凤鸟、河图。假使孔子在汉文帝的世代，岂不是仍说自己无望？</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">君子居九夷还算不算陋</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子欲居九夷，或曰：“陋，如之何？”子曰：“君子居之，何陋之有！”孔子疾道不行于中国，志恨失意，故欲之九夷也。或人难之曰：“夷狄之鄙陋无礼义，如之何？”孔子曰：“君子居之，何陋之有？”言以君子之道居而教之，何为陋乎！
+问之曰：孔子欲之九夷者，何起乎？起道不行于中国，故欲之九夷。夫中国且不行，安能行于夷狄？“夷狄之有君，不若诸夏之亡”。言夷狄之难，诸夏之易也。不能行于易，能行于难乎？且孔子云以君子居之者，何谓陋邪，谓修君子之道自容乎，谓以君子之道教之也？如修君子之道苟自容，中国亦可，何必之夷狄？如以君子之道教之，夷狄安可教乎？禹入裸国，裸入衣出，衣服之制不通于夷狄也。禹不能教国衣服，孔子何能使九夷为君子？或孔子实不欲往，患道不行，动发此言。或人难之，孔子知其陋，然而犹曰“何陋之有”者，欲遂已然，距或人之谏也。
+实不欲往，志动发言，是伪言也。君子于言无所苟矣。如知其陋，苟欲自遂，此子路对孔子以子羔也。子路使子羔为费宰，子曰：“贼夫人之子。”子路曰：“有社稷焉，有民人焉，何必读书，然后为学？”
+子曰：“是故恶夫佞者。”子路知其不可，苟对自遂，孔子恶之，比夫佞者。孔子亦知其不可，苟应或人。孔子、子路，皆以佞也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">53　</span><span class="note-term">九夷：</span>古人对东方或四方诸族的概称，此处借指中原之外。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">诸夏：</span>中原华夏诸国。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">子羔：</span>高柴，孔子弟子。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">费宰：</span>费邑行政长官。费读 bì。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子想住到九夷去。有人问，那里简陋，怎么办？孔子答，有君子住在那里，哪有什么简陋？孔子深忧正道不能在中原施行，心怀失意，所以想去九夷。有人问当地鄙陋而缺乏礼义，怎么办？孔子以“君子居之”回答，意思是君子带着自己的道在那里生活并教导人，也就不陋了。
+我问：孔子去九夷的想法从何而起？源于道不能在中原施行。中原尚且行不通，怎么能在远方施行？《论语》说“夷狄之有君，不如诸夏的无君”，意思是在远方行道比在中原困难。在容易之处尚不能行，怎么能行于难处？再说，有君子住就不陋，究竟是说修行君子之道来安顿自己，还是拿道来教人？若只求自处，中原也可，何必到九夷？若要用道教别人，那些不同风俗的地方怎能轻易接受？传说禹去裸体为俗的国家，进国时不穿衣，离境才穿，说明中原的衣服制度在当地推行不通。禹都不能教当地穿礼服，孔子怎能使九夷众人都成君子？也可能孔子无意真的去，只因道不能施行，心念一动说出此言。有人反问，孔子知道那儿确实简陋，仍说“有何简陋”，是想维持已说出口的话，拒绝别人的规劝。
+真不想去却冲口说要去，就成了不实之言。君子对言语不该随便。知道此地鄙陋却勉强维护自己的话，便如子路谈任用子羔一样。子路使子羔担任费宰。孔子说：“你害了人家孩子。”子路说：“那里有百姓，也有社稷，何必要读书才算学习？”
+孔子说：“这就是我厌恶巧言之人的缘故。”子路知道不妥，仍随便辩驳以保全自己的做法，孔子厌恶这种人，把他比作巧言者。孔子自己明知不可却随便答人，孔子与子路岂不都落到巧言？</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">子贡富有是命还是术</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子曰：“赐不受命而货殖焉，亿则屡中。”何谓不受命乎？说曰：受当富之命，自以术知数亿中时也。
+夫人富贵在天命乎，在人知也？如在天命，知术求之不能得；如在人，孔子何为言“死生有命，富贵在天”？夫谓富不受命而自知术得之，贵亦可不受命而自以努力求之。世无不受贵命而自得贵，亦知无不受富命而自得富得者。成事，孔子不得富贵矣，周流应聘，行说诸侯，智穷策困，还定《诗》、《书》，望绝无〔翼〕，称“已矣夫”自知无贵命，周流无补益也。孔子知己不受贵命，周流求之不能得，而谓赐不受富命，而以术知得富，言行相违，未晓其故。
+或曰：欲攻子贡之短也。子贡不好道德而徒好货殖，故攻其短，欲令穷服而更其行节。夫攻子贡之短，可言赐不好道德而货殖焉，何必立不受命，与前言富贵在天相违反也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">57　</span><span class="note-term">货殖：</span>经营货物以求增殖。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">亿：</span>通臆，估量、推测。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">周流应聘：</span>周游列国，应邀求用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：“端木赐不受命却做买卖，估量行情屡次猜中。”什么叫“不受命”？有说法认为，是不承受天生当富的命，却能靠办法和经验算准时势而发财。
+人的富贵是由天命还是人的智力决定？若在天命，即使用智术求，也不能取得；若在人自己，为何又说死生有命、富贵在天？若没有富命可凭智术致富，没有贵命也该可凭努力得贵。世上若没有不受贵命却自得高位的人，也就知道，没有不受富命却能凭自己得到财富的人。事实是，孔子未得富贵。他周游各国应聘，到处游说诸侯，竭尽智谋而办法用尽，回来整理《诗》《书》，绝了希望，说没有指望了。自己明知没受贵命，周游求不来，反说端木赐没富命却靠办法致富，所说和所作不合，不懂原因。
+有人说，这是指出子贡的短处。子贡不好道德，只好经商，孔子借此诘责他，使他无话自服而改节。可若只是要指出短处，说端木赐不好道德却喜欢做买卖就够了，何必说他“不受命”，和前面富贵在天的话相抵触？</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">颜回之死是 “天丧予” 吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>颜渊死，子曰：“噫！天丧予！”此言人将起，天与之辅；人将废，天夺其佑。孔子有四友，欲因而起，颜渊早夭，故曰“天丧予”。
+问曰：颜渊之死，孔子不王，天夺之邪，不幸短命自为死也？如短命不幸，不得不死，孔子虽王，犹不得生。辅之于人，犹杖之扶疾也。人有病，须杖而行；如斩杖本得短，可谓天使病人不得行乎？如能起行，杖短能使之长乎？夫颜渊之短命，犹杖之短度也。且孔子言“天丧予”者，以渊贤也。案贤者在世，未必为辅也。夫贤者未必为辅，犹圣人未必受命也。为帝有不圣，为辅有不贤。何则？禄命、骨法，与才异也。由此言之，颜渊生未必为辅，其死未必有丧。孔子云“天丧予”，何据见哉？且天不使孔子王者，本意如何？本禀性命之时，不使之王邪，将使之王，复中悔之也？如本不使之王，颜渊死，何丧？如本使之王，复中悔之，此王无骨法，便宜自在天也。且本何善所见而使之王？后何恶所闻，中悔不命？天神论议误不谛也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">60　</span><span class="note-term">天丧予：</span>“上天要使我完了”，语见《论语·先进》。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">骨法：</span>汉人相术所谓由身体骨相可见的命禄征象。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">中悔：</span>中途后悔。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>颜回死，孔子说：“唉，上天要使我完了！”此说的意思是，人快要兴起，上天会给他辅佐；人快失去机会，上天会夺去帮助。孔子有四位友人，想依靠他们做成事业，颜回早死，所以说上天要让他完了。
+我问：颜回死，是上天不让孔子做王而夺去他，还是颜回自己不幸命短而死？若不幸命短、不得不死，即使孔子成为王，也不能使他活下来。辅佐人的贤士，好比帮病人走路的手杖。有病的人靠手杖走路。砍下的杖本来短，能说是天使病人不能走吗？就算人能够起来走，能使短杖长起来吗？颜渊短命，就像杖本来不够长一样。再说，孔子言“天丧予”，是因为颜回贤明，可贤人活着未必居辅弼之位，如同圣人未必受命即帝位。有不圣者做帝，有不贤者做辅。原因是命禄、骨相与才能各有所属。照此看，颜回生未必能辅佐孔子，死未必能断送孔子。“天丧予”有什么实证？还有，上天不让孔子为王，原来的用意是什么？最初赋命时就不让他为王，还是打算让他为王，中途又改意了？若本来不让他王，颜回的死岂能说丧了孔子？若天本来让他为王、中途改意，就是为王没有可依的骨相，全凭天临时决定。最初看到孔子什么好处才给他王命，后来听到什么恶处又取消王命？这一套天神之说谬误而不确实。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">为馆主解马，却不给颜回外棺</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子之卫，遇旧馆人之丧，入而哭之，出使子贡脱骖而赙之。子贡曰：“于门人之丧，未有所脱骖。脱骖于旧馆，毋乃已重乎？”孔子曰：“予乡者入而哭之，遇于一哀而出涕，予恶夫涕之无从也，小子行之。”
+孔子脱骖以赙旧馆者，恶情不副礼也。副情而行礼，情起而恩动，礼情相应，君子行之。颜渊死，子哭之恸。门人曰：“子恸矣。”“吾非斯人之恸而谁为？”
+夫恸，哀之至也。哭颜渊恸者，殊之众徒，哀痛之甚也。死有棺无椁，颜路请车以为之椁，孔子不予，为大夫不可以徒行也。吊旧馆脱骖以赙，恶涕无从；哭颜渊恸，请车不与，使恸无副。岂涕与恸殊，马与车异邪？于彼则礼情相副，于此则恩义不称，未晓孔子为礼之意。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">63　</span><span class="note-term">旧馆人：</span>旧时曾接待孔子住宿的人。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">脱骖：</span>从车上卸下两边驾车的马之一。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">赙：</span>以钱物资助丧家。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">椁：</span>棺材外的一层木套。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子去卫国，遇到从前接待过他的馆主的丧事，进去哭吊，出来让子贡卸下边马助丧。子贡说：“平时弟子去世，也没有卸马资助过。为了旧馆主卸马，不是太重了吗？”孔子说：“方才我进去吊哭，被那里的哀情打动而落泪。我不愿眼泪没有具体的行动相随，你去办吧。”
+孔子解马赙助旧馆主，是不愿情感没有礼来相配。有了情感便使礼符合它，心生感动、恩意也随之发生，礼与情相应，这是君子做的。颜回死了，孔子哭得非常悲痛。弟子说：“老师太哀痛了。”孔子说：“我不为这个人痛哭，还为谁呢？”
+恸是悲哀到极点。孔子哭颜回到这种程度，显出对他不同于众弟子，哀痛极深。颜回死后有棺没有椁，父亲颜路想请孔子拿车换椁，孔子不给，说自己身为大夫，不可徒步。哭旧馆主时，落泪不愿没有实际的事相配，便解马；哭颜回痛到极点，请车却不给，使痛哭没有相配的举动。是泪和恸有差别，还是马和车有差别？对一个人礼与情相合，对另一个人的恩义又不相称，不懂孔子行礼的意思。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">孔鲤有棺无椁的疑问</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孔子曰：“鲤也死，有棺无椁，吾不徒行以为之椁。”鲤之恩深于颜渊，鲤死无椁，大夫之仪，不可徒行也。鲤，子也；颜渊，他姓也。子死且不礼，况其礼他姓之人乎？
+曰：是盖孔子实恩之效也。副情于旧馆，不称恩于子，岂以前为士，后为大夫哉？如前为士，士乘二马；如为大夫，大夫乘三马。
+大夫不可去车徒行，何不截卖两马以为椁，乘其一乎？为士时乘二马，截一以赙旧馆，今亦何不截其二以副恩，乘一以解不徒行乎？不脱马以赙旧馆，未必乱制。葬子有棺无椁，废礼伤法。孔子重赙旧人之恩，轻废葬子之礼。此礼得于他人，制失〔于〕亲子也。然则孔子不粥车以为鲤椁，何以解于贪官好仕恐无车？而自云“君子杀身以成仁”，何难退位以成礼？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">67　</span><span class="note-term">鲤：</span>孔鲤，字伯鱼，孔子之子。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">粥车：</span>卖车，粥通鬻。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">杀身以成仁：</span>为成全仁德可以舍身，语见《论语·卫灵公》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子说：“孔鲤去世，有棺无椁，我也没有徒步来给他换椁。”孔鲤是儿子，恩情比对颜回厚，孔鲤没有外棺，孔子仍以大夫礼仪不可徒步为由没有给。儿子尚且得不到完整的葬礼，何况别姓人？
+这看来可以检验孔子真实的用情。对旧馆主用礼符合情感，对自己的儿子却不能和恩情相称，难道是以前为士、后来为大夫的缘故？先前做士，车两匹马；后来做大夫，车三匹马。
+大夫不能放弃车步行，他为什么不卖两匹马来换椁，仍乘一匹马的车？任士时有两马，卸一匹可资助旧馆主，如今何不拿两匹来表恩情，骑乘余下的一匹便无需步行？不给馆主解马，未必乱礼；葬儿子有棺无椁，却损害礼制。孔子看重资助旧馆主的恩情，轻看废弃葬子应有的礼。这是在别人处礼行得通，在亲生儿子处失去制度。既然如此，不卖车成全孔鲤的外棺，怎么消解贪恋官位、怕无车可乘的疑问？自己又说君子可以舍命成仁，怎么连辞官成礼都难呢？</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">去食存信与先富后教</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>子贡问政，子曰：“足食，足兵，民信之矣。”曰：“必不得已而去，于斯三者何先？”
+曰：“去兵。”曰：“必不得已而去，于斯二者何先？”曰：“去食。自古皆有死，民无信不立。”信最重也。
+问：使治国无食，民饿，弃礼义；礼义弃，信安所立？传曰：“仓廪实，知礼节；衣食足，知荣辱。让生于有馀，争生于不足。”今言去食，信安得成？春秋之时，战国饥饿，易子而食，析骸而炊，口饥不食，不暇顾恩义也。夫父子之恩，信矣。饥饿弃信，以子为食。孔子教子贡去食存信，如何？夫去信存食，虽不欲信，信自生矣；去食存信，虽欲为信，信不立矣。
+子适卫，冉子仆，子曰：“庶矣哉！”曰：“既庶矣，又何加焉？”曰：“富之。”曰：“既富矣，又何加焉？”曰：“教之。”语冉子先富而后教之，教子贡去食而存信。食与富何别？信与教何异？二子殊教，所尚不同，孔子为国，意何定哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">70　</span><span class="note-term">去兵：</span>去掉军备。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">仓廪实，知礼节：</span>语见《管子·牧民》，本篇该处的引语较长。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">易子而食：</span>互换幼子为食，形容饥荒到极点。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">冉子仆：</span>冉有为孔子驾车。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>子贡问政，孔子说：“让粮食充足，军备充足，民众信服。”子贡问：“不得已必须去掉一个，先去哪个？”孔子说：“去军备。”又问：“再必须去掉一个，先去哪个？”答：“去粮食。自古人人会死，百姓没有信，国家立不住。”这是把信放在首位。
+我问：治国若无粮食，百姓挨饿，就会丢下礼义。礼义丢了，信靠什么建立？传说仓粮充实才能知礼节，衣食足才能知荣辱；让生于富余，争起于不足。现在说去掉粮食，哪里能成就信义？春秋时交战的国家闹饥荒，甚至交换孩子吃，劈开遗骨做饭。口中饥饿没东西吃，人就无暇顾念恩义。父子之间的恩情够有信了，因饥饿尚会抛掉它，把孩子当食物。孔子教子贡去食存信，怎么可行？若先不谈信而保有粮食，信也能随之养成；若去掉粮食还想保有信，即便有这个意愿，信也立不住。
+孔子到卫国，冉有驾车，孔子感叹人口多。冉有问人口多了还加什么，答曰使之富；又问富了还加什么，答曰施加教育。告诉冉有先富后教，教子贡舍粮保信。食和富有什么区别，信和教有什么不同？对子贡、冉有的教法不同，看重的不同，究竟孔子治国有什么定见？</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">如何明白孔子对使者的评价</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>蘧伯玉使人于孔子，孔子曰：“夫子何为乎？”对曰：“夫子欲寡其过而未能也。”使者出，孔子曰：“使乎！使乎！”非之也。说《论语》者，曰：“非之者，非其代人谦也。”
+夫孔子之问使者曰“夫子何为”，问所治为，非问操行也。如孔子之问也，使者宜对曰“夫子为某事，治某政”，今反言“欲寡其过而未能也”，何以知其对失指，孔子非之也？且实孔子何以非使者，非其代人谦之乎？其非乎对失指也？所非犹有一实，不明其过，而徒云“使乎使乎”，后世疑惑，不知使者所以为过。韩子曰：“书约则弟子辨。”孔子之言“使乎”，何其约也？
+或曰：“《春秋》之义也，为贤者讳。蘧伯玉贤，故讳其使者。”夫欲知其子视其友，欲知其君视其所使。伯玉不贤，故所使过也。《春秋》之义，为贤者讳，亦贬纤介之恶。今不非而讳，贬纤介安所施哉？使孔子为伯玉讳，宜默而已。扬言曰“使乎使乎”，时人皆知孔子之非也。出言如此，何益于讳？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">74　</span><span class="note-term">蘧伯玉：</span>卫国大夫蘧瑗，字伯玉。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">寡其过：</span>使自己的过错减少。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">代人谦：</span>替主人说自谦的话。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">讳：</span>回护，避而不说其过。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>蘧伯玉派人见孔子。孔子问：“先生在忙些什么？”使者答：“先生想少犯过失，还做不到。”使者出去，孔子说：“这使者啊，这使者啊！”有的读法认为孔子批评他。解释《论语》的人说，是批评他替人说谦词。
+但孔子问先生做些什么，是问他办哪些事情，并非问他的操行。照这个问题，使者应答他办某件事、处理某项政务，反而说想少犯过失却没办到，怎知不是没有答中题意，孔子才批评他？究竟为什么批评使者，是因为代人自谦，还是答失所问？批评总有一个实在原由，既不明说过错，只说“这使者啊”，后世疑惑，不知使者错在哪里。韩非说：“文字过简，弟子便争辩。”孔子两句“使乎”，多么简略！
+有人说，这是《春秋》为贤者避讳的义例，蘧伯玉贤，故回护他的使者。但要了解儿子，看他的友人；要了解主君，看他所派的使者。若派的使者做得不好，选用失当先关乎伯玉。且《春秋》为贤者讳过，也贬斥很微小的错。一味为贤者讳而不批评，贬纤介之恶又怎样落实？假如孔子为伯玉讳，只要默不作声。说出“这使者啊”，时人都知道他在批评，发这样的话对讳过有何用？</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">佛肸来召与坚白之说</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>佛召，子欲往。子路不说，曰：“昔者，由也闻诸夫子曰：‘亲于其身为不善者，君子不入也。’佛以牟畔，子之往也如之何？”子曰：“有是〔言〕也。不曰坚乎？磨而不磷；不曰白乎？涅而不淄。吾岂匏瓜也哉，焉能系而不食也？”
+子路引孔子往时所言以非孔子也。往前孔子出此言，欲令弟子法而行之，子路引之以谏，孔子晓之，不曰“前言戏”，若非而不可行，而曰“有是言”者，审有当行之也。“不曰坚乎？磨而不磷；不曰白乎？涅而不淄”，孔子言此言者，能解子路难乎？“亲于其身为不善者，君子不入也”，解之，宜〔曰〕：佛未为不善，尚犹可入。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">78　</span><span class="note-term">佛：</span>指佛肸，佛读 bì，肸读 xī。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">牟畔：</span>据中牟叛乱，畔通叛。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">涅而不淄：</span>以黑染料染也不变黑，淄通缁。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">匏瓜：</span>瓠瓜，古人常悬干以备使用。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>佛肸召孔子，孔子打算前往。子路不高兴，说：“过去我听老师说，亲自作坏事的人，君子不入其门。佛肸据中牟反叛，您去怎么行？”孔子说：“我说过这话。不过有没有坚硬到磨不薄、洁白到染不黑的东西呢？难道我是个瓠瓜，能挂着不吃饭吗？”
+子路引孔子从前的话来反对孔子。先前孔子说这些话，想让弟子效法实行；子路拿它来劝。孔子知道，并没有说前话是玩笑或不对、不能实行，而承认“有这话”，是确有应当实行之处。他说坚者磨不薄、白者染不黑，能回答子路的质疑吗？孔子说君子不加入作恶者的行列，要解释这一次，就该说佛肸行为还没有坏到不能交往，仍可以去。</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">求食与行道</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>而曰“坚磨而不磷，白涅而不淄”。如孔子之言，有坚白之行者可以入之，君子之行软而易污邪，何以独不入也？孔子不饮盗泉之水，曾子不入胜母之闾，避恶去污，不以义耻辱名也。盗泉、胜母有空名，而孔、曾耻之；佛有恶实，而子欲往。不饮盗泉是，则欲对佛非矣。“不义而富且贵，于我如浮云”，枉道食篡畔之禄，所谓“浮云”者非也？或权时欲行道也？即权时行道，子路难之，当云“行道”，不〔当〕言食。有权时以行道，无权时以求食。“吾岂匏瓜也哉，焉能系而不食”，自比以匏瓜者，言人当仕而食禄。我非匏瓜系而不食，非子路也。孔子之言，不解子路之难。子路难孔子，岂孔子不当仕也哉？当择善国而入之也。孔子自比匏瓜，孔子欲安食也。且孔之言，何其鄙也！
+何彼仕为食哉？君子不宜言也。匏瓜系而不食，亦系而不仕等也。距子路可云“吾岂匏瓜也哉，系而不仕也”。今吾系而不食，孔子之仕，不为行道，徒求食也。人之仕也，主贪禄也。礼义之言，为行道也。犹人之娶也，主为欲也；礼义之言，为供亲也。仕而直言食，娶可直言欲乎？孔子之言，解情而无依违之意，不假义理之名，是则俗人，非君子也。儒者说孔子周流，应聘不济，闵道不行，失孔子情矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">82　</span><span class="note-term">盗泉：</span>传说孔子因其名不善而不饮其水。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">胜母：</span>里名，传说曾子以其名似子逾越母亲而不入。</p>
+      <p class="note"><span class="note-index">84　</span><span class="note-term">篡畔之禄：</span>叛乱夺权者所付的俸禄。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">依违：</span>委婉、斟酌而有所隐避。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孔子反说坚而磨不薄、白而染不黑。照他的意思，操行坚白的人可以进入作恶者的行列。难道君子的德行柔软易染，才不进入吗？孔子不饮名为盗泉的水，曾子不进名为胜母的里巷，为的是避恶去污，不让不合义的名声玷辱自己。盗泉、胜母只有名字，孔子、曾子还为之感到羞耻；佛肸有实在的不善，孔子反要前去。若不饮盗泉对，要应佛肸召就是不对了。孔子说不义的富贵如浮云，违道吃叛乱者的俸禄，岂不是自己所说的浮云？也许是权宜而行道？若为行道，子路问时就该说明为了行道，而不说吃饭。行道可以说是权宜，求食则不能这样解释。拿挂着不能吃饭的瓠瓜作比，是说人需要任官食禄。我不是挂着不吃食的瓠瓜，是用来反驳子路的。可子路的疑问不曾得到回答。子路何曾认为孔子不能做官，主张的是应选政事良善的国家进入。孔子用悬瓜自比，却只想在哪里吃饭，话说得多不合宜！
+做官岂是为了吃饭？君子不宜这么说。瓠瓜挂着不吃，亦可比成挂着不做官。反驳子路原可说“我岂是瓠瓜，挂在那里不做官？”如今说挂着不吃，孔子做官便像只图吃饭。人做官通常图俸禄，按礼义说应是行道；就像婚娶往往本为情欲，按礼义说为的是奉养双亲。做官若可直接说为吃饭，娶妻也可以直接说为情欲吗？孔子这话不委婉，直露实情，也没有借用义理上可以成立的说法，像平常人，失了君子的分寸。儒者解释孔子周游，应聘未成，是担忧大道不能实行，那就没有明白孔子当时的真实情况。</p></div>
+  </section>
+  <section class="section" id="section-025">
+    <h2 class="section-heading">公山来召与“东周”</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>公山弗扰以费畔，召，子欲往。子路曰：“未如也已，何必公山氏之之也？”子曰：“夫召我者，而岂徒哉？如用我，吾其为东周乎。”
+为东周，欲行道也。
+公山、佛俱畔者，行道于公山，求食于佛，孔子之言无定趋也。言无定趋，则行无常务矣。周流不用，岂独有以乎？阳货欲见之不见，呼之仕不仕，何其清也。公山、佛召之欲往，何其浊也！公山不扰与阳虎俱畔，执季桓子，二人同恶，呼召礼等。独对公山，不见阳虎，岂公山尚可，阳虎不可乎？子路难公山之〔召〕，孔子宜解以尚及佛未甚恶之状也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">86　</span><span class="note-term">公山弗扰：</span>又作公山不狃，鲁季氏家臣，曾据费邑叛季氏。</p>
+      <p class="note"><span class="note-index">87　</span><span class="note-term">东周：</span>指在东方恢复周公的文武之治。</p>
+      <p class="note"><span class="note-index">88　</span><span class="note-term">阳货：</span>阳虎，鲁季氏家臣，曾执季桓子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公山弗扰据费地叛乱，召孔子，孔子想去。子路说：“没处任事算了，何必到公山氏那里？”孔子说：“召我者难道只是徒然召我？如果任用我，我要在东方振兴周道。”所谓要做“东周”，就是行道。
+公山弗扰和佛肸都是叛者，但孔子去公山那里说是行道，去佛肸那里却说求食，言语没有固定的趋向。说话没有固定趋向，行为便不守一贯的事。这样看，孔子周游而不被用，难道没有缘故？阳货要见他，他不见，喊他去任职也不去，何其清高；公山与佛肸召他便想前往，又何其混浊！公山弗扰和阳虎共同作乱，挟制季桓子，二人的事同样恶，相召时礼数也相等。孔子只应公山而不愿见阳虎，是觉得前者还可以、后者不可以吗？子路质疑公山来召，孔子应说明公山和佛肸还没有很严重的恶行，才说得过去。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>全文据维基文库《论衡·问孔篇第二八》录文，参校《四部丛刊》本、通行整理本。底本括号所列校勘弃字不收入正文，方括号标示增补或订正。与上下文“死生有命”“颜渊蚤死”对照，四部丛刊本“必有邪行”疑少“未”，据读法作“〔未〕必有邪行”，以标记区分编者所补。王充引用《论语》等书处或与今本不同，保留其所引。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E8%AB%96%E8%A1%A1/28">《论衡》卷九·问孔篇</a>：本册主要电子底本，取其末句所止范围及所标校字。</li><li><a href="https://www.shidianguji.com/book/SBCK093/chapter/SBCK093_39">《四部丛刊》本《论衡·问孔篇》</a>：核对古本并见“必有邪行”原读。</li><li><a href="https://ctext.org/wiki.pl?chapter=314355&amp;if=en">《论衡校释》卷第九</a>：参读卷九问孔的校释与篇旨。</li><li><a href="https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E">《论语》</a>：核对王充所论问孝、问政、颜回、公山弗扰等背景。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

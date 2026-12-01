@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>策别厚货财 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">策别厚货财</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">策别十三《省费用》、十四《定军制》</span></p>
+  <p class="book-intro">《策别》的第三组有两篇。前篇把用度分成能备灾、勉强相抵和按支出急索税入三种，批评日常支出已经穷尽财源。后篇追问宋代为何同时承受大量军人集中驻屯与长期调动的开支，借汉、唐两种办法说明他设想的调整。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>十三 · 省费用：财用不足从何而来</span></a></li><li><a href="#section-002"><span>十三 · 家计的比喻</span></a></li><li><a href="#section-003"><span>十三 · 创业时开支沉重，仍未以财困</span></a></li><li><a href="#section-004"><span>十三 · 三种国计</span></a></li><li><a href="#section-005"><span>十三 · 财源俱已征取，还可从哪里着手</span></a></li><li><a href="#section-006"><span>十三 · 礼赏、庙祠和机构支出的例子</span></a></li><li><a href="#section-007"><span>十三 · 勿因所省微小而放弃</span></a></li><li><a href="#section-008"><span>十四 · 定军制：兵民分离后的问题</span></a></li><li><a href="#section-009"><span>十四 · 汉不长屯，唐有耕作</span></a></li><li><a href="#section-010"><span>十四 · 宋兼有两种制度的难处</span></a></li><li><a href="#section-011"><span>十四 · 禁兵为何长年往来郡县</span></a></li><li><a href="#section-012"><span>十四 · 三年一换的输运成本</span></a></li><li><a href="#section-013"><span>十四 · 不宜只信中央兵</span></a></li><li><a href="#section-014"><span>十四 · 让本地兵承担本地防务</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">十三 · 省费用：财用不足从何而来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>厚货财者，其别有二。一曰省费用。夫天下未尝无财也。昔周之兴，文王、武王之国不过百里，当其受命，四方之君长交至于其廷，军旅四出，以征伐不义之诸侯，而未尝患无财。方此之时，关市无征，山泽不禁，取于民者不过什一，而财有馀。及其衰也，内食千里之租，外取千八百国之贡，而不足于用。由此观之，夫财岂有多少哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">厚货财：</span>充裕国家财用。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">关市无征、山泽不禁：</span>关口与市场不征税，山林湖泽不禁百姓取用。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">什一：</span>十分之一。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>关于充裕财用，有两项。第一是节省费用。天下并非总没有资财。周兴起时，文王、武王所据不过百里。等到受命，四方首领络绎来朝，军队又四出征讨不义诸侯，也未为缺财发愁。那时关口、市场不征税，山泽不设禁，向百姓所取不过十分之一，财用却有余。衰落时，在内收取千里之地的租，在外收一千八百国的贡，反而不够开支。这样看来，哪里只在财多财少呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">十三 · 家计的比喻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>人君之于天下，俯己以就人，则易为功；仰人以援己，则难为力。是故广取以给用，不如节用以廉取人之为易也。臣请得以小民之家而推之。夫民方其穷困时，所望不过十金之资，计其衣食之费，妻子之奉，出入于十金之中，宽然而有馀。及其一旦稍稍蓄聚，衣食既足，则心意之欲，日以渐广，所入益众，而所欲益以不给。不知罪其用之不节，而以为求之未至也。是以富而愈贪，求愈多而财愈不供，此其为惑，未可以知其所终也。盍亦反其始而思之？夫向者岂能寒而不衣、饥而不食乎？今天下汲汲乎以财之不足为病，何以异此。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">给：</span>足够。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">廉取：</span>向百姓少取，从俭征敛。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">十金：</span>原文用来表示寻常小额家资。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>君主治理天下，自己降低要求来迁就百姓，容易办成；仰仗百姓来支撑自己的开支，就难。所以广泛搜取来补足用度，不如节省用度来做到少取。请用一个小民家庭推想。生活穷困时，他所希望不过十金家资，计量衣食及妻儿开销，在十金内安排，尚能宽裕有余。等到攒了一点财产、衣食已足，欲望却慢慢增加。收入更多，还赶不上他想要的。不责怪自己不能节用，反而认为搜求得还不够，因此越富越贪，所求越多，钱越不够。这般迷惑，也不知会到什么地步。何不回想开始？过去难道冷了不穿、饿了不吃吗？今天下为财用不足着急，跟这种情形有什么不同？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">十三 · 创业时开支沉重，仍未以财困</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国家创业之初，四方割据，中国之地至狭也。然岁岁出师以诛讨僭乱之国，南取荆楚，西平巴蜀，而东下并潞，其费用之多，又百倍于今可知也。然天下之士未尝思其始，而惴惴焉患今世之不足，则亦甚惑矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">荆楚、巴蜀、并潞：</span>指宋初统一战争涉及的地区；“并”读 Bīng，指并州。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">僭乱：</span>苏轼对割据称国的称呼。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家创立之初，四方割据，中原所据很狭小。可每年出兵征讨割据国家，向南取荆楚，向西平巴蜀，继而降并、潞。开支多过现在百倍，是想得到的。世上士人却不想当初，只惴惴地忧虑当前开支不足，岂不是糊涂？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">十三 · 三种国计</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫为国有三计：有万世之计，有一时之计，有不终月之计。古者三年耕必有一年之蓄，以三十年之通计，则可以九年无饥也。岁之所入，足用而有余。是以九年之蓄，常闲而无用。卒有水旱之变，盗贼之忧，则官可以自办而民不知。若此者，天不能使之灾，地不能使之贫，四夷盗贼不能使之困，此万世之计也。而其不能者，一岁之入，才足以为一岁之出，天下之产，仅足以供天下之用，其平居虽不至于虐取其民，而有急则不免于厚赋。故其国可静而不可动，可逸而不可劳，此亦一时之计也。至于最下而无谋者，量出以为入，用之不给，则取之益多。天下晏然无大患难，而尽用衰世苟且之法，不知有急则将何以加之，此所谓不终月之计也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">通计：</span>合计较长时期，允许丰歉互相补足。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">九年之蓄：</span>储存够九年的粮食，原文用以说明抗灾的余地。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">量出以为入：</span>定了支出再凑收入，财用不够便增收。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>治理国家有三种安排：可用万世的，有效一时的，还有撑不到月底的。古时三年耕作一定储蓄一年的用粮，通算三十年，便能有九年不挨饿。每年收入够用还有余，所以九年的储蓄常闲置着。突然遇到水旱或盗贼，官府自己能办理，百姓甚至不觉。这样天灾不至使它受损，地力不至使它贫困，异族和盗贼都不能使它困窘，这是万世办法。其次，全年收入刚够全年开支，天下所产刚够天下所用，平时虽不虐取百姓，一旦有急难便不能不加重赋税。国家能静不能动，能安闲不能劳顿，这是只管一时的办法。最差而没有长远筹措的，按要开销多少来取收入，用度不够就多取。天下安然无大祸，却把衰世的权宜办法用尽，不知道遇到紧急还可增加什么。这就是撑不到月底的办法。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">十三 · 财源俱已征取，还可从哪里着手</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今天下之利，莫不尽取。山陵林麓，莫不有禁。关有征，市有租，盐铁有榷，酒有课，茶有算，则凡衰世苟且之法，莫不尽用矣。譬之于人，其少壮之时，丰健勇武，然后可以望其无疾，以至于寿考。今未五六十，而衰老之候，具见而无遗，若八九十者，将何以待其后耶？然天下之人，方且穷思竭虑，以广求利之门。且人而不思，则以为费用不可复省，使天下而无盐铁酒茗之税，将不为国乎？臣有以知其不然也。天下之费，固有去之甚易而无损，存之甚难而无益者矣。臣不能尽知，请举其所闻，而其余可以类求焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">榷、课、算：</span>榷是专营管制，课、算都是征税，分别涉及酒、茶等。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">寿考：</span>长寿。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">茗：</span>茶。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>今天下的利益无不搜取，山陵林野无不设禁。过关要纳税，进市场要缴租，盐铁专营，酒有课税，茶有茶税，衰世的权宜办法已经全用。拿人比，年轻时身体强健勇武，才可希望不生病活到高寿。如今还不到五六十，衰老的迹象已经全有，好像八九十岁，以后又怎么办？天下人却还费尽心思多找获利的渠道。不仔细想，就以为开支再不能减少。如果天下没有盐、铁、酒、茶等税，难道国家不能存在了吗？臣知道并不如此。有的费用去掉很容易，丝毫无损，维持它很难，又丝毫无益。臣不能把它们全知道，请举听到的几项，其他的可类推。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">十三 · 礼赏、庙祠和机构支出的例子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫无益之费，名重而实轻，以不急之实，而被之以莫大之名，是以疑而不敢去。三岁而郊，郊而赦，赦而赏，此县官有不得已者。天下吏士，数日而待赐，此诚不可以卒去。至于大吏，所谓股肱耳目，与县官同其忧乐者，此岂亦不得已而有所畏耶？天子有七庙，今又饰老佛之宫，而为之祠，固已过矣，又使大臣以使领之，岁给以巨万计，此何为者也！天下之吏，为不少矣，将患未得其人。苟得其人，则凡民之利，莫不备举，而其患莫不尽去。今河水为患，不使滨河州郡之吏亲视其灾，而责之以救灾之术，徒为都水监。夫四方之水患，岂其一人坐筹于京师而尽其利害！天下有转运使足矣，今江淮之间，又有发运，禄赐之厚，徒兵之众，其为费岂可胜计哉！盖尝闻之，里有蓄马者，患牧人欺之而盗其刍菽也，又使一人焉为之厩长，厩长立而马益臒。今为政不求其本，而治其末，自是而推之，天下无益之费，不为不多矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">郊、赦、赏：</span>郊祀之后赦免并赏赐，原文讨论其中已有预期的支出。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">县官：</span>古代也用来称朝廷或官府，此处用此义。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">都水监、转运、发运：</span>都水监管水利，转运司牵涉区域财赋转输，发运司统筹江淮等地漕运。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">厩长、臒：</span>管马厩的人；臒意为瘦。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>无益的费用往往名义郑重，实质轻微，把并不急迫的事套上最崇高的名义，人们就犹疑，不敢去。三年一郊祀，郊祀就大赦，赦后赏赐，朝廷在这事上有不得已之处。天下官吏军士数着日子等赏，诚然不能突然取消。但大官号称朝廷的股肱耳目，应与朝廷同忧同乐，给他们赏赐难道也不得已，也有什么可畏惧的吗？天子已有七庙，现在还装饰佛、老的宫观来祭祀，已经过分；又命大臣以特使身份掌管，每年给费计至巨万，这是为什么？天下官员不少，所怕的是没有得其人。如果能得其人，百姓有利的事都可兴办，有害的事都可除掉。今日黄河酿灾，不让沿河县州官员亲自察灾，并责成他们救灾，只添设都水监。四方水患，岂是一个人坐在京城就能算尽利害？天下有转运使本就足够，如今江淮之间还设发运官，俸赐厚，属员、士卒多，费用怎算得清！听说乡里有养马者，怕牧人欺瞒偷走喂马的草豆，再找一个管马厩的人，设了厩长，马反而更瘦。治政不求根本，只治末节，据此推想，天下无益费用实在不少。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">十三 · 勿因所省微小而放弃</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣以为凡若此者，日求而去之，自毫厘以往，莫不有益。惟无轻其毫厘而积之，则天下庶乎少息也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">毫厘：</span>极小的数额。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">少息：</span>稍得喘息，“少”通“稍”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣以为这样的开支，应天天查出来取消。从一毫一厘开始，都能得益。只要不轻看微小的节省，让它积累起来，天下或可稍稍喘息。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">十四 · 定军制：兵民分离后的问题</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其二曰定军制。自三代之衰，井田废，兵农异处，兵不得休而为民，民不得息肩而无事于兵者，千有馀年，而未有如今日之极者也。三代之制，不可复追矣。至于汉、唐，犹有可得而言者。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">井田：</span>传统所说三代土地制度，和兵农关系相联。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">息肩：</span>停止负担、得到休息。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>第二是确定军制。自从三代衰落，井田废弃，军人和农民分开，军人不能休兵来做百姓，百姓也不能放下肩上的负担不管军事，已经一千多年，没有像今天这样严重的。三代制度不能恢复了，谈到汉、唐，还能说说。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">十四 · 汉不长屯，唐有耕作</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫兵无事而食，则不可使聚，聚则不可使无事而食。此二者相胜而不可并行，其势然也。今夫有百顷之闲田，则足以牧马千驷，而不知其费。聚千驷之马，而输百顷之刍，则其费百倍，此易晓也。昔汉之制，有践更之卒，而无营田之兵，虽皆出于农夫，而方其为兵也，不知农夫之事，是故郡县无常屯之兵，而京师亦不过有南北军、期门、羽林而已。边境有事，诸侯有变，皆以虎符调发郡国之兵，至于事已而兵休，则涣然各复其故。是以其兵虽不知农，而天下不至于弊者，未尝聚也。唐有天下，置十六卫府兵，天下之府八百馀所，而屯于关中者，至有五百，然皆无事则力耕而积谷，不惟以自赡养，而又有以广县官之储。是以兵虽聚于京师，而天下亦不至于弊者，未尝无事而食也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">千驷：</span>驷为四匹马的编组。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">践更、期门、羽林：</span>践更是轮番服役或出资代役的制度，此处指更役士卒；期门、羽林为汉廷宿卫。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">虎符：</span>军中用于验证调兵命令的分合符信。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">府兵：</span>唐代军府所编士兵，平时务农，按规定服役。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>士兵平时无事却要供养，便不可让他们集中；若集中，就不能让他们无事吃官粮。两件事相冲，不能同时实行，形势如此。百顷空地可牧千驷马而不见耗费；把千驷马集中，再运百顷所产草料来喂，耗费会高到百倍，不难明白。汉有轮番服役的士卒，没有屯田的士兵；虽出自农夫，当兵时不做农事。因此郡县没有常驻屯兵，京城不过有南北军、期门和羽林。边境有事或诸侯有变，用虎符调发郡国士兵。事终停兵，就散开各复其业。汉兵不务农却没有使天下困弊，因为没有大批集中常屯。唐设置十六卫府兵，全国有八百多府，屯关中的有五百。可他们无事都努力耕种积谷，既供给自己，又能增加官府储备。唐兵虽集中京畿却没有拖垮天下，因为他们不曾无所事事而坐食。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">十四 · 宋兼有两种制度的难处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今天下之兵，不耕而聚于京畿三辅者，以数十万计，皆仰给于县官。有汉、唐之患，而无汉、唐之利，择其偏而兼用之，是以兼受其弊而莫之分也。天下之财，近自淮甸，而远至于吴、蜀，凡舟车所至，人力所及，莫不尽取以归于京师。晏然无事，而赋敛之厚，至于不可复加，而三司之用，犹苦其不给。其弊皆起于不耕之兵聚于内，而食四方之贡赋。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">京畿三辅：</span>京都及其周边区域，借用旧地理名。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">淮甸：</span>淮河沿岸区域。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">三司：</span>宋中央主管财政的盐铁、度支、户部机构。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>今有不耕而集中在京畿的士兵，数以十万计，靠官府供给。汉唐的困难都有，汉唐的好处都没有，只取两者各有缺点的一面，便一并承受其害，无从分开。天下财物，近到淮甸，远到吴、蜀，凡车船、人力所到，都尽取而输往京师。天下太平无事，赋敛已经重得不能再加，三司用度还苦于不够。流弊都起于不耕的士兵屯聚在内，消耗四方贡赋。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">十四 · 禁兵为何长年往来郡县</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>非特如此而已，又有循环往来屯戍于郡县者。昔建国之初，所在分裂，拥兵而不服，太祖、太宗躬擐甲胄，力战而取之。既降其君，而籍其疆土矣，然其故基馀孽犹有存者。上之人见天下之难合而恐其复发也，于是出禁兵以戍之，大自藩府，而小至于县镇，往往皆有京师之兵。由此观之，则是天下之地，一尺一寸，皆天子自为守也。而可以长久而不变乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">躬擐甲胄：</span>亲身披甲戴盔，指亲自征讨。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">籍其疆土：</span>把原割据政权的疆土登记纳入朝廷统辖。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">禁兵：</span>北宋直属中央的军队，京师驻守之余也派到各地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>还不止如此，另有禁兵循环往来，驻扎各郡县。立国初期，各地分裂，拥兵不服，太祖、太宗亲披甲胄，奋战取胜。使原来的君主投降，把疆土登记入朝之后，旧有根基、残余势力还有留存。朝廷见天下难以聚合，畏惧再起，就派禁兵镇守，大到藩府，小到县镇，往往都有京师派来的兵。这样看来，全国一尺一寸之地，都是天子本人直接守着，可以一直不变吗？</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">十四 · 三年一换的输运成本</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>费莫大于养兵，养兵之费，莫大于征行。今出禁兵而戍郡县，远者或数千里，其月廪岁给之外，又日供其刍粮。三岁而一迁，往者纷纷，来者累累，虽不过数百为辈，而要其归，无以异于数十万之兵三岁而一出征也。农夫之力，安得不竭？馈运之卒，安得不疲？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">33　</span><span class="note-term">月廪岁给：</span>按月、按年发的供给。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">刍粮、馈运：</span>草料粮食及押运、供给的劳役。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>开支没有比养兵更大的；养兵开支，没有比调遣行军更大的。现在派禁兵镇守郡县，远的几千里。月粮与岁给以外，每天还要供给草料和粮食。三年一换，去的人纷纷，来的人接连不断，虽然每批不过数百，算总账就等于数十万士兵三年出征一次。农夫的力量怎会不竭尽？运输的士卒怎会不疲乏？</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">十四 · 不宜只信中央兵</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且今天下未尝有战斗之事，武夫悍卒，非有劳伐可以邀其上之人，然皆不得为休息闲居无用之兵者，其意以为为天子出戍也。是故美衣丰食，开府库，辇金帛，若有所负，一逆其意，则欲群起而噪呼，此何为者也？天下一家，且数十百年矣。民之戴君，至于海隅，无以异于畿甸，亦不必举疑四方之兵而专信禁兵也。曩者蜀之有均贼，与近岁贝州之乱，未必非禁兵致之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">劳伐：</span>可记录的劳绩。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">海隅、畿甸：</span>遥远的海滨与京城周围，对举远近。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">均贼、贝州之乱：</span>分别指蜀地王均与河北贝州王则的兵变。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今天下没有战事，强悍兵卒并没有战功可以向上求赏，却又不是安闲无事的部队，只因他们以为自己替天子出戍。所以衣食优厚，打开仓库、运给金帛，还觉得朝廷欠他们；一不顺他们心意，便想一齐哗变叫喊。这是为什么？天下一家已经很久，边远海滨的百姓拥戴君主，与京畿没有两样，实在不必疑遍四方部队而只信禁兵。过去蜀中王均作乱、近年贝州之乱，未必不出自禁兵。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">十四 · 让本地兵承担本地防务</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣愚以为郡县之土兵，可以渐训而阴夺其权，则禁兵可以渐省而无用。天下武健，岂有常所哉？山川之所习，风气之所咻，四方之民一也。昔者战国尝用之矣。蜀人之怯懦，吴人之短小，皆尝以抗衡于上国，夫安得禁兵而用之！今之土兵，所以钝弊劣弱而不振者，彼见郡县皆有禁兵，而待之异等，是以自弃于贱隶役夫之间，而将吏亦莫之训也。苟禁兵可以渐省，而以其资粮益优郡县之土兵，则彼固已欢欣踊跃出于意外，戴上之恩而愿效其力，又何遽不如禁兵耶？夫土兵日以多，禁兵日以少，天子扈从捍城之外，无所复用。如此，则内无屯聚仰给之费，而外无迁徙供亿之劳，费之省者，又已过半矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">38　</span><span class="note-term">土兵：</span>在地方征用、驻守的士兵。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">咻：</span>在周围影响、熏染。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">扈从捍城：</span>随护皇帝与防守宫城。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">供亿：</span>供给物资。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣认为，可渐渐训练郡县本地部队，在不张扬中把地方防务从禁兵那里转给他们，禁兵便可逐步减省，地方也不再用它。勇武的人哪里有固定产地？各地山川习性、风气熏染，四方百姓大体一样。过去战国都曾任用本地人。被说成怯弱的蜀人、短小的吴人，曾与强国抗衡，从哪里得到禁兵呢？今日地方兵迟钝疲弊、弱而不起，因为见郡县总有禁兵，自己又受不同待遇，便自弃于低贱仆役之间，将吏也不教习他们。要是逐渐减少禁兵，用余下的资粮优待地方兵，他们必然出乎意外地欢欣奋发，感戴朝廷，愿意效力，怎么会一定比不上禁兵？地方兵日多，禁兵日少，除了随从护驾和防守宫城，无须另外使用。这样，在内无大批屯兵的供养费用，在外无迁移供给的徭劳，所省已经过半。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>按《进策别一十七篇》自序，“厚货财”收《省费用》《定军制》，分别为《策别》第十三、十四篇。两篇据《东坡全集》录文全文收录。</p><p>底本“援已”据文义改“援己”；“茍”用常见字形“苟”。文中赋税、军费数目和汉唐军制多用于论证，保留原叙。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E5%8D%81%E4%B8%89">维基文库录文｜《策别十三·省费用》</a>：原文底本</li><li><a href="https://zh.wikisource.org/zh-hans/%E7%AD%96%E5%88%A5%E5%8D%81%E5%9B%9B">维基文库录文｜《策别十四·定军制》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/SBCK205/chapter/1km9ymwf4rx2d">《经进东坡文集事略·进策别一十七篇》</a>：核组文分目为省费用、定军制。</li><li><a href="https://ctext.org/wiki.pl?chapter=703429&amp;if=gb">《东坡全集》卷四十七至四十八原书</a>：原书影像及相邻策别位置。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

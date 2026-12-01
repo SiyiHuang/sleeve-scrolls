@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩非"/>
+<title>韩非子·说难 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">韩非子·说难</h1>
+  <p class="book-meta">先秦　韩非</p>
+  <p class="book-intro">《说难》是《韩非子》第十二篇，「说」读 shuì。同一条意见可能因为谁提出、君主此时想要什么，受到不同对待。全文先辨听者的真实意图，再说明进言何以招祸，最后用关其思、邻父、弥子瑕和龙的逆鳞收束。可与韩愈《争臣论》、苏洵《谏论》对读，看看三篇如何看待臣下应当直言的责任及其代价。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>听者为什么愿意听</span></a></li><li><a href="#section-002"><span>进言者身陷危险的几种情况</span></a></li><li><a href="#section-003"><span>从取得信任到直指是非</span></a></li><li><a href="#section-004"><span>同样的话因关系和处境而异</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">听者为什么愿意听</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡说之难，非吾知之有以说之之难也，又非吾辩之能明吾意之难也，又非吾敢横失而能尽之难也。凡说之难，在知所说之心，可以吾说当之。所说出于为名高者也，而说之以厚利，则见下节而遇卑贱，必弃远矣。所说出于厚利者也，而说之以名高，则见无心而远事情，必不收矣。所说阴为厚利而显为名高者也，而说之以名高，则阳收其身而实疏之；说之以厚利，则阴用其言显弃其身矣。此不可不察也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">说：</span>篇名「说难」的「说」读 shuì，指以言辞劝说。文中「吾说」等也指进言的内容。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">横失：</span>一种读法是纵横放言、把话说尽。丛刊本旧注承认这一层不易。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">见下节：</span>被认为志节低下。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">阳收：</span>表面上接纳、延揽。阳，公开地，与「阴」相对。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>说服人有困难，难处并不在我是否知道怎么劝、能不能用口才说清自己的意思，或敢不敢放开话头，把话说尽。真正难的是知道听者心里想要什么，好让自己的话与他所关切的事相合。听者想博取高名，却拿厚利去劝，他就会认为你志节低下，以卑贱的人相待，一定会抛开你、疏远你。听者想得到厚利，却拿好名声去劝，他会认为你根本不懂他的心思、离实际太远，一定不会采纳。如果他暗求厚利，公开却要博取高名，用高名去劝，他会公开延揽你，实际却疏远你。用厚利去劝，他会暗中采用提议，公开却抛弃你。这是必须仔细辨别的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">进言者身陷危险的几种情况</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫事以密成，语以泄败。未必其身泄之也，而语及所匿之事，如此者身危。彼显有所出事，而乃以成他故，说者不徒知所出而已矣，又知其所以为，如此者身危。规异事而当，知者揣之外而得之，事泄于外，必以为己也，如此者身危。周泽未渥也，而语极知，说行而有功，则德忘；说不行而有败，则见疑，如此者身危。贵人有过端，而说者明言礼义以挑其恶，如此者身危。贵人或得计而欲自以为功，说者与知焉，如此者身危。彊以其所不能为，止以其所不能已，如此者身危。故与之论大人，则以为间己矣；与之论细人，则以为卖重。论其所爱，则以为借资；论其所憎，则以为尝己也。径省其说，则以为不智而拙之；米盐博辩，则以为多而久之。略事陈意，则曰怯懦而不尽；虑事广肆，则曰草野而倨侮。此说之难，不可不知也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">规异事：</span>策划非同寻常的事情。规，谋划。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">周泽未渥：</span>受到的恩遇尚浅。渥，深厚。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">挑其恶：</span>挑出、揭露他的过错。丛刊本旧注释「挑」为发扬。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">间己：</span>以别人取代自己。丛刊本旧注以「代」释「间」。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">卖重：</span>贬低别人，抬高自己在君主眼里的分量。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">尝己：</span>试探自己的态度。「尝」作试探解。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">米盐：</span>如米粒、盐粒一般细碎，比喻琐细。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>事情靠保密才成，谈话泄露就会坏事。进言者未必真的泄了密，话里只要碰到对方藏着的事，就有危险。对方表面做着一件事，实际上为了办成另一件事。进言者既知道拿来示人的事，又了解它背后的目的，就有危险。进言者策划异乎寻常的办法，正好说准了，有见识的人却从外面自己推知内情。等事情泄露在外，君主还是会认定是进言者走漏消息，他就有危险。所受恩遇还不深，便把明知的道理说透，建议被采纳而有成效，功劳会被忘记。建议没有被采纳而事情失败，他又会受怀疑。这也有危险。显贵刚有犯错的苗头，进言者明陈礼义，把他的过错挑明，就有危险。显贵得到好计，想把它算作自己的功劳，进言者是知情人，就有危险。硬劝对方做他做不成的事，或阻止他停不下来的事，就有危险。和他谈有德才的大人物，他以为你想使那人取代自己。和他谈小人物，他会认为你在以贬人抬高自己。议论他喜爱的人，他觉得你想借力。议论他讨厌的人，他觉得你在试探他。话说得直截简短，他认为你不智而笨拙。琐事详加辨说，他又嫌你话多、拖时间。只略述事由和主张，他说你胆怯，不敢说尽。把所有顾虑都铺陈开，他说你粗野傲慢、轻侮人。这些是劝说的难处，应当知道。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">从取得信任到直指是非</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>凡说之务，在知饰所说之所矜而灭其所耻。彼有私急也，必以公义示而强之。其意有下也，然而不能已，说者因为之饰其美而少其不为也。其心有高也，而实不能及，说者为之举其过而见其恶，而多其不行也。有欲矜以智能，则为之举异事之同类者，多为之地，使之资说于我，而佯不知也以资其智。欲内相存之言，则必以美名明之，而微见其合于私利也。欲陈危害之事，则显其毁诽而微见其合于私患也。誉异人与同行者，规异事与同计者。有与同污者，则必以大饰其无伤也；有与同败者，则必以明饰其无失也。彼自多其力，则毋以其难概之也；自勇其断，则无以其谪怒之；自智其计，则毋以其败穷之。大意无所拂悟，辞言无所系縻，然后极骋智辩焉。此道所得，亲近不疑而得尽辞也。</p><p>伊尹为宰，百里奚为虏，皆所以干其上也。此二人者，皆圣人也；然犹不能无役身以进，如此其污也！今以吾言为宰虏，而可以听用而振世，此非能仕之所耻也。夫旷日离久，而周泽既渥，深计而不疑，引争而不罪，则明割利害以致其功，直指是非以饰其身，以此相持，此说之成也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">矜：</span>夸耀、自以为得意。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">少其不为：</span>指出他没有做可取之事的不足。「少」与下文「多」相对。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">多其不行：</span>称赞没有实施有害的事。「多」在此作称许解。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">内相存之言：</span>「内」读 nà，进呈。「相存」指照拂、存恤。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">概／谪／穷：</span>概为阻碍，谪指责咎，穷指逼到无法应答。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">拂悟：</span>拂通忤的语意，此处指抵触。有的本子写「拂忤」。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">宰／虏：</span>伊尹传说曾为掌膳的宰，百里奚曾为俘虏。韩非用他们居卑位而获用的故事打比方。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">旷日离久：</span>经过很长的时间。旧注释「离」犹经。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">引争：</span>提出直言争辩。「争」在此有谏诤之意。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>劝说时要知道怎样修饰听者足以自夸的地方，遮去他觉得羞耻的地方。他急于办私事，就给他指出可以公开说明的理由，用这层公义勉励他。他心里有不光彩的打算却放不下，进言者便把他可以发展的好的一面说出来，同时指出他不肯那样做的不足。他有高尚的志向，实际上做不到，进言者就举出相关的过失，使他看到坏处，并称许他没有做那些坏事。假如对方要夸耀自己的才智，就举提同类的不同事情，多给他留一些发挥的余地，让他从我的话里得到主意，我再假装自己不知道，借此助成他的智谋。想提出照拂他人的主张，就明说这事能得什么美名，并暗示这也合乎他的私利。想陈述危险有害的事，就说出它会招来怎样的非议，并隐约指出也会牵连他个人。称赞别人时，说的是跟他有相同行事的人。评论别的事时，挑情形与他的谋划相同的例子。有人同样做了不光彩的事，就尽力把它解释成无伤大体。有人同样遭了失败，就说清怎样可以看作没有过失。他自许有力量，便别用他力所不及的事来阻碍他。他自许敢于决断，便别提先前的责任来激怒他。他自许有谋略，便别用他的失败逼得他无话可答。主旨不造成抵触，言辞不受到牵制，然后才可以尽情施展才智和辩才。这样得到的是亲近而不受疑，也就能够把话说尽。</p><p>伊尹做掌管膳食的仆役，百里奚有过为俘虏的境遇，两人都借这样的身份求得君主任用。这两位都是圣人，尚且免不了屈身劳作来求进，如此低微。现在把我的话也置于宰役、俘虏那样的低微地位，如果主张可以被听取、施用，从而振兴世道，这就没有什么值得善于做官的人感到羞耻。时间久了，恩遇深厚，筹划深远而不受怀疑，直言争辩而不获罪，便能明白地分说利害、成就事业，直截指出是非、成全自身。君臣因此彼此扶持，这是劝说的成功。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">同样的话因关系和处境而异</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者郑武公欲伐胡，故先以其女妻胡君以娱其意。因问于群臣：「吾欲用兵，谁可伐者？」大夫关其思对曰：「胡可伐。」武公怒而戮之，曰：「胡，兄弟之国也。子言伐之，何也？」胡君闻之，以郑为亲己，遂不备郑。郑人袭胡，取之。宋有富人，天雨墙坏。其子曰：「不筑，必将有盗。」其邻人之父亦云。暮而果大亡其财。其家甚智其子，而疑邻人之父。此二人说者皆当矣，厚者为戮，薄者见疑，则非知之难也，处知则难也。故绕朝之言当矣，其为圣人于晋，而为戮于秦也，此不可不察。</p><p>昔者弥子瑕有宠于卫君。卫国之法：窃驾君车者罪刖。弥子瑕母病，人间往夜告弥子，弥子矫驾君车以出。君闻而贤之，曰：「孝哉！为母之故，忘其刖罪。」异日，与君游于果园，食桃而甘，不尽，以其半啖君。君曰：「爱我哉！忘其口味以啖寡人。」及弥子色衰爱弛，得罪于君，君曰：「是固尝矫驾吾车，又尝啖我以余桃。」故弥子之行未变于初也，而以前之所以见贤而后获罪者，爱憎之变也。故有爱于主，则智当而加亲；有憎于主，则智不当见罪而加疏。故谏说谈论之士，不可不察爱憎之主而后说焉。</p><p>夫龙之为虫也，柔可狎而骑也；然其喉下有逆鳞径尺，若人有婴之者，则必杀人。人主亦有逆鳞，说者能无婴人主之逆鳞，则几矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">21　</span><span class="note-term">郑武公／胡：</span>郑武公是春秋初年的郑国国君。胡是文中被郑袭取的国名。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">厚者／薄者：</span>分别指关系较亲近的关其思和关系较疏远的邻家老人。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">处知：</span>权衡说话的时机、场合和自身处境，运用所知。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">绕朝：</span>秦国人。旧注以绕朝看出晋人意在让士会离秦归晋的故事释本文。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">刖：</span>读 yuè，古代断足之刑。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">矫驾：</span>假托国君命令而驾国君的车辆。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">逆鳞／婴：</span>逆鳞指倒长的鳞，用来比喻国君特别忌讳被触及的事。婴，触。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去郑武公想攻打胡国，先把女儿嫁给胡君，让他高兴。随后问群臣：「我想对外用兵，哪国可以攻打？」大夫关其思回答「胡国可以攻打」。武公佯怒，将他处死，并说：「胡国与我们亲如兄弟，你为何说要攻打它？」胡君听说后，以为郑国真心亲近他，就对郑国没有防备。郑人突然打来，占领了胡国。宋国有个富人，雨后院墙倒了。他的儿子说：「不把墙修好，准会有人来偷东西。」隔壁一个老人也说了同样的话。晚上他果然被偷去了很多财物。富人家里觉得儿子聪明，却怀疑邻家的老人。这两位进言者都说对了，亲近的被杀，关系疏远的被猜疑。可见难处不在知道道理，而在如何运用自己知道的道理。绕朝的话也说对了，在晋国人看来他是圣明的人，在秦国却因此被杀。这些区别不可不察。</p><p>从前弥子瑕受卫君宠爱。按照卫国的法，偷驾国君车辆的人要受刖刑。弥子瑕的母亲病了，有人夜里悄悄来告诉他，他假托国君的命令驾车出去。卫君听见后称他贤德，说：「真孝顺啊！为了母亲，连刖刑也顾不上了。」又有一天，弥子瑕同卫君在果园游玩，吃到一个甜桃，没把它吃完，拿剩下的一半给卫君。卫君说：「真爱我啊！没顾着自己享受，把桃给我吃。」后来弥子瑕姿色衰退，宠爱消失，获罪于卫君。卫君说：「这个人曾假托我的命令驾我的车，还拿吃剩的桃给我吃。」弥子瑕先后的行为没有变化，先前被称赞的事后来反成了获罪的缘由，变化的是国君的爱憎。受国君喜爱，进言会被视为合宜，人也越发亲近。受国君厌恶，进言便被视为不合宜，人会获罪，更加疏远。因此从事进谏、议论、游说的人，必须先审察君主的好恶，然后进言。</p><p>龙这种动物，温顺时可以接近，甚至可以骑在背上。但是它喉下有一片直径一尺的逆鳞，人碰到它，龙必定杀死这个人。国君也有逆鳞。进言者能不碰触国君的逆鳞，也就接近成功了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库点校全文，排为简体，个别异体统一为「疏」「举」「弛」「啖」，第三段于「伊尹为宰」前分段。对校《四部丛刊》景宋钞校本卷四及旧注。「周泽既渥」一处，丛刊本转录作「周泽未渥」，正文从点校本，也与篇中先说恩薄有危、后说日久而获信的次序相合。「米盐博辩」后，丛刊本转录作「以为多而交之」，正文依点校本「以为多而久之」。个别旧注用来释词，篇中事例按本篇论证理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/韓非子/說難">《韩非子·说难》点校本文</a>：全文底本，起「凡说之难」，终「则几矣」。</li><li><a href="https://zh.wikisource.org/wiki/韓非子_%28四部叢刊本%29/卷第四">《韩非子》四部丛刊本卷第四</a>：第十二篇正文与旧注，核对「周泽」等异文。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

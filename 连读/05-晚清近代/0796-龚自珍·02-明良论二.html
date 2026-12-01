@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="龚自珍"/>
+<title>明良论二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAATkAA0AAAAAB2gAAASWAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYZFHCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBht+BlGUQ04D/EjI3PTRLO2QbWqyKB4WPGlxKK7tWPwx5Ywg2o/97B1q0SQFt2oS8URINFKhaSpEknaxL8+n3+ZDE0de/HGmVjGdWd1UXsVODuafQHYAdTziCv4e/Xgp2ctW3dWl/OlWgep4SAMakf3vm66t0OWSDpK3J4xgJlSrlcqPIQyZRWNt5NA+2uqX00NJEhGVY+u+NLP8T+5ux2T5ufw8fNwCfn4yvyClemwqPytt4PC/PcMdYAFM/S90zDu2bNwSbutEbse45cN945ZxuycngaB4MbPn3Ndu0udMfaPhdtXI+hNybf8TVfqDxzTifw3mRt+lxp5hi45u/eBM7J6e5PrkJIn6Pw6PlBBn/SbwQ/x0uk4BOAnS2tp/ESiEY6jjqu2M+VKwZc23WNGwNP4sjiVEmZJMWY48R5mnytdk6k7feJqBZYlyJHnyfEWBukhbYiy1FgMdYrwlPff44s2rZ27tf7ABc3neVAzUNNWW1oOcpkgzmweEewnuEUJQbDvZQdaCZYjLqZarupRCToZLlTYmlBvOAQXNwSxuC2Su68/0RBlv6yOPRgmB0DvSmN4lsRmtrM1ktpgsRm/KYeApqI+fWIhuDoPwe9RNsARD0CRHirTTNANah405R1wTa20uqfCzINt7DlTAG85bzjv2e/aH1keWp2bMJIIEcCEuQk6yUQAiTtJBmGkDY2BbvXgyPTnuPHchU0yX0hVkNVkDSlFhOXL79sXW4rwYV9KvDxm1NpWQAF+QfI4DwrkEdx4Rbo/8mg5JSAMCdbEuygl1CpBoZyANCadPQgwH6B0s4tNJkIoyCTbTk+cp8JX4ygO0+ZHyqTpdK9HJDSqTxmKxW6VA5wfKnunxU1gH4GfwE6eTKsgCEmVRSAD21HRIyy7oBwTKDBvEWRQ23VLopEjSmu0jogRJZhVk5WfmZeQmcmL0b8qOZgXijLvxLqtWEnabQiqXyaRAIpFIRRJMojdWU9xM9itVS4A6xBrQJjSZqmxFDsvmKrNVmcq4KqoKq0Mqv9qrdqsdUqVeRutiMOAI2iKWCLB7za6blpvWG7Yb1pv26zYhRWdWA/VEEVH53SH0X/w8b/o9a+HfpoNClX5B9NDIdAtxb923EMBCUSCzc36MdTjSeTqCSTdBrEjHDYASwp4EWZ48zIHiA/lcOCGf+IKA+Eg/6EQL8v4AmBLaglElnQLuVqAhXffanP+SQEX55V33v7/X66sfFTm/AvetugfRVSs6ckWeUneW8sEUKa8pbIpcqyYYsQjjwRykRRV2MKKkEgvgD4Re60BS51Sb47QlPFDqzD9QpjPMqjMQRFpSUkEMm6cUEQOujzPTgcVhiccwLeIi1ug1mO5uIai5iebqCVRT4waoUS4MCaji6pSfy0OHJH5OYnhwpfNqj9cUacsJuxFFcUkZSRWmkzsF+OTGFMbdAMyn6fVIHFpK1GX6TeNMmsml83L8lyUZRFfPXs/UwtJMz9x2itUQwc0rGHJWlqBJY+lYX3jK5zQkPBaFRm808dw9HheDhC2upLVHA+r9/7iyml91t42QEJWcrgsAAA==) format("woff2");unicode-range:U+2B624;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">明良论二</h1>
+  <p class="book-meta">清　龚自珍<span class="book-subtitle">《明良论》组篇之 2／4</span></p>
+  <p class="book-intro">本篇属于指南所列《明良论》。从「敬大臣，才能养廉耻」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>其二　敬大臣，才能养廉耻</span></a></li><li><a href="#section-002"><span>其二　无耻如何上下传染</span></a></li><li><a href="#section-003"><span>其二　官场为何以退缩为老成</span></a></li><li><a href="#section-004"><span>其二　以礼相待，以节相报</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">其二　敬大臣，才能养廉耻</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>士皆知有耻，则国家永无耻矣；士不知耻，为国之大耻。历览近代之士，自其敷奏之日，始进之年，而耻已存者寡矣！官益久，则气愈媮；望愈崇，则谄愈固；地益近，则媚亦益工。至身为三公，为六卿，非不崇高也，而其于古者大臣巍然岸然师傅自处之风，匪但目未睹，耳未闻，梦寐亦未之及。臣节之盛，扫地尽矣。非由他，由于无以作朝廷之气故也。何以作之气？曰：以教之耻为先。《礼》、《中庸》篇曰：“敬大臣则不眩。”郭隗说燕王曰：“帝者与师处，王者与友处，伯者与臣处，亡者与役处。凭几其杖，顾盼指使，则徒隶之人至。恣睢奋击，呴籍叱咄，则厮役之人至。”贾谊谏汉文帝曰：“主上之遇大臣如遇犬马，彼将犬马自为也。如遇官徒，彼将官徒自为也。”凡兹三训，炳若日星，皆圣哲之危言，古今之至诫也！尝见明初逸史，明太祖训臣之语曰：“汝曹辄称尧、舜主，主苟非圣，何敢谀为圣？主已圣矣，臣愿已遂矣，当加之以吁咈，自居皋、契之义。朝见而尧舜之，夕见而尧舜之，为尧舜者，岂不亦厌于听闻乎？”又曰：“幸而朕非尧舜耳。朕为尧舜，乌有汝曹之皋、夔、稷、契哉？其不为共工、兜，为尧、舜之所流放者几希！”此真英主之言也。坐而论道，谓之三公。唐、宋盛时，大臣讲官，不辍赐坐、赐茶之举，从容乎便殿之下，因得讲论古道，儒硕兴起。及其季也，朝见长跪、夕见长跪之余，无此事矣。不知此制何为而辍，而殿陛之仪，渐相悬以相绝也？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">气愈媮：</span>士气日益苟且委靡。「媮」这里读 tōu。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">伯：</span>通「霸」，能召集诸侯主盟。郭隗说燕昭王事见《战国策·燕策一》，本文措辞与通行本有别。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">官徒：</span>因罪为官府劳役的人。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">危言：</span>正直、不求取悦于人的严肃言论。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">吁咈：</span>古代叹息和表示反对的语气词，此处指当面直谏。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">皋、夔、稷、契／共工、兜：</span>前者是相传尧舜时的贤臣；后者是传说被流放者，「兜」指驩兜。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">坐而论道：</span>语见《周礼·考工记》。「便殿」指供皇帝休息、会见或办事的宫殿，有别于大朝会正殿。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>士人都知道羞耻，国家就不会受辱；士人不知羞耻，是国家的大耻辱。遍察近世士人，从开始向君上陈说、刚入仕的那年起，能保有羞耻心的就很少！做官时间越久，志气越是委靡；声望越高，谄媚反而越深；地位越接近君主，讨好的功夫便越熟练。做到三公、六卿，不可说不尊贵了；但古代大臣端然自立，以师傅的身分自处的风度，他们不但眼没见过、耳没听过，做梦也想不到。为臣的节操已经荡然无存。原因没有别的，就在朝廷缺少振作风气的办法。怎么振作？把教人知耻放在首位。《礼记》的《中庸》说：「尊重大臣，便不受迷惑。」郭隗劝说燕王：「成帝业的君主以师礼待人，成王业的以友礼待人，成霸业的以臣礼待人，将要亡国的把人当作役夫。倚着几杖，一个眼色就叫人去办事，招来的只是奴隶般的人。蛮横地动手击打、厉声呵斥，招来的只是仆役般的人。」贾谊劝谏汉文帝：「君上如同对待狗马一样对待大臣，他们就会把自己当狗马；把他们像官府里的刑徒那样对待，他们就会把自己当作官府的刑徒。」这三项教训像日月星辰一样显明，全是圣哲正直严肃的言论，是古今最重要的告诫！我曾在明初野史上读到明太祖训诫臣下的话：「你们动辄说自己的君主是尧舜。如果君主并非圣人，怎敢谄媚地称圣？君主既然是圣人，臣下的愿望既已达成，便该多进劝谏，自居皋陶、契的地位。早朝一见面就称我为尧舜，晚见又称我为尧舜，那个被称作尧舜的人难道听了不烦腻吗？」又说：「幸亏我不是尧舜。我如果是尧舜，哪有你们这些人做皋陶、夔、稷、契的份！你们中不做共工、驩兜而让尧舜流放的，恐怕很少吧！」这才真是英明君主的话。能与君主坐着讨论治国的道理的人，才称三公。唐宋盛时，大臣和讲官照常受到赐坐赐茶的礼遇，在便殿从容相处，得以讨论古代的治道，大学者因此兴盛。到了后代衰世，早朝长跪，晚见长跪，除此再没有前面说的待遇了。不知这种制度为什么停了，君臣在殿堂台阶上的礼节为什么逐渐悬隔，终于隔绝了呢？</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">其二　无耻如何上下传染</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>农工之人、肩荷背负之子则无耻，则辱其身而已；富而无耻者，辱其家而已；士无耻，则名之曰辱国；卿大夫无耻，名之曰辱社稷。由庶人贵而为士，由士贵而为小官，为大官，则由始辱其身家，以延及于辱社稷也，厥灾下达上，象似火！大臣无耻，凡百士大夫法则之，以及士庶人法则之，则是有三数辱社稷者，而令合天下之人，举辱国以辱其家，辱其身，混混沄沄，而无所底，厥咎上达下，象似水！上若下胥水火之中也，则何以国？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">社稷：</span>土神、谷神，借指国家。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">法则之：</span>把对方当成效法的准则。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">混混沄沄：</span>水流奔涌而混杂，引申为蔓延纷乱。「底」为到达止境。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从事农业手工业的人、肩扛背负的劳动者如果无耻，只使自身受辱。富有而无耻，会辱及家族。士人无耻，就叫辱国；卿大夫无耻，就叫辱没社稷。平民地位提高成为士，士再升为小官、大官，于是从开始辱其身家，一步步到了辱没社稷的程度。这样的灾害由下达到上，像火向上蔓延。大臣不知耻，众士大夫以他们为榜样，连士人和百姓也相继效法，那么就有那么三五个辱没社稷的人，带得全天下的人一起辱国、辱家、辱身，像浑浊水流一样无所止息。他们造的祸自上而下，像水向下淹没。如果上上下下全淹陷在这样的水火中，还怎样维持国家呢？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">其二　官场为何以退缩为老成</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃窥今政要之官，知车马、服饰、言词捷给而已，外此非所知也。清暇之官，知作书法、赓诗而已，外此非所问也。堂陛之言，探喜怒以为之节，蒙色笑，获燕闲之赏，则扬扬然以喜，出夸其门生、妻子。小不霁，则头抢地而出，别求夫可以受眷之法，彼其心岂真敬畏哉？问以大臣应如是乎？则其可耻之言曰：我辈只能如是而已。至其居心又可得而言，务车马、捷给者，不甚读书，曰：我早晚直公所，已贤矣，已劳矣。作书、赋诗者，稍读书，莫知大义，以为苟安其位一日，则一日荣；疾病归田里，又以科名长其子孙，志愿毕矣。且愿其子孙世世以退缩为老成，国事我家何知焉？嗟乎哉！如是而封疆万万之一有缓急，则纷纷鸠燕逝而已，伏栋下求俱压焉者鲜矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">捷给：</span>应对迅速，口才敏捷。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">燕闲：</span>闲居休息的时候。燕通「宴」，有安闲义。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">霁：</span>雨雪止而天晴，此处以君主脸色转晴比喻息怒。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">头抢地：</span>头撞地。「抢」读 qiāng。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">缓急：</span>此处偏指紧急事变。栋下俱压以大厦将倾比喻与国家共担祸患。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>私下看看现今担任要职的官员，他们只懂车马服饰和怎样说话敏捷，除此概不知道。担任清闲职务的官员，只懂写字、和诗，此外概不关心。在君前说话，要揣摩君主的喜怒，拿来决定怎样说。见到君主和颜悦色，得到些闲谈游宴的赏赐，就洋洋得意，出去向门生、妻儿夸耀。君主稍有不悦，他们便叩头触地而退，再去寻找获得宠眷的办法。他们心里哪里是真正的敬畏呢？要是问大臣应当这样做吗，他们却说出可耻的话：「我们也只能如此。」至于他们内心所想，也可以说得明白。只讲究车马排场、擅长应对的人并不怎么读书，自认为早晚在衙门值勤，已经是贤能辛苦了。讲究写字作诗的人稍稍读过书，却不知道大事的道理，以为在位苟且安稳一天，就享受一天的荣耀。生病还乡，也能凭自己的科名身份显扬子孙，心愿就都实现了。他们还要子孙世世代代把畏缩当作老成，国家的事与我家有什么相干呢？唉！这样一来，假如边疆万一有紧急情况，他们会像鸠燕一样纷纷飞散；愿意伏在栋梁下面一同被压死的人，怕是很少了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">其二　以礼相待，以节相报</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昨者，上谕至引卧薪尝胆事自况比，其闻之而肃然动于中欤？抑弗敢知！其竟憺然无所动于中欤？抑更弗敢知！然尝遍览人臣之家，有缓急之举，主人忧之，至戚忧之，仆妾之不可去者忧之；至其家求寄食焉之寓公，旅进而旅豢焉之仆从，伺主人喜怒之狎客，试召而诘之，则岂有为主人分一夕之愁苦者哉？故曰：厉之以礼出乎上，报之以节出乎下。非礼无以劝节，非礼非节无以全耻。古名世才起，不易吾言矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">卧薪尝胆：</span>传说越王勾践忍辱自励、准备复仇。龚自珍借所见上谕发问，文中没有交代谕旨全文。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">憺然：</span>安静自若的样子。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">寓公：</span>寄居于别处的人，这里指在别人家寄食的客人。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">旅豢：</span>成批地供养。旅，众；豢，饲养。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>前些日子，皇上降下的谕旨甚至引用卧薪尝胆的往事来比况自己。做臣下的听了，在心中肃然有所触动吗？我不敢说知道。他们竟然安闲无动于衷吗？我更不敢说知道。然而我看遍了做臣子的那些人家，有了急难，主人担忧，至亲担忧，无法脱身的仆人和侍妾担忧。至于那寄居求吃饭的人，成群进来由家里养着的仆从，还有专为看主人喜怒而来陪伴的熟客，把他们找来细问，难道会有人肯替主人分担一夜愁苦吗？所以说，君主应从上面以礼相劝勉，臣下应从下面以节操回报。没有礼遇，便难以鼓励节操；没有礼也没有节，就无法保全羞耻之心。即便古代名重一时的人才再来，也不会改变我的结论。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《明良论二》。</p><p>组篇导读　四篇各有一个题眼：官俸、廉耻、用人年资和办事权责。把各篇所举的朝廷和地方官场细节同其制度主张一起读，可以看出龚自珍怎样从君臣相遇转到行政成效。</p><p>组篇校读　据维基文库《明良论》（版本 1310400）读通四篇，与《定盦文拾遗》影像 PDF 第 3 至 13 页核对篇界及疑字。第二篇网录「气愈俞」按影像第 5 页校作「气愈媮」；第 6 页「及据季也」旁注「一本作其」，采用「及其季也」以接上文朝代盛衰。第三篇网录「石𫘤矣子」按影像第 9 页校作「石騃子」。第四篇末收段玉裁评语与龚氏自记。刻本所附异文小字、评语以外的后人释义属于校释层，不入正文。</p><p>龚自珍借传统君臣秩序立论，其贫富等差、古今官俸倍数和对历代政治的推断属于作者论说，不宜直接视为历史统计。他以古例反对凡事以细碎成例牵制办事，同时保留君主掌纲纪、裁断重罪的权力。四篇原有次序照录，副标题、篇内分节、词句注释和现代汉语翻译为新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/w/index.php?title=%E6%98%8E%E8%89%AF%E8%AB%96&amp;oldid=1310400">维基文库《明良论》版本 1310400</a>：四篇录文底本。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/3/32/CNTS-00047977522_4_%E5%AE%9A%EC%95%94%E6%96%87%E9%9B%86_-_%28%E9%99%84%29%E5%B9%B4%E8%AD%9C.pdf#page=3">《定盦文拾遗》影像</a>：第 3 至 13 页，四篇与篇后文字。</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7056">《汉书》卷五十六《董仲舒传》</a>：查「被润泽而大丰美」语。</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%88%B0%E5%9C%8B%E7%AD%96/%E5%8D%B729">《战国策》卷二十九《燕策一》</a>：核看郭隗说燕昭王的语境。</li><li><a href="https://zh.wikisource.org/zh-hans/%E9%AD%8F%E6%9B%B8/%E5%8D%B766">《魏书》卷六十六《崔亮传》</a>：核看停年格。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

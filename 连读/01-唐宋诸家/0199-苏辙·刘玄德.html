@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>刘玄德 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">刘玄德</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第二十二篇</span></p>
+  <p class="book-intro">关羽败死后，刘备东征孙吴。苏辙承认为关羽雪恨有其义理，随后区分私人情义与政权共同利益，衡量两种报仇的轻重。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>两种报仇的轻重</span></a></li><li><a href="#section-002"><span>拒绝吴国求和</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">两种报仇的轻重</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>事固有当作而不可作者，智者论其公私，权其轻重，而可否可决也。蜀先主之于关羽，名虽君臣，而义则父子也。先主入蜀，而羽攻曹仁于荆州。吴乘其敝，羽以败死。先主欲为羽报仇，义不可已也。然吴、蜀之于魏，国小而兵弱，本以季汉君臣之分，缔交相亲，与魏为敌，则报仇之义，其公且重者在魏也。释魏而事羽之怨，则为失所先后矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">关羽败死：</span>建安二十四年（219），关羽攻曹仁，孙吴袭取其后方，关羽兵败被杀。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">敝：</span>疲惫困顿。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">季汉：</span>蜀汉自承汉室，称季汉，意为继西汉、东汉之后的汉。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">事羽之怨：</span>全力处理关羽所结的仇怨。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>事情本有于情理应当做、实际上却不宜做的。明智的人辨明它是公还是私，权衡它的轻重，就可以决定能不能做。蜀汉先主对待关羽，名分上虽然是君臣，情义上却像父子。先主进入蜀地时，关羽在荆州攻打曹仁。孙吴乘他困敝进攻，关羽因此兵败身亡。刘备想为关羽报仇，从这层情义说不能就此罢休。然而吴、蜀同魏相比，国小兵弱，本该按照继承汉室的君臣名分同吴结交亲善，共同对抗魏国。那么，在报仇这件事上，更关乎公义、更为重要的对手是魏。放下魏国不管，一心只报关羽的仇，就颠倒了轻重先后。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">拒绝吴国求和</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>先主之在白帝也，吴之君臣惧而乞和，若以仇魏之重，俯而从之，义无不可也。先主念羽之厚，拒而不许，君臣之义则至矣。至于奋不虑害，兵败而继之以死，忘两国之大计，而徇一夫之遗念，则未为得矣。诸葛孔明有言：「法孝直若在，必能止君此行，虽行亦必不至于败。」然则孔明亦自以伐吴为失计矣哉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">白帝：</span>白帝城，在今重庆奉节。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">一夫之遗念：</span>个人身后留下的怨恨，此处指关羽之仇。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">法孝直：</span>法正，字孝直，刘备谋臣，在刘备伐吴前已去世。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>先主在白帝时，吴国君臣害怕，前来求和。如果顾着对抗魏国的大义，屈尊接受求和，在义理上并无不可。先主念着关羽的深情厚谊，拒不答应，就君臣私交而言可算做到了极致。至于奋起出兵却不顾危险，兵败之后又继而去世，忘了吴蜀两国的大计，去遂一个人身后的遗愿，这样就不合宜了。诸葛亮说过：「假使法孝直还在，一定能劝阻君主这次出征。即使出征，也必定不至于失败。」这么说来，诸葛亮也认为讨伐吴国是失策吧。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>据维基文库标点本《历代论》卷三，参校四库本《栾城后集》卷九。底本「遗念」，四库本作「遗忿」，均可指关羽身后留给刘备的未了怨恨，本册保留底本文字。《三国志·先主传》记孙权求和时刘备盛怒不许，刘备兵败后退至白帝城。本文「先主之在白帝」依原文直译；两书对这段情节的叙述位置有别。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B703#%E5%8A%89%E7%8E%84%E5%BE%B7">《历代论》卷3·劉玄德</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B709">《栾城后集》卷9</a>：四库全书本，参校篇目及正文</li><li><a href="https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732">《三国志》卷三十二</a>：先主传载孙权乞和与伐吴之败</li><li><a href="https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B737">《三国志》卷三十七</a>：法正传载诸葛亮的评论</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

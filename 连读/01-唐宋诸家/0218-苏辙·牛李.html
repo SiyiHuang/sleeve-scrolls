@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>牛李 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">牛李</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第四十一篇</span></p>
+  <p class="book-intro">把牛僧孺和李德裕从朋党之首还原为各有长处的宰相，比较他们在幽州、维州与李训郑注几件事上的实际选择。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>幽州的人选与朝廷应对</span></a></li><li><a href="#section-002"><span>维州与甘露之变</span></a></li><li><a href="#section-003"><span>才德与后来的倾轧</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">幽州的人选与朝廷应对</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐自宪宗以来，士大夫党附牛、李，好恶不本于义，而从人以喜愠，虽一时公卿将相，未有杰然自立者也。牛党出于僧孺，李党出于德裕，二人虽党人之首，然其实则当世之伟人也。盖僧孺以德量高，而德裕以才气胜。德与才不同，虽古人鲜能兼之者，使二人各任其所长，而不为党，则唐末之贤相也。</p><p>僧孺相文宗，幽州杨志诚逐其将李载义，帝召问计策，僧孺曰：「是不足为朝廷忧也。范阳自安史后，不复系国家休戚。前日刘总纳土，朝廷糜费且百万，终不能得斗粟尺布以实天府，俄复失之。今志诚犹向载义也。第付以节，使捍奚、契丹，彼且自力，不足以逆顺治也。」帝曰：「吾初不计此，公言是也。」因遣使慰抚之。及武宗世，陈行泰杀史元忠，张绛复杀行泰以求帅。德裕以为河朔命帅，失在太速，使奸臣得计，迁延久之，擢用张仲武，而绛自毙。僧孺以无事为安，而德裕以制胜为得。此固二人之所以异，较之德裕则优矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">德量：</span>德行与容人度量。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">范阳：</span>幽州军镇的别称，治所在今北京一带。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">付以节：</span>授予节度使的名位。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>从唐宪宗以来，士人官员结附牛、李两党，好恶不出于义理，而随人高兴、发怒。当时公卿将相都没有卓然自立的。牛党起于牛僧孺，李党起于李德裕，两人虽是党首，其实都是当世杰出者。牛的德量高，李的才气胜。德与才不同，古人也少能兼有；若各用所长而不结党，就是唐末的贤相。</p><p>牛僧孺在文宗朝做宰相，幽州杨志诚驱逐主帅李载义，文宗召问对策。牛僧孺说，不足为朝廷忧。范阳从安史之乱后，祸福已不同朝廷连在一起。先前刘总献土，朝廷耗费近百万，到底没有取得一斗粮一尺布充实府库，一转眼又失了。今日杨志诚正如先前的李载义，给他节度使名位，使他防御奚与契丹，他自己也会用力支撑，无须按顺逆另作处置。文宗说自己起初没想到，大臣的话对，便派使者安抚。武宗时，陈行泰杀史元忠，张绛又杀陈行泰求任主帅。李德裕认为朝廷给河朔任命太快，遂了奸臣的意，故意长久拖延，提拔张仲武，张绛自行败亡。牛僧孺以避免多事为安，李德裕以控制局面取胜为得，两人见解不同，李德裕的做法更胜一筹。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">维州与甘露之变</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>德裕节度剑南西川，吐蕃将悉怛谋以维州降。维州，西南要地也。是时方与吐蕃和亲，僧孺不可，曰：「吐蕃绵地万里，失一维州，不害其强。今方议和好，而自违之，中国御戎，守信为上，应变次之。彼若来责失信，赞普牧马蔚茹川，东袭汧、陇，不三日至咸阳，虽得百维州何益？」帝从之，使德裕反降者，吐蕃族诛之。德裕深以为恨，虽议者亦不直僧孺。然吐蕃自是不为边患，几终唐世，则僧孺之言非为私也。</p><p>帝方用李训、郑注，欲求奇功。一日，延英谓宰相：「公等亦有意于太平乎？何道致之？」僧孺曰：「臣待罪宰相，不能康济天下，然太平亦无象。今四夷不内侵，百姓安生业，私室无强家，上不壅蔽，下不怨讟，虽未及全盛，亦足为治矣。更求太平，非臣所及也。」退谓诸宰相：「上责成如此，吾可久处此耶？」既罢未久，李训为甘露之事，几至亡国。帝初欲以训为谏官，德裕固争，言训小人，咎恶已著，决不可用。德裕亦以此罢去。二人所趣不同，及其临训、注事，所守若出于一人。吾以是知其皆伟人也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">汧、陇：</span>唐时关中西部的关键地带。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">怨讟：</span>怨恨非议，讟读 dú。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">甘露之事：</span>李训、郑注等谋诛宦官失败，引发朝廷大乱。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李德裕任剑南西川节度使时，吐蕃将领悉怛谋以维州来降，维州是西南要地。朝廷正与吐蕃约和，牛僧孺反对，说吐蕃绵延万里，丢一州不损其实力。刚议和好便自己坏约，中原防御外族，守信为上，临机应变次一等。如果吐蕃来责失信，赞普在蔚茹川牧马，再向东袭击汧、陇，不到三天抵咸阳，就算得一百个维州，有什么用？文宗听从，让李德裕退还降人，吐蕃诛灭其家族。李德裕深以为恨，舆论也不支持牛僧孺。但此后吐蕃几乎一直到唐亡都不为边患，可见牛的意见并非出于私心。</p><p>文宗正用李训、郑注，想立异功。一天在延英殿问宰相，你们想过太平吗？靠什么达到？牛僧孺说，我身任宰相，不能使天下安定，然而太平也无固定形状。现在外族不犯，百姓安于生业，私家没有权势过盛的，在上的不堵塞消息，在下的不怨恨议论，虽然还不到全盛，足以称得上治理好了。要另外追求太平，不是我能办到的。退后私下说，皇帝这样责成，我们能久居这个位子吗？牛僧孺罢相不久，李训发动甘露之变，几乎亡国。皇帝起初想让李训做谏官，李德裕力争，说李训是小人、恶迹已明，绝不可用。李德裕也因此罢官。两人意向不同，到对待李训、郑注，所守原则仿佛出自同一个人。我由此知道二人都是杰出人物。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">才德与后来的倾轧</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然德裕代僧孺于淮南，诉其干没府钱四十万缗，质之非实。及在朱崖，作《穷愁志》，论周秦行纪，言僧孺有僭逆意，悻然小丈夫之心老而不衰也。始僧孺南迁于循，老而获归，二子蔚、丛，后皆为名卿。德裕没于朱崖，子孙无闻，后世深悲其穷，岂德不足而才有馀，固天之所不予耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">干没：</span>侵吞财物。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">朱崖：</span>今海南岛一带，李德裕被贬谪之地。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">《周秦行纪》：</span>传为牛僧孺撰写的传奇；李德裕曾据此攻击他。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>可是李德裕接替牛僧孺掌管淮南，说他侵吞官钱四十万缗，查验之后并无其事。李德裕在朱崖写《穷愁志》，谈《周秦行纪》，说牛僧孺有僭越反逆的念头，愤愤不平，是直到老也没有消退的小丈夫气。牛僧孺起初贬到南方循州，晚年获准回来，两个儿子牛蔚、牛丛后来都是名臣；李德裕死在朱崖，子孙不显，后世深为他的困顿伤悲。莫非德不足而才有余，原是上天不肯助他的缘故？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>“刘聪”依四库本改“刘总”，纳幽州归唐的是刘总。“斗粟”四库本作“升粟”，从底本。“悻然”四库电子本作“幸然”。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B705#%E7%89%9B%E6%9D%8E">《历代论》卷5·牛李</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B711">《栾城后集》卷11</a>：四库全书本，参校篇目及正文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

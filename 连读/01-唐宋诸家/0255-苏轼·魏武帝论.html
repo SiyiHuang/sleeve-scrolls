@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>魏武帝论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">魏武帝论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">苏轼说曹操擅长判断事情的利害，却不善于按对手的能力和处境调整计策。他用赤壁之败与未能趁刘备初定蜀地进兵作对照，解释魏何以没能结束三国分立。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>利害的判断必须考虑人</span></a></li><li><a href="#section-002"><span>三个从对手判断风险的例子</span></a></li><li><a href="#section-003"><span>曹操善料事，未能料人</span></a></li><li><a href="#section-004"><span>刘备与孙权的情势不同</span></a></li><li><a href="#section-005"><span>不能用同一办法对待两人</span></a></li><li><a href="#section-006"><span>只看计策得失难以统一</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">利害的判断必须考虑人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>世之所谓知者，知天下之利害而审乎计之得失，如斯而已矣。此其为知，犹有所穷。唯见天下之利而为之，唯其害而不为，则是有时而穷焉，亦不能尽天下之利。古之所谓大智者，知天下利害得失之计而权之以人，是故有所犯天下之至危，而卒以成大功者，此以其人权之。轻敌者败，重敌者无成功。何者？天下未尝有百全之利也，举事而待其百全，则必有所格。是故知吾之所以胜人，而人不知其所以胜我者，天下莫能敌之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">权之以人：</span>结合对手的才能、性格和判断来权衡计策。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">重敌：</span>此处指过于畏重对手，因求稳而迟疑。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">格：</span>阻碍、牵制。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>世人所谓聪明，是知道天下的利害，弄清计策的得失，也就如此。这种聪明仍有用尽之时。只看见有利的事就去做，看见有害的事就不做，便总会有行不通的时候，也无法获得天下可以获得的全部好处。古人所谓大智，既要知道天下事的利害和计策的得失，又要根据对手的情况权衡它。有人敢冒天下最大的危险，最终成就大功，靠的就是把人考虑在内。轻视对手会失败，过于畏惧对手也不会有成就。为什么？天下从来没有全然稳妥的利益，事事等到万无一失才做，必定遇到阻碍。所以自己知道怎样能胜过对手，对手却不知道该怎样胜过自己，天下便没有能与之抗衡的人。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">三个从对手判断风险的例子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔者晋荀息知虞公必不能用宫之奇；齐鲍叔知鲁君必不能用施伯，薛公知黥布必不出于上策。此三者皆危道也，而直犯之，彼不知用其所长，又不知出吾之所忌，是故可以冒害而就利。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">荀息、宫之奇：</span>晋臣荀息借道虞国，虞君不听大夫宫之奇劝谏，虞、虢均为晋灭。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">鲍叔、施伯：</span>齐使鲍叔索取管仲，鲁大夫施伯知其利害而鲁君未从其计。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">薛公、黥布：</span>黥布即英布。薛公为汉高祖分析英布起兵可能采取的三策，认定他不会用上策。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去晋臣荀息知道虞公不会采用宫之奇的意见，齐臣鲍叔知道鲁君不会听用施伯，薛公知道黥布一定不会采取上策。这三件事做来都有危险，他们却径直迎着风险去做。对手既不会用自己的长处，也没有选中我最忌惮的做法，所以我可以冒着损害而取得好处。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">曹操善料事，未能料人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>自三代之亡，天下以诈力相并，其道术政教无以相过，而能者得之。当汉氏之衰，豪杰并起而图天下，二袁、董、吕争为强暴，而孙权、刘备又已区区于一隅，其用兵制胜，固不足以敌曹氏。然天下终于分裂，讫魏之世而不能一。盖尝试论之，魏武长于料事，而不长于料人，是故有所重发而丧其功，有所轻为而至于败。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">二袁、董、吕：</span>袁绍、袁术、董卓、吕布。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">讫魏之世：</span>一直到曹魏灭亡。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">重发、轻为：</span>重发是对发动战事过于看重而迟疑；轻为是草率行事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>三代灭亡以后，人们用权诈和武力互相吞并，统治方法、政令教化都不能胜过对手，有能力的便能得到天下。汉室衰微之时，豪杰一起图谋天下，两个袁氏、董卓、吕布争着以强力争雄，孙权和刘备已经局处一方。他们以兵取胜的本事，本不足以同曹氏抗衡，可是天下终究分裂，直到魏亡也未曾统一。我试着来论说此事：魏武帝善于估计事势，却不善于揣度对手，所以有些事情他慎重到不肯出手，反而失去成功的机会；有些事情他草率去做，于是失败。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">刘备与孙权的情势不同</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>刘备有盖世之才，而无应卒之机。方其新破刘璋，蜀人未附，一日而四五惊，斩之不能禁。释此时不取，而其后遂至于不敢加兵者终其身。孙权勇而有谋，此不可以声势恐喝取也。魏武不用中原之长，而与之争于舟楫之间，一日一夜，行三百里以争利，犯此二败，以攻孙权，是以丧师于赤壁，以成吴之强。且夫刘备可以急取，而不可以缓图，方其危疑之间，卷甲而趋之，虽兵法之所忌，可以得志。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">应卒：</span>应付突然的事变。卒音 cù，同“猝”。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">四五惊：</span>屡次受惊，写刘备入蜀之初人心未定。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">卷甲而趋：</span>卷起甲衣快进。旧兵家认为长途急进争利容易疲兵。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>刘备有盖世之才，却没有应付突然变故的机变。刚打败刘璋时，蜀人尚未归附，一天里屡有惊乱，杀人也止不住。曹操放过这个时机没有攻取，后来以至终其一生不敢加兵于蜀。孙权勇敢而有谋，不能凭声势吓唬他来夺取江东。魏武帝没有用中原的长处，却与孙权在舟船之间争战，还昼夜奔走三百里来争取先机。他犯下这两项足以败兵的错误，去攻孙权，所以在赤壁损兵，反而成全了吴的强大。刘备可以迅速攻取，不能缓缓谋求。趁蜀地危急疑惧时，卷起甲衣轻装急进，虽是兵法所忌，在这种处境里却可以得志。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">不能用同一办法对待两人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孙权者，可以计取，而不可以势破也，而欲以荆州新附之卒，乘胜而取之，彼非不知其难，特欲侥幸于权之不敢抗也，此用之于新造之蜀，乃可以逞。故夫魏武重发于刘备而丧其功，轻为于孙权而至于败，此不亦长于料事而不长于料人之过欤？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">新附：</span>刚来归附。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">新造之蜀：</span>刘备刚建立稳固统治以前的蜀。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孙权可以用计谋攻取，不能靠声势击破。曹操却想用荆州新归附的士卒，乘胜夺取吴地。曹操并不是不知道有多难，只想碰运气，以为孙权不敢抵抗。这种办法若用在刘备刚得到的蜀地，还可以得逞。于是魏武帝对刘备迟疑不决，失去成功机会，对孙权却轻率行动，以至失败。这难道不是只擅长料事，不擅长料人的过错吗？</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">只看计策得失难以统一</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>嗟夫事之利害，计之得失，天下之能者举知之，而不能权之以人，则亦纷纷焉或胜或负，争为雄强，而未见其能一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">权：</span>权衡，对计策作合于人情和形势的取舍。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">一：</span>作动词，统一天下。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，事情的利害，计策的得失，天下有才能的人都能明白，却不能把对手的情况纳入权衡，那么也只能纷纷争斗，有胜有败，各争雄强，看不出谁能统一天下。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文用明刊《东坡先生全集》，参校《东坡先生全集录》卷一和明唐顺之《文编》卷二十九。本篇据句法改断“危疑之间”“斩之不能禁。释此时不取”。《文编》作“是故不可以冒害而就利”，明刊全集和全集录俱无“不”字，作“可以”，亦合文意。维基文库通行同题页首见唐朱敬则所作，本文取苏轼原篇。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/HY0648/chapter/1km2gag6fg45c">明刊《东坡先生全集》｜《魏武帝论》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/HY5088/chapter/1ksgv9c01kw0r">《唐宋十大家全集录》｜《东坡先生全集录》卷一</a>：核校全文、旧评及“可以冒害而就利”</li><li><a href="https://www.shidianguji.com/zh/book/SK3264/chapter/1kfrlxjeqkcui">明唐顺之《文编》卷二十九</a>：题《魏武帝》，参校“斩之不能禁”“不可以”异文</li><li><a href="https://zh.wikisource.org/wiki/史記/卷091">《史记·黥布列传》</a>：薛公料黥布不用上策的史源</li><li><a href="https://zh.wikisource.org/wiki/三國志/卷01">《三国志·武帝纪》</a>：曹操本纪及南征、赤壁相关记载</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

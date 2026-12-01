@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>汉高帝论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">汉高帝论</h1>
+  <p class="book-meta">北宋　苏轼</p>
+  <p class="book-intro">苏轼用刘邦想改立赵王如意的事，讨论怎样劝说君主。他既肯定刘邦明于利害，也批评群臣未能从刘邦想护住所爱之子的心意出发，使他明白改立乃至厚封都是在给如意招祸。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>劝说须从对方性情入手</span></a></li><li><a href="#section-002"><span>改立太子有损于如意</span></a></li><li><a href="#section-003"><span>预防吕后改姓的说法</span></a></li><li><a href="#section-004"><span>势迫可以制止一事，难去心中疑惑</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">劝说须从对方性情入手</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有进说于君者，因其君之资而为之说，则用力寡矣。人唯好善而求名，是故仁义可以诱而进，不义可以劫而退。若汉高帝起于草莽之中，徒手奋呼而得天下，彼知天下之利害与兵之胜负而已，安知所谓仁义者哉！观其天资，固亦有合于仁义者，而不喜仁义之说，此如小人终日为不义，而至以不义说之，则亦怫然而怒。故当时之善说者，未尝敢言仁义与三代礼乐之教，亦惟曰如此而为利，如此而为害，如此而可，如此而不可，然后高帝择其利与可者而从之，盖亦未尝迟疑。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">进说：</span>进言劝说，读 shuì。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">资：</span>此处为性情、禀赋。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">怫然：</span>怒气勃发的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>进言劝说国君，若能根据国君本有的性情去讲，用力就少。人若喜欢行善、追求好的名声，就可以用仁义引导他做什么，用不义之名使他放弃什么。汉高帝从民间起来，赤手空拳呼喊发难，得了天下。他明白天下的利害和用兵的胜负，哪里懂得所谓仁义？看他的天性，固然也有合于仁义的地方，却不喜欢讲仁义。这好比小人整日做不合道义的事，若当面以不合道义来劝他说是应该如此，他也会勃然大怒。所以当时擅长进言的人，从不敢谈仁义或三代礼乐的教化，只谈这么做会有利、那么做会有害，什么可做、什么不可做。高帝从中选可行而有利的主张采纳，并不迟疑。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">改立太子有损于如意</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下既平，以爱故欲易太子，大臣叔孙通、周昌之徒力争之，不能得，用留侯计仅得之。盖读其书至此，未尝不太息以为高帝最易晓者，茍有以当其心，彼无所不从，盍亦告之以吕后太子从帝起于布衣以至于定天下，天下望以为君，虽不肖而大臣心欲之，如百岁后，谁肯北面事戚姬子乎？所谓爱之者，只以祸之。嗟夫！无有以奚齐、卓子之所以死为高帝言者欤？叔孙通之徒，不足以知天下之大计，独有废嫡立庶之说，而欲持此以却之，此固高帝之所轻为也。人固有所不平，使如意为天子，惠帝为臣，绛灌之徒，圜视而起，如意安得而有之，孰与其全安而不失为王之利也？如意之为王，而不免于死，则亦高帝之过矣。不少抑远之，以泄吕后不平之气，而又厚封焉，其为计不已疏乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">奚齐、卓子：</span>春秋晋献公的两个幼子，先后被立，均为晋臣里克所杀。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">绛灌：</span>绛侯周勃和颍阴侯灌婴，此处指西汉开国功臣。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">圜视：</span>四下环顾，此处写众人相互照应而起。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下太平以后，高帝因为宠爱戚姬，想更换太子。叔孙通、周昌等大臣努力争辩，不能如愿，用了留侯张良的办法才勉强做到。我读史书到这里，总要长叹。高帝最容易讲明白，只要有人说得合他的心意，他没有什么不肯听的。何不告诉他，吕后和太子从陛下还是平民时便跟随陛下，一直到天下平定，天下人盼太子为君。他哪怕不够贤能，大臣心里也想要他继位。陛下百年之后，谁肯朝北向戚姬的儿子称臣呢？这番爱他，反而只是害他。唉，世上难道没有拿奚齐、卓子为何被杀去说与高帝听的人吗？叔孙通等人不足以明白天下大计，只举废除嫡子、改立庶子的道理来劝阻，这是高帝本来就看得很轻的事。人总有不平的时候，如果立如意为天子，让后来的惠帝做臣子，周勃、灌婴之辈彼此相视，起而抗争，如意哪里还能保有天下？那怎么比得上如意平安无事而仍能称王？至于如意已经称王还没能免死，也是高帝的过错。他既不稍加抑制如意、使其远离权力中心，以消除吕后的不平之气，反而厚给封地，这一安排不是太疏漏了吗？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">预防吕后改姓的说法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：吕后强悍，高帝恐其为变，故欲立赵王。此又不然。自高帝之时而言之，计吕后之年，当死于惠帝之手。吕后虽悍，亦不忍夺之其子以与侄。惠帝既死，而吕后始有邪谋，此出于无聊耳，而高帝安得逆知之！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">吕后：</span>汉高祖皇后吕雉，汉惠帝刘盈之母。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">其子、侄：</span>其子是汉惠帝；侄指吕氏近亲中可能被扶持掌权者。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">无聊：</span>失去依靠、无计可出。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说，吕后性情强悍，高帝怕她发动变乱，才想立赵王。这也不对。从高帝那个时候来看，按吕后的年纪，她理当死在惠帝之前。吕后虽强悍，也不会忍心夺了儿子的天下让给侄子。惠帝已经死了，吕后才生出邪谋，这是出于无可依靠，高帝又怎么能预先知道？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">势迫可以制止一事，难去心中疑惑</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且夫事君者，不能使其心知其所以然而乐从吾说，而欲以势夺之，亦已危矣。如留侯之计，高帝顾戚姬悲歌而不忍，特以其势不得不从，是以犹欲区区为赵王计，使周昌相之，此其心犹未悟，以为一强项之周昌，足以抗吕氏而捍赵王，不知周昌激其怒，而速之死耳。古之善原人情而深识天下之势者，无如高帝，然至此而惑，亦无有以告之者。悲夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">留侯之计：</span>用张良的计策请商山四皓辅佐太子，高帝见太子羽翼已成而不再改立。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">强项：</span>不肯低头，引申为刚直不屈。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">原人情：</span>推究人的情性。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>况且事奉君主，不能使君主心里明白道理、乐于接受自己的话，却想用形势强迫他改意，这样很危险。像留侯的计策，高帝见戚姬悲歌，心有不忍，只是形势已使他不得不同意。为此他仍想自己给赵王找个办法，让周昌当赵相。这样看，高帝心里还是没有悟明白，以为刚正的周昌一个人足以抗衡吕氏，护卫赵王。不知道周昌只会引发吕后的怒气，使赵王死得更快。古时善于深究人情、深知天下的形势，无人比得过高帝，到了这件事上却糊涂了，也无人把道理说给他听。可悲啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文采用维基文库作者明确署为苏轼的《汉高帝论》，参校明唐顺之《文编》卷二十九。文中“吕后太子”读作“吕后和太子”。“当死于惠帝之手”依说吕后年纪的语境，译成当在惠帝生前去世。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%BC%A2%E9%AB%98%E5%B8%9D%E8%AB%96_%28%E8%98%87%E8%BB%BE%29">维基文库录文｜《汉高帝论》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/SK3264/chapter/1kfrlxjeqkcui">明唐顺之《文编》卷二十九</a>：同篇核校</li><li><a href="https://zh.wikisource.org/wiki/史記/卷055">《史记·留侯世家》</a>：商山四皓与高帝改立太子事</li><li><a href="https://zh.wikisource.org/wiki/史記/卷009">《史记·吕太后本纪》</a>：改立太子争议、赵王如意与戚姬结局</li><li><a href="https://zh.wikisource.org/wiki/春秋左氏傳/僖公">《左传·僖公》</a>：晋献公、奚齐、卓子事</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

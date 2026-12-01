@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="方孝孺"/>
+<title>释统下 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">释统下</h1>
+  <p class="book-meta">明　方孝孺<span class="book-subtitle">《释统》组篇之 3／3</span></p>
+  <p class="book-intro">本篇属于指南所列《释统》。从「正统的史书用语」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>下篇｜正统的史书用语</span></a></li><li><a href="#section-002"><span>下篇｜正统衰微时怎样记</span></a></li><li><a href="#section-003"><span>下篇｜变统异文与史家劝戒</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">下篇｜正统的史书用语</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫所谓变统之制者，何也？异于天子之礼也。彼生以天子养，没以天子葬，俨然帝中国而臣四夷，天下莫与敌，大矣。曷为而异其礼？盖其所可致者，势也；不可僭乎后世者，义也。势行于一时，义定于后世。义之所在，臣不敢私爱于君，子不敢私尊于父，大中至正之道，质诸天地，参诸鬼神，而不忒也。何谓天子之礼？正统是也。正统之君始立，则大书其国号、谥号、纪年之号，凡其所为必书，所言必书，祀典必书，封拜必书，书后曰“皇后”，书太子曰“皇太子”。后及太子殁，皆曰“崩”，葬必书其陵其谥。有事可纪者，纪其事。所措置更革曰“诏”，曰“令”，曰“制”。兵行曰“讨”，曰“征”，曰“伐”。施惠曰“赦”，曰“大赦”。施刑当罪曰“诛”，曰“伏诛”。违上兴兵者曰“反”，曰“作乱”，曰“犯”，曰“寇”，曰“侵”。倍之者曰“叛”。其邻国其臣慢之者，必因事贬之。知尊正统者，虽微必进之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">不忒：</span>没有差错。忒，tè。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">书：</span>落笔记载，文中同时关心记什么和用何称谓。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">倍：</span>通“背”，背弃。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所谓变统的制度是什么？就是不用天子的礼制对待。那些君主生时享天子供养，死后用天子葬礼，堂堂然称帝于中国，又让四方归服，天下无人与他相敌，可谓大了。为什么还要区别对待？他们能得到这些，是由于权势；不能把不当拥有的名号据为己有并传给后世，是由于道义。权势行于一时，道义由后世裁定。道义所在，臣子不敢偏爱君主，子女不敢因私情尊崇父亲。至为中正的道理，拿天地和鬼神来检验，也没有差错。</p><p>什么是天子之礼？正统用的就是。正统的君主初立，以凸显地位的大字写其国号、谥号、纪年号。所言所行、祭祀礼仪、封赏任官都要记；皇后称“皇后”，太子称“皇太子”。后和太子去世都记“崩”，下葬写出陵号与谥号。有值得记的事就记其事。处置或改革写“诏”“令”“制”；出兵写“讨”“征”“伐”；施恩写“赦”“大赦”；加刑而与罪行相当，写“诛”“伏诛”。违抗君上兴兵的写“反”“作乱”“犯”“寇”“侵”；背离的写“叛”。邻国或臣子轻慢正统君主，必依事贬抑。懂得尊重正统的，虽地位卑微也要褒扬。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">下篇｜正统衰微时怎样记</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>不幸而至于衰微，受制于强暴，或屈而臣之。强暴者，诚夷狄也，诚不可为正统也，则盗贼之雄耳，必慎抑扬予夺之辨。其以兵侵也，曰“入寇”，得地曰“陷”，据都曰“据”，至阙曰“犯”。虏正统之君，必易辞书其故。见杀曰“弑”，而书其主之名。及其主之没也，特书曰“死”。其党之与谋陈力得罪于正统者，虽功多，皆书曰“死”，以着其罪，以绝其恶。得中国之地，其民有思中国而叛之者，曰“起兵”。以地降者，曰“来归”。不为中国而反者，彼亦不得而盗贼之也，亦曰“起兵”，得郡则曰“取某郡”。其诱正统之臣曰“诱”，执曰“执”，杀曰“杀”，将相则名其主。正统之臣降于夷狄，则夷狄之，死不曰“卒”而曰“死”。凡力能为正统之患者灭亡，则异文书之，以致喜之之意；正统乱亡，则详书而屡见之，以致惜之之意。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">上阙：</span>宫阙，原文写“至阙”，指侵迫朝廷所在。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">与谋陈力：</span>参与谋划并尽力协助。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">来归：</span>史家从正统立场说归附。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>正统不幸衰弱，受强暴势力制约，有时屈服向对方称臣。那强暴者果真是所说的夷狄、确实不可算作正统的话，便是盗贼中的强者，必须谨慎区别贬抑、褒扬以及该给、该扣的名分。他们用兵来犯，写“入寇”；攻下地方，写“陷”；占据都城，写“据”；逼近宫阙，写“犯”。俘虏正统君主，要换用不同的辞语写出原因；杀正统君主，写“弑”，并直书对方君主的名。到那位君主去世，特写作“死”。他的党徒参与出谋出力、得罪了正统，即使立功再多，也都写“死”，借以显明罪过、杜绝恶行。</p><p>他们占了中国土地，当地百姓因为心向中国而起来抗拒，写“起兵”；带着土地前来归附正统，写“来归”；即使并非为中国而反抗，史书也不许对方以盗贼视之，也写“起兵”，夺了郡便写“取某郡”。引诱正统之臣写“诱”，拘捕写“执”，杀害写“杀”，若涉及将相，还要直书其主之名。正统之臣降给夷狄，按对待夷狄的方式写他，死亡不称“卒”，直称“死”。凡能危害正统的势力覆灭，用与常例不同的辞语，表示喜悦；正统发生乱事乃至灭亡，详细而反复地记下，表示惋惜。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">下篇｜变统异文与史家劝戒</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>变统之异于正统者，何也？始一天下而正统绝，则书甲子，而分注其下曰“是为某帝某元年”。书国号而不书大，书帝而不书皇，书名而不着谥。其所为非大故不书，常祀不书，或书以志失礼，或志礼之所从变则书。立后不书，尊封其属不书，非贤臣，虽王公拜罢卒葬不书，行幸非关得失不书，诏令非有更革不书。其崩曰“殂”，后死曰“薨”，大臣曰“卒”，佐篡弑、赞征伐以危正统者曰“死”，聚敛之臣曰“死”，酷吏曰“死”，浮屠之位尊而因事得书者曰“死”。毁正统陵庙宫室，名其主。用兵不曰“讨”，不曰“征伐”，刑其人不曰“诛”，天下怨而起兵，恶而起兵，不曰“反”。恶乎篡弑，非恶乎君也。恶乎夷狄，恶乎女主，非其君，故不得以君道临之也。惟于其臣，于其部落，则得致其罪。士之仕变统者，能安中国，则书；能止暴乱、除民害，则书；能明道术于后世，则书。有愈贵而愈贱者，有愈贱而愈贵者。利禄宠幸之臣，愈贵而愈贱也；守道不污之士，愈贱而愈贵也。故君子之于变统，外之而不亲也，微之而不尊也，断断乎其严也，闵闵乎恐其久也，望望乎欲正统之复也。是何也？为天下虑也。奚而为天下虑？使女主而乘君位，夷狄而践中国，篡弑而不亡，暴虐而继世，生民之类，几何而不灭乎？立变统所以扶人极，能言抑变统者，君子之所取也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">书甲子，分注其下：</span>以干支为纪年主文，变统君主的元年只在下方用较次要的注体记载。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">殂、薨、卒、死：</span>均指去世。史书按身份、政治评价及本篇区分的统绪选用不同等级称谓。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">浮屠：</span>此处指地位尊隆的僧人。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">人极：</span>立身与立世的最高伦理准则。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>变统有哪里不同于正统？刚统一天下、正统又已经断绝的时候，先写干支纪年，在下面另注这是某帝某元年。写国号而不冠以“大”，写“帝”不写“皇”，直书名字而不列谥号。所做的事若非大故就不记。常规祭祀不记，有时为记失礼的行为，或记录礼制发生变动的来历才记。立皇后不记，给亲属加尊号、封爵不记。除非是贤臣，王公的任免、死亡、下葬也不记。君主出行，与政事得失无关不记。政令未行变革，不记。君主去世写“殂”，皇后死写“薨”，大臣写“卒”。帮助篡弑、协助征伐而危及正统的人写“死”，搜刮财赋的官员、酷吏以及身居高位而因事得记的僧人也写“死”。毁坏正统的陵墓、庙宇和宫室，直书其主之名。用兵不写“讨”或“征伐”；对人施刑不写“诛”；天下人怨恶而起兵，不写“反”。</p><p>厌恶的是篡弑，并非厌恶君主。在本篇的名分判断里，将这类外来统治者和女性君主排除在君主之列，不可以用君主的方式统治他们；唯有对自己的臣属和部落，才可治罪。士人出来为变统做官，能安定中国、能阻止暴乱为民除害、能为后世阐明大道学说，便把这些事写下来。有些人地位愈高，史家愈轻视；有些人地位愈低，史家愈尊重。追逐利禄恩宠的大臣，位愈高愈值得鄙薄；守正道不受污染的士人，身愈卑微愈可尊重。因此，君子对变统将它置于正统之外，不去亲附，减低它的地位，不去尊崇它。这是态度严明、深怕它延续太久、殷切盼正统恢复。为什么？为天下考虑。怎样为天下考虑？如果让女性君主占着帝位，让被称为夷狄的君主统治中国，让犯上弑君者不灭亡、暴虐者还能传给后代，百姓差不了多少就要受殃而尽。立变统是为扶持人伦准则，能主张约束变统的人，为君子所取。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《释统下》。</p><p>组篇导读　方孝孺把取得天下的事实与应当承认的名分分开，并将两者的张力落实到史书字句。上篇辨正统与变统，中篇说明其劝戒作用，下篇举出称号、改元、叙述战争等书法实例。</p><p>组篇校读　据《四部丛刊》本《逊志斋集》卷二《释统》上、中、下，三篇全收，参校维基文库所录《四库全书》本卷二。异体和通假字酌改为简体通行写法，保留“变统”“夷狄”“女主”等具有论证作用的原称。这里的华夷之辨与对女性君主的判断是作者的历史立场。</p><p>分节标题为编者所加。词句注释与逐段今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SBCK264/chapter/SBCK264_25">识典古籍《逊志斋集》卷二·释统上</a>：上篇底本</li><li><a href="https://www.shidianguji.com/book/SBCK264/chapter/SBCK264_26">识典古籍《逊志斋集》卷二·释统中</a>：中篇底本</li><li><a href="https://www.shidianguji.com/book/SBCK264/chapter/SBCK264_27">识典古籍《逊志斋集》卷二·释统下</a>：下篇底本</li><li><a href="https://zh.wikisource.org/zh-hans/遜志齋集_%28四庫全書本%29/卷02">维基文库《逊志斋集》（四库全书本）卷二</a>：校核三篇篇次、始末和字词</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

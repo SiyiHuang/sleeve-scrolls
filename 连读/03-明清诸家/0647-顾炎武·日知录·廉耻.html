@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="顾炎武"/>
+<title>日知录·廉耻 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">日知录·廉耻</h1>
+  <p class="book-meta">明末清初　顾炎武<span class="book-subtitle">《日知录》卷十三</span></p>
+  <p class="book-intro">本条前半论士大夫知耻，后半以边事和治军说明这种操守怎样关乎百姓及国家。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>四维之中为何以耻为先</span></a></li><li><a href="#section-002"><span>世风衰败时仍有清醒之人</span></a></li><li><a href="#section-003"><span>治军与边吏的清廉</span></a></li><li><a href="#section-004"><span>从杜诗异文谈到贪将误边</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">四维之中为何以耻为先</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《五代史·冯道传》论曰：“礼义廉耻，国之四维。四维不张，国乃灭亡。”善乎！管生之能言也。礼义，治人之大法。廉耻，立人之大节。盖不廉则无所不取，不耻则无所不为。人而如此，则祸败乱亡亦无所不至。况为大臣，而无所不取，无所不为，则天下其有不乱，国家其有不亡者乎？然而四者之中，耻尤为要。故夫子之论士，曰行己有耻。《孟子》曰人不可以无耻，无耻之耻，无耻矣，又曰耻之于人大矣，为机变之巧者，无所用耻焉。所以然者，人之不廉而至于悖礼犯义，其原皆生于无耻也。故士大夫之无耻，是谓国耻。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">《五代史·冯道传》论：</span>指欧阳修《新五代史》卷五十四《杂传·冯道》传论，引用《管子·牧民》。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">四维：</span>维系国家的四项纲纪。张，张举、建立。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">管生：</span>指管仲，顾炎武沿用《新五代史》所引文献的归属方式。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">无耻之耻：</span>能以自己缺乏羞耻心为耻。下引「耻之于人大矣」亦见《孟子·尽心上》。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">机变：</span>机巧变诈。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《五代史·冯道传》的论赞说：「礼义廉耻是国家的四道纲纪。如果四道纲纪不能张举，国家就会灭亡。」管仲真善于讲道理啊！礼与义，是治理人的重要准则；廉与耻，是一个人立身处世的重要操守。不廉洁便什么都敢拿，不知耻便什么都敢做。人若到了如此地步，祸患、败乱、灭亡便无所不到。何况做了大臣还什么都敢拿、什么都敢做，天下哪有不乱、国家哪有不亡的呢？可这四项之中，知耻尤其重要。故孔子论士说，要在立身行事时知耻。孟子说，人不能没有羞耻心，能以自己不知耻为耻，便没有什么事会使自己蒙羞了；还说，羞耻心对人太要紧了，惯于机巧变诈的人却用不到它。为什么这样说？因为人从不廉洁进而违礼犯义，根子都在不知耻。所以士大夫的无耻，是国家的耻辱。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">世风衰败时仍有清醒之人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾观三代以下，世衰道微，弃礼义，捐廉耻，非一朝一夕之故。然而松柏后雕于岁寒，鸡鸣不已于风雨，彼众昏之日，固未尝无独醒之人也。顷读《颜氏家训》有云，齐朝一士夫尝谓吾曰，我有一儿，年已十七，颇晓书疏。教其鲜卑语及弹琵琶，稍欲通解。以此伏事公卿，无不宠爱。吾时俯而不答。异哉，此人之教子也！若由此业自致卿相，亦不愿汝曹为之。嗟乎，之推不得已而仕于乱世，犹为此言，尚有小宛诗人之意。彼阉然媚于世者，能无愧哉？</p><p>罗仲素曰，教化者，朝廷之先务。廉耻者，士人之美节。风俗者，天下之大事。朝廷有教化，则士人有廉耻。士人有廉耻，则天下有风俗。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">松柏后雕：</span>雕，通「凋」。见《论语·子罕》「岁寒，然后知松柏之后凋也」。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">鸡鸣不已于风雨：</span>化用《诗经·郑风·风雨》。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">齐朝：</span>北齐。颜之推曾仕北齐，是《颜氏家训》的作者。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">小宛：</span>《诗经·小雅》篇名，含乱世忧惧、自持之意。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">阉然媚于世：</span>曲意取悦世俗。袭用《孟子·尽心下》论乡原之语。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">罗仲素：</span>北宋末南宋初学者罗从彦，字仲素。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我看夏商周以后，世风衰落，正道式微，抛弃礼义、丢掉廉耻，都不是一朝一夕造成的。然而天冷了才见松柏最后凋谢，风雨之中仍有鸡鸣不停。在众人昏昧时，并不是没有独自清醒的人。近来读《颜氏家训》，有一段话说，一位北齐士大夫曾对我说：「我有个儿子，十七岁了，很懂得写书信公文。我教他鲜卑话和弹琵琶，如今稍能通晓。靠这些本事服侍公卿，谁都会宠爱他。」我当时低下头没有回答。这人教儿子的方法真奇怪！即使能靠这些本事自己做到卿相，我也不愿你们去做。唉，颜之推不得已在乱世做官，还能说这种话，仍有《小宛》作者在乱世自持的心意。那些俯身讨好世俗的人，能不羞愧吗？</p><p>罗仲素说：教化是朝廷首要的事务，廉耻是士人的好操守，风俗是天下的大事。朝廷有教化，士人就有廉耻；士人有廉耻，天下就有良好风俗。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">治军与边吏的清廉</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古人治军之道，未有不本于廉耻者。吴子曰，凡制国治军，必教之以礼，励之以义，使有耻也。夫人有耻，在大足以战，在小足以守矣。尉缭子言，国必有慈孝廉耻之俗，则可以死易生。而太公对武王，将有三胜，一曰礼将，二曰力将，三曰止欲将。故礼者所以班朝治军，而兔罝之武夫皆本于文王后妃之化，岂有淫刍荛，窃牛马，而为暴于百姓者哉。《后汉书》，张奂为安定属国都尉，羌豪帅感奂恩德，上马二十匹，先零酋长又遗金鐻八枚。奂并受之，而召主簿于诸羌前，以酒酹地曰，使马如羊，不以入厩。使金如粟，不以入怀。悉以金马还之。羌性贪而贵吏清，前有八都尉，率好财货，为所患苦，及奂正身洁己，威化大行。呜呼，自古以来，边事之败，有不始于贪求者哉？吾于辽东之事有感。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">吴子、尉缭子：</span>兵书名，文中评战守与社会风气的关系。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">礼将、力将、止欲将：</span>顾氏引太公三类将领之语，分别看将领的礼义、用力与克制贪欲。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">兔罝：</span>《诗经·周南》篇名。罝（jū）为捕兔网。诗中用「赳赳武夫」称武士。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">淫刍荛：</span>滥取草料与柴薪。荛（ráo），柴草。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">金鐻：</span>金制环饰。鐻在此常读 qú。酹（lèi），洒酒于地表誓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古人治军的办法，没有不以廉耻为根本的。《吴子》说，治理国家、整顿军队，一定以礼教导、以义激励，使人懂得羞耻。有了羞耻心，条件强大时足以出战，条件弱小时也足以坚守。《尉缭子》说，国家必须有慈爱、孝敬、廉洁、知耻的风气，百姓才肯舍生赴死。太公回答武王说，将领有三种取胜者：一是讲礼的将，一是用力的将，一是抑制欲望的将。所以礼可以整顿朝廷的位次和军中行事，《兔罝》诗里的武士得益于周文王及其后妃的教化，哪里会随意侵夺草柴、偷窃牛马，向百姓施暴呢？</p><p>《后汉书》记载，张奂任安定属国都尉，羌人首领感念张奂的恩德，献上二十匹马；先零羌首领又送来八枚金环。张奂都收下，然后当着众羌人的面，叫来主簿，洒酒于地立誓说：「即便马多得像羊群，也不牵进我的马厩；金子多得像小米，也不收进我的怀中。」随即把金和马全部归还。史书说羌人虽爱财物，却敬重官吏清廉；从前八位都尉，多爱索取财货，羌人深感其苦。到了张奂，行身端方、保持清洁，威信和教化便广泛推行。唉！自古以来，边防的败坏，有哪一次不是从贪求开始的呢？我有感的是辽东之事。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">从杜诗异文谈到贪将误边</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>杜子美诗，安得廉颇将，三军同晏眠。一本作廉耻将，诗人之意未必及此。然吾观《唐书》言，王佖为武灵节度使。先是，吐蕃欲成乌兰桥，每于河壖先贮材木，皆为节帅遣人潜载之，委于河流，终莫能成。蕃人知佖贪而无谋，先厚遣之，然后并役成桥，仍筑月城守之。自是朔方御寇不暇，至今为患，由佖之黩货也。故贪夫为帅，而边城晚开。得此意者，郢书燕说，或可以治国乎？（原注：见《韩非子》）</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">廉颇将：</span>像战国赵将廉颇那样的将领。顾炎武记所见另本作「廉耻将」，借这处异文发挥治军之意。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">王佖：</span>唐代将领。此处「武灵」是底本写法，《新唐书·吐蕃传》作王佖为灵武节度使。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">河壖：</span>河岸边的空地。壖（ruán）。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">月城：</span>主城外弯月形的防御设施。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">郢书燕说：</span>《韩非子·外储说左上》说楚人写信时误把「举烛」两字写入，燕相误解成崇尚贤明，采纳后恰好使国家治好。比喻解释虽非原意，也可能偶合治理之效。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>杜甫诗说：「怎能得到廉颇那样的将领，使三军都能安睡？」有一种版本写成「廉耻将」，诗人本意未必到了这一层。不过我看唐史记载，王佖做了武灵节度使。在这之前，吐蕃想建乌兰桥，每次预先把木料堆在河边，节度使都派人暗中把木料载走，丢进河里，所以桥最终没有建成。吐蕃人知道王佖既贪婪又少谋略，先给他厚礼，随后集中人力建成桥梁，再筑弯月形的外城守护它。自此朔方忙于抵御入侵，至今仍是祸患，起因是王佖贪爱财货。所以让贪婪的人做将帅，边城直到夜深还会打开。照此理解杜诗，即使是像郢书燕说那样误会作者本意，或许也可以用来治国吧？原注说，此典见《韩非子》。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为维基文库《日知录集释》卷十三「廉耻」条。取顾炎武正文，保留卷内标为「原注」的文字；后出集释各家按语不在本册正文范围。与识典古籍《四库全书》本对读。《颜氏家训》引文「教其鲜卑语」四库录作「教以塞上曲」，与《颜氏家训·教子》所见「鲜卑语」合，取底本。「吾于辽东之事有感」四库录作「吾于张奂之事有感焉」，本册保留底本及其对明末边事的关切。首段「彼昏之日」据同站《日知录》「彼众昏之日」补「众」，与下文「独醒」相应。「武灵」正文留底本异序。</p><p>分节小标题为编者所拟；各篇原题另行保留。词句注释与今译为本阅读版新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%97%A5%E7%9F%A5%E9%8C%84%E9%9B%86%E9%87%8B/13#%E5%BB%89%E6%81%A5">《日知录集释》卷十三·廉耻（维基文库）</a>：底本。读本取顾炎武正文，保留标为「原注」的文字。</li><li><a href="https://www.shidianguji.com/book/SK1826/chapter/1m1dulu0w11xm">《日知录》·廉耻（识典古籍）</a>：《四库全书》本对读录文。</li><li><a href="https://zh.wikisource.org/wiki/%E9%A1%8F%E6%B0%8F%E5%AE%B6%E8%A8%93/%E6%95%99%E5%AD%90">《颜氏家训·教子》（维基文库）</a>：核对所引鲜卑语一节。</li><li><a href="https://zh.wikisource.org/zh-hans/%E6%97%A5%E7%9F%A5%E9%8C%84/卷17#%E5%BB%89%E6%81%A5">《日知录》「廉耻」录文（维基文库）</a>：对读「彼众昏之日」。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

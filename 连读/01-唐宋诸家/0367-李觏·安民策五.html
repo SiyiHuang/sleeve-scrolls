@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>安民策第五 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">安民策第五</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">《直讲李先生文集》卷十八 · 十首之五</span></p>
+  <p class="book-intro">李觏以《洪范》的五事、庶征及阴阳灾异说论政治，最后把君主的职责落到选任直接关系民生的郡守和县令。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>第五首 · 灾沴与选任地方官</span></a></li><li><a href="#section-002"><span>第五首 · 续1</span></a></li><li><a href="#section-003"><span>第五首 · 续2</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">第五首 · 灾沴与选任地方官</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>为国者，未有不欲其民富且寿矣。薄税敛，所以富之也，而水旱乘之，民亦弗可得而富也。省刑罚，所以寿之也，而疠疫夺之，民亦弗可得而寿也。水旱疠疫之来，阴阳之不和也。夫阳一于复而六于乾，阴生于午而成于亥，消息有数，进退有时，非猖狂妄行之物也。无形焉，盖非逸而动，劳而止也。无情焉，又非与于喜，夺于怒也。然而不以其叙者，有感而应，有召而来也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">乘之：</span>乘隙侵袭百姓。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">阳一于复而六于乾：</span>按汉易消息卦，冬至前后的复卦初生一阳，至乾卦纯阳。地支午配姤卦，始生一阴，亥配坤卦，六阴具足。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">消息：</span>此处指阴阳的消长。消为衰退，息为滋长。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>治国的人没有不想让百姓富足长寿的。减轻赋税可以让百姓富足，可水旱灾害乘隙袭来，百姓仍不能富足。少用刑罚可以使百姓长寿，可疾疫夺去性命，百姓仍不能长寿。水灾、旱灾和疾疫的到来，在这套解释里是因为阴阳不和。阳气在复卦有一阳，至乾卦有六阳；阴气在午所配的卦开始发生，到亥所配的卦而成。阴阳消长有数、进退有时，并不会任意行动。它们没有形体，不会因为安逸才动、劳累就停；也没有情绪，不会因为高兴而给予、恼怒而夺去。之所以有时候失常，是因为外面有所感召，它们才作出响应。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">第五首 · 续1</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>洪范九畴，“二，五事：一曰貌，二曰言，三曰视，四曰听，五曰思”。“八，庶征：曰雨，曰旸，曰燠，曰寒，曰风”。貌曰恭，恭作肃，肃时雨若，谓君行恭则时雨顺之。言曰从，从作乂，乂，时旸若，谓君政治，则时旸顺之。视曰明，明作哲，哲，时燠若，谓君能照哲，则时暖顺之。听曰聪，聪作谋，谋时寒若，谓君能谋则时寒顺之。思曰睿，睿作圣，圣时风若，谓君能通理，则时风顺之。反是则狂，常雨若，谓君行狂妄，则常雨顺之。僭，常旸若，谓君行僭差，则常旸顺之。豫，常燠若，谓君行逸豫，则常暖顺之。急，常寒若，谓君行急，则常寒顺之。蒙，常风若，谓君行蒙暗，则常风顺之。其传又曰：“貌之不恭，是谓不肃，惟金沴木；言之不从，是谓不艾，惟火沴金；视之不明，是谓不哲，惟水沴火；听之不聪，是谓不谋，惟土沴水；思之不睿，是谓不圣，惟金、木、水、火、土沴。”由是而言，人君五事不修，则雨、旸、燠、寒、风不以其时，水、火、木、金、土交相为沴，水旱所以狎至，疠疫所以放行也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">九畴：</span>《尚书·洪范》所列九类治理纲要。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">旸：</span>日出或天晴，此处指晴照。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">乂：</span>治理，使有秩序。后文的“艾”在这里通“乂”。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">沴：</span>气失其和而为灾，也作动词，侵害。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">狎至：</span>连续发生，接连到来。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《洪范》的九类治国纲目，第二类叫五事：貌、言、视、听、思；第八类叫各种天候征验：雨、晴、暖、寒和风。相貌举止要求恭敬，由恭敬而端肃，端肃则雨水应时而降。言语要求顺理，由顺理而有条理，政治有条理则天气应时而晴。眼睛能明察，由明察而有智慧，君王能洞察事理则和暖应时而来。耳朵能听辨，由听辨而善于谋划，君王善于商议则寒冷应时而来。思考要求通达，由通达而圣明，君王能通事理则风应时而来。情况相反，君王狂妄，就长久下雨；君王僭越失度，就长久不雨；君王贪图安逸，就长久炎暖；君王急刻，就长久寒冷；君王昏昧，就不断刮风。解释《洪范》的传又说，相貌举止不恭敬，叫不端肃，金就侵害木；言语不合事理，叫不治理，火就侵害金；看不明白，叫没有智慧，水就侵害火；听不分明，叫没有谋划，土就侵害水；思考不通达，叫不圣明，金木水火土都会失和。照这套说法，君主不修习五事，雨、晴、暖、寒、风就不按时出现，五行交相侵害，水旱频来，疫病流行。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">第五首 · 续2</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然而君人者，不以身为身，以天下之身为身也；不以心为心，以天下之心为心也。如使下皆狂，则上谁与肃？下皆僭，则上谁与艾？下皆豫，则上谁与哲？下皆急，则上谁与谋？下皆蒙，则上谁与圣？故明王欲肃则去下之狂，欲艾则去下之僭，欲哲则去下之豫，欲谋则去下之急，欲圣则去下之蒙。君明臣忠，百姓亲睦，然后可以致和气也。若能自知而不能知人，能自治而不能治人，愚者在位，贪者在职，以戕贼元元，家愁户怨，靡所控告，是虽尧为天子，舜总百揆，其何以媚于上下神祇哉？故去四凶，举十六相，所以为大功也。夫郡守、县令，吾民之司命也。汉孝宣与良二千石共治，显宗谓“出宰百里，有非其人，则民受其殃”，岂徒语哉？惟聪明睿智，益垂意于任官，则灾害可消，而富寿在矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">元元：</span>百姓。重言表示为数众多。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">总百揆：</span>总理百官与百事。揆，有揆度、治理之意。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">四凶：</span>古代传说中受舜放逐的四个恶人或恶族。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">十六相：</span>《左传·文公十八年》所说舜任用的八恺和八元，两组各八人。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">二千石：</span>汉代地方郡守的俸秩，因以指郡守。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>做君主的人把天下人的身体当成自己的身体，把天下人的心当成自己的心。若在下的人个个狂妄，在上的和谁一道端肃？在下的人个个僭越，在上的和谁一道治理？个个安逸，在上的和谁一道明察？个个急刻，在上的和谁一道谋划？个个昏昧，在上的和谁一道通晓事理？所以明君想成就端肃，就去掉属下狂妄者；想使政事有序，就去掉僭越者；想要明察，就去掉逸豫者；想定良谋，就去掉急刻者；想通晓事理，就去掉蒙昧者。君主明察、臣下尽忠、百姓和睦，才可以促成阴阳和气。如果只会了解自己而不了解别人，只能治理自身而不能治理别人，愚者在位、贪者居官，残害百姓，家家愁怨，无处申告，即便尧是天子、舜主持百事，又怎么得到天地神祇的悦纳？放逐四凶、任举十六位贤臣，因而成了大功。郡守和县令，掌握地方民众的身家性命。汉宣帝和称职的郡守共治天下，汉明帝说“出任有百里之地的县令，如果所用非人，百姓就要遭殃”，哪里是随口说的？希望聪明睿智的君王更留意如何任官，灾害才可消除，民众才有富足长寿可言。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册完整收录卷十八《安民策》第五首。底本采用《四部丛刊》影江南图书馆藏明刊本《直讲李先生文集》，取识典古籍录文，参照卷十八另一录本及《四库全书》本《旴江集》。统一常用简体与部分异体，标点、分段、今译与注释由本稿编订。</p><p>《尚书·洪范》“庶征”据四库本，与原典相合。四库本作“恒”，底本作“常”，沿用底本。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK196/chapter/SBCK196_133">《安民策》第五首底本</a>：识典古籍所录四部丛刊本单篇。</li><li><a href="https://zh.wikisource.org/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十八">《直讲李先生文集》卷十八</a>：四部丛刊影江南图书馆藏明刊本录文，检核全卷与十首次序。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/2f/NLC892-411999014044-32898_%E7%9B%B4%E8%AC%9B%E6%9D%8E%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86_%E7%AC%AC3%E5%86%8A.pdf">《直讲李先生文集》第3册书影</a>：中国国家图书馆藏明刊本书影，卷十八至十九在此册。</li><li><a href="https://www.shidianguji.com/zh/book/SK2344/chapter/1kfojx1j2h7vf">《旴江集》卷十八</a>：《四库全书》本对校。</li><li><a href="https://zh.wikisource.org/zh-hans/尚書/洪範">《尚书·洪范》</a>：核对“五事”“庶征”。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

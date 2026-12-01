@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏辙"/>
+<title>唐太宗 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAU0AA8AAAAACiQAAATiAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYRHGyAcSAZgDggAMAE2AiQDBgQGBYhGByAXJBgGGxoJUZQsTo3g54FtTHukCGSZGPCFsmZplJitOHE7yNiBNoSQFQs/Fga0p0E9jf1m3903RZJoxqOIhuYZ70QyhC5WoSTVSKSJ/u9a+QsAavuPKHs4R4DZSQYWknlJZkEWwQEJB2h8VY1o/SEPX0d7fze7wTJpwgK7D/DjIokgk8aL92hsAjOR0EzMk8eFdD+OqzW1t3MqClUkjn9ho2xchMteaH8DirEEHsGzbowqKUJVVh0f1aoqXRPbRMQOT1sImz/1tS9CIGwOc1So0x2bg8ppTiWhY6l4AjpWVLhQ6QpfbAV99o4aAR2OAzBekXzF3rSAOy8u7aoHVNYpt8WdSl5+3raeOrGjZ3zGpZIpsbDncnHToFIcvw3IauATCuX3pJGzVKzXvSOj2q76SRMC/dJApD6k17lliYx2I7Z7y+3e9Afl8SNH2nSj/78BWU3Q6hrglpMByn+J58NdCv7EVcgCtzK8ZChsoWByMufp5OVrfqH3uGZsL16B9KqnEdUxiaV3QDzdddqiTp9cGUGaK/H/IBXf+CpH4JWa+rCwCYiiENpNnO1Fe872+SWOVf1sbAGdWsOMy5/f/yQNCgW+D7HGeJukEAvZNS98gt88ZGNrzcIDD6vIu/zB1NZcdnA+JoD3TxLY2dawRGQr8Nh+LOx4WTzph8up3yo7/ob3PHw8gTaYxLZneAxB0wd/3hNMYZGX6d8eevfGWJzDG99cfQXjye1Z7JD/LrEP4W0wUTXmSvA2g6XQ+E1L4mR+cXFljlSOPmvwlXud0RxXl75ZtVk93jBV39fSNzaz2gIKm0S35PTBEmsdpLAwsg0i3gdrbjtrbC7Y5bHT5XCQct99eogxF2B2gGYn4H2E3rtsvFgokiHy8eJGcpYlCsn46yw9V3hbxHvBKyEKNRQOb9SM18hyuZIiEFUg4tDBve4kD/gvAGDbOwwcbGlJS1rSktZa1lTA1S6fxysCsJctAfrLf9JAbZgBqwbIGI2G7v7kIHSVb8hBecA/hAABrJ0+ASWOE9xpFPCDuY6IGuazsBaAQbH3Y/6jgAhYBJc+/zsCLjT8w869Ang4rG/Q/wlSDvJn1wNwDIDgH38vwH0RrXkOSUjAWxgCRoCBiHlHqBIBJkCdWyrMuU3S6koXrfS6O2DKA3dQiX/uRNrU6cck1edBtpSoVa1GvSqHavWXom6MFMOhUh7DCLSIisrkygRF+4uwSSlRZYhZSRyXxqFZNkVKStLQEEqYwblCSZSygFM0nySIEXFF9RlaeSTDBijtyhoi5bNrNGmVQiVweLqDy+ITUYNOVqnHUq2O3BxO0Bmc4/GJmgdINjJMlhxGhixOr0D/YLvPxp+rcQwKCQynIMPbgOywsSg/KRgya4HVYxNB5ZxbATWY3zokyKxsNtRwTMjQBJlHNNLm6zYLDQ/mQz316EDl2YuGzRkyad6cru02Y0a3ifyw/iloMj4L9Zo0oc8wgHWBGAZw2ORlaNQwikvkOX+T1HYpzjiQgrXDstXsS+WT/IiJzAfP8e3tRQ7JDeuhgzafM4DxRGRxShItBTiRAaQSmpmY3sYYOw0QOmxQxh10SekpQODkWpQjhVQspIYMYrRIdtciFyDr09fuCxgmFPNJRNacK8rAoDFHZLz+n9WarpZDv7/4zcnXknwEkL+kVwIA) format("woff2");unicode-range:U+2A7DD;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">唐太宗</h1>
+  <p class="book-meta">北宋　苏辙<span class="book-subtitle">《历代论》第三十五篇</span></p>
+  <p class="book-intro">认可贞观用人、节用的成就，同时考察太宗对战争、皇位继承和辅臣安排的判断，追问这些决策怎样影响后世。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>楚昭王如何面对祸福</span></a></li><li><a href="#section-002"><span>战争、立储与顾命</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">楚昭王如何面对祸福</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>唐太宗之贤，自西汉以来，一人而已。任贤使能，将相莫非其人，恭俭节用，天下几至刑措。自三代以下，未见其比也。然传子至孙，遭武氏之乱，子孙为戮，不绝如线，后世推原其故而不得。以吾观之，惜乎其未闻大道也哉！昔楚昭王有疾，卜之曰：「河为祟。」大夫请祭诸郊，王曰：「三代命祀，祭不越望。江、汉、睢、漳，楚之望也。祸福之至，不是过也。不穀虽不德，河非所获罪也。」遂弗祭。及将死，有云如众赤乌，夹日以飞三日。王使问周史，史曰：「其当王身乎！若禜之，可移于令尹、司马。」王曰：「除腹心之疾，而置诸股肱，何益？不穀不有大过，天其夭诸？有罪受罚，又焉移之？」亦弗禜。孔子闻之曰：「楚昭王知大道矣。其不失国也，宜哉！」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">望：</span>国家按礼制祭祀的名山大川。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">禜：</span>为禳灾而举行的祭祀。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">股肱：</span>腿和胳膊。股肱也比喻辅佐君主的大臣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唐太宗的贤明，自西汉以来仅此一人。他用贤任能，将相都称职，又恭俭节省，国家几乎到了无须施刑的地步，三代以来少有可比。然而传到子孙，遭武氏之乱，子孙被杀，皇室仅如细线未断。后世想找缘故而未得。依我看，遗憾的是太宗没有闻大道。从前楚昭王患病，占卜说河神作祟。大夫请在城郊祭河神。楚王说，三代规定祭祀不能超出本国该祭的范围，江、汉、睢、漳是楚国所望祭的河流，祸福的来临不会超过它们。我虽无德，黄河不是我该得罪的神，便不祭。将死时，赤云像一群红乌鸦，绕太阳飞三天，楚王派人问周的史官。史官说，灾祸恐怕应在您身上，举行禳祭可转到令尹、司马上。王说，除心腹的病而转到手脚，有什么好处？我没有大过，天岂会早取我的性命？若有罪该受罚，又怎么能转给旁人？也没举行禳祭。孔子说楚昭王懂得大道，果真没有失国，理当如此。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">战争、立储与顾命</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾观太宗所为，其不知道者众矣，其能免乎？贞观之间，天下既平，征伐四夷，灭突厥，夷高昌，残吐谷浑，兵出四克，务胜而不知止。最后亲征高丽，大臣力争不从，仅而克之，其贤于隋氏者，幸一胜耳。而帝安为之，原其意，亦欲夸当世、高后世耳。太子承乾既立十馀年，复宠魏王泰，使兄弟相倾。承乾既废，晋王，嫡子也，欲立泰，而使异日传位晋王，疑不能决，至引佩刀自刺，大臣救之而止。父子之间，以爱故轻予夺至于如此。帝尝得秘谶，言唐后必中微，有女武代王。以问李淳风，欲求而杀之。淳风曰：「其兆既已成，在宫中矣。天之所命，不可去也。徒使疑似之戮，淫及无辜，且自今已往四十年，其人已老，老则仁。虽受终易姓，必不能绝李氏，若杀之复生壮者，多杀而逞，则子孙无遗类矣。」帝用其言而止。然犹以疑似杀李君羡。夫天命之不可易，惟修德或能已之，而帝欲以杀人弭之，难哉！</p><p>帝之老也。将择大臣以辅少主。李𪟝起于布衣，忠力劲果，有节侠之气，尝事李密，友单雄信。密败，不忍以其地求利。密死，不废旧君之礼。雄信将戮，以股肉啖之，使与俱死。帝以是为可用，疾革，谓高宗：「尔于𪟝无恩，今以事出之，我死，即授以仆射。」高宗从之。及废皇后，立武昭仪，召𪟝与长孙无忌、褚遂良计之，𪟝称疾不至。帝曰：「皇后无子，罪莫大于绝嗣，将废之。」遂良等不可。他日𪟝见，帝曰：「将立昭仪，而顾命大臣皆以为不可，今止矣。」曰：「此陛下家事，不须问外人。」由此废立之议遂定。𪟝，匹夫之侠也，以死徇人不以为难，至于礼义之重，社稷所由安危，𪟝不知也。而帝以为可以属幼孤，寄天下，过矣！且使𪟝信贤，托国于父，竭忠力以报其子，可矣。何至父逐之，子复之，而后可哉！挟数以待臣下，于义既已薄矣。凡此皆不知道之过也。苟不知道，则凡所施于世，必有逆天理，失人心，而不自知者。故楚昭王惟知大道，虽失国而必复。太宗惟不知道，虽天下既安且治，而几至于绝灭。孔子之所以观国者如此。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">秘谶：</span>隐秘流传的政治预言。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">疾革：</span>病情危重。革读 jí。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">挟数：</span>用权术。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>看太宗的行动，不明大道的事很多，怎能幸免？贞观时天下太平，却出兵各边地，平突厥、夷平高昌、重创吐谷浑，一路取胜，一味求胜而不知停止。最后亲征高丽，大臣强劝也不听，艰难取得战果，胜过隋朝的地方不过这一点侥幸。太宗安心这样做，推想他的心意，不过想夸耀当世、压过后世。李承乾立为太子十多年，又宠魏王李泰，引得兄弟倾轧。承乾被废，晋王也是嫡子，太宗想立李泰，叫他将来传位给晋王；犹疑不决，甚至拔佩刀刺自己，大臣救下才停止。父子之间因为宠爱就轻易夺给，竟到这个地步。太宗得到秘密预言，说后世唐室将衰，有姓武的女人代为帝王。他问李淳风，想找到她杀掉。李淳风说，征兆已经形成，人就在宫中，天命不可去除，只会错杀疑似的人，滥及无辜。再过四十年，这人也老了，人老了会仁厚。即使接受禅代、改姓为王，也不会灭绝李氏。杀她而再出一个年壮的，意气一逞，多方杀戮，您的子孙就无遗类了。太宗采纳而作罢，却仍把可疑的李君羡杀了。天命难改，修德或能消弭；太宗想以杀人消灾，哪能做到？</p><p>太宗年老，想选辅佐年轻君主的人。李𪟝从平民起家，尽心有力，刚强果敢，有侠义气，曾跟随李密，以单雄信为友。李密失败，李𪟝不忍献他的土地求利；李密死，不废事旧主之礼。单雄信临刑，他割大腿肉给他吃，说愿同死。太宗据此认为他可用。病重，对高宗说，你对李𪟝没有恩情，现在借故把他外调，我死后立即任他为仆射。高宗照做。到想废皇后、立武昭仪，召李𪟝、长孙无忌和褚遂良来商量，李𪟝称病不来。高宗说皇后无子，罪莫大于断绝继嗣，要废了她，褚遂良等反对。一天李𪟝进见，高宗说想立昭仪，先帝托付的大臣都反对，已罢了。李𪟝说这是陛下家事，不必问外人。于是废立决定了。李𪟝有普通侠士的义气，愿以死相随；至于关系国家安危的礼义，他不明白。太宗却认为可以托付幼主、寄以天下，错了。假如李𪟝确是贤人，既由父亲托付国事，自会竭力报效儿子，何须父逐子召？用权术对待臣下，已经不够厚道。这都是不懂大道的过失。若不懂道，施行于世的举措一定有违天理、失人心的地方，自己还不知道。楚昭王知道，即使一度失国也能复国；太宗不知，天下已安已治，皇室还是几乎灭绝。孔子就是这样考察一国的。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本“江、汉、淮、漳”，四库本作“江、汉、睢、漳”，《左传·哀公六年》同四库，正文从“睢”。四库电子本“褚遂亮”，底本“褚遂良”由史籍核实，保留。唐太宗伐高丽的收获与挫折，须结合史书辨析。</p><p>本册按论证关节分节，节题、注释和今译均为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%AD%B7%E4%BB%A3%E8%AB%96/%E5%8D%B704#%E5%94%90%E5%A4%AA%E5%AE%97">《历代论》卷4·唐太宗</a>：标点录文底本</li><li><a href="https://zh.wikisource.org/wiki/%E6%AC%92%E5%9F%8E%E5%BE%8C%E9%9B%86_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B710">《栾城后集》卷10</a>：四库全书本，参校篇目及正文</li><li><a href="https://ctext.org/chun-qiu-zuo-zhuan/ai-gong/zh">《左传·哀公六年》</a>：核对楚昭王拒绝祭河、拒绝移灾的记载。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

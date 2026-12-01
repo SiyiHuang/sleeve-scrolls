@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="刘向"/>
+<title>谏营昌陵疏 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">谏营昌陵疏</h1>
+  <p class="book-meta">西汉　刘向</p>
+  <p class="book-intro">汉成帝改营昌陵，工程耗费巨大，数年未成，又回到初选的延陵。刘向借此质疑帝王将民力和财富耗在陵墓上的选择，以汉文帝薄葬和秦始皇厚葬的叙事比较两者的实际后果。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>天命与国祚从无常保</span></a></li><li><a href="#section-002"><span>文帝舍弃坚椁</span></a></li><li><a href="#section-003"><span>先王与贤士的薄葬旧例</span></a></li><li><a href="#section-004"><span>孔子、延陵季子与合礼的节葬</span></a></li><li><a href="#section-005"><span>吴、秦厚葬反招盗掘</span></a></li><li><a href="#section-006"><span>秦始皇陵的营建规模</span></a></li><li><a href="#section-007"><span>陵墓未成而灾祸已至</span></a></li><li><a href="#section-008"><span>从古代事例比较奢俭后果</span></a></li><li><a href="#section-009"><span>昌陵工程劳民伤财</span></a></li><li><a href="#section-010"><span>请依公卿意见节制工程</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">天命与国祚从无常保</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣闻易曰：“安不忘危，存不忘亡，是以身安而国家可保也。”故贤圣之君，博观终始，穷极事情，而是非分明。王者必通三统，明天命所授者博，非独一姓也。孔子论诗，至于“殷士肤敏，祼将于京”，喟然叹曰：“大哉天命！善不可不传于子孙，是以富贵无常；不如是，则王公其何以戒慎，民萌何以劝勉？”盖伤微子之事周，而痛殷之亡也。虽有尧舜之圣，不能化丹朱之子；虽有禹汤之德，不能训末孙之桀纣。自古及今，未有不亡之国也。昔高皇帝既灭秦，将都雒阳，感寤刘敬之言，自以德不及周，而贤于秦，遂徙都关中，依周之德，因秦之阻。世之长短，以德为效，故常战栗，不敢讳亡。孔子所谓“富贵无常”，盖谓此也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">安不忘危：</span>引《周易·系辞下》，后半句为刘向引述，通行《周易》尚有“治而不忘乱”。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">三统：</span>夏、商、周三代相继所承的统绪，也涉及各代制度。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">殷士肤敏：</span>《诗经·大雅·文王》句，殷的士大而敏捷；下句写这些人在周京参与灌酒的祭礼。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">微子：</span>商宗室，周灭商后受封于宋。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">丹朱：</span>尧之子。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">末孙：</span>远世后裔。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">刘敬：</span>汉初建议刘邦定都关中的臣子，本姓娄。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣听说《周易》讲，身处安定时不要忘记危险，国家存在时不要忘记灭亡。这样才可以保全自己和国家。因此，贤明的君主要纵观一件事的始末，充分了解实际情形，才能明辨是非。做君主的一定要通晓夏、商、周相承的统绪，明白天命授给许多不同的家族，并非一姓独占。孔子论《诗经》，读到殷地的士人俊美敏捷，在周的京城襄助祭事，不禁感叹说，天命多么重大！良好的德行一定要传给子孙，富贵是不会恒久的。倘若富贵可以恒久，王公还有什么需要戒惧谨慎的，平民又有什么需要努力争取的？这大概是为微子事周和殷朝灭亡而痛惜。即使拥有尧、舜那样的圣德，也不能感化一个像丹朱那样的儿子；即使有禹、汤那样的德行，也不能教好桀、纣那样的远世子孙。自古到今，没有永不灭亡的国家。过去高皇帝灭秦后打算定都洛阳，听了刘敬的话醒悟过来，认为自己的德行赶不上周，却胜于秦，于是迁都关中，以周人的德政为依归，借用秦地的险要。国家延续的长短，可以检验德政的厚薄，所以高皇帝经常戒惧，不敢避谈国家灭亡的可能。孔子所谓富贵无常，大概说的就是这种道理。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">文帝舍弃坚椁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孝文皇帝居霸陵，北临厕，意凄怆悲怀，顾谓群臣曰：“嗟乎！以北山石为椁，用纻絮斮陈漆其间，岂可动哉！”张释之进曰：“使其中有可欲，虽锢南山犹有隙；使其中无可欲，虽无石椁，又何戚焉？”夫死者无终极，而国家有废兴，故释之之言，为无穷计也。孝文寤焉，遂薄葬，不起山坟。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">北临厕：</span>从霸陵北边临水处远眺。服虔以“厕”为靠近水边。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">椁：</span>套在棺外的外棺。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">纻絮斮陈：</span>将可供衣用的絮切碎，铺填在石椁接合处，再用漆粘封。斮读 zhuó。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">锢南山：</span>把南山那样巨大的石体铸封起来，形容极为牢固。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">无穷计：</span>着眼于不知何时终止的久远将来。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孝文皇帝在霸陵，从北边临水处眺望，心情凄凉，回头对群臣说，可叹啊！如果用北山的石头做外椁，将切碎的纻絮填在缝隙里，再刷漆封实，谁还能打开它呢？张释之上前说，里面要是有叫人想得到的东西，即使把整个南山铸封起来，别人也还会找出可乘之隙。里面要是没有人想要的东西，即使不用石椁，又有什么可忧虑的呢？死者在墓里的时间没有尽头，国家却有兴衰，所以张释之的话是为久远打算。文帝醒悟，于是实行薄葬，不为陵墓堆造高大的坟丘。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">先王与贤士的薄葬旧例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>《易》曰：“古之葬者，厚衣之以薪，臧之中野，不封不树。后世圣人易之以棺椁。”棺椁之作，自黄帝始。黄帝葬于桥山，尧葬济阴，丘垄皆小，葬具甚微。舜葬苍梧，二妃不从。禹葬会稽，不改其列。殷汤无葬处。文、武、周公葬于毕，秦穆公葬于雍橐泉宫祈年馆下，樗里子葬于武库，皆无丘陇之处。此圣帝明王贤君智士远览独虑无穷之计也。其贤臣孝子亦承命顺意而薄葬之，此诚奉安君父，忠孝之至也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">臧：</span>同“藏”。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">不封不树：</span>不堆起坟丘，也不在墓上立树作为标志。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">济阴：</span>古郡名，此处是文中所述尧的葬地。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">不改其列：</span>按旧注，不改变地面林木百物原有的位置。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">毕：</span>周的葬地，相传在今陕西咸阳一带。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">樗里子：</span>秦国宗室、臣子，名疾。宗室称谓，樗读 chū。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《周易》说，古人安葬死者，厚厚地裹一层柴薪，把遗体放在野外，不堆坟丘，也不植树作标记。后世的圣人改用棺和椁。棺椁从黄帝开始使用。黄帝葬在桥山，尧葬在济阴，坟丘都很小，葬具也很少。舜葬在苍梧，两位妃子没有随同安葬。禹葬在会稽，没有改变当地树木等地面景物的分布。殷汤的葬地无从确指。周文王、武王和周公葬在毕，秦穆公葬在雍地橐泉宫祈年馆下，樗里子葬处后来是武库。这些都是没有高大坟丘的地方。圣帝、明王、贤明的国君与有智慧的人看得远，能够独自思考长远的打算。他们的贤臣孝子也接受命令、顺从遗愿，施行薄葬。这才是真正安顿君主、亲长，是忠孝做到了极致。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">孔子、延陵季子与合礼的节葬</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫周公，武王弟也，葬兄甚微。孔子葬母于防，称古墓而不坟，曰：“丘，东西南北之人也，不可不识也。”为四尺坟，遇雨而崩。弟子修之，以告孔子，孔子流涕曰：“吾闻之，古不修墓。”盖非之也。延陵季子适齐而反，其子死，葬于嬴、博之间，穿不及泉，敛以时服，封坟掩坎，其高可隐，而号曰：“骨肉归复于土，命也，魂气则无不之也。”夫嬴、博去吴千有馀里，季子不归葬。孔子往观曰：“延陵季子于礼合矣。”故仲尼孝子，而延陵慈父，舜禹忠臣，周公弟弟，其葬君亲骨肉，皆微薄矣；非苟为俭，诚便于体也。宋桓司马为石椁，仲尼曰“不如速朽。”秦相吕不韦集知略之士而造春秋，亦言薄葬之义，皆明于事情者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">防：</span>鲁邑，孔子母亲葬于此。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">东西南北之人：</span>常在外往来、行踪不定的人。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">延陵季子：</span>吴公子季札，封于延陵。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">嬴、博：</span>春秋齐地的两个地名。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">可隐：</span>坟低到大致只够人倚靠。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">弟弟：</span>符合做弟弟的人应有的敬长之道，后一“弟”同“悌”。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">宋桓司马：</span>宋国司马桓魋。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">造春秋：</span>编成《吕氏春秋》，其《节丧》《安死》诸篇论葬。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周公是武王的弟弟，安葬兄长所用的物品很少。孔子将母亲葬在防地，提到古代有墓穴而不堆坟丘，又说，我孔丘常常东奔西走，不能没有辨识墓址的标记。于是堆了四尺高的坟丘，遇雨坍塌。弟子把它修好，告诉孔子，孔子流着眼泪说，我听说古人不修葺坟墓。大意是不同意他们的做法。延陵季子出使齐国回来时，儿子死了。他在嬴、博两地之间安葬儿子，墓穴没有挖到出水的深处，收殓时用儿子平时穿的衣服。盖上墓穴，堆的土堆只到可以倚靠的高度。他号哭说，骨肉回归泥土，这是命数，魂气却无处不可以去。嬴、博离吴国一千多里，季子没有把儿子带回国安葬。孔子去看了，说延陵季子的做法合乎礼。因此，孔子是孝子，延陵季子是慈父，舜、禹是忠臣，周公是尽了弟道的弟弟，他们安葬君长和至亲的遗体，都办得俭约。这并非勉强节俭，确实对安放遗体更有利。宋国司马桓魋为自己制作石椁，孔子说，还不如快些腐朽。秦相吕不韦召集有见识、有谋略的士人编成《吕氏春秋》，也讲薄葬的道理。这些人都明白事情的实情。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">吴、秦厚葬反招盗掘</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>逮至吴王阖闾，违礼厚葬，十有馀年，越人发之。及秦惠文、武、昭、严襄五王，皆大作丘陇，多其瘗臧，咸尽发掘暴露，甚足悲也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">阖闾：</span>吴王，亦写作“阖庐”。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">严襄：</span>秦庄襄王。汉人为避汉明帝刘庄名讳，往往以“严”代“庄”。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">瘗臧：</span>埋藏宝物，引申为陪葬物。瘗读 yì。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到了吴王阖闾，违礼而厚葬，十多年后就被越人掘开。到秦国惠文王、武王、昭王、庄襄王等五位国君都营造高大的坟丘，多多埋藏陪葬物，结果尽被挖掘，尸骨暴露在外，很值得悲哀。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">秦始皇陵的营建规模</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦始皇帝葬于骊山之阿，下锢三泉，上崇山坟，其高五十馀丈，周回五里有馀；石椁为游馆，人膏为灯烛，水银为江海，黄金为凫雁。珍宝之臧，机械之变，棺椁之丽，宫馆之盛，不可胜原。又多杀宫人，生薶工匠，计以万数。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">骊山之阿：</span>骊山的山弯。阿读 ē。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">下锢三泉：</span>向下挖到地下深处，将水泉所至以下封固。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">人膏：</span>传说用来照明的油脂，刘向如此记述，同《史记》所写有别。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">不可胜原：</span>多得无法一一推究。</p>
+      <p class="note"><span class="note-index">34　</span><span class="note-term">薶：</span>同“埋”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦始皇葬在骊山山弯。下面深挖并封固到地下水处，上面把坟堆得像山，五十多丈高，周长五里多。石椁内设游赏的馆室，用脂膏作灯烛，用水银模拟江河湖海，用黄金做成野鸭和雁。珍宝的贮藏，机关的多样，棺椁的华美，宫馆的繁盛，多得无法一一说尽。又杀掉许多宫人，活埋工匠，按万来计数。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">陵墓未成而灾祸已至</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天下苦其役而反之，骊山之作未成，而周章百万之师至其下矣。项籍燔其宫室营宇，往者咸见发掘。其后牧儿亡羊，羊入其凿，牧者持火照求羊，失火烧其臧椁。自古至今，葬未有盛如始皇者也，数年之间，外被项籍之灾，内离牧竖之祸，岂不哀哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">35　</span><span class="note-term">周章：</span>陈胜所遣将领，又名周文。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">项籍：</span>项羽名籍。其焚毁陵上建筑之说载于本疏。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">其凿：</span>陵墓挖掘出来的通道或墓穴。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">离：</span>通“罹”，遭受。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">牧竖：</span>放牧的小孩。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天下人受不住这样的徭役起来反抗，骊山工程还没有完工，周章号称百万的军队已经到了山下。项籍烧毁陵上的宫室和建筑，此后也有被掘开的记载。后来有牧童丢了羊，羊钻进墓穴，牧童拿着火把进去寻找，不慎引起火灾，烧到陵内所藏的棺椁。自古以来，再没有哪次安葬像秦始皇这样盛大。只过了几年，陵墓外边遭受项籍焚毁的灾难，里边又遭牧童引火之祸，怎能不叫人悲哀？</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">从古代事例比较奢俭后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>是故德弥厚者葬弥薄，知愈深者葬愈微。无德寡知，其葬愈厚，丘陇弥高，宫庙甚丽，发掘必速。由是观之，明暗之效，葬之吉凶，昭然可见矣。周德既衰而奢侈，宣王贤而中兴，更为俭宫室，小寝庙。诗人美之，斯干之诗是也，上章道宫室之如制，下章言子孙之众多也。及鲁严公刻饰宗庙，多筑台囿，后嗣再绝，春秋刺焉。周宣如彼而昌，鲁、秦如此而绝，是则奢俭之得失也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">知：</span>同“智”。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">宣王：</span>周宣王，厉王之后即位，旧称宣王中兴。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">斯干：</span>《诗经·小雅》篇名，歌咏宫室落成及其对子孙的祝愿。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">鲁严公：</span>鲁庄公。“严”代“庄”，旧时避讳。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">后嗣再绝：</span>指庄公的子嗣在继位争夺中屡遭杀害。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以，德行越厚的人，葬得越俭朴；见识越深的人，葬礼越简单。没有德行、见识浅薄的人，安葬得越厚重，坟丘越高，宫庙越华美，越快遭到盗掘。这样对照，明智和昏昧有什么后果，葬事带来吉还是凶，清清楚楚。周的德行衰落后，风气奢侈，贤明的周宣王振兴周室，改建简朴的宫室，缩小寝庙。诗人为此写诗赞美，就是《斯干》。前部分说宫室合乎规定，后部分祝颂子孙众多。至于鲁庄公，雕饰宗庙，广筑池台和园囿，他的后嗣接连断绝，《春秋》为此加以讥刺。周宣王那样做，周室昌盛，鲁、秦那样做，后嗣断绝。奢侈或节俭的得失，由此可以看出来。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">昌陵工程劳民伤财</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下即位，躬亲节俭，始营初陵，其制约小，天下莫不称贤明。及徙昌陵，增埤为高，积土为山，发民坟墓，积以万数，营起邑居，期日迫卒，功费大万百馀。死者恨于下，生者愁于上，怨气感动阴阳，因之以饥馑，物故流离以十万数，臣甚惛焉。以死者为有知，发人之墓，其害多矣；若其无知，又安用大？谋之贤知则不说，以示众庶则苦之；若苟以说愚夫淫侈之人，又何为哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">45　</span><span class="note-term">初陵：</span>汉成帝先选的陵墓，即后来返回营建的延陵。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">埤：</span>低、低处。《资治通鉴》作“卑”。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">迫卒：</span>急迫。卒读 cù，同“猝”。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">大万百馀：</span>旧注以“大万”为“亿”。此处表示工程开支巨大，古代大数单位的用法与今不同。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">物故：</span>死亡。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">说：</span>通“悦”，下文同。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陛下即位时亲自实践节俭，起初营建初陵，规制俭约、规模不大，天下人无不称赞陛下贤明。到迁建昌陵，填高低洼地，把土堆积成山，挖开百姓原有的坟墓，以万计算。又营建聚落居处，规定的期限迫促，工程耗资逾百大万。死者在地下抱恨，生者在地上愁苦。怨气感动阴阳，加上饥荒，死亡、流离的人以十万为数，臣对此忧闷。若说死者仍有知觉，掘开别人的坟，已经造成许多伤害；若说死者没有知觉，又何必把工程做得这样大？同有见识的人商议，他们不会赞同；让百姓看到，他们只感到痛苦。若只是为了讨好愚昧而喜爱奢侈的人，又何必如此？</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">请依公卿意见节制工程</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下慈仁笃美甚厚，聪明疏达盖世，宜弘汉家之德，崇刘氏之美，光昭五帝、三王，而顾与暴秦乱君竞为奢侈，比方丘陇，说愚夫之目，隆一时之观，违贤知之心，亡万世之安，臣窃为陛下羞之。唯陛下上览明圣黄帝、尧、舜、禹、汤、文、武、周公、仲尼之制，下观贤知穆公、延陵、樗里、张释之之意。孝文皇帝去坟薄葬，以俭安神，可以为则；秦昭、始皇增山厚臧，以侈生害，足以为戒。初陵之模，宜从公卿大臣之议，以息众庶。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">51　</span><span class="note-term">疏达：</span>见识通达。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">比方丘陇：</span>拿坟丘高大来攀比。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">亡万世之安：</span>失去长久安稳的条件。亡通“无”，这里译为失去。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">初陵之模：</span>初选陵墓的形制。模，规模、规式。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">息众庶：</span>使百姓休养。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陛下仁慈而诚厚，聪明通达，超过常人，应当发扬汉家的德行，光大刘氏的名声，彰显五帝、三王的遗范。如今反而和暴秦的昏乱君主争比奢侈，把坟丘的高大拿来攀比，以吸引愚人的目光，营造一时壮观的场面。这违背有识之士的心愿，失去了长久安稳的条件，臣私下替陛下感到羞惭。还望陛下向上观览黄帝、尧、舜、禹、汤、文王、武王、周公、孔子这些圣明人物的规制，向下参考秦穆公、延陵季子、樗里子、张释之这些贤者的用意。孝文皇帝不起大坟，采用薄葬，以节俭安顿死者，可以作为准则。秦昭王、秦始皇堆造高山，用厚葬招致祸害，足以作为戒鉴。初陵的规制宜听从公卿大臣的意见，让百姓得以休养。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>取维基文库简体录文《汉书》卷三十六传中“向上疏谏曰”后至“以息众庶”的全文，篇题采用指南的通行称法。录文末句作“初陵之跻”，据文渊阁《四库全书》影像所载“初陵之橅”与《资治通鉴》节录所作“初陵之模”改作“模”。原文所称阴阳感应、秦陵焚掘和古帝王葬事，均作为刘向引证保留。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7036">《汉书》卷三十六《楚元王传》附刘向传</a>：奏疏正文底本及上疏前后记事。</li><li><a href="https://zh.wikisource.org/wiki/Page%3A%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_0329%E5%86%8A.djvu/355">文渊阁四库本《汉书》卷三十六</a>：卷内影像和页校录“初陵之橅”。</li><li><a href="https://zh.wikisource.org/wiki/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7031">《资治通鉴》卷三十一</a>：比对奏疏节录中的“增卑为高”及“初陵之模”。</li><li><a href="https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98%E4%B8%89%E5%AE%B6%E8%A8%BB/%E5%8D%B7102">《史记三家注》卷一百二</a>：核对汉文帝霸陵与张释之进谏，并参考“纻絮斮陈”旧注。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

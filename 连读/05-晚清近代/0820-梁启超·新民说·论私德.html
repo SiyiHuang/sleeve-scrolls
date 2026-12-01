@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="梁启超"/>
+<title>新民说·论私德 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAXQAA8AAAAACwAAAAV/AAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFeDYYWGyAcSAZgDggAPAE2AiQDCAQGBYhGByAXJBgIG/kJKJ4FOZneeKTN9Fp7zmIiDv6JVwTf7323596U3lRUXGytulf1bRK6UOAcGs2gMDJY3r1zX9nl54lmj2CJwJUmbQqZvmQ++0VhTgh9wnbxu/p06c5B/iOfBKZzOSCH7CZH66xaS7vzz+o/QBLLn7BRNsJFffXj/Dyo4AaIJIJnnbgIhwoVoiKVuKhkVWcByLUiK3MJd+K1FxKocinQqnIu//RW/DmpmVSsXxhMxPqlq0Pxx1ZK3Sj3wrcua7GuHSRlBnzyzb96yofVadLlGSv2Yzk7bJ5IpUPPuGojvZ3HKkAylGm5ef9SfU7T6vDDEEqBsgQRTKpOTDeutjvHJ9b/+4smwD8lVXgJ7ykmX+HDhK9C+CmFu4oiTcots2Up8lO1byQs/Vhh8vMBURSmT3jeildMIeKxKRhv2KEjmMbSZsjHxosv+QXe4hoxujh+wjHPIt52hRB+/WG1e88F7+opi4j1ZzkT/g7SO9t4kcP3Qk1dkfbHcegIg9kAdXbAHBMcv7/Rv78am0CbxqIA6df372yF0P3H4yGIgJwgJC/BLDt/8oX5X9eitBltmz3GXiL3roV3t+mB/aIV9uUo0TCSAg2l4V202Lawm4Zpw544TIPe17kf6qJ9rYba4zZOnahpRYM7Z/B9o99yLS21xU6aCs/ylBDDk3ePUXkDVbW2uw8My2FJFcFBBt2c0vyOM4bpHiL98xp0KcsvG3eRpG6FZ7eZQf2Cy12CDRU9iAcY0L6kebF/X6smkk35Zc6g+Z1mDF25YNs8XH5q8qIpG6Yto15t+h69fYDKq6isvtN9oCyH5ahwG9535vUZVOz5V7TZvV1hzie3fnElanDtec6g+R3MIyEF09uFvyl0pvjpEAFaz3+OsqGu/9zpNtMJncGwd+HxTeh93WTfYe9Nphj54tmrZxk1eFKFXYxD5SQr97xbCqvrXH8Jv23Fj5vyeqGoyNEOmzBhqL+h8bR5A+Z3nN5fd+Pg1IUb/DYsnLt6v6c8LdRgDDOs+r5tLm46M3nR5PXTltOQln1GLd2kwxzNNJrMmoZ4lpdnH7+AWUKj5fEma2eh+7KmBc59tRxLa8qvcwbN6zxjmBECNfqMaNqFp3Uqg6IAgFo+Z3+XmufN8+Z587x5fq55InJyznfYTGrSt9QQhNXSn2IfpiMPRKpVQ+Kq8tkWf3EgNreQs6TsWfUFlH0JfxAC0qDiGTCkXZAfQSAho02LUBNaTVFFWUh04OfTtj366+gliB5fNYUmetPnZS2sqf90SuVHwN+d01PUvlDszKtyoaRoEu2p7Mv/l0CkbchBV5GNSjjUh50CQGwRGdWetYgyPbBH1OSGMbe5SYPSzAzOLFNzy516zq0w5H9ufZofhrM0mMkrbeJv2qQps/5aPK3eFWwJEA8CP0QYyy2bMKGSVo1zkR7N6COZCT8/+0YKoTIEbvgMkkpZ4JBLu4ZCJSmXcQ8ZlkI0Lx631eQBVkQI82Eu2+YpHi+VTllE9c24EohlqVVUIc3/5oybN2fepBluY1k+q+1WRPFM2EfCPehLJFbhCnIf7uEpxYc0CwVAiRZABmBR/0uPnJb0hVxgFP3sUxr1Z+yRoCnklg74SVBKYKbDU8IsiTRwA+MnW26Ao7ZPwHYtLPpz8IMjtw5duHOrGrdcu7blXB/ZI+CLsBnsuICcdgGjxhfSPoT4qaRPHCEhoQKpMRJTp6vyPoi1hKAEJdMpFch4jzce4ehuBRLNjFjBNp8i8ZhRjA1WZIUrnBFzTlnczkvUjmI0WAXAbGYutttCpExAGtRGUENKTLTEzGOZ5STndq7x/Sd29WYqOZZxhjo13lMOURj/ulMtknyLN4n6RhM0vVeaTqeCT/mRTwLBEOGf) format("woff2");unicode-range:U+4337,U+4339;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">新民说·论私德</h1>
+  <p class="book-meta">清　梁启超<span class="book-subtitle">《新民说》第十八节</span></p>
+  <p class="book-intro">梁启超写过《论公德》，又回头追问公共责任凭什么落到行动上。《论私德》前半解释公德何以依赖私德，并从制度、君主、战争、生计和学术五方面追溯风气；后半讨论政治行动与自我约束，以正本、慎独、谨小收束。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从论公德转到论私德</span></a></li><li><a href="#section-002"><span>一　私德与公德之关系</span></a></li><li><a href="#section-003"><span>公德是私德的推广</span></a></li><li><a href="#section-004"><span>二　私德堕落之原因</span></a></li><li><a href="#section-005"><span>（一）由专制政体陶铸</span></a></li><li><a href="#section-006"><span>（二）由当权者摧残　顾炎武所举两次转机</span></a></li><li><a href="#section-007"><span>从战国到明末的消长</span></a></li><li><a href="#section-008"><span>清代如何消磨风节</span></a></li><li><a href="#section-009"><span>（三）由接连战败挫折　战乱分类及内乱</span></a></li><li><a href="#section-010"><span>内乱之后和对外战争</span></a></li><li><a href="#section-011"><span>战败与受征服</span></a></li><li><a href="#section-012"><span>（四）由生计艰困逼迫　举各国为例</span></a></li><li><a href="#section-013"><span>贫困如何妨碍关心公共生活</span></a></li><li><a href="#section-014"><span>积困、外债和经济竞争</span></a></li><li><a href="#section-015"><span>（五）由学术匡救无力　清初以前</span></a></li><li><a href="#section-016"><span>梁启超批评乾嘉汉学</span></a></li><li><a href="#section-017"><span>新说进入旧风气之后</span></a></li><li><a href="#section-018"><span>附　中国历代民德升降表</span></a></li><li><a href="#section-019"><span>附　中国历代民德升降原因表</span></a></li><li><a href="#section-020"><span>三　私德之必要</span></a></li><li><a href="#section-021"><span>先组成能够行动的团体</span></a></li><li><a href="#section-022"><span>保留社会自身恢复的力量</span></a></li><li><a href="#section-023"><span>道德学说与道德实践</span></a></li><li><a href="#section-024"><span>青黄不接时靠什么维系社会</span></a></li><li><a href="#section-025"><span>英、美、日本的例子</span></a></li><li><a href="#section-026"><span>政治主张和人物心术</span></a></li><li><a href="#section-027"><span>倡导者对追随者负责</span></a></li><li><a href="#section-028"><span>道德决定能否共事</span></a></li><li><a href="#section-029"><span>曾国藩如何自持与带人</span></a></li><li><a href="#section-030"><span>同学相契，办事容易冲突</span></a></li><li><a href="#section-031"><span>办事怎样损耗德性</span></a></li><li><a href="#section-032"><span>对青年负责，也对自己负责</span></a></li><li><a href="#section-033"><span>懂伦理理论与实践道德</span></a></li><li><a href="#section-034"><span>找一两句终身可实践的教诲</span></a></li><li><a href="#section-035"><span>一曰正本　王阳明论功利之心</span></a></li><li><a href="#section-036"><span>看清爱国行动的动机</span></a></li><li><a href="#section-037"><span>英雄也得从根本用力</span></a></li><li><a href="#section-038"><span>二曰慎独　不给自己留蒙混之处</span></a></li><li><a href="#section-039"><span>借理想作护符的人</span></a></li><li><a href="#section-040"><span>祈祷也可以作为慎独的方法</span></a></li><li><a href="#section-041"><span>不自欺和克服心中的敌人</span></a></li><li><a href="#section-042"><span>三曰谨小　趁念头尚微时决断</span></a></li><li><a href="#section-043"><span>小处看得出自我约束</span></a></li><li><a href="#section-044"><span>小过失的前因和后果</span></a></li><li><a href="#section-045"><span>自勉、互责与告别</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从论公德转到论私德</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾自去年著新民说，其胸中所怀抱欲发表者，条目不下数十，而以公德篇托始焉。论德而别举其公焉者，非谓私德之可以已；谓夫私德者，当久已为尽人所能解悟，能践履。抑且先圣昔贤，言之既已圆满纤悉，而无待末学小子之哓哓词费也。乃近年以来，举国嚣嚣靡靡，所谓利国进群之事业，一二未睹，而末流所趋，反贻顽钝者以口实，而曰新理想之贼人子而毒天下。噫！余又可以无言乎！作论私德。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">托始：</span>作为开端，指《新民说》先讨论公德。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">哓哓词费：</span>反复争说，白费言辞。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">贼人子：</span>贼作动词，意为伤害。人子泛指世人或他人子弟。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>去年以来，我写《新民说》，心中想发表的想法不下几十条，拿《论公德》作了开头。谈道德时特地先讲公德，是因为我以为大家早已懂得并能实践私德，古代圣贤又把它讲得周全细致，用不着我这样的后学反复多说。可是近年以来，全国上下浮躁成风。利于国家、推动社会进步的事业连一两件也没见到，反倒是末流的表现给了顽固之人借口，让他们说新思想败坏年轻人，毒害天下。唉，我怎么还能保持沉默？因此写这篇《论私德》。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">一　私德与公德之关系</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>私德与公德，非对待之名词，而相属之名词也。斯宾塞之言曰：「凡群者皆一之积也，所以为群之德，自其一之德而已定。群者谓之拓都，一者谓之么匿，拓都之性情形制，么匿为之。么匿之所本无者，不能从拓都而成有；么匿之所同具者，不能以拓都而忽亡。按以上见侯官严氏所译群学肄言，其云拓都者，东译所称团体也；云么匿者，东译所称个人也。谅哉言乎！夫所谓公德云者，就其本体言之，谓一团体中人公共之德性也；就其构成此本体之作用言之，谓个人对于本团体公共观念所发之德性也。夫聚群盲不能成一离娄，聚群聋不能成一师旷，聚群怯不能成一乌获。故一私人而无所私有之德性，则群此百千万亿之私人，而必不能成公有之德性，其理至易明也。盲者不能以视于众而忽明，聋者不能以听于众而忽聪，怯者不能以战于众而忽勇。故我对于我而不信，而欲其信于待人。一私人对于一私人之交涉而不忠，而欲其忠于团体，无有是处！此其理又至易明也。若是乎今之学者，日言公德，而公德之效弗睹者，亦曰国民之私德，有大缺点云尔！是故欲铸国民，必以培养个人之私德为第一义。欲从事于铸国民者，必以自培养其个人之私德为第一义。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">拓都、么匿：</span>严复译《群学肄言》使用的译名，分别指团体与个人。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">离娄、师旷、乌获：</span>传说中目力好的人、春秋晋国乐师和战国大力士，分别借指明目、聪耳、勇力。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">铸国民：</span>通过教育和社会实践培养能够承担公共责任的国民。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>私德和公德这两个词彼此相连。斯宾塞说，群体由一个个人积聚而成，群体具有什么品质，取决于这些个人。个人原本没有的性质，集合以后不会凭空出现。个人共同具有的性质，集合以后也不会突然消失。（参见侯官严复译的《群学肄言》。书中所谓拓都，是日本译语所说的团体。么匿，是所说的个人。）这话确实在理。就本体说，公德是一个团体的成员所共有的德性。就它怎样构成来说，是个人在面对本团体的公共观念时表现出来的德性。把一群盲人聚起来，不能变成目力过人的离娄。把一群聋人聚起来，不能变成善辨音声的师旷。把一群胆怯的人聚起来，不能变成有勇力的乌获。一个个个人没有自己的德性，聚得再多也聚不出共同的德性。盲人不会因为大家一起看就忽然看得见，聋人不会因为大家一起听就忽然听得见，胆怯的人也不会因为大家一起作战就忽然勇敢。自己对自己都不诚实，又怎么会待人守信？一个人与另一个人交往都不能尽心，又怎么会忠于团体？现在有些学者天天讲公德，公德的成效却没有出现，原因正在于国民的私德有很大缺陷。因此，要培养国民，首要的是培养个人的私德。立志做这项事业的人，首要的是先培养自己的私德。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">公德是私德的推广</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且公德与私德，岂尝有一界线焉？区划之为异物哉？德之所由起，起于人与人之有交涉，〈使如《鲁敏逊漂流记》所称，以孑身独立于荒岛，则无所谓德，亦无所谓不德。〉而对于少数之交涉，与对于多数之交涉，对于私人之交涉，与对于公人之交涉，其客体虽异，其主体则同。故无论泰东、泰西之所谓道德，皆谓其有赞于公安公益者云尔！其所谓不德，皆谓其有戕于公安公益者云尔！公云私云，不过假立之一名词，以为体验践履之法门。就泛义言之，则德一而已，无所谓公私；就析义言之，则容有私德醇美，而公德尚多未完者。断无私德浊下，而公德可以袭取者！孟子曰：「古之人所以大过人者，无他焉，善推其所为而已矣。」公德者，私德之推也。知私德而不知公德，所缺者只在一推。蔑私德而谬托公德，则并所以推之具而不存也。故养成私德，而德育之事思过半焉矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">《鲁敏逊漂流记》：</span>即英国作家丹尼尔·笛福的《鲁滨孙漂流记》。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">客体、主体：</span>客体指交往面对的对象，主体指实行道德的人。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">思过半：</span>出自《周易·系辞下》，这里指已经抓住德育的大半。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>公德和私德之间哪有一道界线，能把它们截成两种东西？道德来自人与人的交往。（如果像《鲁滨孙漂流记》所写，孤身住在荒岛，就没有可说的道德或不道德。）和少数人交往、和许多人交往，跟个人交往、跟公共人物或团体交往，面对的对象有别，实行道德的还是同一个人。因此无论东方西方，称作道德的是有助于公共安宁和利益的行为，称为不道德的是损害公共安宁和利益的行为。公、私只是为体会和践行而暂设的名词。从总的意义说，道德只有一个。从分别的意义说，有人私德淳厚而公德还有许多欠缺，却决不会有谁私德浑浊低下而能平白取得公德。孟子说，古人能够大大超过旁人，只因为善于推广自己已经做得到的事。公德就是私德的推广。懂得私德而不懂公德，欠缺的只是一个“推”字。轻视私德，硬拿公德来作招牌，就连能够拿来推广的东西都没有了。所以私德一旦养成，德育这件事就完成大半了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">二　私德堕落之原因</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>私德之堕落，至今日之中国而极！其所以致此之原因，甚复杂不得悉数，当推论其大者得五端：</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">五端：</span>制度、君主、战争、生计、学术五方面。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>私德到了今日的中国，败坏到了极处！原因复杂，数也数不尽。推究其中最主要的，可以找出五条。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">（一）由专制政体陶铸</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孟德斯鸠曰：「凡专制之国，间或有贤明之主，而臣民之有德者则甚希。试征诸历史，乃君主之国，其号称大臣近臣者，大率皆庸劣、卑屈、嫉妒、阴险之人，此古今东西之所同也。不宁惟是，苟在上者多行不义，而居下者守正不阿；贵族专尚诈虞，而平民独崇廉耻；则下民将益为官长所欺诈所鱼肉矣。故专制之国，无论上下贵贱，一皆以变诈倾巧相遇。盖有迫之使不得不然者矣！若是乎专制政体之下，固无所用其德义，昭昭明甚也。」夫物竞天择之公例，惟适者乃能生存。吾民族数千年生息于专制空气之下，苟欲进取，必以诈伪；苟欲自全，必以卑屈。其最富于此两种性质之人，即其在社会上占最优胜之位置者也。而其稍缺乏者，则以劣败而澌灭，不复能传其种于来裔者也。是故先天之遗传，盘踞于社会中，而为其公共性。种子相熏，日盛一日。虽有豪杰，几难自拔，盖此之由！不宁惟是，彼跼蹐于专制之下，而全躯希宠以自满足者，不必道。即有一二达识热诚之士，苟欲攘臂为生民请命，则时或不得不用诡秘之道，时或不得不为偏激之行。夫其人而果至诚也，犹可以不因此而磷缁也。然习用之，则德性之漓，固已多矣。若根性稍薄弱者，几何不随流而沈汨也？夫所谓达识热诚，欲为生民请命者，岂非一国中不可多得之彦哉？使其在自由国，则大政治家、大教育家、大慈善家，以纯全之德性，温和之手段，以利其群者也。而今乃迫之使不得不出于此途，而因是堕落者，十八九焉。嘻！是殆不足尽以为斯人咎也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">11　</span><span class="note-term">陶铸：</span>本指烧陶铸器，这里指制度塑造人的品性。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">物竞天择：</span>梁启超借进化论说明环境奖惩。文中把处世习惯归入先天遗传，反映其时代论述。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">磷缁：</span>典出《论语·阳货》，“磨而不磷”“涅而不缁”。此处比喻在环境中受磨损、污染。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孟德斯鸠说，专制国家偶尔会有贤明的君主，有德行的臣民却很少。翻开历史看看，君主国号称大臣和亲信的人，大都平庸、卑屈、嫉妒、阴险，古今中外都一样。如果上位者多行不义，下位者却刚正自持，贵族惯于欺诈，平民独自坚守廉耻，下民反会更受官长欺骗和宰割。所以在专制国家，上下贵贱都以欺骗和算计相待，这是环境逼出来的。专制之下德义无从施展，显而易见。按照物竞天择的原理，适应环境的人才能存活。我们的民族在专制空气下生活了几千年，想往上走，要靠诈伪。想保全自己，要靠卑屈。这两样最齐全的人，在社会上占住最有利的位置。缺乏这两样的人，则在竞争中衰败灭亡，连后代也不能留下。因此这种所谓先天遗传在社会中盘踞，成了一种共同性。彼此熏染，一天盛似一天，即使有豪杰也难以自拔。那些屈身求宠、只想保全自己的，且不必说。即使有一两位有见识、有热诚的人，想挺身替百姓求生，有时也不得不用秘密办法，有时不得不采取激烈行动。要是真的至诚，或许还能保持本心。但用惯了这种手段，德性仍然损伤不少。根基薄弱一点的人，哪有几个不随波陷落？这些热心为民请命的，原是一国难得的人才。在自由国家，他们可以成为政治家、教育家、慈善家，以完整的品德和温和的手段造福社会。如今被逼走上这条路，十有八九因而堕落。唉，这件事恐怕不能完全归罪于他们自己。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">（二）由当权者摧残　顾炎武所举两次转机</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫其所受于数千年之遗传者既如此矣！而此数千年间，亦时有小小之污隆升降，则帝者主持而左右之最有力焉！西哲之言曰：「专制之国，君主万能。」非虚言也。顾亭林之论世风，谓东汉最美，炎宋次之，而归功于光武，明章，艺祖真仁。〈日知录卷十三云：「汉自孝武表章六经之后，师儒虽盛，而大义未明，故新莽居摄，颂德献符者遍天下。光武有鉴于此，乃尊崇节义，敦厉名实，所举用者莫非经明行修之士，而风俗为之一变。至其末造，朝政昏浊，国事日非，而党锢之流，独行之辈，依仁蹈义，舍命不渝，『风雨如晦，鸡鸣不已。』三代以下，风俗之美，无尚于东京者。」又云：「宋史言『士大夫忠义之气，至于五季，变化殆尽。艺祖首褒韩通，次表卫融，以示意向。真仁之世，田锡、王禹称、范仲淹、欧阳修诸贤，以直言谠论倡于朝。于是中外荐绅知以名节为高，廉耻相尚，尽去五季之陋。故靖康之变，士投袂起而勤王，临难不屈，所在有之。及宋之亡，忠节相望。』」〉且从而论之曰：「观哀平之可以变而为东京，五代之可以变而为宋，则知天下无不可变之风俗。」此其言虽于民德污隆之总因，或有所未尽乎？然不得不谓为重要关系之一端矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">14　</span><span class="note-term">污隆：</span>衰落与兴盛。污也通洼，指低下。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">艺祖、真仁：</span>宋太祖赵匡胤、宋真宗与宋仁宗。下文“东京”指东汉洛阳。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">党锢、勤王：</span>前者指东汉宦官当权下士人受禁锢，后者指危难中出兵援救王室。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>在几千年长期继承下来的形势中，风俗也有小幅度的升降，而皇帝主持局面，影响最大。西方思想家说专制国家的君主无所不能，这不是空话。顾炎武评论世风，认为东汉最好，宋代其次，把功劳归给光武帝、明帝、章帝和宋太祖、真宗、仁宗。（《日知录》卷十三说，汉武帝表彰六经以后，经师儒者虽多，根本义理还没有讲明，因而王莽摄政时，天下到处有人歌功颂德，献上祥瑞符命。光武帝从这件事得到教训，推重节义，要求名实相符，选用的都是通晓经学、修养品行的人，风俗随之一变。到东汉末年，朝政昏乱，国事日坏，遭党锢的士人和独守名节的人，仍按仁义行事，宁可舍命也不改变。所谓“风雨昏暗，鸡鸣不止”。夏商周以后，风俗之美没有超过东汉的。《日知录》又引《宋史》说，士大夫的忠义之气到五代几乎消失。太祖先褒扬韩通，再表彰卫融，以表明用意。真宗、仁宗时期，田锡、王禹偁、范仲淹、欧阳修等在朝中提倡正直的意见。朝廷内外的士大夫开始推重名节，以廉耻相勉，扫除了五代的陋习。靖康事变时，到处有士人挺身勤王、临难不屈，到宋亡时，忠臣义士仍接连不断。）顾炎武由此评论，看到西汉哀帝、平帝时的风气能转变为东汉风气，五代风气能转变为宋代风气，就知道天下没有不能改变的风俗。这话也许没有讲全民德盛衰的全部原因，却指出了一个重要因素。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">从战国到明末的消长</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>尝次考三千年来风俗之差异，三代以前，邈矣弗可深考。春秋时，犹有先王遗民。自战国涉秦，以逮西汉，而懿俗顿改者，集权专制之趋势。时主所以刍狗其民者，别有术也。战国虽混浊，而犹有任侠尚气之风。及汉初而摧抑豪强，朱家、郭解之流，渐为时俗所姗笑。故新莽之世，献符阉媚者遍天下，则高、惠、文、景之播其种也。至东汉而一进，则亭林所论，深明其故矣。及魏武既有冀州，崇奖跅弛之士，于是权诈迭进，奸伪萌生。〈建安廿二年八月下令，求负污辱之名见笑之行，不仁不孝，而有治国用兵之术者。〉光武明章之泽，扫地殆尽。每下愈况，至五季而极！千年间民俗之靡靡，亦由君主之淫乱，有以扬其波也。及宋乃一进艺祖以检点作天子，颇用专制力，挫民节以自固。〈君臣坐而论道之制，至宋始废。盖范质辈与艺祖并仕周，位在艺祖上，及入宋为宰相，而远嫌自下也。〉而真仁守文，颇知大体，提倡士气。宋俗之美，其大原因固不在君主，而君主亦与有力焉。胡元之篡，衣冠涂炭，纯以游牧水草之性驰骤吾民，故九十年间，暗无天日。及明而一进。明之进也，则非君主之力也。明太祖以刻鸷之性，摧锄民气，戮辱臣僚，其定律至立不为君用之条，令士民毋得以名节自保。以此等专制力所挫抑，宜其恶果更烈于西汉。而东林、复社，舍命不渝。鼎革以后，忠义相属者，则其原因别有在也。〈详下节。〉</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">17　</span><span class="note-term">朱家、郭解：</span>西汉游侠，事见《史记·游侠列传》。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">跅弛：</span>行为放纵，不合通常检束。魏武指曹操。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">鼎革：</span>易代，本文此处指明清易代。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>依次考察三千年来的风俗，夏商周以前太遥远，无法深究。春秋还有秉持先王遗风的人。自战国过秦到西汉，好风俗忽然改变，这是集权专制成势，君主另有办法把百姓当成草狗摆弄。战国虽混乱，仍有重义气、尚任侠的风习。汉初抑制豪强，朱家、郭解一类人渐渐被时人讥笑。到王莽时，献符命、献殷勤的人遍天下，这是高祖、惠帝、文帝、景帝播下的种子。东汉风俗好转，其原因顾炎武已讲明。曹操控制冀州以后，奖拔不拘行检的人，于是权诈之徒接连得势，奸伪之风兴起。（建安二十二年八月，他下令寻求名声不好、行为被人讥笑，虽不仁不孝却有治国用兵本领的人。）光武、明帝、章帝留下的风气差不多一扫而光。此后愈往下愈坏，五代到了极点。千年来风俗委靡，也是君主淫乱推波助澜的结果。到了宋代又有所好转。太祖以都点检做天子，相当依靠专制来压抑士民气节，巩固自己的地位。（君臣坐着议事的制度从宋朝开始废止。范质等原先与太祖同仕后周，地位在太祖之上，入宋做宰相后，为了避嫌，主动把自己放低。）真宗、仁宗承平守成，懂得大体，提倡士人气节。宋代风俗的好处主要还有别的原因，君主也出了一份力。元代夺取天下以后，士民受苦，梁启超认为是统治者用游牧习性任意驱使百姓，九十年间暗无天日。明代再度好转，却并非君主的功劳。明太祖苛刻狠厉，摧残民气，杀戮侮辱官员，甚至在律令中处罚不愿为君主效力的人，不让士人以名节自守。据这股专制势力的打击，坏结果本该比西汉更严重，但东林和复社中有舍命不改节的人，易代后也接连出现忠义之士，其中另有原因，见下文。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">清代如何消磨风节</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>下逮本朝，顺康间首开博学鸿词以絷遗逸，乃为贰臣传以辱之！晚明士气，斲丧渐尽。及夫雍干，主权者以悍騺阴险之奇才，行操纵驯扰之妙术，摭拾文字小故以兴冤狱，廷辱大臣耆宿以蔑廉耻。〈乾隆六十年中，大学士尚侍供奉诸大员，无一人不曾遭黜辱者。〉又大为四库提要，通鉴辑览等书，排斥道学，贬绝节义。自魏武以后，未有敢明目张胆，变乱黑白，如斯其甚者也。然彼犹直师商韩六虱之教，而人人皆得喻其非。此乃阴托儒术刍狗之言，而一代从而迷其信。呜呼！何意百炼钢，化为绕指柔？百余年前所播之恶果，今正荣兹稔熟，而我民族方刈之，其秽德之敻千古而绝五洲，岂偶然哉！岂偶然哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">絷遗逸：</span>用征召束缚此前退隐的士人。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">《贰臣传》：</span>清廷于乾隆年间编立的传记，收录由明归清的官员。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">刈：</span>收割。用播种、收割说明政策长期影响。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>到了本朝清代，顺治、康熙年间以博学鸿词科延揽并笼络遗民，其后还有《贰臣传》羞辱降清之臣，明末的士气逐渐摧折殆尽。雍正、乾隆的掌权者强悍阴险，擅长操纵驾驭，从文字中挑剔小故来兴起冤狱，在朝廷上侮辱资深大臣，轻蔑廉耻。（据作者说，乾隆六十年间，在内廷任职侍奉的大学士等大员没有一个未受过贬斥或侮辱。）又组织编纂《四库提要》《通鉴辑览》等书，打击道学，贬低节义。曹操以后，还没有人这样公然颠倒黑白。曹操直接师法商鞅、韩非打击有节操者的学说，人人还看得出他不对。而这里暗中借用儒家名目侮辱士人，那一代人也就跟着信了。唉，谁能料到炼了百回的钢，竟被磨得柔软得能绕手指？一百多年前所种下的恶果，如今正成熟繁盛，轮到我们民族来收割。如此败坏，远超古今各地，难道是偶然的吗？</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">（三）由接连战败挫折　战乱分类及内乱</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>国家之战乱，与民族之品性，最有关系。而因其战乱之性质异，则其结果亦异。今先示其类别如下：</p><p>战乱
+战乱时：本国内乱，分暂、久。外国战争，分主动者、被动者。
+战乱后：本国内乱。外国战争，分征服者、被征服者。</p><p>内乱者，最不祥物也。凡内乱频仍之国，必无优美纯洁之民。当内乱时，其民必生六种恶性：一曰侥幸性。才智之徒，不务利群，而惟思用险鸷之心术，攫机会以自快一时也。二曰残忍性。草薙禽狝之既久，司空见惯，而曾不足以动其心也。三曰倾轧性。彼此相阋，各欲得而甘心。杯酒戈矛，顷刻倚伏也。此三者，桀黠之民所含有性也。四曰狡伪性。朝避猛虎；夕避长蛇。非营三窟，不能自全也。五曰凉薄性。一身不自保，何况恋妻子？于至亲者尚不暇爱，而遑能爱人？故仁质斲丧澌灭以至于尽也。六曰苟且性。知我如此，不如无生。暮不保朝，假日媮乐；人人自危，无复远计。驯至与野蛮人之不知将来者，无以异也！此三者，柔良之民所含有性也。当内乱后，其民亦生两种恶性：一曰恐怖性。痛定思痛，梦魂犹噩，胆汁已破，勇气全销也。二曰浮动性。久失其业，无所依归，秩序全破，难复故常也。故夫内乱者，最不祥物也。以法国大革命，为有史以来，惊天动地之一大事业。而其结果，乃至使全国之民，互相剚刃于其腹。其影响乃使数十年以后之国民，失其常度。史家波留谓法国至今不能成完全之民政，实由革命之役，斲丧元气太过，殆非虚言也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">草薙禽狝：</span>像除草和狩猎一样大肆杀戮。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">营三窟：</span>经营三个藏身之处，比喻多准备退路。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">剚刃：</span>插入刀刃。此处说同胞彼此残杀。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家的战乱同国民品性的关系最密切，战乱性质不同，结果也不同。战乱当中，一是国内战乱，有暂时和长期之分，二是对外战争，要看谁主动出战、谁被动应战。战乱以后，国内战乱归为一类，对外战争则要分征服的一方和被征服的一方。</p><p>内乱最不祥。频频内乱的国家，很难有品性纯洁的百姓。内乱时，易形成六种恶习。第一是侥幸，有才智的人不用心做利于众人的事，反想以险狠的心术攫取机会，图一时痛快。第二是残忍，大肆杀戮久而久之成了常事，再也不能触动人心。第三是倾轧，彼此争斗，都想把对方整垮才满足，顷刻间可以由举杯相敬变为持兵相向。这三种容易出现于桀骜狡黠的人。第四是狡诈，早上躲老虎，晚上避长蛇，不能准备多处藏身就不能保命。第五是凉薄，自己尚且保不住，怎能顾念妻儿？至亲也顾不得爱，更无暇爱外人，仁厚的本性因此日渐丧尽。第六是苟且，觉得活成这样不如没生，朝不保夕，只图白天的一点快活，人人担心自身安危，顾不上长远，无异于作者所谓不知将来的“野蛮人”。这三种容易出现于柔顺的人。内乱以后又容易养成两种恶习。第一是恐惧，痛苦过后想起往事仍做噩梦，胆已吓破，勇气全消。第二是浮动，失去生计已久，无依无靠，秩序破坏，很难恢复如常。所以内乱最不祥。法国大革命虽是惊天动地的事业，结果连同国之人也互相杀戮，几十年后国民仍失去正常秩序。史家波留认为法国至今未能形成完整的民治，正因为革命耗损元气太多。梁启超认为，这大概不是虚言。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">内乱之后和对外战争</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>内乱之影响，则不论胜败，何也？胜败皆在本族也。故恢复平和之后，无论为新政府旧政府，其乱后民德之差异，惟视其所以劳来还定补救陶冶者何如。而暂乱偶乱者，影响希而补救易；久乱频乱者，影响大而补救难！此其大较也。若夫对外之战争则异是！其为主动以伐人者，则运用全在军队，而境内安堵焉。惟发扬其尚武之魂，鼓舞其自尊之念。故西哲曰：「战争者，国民教育之一条件也。」是可喜而非可悲者也。其为被动而伐于人者，其影响虽与内乱绝相类，而可以变侥幸性为功名心，变残忍性为敌忾心，变倾轧性而为自觉心；乃至变狡伪性而为谋敌心，变凉薄性而为敢死心，变苟且性而为自保心，何也？内乱则已无所逃于国中，而惟冀乱后之还定。外争则决生死于一发，而怵于后时之无可回复也。故有利用敌国外患以为国家之福者，虽可悲而非其至也。外争而自为征服者，则多战一次，民德可高一级。德人经奥大利之役，而爱国心有加焉；经法兰西之役，而爱国心益有加焉。日本人于朝鲜之役、中国之役亦然，皆其例也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">劳来还定：</span>慰劳招徕，使流离之人安定归返。“劳来”也写作“劳徕”。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">敌忾：</span>对敌人的共同愤慨。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">奥大利：</span>奥地利。作者举普奥战争、普法战争作为德国人的对外战争。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>内乱的影响不必分谁胜谁败，因为胜败都发生在同一民族内部。和平恢复之后，无论由新政府还是旧政府执政，民德的变化要看怎样安抚流离者、弥补损失、培育风气。战乱短暂偶发，影响小，容易补救。旷日持久、屡次发生，影响大，很难补救。对外战争情形不同。主动攻伐时，作战由军队承担，境内安定，能使国人发扬尚武精神和自尊，西方思想家因而把战争称为国民教育的条件之一。这在作者看来可喜。被动受攻时，情形虽然很像内乱，却可把侥幸心变成功名心，把残忍变成对敌人的同仇之心，把倾轧变成对处境的觉醒，把狡诈变成谋划应敌，把凉薄变成敢于牺牲，把苟且变成谋求自保。内乱时，民众无处可逃，只能盼望乱后安定。外敌来攻则生死系于一线，错过时机就没有挽回的余地。所以有的国家能把外敌造成的祸患化为国家的福分，这种局面虽悲，还不算最悲惨。对外作战而成为征服者的，在梁启超看来，每赢一次，民德就可提高一级。他以德国在对奥地利、法国作战以后，以及日本在朝鲜、中国用兵以后，爱国心不断增强为例。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">战败与受征服</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若夫战败而为被征服者，则其国民固有之性，可以骤变忽落，而无复痕迹。夫以斯巴达强武之精神，照耀史乘，而何以屈服于波斯之后，竟永为他族藩属；而所谓军国民之纪念，竟可不复睹也？波兰当十八世纪前，泱泱几霸全欧，何以一经瓜分后，而无复种民固有之特性也？燕、赵古称多慷慨悲歌之士，今则过于其巿，顺民旗飘飐焉。问昔时屠狗者，阒如也，何也？自五胡、元魏、安史、契丹、女真、蒙古、满州以来，经数百年六七度之征服，而本能湮没尽矣。夫在专制政体之下，既已以卑屈诈伪两者，为全身进取之不二法门矣。而况乎专制者之复非我族类也？故夫内乱与被征服二者，有一于此，其国民之人格，皆可以日趋卑下。而中国乃积数千年内乱之惯局，以脓血充塞历史，日伐于人，而未尝一伐人；屡被征服，而不克一自征服。此累变累下种种遗传之恶性，既已弥漫于社会。而今日者，又适承洪、杨十余年惊天动地大内乱之后。而自欧势东渐以来，彼征服者，又自有其征服者。且匪一而五六焉，日瞵眈于我前，国民之失其人性，殆有由矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">29　</span><span class="note-term">阒如：</span>寂然无声，无人回应。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">洪、杨：</span>洪秀全、杨秀清，代指太平天国战争。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">瞵眈：</span>瞪眼注视，含伺机进逼之意。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>战败而被征服的国家，国民原有的品性却可能骤然衰落，连痕迹也找不到。梁启超反问，斯巴达雄强的尚武精神曾照耀史籍，为什么屈服于波斯后长期沦为别族属国，再也看不到军国民精神的踪迹？十八世纪前，波兰盛极一时，几乎称霸欧洲，为什么被瓜分以后，国民不再有过去的特性？古来燕、赵多有慷慨悲歌的人，如今到那里经过市场，却只见顺民旗招展。问那从前杀狗为业的豪侠哪里去了，四处静悄悄，无人应声。作者以为，从五胡、北魏、安史到契丹、女真、蒙古、满洲，数百年间经历六七次征服，原本的性情渐被埋没。在专制下，卑屈和欺诈原本已成了保身进取的办法，何况专制者又不是同一族类？内乱和受征服，即使只占一样，也足以让国民人格日趋低下。中国却数千年多次内乱，历史上充满脓血，一再遭到进攻、被人征服。种种相沿的恶习已蔓延在社会里。近世又遭太平天国战争十多年，接着欧洲势力东来，原来征服他人的人也受到新的征服者威胁，而且来者不是一家，是五六家，天天在面前窥伺。据此，作者解释国民为何失去应有的品性。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">（四）由生计艰困逼迫　举各国为例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>管子曰：「仓廪实而知礼节，衣食足而知荣辱。」孟子曰：「民无恒产，斯无恒心；既无恒心，放僻邪侈，救死不赡，奚暇礼义！」呜呼！岂不然哉！岂不然哉！并世之中，其人格最完美之国民，首推英、美，次则日耳曼。之三国者，皆在全球生计界中，占最高之位置者也。西班牙葡萄牙人，在数百年前，深有强武活泼沉毅严整之气度。今则一一相反，皆由生计之日蹙为之也。其最劣下者，若泰东之朝鲜人，安南人，则生计最穷迫不堪之民也。俄罗斯政府，以鹰瞵虎视之势，震慴五陆，而其人民称罪恶之府，黑暗无复天日。〈日本人有露西亚亡国论，穷形尽相。〉亦生计沈窘之影响也。彼虚无党以积年游说煽动之力，而不能得多数之同情，乃不得已而出于孤注凶险之手段，亦为此问题所困也。日本政术，几匹欧美；而社会道德，百不逮一。亦由其富力之进步，与政治之进步，不相应也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">32　</span><span class="note-term">《管子》仓廪句：</span>见《牧民》。贫困使人民难顾礼义的另一引文出自《孟子·梁惠王上》，本文为节引。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">虚无党：</span>晚清常用的俄国激进运动称呼，具体人群和理念并不一致。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《管子》说，粮仓充实才知道礼节，衣食充足才知道荣辱。孟子说，百姓没有稳定的产业，就没有稳定的心志，便会放纵偏邪。连摆脱死亡威胁都来不及，哪里顾得上礼义？唉，正是如此！作者认为同时代的人格最完善的国民首推英国、美国，德国其次，这三个国家的经济都处于世界前列。西班牙人、葡萄牙人数百年前强健有活力，坚毅严整，如今反了过来，他认为是经济日益窘迫的结果。他又把生活特别困难的朝鲜、越南列为反面例子。俄国政府势头强横，威震五洲，而百姓的处境黑暗，作者也认为缘于生计艰困。（日本有人著《露西亚亡国论》，对此作了极详尽的描写。）他认为俄国激进派长期动员却得不到多数人的同情，只好孤注一掷，采用凶险手段，同样被这个问题困住。日本的政治制度几乎赶上欧美，社会道德却被他认为差得远，原因也是经济实力的增长赶不上政治发展。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">贫困如何妨碍关心公共生活</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫世无论何代，地无论何国，固莫不有其少数畸异绝俗之士，既非专制魔力所能束缚，亦非恒产困乏所能销磨。虽然，不可以律众人也！多数之人民，必其于仰事俯蓄之外，而稍有所余裕，乃能自重而惜名誉，泛爱而好慈善。其脑筋有余力，以从事于学问，以养其稍高尚之理想。其日力有余暇，以计及于身外，以发其顾团体之精神。而不然者，朝饔甫毕，而忧夕飧；秋风未来，而泣无褐。虽有仁质，岂能自冻馁以念众生？虽有远虑，岂能舍现在以谋将来？西人群学家言，谓文明人与野蛮人之别，在公共思想之有无，与未来观念之丰缺。而此两者，所以差异之由。则生计之舒蹙，其尤著者也。故贪鄙之性、褊狭之性、凉薄之性、虚伪之性、谄阿之性、暴弃之性、偷苟之性，强半皆由生计憔悴造之。生计之关系于民德，如是其切密也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">仰事俯蓄：</span>奉养父母，养育妻子儿女。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">饔、飧、褐：</span>饔是早食，飧是晚食，褐指粗衣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>任何时代、任何国家都有少数品格超拔的人，专制束缚不了他们，贫困也磨不掉他们的志向。多数人却不能照这种例外来衡量。他们必须在赡养长辈、抚育家人之后还有余裕，才有条件尊重自己、爱惜名誉、关心他人、热心慈善。有多余脑力才顾得上学习，培育比较高尚的理想。有多余时间才想得到自身之外的事，关心团体。若吃完早饭就忧虑晚饭，秋风还没起就哭着没有衣穿，再仁厚的人也难以忍饥挨冻去关心别人，再有远见的人也难以放下眼前去谋划未来。西方社会学家认为，文明人和野蛮人的区别，在于有没有公共观念及是否善于思考未来。造成这两点差异的原因中，生计宽裕还是紧张尤其显著。因此贪鄙、狭隘、凉薄、虚伪、谄媚、自暴自弃和苟且等习惯，大半是困窘的生活造成的。生计与国民道德的关系就这样紧密。</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">积困、外债和经济竞争</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>我国民数千年来，困于徭役，困于灾疠，困于兵燹。其得安其居乐其业者，既已间代不一觏。所谓虚伪、褊狭、贪鄙、凉薄、谄阿、暴弃、偷苟之恶德，既已经数十世纪，受之于祖若宗社会之教育，降及现世，国之母财，岁不增殖。而宫廷土木之费，官吏苞苴之费，恒数倍于政府之岁入。国民富力之统计，每人平均额，不过七角一分有奇。〈据日本横山雅男氏之统计调查，日币七十钱有奇。〉而外债所负，已将十万万两。〈利息在外〉以致有限之物力，而率变为不可复之母财，若之何民之可以聊其生也？而况乎世界生计竞争之风潮，席卷而来，而今乃始发轫也？民德之腐败堕落，每下愈况。呜呼！吾未知其所终极矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">36　</span><span class="note-term">母财：</span>本钱，能带来生产或收益的财富。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">苞苴：</span>原指包裹奉赠之物，此处指送礼贿赂。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">十万万：</span>十亿，原文以两为银两单位。连同国民平均额，属于梁启超援用的当时估计。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国民几千年来受徭役、瘟疫和战火的折磨，隔几个时代都不一定有一次能安居乐业。虚伪、狭隘、贪鄙、凉薄、谄媚、自暴自弃、苟且等恶习，几十个世纪以来已经在祖辈创造的社会环境里传下来。到了现在，国家的本钱逐年没有增加，宫廷营建、官吏贿赂的费用却常数倍于政府年收入。作者援引日本横山雅男的调查，说国民财力平均一人不过七角一分多，以日本币计七十钱有余。外债将达十亿两，利息另计。有限的国家财力往往变成再也收不回的本钱，百姓还能怎样过日子？何况世界经济竞争浪潮正席卷而来，眼下才刚刚开始。国民道德的败坏愈来愈严重，唉，我不知道什么时候才到尽头。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">（五）由学术匡救无力　清初以前</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>彼四端者，养成国民大多数恶德之源泉也。然自古移风易俗之事，其目的虽在多数人，其主动恒在少数人。若缺于彼而有以补于此，则虽敝而犹未至其极也。东汉节义之盛，光武明章之功，虽十之三，而儒学之效，实十之七也。唐之与宋，其专制之能力相若，其君主之贤否亦不甚相远；而士俗判若天渊者，唐儒以词章浮薄相尚，宋儒以道学廉节为坊也。魏晋六朝之腐败原因，虽甚杂复；而老庄清谈宗派，半尸其咎也。明祖刻薄寡恩，挫抑廉隅，达于极点；而睌明士气，冠绝前古者，王学之功，不在禹下也。然则近今二百年来，民德污下之大原，从可睹矣！康熙博学鸿词诸贤，率以耆宿为海内宗仰，而皆自污贬。玆役以后，百年来支配人心之王学，扫荡靡存。船山、梨洲、夏峰、二曲之徒，抱绝学，老岩穴，统遂斩矣。而李光地，汤斌，乃以朱学闻。以李之忘亲背交、职为奸谀，〈李绐郑成功以复明祀，前人无讥，全谢山始诃之。〉汤之柔媚取容、欺罔流俗，〈汤斌虽贵而食不御炙鸡，帷帐不过枲䌹，尝奏对出语人曰：「生平未尝作如此欺人语。」后为圣主所觉，盖公孙弘之流也。〉而以为一代开国之大儒，配食素王，末流所鼓铸，岂待问矣！后此则陆陇其、陆世仪、张履祥、方庖、徐干学辈，以媕婀夸毗之学术，文致其奸。其人格殆犹在元许衡吴澄之下。所谓「国朝宋学渊源记」者，殆尽于是矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">39　</span><span class="note-term">尸其咎：</span>承担罪责。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">船山、梨洲、夏峰、二曲：</span>王夫之、黄宗羲、孙奇逢、李颙，均为明清之际学者。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">配食素王：</span>在祭祀孔子的礼仪中配享。此处泛指被推尊为儒学名臣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>上述四端养成多数人的恶习。移风易俗的对象虽是多数，发起的人向来是少数，这一方面如果能补救，风气纵然坏，也不至于坏绝。东汉节义兴盛，光武、明帝、章帝只能分三成功劳，儒学有七成。唐、宋君主贤愚相差不远，专制力量相近，士风却天差地别，因为唐儒崇尚轻浮词章，宋儒用道学和廉节自守。魏晋六朝风俗败坏的原因很多，但老庄清谈要担一半责任。明太祖刻薄寡恩，打击廉耻品节到了极致，晚明士气竟能冠绝以往，这是王学之功，作者认为可与禹治水相比。由此可以看出近二百年来民德败坏的一个根源。康熙博学鸿词科所罗致的人大都是海内尊仰的前辈，却在应召时损害了名节。此后，影响人心一百多年的王学被扫荡，王夫之、黄宗羲、孙奇逢、李颙一班人身怀高学，终老乡野，传承中断。李光地和汤斌却以朱学出名。梁启超指斥李光地忘亲背友，谄媚行奸，并说他欺骗郑成功说要恢复明室，直到全祖望才有批评。梁又指斥汤斌以柔媚求官、欺瞒世人，说他地位虽高却不吃烤鸡、帷帐仅用麻布，曾在奏对后对人说，平生未曾说过这样骗人的话，后来连皇帝也觉察了，此人好比公孙弘。这样的人被奉为开国大儒，祭孔时一并配享，后来的风俗会被塑造成什么样，不问可知。以后还有陆陇其、陆世仪、张履祥、方苞、徐乾学等人，作者认为他们靠迎合权势之学掩饰奸心，人品还在元代许衡、吴澄之下，并以此讥刺《国朝宋学渊源记》一类的说法。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">梁启超批评乾嘉汉学</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>而乾嘉以降，阎王段戴之流，乃标所谓汉学者，以相夸尚，排斥宋明，不遗余力。夫宋明之学，曷尝无缺点之可指摘，顾吾独不许卤莽灭裂之汉学家容其喙也。彼汉学则何所谓学？昔乾隆间内廷演剧，剧曲之大部分，则诲乱也，诲淫也，皆以触忌讳，被呵谴，不敢进。乃专演神怪幽灵、牛鬼蛇神之事，既藉消遣，亦无愆尤。吾见夫本朝二百年来，学者之所学，皆牛鬼蛇神类耳，而其用心亦正与彼相等。盖王学之激扬蹈厉，时主所最恶也，乃改而就朱学。朱学之严正忠实，犹非时主之所甚喜也，乃更改而就汉学。若汉学者，则立于人间社会以外，而与二千年前地下之僵石为伍。虽著述累百卷，而决无一伤时之语；虽辩论千万言，而皆非出本心之谈。藏身之固，莫此为妙。才智之士，既得此以为阿世盗名之一秘钥，于是名节闲检，荡然无所复顾。故宋学之敝，犹有伪善者流；汉学之敝，则并其伪者而亦无之。何也？彼见夫盛名鼎鼎之先辈，明目张胆，以为乡党自好者所不为之事，而其受社会之崇拜，享学界之尸祝自若也。则更何必自苦，以强为禹行舜趋之容也。昔王鸣盛著尚书后案、十七史商榷等书，汉学家之钜子也。尝语人曰：「吾贪赃之恶名，不过五十年。吾著书之盛名，可以五百年。」此二语者，直代表全部汉学家之用心矣！庄子曰：「哀莫大于心死。」汉学家者，率天下而心死者也。此等谬种，与八股同毒，盘踞于二百余年学界之中心，直至甲午、乙未以后，而其气燄始衰。而此不痛不痒之世界，既已造成，而今正食其报，耗矣哀哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">42　</span><span class="note-term">阎、王、段、戴：</span>常指阎若璩、王鸣盛一类的王氏考据家、段玉裁、戴震。下文直接举王鸣盛。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">阿世盗名：</span>迎合世俗而窃取名誉。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">尸祝：</span>祭祀主持者。这里指把人奉为值得崇拜的对象。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>自乾隆、嘉庆以来，阎、王、段、戴一派推尚所谓汉学，排斥宋明儒学，不遗余力。宋明之学当然可以批评，梁启超却不肯接受他所说轻率割裂的汉学家的评论。他以乾隆内廷演戏为比喻，认为许多戏曲会教人背叛或放纵，触犯忌讳而不敢进呈，只能演神怪幽灵、牛鬼蛇神，既作消遣又不至于得罪。梁认为清代学者两百年来所学也像这些鬼怪，选择它们的用心与内廷演戏的人一样。王学有振奋风气的力量，是统治者最忌惮的，于是有人改治朱学。朱学原本严正忠实，仍不很受统治者喜欢，于是又改治汉学。汉学避开当下社会，专与两千年前埋在地下的石碑相伴，著述虽多，没有一句触及时政，辩论虽多，也没有一句出于自己真心。在作者看来，这是最稳妥的藏身办法。聪明人有了迎世盗名的门径，就把名节与自我约束抛开。宋学衰败，至少还有人假装行善，汉学衰败则连这个假样子都不要了。他们见有名的前辈公然做连乡里自重者也不屑做的事，仍受社会崇拜、学界供奉，便不必辛苦自己，装出尧舜禹那样的样子。汉学名家王鸣盛著有《尚书后案》《十七史商榷》，曾对人说，贪赃的坏名声不过持续五十年，著书的好名声却可延续五百年。梁认为这正代表整群汉学家的用心。《庄子》说最大的悲哀是心死，梁便指责汉学家使天下人失去道德感。这种学风同八股一道为害，在学界中心盘踞二百余年，甲午、乙未以后才渐渐衰落。社会养成了麻木不仁的面目，如今终于吃到苦果，实在可悲。</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">新说进入旧风气之后</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>五年以来，海外之新思想，随列强侵略之势力以入中国。始为一二人倡之，继焉千百人和之。彼其倡之者，固非必尽蔑旧学也。以旧学之简单而不适应于时势也，而思所以补助之。且广陈众义，促思想自由之发达，以求学者之自择︰而不意此久经腐败之社会，遂非文明学说所遽能移植。于是自由之说入，不以之增幸福，而以之破秩序；平等之说入，不以之荷义务，而以之蔑制裁；竞争之说入，不以之敌外界，而以之散内团；权利之说入，不以之图公益，而以之文私见；破坏之说入，不以之箴膏肓，而以之灭国粹。斯宾塞有言：「衰世虽有更张，弊泯于此者，必发于彼；害消于甲者，将长于乙。合通群而核之，弊政害端，常自若也。是故民质不结，祸害可以易端，而无由禁绝。」呜呼！吾观近年来新学说之影响于我青年界者，吾不得不服斯氏实际经验之言，而益为我国民增无穷之沉痛也！夫岂不拔十得一，能食新思想者之利者，而所以偿其弊殆仅矣！记曰：「甘受和，白受采。忠信之人，可与学礼。」又曰：「橘在江南为橘，过江北则为枳。」夫孰意彼中最高尚醇美，利群进俗之学说，一入中国，遂被其伟大之同化力汨没而去也。要而论之，魏晋间之清谈、乾嘉间之考据，与夫现今学子口头之自由、平等、权利、破坏，其挟持绝异，其性质则同。而今之受痼愈深者，则以最新最有力之学理，缘附其所近受远受之恶性恶习，拥护而灌溉之。故有清二百年间，民德之变迁，在朱学时代，有伪善者，犹知行恶之为可耻也。在汉学时代，并伪焉者而无之，则以行恶为无可耻也。及今不救，恐后此欧学时代，必将有以行恶为荣者。今已萌芽于一小部分之青年矣！夫至以行恶为荣，则洪水猛兽，足喻斯惨耶？君子念此，肤栗股粟矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">45　</span><span class="note-term">文私见：</span>用漂亮说法掩饰私意。文作动词。</p>
+      <p class="note"><span class="note-index">46　</span><span class="note-term">箴膏肓：</span>用针医治深入膏肓的重病。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">甘受和，白受采：</span>甜味能调配，白质能着色。其后忠信可学礼语见《礼记·礼器》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这五年来，外国的新思想和列强的侵略势力一起进入中国。开始只有一两个人倡导，接着有成百上千的人响应。倡导者未必蔑视全部旧学，他们只因旧学简单，不能适应时势，想用新思想补足，又想多介绍一些不同的学说，让思想自由发展，让学习者自己选择。没想到早已腐败的社会，短时间内很难移植文明学说。自由说传进来，却被用来破坏秩序，没有增加幸福。平等说传进来，却被用来无视约束，没有承担义务。竞争说传进来，却被用来拆散内部的团结，没有用于抵御外界。权利说传进来，却被用来包装私意，没有用来谋求公益。破坏说传进来，却被用来毁弃固有文化，没有用于治理重病。斯宾塞说，衰败时代即便实行改革，某地消除了弊端，别处必会冒出新的弊端，一项坏处消失，又会滋生另一项。全体合起来看，弊政害端总还在。国民的品格没有成形，祸害只能换个开头，不能根除。梁启超观察近几年青年受新学说影响的情形，因而信服斯宾塞的经验之谈，更替国人深感沉痛。人群中并非没有少数人得到新思想的好处，却勉强能抵消它的坏处。《礼记》说，甜味可以加入调和，白底可以染上颜色，忠信的人才可以同他讲礼。古人又说，橘子长在江南是橘，过了江北成为枳。哪想得到，那些原来高尚美好、能利于群体、改进风俗的学说，一进中国，竟被社会强大的同化力量淹没。总而言之，魏晋清谈、乾嘉考据、今日学子口中的自由平等权利破坏，所执不同，梁看来性质相同。今日的积病更深，因为最有势力的新学理反为古今相传的坏习惯提供庇护和滋养。看清代二百年中的变化，朱学时代有人伪善，至少知道作恶是耻辱。汉学时代连假装也省去，作恶不以为耻。现在若不补救，到了后来盛行欧洲学问的时代，恐怕会有人以作恶为荣。少数青年已经露出这样的苗头。到了以恶为荣的地步，灾难哪里是洪水猛兽可以形容的呢？想到这里，君子皮肤发紧、两腿发抖。</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">附　中国历代民德升降表</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>中国历代民德升降表附
+原图纵分第一至第六级，第一为高，第六为低。横轴由春秋至今。折线自春秋第二级，经战国下行至西汉末第四级，再上至东汉第一级。过三国，下抵五胡及南北朝第五级；唐升至第四级，五代降至第五级，宋升至第二级，元降至第五级，明末升至第二级，继经清中叶下行，至今日第六级。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">48　</span><span class="note-term">原图读法：</span>横轴为时代，纵轴为作者所设等级，连线表示其升降判断。图中“今日”指作者写作的清末。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>图用六级表示民德。春秋在第二级，经战国跌到西汉末的第四级，又上升至东汉的第一级。经三国降到五胡及南北朝的第五级。唐朝略升一等，到五代再跌回第五级。宋上升到第二级，元下落到第五级，明末又上升到第二级，继经清代中叶滑落，清末跌到第六级。这是梁启超对历史的判断。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">附　中国历代民德升降原因表</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>中国历代民德升降原因表附
+每期依次列国势、君主、战争、学术、生计、民德六栏。</p><p>春秋｜列国并立，贵族专制｜权不甚重，影响颇少｜虽多而不甚烈｜各宗派虽萌芽而未甚发达，多承先王遗风｜交通初开，竞争不甚剧｜醇朴忠实。</p><p>战国｜列国并立，集权专制渐巩固｜大率以尚武精神、外交手段两者奖厉臣下｜甚烈｜自由思想大发达，儒墨道法纵横诸派互角，而法家纵横家最握实权｜商业渐兴，兼并大起，因苛税及兵乱，民困殊甚｜其长在任侠尚气，其短在儇俏诈伪，破坏秩序。</p><p>秦｜中央集权，专制力甚强｜以塞民智、挫民气为主｜继续｜屏弃群学，稍任法家｜大窘｜卑屈浮动。</p><p>西汉｜同｜高祖承用秦法，专挫任侠，刻薄寡恩｜少｜儒老并行｜文景间家给人足，武昭以后稍困｜卑屈甚于秦时。</p><p>东汉｜同｜光武、明、章奖励名节｜少｜儒学最盛时代，收孔教之良果｜复苏｜尚气节，崇廉耻，风俗称最美。</p><p>三国｜本族分裂｜魏武提倡恶风，吴蜀亦奖励权术｜烈｜缺乏｜颠踬｜污下。</p><p>六朝｜外族侵入｜奖励浮薄侈靡之风｜甚多，而本族率战败｜佛老并用，词章与清谈极盛｜憔悴｜混浊柔靡。</p><p>唐｜本族恢复，中央集权旋复分裂｜骄汰｜上半期平和，下半期大乱｜儒者于词章外无所事，佛学稍发达｜上半期颇苏，下半期大困｜上半期柔靡卑屈，下半期混浊。</p><p>五季代｜不成国｜无主｜战败于外族｜无｜民不聊生｜最下。</p><p>宋｜主权微弱，外族频侵｜真、仁爱民崇礼｜战败于外族｜道学发达最盛，朱陆为其中心点｜稍苏｜尚节义而稍文弱。</p><p>元｜外族主权，专制力甚强｜以游牧性蹂踏本族｜本族全败，战争与国民无与｜摭朱学末流而精神不存｜困｜卑屈寡廉耻。</p><p>明｜本族恢复，专制力甚强｜太祖残忍刻薄，挫抑民气｜战胜后平和时代稍长｜王学大兴，思想高尚｜稍苏｜发扬，尚名节，几比东汉。</p><p>清｜外族同化主权，专制力甚强｜雍正、乾隆以簓刻阴险威群下｜战败后平和时代稍长｜士以考据词章自适，不复知学，其黠者以腐败矫伪之朱学文其奸｜颇苏｜庸懦卑怯狡诈。</p><p>现今｜文明之外族侵入，主权无存｜四十年来主权者以压制欺诈为事，近而益甚｜内乱未已，外患又作，数败之后，四海骚然｜旧学渐灭，新学未成，青黄不接，谬想重叠｜漏卮既甚，而世界生计竞争风潮侵来，全国家憔悴｜混浊达于极点，诸恶俱备。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">49　</span><span class="note-term">国势与君主：</span>“国势”栏概括政权构成和权力分合，“君主”栏举统治者的作风。西汉、东汉“同”承上指中央集权、专制强。</p>
+      <p class="note"><span class="note-index">50　</span><span class="note-term">五季代：</span>指唐亡至北宋建立前的五代时期。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>表把各时代的政治形势、君主举措、战争、学术、生计同民德相联系。</p><p>春秋仍多行贵族政治，君权不重，战争虽多未至惨烈，学派刚开始兴起，民生竞争不剧，民风朴实。战国各国继续并立却逐步集权，君主重军功和外交，战争惨烈，百家争鸣而法家与纵横家最有实权。商业兴起，兼并、税与兵祸也加重。风俗长于任侠，弊在狡诈乱序。秦高度集权，阻塞民智、挫伤民气，延续战争，压制学术而使用法家，民生窘迫，世风卑屈浮动。西汉承秦法而打击游侠，战争较少，儒、老并行。文景生活宽裕，武昭以后又穷困。梁评西汉民风更卑屈。</p><p>东汉继承集权体制，光武、明、章奖励名节，战争少，儒学兴盛，生计恢复。民风尚节、有廉耻，被评为最好。三国分立，梁批评三国统治者推崇权术，战争剧烈，学术薄弱、生计受挫，风气低下。六朝有外族进占、战争频仍，文辞、清谈兴盛，佛道并用，生计困难，民风混浊软弱。唐代恢复中央统治后又分裂。君主骄奢，前半太平而经济恢复，后半大乱而穷困。儒者重辞章，佛学略有发展，世风由柔弱卑屈转为混浊。五代国家破碎、政局无主，外战失利，学术不振、民不聊生，民德最低。宋代统治力量弱，外战失利，但真宗、仁宗爱民重礼，道学兴盛，朱、陆为中心，生计稍有恢复，风俗重节义而略显文弱。元代政权专制，梁以游牧民族统治中原解释族群压迫和民众与战争脱节，朱学保留末流形式，生计困窘，民风卑屈、少廉耻。</p><p>明代集权强、太祖打击民气，但战后和平延续较久，生计回升，王学兴起，民风有气节。清代梁以外族掌权、强力专制概括国势，指斥雍正、乾隆用阴狠办法慑服群下。外战失利后和平时间稍长，生计较有恢复，学者专事词章考据，或假朱学文饰奸心，民风被评为庸懦卑怯而狡诈。梁写作的晚清，强国侵入，主权丧失，掌权者擅用压制欺诈，内忧外患接连发生。旧学萎缩、新学未成，海外经济竞争在国家财富流失时袭来。全国生计凋敝，民风坏到了极点。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">三　私德之必要</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>私德者，人人之粮，而不可须臾离者也。虽然，吾之论著，以语诸大多数不读书、不识字之人，莫予喻也。即以语诸少数读旧书、识旧字之人，亦莫予闻也。于是吾忠告之所得及，不得不限于少数国民中之最少数者，顾吾信夫此最少数者，其将来势力所磅礡，足以左右彼大多数者而有余也。吾为此喜，吾为此惧，吾不能已于言。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">51　</span><span class="note-term">莫予喻、莫予闻：</span>宾语“予”前置，意指没人明白我的话、听我的话。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>私德是人人不可片刻离开的粮食。可我的文字拿给不读书、不识字的大多数人，他们不懂。拿给读旧书、识旧字的少数人，他们也不听。因此，我的忠告只能到达少数国民中极少的一部分。我相信这极少的人将来足以左右大多数人。这使我高兴，也使我害怕，因而不能不说。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">先组成能够行动的团体</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今日踸踔俊发、有骨鲠、有血性之士，其所最目眩而心醉者，非破坏主义耶？破坏之必能行于今之中国与否，为别问题，姑勿具论！而今之走于极端者，一若惟建设为需道德，而破坏则无需道德。鄙人窃以为误矣。古今建设之伟业，固莫不含有破坏之性质。古今破坏之伟人，亦靡不饶有建设之精神。实则破坏与建设，相倚而不可离；而其所需之能力，二者亦正相等。苟有所缺，则靡特建设不可得期，即破坏亦不可得望也。今之言破坏者，动引生计学上分劳之例，谓吾以眇眇之躬，终不能取天下事而悉任之。吾毋宁应于时势而专任破坏焉！既破坏以后，则建设之责，以俟君子，无待吾过虑也。此其心岂不廓然而大公也耶！顾吾以为不惟于破坏后，当有建设，即破坏前，亦当有建设。苟不尔者，则虽日言破坏，而破坏之目的，终不得达，何也？群学公例，必内固者乃能外竞。一社会之与他社会竞也，一国民之与他国民竞也，苟其本社会本国之机体未立，营卫未完，则一与敌遇而必败，或未与敌遇而先自败。而破坏主义之性质，则以本社会本国新造力薄之少数者，而悍然与彼久据力厚之多数者为难也。故不患敌之强，而惟患我之弱。我之所恃以克敌者何在？在能团结一坚固有力之机体而已。然在一社会、一国家，承累年积世之遗传习惯，其机体由天然发达，故成之尚易。在一党派则反是，前者无所凭借，并世无所利用，其机体全由人为发达，故成之最难。所谓破坏前之建设者，建设此而已！苟欲得之，舍道德奚以哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">52　</span><span class="note-term">踸踔：</span>读 chěn chuō，这里形容才气跃发。</p>
+      <p class="note"><span class="note-index">53　</span><span class="note-term">生计学、分劳：</span>经济学、分工。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">机体、营卫：</span>用人体作比，指社会的组织基础及其管理、防护能力。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>今天才气旺盛、有骨气、有血性的人，最着迷的不是破坏主义吗？破坏能不能在今天的中国实行，是另一问题，此处先不讨论。现在走到极端的人仿佛以为建设需要道德，破坏不需要道德，我以为错了。古今伟大的建设事业都含有打破旧事物的一面，而成就破坏事业的伟人，也都有充足的建设精神。破坏和建设相互依赖，不能分开，所需能力也相当。欠缺这种能力，建设无望，破坏也无望。有人一谈破坏就拿经济学上分工的例子来说，一个人力量微小，天下事无法一手包揽，不如顺应时势专管破坏，破坏以后再由别人负责建设，自己用不着多虑。这番心意当然坦荡无私，但即便承认破坏以后要建设，破坏以前也得建设。否则天天谈破坏，也达不到目的。社会学有一条通则，内部联系巩固，才有力量跟外部竞争。社会与社会、国民与国民彼此竞争，各自内部的组织未成形，维持和保护自己的机制也不齐备，一碰上敌手就会失败，有的甚至没碰上对手就先垮了。主张破坏者，是由新兴而势弱的少数人挑战久居强势的多数人。与其担心对手强，更须担心自己弱。克敌可恃的，是结成坚固有力的团体。一个国家或社会有历年传下的习惯，组织能自然发展，因此还容易形成。一个派别却没有前代可以凭借，也没有同时代现成条件可以利用，组织全靠人为培养，最难建成。破坏之前要建设的就是这个团体。舍去道德，靠什么建成它呢？</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">保留社会自身恢复的力量</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今之言破坏者，动曰一切破坏，此讆言也。吾辈曷为言破坏？曰：「去其病吾社会者」云尔。如曰一切破坏也，是将并社会而亦破坏之也。譬诸身然，沈疴在躬，固不得不施药石。若无论其受病不受病之部位，而一切针灸之，攻泄之，则直自杀而已！吾亦深知夫仁人志士之言破坏者，其目的非在破坏社会，而不知「一切破坏」之言，既习于口而印于脑，则道德之制裁，已无可复施，而社会必至于灭亡。吾亦深知夫仁人志士之言破坏者，实鉴于今日之全社会，几无一部分而无病态也。愤慨之极，必欲翻根柢而改造之，斯固然也。然疗病者，无论下若何猛剂，必须恃有所谓「元神真火」者，以为驱病之原。苟不尔者，则一病未去，他病复来，而后病必更难治于前病。故一切破坏之言，流弊千百，而收效卒不得一也。何也？苟有破坏者，有不破坏者，则其应破坏之部分，尚可食破坏之利。苟一切破坏，则不惟将来宜成立者不能成立，即目前宜破坏者，亦卒不得破坏。此吾所敢断言也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">55　</span><span class="note-term">讆言：</span>读 wèi yán，不实、荒谬的话。</p>
+      <p class="note"><span class="note-index">56　</span><span class="note-term">沈疴、药石：</span>久治不愈的疾病，药物与砭治。比喻社会积弊与改革手段。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">元神真火：</span>借道教、医家语比喻驱除病害所需的根本生机。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现在谈破坏的人，动不动说一切都要破坏，这是荒唐的话。我们为什么讲破坏？只是去除伤害社会的东西。如果一切都破坏，连社会本身也会毁掉。好比身体得了沉重的病，当然要用药。可是不管哪个部位有没有病，一律针灸攻泻，便等于自杀。我知道有仁心和志向的人讲破坏，原意没有要毁掉社会。他们没有想到，“一切破坏”如果说成习惯，又印在脑海里，道德就再也约束不了人，社会必走向灭亡。我也知道，他们看到今天社会几乎无一处没有病，愤慨到了极点，想从根子上把它改造，这是自然的。但用药不论多猛，总得靠身上原有的生机驱病。没有这股力量，旧病未去，新病又来，而且后来的病更难治。所以一切破坏的说法，弊病千百，收效一个也没有。分别应当去掉的东西和应当保留的东西，应当去掉的那部分还可能真正根除。如果一概破坏，今后该建立的建不起来，眼下该破除的也终究破除不了。这一点我敢断言。</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">道德学说与道德实践</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾畴昔以为中国之旧道德，恐不足以范围今后之人心也，而渴望发明一新道德以补助之。〈参观第五节论公德篇〉由今以思，此直理想之言，而决非今日可以见诸实际者也。夫言群治者，必曰德、曰智、曰力，然智与力之成就甚易，惟德最难。今欲以一新道德易国民，必非徒以区区泰西之学说所能为力也。即尽读梭格拉底、柏拉图、康德、黑智儿之书，谓其有「新道德学」也则可，谓其有「新道德」也则不可。何也？道德者，行也，而非言也。苟欲言道德也，则其本原出于良心之自由。无古无今，无中无外，无不同一。是无有新旧之可云也！苟欲行道德也，则因于社会性质之不同，而各有所受。其先哲之微言，祖宗之芳躅，随此冥然之驱壳，以遗传于我躬，斯乃一社会之所以为养也。一旦突然欲以他社会之所养者养我，谈何容易耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">58　</span><span class="note-term">范围：</span>作动词，指规范、约束。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">梭格拉底、黑智儿：</span>苏格拉底、黑格尔的旧译名。</p>
+      <p class="note"><span class="note-index">60　</span><span class="note-term">微言、芳躅：</span>深微的教诲、前人足可效法的行迹。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我过去以为中国旧有道德恐怕不能约束今后的人心，所以渴望提出一种新道德来补足它。（参见《论公德》。）如今看来，当初所说只是理想，不能马上付诸实行。讨论公共治理，人们总要提德行、智识和能力。智与力容易成就，德最难。想拿新道德替换一国人的行为习惯，仅凭几套西方学说办不到。即使读遍苏格拉底、柏拉图、康德和黑格尔的书，可以说得到了一套新的道德学说，却不能说得到了新的道德。因为道德贵在行动。就道德的源头说，它出于良心的自由，古今中外都一样，无从分新旧。到要实行时，各社会性质不同，每个人承受的熏陶便不一样。前人的教诲和祖辈的善行，不知不觉地留给了我们，成为社会滋养人的方式。突然要改用别的社会赖以生存的养分来养育自己，谈何容易？</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">青黄不接时靠什么维系社会</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃尝举泰西道德之原质而析分之，则见其得自宗教之制裁者若干焉，得自法律之制裁者若干焉，得自社会名誉之制裁者若干焉，而此三者，在今日之中国能有之乎？吾有以知其必不能也。不能而犹云欲以新道德易国民，是所谓磨砖作镜，炊沙求饭也。吾固知言德育者，终不可不求泰西新道德以相补助。虽然，此必俟诸国民教育大兴之后，而断非一朝一夕所能获。而在今日青黄不接之顷，则虽日日闻人说食，而己终不能饱也。况今者无所挟持以为过渡，则国民教育一语，亦不过托诸空言，而实行之日，终不可期。是新道德之输入，因此遂绝望也。然则今日所恃以维持吾社会于一线者何在乎？亦曰吾祖宗遗传固有之旧道德而已。〈道德与伦理异，道德可以包伦理，伦理不可以尽道德。伦理者，或因于时势而稍变其解释，道德则放诸四海而皆准，俟诸百世而不惑者也。如要君之为有罪，多妻之非不德，此伦理之不宜于今者也。若夫忠之德，爱之德，则通古今中西而为一者也。诸如此类，不可枚举，故谓中国言伦理有缺点则可，谓中国言道德有缺点则不可。〉而「一切破坏」之论兴，势必将并取旧道德而亦摧弃之。呜呼！作始也简，将毕也巨。见披发于伊川，知百年而为戎。毋曰吾姑言之以快一时云尔！汝之言而无力耶，则多言奚为？汝之言而有力耶，遂将以毒天下。吾愿有言责者，一深长思也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">61　</span><span class="note-term">制裁：</span>约束行为、形成规范的力量。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">要君：</span>要读 yāo. 挟制、胁迫君主。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">作始也简，将毕也巨：</span>《庄子·人间世》语，事端初起小，结果可能很大。</p>
+      <p class="note"><span class="note-index">64　</span><span class="note-term">伊川披发：</span>《左传》故事，辛有见人在伊川披发祭祀而推测当地将被戎人占据。梁用来说明初见征兆的后果。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我曾把西方道德的成因分开来看，有些来自宗教约束，有些来自法律约束，有些来自社会名誉的约束。这三样在今天的中国能原样具有吗？我知道必不能。有不了这些条件还想以新道德改变国民，好比磨砖想成镜、煮沙想成饭。我知道讨论德育最终必须借助西方的新道德来补充。但这要等国民教育普遍发展以后，一朝一夕办不成。今日青黄不接，天天听人谈饭也不能饱。况且没有可以凭借来渡过眼下困难的东西，“国民教育”也只是空话，看不到实行之日。这样，新道德的输入也遂而无望。当下要维持我们社会的一线生机，只能凭祖先传下的道德。（道德包括伦理，伦理不能穷尽道德。伦理会随时势而有不同解释，道德放到各地、传到后世也站得住。譬如挟制君主算犯罪、男子多娶妻妾不算失德，是不适用于今日的伦理。忠和爱则通行于古今中外。这样的例子说不完，因此可说中国旧论伦理有缺点，却不能据此说它的道德有缺点。）倡行“一切破坏”的言论，势必连旧有道德也一并毁弃。开头很小，后果会很大。见到伊川有人披发祭祀，就有人预见百年以后风俗有大变。别说只是讲出来快意一时。话没有影响力，何必多说？如果话有力量，就可能害遍天下。我希望负有发言责任的人深思。</p></div>
+  </section>
+  <section class="section" id="section-025">
+    <h2 class="section-heading">英、美、日本的例子</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>读者其毋曰︰「今日救国之不暇，而哓哓然谈性说理，何为也？」诸君而非自认救国之责任也？则四万万人之腐败，固已久矣！而岂争区区少数之诸君？惟中国前途，悬于诸君，故诸君之重视道德，与蔑视道德，乃国之存亡所由系也。今即以破坏事业论，诸君亦知二百年前，英国革命之豪杰为何如人乎？彼克林威尔，实最纯洁之清教徒也。亦知百年前，美国革命之豪杰为何如人乎？彼华盛顿所率者，皆最质直善良之巿民也。亦知三十年前，日本革命之豪杰为何如人乎？彼吉田松阴、西乡南洲辈，皆朱学王学之大儒也。故非有大不忍人之心者，不可以言破坏。非有高尚纯洁之性者，不可以言破坏。虽然，若此者，言之甚易，行之实难矣！吾知其难而日孜孜焉！兢业以自持，困勉以自勗。以忠信相见，而责善于友朋，庶几有济。若乃并其所挟持以为破坏之具者，而亦破坏之。吾不能为破坏之前途贺也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">65　</span><span class="note-term">清教徒：</span>英国宗教改革后形成的信教群体，此处举英国内战中的克伦威尔。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">吉田松阴、西乡南洲：</span>日本幕末维新时期人物。南洲为西乡隆盛别号。</p>
+      <p class="note"><span class="note-index">67　</span><span class="note-term">责善：</span>朋友之间劝勉向善。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>请读者别说，如今救国都来不及，何必絮絮不休地谈性论理。诸位若不自认有责任救国，四万万国民积弊已久，也不差少数几个诸位。但正因为中国的前途悬在你们身上，你们是否重视道德，关系着国家存亡。即使只谈破旧事业，二百年前英国的革命豪杰克伦威尔是十分纯洁的清教徒。百年前美国的革命豪杰，华盛顿率领的也是诚实善良的市民。三十年前日本的革命豪杰，吉田松阴、西乡南洲等都是深通朱学、王学的大儒。有强烈不忍看人受苦之心，有高尚纯洁的性情，才谈得上破坏。说起来容易，做起来实在难。我虽知道困难，也还要天天努力，小心自持，在困厄中勉励自己，用诚实相待，跟朋友互相劝善，希望或许能有所成。若连靠以从事破坏的根本也破坏了，我就无法为这事业的前途祝贺。</p></div>
+  </section>
+  <section class="section" id="section-026">
+    <h2 class="section-heading">政治主张和人物心术</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾见世之论者，以革命热之太盛，乃至神圣洪秀全，而英雄张献忠者有焉矣！吾亦知其为有为而发之言也。然此等孽因，可多造乎？造其因时甚痛快，茹其果时，有不胜其苦辛者矣！夫张献忠更不足道矣！即如洪秀全，或以其所标旗帜，有合于民族主义也，而相与颂扬之。究竟洪秀全果为民族主义而动否？虽论者亦不敢为作保证人也。王莽何尝不称伊周，曹丕何尝不法舜禹，亦视其人何如耳！大抵论人者，必于其心术之微。其人而小人也，不能以其与吾宗旨偶同也，而谓之君子。如韩侂胄之主伐金论，我辈所最赞者。然赞其论，不能赞其人也。其人而君子也，不能以其与吾宗旨偶牾也，而竟斥为小人。王猛之辅苻秦，我辈所最鄙者。然鄙其事，不能抹煞其人也。尚论者如略心术而以为无关重轻也。夫亦谁能尼之？但使其言而见重于社会也，吾不知于社会全体之心术，所影响何如耳？不宁惟是而已。夫鼓吹革命，非欲以救国耶？人之欲救国，谁不如我？而国终非以此「瞎闹派」之革命所可得救；非惟不救，而又以速其亡。此不可不平心静气而深察也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">68　</span><span class="note-term">伊周：</span>商初伊尹、周初周公，常作为辅政者的典范。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">韩侂胄、王猛：</span>南宋韩侂胄主持开禧北伐，王猛辅佐前秦苻坚。</p>
+      <p class="note"><span class="note-index">70　</span><span class="note-term">尼：</span>阻止。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我看到世上有人革命热情太盛，竟把洪秀全奉为神圣，把张献忠奉为英雄。我知道这话是为现实有所针对才说的，但能多种这种坏根苗吗？种下原因时很痛快，自食其果时，恐怕受不住苦。张献忠无须再谈。即使洪秀全，有人说他的旗帜符合民族主义，所以一同颂扬他。但洪秀全是不是果真出于民族主义，评论者也不敢保证。王莽难道没称颂过伊尹和周公？曹丕难道没说过效法舜和禹？还是要看他为人怎么样。判断一个人，要看他不易察觉的用心。小人恰巧赞同自己的宗旨，不能因此称为君子。譬如韩侂胄主张攻金，我很赞同他的议论，但不能就此赞许他的人品。君子恰巧同我们意见相左，也不能就叫他小人。譬如王猛辅佐前秦，我很不赞成那件事，但不能抹去他可取的地方。评论历史人物时，若有人认为心术无关紧要而撇开不看，当然无法阻止。但这种话如果被社会看重，对全社会的人心会产生什么作用？而且鼓吹革命无非想救国，谁没有救国的心？国家终究不能靠“瞎闹派”的革命救起，这种活动还会加速亡国，必须冷静看清。</p></div>
+  </section>
+  <section class="section" id="section-027">
+    <h2 class="section-heading">倡导者对追随者负责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>论者之意，必又将曰：「非有瞎闹派开其先，则实力派不能收其成。」此论之是否，属于别问题，玆不深辩！今但问论者之意，欲自为瞎闹派，且使听受吾言者，悉为瞎闹派乎？恐君虽欲自贬损，而君之地位，固有所不能也。即使能焉，而举国中能瞎闹之人正多。现在未来瞎闹之举动，亦自不少。而岂待君之入其间而添一蛇足也？而更何待君之从旁劝驾也？况君之言，皆与彼无瞎闹之资格者语，而其有瞎闹之资格者，又非君之笔墨势力范围所能及也。然则吾侪今日，亦务为真救国之事业，且养成可以真救国之人才而已。诚如是也，则吾以为此等利口快心之言，可以已矣！昔曹操下教，求不仁不孝，而有治国用兵之术者。彼其意，岂不亦曰吾以救一时云尔？而不知流风所播，遂使典午以降，廉耻道丧，五胡迭侵，元魏凭陵。黄帝子孙势力之坠地，即自玆始。此中消息，殆如铜山西崩，洛钟东应。感召之机，铢黍靡忒！呜呼！可不深惧耶！可不深惧耶！其父攫金，其子必将杀人。城中高髻，四方必高一尺。今以一国最少数之先觉，号称为得风气之先者，后进英豪，具尔瞻焉。苟所以为提倡者一误其途，吾恐功之万不足以偿其罪也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">71　</span><span class="note-term">典午：</span>避讳或隐语，用于指司马氏及晋朝。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">铜山西崩，洛钟东应：</span>传说西蜀铜山崩塌，洛阳有铜钟闻声响应。用来比喻响应之速。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">铢黍靡忒：</span>细微之处也不差错。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>论者或许会说，若没有“瞎闹派”开头，“实力派”就不能收成功的果实。这话对不对，是另一问题，这里不深争。现在只问，论者是要自己成为瞎闹派，让听从他的人也都去瞎闹吗？恐怕就算他肯自贬身份，他的地位处境也不允许。即使能，全国能瞎闹的人已经很多，现在将来的荒唐举动也不会少，何必添一笔蛇足，又何必在一旁劝人去做？况且这些话说给了没有条件去瞎闹的人听，真正做得来的，笔墨传不到他们那里。我们现在只须做真正能救国的事，培养真正能救国的人才。如此就可以停止图一时痛快的尖刻言语。过去曹操发文征求虽不仁不孝却懂治国用兵的人，他大概也认为只图救一时之急，没想到遗风延续，作者认为它引起晋朝以后廉耻丧失、五胡频入、北魏凌逼，自此黄帝子孙的势力低落。这种互相感应，好比铜山崩、洛阳的钟也响，细微之处丝毫不差，岂能不深以为惧？父亲夺人的金子，儿子便可能更进一步去杀人。城里盘起高髻，外地的发髻就会再高一尺。如今一国极少的先觉者号称得风气之先，年轻的豪杰都看着他们。引导错了方向，再大的功劳恐怕也抵偿不了罪过。</p></div>
+  </section>
+  <section class="section" id="section-028">
+    <h2 class="section-heading">道德决定能否共事</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古哲不云乎︰「两军相对，哀者胜矣！」今日稍有知识、稍有血性之士，对于政府而有一重大敌，对于列强而复有一重大敌，其所以兢兢业业，蓄养势力者宜何如？实力安在？吾以为学识之开通，运动之预备，皆其余事，而惟道德为之师。无道德观念以相处，则两人且不能为群，而更何事之可图也？自起楼而自摧烧之，自莳种而自践踏之，以云能破坏则诚有矣，独惜其所破坏者，终在我而不在敌也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">74　</span><span class="note-term">两军相对，哀者胜矣：</span>本《老子》第六十九章“抗兵相若，哀者胜矣”。</p>
+      <p class="note"><span class="note-index">75　</span><span class="note-term">莳种：</span>种植作物。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代哲人说，两军相对，感到哀痛的一方会胜。今天稍有知识和血性的人，既要面对本国政府，也要面对列强，应怎样警慎积蓄力量？真正的力量在哪里？我以为增长见识、预备行动，只是其余的事情，都须以道德为指导。没有可共同遵守的道德原则，两个人尚且不能团结，还能图什么事？自己建楼又自己把它烧掉，自己栽种又自己踩坏，确实有破坏的本事，只可惜毁掉的是自己这一边，没伤着对手。</p></div>
+  </section>
+  <section class="section" id="section-029">
+    <h2 class="section-heading">曾国藩如何自持与带人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曾文正者，近日排满家所最唾骂者也，而吾则愈更事而愈崇拜其人，吾以为使曾文正生今日而犹壮年，则中国必由其手而获救矣！彼惟以天性之极纯厚也，故虽行破坏可也；惟以修行之极严谨也，故虽用权变可也。故其言曰：「扎硬寨，打死仗。」曰：「多条理，少大言。」曰：「不为圣贤，便为禽兽；莫问收获，但问耕耘。」彼其事业之成，有所以自养者在也。彼其能率厉群贤以共图事业之成，有所以孚于人且善导人者在也。吾党不欲澄清天下则已，苟有此志，则吾谓曾文正集，不可不日三复也。夫以英，美，日本之豪杰证之则如彼，以吾祖国之豪杰证之则如此，认救国之责任者，其可以得师矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">76　</span><span class="note-term">曾文正：</span>曾国藩，谥文正。此处与排满人士对他的评价相对，体现梁启超当时做法。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">孚于人：</span>取得他人的信任。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>曾国藩是近日排满人士最痛骂的人，我经历的事情越多，却越敬佩他。我以为假如他生在今天并且仍是壮年，中国会由他得救。他天性十分淳厚，所以能实行破坏。修养十分严谨，所以可以应变。于是他说：“扎硬寨，打死仗。”“多条理，少大言。”“不为圣贤，便为禽兽。莫问收获，但问耕耘。”他能成就事业，是因为懂得怎样培养自己的德性。他能带领和勉励诸多贤才共同做成事业，是因为能取信于人，又能引导他们。我们没有整顿天下的志向便罢。如有此志，《曾文正集》就该天天反复读。英、美、日本的豪杰是那些例子，本国还有这样的例子，承担救国责任的人可以从其中找到老师。</p></div>
+  </section>
+  <section class="section" id="section-030">
+    <h2 class="section-heading">同学相契，办事容易冲突</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾谓破坏家所破坏者，往往在我而不在敌，闻者或不慊焉！盖倡破坏者，自其始断未有立意欲自破坏焉者也。然其势之所趋多若是，此不徒在异党派有然也，即同党派亦然。此其何故欤？窃尝论之，共学之与共事，其道每相反，此有志合群者所不可不兢兢也！当其共学也，境遇同，志趣同，思想同，言论同，耦俱无猜，谓相将携手以易天下。及一旦出而共事，则各人有各人之性质，各人有各人之地位，一到实际交涉，则意见必不能尽同，手段必不能尽同。始而相规，继而相争，继而相怨，终而相仇者，往往然矣。此实中西历史上所常见，而豪杰所不免也。谚亦有之︰「相见好，同住难！」在家庭父子兄弟夫妇之间，尚且有然！而朋友又其尤甚者也。于斯时也，惟彼此道德之感情深者，可以有责善而无分离。观曾文正与王璞山、李次青二人交涉之历史，可以知其故矣。读者犹疑吾言乎？请悬之以待足下实际任事之日，必有不胜其感慨者！夫今之志士，必非可以个个分离孤立，而能救此濒危之国，明也！其必协同运动，组成一分业精密，团结巩固之机体，庶几有济。吾思之！吾重思之！此机体之所以成立，舍道德之感情，将奚以哉？将奚以哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">78　</span><span class="note-term">耦俱无猜：</span>彼此相合，没有猜疑。</p>
+      <p class="note"><span class="note-index">79　</span><span class="note-term">王璞山、李次青：</span>王錱、李元度，二人都曾与曾国藩共事。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我说主张破坏的人往往毁掉自己这一边，听的人也许不服，毕竟谁也不会一开始就想自毁。但形势常常如此发展，不同派别如此，同派别也如此，是什么缘故？一起求学和一起办事的方法常常相反，有志团结的人须格外警惕。一起求学的时候，处境、志趣、思想、话语都相近，彼此不猜疑，以为可以携手改变天下。一到做事，各有性格和地位，在实际交往中，不可能意见完全一样，手段也不可能完全相同。于是起初互相规劝，接着争执，再相互怨恨，终于成为仇人，往往如此。这种事情中西历史上常见，豪杰也不能免。谚语说，相见容易，同住难。家中父子、兄弟、夫妻尚且这样，朋友之间更明显。这时，只有情谊厚、道德感深的人，可以互相劝善而不至于各自离去。看曾国藩与王錱、李元度的交往就可明白。读者若还怀疑，请先存着，到亲自办事时便会深有感触。今天有志之士各自孤立，救不了这个危在旦夕的国家，这是明摆着的。必须协同行动，结成分工精密、团结牢固的组织，才有可能成功。我再三思量，少了共同的道德感情，这组织靠什么立得起来？</p></div>
+  </section>
+  <section class="section" id="section-031">
+    <h2 class="section-heading">办事怎样损耗德性</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>且任事者，最为漓汨人之德性，而破坏之事，又其尤甚者也。当今日人心腐败，达于极点之时，机变之巧，迭出相尝。太行孟门，岂云巉绝？曾文正与其弟书云：「吾自信亦笃实人。只为阅历世途，饱更事变，略参些机权作用，倒把自家学坏了。」以文正之贤，犹且不免，而他更何论也？故在学堂里讲道德尚易，在世途上讲道德最难。若夫持破坏主义者，则更时时有大敌临于其前，一举手，一投足，动须以军略出之。而所谓军略者，又非如两国之交绥云也！在敌则挟其无穷之威力以相临，在我则偷期密约，此迁彼就，非极机巧，势不能不归于劣败之数。故破坏家之地位之性质，尝与道德最不能相容者也。是以躬亲其役者，在初时或本为一极朴实极光明之人；而因其所处之地位，所习之性质，不知不觉，而渐与之俱化。不一二年，而变为一刻薄寡恩、机械百出之人者有焉矣！此实最可畏之试验场也。然语其究竟，则凡走入刻薄机诈一路者，固又断未有能成一事者也。此非吾摭拾宋元学案上理窟之空谈，实则于事故上，证以所见者所历者，而信其结果之必如是也。夫任事者修养道德之难既若彼，而任事者必须道德之急又若此。然则当玆冲者，可不栗栗耶？可不孳孳耶？诗曰：「毋教猱升木，如涂涂附。」息息自克，犹惧未能挽救于万一；稍一自放，稍一自文，有一落千丈而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">80　</span><span class="note-term">太行孟门：</span>险峻地名，用来比喻办事途中的艰险。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">交绥：</span>两军交战。</p>
+      <p class="note"><span class="note-index">82　</span><span class="note-term">毋教猱升木：</span>《诗经·小雅·角弓》句，猴子本会爬树，毋须再教。这里喻既有的坏习惯极容易被环境助长。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>担任实际事务最容易使德性流散败坏，从事破旧事业又格外如此。今天人心败坏到了极处，处处有人用巧计相试，连险峻的太行和孟门都难相比。曾国藩给弟弟写信说：“我自信本来是个笃实的人，只因为历经世事，熟见变故，略用了些机巧权变，倒把自己学坏了。”像曾国藩这样的人也不能免，何况旁人。在学堂讲道德容易，在世路上践行最难。主张破坏的人时时有强敌临前，一举一动都要像用兵，而且还不同于两国军队正面作战。敌方凭无穷威力来压迫我方，我方得秘密相约，转移往来，一旦计谋不够精巧，势必失败。所以破坏者的处境常与道德难以相容。亲自参加的人，起初也许十分朴实光明，随处境变化，习惯渐变，不知不觉就变成另一种人，一两年后已有人变得刻薄寡恩、处处用计。这里是极可怕的试验场。说到底，走上刻薄欺诈这条路的人，也断没有能办成事的。我这样说，是拿实际所见所历相验证后才相信的。办事使修养道德如此困难，办事又如此急需道德，身在其间的人怎能不警惕、不自勉？《诗经》说，不必教猴子上树，泥巴往泥巴上一抹自然黏住。时时克制自己尚且怕挽救不了万一，稍一放纵、稍一替自己文饰，就会一落千丈。</p></div>
+  </section>
+  <section class="section" id="section-032">
+    <h2 class="section-heading">对青年负责，也对自己负责</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问者曰：「今日国中种种老朽社会，其道德上之黑暗不可思议。今子之所论，反乃偏责备于新学之青年。新学青年，虽或间有不德，不犹愈于彼等乎？」答之曰：「不然！彼等者无可望无可责者也，且又非吾笔墨之势力范围所能及也。中国已亡于彼等之手，而惟冀新学之青年，致之死而生之。若青年稍不慎，而至与彼等同科焉，则中国遂不可救也。此则吾哓音瘏口之微意也！</p><p>记曰：「君子有诸己而后求诸人，无诸己而后非诸人。」率斯义也，则以执德不宏，信道不笃，尤悔积躬，忮求成习，如鄙人者，舍自责之外，更何敢腼然与天下之士说道义。虽然，西方之教亦有言：「己先自度，回向度他，是为佛行。未能自度，而先度人，是为菩萨发心。」以吾之自审，道力薄弱，而渴思得良友善言以相夹辅，而为吾药也。则人之欲此，谁不如我？上附攻错辅仁之义，下惟书绅自助之训，吾言虽惭，乌可以已！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">83　</span><span class="note-term">瘏口：</span>读 tú kǒu，说话多至口舌劳病。梁称自己反复劝说。</p>
+      <p class="note"><span class="note-index">84　</span><span class="note-term">忮求：</span>忮为嫉害，求为贪求。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">攻错辅仁：</span>借外物磨治自己的不足，借友人帮助培养仁德。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：如今国内那些衰朽的社会，道德上的黑暗简直难以想象。你却偏要责备学习新学的青年。他们即使偶有不德，难道不比那些人好？我的回答是，那些人已经不值得期待和劝责，也不是我的文字所能影响的。中国已葬送在他们手里，只盼学新学的青年能使它从死地重新活起来。青年稍不谨慎，也走到跟他们一样的地步，中国便无可挽救了。这是我说到口舌劳病的一点用意。</p><p>《礼记》说，君子自己有某种德行，才可以要求别人也有，自己没有过错，才可以批评别人有过错。照此说，我的德行不能弘大，信道不够笃定，过错不断积累，嫉害贪求又成了习惯，除责备自己以外，哪里还敢腆着脸对天下士人说道义？不过佛教也说，先自度，再用所修行的去度人，是佛的行持。没能自度而先去度人，是菩萨的发心。我反省自己，修行力量薄弱，需要良友的劝告扶助，作为治我的药。别人也一样会有这种愿望。向上于我，是借朋友的帮助磨治自己、培养仁德。向下于我，是把训诫记下来帮助自己。我的话虽自觉惭愧，又岂能停止？</p></div>
+  </section>
+  <section class="section" id="section-033">
+    <h2 class="section-heading">懂伦理理论与实践道德</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃尝观近今新学界中，其龂龂然提絜德育论者，未始无人，然效卒不睹者，无他焉。彼所谓德育，盖始终不离乎智育之范围也。夫其獭祭遍于汗牛充栋之宋元、明儒学案，耳食饫乎入主出奴之英法德伦理学史，博则博矣，而于德何与也？若者为理？若者为气？若者为太极无极？若者为已发未发？若者为直觉主义？若者为快乐主义？若者为进化主义？若者为功利主义？若者为自由主义？涉其藩焉，抵其奥焉，辨则辨矣，而于德又何与也？夫吾固非谓此等学说之不必研究也，顾吾学之也，只当视之为一科学，如学理化，学工程，学法律，学生计，以是为增益吾智之一端而已。若曰德育而在是也，则所谓闻人谈食，终不能饱。所谓贫子说金，无有是处。率斯道也以往，岂惟今日，吾恐更阅数十年百年，而效之不可睹如故也。呜呼！泰西之民，其智与德之进步，为正比例，泰东之民，其智与德之进步，为反比例。今日中国之现象，其月晕础润之几既动矣，若是乎，则智育将为德育之蠹。而名德育而实智育者，益且为德育之障也。以智育蠹德育，而天下将病智育，以「智育的德育」障德育，而天下将并病德育。此宁细故耶？有志救世者，于德育之界说，不可不深长思矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">86　</span><span class="note-term">獭祭：</span>传说水獭把捕获的鱼陈列如祭，后用以比喻罗列大量书籍典故。</p>
+      <p class="note"><span class="note-index">87　</span><span class="note-term">耳食：</span>仅凭耳闻接受说法。</p>
+      <p class="note"><span class="note-index">88　</span><span class="note-term">月晕础润：</span>月晕预示起风，柱础润湿预示下雨，比喻征兆已显。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我观察近来的新学界，认真倡导德育的并非无人，最后却看不到效果。因为这些人所谓德育一直没有走出智育的范围。把宋元、明代儒家的学案翻遍，听熟英法德各种有彼此门户之争的伦理学史，见识确实丰富，可跟自己行德有什么关系？什么是理，什么是气？什么是太极和无极？什么是情绪已发和未发？什么是直觉主义、快乐主义、进化主义、功利主义、自由主义？从入门到深入奥妙，确实能分辨了，可跟自己行德仍有什么关系？这些学说值得研究，但只能把它们作为一门科学，像学理化、工程、法律、经济一样，是增长智识的一项途径。若把这叫作德育，就好比听人谈吃食还是不能饱，好比穷人空说金子，终究无济于事。照这个办法下去，即便再过几十年上百年，还是不会有效果。唉，按我的观察，西方人的智识增长与德性增长相互配合，东方今日的情形却相反。中国眼下已经露出征兆。这样一来，智育将损害德育，名叫德育、实为智育的教育，更会阻挡德育。拿智育来损害德育，会让天下人厌恶智育，用智育式的德育来妨碍真正的德育，会使天下人连德育也厌恶。难道这是小事吗？想救治世道人心，须深思德育究竟是什么。</p></div>
+  </section>
+  <section class="section" id="section-034">
+    <h2 class="section-heading">找一两句终身可实践的教诲</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>「为学日益，为道日损。」斯语至矣！今吾侪于日益者，尚或孳孳焉，而于日损者莫或厝意。呜呼！此道之所以日丧也。吾以为学者无求道之心，则亦巳耳！苟其有之，则诚无取乎多言。但使择古人一二语之足以针砭我，而夹辅我者，则终身由之不能尽。而安身立命之大原在是矣！黄梨洲曰：「学问之道，以各人自用得著者为真。」又曰「大凡学有宗旨，是其人之得力处，亦是学者之入门处。天下之义理无穷，苟非定以一二字，如何约之使其在我？」此诚示学者以求道不二法门哉！夫既曰各人自用得著，则亦听各人之自为择，而吾宁容哓哓焉？虽然，吾既欲以言责自效于国民，则以吾愿学焉而未能至者，与同志一商榷之，可乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">89　</span><span class="note-term">为学日益，为道日损：</span>见《老子》第四十八章。这里以损为减少欲念和积习。</p>
+      <p class="note"><span class="note-index">90　</span><span class="note-term">黄梨洲：</span>黄宗羲，明末清初学者。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>“求学日有增益，求道日有减损”，这话说得透彻。对于增加知识，我们中有人很勤奋。对于减损积习，却几乎无人留意。因此这道理才日益衰微。我以为学者如果没有求道的心，那也就罢了。如果真有，就不用多说。只要从古人话中选出一两句能够针对自己的病痛、补助自己的话，终身践行也用不尽。安身立命的根本就在这里。黄宗羲说，学问之道，以自己能用得上的为真。又说，学问有个宗旨，是这个人的得力处，也是学习者的入门处。天下义理无穷，若不归结在一两个字上，怎么能约束自己，使它落在自己身上？这确是求道唯一必要的入门办法。既然要各人用得上，就由各人自己选择，我怎能多嘴？不过，我既有志以言论对国民尽责，以自己愿学而未能做到的同诸位商量一下，也可以吧？</p></div>
+  </section>
+  <section class="section" id="section-035">
+    <h2 class="section-heading">一曰正本　王阳明论功利之心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾尝诵子王子之拔本塞原论矣，曰：「圣人之学，日远日晦；而功利之习，愈趋愈下。其间虽尝瞽惑于佛老，而佛老之说，卒亦未能有以胜其功利之心；虽又尝折衷于群儒，而群儒之论，终亦未能有以破其功利之见。盖至于今，功利之毒，沦浃于人之心髓，而习以成性也，几千年矣。记诵之广，适以长其敖也；智识之多，适以行其恶也；闻见之博，适以肆其辩也；辞章之富，适以饰其伪也。其称名借号，未尝不曰︰『吾欲以共成天下之务。』而其诚心实意之所在，以为不如是，则无以济其私而满其欲也。以若是之积染，若是之心志，而又讲之以若是之学术，宜其闻吾圣人之教，而以为赘疣枘凿。」 (下略) 呜呼！何其一字一句，皆凛然若为今日吾辈说法耶！夫功利主义，在今且蔚成大国，昌之为一学说，学者非惟不羞称，且以为名高矣。阳明之学，在当时犹曰赘疣枘凿，其在今日，闻之而不却走不唾弃者几何？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">91　</span><span class="note-term">子王子：</span>尊称明代王守仁，即王阳明。</p>
+      <p class="note"><span class="note-index">92　</span><span class="note-term">拔本塞原：</span>拔除根本，堵住源头，此处指从动机深处根除求私利之习。</p>
+      <p class="note"><span class="note-index">93　</span><span class="note-term">赘疣、枘凿：</span>赘疣是多余的肉瘤，枘凿是榫头和榫眼，借指不相合。此处说世人认定圣人之教多余或与己不合。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我曾读王阳明的《拔本塞原论》。他说，圣人的学问离我们一天比一天远，一天比一天隐晦，以功名利益为目的的习惯则每况愈下。世人虽曾沉溺于佛道，佛道也压不下他们追逐功利的心，虽又参酌各家儒说，各家之论也破不了他们求功利的成见。到如今功利之毒浸透骨髓，习惯成了性情，几千年了。记诵得越多越足以助长傲慢，知识越多越足以作恶，见闻越广越足以狡辩，文辞越丰越足以掩盖虚伪。他们借用好听的名号，说自己要共同成就天下的事业，实际的心思是这样做才足以济其私心、满足欲望。受这种习气积染，持这等心志，又学习这样的学术，难怪听见圣人之教便视若肉瘤或不合眼的榫头。（以下省略。）唉，字字句句都像特意说给今天的我们听。如今功利主义已经势力很大，成了一门显赫的学说，学者不以称说它为羞，反以之为荣。阳明在当时已被视为多余、不合时宜，今天还有几个听到他的学说不会退避、唾弃？</p></div>
+  </section>
+  <section class="section" id="section-036">
+    <h2 class="section-heading">看清爱国行动的动机</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>虽然，吾今标一鹄于此，同一事也，有所为而为之，与无所为而为之，其外形虽同，而其性质及其结果乃大异。试以爱国一义论之。爱国者，绝对者也，纯洁者也。若称名借号于爱国，以济其私而满其欲，则诚不如不知爱国，不谈爱国者之为犹愈矣。王子所谓功利与非功利之辨，即在于是。吾辈试于清夜平旦，返观内照，其能免于子王子之所诃与否？此则非他人所能窥也！大抵吾辈当发心伊始，刺激于时局之事变，感受乎时贤之言论。其最初一念之爱国心，无不为绝对的，纯洁的，此尽人所同也。及浸假而或有分之者，寖假而或有夺之者。既已夺之，则谓犹有爱国心之存，不可得矣。而犹贪其名之媺，而足以炫人也，乃姑假焉！久假不归，则亦乌自知其非有矣！夫其自始固真诚也，而后乃不免于虚伪。然则非性恶也，而学有未至也。亦于所谓拔本塞源者，未尝一下刻苦工夫焉耳。王子又言：「杀人须在咽喉处下刀，为学须从心髓入微处用力。」我辈而甘自暴弃也，则亦已耳？苟不尔者，则于心髓入微处，痛下自治力，其真不容已也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">94　</span><span class="note-term">标一鹄：</span>立一个靶心。这里指先定一条判别准则。</p>
+      <p class="note"><span class="note-index">95　</span><span class="note-term">清夜平旦：</span>夜深人静和早晨天初亮的时候。指可静下来反省的时刻。</p>
+      <p class="note"><span class="note-index">96　</span><span class="note-term">久假不归：</span>借久而不归还，比喻借用名目太久，以为真成自己的了。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我现在立一个判断的准则。同一件事，为另外的目的才做，与没有私下目的而做，外表虽相同，性质和结果却大不一样。譬如爱国，爱国原是纯粹无条件的。借爱国名号来济私心、满欲望，其实还不如那些不知爱国、不谈爱国的人。阳明所谓功利与非功利的区别就在此。我们不妨在冷清的夜或清晨反省自身，究竟有没有堕入阳明所批评的情形，只有自己知道。多数人起初受到时局变化刺激、贤者言论感召，第一次生出的爱国心纯洁无私，这一点大家相同。渐渐有其他动机分散它，有其他欲望把它夺去。一旦被夺去，就不能说爱国心还在。但还贪这个好名号足以炫耀，姑且借它来用。借久不归，自己也不知道这颗心早已没有。此人的出发点本是真诚，后来却陷入虚伪。原因在于学习未到家，未真正在拔除功利根源处下刻苦功夫。阳明又说，杀人须在咽喉处下刀，求学要在心髓最细微处着力。如果甘愿自暴自弃，那就算了。要是不甘心，非在心灵最微细处狠下自我约束的工夫不可。</p></div>
+  </section>
+  <section class="section" id="section-037">
+    <h2 class="section-heading">英雄也得从根本用力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>顷见某报，有排斥鄙人奋道德之论者，谓：「今日祗当求爱国忘身之英雄，不当求束身寡过之迂士。既为英雄矣，即稍有缺点，吾辈当恕其小节，而敬其热心。」又曰：「欲驱发扬蹈厉，龙拏虎掷之血性男子，而一一循规蹈矩、粹面盎背，以入于奄奄无气之途。吾不知亡国之惨祸，既在目前，安用此等腐败迂阔之人格为也？」吾以为此言又与于自文之甚者也。夫果为不拘小节之英雄，犹可言也，特恐英雄百不得一，而不拘小节者九十九焉。我躬之在此一人之内耶？抑在彼九十九人之内耶？则惟我乃能知之。如曰无须如王子所谓拔本塞原者，而亦可以为英雄也。则不诚无物，吾未见有能成就者也。如曰吾之本原本已纯美，而无所用其拔与塞之功也。则君虽或能之，而非所可望于我辈习染深重，根器浅薄之人，夫安得不于此兢兢也？况吾之所谓旧道德者，又非徒束身寡过、循规蹈矩之云也。以束身寡过、循规蹈矩为道德之极则，此又吾子王子所谓断潢绝港，行焉而不能至者也。苟不以心髓入微处自为课程，则束身寡过之虚伪，与爱国忘身之虚伪；循规蹈矩之虚伪，与龙拏虎掷之虚伪，正相等耳！何也？以其于本原之地，丝毫无与也。以爱国一义论之既有然，其他之诸德，亦例是而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">97　</span><span class="note-term">龙拏虎掷：</span>像龙虎搏掷，形容动作或气势猛烈。</p>
+      <p class="note"><span class="note-index">98　</span><span class="note-term">粹面盎背：</span>本《孟子·尽心上》“睟然见于面，盎于背”，谓德性外见。此处是报上论者所讥。</p>
+      <p class="note"><span class="note-index">99　</span><span class="note-term">断潢绝港：</span>潢为积水池，港为水道。比喻水源不通，进境受限。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>近来有报纸反对我提倡道德，说如今只当寻求爱国忘身的英雄，不当寻求检点自己、很少犯错的迂人。既是英雄，稍有缺点就该宽恕其小节、敬重其热心。报上又说，难道要把奋发猛进的血性男子，全赶去循规蹈矩、作道学的样子，个个变得奄奄无气？亡国惨祸就在眼前，这样迂腐不切实际的人格有什么用？我以为这话太善于为自己辩护。如果真是一个不拘小节的英雄，还可以讨论。怕的是一百人里英雄不及一个，不拘小节的却有九十九个。我属于那一个还是九十九个？只有我自己知道。若说不用阳明所言拔除坏根源也能成英雄，一个人若不真诚就什么也不能成，我没见过成功的。若说自己的本性原来就纯美，用不着根本工夫，你也许能如此，却不能期待长久受积习熏染、根基薄弱的我们也如此。我们怎能不警惕？何况我所说的旧道德，涵盖的不只是收束行动、少犯过错和循规蹈矩。把这些当作道德的最高境界，阳明认为就好像到了断绝不通的水道，即使能做也到不了根本。若不把考察心灵细微处当成自己的功课，那么装作谨慎少犯错，与装作爱国忘身一样虚伪。装作循规蹈矩，与装作英雄豪迈也一样虚伪。因为对根本的动机都没有丝毫触及。爱国如此，其他德行也是同样的道理。</p></div>
+  </section>
+  <section class="section" id="section-038">
+    <h2 class="section-heading">二曰慎独　不给自己留蒙混之处</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>拔本塞原论者，学道之第一著也。苟无此志，苟无此勇，则是自暴自弃，其他更无可复言矣。然志既立，勇既鼓，而吾所受于数千年来社会之薰染，与夫吾未志道以前所自造之结习，犹盘伏于吾脑识中，而时时窃发。非持一简易之法以节制之涵养之，不能保其无中变也。若是者，其惟慎独乎？慎独之义，吾侪自束发受大学中庸，谁不饫闻？顾受用者万不得一，固由志之未立，亦所以讲求者有未莹也。吾又闻诸子王子曰：「谨独即是致良知。」与黄勉之书然则王子良知之教，亦慎独尽之矣。学者或问王子：「近来工夫稍知头脑，然难寻个稳当处。」子曰：「只是致知。」曰：「如何致？」子曰：「一点良知，是尔自家的准则。尔意念著处，他是便知是，非便知非，更瞒他一些不得。尔只不要欺他，实实落落依著他做去，善便存，恶便去，何等稳当。」此真一针见血之言哉！〈实则大学所谓「诚其意者，毋自欺也。」二语，已直捷指点，无余蕴矣。〉其门下钱绪山引申之曰：「识得良知是一个头脑，虽在千百人中，工夫只在一念微处。虽独居冥坐，工夫亦只在一念微处。」故以良知为本体，以慎独为致之之功。此在泰东之姚江，泰西之康德，前后百余年间，桴鼓相应，若合符节。斯所谓东海，西海有圣人，此心同，此理同，而求道之方，片言居要，彻上彻下，真我辈所终身由之而不能尽者也。顾我辈于此一义，犹往往欲从之而末由者，何也？王子又言：「以道之变动不居，纵横颠倒，皆可推之而通。世之儒者，各就其一偏之见，而又文饰之，其为习熟，既足以自信，而条目又足以自安。以是诳己诳人，终身没溺而不悟，非诚有求为圣人之志者，莫能得其受病之源，而发其神奸所攸伏也。」又言：「以某之不肖，盖亦尝陷溺其间者有年。赖天之灵，偶悟良知。乃悔其向之所为者，固包藏祸机，作伪于外，而心劳日拙者也。十余年来，虽痛自洗剔创艾，而病根深痼，萌蘖时生。」夫以子王子之学，高尚纯美，优入圣域，而自叙得力，犹曰：「包藏祸机，作伪于外。」犹曰︰「病根深痼，萌蘖时生。」然则我辈之未尝问道，未尝志道，未尝学道者，其神奸之所由伏，宁有底极耶？此拔本塞原论，所以必当先有事也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">100　</span><span class="note-term">慎独：</span>《大学》《中庸》均有此说。这里着重指无论是否有人监督，都在动念之初自省。</p>
+      <p class="note"><span class="note-index">101　</span><span class="note-term">良知：</span>王阳明学说的重要概念，指人辨别善恶的内在能力。</p>
+      <p class="note"><span class="note-index">102　</span><span class="note-term">姚江、钱绪山：</span>姚江借指王阳明。钱绪山即其弟子钱德洪。</p>
+      <p class="note"><span class="note-index">103　</span><span class="note-term">神奸：</span>潜伏在人心中、善于伪装的恶念。萌蘖即根部萌出的新芽。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>拔除弊病的根源，是求道第一步。无此志向、没有勇气，就等于自暴自弃，别的都不必再说。可是立了志、鼓足勇气以后，社会千年来积累的熏染，和立志以前自己养成的习惯，还潜伏在心里，常常暗中发作。若不用一条简易办法约束它、涵养本心，就不能保证志向中途不变。这个办法大概便是慎独。慎独的道理，少年读《大学》《中庸》以来，谁没听熟？真能用上的一万人也未必有一个，固然是因为未立志，也因为没有把这些道理讲究透彻。王阳明在给黄勉之的信中说，谨慎对待自己独处和初动的念头，就是致良知。因此他的良知之教可以用慎独来概括。有人问他，近来对修养略有头绪，却找不到一个可靠的落脚处。阳明说只须致良知。问怎样做，他说，那一点良知是你自己的准则，念头才动，它知道这个念头是对是错，丝毫瞒不了。你只要不骗它，踏踏实实照着它去做，好的保留下来，坏的去掉，多么稳当。这话真直指要害。（其实《大学》说诚实对待自己的念头便是不要自欺，已把道理讲透。）钱绪山进一步说，认清良知这个纲领，在千百人之间，工夫也只在一个念头最细微的地方，独自静坐时，工夫还是在那里。因而良知是根本，慎独是在行动中实现它的工夫。东方的王阳明与西方的康德相隔百余年，在梁启超看来却遥相呼应，有如符节契合。所以说东西方都有圣人，此心相同，此理相同。求道的办法一句就说在点上，从头到尾都适用，终身也用不尽。我们却往往想照做而无从入手，为什么？阳明还说，道随情况变化，纵横颠倒在不同处境中都能讲通。世上的儒者各执一个片面的见解，再给它一层文饰，熟习了就信以为真，再有些条目可以自我安慰，就终身自欺欺人，沉溺而不醒悟。没有真心要成为圣人的人，不能发现自己得病的根源，找出奸念藏伏之处。他还说，自己不肖，也曾这样沉陷多年。仰赖上天，偶然领悟良知，才悔悟以前的行为本含祸端，只在外面作伪，内心耗神而日益拙劣。十多年来，虽狠狠整治、痛戒过错，毛病根子很深，仍不时萌芽。阳明的学问如此高尚纯粹，已入圣贤境界，讲自己的得力处还说过去深藏祸患、外表作伪，病根深而新芽常生。我们从未问道、立志、求学的人，潜伏的奸念难道有止境？因此必须先用拔本塞原的工夫。</p></div>
+  </section>
+  <section class="section" id="section-039">
+    <h2 class="section-heading">借理想作护符的人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>王子既没，微言渐湮，浙中一派，提挈本体过重。迨于晚明，不胜其敝，而刘蕺山乃复单标慎独，以救王学末流。实则不过以真王学矫伪王学，其拳拳服膺者，始终仍此一义，更无他也。今日学界之受毒，其原因与晚明不同，而猖狂且十倍。其在睌明，满街皆是圣人，而酒色财气不碍菩提路。其在今日，满街皆是志士，而酒色财气之外，更加以阴险反复，奸黠凉薄，而视为英雄所当然。晚明之所以猖狂者，以窃子王子直捷简易之训，以为护符也。今日所以猖狂者，则窃通行之「爱国忘身」「自由平等」诸口头禅，以为护符也。故有耻为君子者，无耻为小人者，明目张胆以作小人。然且天下莫得而非之，且相率以互相崇拜，以为天所赋与我之权，当如是也。夫宁知吾之所哆然自恣者，乃正为攸伏之神奸效死力耳！呜呼！吾人而欲求为人，以立于天地间也，则亦谁能助我？谁能规我？舍息息慎独之外，更何恃哉？更何恃哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">104　</span><span class="note-term">刘蕺山：</span>刘宗周，明末儒者，重视慎独。</p>
+      <p class="note"><span class="note-index">105　</span><span class="note-term">菩提：</span>佛教语，意为觉悟。原文借用此语讥讽纵欲与成圣并行的见解。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>阳明死后，精微的教诲逐渐湮没。浙中一派过分强调心的本体，到明末弊端很多。刘宗周重新突出慎独，想挽救王学末流，实际是用王学真意来矫正冒牌王学。他一贯铭记实践的，仍是这一条。当代学界的病因和晚明不同，狂妄却十倍于晚明。晚明满街都是“圣人”，贪爱酒、色、财、气也不妨碍自称觉悟。今日满街都是“志士”，除了酒色财气，还阴险反复、奸猾凉薄，且把它当作英雄本该有的样子。晚明的狂妄，是借来阳明简明直截的训示当护符。今日的狂妄，是借“爱国忘身”“自由平等”的口号当护符。于是有人以做君子为耻，对做小人却不觉羞耻，公然作恶，还没人能反对，大家反而互相崇拜，自以为上天赋予的权利就该这样用。哪知自己肆意妄为的时候，正竭力替潜伏的恶念效劳。唉，我们想做到一个能立于天地间的人，谁能帮我？谁能劝我？除了时时慎独，还能依靠什么？</p></div>
+  </section>
+  <section class="section" id="section-040">
+    <h2 class="section-heading">祈祷也可以作为慎独的方法</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔吾常谓景教为泰西德育之原泉，其作用何在？曰︰在祈祷。祈祷者，非希福之谓也！晨起而祈焉，昼餐而祈焉，夕寝而祈焉，来复乃合稠众而祈焉。其祈也，则必收视返听，清其心以对越于神明，又必举其本日中所行之事，所发之念，而一一䌷绎之。其在平时，容或厌然，揜其不善而著其善。其在祈祷之顷，则以为全知全能之上帝，无所售其欺也。故正直纯洁之思想，不期而自来。于涵养、省察、克治三者之功，皆最有助力。此则普通之慎独法也。日日如是，则个人之德渐进；人人如是，则社会之德渐进。所谓泰西文明之精神者，在是而已。诗曰：「上帝临汝，无贰尔心。」又曰：「相在尔室，尚不愧于屋漏！」东西之教，宁有异耶？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">106　</span><span class="note-term">景教：</span>古称唐代所传东方教会，此处为梁启超用以泛指基督教。</p>
+      <p class="note"><span class="note-index">107　</span><span class="note-term">来复：</span>这里指周期循环而至，即到一周的礼拜日。</p>
+      <p class="note"><span class="note-index">108　</span><span class="note-term">屋漏：</span>室内西北角，家中幽隐处。《诗经·大雅·抑》用来说明独居也无愧。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我过去常说基督教是西方道德教育的源泉。它在哪里起作用？在祈祷。祈祷的用处并非求福。早晨起来祈祷，白天进餐祈祷，晚上睡前祈祷，周日还同多人一道祈祷。祈祷时，注意力回到自己心上，清理心念来面对神明，把今天做过的事、起过的心念一一回顾。平常也许遮住自己的坏处、彰显好处。到祈祷时，相信上帝全知全能，欺骗不了它，于是正直纯洁的念头不求自来。对涵养、自省、克己都有大帮助。这便是一种常见的慎独方法。天天这样，一个人的品行会进步。人人这样，社会风气会进步。梁启超在这里把这种精神视为西方文明的根本。《诗经》说，上帝在你面前，不要存二心。又说，想想你独处室中，即使在隐蔽处也应该无愧。东方的教导同西方岂有不同？</p></div>
+  </section>
+  <section class="section" id="section-041">
+    <h2 class="section-heading">不自欺和克服心中的敌人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>要之千圣万哲之所以度人者，语上语下，虽有差别；顿法渐法，虽有异同。若夫本原之地，一以贯之，舍慎独外，无他法门矣。此宁得曰某也欲为英雄，某也欲为迂士，而趋舍因之异路耶？谚曰：「英雄欺人。」欺人之英雄，容或有之，自欺之英雄，则吾未之前闻也。抑王子又曰：「去山中贼易，去心中贼难。」吾侪自命志士者，而皆有神奸伏于胸中，而不能自克。则一国之神奸，永伏于国中，而末由相克，其亦宜矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">109　</span><span class="note-term">顿法、渐法：</span>从直接顿悟或逐渐修养进入的办法。</p>
+      <p class="note"><span class="note-index">110　</span><span class="note-term">山中贼、心中贼：</span>王阳明以山贼比外敌、以心中贼比人的私欲恶念。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>总之，千百圣贤教导人的办法，有些讲高深道理，有些讲日常规矩，有些径求顿悟，有些依靠渐修，各有不同。但说到贯通全体的根本，只有慎独这一个入门办法。难道有人想做英雄，有人自甘当迂士，取舍就可以各走一条路吗？俗话说英雄能骗人。骗过别人的英雄也许有，骗得了自己的英雄我却没听过。阳明又说，消灭山中贼容易，消灭心中贼难。我们自称志士，心里却藏着恶念，不能自己克服，那么全国的奸人长久伏于国内，无从克服，也就不足为怪了。</p></div>
+  </section>
+  <section class="section" id="section-042">
+    <h2 class="section-heading">三曰谨小　趁念头尚微时决断</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>「大德不逾闲，小德可出入。」此固先圣之遗训哉！虽然，以我辈之根器本薄弱，而自治力常不足以自卫也，故常随所薰习以为迁流。小德出入既多，而大德之逾闲，遂将继之矣。所谓「涓涓不塞，将成江河。绵绵不绝，将寻斧柯」也。钱绪山云：「学者工夫，不得伶俐直截，只为一虞字作祟。良知是非从违，何尝不明？但不能一时决断。如自虞度曰，〈一、此或无害于理否？二、或可苟同于俗否？三、或可欺人于不知否？四、或可因循一时以图迁改否？〉只此一虞，便是致吝之端。」又曰：「平时一种姑容因循之念，常自以为不足害道。由今观之，一尘可以蒙目，一指可以蔽天，良可惧也！」呜呼！此又不啻一字一句，皆为吾徒棒喝也！以鄙人之自验，生平德业所以不进者，皆此四种虞法梗乎其间。盖道心与人心交战之顷，彼人心者，常能自聘请种种之辩护士，设无量巧说以为之辞。昔尝有诗曰：「闻道亦不迟，其奈志不立！优柔既养奸，便佞更纵敌！谓兹小节耳，操之何太急？谓是戒将来，今且月攘一。」此实区区志行薄弱之征验，不敢自讳。而吾党中之与吾同病者，当亦不乏人，斯乃不可不共勉也！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">111　</span><span class="note-term">大德不逾闲，小德可出入：</span>《论语·子张》载子夏语。“闲”为界限，“出入”为小处有所宽容。</p>
+      <p class="note"><span class="note-index">112　</span><span class="note-term">虞：</span>揣度、犹疑。</p>
+      <p class="note"><span class="note-index">113　</span><span class="note-term">月攘一：</span>用《孟子·滕文公下》每天偷鸡却提议改为每月偷一只的譬喻，指明知错误仍想暂缓改正。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>“大德不越界，小节可略有出入”，的确是先贤的话。但我们根基薄弱，自己约束自己的能力不足，常随着外界熏习而改变。小节偏离得多，大节就跟着越界。所谓涓滴不堵，终会成为江河。一点绵延未断，终竟需要拿斧子去砍。钱绪山说，学者用功不能干脆，往往是一个“虞”字捣鬼。良知对是非和取舍何尝不清楚，只是自己不能立即决断，反覆猜度，问道：这样也许于道理无害吗？可以姑且随俗吗？可以瞒着别人吗？可以拖延一时，以后再改吗？只这一个疑字就是招致困难的开端。钱又说，平日有点姑息因循，总以为于道无害。如今看来，一点尘埃可迷住眼睛，一根指头可遮住天空，实在可惧。这些话简直字字句句都像禅师的当头喝斥。我以自身验证，一生德行所以没进步，正是这四种自我宽解在作梗。道心与私欲交战之际，私欲总能请许多辩护者，编出没完没了的巧言。我过去有诗说，现在听到道理并不算迟，无奈志向还没立。迟疑养大了坏心思，巧舌纵容了对手。找借口说，不过小节，何必抓得这么紧？又说，还是以后戒除吧，现在改成一个月只偷一只鸡。这确是我志向和操行薄弱的证据，我不敢讳言。同志中和我同病的，想必也不少，大家务必互勉。</p></div>
+  </section>
+  <section class="section" id="section-043">
+    <h2 class="section-heading">小处看得出自我约束</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>曩见曾文正自述戒烟、蚤起、日记三事，其实行之难也如彼，初盖疑焉！及一自试验，然后知戋戋者之果不易也。而吾辈将来道行功业之不能及文正者，即可于此焉卜之。非谓此戋戋者足为道行事业之源泉也。文正自治力之强，过于吾辈，即小可以喻大也。蕺山先生曰：「吾辈习俗既深，平日所为，皆恶也，非过也。学者只有去恶可言，改过工夫，却用不著。」又曰：「为不善，却自恕为无害，不知宇宙尽宽，万物可容，容我一人不得。」又曰：「吾辈偶呈一过，人以为无伤。不知从此过而勘之，先尚有几十层；从此过而究之，后尚有几十层。故过而不已必恶，谓其出有源，其流无穷也。」此等语，真所谓「一棒一条痕，一掴一掌血！」欲觉晨钟，稍有脑筋者读之，皆宜发深省焉矣！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">114　</span><span class="note-term">蚤起：</span>蚤通早。此处与戒烟、记日记同为曾国藩谈到的自课。</p>
+      <p class="note"><span class="note-index">115　</span><span class="note-term">戋戋：</span>微小。</p>
+      <p class="note"><span class="note-index">116　</span><span class="note-term">一棒一条痕，一掴一掌血：</span>形容话说得切中要害，足以使人醒悟。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去看到曾国藩自述戒烟、早起、写日记三件事如此难以做到，我起初不信。自己一试才知小事果然不容易。我们将来的德行和功业恐怕不如曾国藩，从这点上就可推知。这几件小事本身未必能产生德行和功业，只是从小事看得出曾国藩自我约束的能力超过我们。刘宗周说，我们已深受习俗熏染，平日所做的是恶事，不是偶尔犯错。因此只有认真去恶，随手修补过失派不上用场。他又说，做了坏事却原谅自己说没有害处，哪里知道天地这样宽广，容得万物，倒容不下我这样一个人。又说，我们偶然犯一个错，别人以为无伤大体。不知道从它查起，前面还有几十层原因。从它往后查，后面还有几十层后果。过错不止就会成大恶，因其出来有根，流下去又无穷。这些话像一棒立即打出一道印，一掌打出一掌血，像催人睡醒的早钟，略能思考的人读了都该反省。</p></div>
+  </section>
+  <section class="section" id="section-044">
+    <h2 class="section-heading">小过失的前因和后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫使吾之所谓小过者，果独立焉，而无其因果，则区区一节，诚或不足以为病。而无如有前乎此者数十层，有后乎此者数十层，以相与为缘，若是乎则亦何小之非大也！譬诸治国，一偏区之饥寒盗贼，其事甚小也。而推其何以致此之由，则必其政府施政之有失也，社会进步之不调也。极其流弊，一偏区如此，他偏区如此，其祸乱遂将蔓及全国也。譬诸治身，一二日之风寒疥癣，其事甚小也。而推其何以致此之由，则必其气血稍亏之感召也，卫生不协之酿成也。极其流弊，一日如此，他日如此，其痼疾或乃入于膏肓也。今吾辈之以不矜细行自恕者，其用心果何居乎？细行之所以屡屡失检，必其习气之甚深者也，必其自治之脆薄而无力者也，其自恕之一念，即不啻曰︰「吾身不能居仁由义。」是并康德所谓良心之自由而放弃之也。必合此数原因，然后以不矜细行自安焉，是乌得更以小论也？而况乎以接为构，而日与相移，纯粹之德性，势不能敌旦旦之伐也。孟子曰：「能充无欲穿窬之心，而义不可胜用。」以反比例观之，则知充纤毫凉薄之心，可以弑父，充纤毫险黠之心，可以卖国也。所恶者，不在其已发之迹象，而在其所从发之根原也。以不拘小节之英雄自命者，其亦可以思矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">117　</span><span class="note-term">不矜细行：</span>不谨慎对待细微行为。矜在这里是庄重自持。</p>
+      <p class="note"><span class="note-index">118　</span><span class="note-term">旦旦之伐：</span>日复一日地砍伐，借孟子论牛山被砍伐之喻，指反复损伤人的德性。</p>
+      <p class="note"><span class="note-index">119　</span><span class="note-term">穿窬：</span>挖墙洞、翻墙头，指偷盗。这里引《孟子·尽心下》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我们所谓的小过错，若果真独立、没有前因后果，这么小的一件事确实也许不会造成问题。可它之前有几十层原因，之后有几十层结果，彼此相连。这样，哪一件小事没有大的关系？譬如治理国家，一个偏远地区有人饥寒、有盗贼，地方虽小，追究原因却一定有施政失误、社会发展失调。再任其发展，别的偏远地方也会发生，最后祸乱会蔓延全国。又如养护身体，一两天风寒和皮肤小病，看起来很轻。追究起来，却是气血稍亏或卫生不当造成。任其恶化，今天这样，明天也这样，久患或成不治之症。我们以不在小节上用心来宽恕自己，心里怀什么主意？小节反复不检点，一定是积习太深、自制力太弱。想宽恕自己的那一念，等于承认自己不能以仁义为立身行事的准则，也等于放弃康德所讲的良心自由。这几个原因凑在一起，才会安心拿“不拘小节”作理由，怎么还可只当小事看？何况事情彼此相接引出争执，人与环境接触每日都在改变，纯粹的德性抵不住经年累月的砍削。孟子说，把不愿偷盗的心推广，义心的力量就取用不尽。反过来看，把一丝凉薄之心放大，甚至会杀父。把一丝奸险之心放大，甚至会卖国。可怕的地方在已经显现以前，在它发生的根源。自称不拘小节的英雄，也可以想一想了。</p></div>
+  </section>
+  <section class="section" id="section-045">
+    <h2 class="section-heading">自勉、互责与告别</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>以上三者，述鄙人所欲自策厉之言也。天下之义理无穷，仅举三义者，遵梨洲之教，以守约为贵也。多述前贤训言者，末学谫陋，所发明不能如前贤也。专述子王子与其门下之言者，所愿学在是。他虽有精论，未尝能受也。抑古之讲学者，必其心得也甚深，而身体力行也甚笃。虽无言焉，已足以式化天下，而言论不过其附庸耳。不知道如鄙人，宁当有言，顾吾固云未能自度而先度人，窃自附于菩萨之发心矣。若问鄙人于此三者，能自得力与否？固踧然无以为对也。愿读者毋曰，彼固不能实行也，而遂吐弃之。苟其言有一二可采者，则虽无似如鄙人，犹勿以人废言，则鄙人以此言贡献于社会之微意也。</p><p>至如某报谓鄙人责人无已时，则吾知罪矣！孟子曰：「责善朋友之道。」吾以言论友天下士，自附斯义！毋亦可乎！读者亦毋吝相责，常夹辅我、挟持我，使自愧自厉，而冀一二成就于将来，则所以恩我者，无量也夫！无量也夫！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">120　</span><span class="note-term">谫陋：</span>见识浅薄。</p>
+      <p class="note"><span class="note-index">121　</span><span class="note-term">式化：</span>作为榜样感化他人。</p>
+      <p class="note"><span class="note-index">122　</span><span class="note-term">无似：</span>不成材、无可称道。作者的自谦语。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>以上三项是我想拿来自我激励的话。天下道理没有穷尽，只说三项，是遵从黄宗羲的教导，以简约为贵。多引前贤的训诫，因为我后学浅陋，讲不出比他们更能启发人的道理。尤其引王阳明与他门下的话，是因为我想学的是这些东西。别的虽然也有精到的议论，我还未能领受。古时讲学的人，心得很深，切身实践又很笃实，就是不说话，也足够做天下人的榜样，言论不过随之而有的东西。不懂得道理如我，有什么资格发言？只是我已经说过，虽未能先自度，还是想度人，只好姑且附在菩萨发心的意思上。若问我自己能不能从这三件事得到实益，我实在惭愧，无话可答。希望读者别因为我不能亲自实行就丢掉这些话。有一两句可取，纵然我不成器，还请不要因为说话的人而弃掉话。这是我用这些话贡献社会的一点心意。</p><p>至于某家报纸说我不断责备别人，我知道自己的过错了。孟子说，劝朋友向善是朋友相交的道理。我用文字结交天下读书人，想借用这个道理，还可以吧？也请读者不要吝惜规劝，常常扶助、督促我，让我知道惭愧，自我奋勉，盼望将来能有一两点成就。那样就真是给了我无量的恩惠。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>全文从“吾自去年著新民说”至“无量也夫”。正文据维基文库录文，参看《乙丑重编饮冰室文集》以及1916年商务印书馆本印刷页200—244；标点、部分异体转简和分段从阅读需要调整。保留原有大节与三个修身条目，长节加小标题，部分内嵌题句移至小标题。夹注以〈　〉保留。</p><p>电子底本缺战乱类别表、民德升降图和民德升降原因表，均据商务印书馆本补录。战乱分类与折线图用文字保留分支、级序和走势，原因表按每时代一行、六栏顺序展列，便于手机阅读。电子本的缺字两处私用字符分别据影印读作“沈疴”“偶悟”。“候官”据地名改为“侯官”，“加下”据影印改为“如下”。</p><p>文中族群、国家品格、政治人物及学术流派的评断，保留作者清末的论战语境。图表等级出于作者对史事的定性判断。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://commons.wikimedia.org/wiki/File:NLC416-17jh003456-110149_%E6%96%B0%E6%B0%91%E8%AA%AA_%E7%AC%AC1%E5%8D%B7.pdf">商务印书馆1916年本《新民说》第一卷影印</a>：中国国家图书馆藏《饮冰室丛著》第一种，印刷页200—244（PDF第207—251页）。战乱表见印刷页207—208，升降图见217，原因表见218—220。</li><li><a href="https://zh.wikisource.org/zh-hant/%E6%96%B0%E6%B0%91%E8%AA%AA/%E7%AC%AC%E5%8D%81%E5%85%AB%E7%AF%80">维基文库《新民说》第十八节</a>：正文电子底本，核对段落、夹注及起讫。</li><li><a href="https://www.shidianguji.com/book/SSID13370134/chapter/1mgoby2tumdkj">《乙丑重编饮冰室文集》之《论私德》</a>：识典古籍，参校篇章、分段与若干字句。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

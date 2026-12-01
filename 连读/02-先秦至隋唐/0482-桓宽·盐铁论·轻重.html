@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="桓宽"/>
+<title>盐铁论·轻重 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">盐铁论·轻重</h1>
+  <p class="book-meta">西汉　桓宽</p>
+  <p class="book-intro">御史借齐国兴盛的往事和医者调和气血的比喻，为国家统筹盐铁和财货辩护。文学则问这套办法实际救济了谁，并用边郡生产艰难、依赖内地转输的例子检验御史的主张。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>御史以齐国为先例论轻重</span></a></li><li><a href="#section-002"><span>文学以财政结果质疑逐利</span></a></li><li><a href="#section-003"><span>御史以限制兼并论损益</span></a></li><li><a href="#section-004"><span>文学问究竟救的是谁</span></a></li><li><a href="#section-005"><span>御史以医术比财货调配</span></a></li><li><a href="#section-006"><span>文学以边民生计反驳</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">御史以齐国为先例论轻重</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>御史进曰：“昔太公封于营丘，辟草莱而居焉。地薄人少，于是通利末之道，极女工之巧。是以邻国交于齐，财畜货殖，世为强国。管仲相桓公，袭先君之业，行轻重之变，南服强楚而霸诸侯。今大夫君修太公、桓、管之术，总一盐、铁，通山川之利而万物殖。是以县官用饶足，民不困乏，本末并利，上下俱足，此筹计之所致，非独耕桑农业也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">营丘：</span>齐国早期都邑，周初太公姜尚受封于此。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">草莱：</span>丛生杂草的荒地。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">财畜货殖：</span>财富积聚，物资繁衍。畜读 xù，同“蓄”。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">轻重之变：</span>运用财货的有余不足、价格的贵贱变化进行调节。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">县官：</span>汉代文献中可以指天子或朝廷，这里指朝廷。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>御史进而说，从前太公受封于营丘，开辟荒地居住。土地薄瘠，人口又少，他便畅通能兴利的工商业，使妇女纺织等手工业的技术充分发展。于是邻国与齐国往来，财富积聚，货物繁多，齐国世代成为强国。管仲辅佐齐桓公，继承先君的事业，施行调节价格与货物供求的办法，向南使强楚折服，在诸侯中称霸。现在御史大夫继承太公、齐桓公与管仲的办法，统一掌管盐铁，使山川出产的物资流通，各种物资因此增殖。于是官府用度充裕，百姓也不困乏，农业和工商业都得利，上下供给都充足。这是善于筹划经营的结果，单靠种田养蚕做不到。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">文学以财政结果质疑逐利</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文学曰：“礼义者，国之基也，而权利者，政之残也。孔子曰：‘能以礼让为国乎？何有。’伊尹、太公以百里兴其君，管仲专于桓公，以千乘之齐，而不能至于王，其所务非也。故功名隳坏而道不济。当此之时，诸侯莫能以德，而争于公私，故以权相倾。今天下合为一家，利末恶欲行？淫巧恶欲施？大夫君以心计策国用，构诸侯，参以酒榷，咸阳、孔仅增以盐、铁，江充、杨可之等，各以锋锐，言利末之事析秋毫，可为无间矣。非特管仲设九府，徼山海也。然而国家衰耗，城郭空虚。故非崇仁义无以化民，非力本农无以富邦也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">权：</span>筹划权变的办法，此处指以权术相争。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">伊尹、太公：</span>分别辅佐商汤、周武王的名臣。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">专于桓公：</span>在齐桓公手下专主政事。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">恶：</span>疑问代词，怎么、在哪里，读 wū。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">大夫君：</span>对御史大夫桑弘羊的称呼。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">咸阳、孔仅：</span>东郭咸阳、孔仅，二人曾任大农丞管领盐铁。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">江充、杨可：</span>江充曾督察贵戚违制；杨可曾主持告缗，追查隐匿财产避税者。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">析秋毫：</span>细到能剖分秋天鸟兽新生的细毛，形容计算精密。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">九府：</span>传统说法中掌理财币的官署的统称。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">徼山海：</span>从山海物产取利。徼读 jiǎo。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文学说，礼义是国家的根基，擅弄权术以逐利会败坏政治。孔子说，能以礼让治理国家，还有什么困难？伊尹、太公凭借方圆百里的土地就能振兴他们的君主。管仲辅佐桓公，全权主掌政事，凭借千乘的齐国，却未能推行王道，因为他着力的地方有偏差。所以功名最终衰败，他的办法不能把天下治好。当时诸侯不能凭德行政，纷纷为公私利益争斗，便用权术相互倾轧。现在天下合为一家，牟取工商利润的办法还有什么地方需要推行？过度求巧的工艺还有什么地方需要施用？御史大夫善于心算，以此筹措国家开支，使诸侯相互牵制，辅以酒类专营；又有东郭咸阳、孔仅增加盐铁经营的收入，江充、杨可等人各以锐利的手段提倡工商取利的事务，盘算得毫厘毕见，可以说没有疏漏。这些手段已经超过管仲设九府、取山海之利的做法。然而，国家日渐衰损，城邑空虚。所以，得尊崇仁义才能教化百姓，得让人努力从事农业才能使国家富足。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">御史以限制兼并论损益</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>御史曰：“水有猵獭而池鱼劳，国有强御而齐民消。故茂林之下无丰草，大块之间无美苗。夫理国之道，除秽锄豪，然后百姓均平，各安其宇。张廷尉论定律令，明法以绳天下，诛奸猾，绝并兼之徒，而强不凌弱，众不暴寡。大夫君运筹策，建国用，笼天下盐、铁诸利，以排富商大贾，买官赎罪，损有馀，补不足，以齐黎民。是以兵革东西征伐，赋敛不增而用足。夫损益之事，贤者所睹，非众人之所知也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">16　</span><span class="note-term">猵獭：</span>猵读 piān，与獭并提，代指捕食鱼类的动物。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">强御：</span>强横豪暴之人。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">张廷尉：</span>任过廷尉的张汤。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">绳：</span>用法约束，依法查治。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">并兼：</span>依靠权势兼并他人的财产或田地。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">买官赎罪：</span>出钱取得官爵或赎免罪罚，是国家筹措财政的办法之一。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>御史说，水里有猵獭，池中的鱼就不安宁；国家有强横的豪族，普通百姓便受损。所以树林太密，下面就没有茂盛的草；大土块之间，庄稼的幼苗长不好。治理国家要清除积弊、打击豪强，这样百姓的处境才能趋于均平，各自安居。张廷尉议定法令，申明法律，以此约束天下，惩处奸邪狡猾之徒，杜绝兼并，使强者不欺凌弱者，人多的一方不凌暴人少的一方。御史大夫筹划经济办法，建立国家财用的来源，把天下盐铁等利益归在官府，限制富商大贾，允许拿钱买官、赎罪，从有余一方收取，弥补不足一方，使百姓生活趋于均衡。所以，军队到东边、西边征战，赋税没有加重，经费却足够。这样的增减调配，是贤者看得见的道理，并非一般人理解得了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">文学问究竟救的是谁</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文学曰：“扁鹊抚息脉而知疾所由生，阳气盛，则损之而调阴，寒气盛，则损之而调阳，是以气脉调和，而邪气无所留矣。夫拙医不知脉理之腠，血气之分，妄刺而无益于疾，伤肌肤而已矣。今欲损有馀，补不足，富者愈富，贫者愈贫矣。严法任刑，欲以禁暴止奸，而奸犹不止，意者非扁鹊之用针石，故众人未得其职也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">22　</span><span class="note-term">扁鹊：</span>古代名医，篇中用其诊脉调治比喻治国。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">抚息脉：</span>按察呼吸和脉象。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">腠：</span>肌肤、肌肉的纹理和间隙，读 còu。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">针石：</span>施针用的器物，包含石制砭具。此处为譬喻。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">得其职：</span>各安其生业。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文学说，扁鹊察诊呼吸和脉象，知道病因。阳气过盛，就减抑阳气来调理阴气；寒气过盛，就减抑寒气来调理阳气。如此，气与脉调和，邪气没有停留之所。医术拙劣的人不了解肌理、脉络和气血分布，胡乱施针，对病无益，只会损伤肌肤。如今说要从有余的一方收取，补给财力不足的一方，结果富人更富，穷人更穷。使法律严苛，依靠刑罚，想要禁止强暴、消除奸邪，奸邪却仍然不能制止。想来用的并非扁鹊的针砭之术，所以民众还没有安于他们的正常生业。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">御史以医术比财货调配</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>御史曰：“周之建国也，盖千八百诸侯。其后，强吞弱，大兼小，并为六国。六国连兵结难数百年，内拒敌国，外攘四夷。由此观之：兵甲不休，战伐不乏，军旅外奉，仓库内实。今以天下之富，海内之财，百郡之贡，非特齐、楚之畜，赵、魏之库也。计委量入，虽急用之，宜无乏绝之时。顾大农等以术体躬稼，则后稷之烈，军四出而用不继，非天之财少也？用针石，调阴阳，均有无，补不足，亦非也？上大夫君与治粟都尉管领大农事，灸刺稽滞，开利百脉，是以万物流通，而县官富实。当此之时，四方征暴乱，车甲之费，克获之赏，以亿万计，皆赡大司农。此皆扁鹊之力，而盐、铁之福也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">27　</span><span class="note-term">盖千八百诸侯：</span>周代封建诸侯数量的传统说法。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">军旅外奉：</span>向在外作战的军队提供支给。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">计委量入：</span>计算贮存的物资，估量新增的收入。</p>
+      <p class="note"><span class="note-index">30　</span><span class="note-term">大农：</span>大司农，主管财政与粮货。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">后稷：</span>传说中善于耕种的周族先祖。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">治粟都尉：</span>汉代参与管理粮食、财用的官职。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">稽滞：</span>积压不通的财货或事务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>御史说，周建立国家，大致封有一千八百个诸侯。后来强国吞并弱国，大国兼并小国，归并为六国。六国持续兴兵结怨数百年，向内对抗敌对国家，向外抵御四方族群。由此看，战事不止，军需却并不匮乏，在外的军队有给养，在内的仓库也充足。如今朝廷有全国的财富、百郡的贡献，何止齐、楚的积存与赵、魏的库藏。计算已有的储备，估量不断进来的收入，即使急用，也不应当有匮乏到断绝的时候。只是若让大司农等人以他们的办法亲力耕种，即使达到后稷那样的功业，军队向四面出征，财用仍不能接续，难道这是天下的财富太少吗？难道施用针砭来调阴阳、均衡有无、补充不足，也是错的吗？御史大夫同治粟都尉管领大司农的事务，像用灸刺除去滞阻，疏通各条脉络，使万物得以流通，官府因此富足。那时四面出征，平定暴乱，车辆甲兵的开销和得胜的赏赐，以亿万计算，都由大司农供给。这正是扁鹊式调治的功效，也是盐铁带来的好处。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">文学以边民生计反驳</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文学曰：“边郡山居谷处，阴阳不和，寒冻裂地，冲风飘卤，沙石凝积，地势无所宜。中国，天地之中，阴阳之际也，日月经其南，斗极出其北，含众和之气，产育庶物。今去而侵边，多斥不毛寒苦之地，是犹弃江皋河滨，而田于岭阪菹泽也。转仓廪之委，飞府库之财，以给边民。中国困于繇赋，边民苦于戍御。力耕不便种籴，无桑麻之利，仰中国丝絮而后衣之，皮裘蒙毛，曾不足盖形，夏不失复，冬不离窟，父子夫妇内藏于专室土圜之中。中外空虚，扁鹊何力？而盐、铁何福也？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">冲风飘卤：</span>猛烈的风吹起盐碱地的尘土。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">中国：</span>内地、中原。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">斗极：</span>北斗和北极，指北方天空的星位。</p>
+      <p class="note"><span class="note-index">37　</span><span class="note-term">江皋：</span>江边的高地。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">岭阪菹泽：</span>山岭斜坡与水草丛生的沼泽。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">飞：</span>形容调度运送迅疾。</p>
+      <p class="note"><span class="note-index">40　</span><span class="note-term">繇赋：</span>劳役与赋税。繇同“徭”。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">种籴：</span>种植庄稼和买进粮食。籴读 dí。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">复：</span>夹衣。</p>
+      <p class="note"><span class="note-index">43　</span><span class="note-term">专室土圜：</span>狭小的单室和土造的围居，用来描写边地居住简陋。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>文学说，边郡的人住在山中和谷地，阴阳不调。寒冷把地冻裂，强风扬起盐碱尘土，沙石堆积，地势没有适宜耕居的地方。中原则处在天地之间、阴阳交会之处，日月从南面经过，北面可见北斗和北极，蕴含各种和气，生出种种物产。如今离开内地去进兵边境，扩张到许多寸草不生、寒冷贫瘠的土地，就像放弃江河岸边肥沃的地方，到山坡和沼泽去种田。把仓里储存的粮食转运出去，把官府的储财迅速运走，供给边地的百姓。中原受劳役赋税所困，边民受戍守防御所苦。费力耕作，却不利于播种和购粮；没有桑麻收入，仰赖内地送去丝线絮纩才有衣服穿。穿皮裘、裹兽毛，也还不能好好遮住身体。夏日不能脱去夹衣，冬天离不开地窟。父子和夫妇窝在窄小的房子和土围之中。内地与边地都这样空虚，哪里有扁鹊医术的效力？盐铁带来的好处又在哪里？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以维基文库《盐铁论》卷三《轻重》第十四为正文底本，取六轮发言全篇。依四部丛刊、四库对校本改“耕桑农”为“耕桑农业”，“公利”为“公私”，“侥山海”为“徼山海”，“非特崇仁义”为“非崇仁义”，“猏獭”为“猵獭”，“此者”为“此皆”。保留“杨可”，另本作“耕谷”。“顾大农等以术体躬稼”以下语意难定，今译依财政周转与直接生产对举的脉络理解。</p><p>分节标题为编者所加。今译与词句注释为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E9%B9%BD%E9%90%B5%E8%AB%96/%E5%8D%B703#輕重第十四">《盐铁论》卷三《轻重》</a>：正文底本，取全篇。</li><li><a href="https://www.shidianguji.com/book/SBCK055/chapter/SBCK055_19">《盐铁论》四部丛刊本《轻重》</a>：对校“耕桑农业”“此皆”“猵獭”等。</li><li><a href="https://zh.wikisource.org/wiki/%E9%B9%BD%E9%90%B5%E8%AB%96_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B704">《盐铁论》四库全书本卷四</a>：对校用字，参看张之象注所引《史记》《汉书》。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>强兵策第六 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">强兵策第六</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">慎择而专任将帅</span></p>
+  <p class="book-intro">李觏主张任命前详察将领的才能和忠诚，任命后让将领在职责内决断。他以李牧、周亚夫、韩信、霍光和诸葛亮的事讨论君臣相任。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>将在外的职权</span></a></li><li><a href="#section-002"><span>远行的马与高飞的凤</span></a></li><li><a href="#section-003"><span>疑将不如慎选</span></a></li><li><a href="#section-004"><span>韩信前后与托孤之任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">将在外的职权</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>孙子曰：将能而君不御者胜。故古者天子遣将于太庙，亲操钺，持其首，授其柄，曰：从是以上至天者，将军制之。乃复操柄，授与刃，曰：从是以下至渊者，将军制之。故李牧之为赵将，居边，军市之租，皆自用飨士，赏赐决于外，不从中御也。周亚夫之军细柳，军中唯闻将军之命，不闻天子之诏也。夫古先哲后于王业亦艰难矣，安不忘危，其心亦至矣。岂故欲示人以利器，成人以威柄，以天下之命属之于一臣哉？盖任贤之道，不得不然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">御：</span>控制、掣肘。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">钺：</span>大斧，古代可以作为授予将帅征伐之权的礼器。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">军市之租：</span>军中集市所收税款。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>孙子说：将领有才能而君主不掣肘，就能取胜。古代天子在太庙遣将，亲自拿着钺的头端，将柄交给将领，说：由此向上直到上天，都由将军裁断。随后又握住柄，把刃交给他，说：由此向下直到深渊，都由将军裁断。所以李牧做赵国将领戍边时，军中市税全由他支用以犒飨军士，赏赐在外自行裁决，不受朝廷控制。周亚夫驻军细柳时，军营中只听将军的命令，不听天子的诏令。古代哲明的君主经营王业也很艰难，安定时不忘危险，用心可谓周至。难道是故意把利器示人，把威权交给别人，拿天下的命运托给一位臣子吗？任用贤才的道理，使他们不得不这样。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">远行的马与高飞的凤</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>马之所以能千里者，以其独行也。若使驾以辎车，骖以蹇驴，役夫罢羸，执辔其上，则未必不倾覆矣，况乎致远哉？凤之所以能千仞者，以其自恣也。若使系之以线缕，养之于园囿藩篱之类，啁啾其侧，未必不忧死矣，况乎冲天哉！用兵之法，一步百变，见可则进，知难则退，而曰「有王命焉」，是白大人以救火也；未及反命，而煨烬久矣。曰「有监军焉」，是作舍道边也。谋无适从，而终不可成矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">骖：</span>古车在两旁的马。此处为动词，指以蹇驴配在一旁。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">罢羸：</span>疲惫瘦弱，罢在此读 pí。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">作舍道边：</span>在路边造屋，比喻众说纷纭而事情难成。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>马能日行千里，是因为让它单独奔驰。如果用它拉辎重车，配瘸腿的驴做旁边的挽畜，让疲弱的役夫在车上执缰，车子说不定都会翻覆，怎能走远？凤凰能飞上千仞，是因为能自由舒展。如果用细线拴它，养在园子里，让藩篱间的小鸟在它身侧啁啾，它还可能忧愁而死，怎能飞上天？用兵一步便有百般变化，见可进就进，知有困难就退。如果一定说须请王命，好比救火先去禀告尊长，还没等回报，早已化作灰烬。如果说还须有监军，好比在路旁造屋，人人提意见而莫衷一是，终于不能成事。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">疑将不如慎选</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃迹其原，盖知之不尽，信之不笃也。知之不尽，恐其不贤也；信之不笃，惧其不忠也。不贤而无所制，则或败事矣；不忠而无所监，则或生变矣。是故束之以诏令，持之以亲贵焉。然恐其不贤，胡不选贤而任之？惧其不忠，胡不择忠而使之？未见其贤而任之，是国无贤耶；未知其忠而使之，是下无忠耶？与其用之之疑，曷若取之之慎。孔子曰：视其所以，观其所由，察其所安，人焉廋哉！必也授以节度，使之遵行耶，则王人之微者自足为之矣。安用大臣哉？大臣而尚可疑耶，则小臣胡为而可信也？彼诚不忠耶，则不知有君矣，何惮于一小臣哉？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">廋：</span>读 sōu，隐藏。「视其所以」一语出《论语·为政》。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">节度：</span>限制行事的指示和规条。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">王人：</span>天子派去办事的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>追究根源，一是了解不充分，二是信任不深。没有充分了解，担心人不贤；信任不深，担心人不忠。人不贤而无人控制，可能坏事。人不忠而无人监督，可能生变。所以用诏令约束，用亲近显贵的人牵制。但怕他不贤，为什么不选贤人任用？怕他不忠，为什么不择忠臣派遣？不见其贤而任命，是一国没有贤人吗？不知道是否忠诚便派遣，是臣下没有忠臣吗？与其用他而疑他，何如在录用时慎重？孔子说，看他正在做的事，观察他走的道路，察看他安于什么，人怎能隐瞒自己？如果非要授给具体规矩让人照办，普通的王命使者就够了，何用大臣？若连大臣都可怀疑，小臣又怎能信？他若确实不忠，连君主都不放在心上，怎会畏惧一个小臣？</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">韩信前后与托孤之任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔韩信平齐七十余城，南面称孤，与楚则楚重，与汉则汉重，鼎足之形，可坐而定也。而藉金石之交，荷解衣推食之德，蒯通之说，弗忍从也。当是之时，岂有监之者哉？及其削爵为侯，居京师，奉朝请，乃欲外结陈豨，内因诸官徒奴以行大事，诚非向者三分之势也，而卒以叛逆者，君恩不终，而怀怨望也。汉孝武之于霍子孟，蜀先主之于诸葛孔明，皆托以六尺之孤，而弗闻有变者，君臣之义至深，国士之遇可怀也。苟推赤心，畴敢不顺？苟为疑之，人亦无足信者。今兹兵兴矣，将用矣，惟上心旷然，与忠贤为一体，无置节目于其间，则将才如神，军锋如雷，功业易可成也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">解衣推食：</span>把自己的衣食给别人。语见《史记·淮阴侯列传》韩信追述刘邦待己。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">六尺之孤：</span>年幼的国君。霍子孟是霍光，孔明是诸葛亮。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">节目：</span>分节限制或程序上的关卡，此处指君主加设的掣肘。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去韩信平定齐国七十多城，南面称王，帮助楚则楚势重，帮助汉则汉势重，坐着就可以促成三方鼎立。可是他承刘邦坚固如金石的交谊，感念让衣分食之恩，不忍听从蒯通劝其自立的话。当时哪里有人监视他？到他被削王爵改为侯，住在京师，按时朝见，却想外结陈豨、内借官府中徒役奴仆而举大事。当时全不如原来的三分之势，终于涉嫌反叛，是因为君恩没有贯彻到底，他心怀怨恨。汉武帝和霍光、蜀汉先主和诸葛亮，都有将幼主交托给大臣的事，却没听说发生叛变。这是君臣情义很深，以国士相待的恩遇值得感念。诚心相待，谁敢不顺从？若一概怀疑，就没有足可相信的人。如今用兵了，将领也任命了。唯望君上开阔心胸，同忠臣贤士同心一体，中间不设层层限制，将领的才能如神，军势如雷，功业就更容易成就。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文取《旴江集》四库本卷十七，参校四部丛刊明刊录文和识典所列标点。按文意分节，字形以简体通行字为主。「细栁」归作「细柳」，「南靣」归作「南面」。韩信由楚王降为淮阴侯、陈豨事均依文中说法译出。今译和随文注为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/旴江集_%28四庫全書本%29/卷17">《旴江集》四库全书本卷十七</a>：底本，四库本录文</li><li><a href="https://wk.100ke.info/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十七">四部丛刊景明刊《直讲李先生文集》卷十七</a>：参校旧本录文</li><li><a href="https://www.shidianguji.com/book/NA13087/chapter/1m8pdxfuon6di">明刊《直讲李先生文集》卷十七</a>：识典古籍所收原版及标点录文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

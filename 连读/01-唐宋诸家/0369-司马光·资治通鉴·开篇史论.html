@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="司马光"/>
+<title>资治通鉴·开篇史论 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,d09GMk9UVE8AAAM0AA0AAAAABZgAAALoAAgHrgAAAAAAAAAAAAAAAAAAAAAAAAAADYJ4HCoGYA4IADABNgIkAwYEBgWDSAcgFyQYBhuxBEA+BdjGSLP+q1xd3U4sBmN6ViFqDjdHpLTZRTHP/DpBVPu99ey+ICkksJEAIFSi4lIe2dHpKx8hU98f7Ib/fm4PjVCXxs+IRY4k4mnytiEmjSMRA6FBImVRHt5d7+8bJwEGBa0dcPMA8cRPbjULXOen/rBig1O9x9CMgy57g5CajQeOyzI94S44qLhXtf+FSDxxTf0oS6A8f7fqhRVlA232wOMk/llxpQ5oOqANupsZfRUvOAoR8WrZTSZaabrsu4tsuI3YhraRYmllaW0p5+V55b49QW/pD5G4b8SZ6gDj8k00b74JpjGIm4i7f36DX7tZnzONjEbbVb1yQm6OJm3pMY35X4O10Q9NW80WWVu/Uki06UmaOj4lAHkvoETUpf+9Zn73qGzS/Xjvdkeqj5Pxo3r8TI6W6vZ4PqyW/lCdZMzKMV4cWcdizlKv/K/+dvB9/joY0lggi3NrvE049cfd7HZRt5c3rJb+SNRq14nEWtmWza8xOZckn/HwX8QfZHW+STuvDn7fDP3+hCGAN0lSqIYeyYBmdDcrQHEAfgIAgNavAW6gtlQB0F4qyBB7myXAIZAKGYMzHwP4uUN+oZecQADkn/wNEEMhoGd7B51WKI03pn2BjUBLUHnu6b4gCODpcfHgbqOt+OeptQt4UeBu7Xem9YBGASAwPY6rPSE8gSC40g6wM+gBCvBkmAJxvIA+UJOEBH2Swp/lqDZRB0pubNpL7sQEq/ypixjy5MhRLJOdO1eJGM3qJtokeRU1FWYxatXVEX0qRJK+nnXRbIK6hhDPrF8dQusS1OJ0tfrW+mi1YDT7O69ooI7RlYO6eipamogSWXLky1FuVEsf1641RORyN6sUk6NIuSmMGtRdS4DG43XzIFj4/yKFCpXKF6OBV45XRFxClFdMZnrHmcmykn7k2hyykyPLBh+5M33RIgtXwcFWDzL3+9OGOgUA/FCFfglE/v585VcVLp0zz4BsGcWUDw==) format("woff2");unicode-range:U+23206;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">资治通鉴·开篇史论</h1>
+  <p class="book-meta">北宋　司马光</p>
+  <p class="book-intro">《资治通鉴》以周威烈王承认魏、赵、韩三家为诸侯开篇。紧接的第一则「臣光曰」先辨礼、分、名，再追问周天子为何应对这一秩序的崩解负责。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>礼为政治秩序的纲纪</span></a></li><li><a href="#section-002"><span>君臣之分与破例条件</span></a></li><li><a href="#section-003"><span>名器与防微</span></a></li><li><a href="#section-004"><span>周室微弱何以居天下之上</span></a></li><li><a href="#section-005"><span>三家得列诸侯与天子的责任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">礼为政治秩序的纲纪</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣光曰：臣闻天子之职莫大于礼，礼莫大于分，分莫大于名。何谓礼？纪纲是也。何谓分？君臣是也。何谓名？公、侯、卿、大夫是也。</p><p>夫以四海之广，兆民之众，受制于一人，虽有绝伦之力、高世之智，莫敢不奔走而服役者，岂非以礼为之纲纪哉！是故天子统三公，三公率诸侯，诸侯制卿大夫，卿大夫治士、庶人。贵以临贱，贱以承贵。上之使下，犹心腹之运手足，根本之制支叶；下之事上，犹手足之卫心腹，支叶之庇本根。然后能上下相保，而国家治安。故曰天子之职，莫大于礼也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">礼、分、名：</span>本篇由三层展开：礼是秩序规则，分是身份界限，名是表明身份的爵位和称号。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">三公：</span>这里泛指辅佐天子的高位大臣。不同文献所列具体官名有异。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">支叶：</span>支同枝。根本之「本」在比喻中指树干。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣司马光说：臣听说，天子最重大的职责在于维持礼，礼中最要紧的是区分各自的地位，各种地位最要紧的标志是名号。什么叫礼？是维系政治秩序的准则。什么叫分？是君与臣的不同身份。什么叫名？是公、侯、卿、大夫之类称号。</p><p>天下这样广大，百姓这样众多，却受一个人的统辖，即便有出类拔萃的力量、超越一世的智谋，也没有人敢不奔走任事，不正是靠礼作纲纪吗？所以天子统领三公，三公率领诸侯，诸侯管束卿大夫，卿大夫治理士与平民。地位高者统辖地位低者，地位低者承奉地位高者。上级役使下属，像心腹调动手足、根干制约枝叶；下属事奉上级，像手足护卫心腹、枝叶庇护根干。这样上下各自保全对方，国家才会安定有序。所以说天子的职责，没有比维持礼更重大的。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">君臣之分与破例条件</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>文王序《易》，以乾坤为首，孔子系之曰：「天尊地卑，乾坤定矣；卑高以陈，贵贱位矣。」言君臣之位，犹天地之不可易也。《春秋》抑诸侯，尊周室，王人虽微，序于诸侯之上，以是见圣人于君臣之际，未尝不惓惓也。</p><p>非有桀、纣之暴，汤、武之仁，人归之，天命之，君臣之分，当守节伏死而已矣。是故以微子而代纣，则成汤配天矣；以季札而君吴，则太伯血食矣。然二子宁亡国而不为者，诚以礼之大节不可乱也。故曰：礼莫大于分也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">乾坤、系：</span>《周易》以乾、坤为首。所引见《系辞上传》。文王编次及孔子系辞是本文所据的传统归属。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">王人：</span>周王室派出的人。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">惓惓：</span>惓（quán），恳切、念念在心。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">微子：</span>微子启，商纣王庶兄，周初封宋，承商祀。此文的反事实指商作为王朝得以继续。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">季札、太伯：</span>季札为吴王寿梦之子，古书载其推辞吴君之位。太伯为传说中的吴国先祖。血食指享受以牲血祭祀。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>周文王编排《易》的卦序，把乾、坤两卦放在最前，孔子为它撰写系辞说：「天在上而地在下，乾坤的位置就确定了；高低按顺序列出，贵贱也各就其位。」这是说君臣的地位就像天与地，不可互换。《春秋》抑制诸侯，尊崇周王室。即使王室出使的人地位低，书中仍把他排在诸侯之前。从这里可见，圣人对于处理君臣关系，一直十分用心。</p><p>如果没有夏桀、商纣那样的暴君，也没有商汤、周武王那样仁德而得人心、承受天命的人，作为臣子，就只能谨守操守，至死也不越过君臣界限。所以，若让微子取代纣，那么成汤的子孙本可继续以成汤配享上天；若使季札做了吴君，那么吴国太伯本可以继续享受祭祀。然而二人宁可国家灭亡也不这样做，确实是因为礼的重大原则不可扰乱。所以说，礼中最重要的是地位的区分。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">名器与防微</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫礼，辨贵贱，序亲疏，裁群物，制庶事，非名不著，非器不形。名以命之，器以别之，然后上下粲然有伦，此礼之大经也。名器既亡，则礼安得独在哉？</p><p>昔仲叔于奚有功于卫，辞邑而请繁缨，孔子以为不如多与之邑。「惟器与名，不可以假人，君之所司也。政亡则国家从之。」卫君待孔子而为政，孔子欲先正名，以为「名不正，则民无所措手足」。夫繁缨，小物也，而孔子惜之；正名，细务也，而孔子先之。诚以名器既乱，则上下无以相有故也。</p><p>夫事未有不生于微而成于著。圣人之虑远，故能谨其微而治之；众人之识近，故必待其著而后救之。治其微，则用力寡而功多；救其著，则竭力而不能及也。《易》曰：「履霜坚冰至。」《书》曰：「一日二日万几。」谓此类也。故曰分莫大于名也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">09　</span><span class="note-term">名器：</span>名指明示身份的名位，器指有等级区别的礼器、服饰、车马等。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">仲叔于奚、繁缨：</span>事见《左传·成公二年》。繁缨为马饰，有等级限制。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">惟器与名：</span>《左传·成公二年》原句接下说「君之所司也。名以出信……以保国家」；本文紧接「政亡则国家从之」，论意连贯而属节引。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">正名：</span>见《论语·子路》。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">履霜坚冰至：</span>《周易·坤》初六爻辞。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">一日二日万几：</span>通行《尚书·皋陶谟》作「一日二日万几」。几，事务初起的细微征兆。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>礼用来分辨地位高低，排列关系亲疏，裁处众多事物，规范各种事务。没有相应称号，这些分别便不能彰显；没有规定的器物，这些分别便没有形迹。用称号来命名，用器物来区分，地位高低的人之间才层次分明，这是礼的基本准则。名号和器物一旦失去约束，礼怎么能单独保存呢？</p><p>过去仲叔于奚为卫国立了功，推辞封邑而请求赐予有等级规定的马饰。孔子认为还不如多给他些封邑，说：「只有器物和名号，不能擅自授给人，这是国君掌管的权柄。政权失去，国家也会随它一起失去。」卫君等着孔子主持政事，孔子想先端正名号，认为「名号不正，老百姓就不知手脚往哪儿放」。繁缨只是小物件，孔子却吝惜，不肯随便给；端正名号看似细务，孔子却要先做。同样是因为一旦名号和器物的等级弄乱了，上下就失去了彼此维系的凭据。</p><p>事情无不从细微之处兴起，到明显时定形。圣人考虑得长远，因此能谨慎发现细小的变化并加以处理；一般人见识浅近，总要等到问题显现才去挽救。在问题细微时治理，花的力气少，成效却大；在问题显著时挽救，即使竭力也为时过晚。《易》说：「脚下踩到霜，坚冰就要来了。」《尚书》说：「一两日之间，就有万般事变的微小征兆。」说的就是这类情况。所以说，地位的区分最要紧的是称号。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">周室微弱何以居天下之上</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>呜呼！幽、厉失德，周道日衰，纲纪散坏，下陵上替，诸侯专征，大夫擅政，礼之大体，什丧七八矣。然文、武之祀犹绵绵相属者，盖以周之子孙尚能守其名分故也。何以言之？</p><p>昔晋文公有大功于王室，请隧于襄王，襄王不许，曰：「王章也，未有代德而有二王，亦叔父之所恶也。不然，叔父有地而隧，又何请焉？」文公于是乎惧而不敢违。是故以周之地，则不大于曹、滕；以周之民，则不众于邾、莒。然历数百年，宗主天下，虽以晋、楚、齐、秦之强不敢加者，何哉？徒以名分尚存故也。</p><p>至于季氏之于鲁、田常之于齐、白公之于楚、智伯之于晋，其势皆足以逐君而自为，然而卒不敢者，岂其力不足而心不忍哉？乃畏奸名犯分而天下共诛之也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">幽、厉：</span>周幽王、周厉王。此处并举衰乱之主，语序并非年表。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">下陵上替：</span>臣下凌越上位者，上位者权势衰替。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">请隧：</span>请以斜向墓道送棺入葬，礼属天子。事见《左传·僖公二十五年》，较详叙述见《国语·周语中》。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">叔父：</span>周天子称同姓诸侯的礼貌称谓。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">奸名：</span>奸，侵犯。意为冒犯名号所表明的秩序。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，周幽王、周厉王失德，周朝的政治秩序渐渐衰落，纲纪散乱。下属欺凌上级，上级的权势衰退。诸侯擅自征伐，大夫把持政事，礼的根本已经丢了十成中的七八成。可是周文王、周武王的祭祀依然延绵不绝，大约正因为周室子孙还能守住所剩的名分。怎么知道的呢？</p><p>从前晋文公对周王室有大功，向周襄王请求采用隧道入葬的礼制，襄王没有答应，说：「这是天子的典章。没有继替周室的德业却出现两位天子，也是叔父您所厌恶的。如果不是这样，叔父手里有国土，自可以修隧入葬，又何必来请求呢？」晋文公于是畏惧，不敢违越。因此，周朝的地盘并不比曹国、滕国大；周朝的人口，也不比邾国、莒国的多。可是它历时几百年，仍居天下诸侯之上，即使晋、楚、齐、秦这样强大的国家也不敢凌驾于它。这是什么缘故？只是因为名分还在。</p><p>至于鲁国的季氏、齐国的田常、楚国的白公、晋国的智伯，他们的势力都足以逐走自己的国君，由自己代立，可到底不敢这样做。难道是势力不足或心里不忍吗？只是怕自己冒用名号、侵犯名分，被天下人共同讨伐啊。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">三家得列诸侯与天子的责任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今晋大夫暴蔑其君，剖分晋国，天子既不能讨，又宠秩之，使列于诸侯，是区区之名分，复不能守而并弃之也。先王之礼，于斯尽矣。</p><p>或者以为当是之时，周室微弱，三晋强盛，虽欲勿许，其可得乎？是大不然。夫三晋虽强，苟不顾天下之诛，而犯义侵礼，则不请于天子而自立矣。不请于天子而自立，则为悖逆之臣，天下苟有桓、文之君，必奉礼义而征之。今请于天子，而天子许之，是受天子之命而为诸侯也，谁得而讨之？故三晋之列于诸侯，非三晋之坏礼，乃天子自坏之也。</p><p>呜呼！君臣之礼既坏矣，则天下以智力相雄长，遂使圣贤之后为诸侯者，社稷无不泯绝，生民之类糜灭几尽，岂不哀哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">20　</span><span class="note-term">宠秩：</span>赐以荣宠与爵位。秩，规定的品秩。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">三晋：</span>原晋国魏、赵、韩三家。三家在周威烈王二十三年（前403）受封，晋国余存的君位在此后仍延续了一段时间。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">桓、文：</span>齐桓公、晋文公，春秋霸主。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">雄长：</span>以强者身份做首领，这里指争当霸主。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">社稷：</span>土神与谷神的祭坛，借指一国的政治存续。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今晋国大夫横暴轻蔑国君，瓜分晋国。天子既没能讨伐他们，又以官爵优待他们，使他们成为诸侯。原先只剩下的那么一点名分，如今也守不住，索性都丢掉了。先王的礼到这里就断绝了。</p><p>有人说，那时周王室弱小，韩、赵、魏强盛，即使周室不想答应，能办到吗？这种说法大不对。三家即使强大，倘若敢不顾天下讨伐，违犯礼义，也就不必请求天子，自己立为诸侯了。不请天子而自立，便成了叛逆之臣。天下只要还有齐桓公、晋文公这样的君主，必会奉礼义去讨伐他们。如今他们向天子请命，天子答应了，那么他们是奉天子的命令做诸侯，谁还能讨伐他们？所以，三家成为诸侯，并不是三家破坏了这条礼，而是天子自己破坏了它。</p><p>唉，君臣的礼既然败坏，天下便用智谋和强力彼此争胜称雄。于是那些世代为诸侯的圣贤后裔，国统无不泯灭，百姓也凋残得几至殆尽，怎能不让人悲哀啊！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>取《资治通鉴》四部丛刊本卷一《周纪一》识典古籍录文，完整收录威烈王二十三年条后首段「臣光曰」，由「臣闻天子之职」至「岂不哀哉」。开头编年记事及下文三家灭智氏经过供原书查阅。编者按论证分节，转简体，通行字「晋」取代底本所录异体「𣈆」。</p><p>与《资治通鉴补正》影印录字、「三家分晋」《通鉴纪事本末》转录对照。使用底本「莫敢不奔走而服役者」，《资治通鉴补正》影印检索文本该处作「其势不得不奔走而服役者」，本册保留底本的「敢」字和礼义约束语气。录文「苟不顾天下之诛」与末段的问答是司马光的推演；周室承认三家为诸侯这一可考事件与他对天子责任的判断应连读而分别理解。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK029/chapter/SBCK029_2">《资治通鉴》卷一《周纪一》</a>：四部丛刊本录文，正文底本</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/2/29/SSID-12461225_%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91%E8%A3%9C%E6%AD%A3_1.pdf">《资治通鉴补正》卷一影印本</a>：对照开篇录字</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/1/1d/NLC892-411999011942-2917_%E9%80%9A%E9%91%92%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB_%E7%AC%AC1%E5%86%8A.pdf">《通鉴纪事本末》卷一「三家分晋」影印本</a>：对照开篇史论转引</li><li><a href="https://zh.wikisource.org/zh-hant/%E5%8F%B2%E8%A8%98/%E5%8D%B7015">《史记》卷十五《六国年表》</a>：查司马迁对战国起点的处理及诸国纪年</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

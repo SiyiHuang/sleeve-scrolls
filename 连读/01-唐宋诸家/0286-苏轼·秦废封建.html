@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="苏轼"/>
+<title>秦废封建 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">秦废封建</h1>
+  <p class="book-meta">北宋　苏轼<span class="book-subtitle">《东坡志林》卷五 · 论古</span></p>
+  <p class="book-intro">苏轼赞同秦统一后采用郡县制，认为制度产生和变化有其时势。他把世袭封国与争位联系起来，并指出汉初反对恢复六国、后来又封立诸王的矛盾。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>始皇朝廷议置诸侯</span></a></li><li><a href="#section-002"><span>圣人能把握时势</span></a></li><li><a href="#section-003"><span>封国与继承之争</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">始皇朝廷议置诸侯</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦初并天下，丞相绾等言：“燕、齐、荆地远，不置王无以镇之，请立诸子。”始皇下其议，群臣皆以为便。廷尉斯曰：“周文、武所封子弟同姓甚众，然后属疏远，相攻击如仇雠，诸侯更相诛伐，天子不能禁止。今海内赖陛下神灵，一统皆为郡县，诸子功臣以公赋税重赏赐之，甚足易制。天下无异意，则安宁之术也，置诸侯不便。”始皇曰：“天下共苦战斗不休，以有侯王。赖宗庙天下初定，又复立国，是树兵也，求其宁息，岂不难哉！廷尉议是。”分天下为三十六郡，郡置守、尉、监。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">封建：</span>分封诸侯，封国及其名位可以世袭。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">属疏远：</span>宗族血缘关系随着世代逐渐疏远。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">树兵：</span>留下兴兵争斗的根由。郡设守管行政，尉管军事，监负责监察。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦刚兼并天下，丞相王绾等人说：“燕、齐、楚离得远，不在那里封王就无法镇守，请分封陛下的儿子。”始皇把意见交给群臣讨论，群臣都认为这样方便。廷尉李斯说：“周文王、武王封了许多同姓子弟，后来亲属关系疏远，彼此像仇敌一样攻击，诸侯相继征讨，天子制止不了。如今天下仰赖陛下神威统一，所有地方都实行郡县制。用国家赋税厚赏诸子和功臣，足以管束他们。天下没有异心，这才是安定之道。分封诸侯不妥。”始皇说：“天下同受战斗不停之苦，正是因为有诸侯王。仰赖祖先庇佑，天下刚刚安定，又去设立封国，就等于种下战争。想让争斗止息，难道不难吗？廷尉说得对。”秦把天下划为三十六郡，每郡置郡守、郡尉和监官。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">圣人能把握时势</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>苏子曰：圣人不能为时，亦不失时。时非圣人之所能为也，能不失时而已。三代之兴，诸侯无罪，不可夺削，因而君之虽欲罢侯置守，可得乎？此所谓不能为时者也。周衰，诸侯相并，齐、晋、秦、楚皆千馀里，其势足以建侯树屏。至于七国皆称王，行天子之事，然终不封诸侯，不立强家世卿者，以鲁三桓、晋六卿、齐田氏为戒也。久矣，世之畏诸侯之祸也，非独李斯、始皇知之。始皇既并天下，分郡邑，置守宰，理固当然，如冬裘夏葛，时之所宜，非人之私智独见也，所谓不失时者，而学士大夫多非之。汉高帝欲立六国后，张子房以为不可，世未有非之者，李斯之论与子房何异？世特以成败为是非耳。高帝闻子房之言，吐哺骂郦生，知诸侯之不可复，明矣。然卒王韩、彭、英、卢，岂独高帝，子房亦与焉。故柳宗元曰：“封建非圣人意也，势也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">建侯树屏：</span>分封诸侯，使之成为屏障。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">三桓、六卿、田氏：</span>各自把持鲁、晋、齐国政的世族。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">吐哺骂郦生：</span>张良反对恢复六国后裔，刘邦吐出口中食物，斥责建议封六国的郦食其。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">韩、彭、英、卢：</span>韩信、彭越、英布、卢绾，汉初所封异姓王。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>苏子说：圣人无法凭空造出时势，也不会错过时势。时势不是圣人能造就的，圣人只能不失去时机。夏商周三代兴起时，诸侯没有罪过，不能剥夺他们的封国，新王朝只好承继原有封国而居其上。即使想取消侯国、任命郡守，能办到吗？这就是所谓无法创造时势。周室衰微后，诸侯吞并彼此，齐、晋、秦、楚各有千里之地，势力足可分封诸侯作为屏障。到了战国七国都称王，做起天子才能做的事，终于没有分封诸侯，也没有设立掌权大族和世袭卿士，因为他们把鲁三桓、晋六卿和齐田氏的事当成教训。世人畏惧诸侯造成祸乱已经很久，绝非只有李斯、始皇知道。始皇统一天下后，划分郡县、任命郡守县宰，本来就合情合理，如同冬天穿皮衣、夏天穿葛衣，各合其时。这并非某一个人的聪明和独到见识，正是善于把握时势，可是许多读书人和士大夫反而指责这种选择。汉高帝想复立六国后裔，张子房认为不可以，世人并不指责张子房。李斯的主张与张子房有什么不同？世人只是拿成败来判定是非罢了。汉高帝听了子房的话，吐出嘴里的饭去骂郦食其，显然知道诸侯不可复立，却终于封了韩信、彭越、英布、卢绾为王。这难道只是高帝的主意？子房也参与其间。所以柳宗元说：“封建并非圣人有意为之，乃是时势所致。”</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">封国与继承之争</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔之论封建者，曹元首、陆机、刘颂，及唐太宗时魏徵、李百药、颜师古，其后有刘秩、杜佑、柳宗元。宗元之论出，而诸子之论废矣，虽圣人复起，不能易也。故吾取其说而附益之，曰：凡有血气必争，争必以利，利莫大于封建。封建者，争之端而乱之始也。自书契以来，臣弑其君，子弑其父，父子兄弟相贼杀，有不出于袭封而争位者乎？自三代圣人以礼乐教化天下，至刑措不用，然终不能已篡弑之祸。至汉以来，君臣父子相贼虐者，皆诸侯王子孙，其馀卿大夫不世袭者，盖未尝有也。近世无复封建，则此祸几绝。仁人君子，忍复开之欤？故吾以为李斯、始皇之言，柳宗元之论，当为万世法也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">曹元首：</span>三国魏曹冏，字元首，有《六代论》。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">书契：</span>以文字记事的时代。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">刑措不用：</span>把刑罚搁置起来不用，形容政治清明。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>过去讨论封建的人，包括曹元首、陆机、刘颂，以及唐太宗时的魏徵、李百药、颜师古，其后还有刘秩、杜佑、柳宗元。柳宗元的论说出来后，其他诸家的说法可以搁下了，哪怕圣人再世，也改不了这一判断。因此我采用他的说法再加以补充：凡有血气的都会争，所争必为利益，最大的利益莫过于一个封国。封建就是争夺的端由和祸乱的开头。自从有文字记事以来，臣杀君、子杀父、父子兄弟相杀，有不是因为继承封国、争夺位置而起的吗？从三代起，圣人用礼乐教化天下，甚至可以把刑罚搁置不用，终究制止不了篡位弑君的祸患。汉代以来，君臣父子互相残害的，都是诸侯王的子孙，那些不能世袭的卿大夫，大概没有发生过此类事。近世不再实行封建，这种祸患几乎绝迹。有仁德的君子忍心再次开启这种祸患吗？所以我认为李斯和秦始皇的主张、柳宗元的论说，应当成为长久遵循的法则。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据维基文库《东坡志林》卷五录文，参校明焦竑评本。“封建”在本文中专指封邦建国、诸侯世袭。末段有关君臣父子相残的概括是苏轼用以论证的判断。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E6%9D%B1%E5%9D%A1%E5%BF%97%E6%9E%97/%E5%8D%B7%E4%BA%94#%E7%A7%A6%E5%BB%A2%E5%B0%81%E5%BB%BA">维基文库录文｜《东坡志林·秦废封建》</a>：原文底本</li><li><a href="https://www.shidianguji.com/zh/book/NGJ89241199902079142293/chapter/1ln2dzvvaemnm">明焦竑评本｜《东坡先生志林》卷五</a>：异本核校，在线识读中的评语及错行未入正文</li><li><a href="https://zh.wikisource.org/wiki/史記/卷006">《史记·秦始皇本纪》</a>：本文首段所叙封建之议</li><li><a href="https://zh.wikisource.org/wiki/封建論">柳宗元《封建论》</a>：苏轼直接援引并补充的论说</li><li><a href="https://zh.wikisource.org/wiki/史記/卷055">《史记·留侯世家》</a>：张良阻止复立六国后裔</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

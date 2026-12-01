@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="皮日休"/>
+<title>原弈 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+@font-face {font-family:"Reading Han";src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+471F;font-display:swap;}
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">原弈</h1>
+  <p class="book-meta">唐　皮日休<span class="book-subtitle">《皮子文薮》卷三 · 十原</span></p>
+  <p class="book-intro">皮日休以争胜所需的计谋推论围棋的来历，质疑“尧教丹朱”之说，并从战国纵横之士的行事方式推测它的起源。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>棋局上何以求胜</span></a></li><li><a href="#section-002"><span>尧会以争诈教子吗</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">棋局上何以求胜</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>问弈之原于或人。或人曰：“尧教丹朱征，丹朱之为是，信固有其道焉。”皮子曰：“夫弈之为艺也，彼谋既失，我谋先之；我智既亏，彼智乘之，害也。欲利其内，必先攻外；欲取其远，必先攻近，诈也。胜之势，不城池而金汤焉；负之势，不兵甲而奔北焉。胜不让负，负不让胜，争也。存此免彼，得彼失此，如苏秦之合从、陈轸之游说，伪也。若然者，不害则败，不诈则亡，不争则失，不伪则乱，是弈之必然也。虽弈秋荐出，必用吾言焉。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">弈、丹朱：</span>弈指围棋。丹朱为尧的儿子，古代有尧创棋教子的传说。篇首“尧教丹朱征”有不同断读，今译依《全唐文》将“征”属上，理解为教他征伐。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">城池、金汤：</span>城池指城墙与护城河。金汤为金城汤池的省称，喻防守牢固。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">奔北：</span>败逃，北作败解。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">合从：</span>即合纵，战国纵横家联络诸国结盟的活动。苏秦和陈轸均以外交游说知名。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">弈秋：</span>古代著名棋手，见《孟子·告子上》。“荐出”在这里指一再出现。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我向一人问起围棋的起源。那人说：“尧教丹朱怎样征伐，丹朱于是做了这件事。这个说法确有它的道理。”皮日休说：“说到围棋这门技艺，对手的谋略失误，我就在谋略上抢先一步；我的智计有欠缺，对手便乘虚而入，这是损害对方。想在里边占利，先攻外面；想拿到远处，先攻近处，这是使对方无法料到实意的诈术。占胜势的一方，没有城墙和护城河却固若金城汤池；落败的一方，不见刀兵却逃窜溃退。占上风的不肯让步，居下风的也不肯相让，这就是争。保住此处，放过彼处，取了彼处，舍去此处，就像苏秦约众国合纵、陈轸奔走游说一样，这就是权术之伪。照这么看，不损对方就会败，不用诈就会亡，不争就要失，不用权术就会乱，这是下棋必然的道理。即便弈秋这样的高手再三出现，也一定用得上我说的这些。”</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">尧会以争诈教子吗</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>“尝试论之，夫尧之有仁义礼智信，性也，如生者必能用手足、任耳目者矣。岂区区出其纤谋小智，以著其术、用争胜负哉？尧之世，三苗不服。以尧之仁、苗之慢，尧兵而熠之，犹罗人杀鸺鹠、渔人烹鲲鲕者矣。尧不忍加兵，而以命舜；舜不忍伐，而敷之文德，然后有苗格焉。以有苗之慢，尚不加兵，岂能以害诈之心、争伪之智用为战法，教其子以伐国哉？则弈之始作，必起自战国，有害诈争伪之道，当从横者流之作矣。岂曰尧哉？岂曰尧哉？”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">三苗、有苗：</span>古书中对同一族群的两种称谓。本段参照《尚书·大禹谟》有苗归服的叙事展开，两篇的情节安排有所不同。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">罗人、鸺鹠：</span>罗人用网捕鸟。鸺鹠（xiū liú）是小型的鸮类。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">鲲鲕：</span>鲲在此为鱼苗、小鱼，鲕（ér）可指鱼卵或鱼苗。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">敷之文德、有苗格：</span>敷为施布，格为来至，此处指有苗归服。文德与动用武力相对。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">从横者流：</span>纵横家一类的人。作者据下棋的策略与纵横之术相似，对围棋的起源作推测。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>“试来论一论，尧具有仁、义、礼、智、信，是他的本性，就像人一生下来，自然会用手足、运用耳目。难道他还用出些小谋小智，来彰显技巧、争个胜负吗？尧在世时，三苗不服。凭尧的仁德，遇到三苗的怠慢，如果出兵剪除他们，也容易得如同捕鸟人杀一只鸺鹠、捕鱼人煮几条小鱼。尧不忍动兵，把这事交给舜。舜也不忍征讨，便推行礼乐文德，然后有苗来归服。遭到有苗那样的怠慢尚且不动兵，他怎会把损人、欺诈的心思，把争斗、权伪的智计用作战法，教儿子征讨别国呢？那么围棋的创制一定起自战国。有这种相害、使诈、相争、用伪之道，应是纵横家一流人物创造的。怎么能说是尧呢？怎么能说是尧呢？”</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以四部丛刊景湘潭袁氏藏明刊本《皮子文薮》卷三为底本，校以四库本和《全唐文》。原文保留全篇，分段并加现代标点，采用简体字。</p><p>篇题从四部丛刊本作“原弈”，四库本和《全唐文》有作“原奕”者。四部丛刊本“䜟谋”参四库本和《全唐文》取“纤谋”；“由罗人杀鸺鹠”中的“由”借作“犹”，按通行字录入。下句有缺损，据《全唐文》录“渔人烹鲲鲕”。各古本“兵而熠之”均有字义疑难，原文保留，译作出兵剪除。</p><p>小标题、随文注与今译为本阅读版所加。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E7%9A%AE%E5%AD%90%E6%96%87%E8%97%AA_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%B8%89">四部丛刊本《皮子文薮》卷三</a>：景湘潭袁氏藏明刊本，本篇底本。</li><li><a href="https://zh.wikisource.org/wiki/%E7%9A%AE%E5%AD%90%E6%96%87%E8%97%AA_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B703">四库全书本《皮子文薮》卷三</a>：据相应篇题核对首尾和关键字句。</li><li><a href="https://zh.wikisource.org/wiki/%E5%85%A8%E5%94%90%E6%96%87/%E5%8D%B70798">《全唐文》卷七九八·十原</a>：参校录文与句读。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

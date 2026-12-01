@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陆贽"/>
+<title>均节赋税恤百姓六条 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">均节赋税恤百姓六条</h1>
+  <p class="book-meta">唐　陆贽</p>
+  <p class="book-intro">唐德宗贞元十年（794），宰相陆贽条陈两税法实行后的弊病。在第一条中，他分析重税、逃亡、再次摊征怎样互相加重；其余各条论布帛税额、州县考绩、征期、义仓和地主私租。奏议列有绢价变化、茶税收入及京畿公税与私租的对比，反映陆贽在当时的具体判断。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>其一 · 租、调、庸如何各收其物</span></a></li><li><a href="#section-002"><span>其一 · 时弊与法弊</span></a></li><li><a href="#section-003"><span>其一 · 怎样确定税额</span></a></li><li><a href="#section-004"><span>其一 · 资产估税如何奖逃惩勤</span></a></li><li><a href="#section-005"><span>其一 · 旧额与各道异法相互加剧</span></a></li><li><a href="#section-006"><span>其一 · 定额、军税与物价三重压力</span></a></li><li><a href="#section-007"><span>其一 · 折估、进奉与重复征取</span></a></li><li><a href="#section-008"><span>其一 · 逃亡税额累压留户</span></a></li><li><a href="#section-009"><span>其一 · 先裁开支，停权宜军税</span></a></li><li><a href="#section-010"><span>其一 · 限进献，归余财于民</span></a></li><li><a href="#section-011"><span>其一 · 税物若不合用，不转罚纳户</span></a></li><li><a href="#section-012"><span>其一 · 按户口、地力和物产调整</span></a></li><li><a href="#section-013"><span>其二 · 谷帛由民生产，钱由官府铸造</span></a></li><li><a href="#section-014"><span>其二 · 计钱纳物将市价风险转给纳户</span></a></li><li><a href="#section-015"><span>其二 · 按地方所产定布帛实物额</span></a></li><li><a href="#section-016"><span>其二 · 问答一 · 军食、军衣与百官俸给</span></a></li><li><a href="#section-017"><span>其二 · 问答二 · 钱荒与货币调节</span></a></li><li><a href="#section-018"><span>其二 · 问答三 · 财用不足从何而来</span></a></li><li><a href="#section-019"><span>其二 · 量入为出</span></a></li><li><a href="#section-020"><span>其二 · 卫文公、汉文帝、唐太宗皆以节用致足</span></a></li><li><a href="#section-021"><span>其二 · 秦始皇、汉武帝、隋炀帝耗竭积蓄</span></a></li><li><a href="#section-022"><span>其二 · 节用的区别关乎存亡</span></a></li><li><a href="#section-023"><span>其三 · 州县竞招逃户，安居者反受累</span></a></li><li><a href="#section-024"><span>其三 · 户口增加未必是惠民的实绩</span></a></li><li><a href="#section-025"><span>其三 · 垦田、增税、早征各有反效</span></a></li><li><a href="#section-026"><span>其三 · 增户加税的考法伤到邻境</span></a></li><li><a href="#section-027"><span>其三 · 按税负减轻程度考绩</span></a></li><li><a href="#section-028"><span>其四 · 依各地蚕农时节定税期</span></a></li><li><a href="#section-029"><span>其五 · 应在灾前积粮</span></a></li><li><a href="#section-030"><span>其五 · 仓廪富足须惠及百姓</span></a></li><li><a href="#section-031"><span>其五 · 饥荒、借债和失去生业</span></a></li><li><a href="#section-032"><span>其五 · 税茶钱经地方和籴入义仓</span></a></li><li><a href="#section-033"><span>其五 · 使富不至侈、贫不至饥</span></a></li><li><a href="#section-034"><span>其六 · 食禄者与民争利的后果</span></a></li><li><a href="#section-035"><span>其六 · 京畿私租高达官税十至二十倍</span></a></li><li><a href="#section-036"><span>结奏 · 知百姓之艰，还须实行</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">其一 · 租、调、庸如何各收其物</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其一论两税之弊须有厘革</p><p>国朝著令，赋役之法有三：一曰租，二曰调，三曰庸。古者一井之地，九夫共之，公田在中，藉而不税。私田不善则非吏，公田不善则非民。事颇纤微，难于防检，春秋之际，已不能行。故国家袭其要而去其烦，丁男一人，授田百亩，但岁纳租粟二石而已。言以公田假人，而收其租入，故谓之租。古者任土之宜，以奠赋法。国家就因往制，简而一之，每丁各随乡土所出，岁输若绢若绫若絁，共二丈，绵三两。其无蚕桑之处，则输布二丈五尺，麻三斤，以其据丁户，调而取之，故谓之调。古者用人之力，岁不过三日，后代多事，其增十之。国家斟酌物宜，立为中制，每丁一岁定役二旬，若不役则收其庸，日准三尺，以其出绢而当庸直，故谓之庸。此三道者，皆宗本前哲之规模，参考历代之利害，其取法也远，其立意也深，其敛财也均，其域人也固，其裁规也简，其备虑也周。有田则有租有家则有调，有身则有庸。天下为家，法制均一，虽欲转徙，莫容其奸。故人无摇心，而事有定制。以之厚生，则不堤防而家业可久；以之成务，则不较阅而众寡可知；以之为理，则法不烦而教化行；以之成赋，则下不困而上用足。三代创制，百王是程，虽维御损益之术小殊，而其义则一也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">藉而不税：</span>借用农户劳力耕公田，不另从私田征税。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">丁男：</span>达到服赋役年龄的成年男子。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">租、调、庸：</span>租指谷物地租，调指按丁输纳乡土所产纺织品，庸指不服役时缴纳的替代品。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">絁：</span>絁（shī），质粗的丝织物。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">较阅：</span>加以核验清查。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>本朝颁布成法，赋役有三种，叫租、调、庸。古时候一井之田，由九户共耕，公田在中央，借用大家的劳力耕公田，不另收税。私田没种好，归过于官吏；公田没种好，归过于百姓。责任的分别繁细，难以防范检查，到春秋时已经不能施行。所以本朝承其要领，省其烦难，每名成年男子授田百亩，每年只缴租粟二石。等于把公田假借给人，再收租入，所以称为租。古时按各地土产确定赋制。本朝沿用旧制，加以统一简化，每丁按所居地方的出产，每年输绢、绫或粗绸共二丈，丝绵三两。不养蚕的地方，输布二丈五尺、麻三斤。按丁户调取，所以称为调。古时使用百姓的劳力，一年不超过三天，后代事务增多，加到十倍。本朝斟酌实际，立一折中的制度，每丁一年定服役二十日。不出役就收庸，每日折为三尺绢，因为出绢抵偿劳役的价值，所以叫作庸。这三种办法以先哲的规模为根本，参考历代的利害，取法长远，立意深，敛财均，能使人安住，条规简明，顾虑周全。有田便有租，有家便有调，有身便有庸。天下同属一家，法制一致，即使想迁徙也无空可钻，所以人没有动荡之心，政事有定制。用以厚养生计，不须严加防范，家业可以持久；用以兴办事务，不须另行核查，便可知道人户多少；用以治理，法令不烦而教化推行；用以立赋，百姓不困，国家也用度充足。夏、商、周创制，后来各王朝效法，掌控取舍的办法小有不同，义理则相同。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">其一 · 时弊与法弊</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>天宝季岁，羯胡乱华，海内波摇，兆庶云扰，版图隳于避地，赋法坏于奉军。建中之初，再造百度，执事者知弊之宜革，而所作兼失其源，知简之可从，而所操不得其要。旧患虽减，新沴复滋，救跛成痿，展转增剧。凡欲拯其积弊，须穷致弊之由，时弊则但理其时，法弊则全革其法，而又揆新校旧，虑远图难。规略未详悉，固不果行；利害非相悬，固不苟变。所为必当，其悔乃亡。若好革而不知原始要终，斯皆以弊易弊者也。至如赋役旧法，乃是圣祖典章，行之百年，人以为便。兵兴之后，供亿不恒，乘急诛求，渐隳经制，此所谓时之弊，非法弊也。时有弊而未理，法无弊而已更，埽庸调之成规，创两税之新制，立意且爽，弥纶又疏，竭耗编甿，日日滋甚。夫作法裕于人，未有不得人者也；作法裕于财，未有不失人者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">06　</span><span class="note-term">天宝季岁：</span>唐玄宗天宝末年，指安史之乱爆发前后。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">建中：</span>唐德宗年号。建中元年（780）定两税法。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">新沴、救跛成痿：</span>新生的祸害；治瘸腿反致瘫痪，喻改制反使情势恶化。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">编甿：</span>编户之民，甿读 méng。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>天宝末年，安禄山等作乱，国内震摇，百姓纷扰，为避兵祸而流散，户籍版图遭破坏，赋税常法也因供应军队而败坏。建中初再建各项制度，办事的人知道应革弊，但所为反而失了根本，知道可以从简，拿到手上又没抓住要领。旧患虽然减去，新患又生，像医治跛足反造成瘫痪，辗转加剧。要挽救积弊，须穷究它如何形成。是时势造成的，便治造成问题的时势；是法制造成的，才把法本身彻底改掉，还要新旧比照，从远处和难处考虑。谋划不是很详尽，便不急着实行；利害差别不够显著，便不草率去改。做法一定得当，后悔才能免去。一味好改而不懂追查起因、考虑后果，只是用一种弊病换另一种弊病。赋役旧法原是圣祖制订的典章，行了一百年，百姓认为便利。兵事起后，供给不再有定法，紧急时横征暴取，渐渐破坏旧制。这是时势造成的弊端，并非制度本身的毛病。时弊没有治理，无弊的成法倒先改了，扫除庸调的既成规制，创设两税，立意已有偏差，筹划又疏漏，百姓被耗竭的情形一天比一天严重。制定制度如果以使百姓宽裕为主，没有得不到人心的；以财物充裕为主，便没有不失人心的。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">其一 · 怎样确定税额</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>陛下初膺宝位，思致理平，诞发德音，哀痛流弊，念征役之烦重，悯烝黎之困穷，分命使臣，敷扬惠化。诚宜损上益下，啬用节财，窒侈欲以荡其贪风，息冗费以纾其厚敛。而乃搜摘郡邑，劾验簿书，每州各取大历中一年科率钱谷数最多者，便为两税定额。此乃采非法之权令，以为经制；总无名之暴赋，以立恒规。是务取财，岂云恤隐？作法而不以裕人拯病为本，得非立意且爽者乎！夫财之所生，必因人力，工而能勤则丰富，拙而兼惰则窭空。是以先王之制赋入也，必以丁夫为本，无求于力分之外，无贷于力分之内。故不以务穑增其税，不以辍稼减其租，则播种多；不以殖产厚其征，不以流寓免其调，则地著固；不以饬励重其役，不以窳怠蠲其庸，则功力勤。如是，然后能使人安其居，尽其力，相观而化，时靡遁心，虽有惰游不率之人，亦已惩矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">大历：</span>唐代宗年号（766—779）。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">科率：</span>科派征取。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">恤隐：</span>体恤百姓的困苦。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">力分：</span>一丁所应负担而力所能及的限度。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">窳怠：</span>懒惰懈怠。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>陛下初承大位，想使天下治理平定，发下旨意，痛悯长期积弊，想到征发繁重、黎民困穷，分命使臣去宣扬惠政。本应减省朝廷之用以补益百姓，节约用度，堵住奢侈的欲望以扫除贪风，停止无益开支以缓解沉重征收。可是实际却到各州县搜检，核验旧账簿，从各州大历年间的征收记录中选钱粮最多的一年，作为两税的定额。这等于把不合法的权宜命令变成常法，把无名的苛税加总变成常年制度。这样只在取财，哪能说是体恤百姓？制定制度不以纾民之病、使人宽裕为本，难道不是立意有偏差吗？财富必须靠人的劳力产生，手艺好又勤奋便丰足，拙劣又怠惰便穷空。因此先王制定赋税，以丁夫为根本，在能力份额之外不求取，在份额之内也不减免。所以不因勤耕而增加税，不因停耕而减少租，播种便多；不因增产增财而加征，不因出外寄居而免调，百姓便能安居一地；不因勤勉而加役，不因怠惰而免庸，百姓便勤力。如此才能让百姓安其居、尽其力，彼此观摩感化，没有逃走的念头；即便本来有游惰、不肯守法者，也受到警诫。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">其一 · 资产估税如何奖逃惩勤</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>两税之立，则异于斯，唯以资产为宗，不以丁身为本。资产少者则其税少，资产多者则其税多，曾不悟资产之中，事情不一：有藏于襟怀囊箧，物虽贵而人莫能窥；有积于场圃囷仓，直虽轻而众以为富；有流通蕃息之货，数虽寡而计日收赢；有庐舍器用之资，价虽高而终岁无利。如此之比，其流实繁，一概计估算缗，宜其失平长伪。由是务轻资而乐转徙者，恒脱于徭税，敦本业而树居产者，每困于征求。此乃诱之为奸，驱之避役，力用不得不弛，风俗不得不讹，闾井不得不残，赋入不得不阙。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">场圃囷仓：</span>场地园圃和储粮仓廪。囷（qūn），圆形的谷仓。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">算缗：</span>按钱贯计算征课。缗（mín）指穿钱的绳，亦用为计钱单位。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">蕃息、收赢：</span>增殖；得到利润。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">树居产：</span>置办并安定自己的家产。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>两税的办法与此不同，只以资产为准，不以丁身为本。资产少便税少，资产多便税多，却不想各种产业很不相同。有的藏在怀里、袋里和小箱里，东西虽贵，外人无从看见；有的堆在场圃和粮仓，价值虽低，大家却以为富；有的货物流通便会增值，总量虽不多，却日日有利；有的房舍器用，估价虽高，终年不生利润。这样的差别实在很多。一概估价折钱征税，当然失平并使欺诈滋长。于是资产轻便、爱迁移的人，往往能脱漏赋役；认真从事本业、置办家产的人，却屡受征敛之困。这是在诱人作弊、赶人逃役，劳动不得不怠弛，风俗不得不浇薄，乡里不得不衰残，税入也不得不短缺。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">其一 · 旧额与各道异法相互加剧</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>复以创制之首，不务齐平，但令本道本州各依旧额征税。军兴已久，事例不常，供应有烦简之殊，牧守有能否之异，所在徭赋，轻重相悬。既成新规，须惩积弊，化之所在，足使无偏，减重分轻，是将均济。而乃急于聚敛，惧或蠲除，不量物力所堪，唯以旧额为准。旧重之处，流亡益多；旧轻之乡，归附益众。有流亡，则已重者摊征转重；有归附，则已轻者散出转轻。高下相倾，势何能止。又以谋始之际，不立科条，分遣使臣，凡十馀辈，专行其意，各制一隅。遂使人殊见，道异法，低昂不类，缓急不伦。逮至复命于朝，竟无类会裁处，其于蹖驳，胡可胜言。利害相形，事尤非便，作法而不以究微防患为虑，得非弥纶又疏者乎！立意且爽，弥纶又疏，凡厥疲人，已婴其弊。就加保育，犹惧不支，况复亟缭棼丝，重伤宿痏，其为扰病，抑又甚焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">摊征：</span>把逃亡户欠额摊到仍住当地者身上。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">类会：</span>分类汇总会商。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">蹖驳：</span>参差驳杂。蹖（chōng）。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">棼丝、宿痏：</span>乱丝；旧伤创。痏（wěi）。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再者，新制初创时没有务求齐平，只令各道各州照过去的定额征收。出兵已久，事情没有定例，供应有繁有简，州县长官的本领有高有下，各地赋役轻重悬殊。既建新法，本应防止积弊，使施行处不再有偏重，减重分轻以求均济。实际却急着聚敛，唯恐税额减免，不看当地人口和物力能不能担负，只以旧额为准。原来税重的地方，逃亡愈多；原来税轻的地方，迁入愈众。有人流亡，留下的人分担欠额，税由重而更重；有人迁入，分摊数变小，税由轻而更轻。高下这样彼此牵动，怎么能停？再说开始谋划时未先立共同的细则，分遣的使者十多人，各凭己意，各制一方。人各有见、道各有法，轻重不一、缓急不同。等回朝复命时，竟没有汇总裁定，各种参差驳乱，怎么说得尽？比较这些利害，事情尤其不便。制法没有考虑查察细微、预防祸患，难道不算筹划疏漏吗？立意既偏，规划又疏，困疲的百姓已经受到损害；即便再加保养，尚怕不能支持，何况还急切地把乱丝缠得更乱，在旧伤上再加重伤，扰害当然更严重。</p></div>
+  </section>
+  <section class="section" id="section-006">
+    <h2 class="section-heading">其一 · 定额、军税与物价三重压力</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>请为陛下举其尤者六七端，则人之困穷固可知矣。大历中，纪纲废弛，百事从权，至于率税少多，皆在牧守裁制。邦赋既无定限，官私惧有阙供，每至征配之初，例必广张名数，以备不时之命。且为施惠之资。应用有馀，则遂减放。增损既由郡邑，消息易协物宜，故法虽久刓，而人未甚瘁。及总杂征虚数，以为两税恒规，悉登地官，咸系经费，计奏一定，有加无除，此则人益困穷，其事一也。本惩赋敛繁重，所以变旧从新，新法既行，已重于旧。旋属征讨，国用不充，复以供军为名，每贯加征二百，当道或增戎旅，又许量事取资，诏敕皆谓权宜，悉令事毕停罢。息兵已久，加税如初。此则人益困穷，其事二也。定税之数，皆计缗钱，纳税之时，多配绫绢。往者纳绢一匹，当钱三千二三百文，今者纳绢一匹，当钱一千五六百文，往输其一者，今过于二矣。虽官非增赋，而私已倍输，此则人益困穷，其事三也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">23　</span><span class="note-term">地官：</span>本指《周礼》地官，这里借指管理户籍赋税的官署。</p>
+      <p class="note"><span class="note-index">24　</span><span class="note-term">每贯加征二百：</span>每一贯税钱另征二百文。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">缗钱、配绫绢：</span>按钱贯立额，实纳时配征绫绢。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>请为陛下举六七件尤其严重的事，百姓的困穷就可知道。大历年间纪纲废弛，百事权宜而行，赋税多少由州郡长官裁处。国赋没有限额，上下怕不能供应，每到摊征之初，总把名额开得很大，以备不时之命，也好作为以后给百姓减免的余地。用后有剩余，便予减免。增减出自州县，收放较易符合实际，因此办法虽久行而残缺，百姓却还没有极其困疲。等到把杂征的虚额并入两税常法，全部登录主管赋税的官署，系于国用，奏定后只增不减，这是第一项使人愈穷的事。本要制止赋税繁重，所以变旧从新；新法一施行，已比旧法更重。恰又遇上出征，国用不足，便以供军名义每贯加两百文；本道如增兵，也准其视事取用。诏敕一律说只是权宜，事完停征。可是战事早停，加税依旧，这是第二件。定税都按钱算，纳税时却多收绫绢。过去一匹绢折三千二三百文，如今只折一千五六百文，原先交一匹的，现在交两匹还不够。官府虽没增加明定的税额，民户实际上已加倍缴交，这是第三件。</p></div>
+  </section>
+  <section class="section" id="section-007">
+    <h2 class="section-heading">其一 · 折估、进奉与重复征取</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>诸州税务，送至上都，度支颁给群司，例皆增长本价，而又缪称折估抑使剥征，奸吏因缘，得行侵夺，所获殊寡，所据殊多。此则人益困穷，其事四也。税法之重若是，既于已极之中，而复有奉进宣索之繁，尚在其外。方岳颇拘于成例，莫敢阙供；朝典又束以彝章，不许别税。绮丽之饰，纨素之饶，非从地生，非自天降，若不出编户之筋力膏髓，将安所取哉。于是有巧避微文，曲承睿旨，变征役以召雇之目，换科配以和市之名，广其课而狭偿其庸，精其入而粗计其直。以召雇为目而捕之，不得不来；以和市为名而迫之，不得不出。其为妨抑，特甚常徭。此则人益困穷，其事五也。大历中，非法赋敛，急备供军，折估宣索进奉之类者，既并收入两税矣。今于两税之外，非法之事，复又并存。此则人益困穷，其事六也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">26　</span><span class="note-term">折估：</span>将实物折算为价格，此处讥官司假借折估另征。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">奉进、宣索：</span>地方进献、朝廷传旨索求。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">召雇、和市：</span>本指招雇和交易购买，此处批其名义自愿，实际强制。</p>
+      <p class="note"><span class="note-index">29　</span><span class="note-term">纨素：</span>洁白精细的丝织物。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>各州税物送到京城，度支分给各官署，照例提高账面价格，又虚称折估，向地方压迫追征；奸吏借机侵夺，公家所得很少，借此多取的却很多。这是第四件。税法已经沉重至极，额外又有繁多的进贡和索求。地方长官被成例拘束，不敢不供；朝廷又有明文，不准另征。锦绮的装饰、精绢的丰富，既不会从地上生出，也不会从天下降，不从编户百姓身上榨取，到哪里取？于是出现巧妙规避律文、曲折奉承旨意的做法，徭役换成招募工人的名目，摊派换成公家购买的名目，工作多、给付的工值少，所收的物品挑精的，计算价钱时却估得低。用招募的名目抓人，人不能不来；用购买的名目逼迫，人不能不拿出来。这种妨害比通常徭役更严重，是第五件。大历年间为紧急军需所行的非法征敛，折估、宣索、进奉之类，已经并入两税。如今在两税之外，原来的非法做法又同时存在，这是第六件。</p></div>
+  </section>
+  <section class="section" id="section-008">
+    <h2 class="section-heading">其一 · 逃亡税额累压留户</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>建中定税之始，诸道己不均齐，其后或吏理失宜，或兵赋偏重，或疠疾锺害，或水旱荐灾，田里荒芜，户口减耗。牧守苟避于殿责，罕尽申闻，所司姑务于取求，莫肯矜恤。遂于逃死阙乏税额，累加见在疲甿。一室已空，四邻继尽，渐行增广，何由自存。此则人益困穷，其事七也。自至德讫于大历，二十年馀，兵乱相乘，海内罢弊。幸遇陛下绍膺宝运，忧济生灵，诞敷圣谟，痛矫前弊，重爱人节用之旨，宣轻徭薄赋之名。率土烝黎，感涕相贺，延颈企踵，咸以为太平可期。既而制失其中，敛从其重，颇乖始望，已沮群心。因之以兵甲，而烦暴之取转加；继之以献求，而静约之风浸靡。臣所知者，才梗槩耳，而人益困穷之事，已有七焉，臣所不知，何啻于此。陛下倘追思大历中所闻人间疾苦，而又有此七事，重增于前，则人之无聊，不问可悉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">30　</span><span class="note-term">疠疾、荐灾：</span>疫病；灾害接连发生。</p>
+      <p class="note"><span class="note-index">31　</span><span class="note-term">殿责：</span>因考核居末受到责罚。</p>
+      <p class="note"><span class="note-index">32　</span><span class="note-term">见在：</span>仍然在册、在当地者。</p>
+      <p class="note"><span class="note-index">33　</span><span class="note-term">无聊：</span>无所依靠，无法生活。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>建中定税之初，各道已不均齐。其后有的吏治失当，有的军赋偏重，有的染上疫病，有的连遭水旱，田园荒芜，户口也减少。州郡长官只想免受考核惩罚，少肯详实上报；主管机关只求取足，不肯怜恤。逃亡或死亡者缺交的税额，便一再加到仍在当地的困苦民户身上。一家已空，四邻接着被耗尽，逐渐推开，这些人如何活得下去？这是第七件。自至德到大历，二十多年兵乱相接，天下疲敝。幸而遇陛下继承大统，忧心救护百姓，颁布善政，痛切纠正前弊，强调爱民节用，宣告减轻徭役与赋税。普天下百姓感动流泪、彼此庆贺，伸颈踮足，盼着太平很快能来。结果新制偏离折中，征敛从重，大违起初所盼，已经沮丧众心。接着兵事一来，繁苛的征取愈加严厉；再有进献、索求，清静简约的作风渐渐消失。臣只知道大概，使百姓更穷的事已数出七件；臣不知道的，何止这些。陛下如果回想大历年间听过的民间疾苦，再加上这七件重压，百姓无以生活，不问也可明白。</p></div>
+  </section>
+  <section class="section" id="section-009">
+    <h2 class="section-heading">其一 · 先裁开支，停权宜军税</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>昔鲁哀公问于有若曰：“年饥，用不足。如之何？”有若对曰：“盍彻乎！”哀公曰：“二吾犹不足，如之何其彻也？”有若曰：“百姓足，君孰与不足；百姓不足，君孰与足？”孔子曰：“有国有家者，不患寡而患不均，不患贫而患不安。盖均而无怨，节而无贫，和而无寡，安而无倾。”汉文恤患救灾，则命郡国无来献。是以人为本，以财为末，人安则财赡，本固则邦宁。今百姓艰穷，非止不足；税额类例，非止不均；求取繁多，非止来献；诚可哀悯，亦可忧危。此而不图，何者为急？圣情重慎，每戒作为，伏知贵欲因循，不敢尽求厘革，且去其太甚，亦足小休。望令所司与宰臣参量，据每年支用色目中，有不急者、无益者罢废之；有过制者、广费者减节之。遂以罢减之资，回给要切之用。其百姓税钱，因军兴每贯加征二百者，下诏停之，用复其言。俾人知信，下之化上，不令而行。诸道权宜加征，亦当自请蠲放，如是，则困穷之中，十缓其二三矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">34　</span><span class="note-term">盍彻乎：</span>为什么不用彻法？彻是古代赋税制度，通常解作取十分之一。</p>
+      <p class="note"><span class="note-index">35　</span><span class="note-term">二：</span>取十分之二。</p>
+      <p class="note"><span class="note-index">36　</span><span class="note-term">蠲放：</span>减免。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>昔日鲁哀公问有若：“荒年国用不足，怎么办？”有若说：“何不用十分取一的彻法？”哀公说：“取十分之二还不足，怎么用彻法？”有若说：“百姓充足了，君主能和谁一道不足？百姓不足，君主能和谁一道充足？”孔子说：“有国有家者，不忧少而忧不均，不忧贫而忧不安。均便无怨，节便无贫，和便不觉少，安便不倾覆。”汉文帝忧心灾难，下令郡国不要送进献。这是以人为本、以财为末，人安则财足，根本坚固国家才安宁。今百姓艰穷，不仅是不足；税额诸例不仅是不均；征求纷繁，也不止进献。确实可怜，情势也可忧，若还不谋解决，什么事才急？陛下心思慎重，对举措常怀戒惧，臣知道您贵在沿旧，不敢求尽行改革，先去过甚的弊病，也能使民稍歇。请令有关官司与宰臣参酌每年支用名目，停废不急、无益的，节减逾制、花费过大的，用减下的财物转给要紧处。百姓的税钱，因军兴每贯加二百文的，请下诏停征，兑现原话。使民知道朝廷可信，下面受上面影响，不必再下令也肯从行。各道权宜加征的，也应自行奏请免去。这样，十分困穷中，可减轻二三分。</p></div>
+  </section>
+  <section class="section" id="section-010">
+    <h2 class="section-heading">其一 · 限进献，归余财于民</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>供御之物，各有典司，任土之宜，各有常贡。过此以往，复何所须？假欲崇饰燕居，储备赐与，天子之贵，宁忧乏财。但敕有司，何求不给，岂必旁延进献，别徇营求。减德市私，伤风败法，因依纵扰，为害最深。陛下临御之初，已宏清净之化，下无曲献，上绝私求。近岁以来，稍渝前旨，今但涤除流误，振起圣猷，则淳风再兴，贿道中寝。虽有贪饕之辈，曷由复肆侵渔，州郡羡财，亦将焉往？若不上输王府，理须下纾疲人，如是，则困穷之中，十又缓其四五矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">37　</span><span class="note-term">供御、常贡：</span>供宫廷使用；各地按成规上贡的本地物品。</p>
+      <p class="note"><span class="note-index">38　</span><span class="note-term">燕居：</span>帝王退朝后休息起居。</p>
+      <p class="note"><span class="note-index">39　</span><span class="note-term">市私：</span>以财结纳，求取私利。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>宫廷供用之物，各有官署料理；因地制宜的土产，各有常贡。超过这些，又有什么必需的呢？即使想装饰闲居、准备赏赐，以天子之尊何愁没钱？命主管部门办理，要什么不能供给？何必旁开进献之门，另行满足营求？这会损德、交易私情，伤风败法，又让人借机扰害百姓，危害最深。陛下开始治理时，已推广清静的教化，下面没有曲意进献，上面也不私下索取。近年渐离初旨。现在只须清除后来流弊，振起原先的好谋划，淳朴风气就会再兴，行贿之路也会止息。即使有贪婪之人，又从何处放肆侵夺？州郡余财又往哪里送？如果不上交宫府，按理就应在下纾解百姓。这样，百姓十分困穷又可舒缓四五分。</p></div>
+  </section>
+  <section class="section" id="section-011">
+    <h2 class="section-heading">其一 · 税物若不合用，不转罚纳户</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>所定税物估价，合依当处月平。百姓输纳之时，累经州县简阅，事或涉于奸冒，过则不在户人，重重剥征，理甚无谓。望令所司，应诸州府送税物到京，但与色样相符，不得虚称折估。如滥恶尤甚。给用不充，惟罪元纳官司，亦勿更征百姓。根本既自端静，枝叶无因动摇，如是，则困穷之中，十又缓其二三矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">40　</span><span class="note-term">月平：</span>当月本地物品的平准市价。</p>
+      <p class="note"><span class="note-index">41　</span><span class="note-term">简阅、色样：</span>检验查点；按等类规定的实物样式。</p>
+      <p class="note"><span class="note-index">42　</span><span class="note-term">元纳官司：</span>起初验收税物的官府。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>给所征税物估价，应依当地当月的市价。百姓缴纳时已经州县层层检阅，即便有欺诈冒充，过失也不应追到普通民户，重重剥征很没有道理。请主管官司规定，各州府所送税物到京，只要合于品类样式，便不能假称折估另加追索。若确实劣质过甚，不能给用，只问罪原先验收的官府，也不再征百姓。根本既安静端正，枝节也没有机会摇动。这样困穷之中，十分又可缓解二三分。</p></div>
+  </section>
+  <section class="section" id="section-012">
+    <h2 class="section-heading">其一 · 按户口、地力和物产调整</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然后据每年见供赋税之处，详谕诏旨，咸俾均平。每道各令知两税判官一人赴京，与度支类会参定，通计户数，以配税钱，轻重之间，大约可准。而又量土地之沃瘠，计物产之少多，伦比诸州，定为两等。州等下者，其每户配钱之数少；州等高者，其每户配钱之数多。多少已差，悉令折衷。仍委观察使更于当管所配钱数之内，均融处置，务尽事宜。就于一管之中，轻重不得偏并，虽或未尽齐一，决当不甚低昂。既免扰人，且不变法。粗均劳逸，足救凋残。非但征赋易供，亦冀逋逃渐息。俟稍宁阜，更择所宜。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">43　</span><span class="note-term">知两税判官：</span>掌理一道两税事务的属官。</p>
+      <p class="note"><span class="note-index">44　</span><span class="note-term">度支、均融：</span>中央主管财政收支机关；通融均衡不同地区的负担。</p>
+      <p class="note"><span class="note-index">45　</span><span class="note-term">宁阜：</span>安定而富足。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>此后按照每年实际供赋的地方，详细传达诏旨，让它们均衡平正。每道派一名掌两税的判官到京，和度支按类别汇总议定，合计户数来分配税钱，轻重就有大概的标准。再衡量土壤肥瘠、物产多寡，比较各州，定为两等。列在下等的州，每户分到税钱少；在上等的州，每户分到的税钱多。多寡分定后，再作折中。还令各观察使在其辖区税钱总数内，通盘均摊，尽量合乎实际。一道之内，轻重不能过于集中偏向一处，虽也许不能完全一样，确定不会高低悬殊。既免扰民，又不改变法制。略能均衡苦乐，足以挽救衰残。不但赋税较易交纳，也希望逃亡逐渐停息。等稍得安宁丰足，再斟酌什么办法合用。</p></div>
+  </section>
+  <section class="section" id="section-013">
+    <h2 class="section-heading">其二 · 谷帛由民生产，钱由官府铸造</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其二请两税以布帛为额不计钱数</p><p>夫国家之制赋税也，必先导以厚生之业，而后取其什一焉。其所取也，量人之力，任土之宜，非力之所出则不征，非土之所有则不贡，谓之通法，历代常行。大凡生于天地之间，而五材之用为急。五材者，金木水火土也。水火不资于作为，金木自产于山泽，唯土爰播植，非力不成，衣食之源，皆出于此。故可以勉人功定赋入者，惟布麻缯纩与百谷焉。先王惧物之贵贱失平，而人之交易难准，又立货泉之法，以节轻重之宜，敛散弛张，必由于是。盖御财之大柄，为国之利权，守之在官，不以任下。然则谷帛者，人之所为也；钱货者，官之所为也。人之所为者，故租税取焉；官之所为者，故赋敛舍焉。此又事理著明者也，是以国朝著令，稽古作程，所取于人，不逾其分。租出谷，庸出绢，调杂出缯纩布麻，非此族也，不在赋法。列圣遗典，粲然可征，曷常有禁人铸钱，而以钱为赋者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">46　</span><span class="note-term">任土之宜：</span>依各地宜产之物征税。</p>
+      <p class="note"><span class="note-index">47　</span><span class="note-term">缯纩：</span>丝织物和丝绵。</p>
+      <p class="note"><span class="note-index">48　</span><span class="note-term">货泉：</span>钱币。</p>
+      <p class="note"><span class="note-index">49　</span><span class="note-term">轻重：</span>货币与物品的相对价值，亦指以货币调节价格。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家制定赋税，要先引导民众经营能充裕生计的事业，再抽取十分之一。怎样征取，应量百姓的力，顺地方的土产。不出于百姓生产能力的，便不征取；本地没有出产的，便不令进贡。这是各代通行的常法。凡生在天地之间，最急需的是金、木、水、火、土五材。水火不另赖人为加工，金木自产于山泽，只有利用土地来播种栽植，非劳动不能成。衣食的来源都在这里。所以可以用来勉励人力、制定赋入的，只有布麻缯纩和百谷。先王怕物价高低失衡、百姓交易没有准则，另立货币制度，以适时调节价格轻重，收放宽紧都凭这个办法。这是调控财货的重要手段、国家的财政权力，掌握在官府，不许转给下面。所以谷帛是百姓所生产，钱币由官府制作。百姓能生产的，从中征收赋税；官府发行的，便不取为常赋。这是很明显的事理。本朝制定法令，考察古制作为准则，向百姓取的没有超过其份内。租出谷，庸出绢，调则兼有缯、纩、布、麻；不属于这些种类的，不列入赋法。历代圣君成法明白可证，哪有不许百姓铸钱、却定要他们缴钱作赋的呢？</p></div>
+  </section>
+  <section class="section" id="section-014">
+    <h2 class="section-heading">其二 · 计钱纳物将市价风险转给纳户</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今之两税，独异旧章，违任土之通方，效算缗之末法，不稽事理，不揆人功，但估资产为差，便以钱谷定税，临时折征杂物，每岁色目颇殊。唯计求得之利宜，靡论供办之难易，所征非所业，所业非所征。遂或增价以买其所无，减价以卖其所有，一增一减，耗损已多。且百姓所营，唯在耕织，人力之作为有限，物价之贵贱无恒。而乃定税计钱，折钱纳物，是将有限之产，以奉无恒之输。纳物贱则供税之所出渐多，多则人力不给；纳物贵则收税之所入渐少，少则国用不充。公私二途，常不兼济，以此为法，未之前闻。往者初定两税之时，百姓纳绢一匹，折钱三千二三百文，大率万钱，为绢三匹。价计稍贵，数则不多。及乎颁给军装，计数而不计价，此所谓税入少而国用不充者也。近者百姓纳绢一匹，折钱一千五六百文，大率万钱，为绢六匹。价既转贱，数则渐加，向之蚕织不殊，而所输尚欲过倍，此所谓供税多而人力不给者也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">50　</span><span class="note-term">算缗：</span>此处指汉代按估计资产课税的做法。</p>
+      <p class="note"><span class="note-index">51　</span><span class="note-term">色目：</span>物品的品种、名目。</p>
+      <p class="note"><span class="note-index">52　</span><span class="note-term">一匹绢的折价：</span>这里的万钱折三匹或六匹均为陆贽按大率列举。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>现今两税偏与旧章相异，违背顺应土产的通行原则，仿效算缗征财这种末节办法。不考察事理，不衡量人力，只估资产分等，便以钱谷定税，到时折成杂物征收，年年品目不同。只考虑征到手是否有利，不管纳户备办容易还是困难。所征的并非百姓所生产的，百姓所生产的又非官府所征的。因此有人加价买自己所无，减价卖自己所有，一加一减，已有损耗。况且百姓经营的只是耕田、织作，人力所产有限，物价高低无定。现在定税用钱，实际交物，便是要拿有限的产出去供应不定的征收。物价贱，给税所出之物日多，太多人力供不出；物价贵，官所收入之物日少，太少国用不够。公私两边总难兼顾，没听说过这样制法的。起初定两税时，百姓交一匹绢折三千二三百文，大致一万钱折三匹。绢价较高，实纳匹数不多。等分发军装，按匹数算而不按钱价，所以说税入少，官用不足。近来交一匹绢折一千五六百文，大致一万钱须交六匹。价钱更低，所需的匹数更多，养蚕纺织跟过去没有分别，缴纳的却已将超过两倍，所以说交税多，民力不足。</p></div>
+  </section>
+  <section class="section" id="section-015">
+    <h2 class="section-heading">其二 · 按地方所产定布帛实物额</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今欲不甚改法，而精救灾害者，在乎约循典制，而以时变损益之。臣谓宜令所司，勘会诸州府初纳两税年绢布定估比类当今时价，加贱减贵，酌取其中，总计合税之钱，折为布帛之数，仍依庸调旧制，各随乡土所宜。某州某年定出税布若干端，某州某年定出税绢若干匹，其有絁绵杂货，亦随所出定名，勿更计钱，以为税数。如此，则土有常制，人有常输，众皆知上令之不迁，于是一其心而专其业。应出布麻者，则务于纺绩；供绵绢者，则事于蚕桑。日作月营，自然便习，各修家技，绵足供官。无求人假手之劳，无贱鬻贵买之费，无暴征急办之弊，无易常改作之烦。物甚贱而人之所出不加，物甚贵而官之所入不减，是以家给而国足，事均而法行，此直稍循令典之旧规，固非创制之可疑者也。然蚩蚩之俗，罕究事情，好骋异端，妄行沮议。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">53　</span><span class="note-term">加贱减贵：</span>在初定价与当前市价之间调整，酌取其中。</p>
+      <p class="note"><span class="note-index">54　</span><span class="note-term">端、匹：</span>计算布帛的量词。</p>
+      <p class="note"><span class="note-index">55　</span><span class="note-term">贱鬻贵买：</span>低价卖自产物、高价买官府所征物。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今要少改动制度、认真救济灾害，应约略遵循旧制，随时势作适度调整。臣以为应命主管机关查明各州府初纳两税之年所定的绢布价格，同眼下市价相比，抬低价、减高价，取合适的中间价。按应纳税钱总数折成布帛数，仍依庸调旧制，照各地出产制定。某州某年定交税布若干端，某州某年定交税绢若干匹，若有粗绸、丝绵及其他物品，也按出产开列品名，不再用钱计算应纳数。这样各地有固定制度，百姓有固定缴纳物，人人知道上面命令不变，便可一心专做本业。出布麻的人就勤于纺绩，供丝绵绢的人就勤于蚕桑。每天每月按序经营，自然因熟习而顺便，各修家传技艺，绵绵不绝，足可供官。不必央求别人代手，不必贱卖贵买，不必遭暴征急办，不必为常令多变而烦扰。东西再贱，百姓交的数也不增加；东西再贵，官府收的数也不减少。这样家给国足，事理公平，法令也能推行。这只是稍稍遵行旧法，原不属于那种新创而可疑的制度。只是愚昧的人少肯弄清事情，好夸异说、妄加反对。</p></div>
+  </section>
+  <section class="section" id="section-016">
+    <h2 class="section-heading">其二 · 问答一 · 军食、军衣与百官俸给</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣请假为问答，以备讨论，陛下诚有意乎怜湣苍生，将务救恤，但垂听览，必有可行。议者若曰：“每岁经费所资，大抵皆纳钱数，若令以布帛为额，是令支计无凭。”答曰：“国初约法已来，常赋率由布帛输，二甲子制用不愆，何独当今则难支计。且经费之大，其流有三：军食一也，军衣二也，内外官月俸及诸色资课三也。军衣固在于布帛，军食又限于地租其计钱为数者，独月俸资课而已。制禄唯不计钱，故三代以食人众寡为差，两汉以石数多少为秩。盖以钱者官府之权货，禄者吏属之常资，以常徇权，则丰约之度不得恒于家；以权为常，则轻重之柄不得专于国。故先王制禄以食，而平货以钱，然后国有权而家有节矣。况今馈饷方广，仓储未丰，尽复古规，或虑不足。若但据群官月俸之等，随百役资课之差，各依钱数少多，折为布帛定数，某官月给俸绢若干匹，某役月给资布若干端。所给色目精粗，有司明立条例，便为恒制，更不计钱。物甚贱而官之所给不加，物甚贵而私之所禀不减，官私有准，何利如之。生人大端，衣食为切，有职田以供食，有俸绢以供衣，从事之家，固足自给，以兹制事，谁曰不然。夫然，则国之用财，多是布帛，定以为赋，复何所伤。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">56　</span><span class="note-term">支计：</span>财政收支计划。</p>
+      <p class="note"><span class="note-index">57　</span><span class="note-term">二甲子：</span>一百二十年，这里指唐初以来相当长的时期。</p>
+      <p class="note"><span class="note-index">58　</span><span class="note-term">资课：</span>各色差役、官属所给之资。</p>
+      <p class="note"><span class="note-index">59　</span><span class="note-term">职田：</span>为供官员收益而设置的田地。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣请模拟问答，备作讨论。陛下若真有意怜惜百姓、尽力救助，只须听一听、看一看，必有可行的办法。有人问：“每年的经费大抵把收入按钱计算，改按布帛定额，财政支计便没根据。”答：“唐初简订成法以来，常赋大多以布帛交纳，一百二十年经费没有差失，为什么到了现在就难算？经费大项分三类，军粮第一，军衣第二，各地与朝中官员的月俸及各种资课第三。军衣原用布帛，军粮来源又限于地租，只有月俸和资课是按钱数算的。定俸禄本来不以钱算，所以三代按可以养活的人数分等，两汉按粮食若干石定级。钱是官府用来权衡物价的货币，禄是官吏用于日常生活的收入。把常禄系在升降的钱价上，一家的用度丰俭便没法稳定；把本用来权衡的货币定成常额，国家也不能专有其轻重调节之柄。所以先王定俸用粮，用钱平衡物价，然后国家能掌权，官吏之家也能有度。如今馈饷的地方还多，仓储还不丰，尽复古法也许不够。如果只按群官月俸的等级、各差役资课的差别，用原钱数折作布帛定数，如给某官每月多少匹俸绢，给某役多少端资布，再由官府明定精粗等级，作为常制，不再按钱算。物价再低，官府也不用多给；物价再高，私人所得仍不少。公私皆有准则，有什么更有利呢？人生最要紧的是衣食，有职田供食，有俸绢供衣，任职的人家本就足以自给，这样制定，又有谁说不合道理？如此国家用财多用布帛，把布帛定作赋额，又有什么妨碍？”</p></div>
+  </section>
+  <section class="section" id="section-017">
+    <h2 class="section-heading">其二 · 问答二 · 钱荒与货币调节</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>议者曰：“吏禄军装，虽颁布粟，至于以时敛籴，用权物价重轻，是必须钱，于何取给？”答曰：“古之圣人，所以取山泽之蕴材，作泉布之宝货，国专其利，而不与人共之者，盖为此也。物贱由乎钱少，少则重，重则加铸而散之使轻；物贵由乎钱多，多则轻，轻则作法而敛之使重。是乃物之贵贱，系于钱之多少；钱之多少，在于官之盈缩。官失其守，反求于人，人不得铸钱，而限令供税，是使贫者破产，而假资于富有之室，富者蓄货，而窃行于轻重之权。下困齐人，上亏利柄，今之所病，谅在于斯。诚宜广即山殖货之功，峻用铜为器之禁，苟制持得所，则钱不乏矣。有粜盐以入其直，有榷酒以纳其资，苟消息合宜，则钱可收矣。钱可收，固可以敛轻为重；钱不乏，固可以散重为轻。弛张在官，何所不可，虑无所给，是未知方。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">60　</span><span class="note-term">敛籴：</span>官府收购谷物。</p>
+      <p class="note"><span class="note-index">61　</span><span class="note-term">泉布：</span>古代钱币的通称。</p>
+      <p class="note"><span class="note-index">62　</span><span class="note-term">即山殖货：</span>就山区矿冶条件开采并铸钱。</p>
+      <p class="note"><span class="note-index">63　</span><span class="note-term">粜盐、榷酒：</span>卖盐收款；对酒实行专卖。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人又说：“官俸军装虽可发布与粮，照适当时机收买谷物、权衡物价轻重，必须有钱，钱从哪里来？”答：“古代圣人取山泽蕴藏的矿物，制成钱币，国家专掌其利而不与民共掌，便是为此。物价低是钱少，钱少便贵重，加铸一些投放出去，使钱较轻；物价高是钱多，钱多便轻廉，立法把钱收回来，使钱较重。所以物价高低取决于钱多少，钱多少取决于官府收放。官府失掉职责，反过来向百姓求钱；百姓既不能自己铸钱，又得限期按钱供税。这样迫使穷人耗竭家产，向富家借资；富户积聚财货，窃取权衡物价的手段。在下困苦的是普通百姓，在上受损的是财权，正是今天的毛病。应广开山矿以铸钱，严禁将铜改作器皿。控制得当，钱就不会不足。还可以卖盐收取盐价，专卖酒收酒的收益。收放合宜，钱便可以收回。钱收得回，能使过于轻贱的变贵重；钱不缺，能使过于贵重的变轻贱。官府掌握收放，有什么做不得？担心无从供应，是还不知道办法。”</p></div>
+  </section>
+  <section class="section" id="section-018">
+    <h2 class="section-heading">其二 · 问答三 · 财用不足从何而来</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>议者若曰：“自定两税以来，恒使计钱纳物，物价渐贱，所纳渐多，出给之时，又增虚估广求羡利，以赡库钱。岁计月支，犹患不足，今若定供布帛，出纳以平，军国之资，无乃有阙？”答曰：“自天宝以后，师旅数起，法度消亡。肃宗拨滔天之灾，而急于功赏；先帝迈含垢之德，而缓于纠绳。由是用颇殷繁，俗亦靡弊，公赋已重，别献继兴；别献既行，私赂竞长。诛求刻剥，日长月滋，积累以至于大历之间，所谓取之极甚者也。今既总收极甚之数，定为两税矣；所定别献之类，复在数外矣；间缘军用不给，已尝加征矣；近属折纳价钱，则又多获矣。比于大历极甚之数，殆将再益其倍焉。复幸年谷屡丰，兵车少息，而用常不足，其故何哉？盖以事逐情生，费从事广，物有剂而用无节，夫安得不乏乎！苟能黜其情，约其用，非但可以布帛为税，虽更减其税亦可也；苟务逞其情，侈其用，非但行今重税之不足，虽更加其税亦不足也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">64　</span><span class="note-term">虚估、羡利：</span>账面虚高折价；借此多得的收益。</p>
+      <p class="note"><span class="note-index">65　</span><span class="note-term">含垢：</span>容忍瑕疵，此处指姑息过失。</p>
+      <p class="note"><span class="note-index">66　</span><span class="note-term">剂：</span>限度、分量。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人说：“自从定两税，总是按钱立额而缴实物，物价越低，缴的货便越多。向下给付时，又提高虚估之价，多求额外收入以补充国库。按年计、按月出，还担心不足。现在如果定纳布帛，收支公平，军国之资岂不短缺？”答：“天宝以后兵事屡起，法度废坏。肃宗拨除滔天大患，急于封赏军功；先帝以包容为德，放松绳纠。于是费用繁多，风俗也日益衰坏。公赋已重，又加额外献纳；献纳一行，私下贿赂竞长。横征刻剥，日增月多，积累到大历年间，已是取民达到极限。现在把这种取到极限的数额全收进两税；另外进献还在定额以外；其间军用不够，又加过税；近来折价收物，又取得更多。比大历年间原已极重的数，还要再增加约一倍。幸而年谷屡丰，战事稍歇，开支仍常常不够，究竟为什么？事务随私意发生，费用随事务扩大，物有限而用无节，安能不缺？如果能抑制这种欲望，节约开支，不但可以布帛作赋，再减些税也可以。如果任欲望放纵，用度奢侈，不但现在的重税不够，再加重也仍不够。</p></div>
+  </section>
+  <section class="section" id="section-019">
+    <h2 class="section-heading">其二 · 量入为出</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>夫地力之生物有大数，人力之成物有大限，取之有度，用之有节，则常足；取之无度，用之无节，则常不足。生物之丰败由天，用物之多少由人，是以圣王立程，量入为出，虽遇灾难，下无困穷。理化既衰，则乃反是，量出为入，不恤所无。故鲁哀公问，年饥，用不足，如之何？有若对以盍彻。桀用天下而不足，汤用七十里而有馀，是乃用之盈虚，在节与不节耳。不节则虽盈必竭，能节则虽虚必盈。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">67　</span><span class="note-term">大数、大限：</span>大体可计的数量；不可任意逾越的限度。</p>
+      <p class="note"><span class="note-index">68　</span><span class="note-term">量入为出：</span>按收入决定开支。</p>
+      <p class="note"><span class="note-index">69　</span><span class="note-term">桀、汤：</span>夏末与商初君主，用领土大小和财用盈亏作对举。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>土地所能生长的物资有大致的数目，人力制成的物品也有大的限度。征取有度，支用有节，就常常足够；征取无度，支用无节，就常常不足。物品生产的丰歉由天决定，用物多少却由人决定。因此圣明的君王订立法式，按收入量定支出，即使碰到灾害，民间也不至困穷。治理衰坏以后，就反过来按支出来定收入，不考虑百姓未必有。故鲁哀公问年成荒歉、国用不足如何办，有若回答何不用彻法。桀用全天下还不足，汤只用方圆七十里却有余。这说明财用的盈虚，在是否节用。有余而不节，肯定会耗尽；能节用，即使原本空虚，也会充足。</p></div>
+  </section>
+  <section class="section" id="section-020">
+    <h2 class="section-heading">其二 · 卫文公、汉文帝、唐太宗皆以节用致足</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>卫文公承灭国之馀，建新徙之业，革车不过三十乘，岂不甚殆哉！而能衣大布，冠大帛，约己率下，通商务农，卒以富强，见称载籍。汉文帝接秦项积久伤夷之弊，继高吕革创多事之时，家国虚残，日不暇给，而能恭俭节用，静事息人。服弋绨，履革舄，却骏马而不御，罢露台而不修，屡赐田租以厚烝庶，遂使户口蕃息，百物阜殷。乃至乡曲宴游，乘牝牸者不得赴会；子孙生长，或有积数十岁不识市廛；御府之钱，贯朽而不可校；太仓之粟，红腐而不可食。国富于上，人安于下，生享遐福，没垂令名，人到于今称其仁贤，可谓盛矣。太宗文皇帝收合板荡，再造寰区，武德年中，革车屡动，继以灾歉，人多流离。贞观之初，荐属霜旱，自关辅绵及三河之地，米价腾贵，斗易一缣，道路之间，馁殍相藉。太宗敦行俭约，抚养困穷，视人如伤，劳徕不倦。百姓有鬻男女者，出御府金帛，赎还其家。严禁贪残，慎节徭赋，弛不急之用，省无事之官，黜损乘舆，斥出宫女。太宗尝有气疾，百官以大内卑湿，请营一阁以居，尚惮烦劳，竟不之许。是以至诚上感，淳化下敷，四方大和，百谷连稔。贞观八年以后，米斗至四五钱，俗阜休行，人知义让，行旅万里，或不赍粮。故人到于今，谈帝王之盛，则必先太宗之圣功；论理道之崇，则必慕贞观之故事。此三君者，其经始岂不艰窘哉？皆以啬用爱人，竟获丰福，是所谓能节虽虚必盈之效也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">70　</span><span class="note-term">革车、三十乘：</span>革车为战车，一乘一车。</p>
+      <p class="note"><span class="note-index">71　</span><span class="note-term">弋绨、革舄：</span>粗厚丝织衣料；皮制鞋。</p>
+      <p class="note"><span class="note-index">72　</span><span class="note-term">牝牸：</span>母畜，此处指母马。</p>
+      <p class="note"><span class="note-index">73　</span><span class="note-term">红腐：</span>粮食存得太久，变色霉坏。</p>
+      <p class="note"><span class="note-index">74　</span><span class="note-term">斗易一缣：</span>一斗米可换一匹缣，表示灾中米价高。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>卫文公承接亡国残余，开创新迁的基业，兵车不过三十乘，处境岂不危险？他能穿粗布、戴粗帛冠，约束自己以率领百姓，沟通商业、勉励农耕，终于富强，受到典籍称扬。汉文帝接秦末和楚汉战争积久创伤之后，承高祖、吕后初创业多事之际，国与民家都空虚残破，每天忙得不能应付。他却能恭谨节俭，少生事，给百姓休息。穿粗厚丝衣，着皮鞋，辞却骏马不用，取消兴修露台，多次宽免田租以厚养民众。终于户口繁衍、物产丰富。甚至乡里游宴，骑母马的因显得不够体面而没有资格到会；有的人儿孙长到几十岁竟少为生计进市场；官钱串绳朽烂，无法校数；太仓谷子久存发红霉烂，不能吃。国家在上富、民众在下安，文帝在世享久福，死后留美名，直到今日人都称他仁贤，可说极盛了。太宗文皇帝收合乱世，重建天下。武德年间兵车屡动，又接着灾歉，许多百姓流离。贞观初年连遭霜旱，从关中到三河，米价腾贵，一斗换一匹绢，道路上饿死的人相叠。太宗笃行节俭，照料困穷者，把百姓视如受伤的人，慰劳招徕从不倦怠。百姓有卖儿女的，出宫府金帛赎回他们。严禁贪残，慎节徭赋，撤减不急的用度，省去无事的官，减损天子车驾的供奉，放出宫女。太宗曾患气疾，百官以宫殿低湿，请建高阁让他住，他仍怕劳烦百姓，终于不准。因此君上以至诚感人，淳厚教化传到民间，四方和顺，年谷接连成熟。贞观八年以后，一斗米只值四五钱，物产丰饶，美风盛行，人人懂得礼让，远行万里有时不用自带粮食。所以今天讲帝王之盛，必首推太宗的功业；谈高明的治理，必追慕贞观的成事。这三位君主，初创业时岂不艰难窘迫？都因节用爱民，终于享有丰福。正是能节用，便可由虚转盈的效验。</p></div>
+  </section>
+  <section class="section" id="section-021">
+    <h2 class="section-heading">其二 · 秦始皇、汉武帝、隋炀帝耗竭积蓄</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦始皇据崤函之固，藉雄富之业，专力农战，广收材豪，故能芟灭暴强，宰制天下。功成志满，自谓有泰山之安，贪欲炽然，以为六合莫予违也。于是发闾左之戍，征太半之赋，进谏者谓之宣谤，恤隐者谓之收恩，故征发未终，而宗社已泯。汉武帝遇时运理平之会，承文景勤俭之积，内广兴作，外张甲兵，侈汰无穷，遂致殚竭。大搜财货，算及舟车，远近骚然，几至颠覆。赖武帝英姿大度，付任以能，纳谏无疑，改过不吝，下哀痛之诏，罢征伐之劳，封丞相为富民侯，以示休息，邦本摇而复定，帝祚危而再安。隋氏因周室平齐之资，府库充实，开皇之际，理尚清廉，是时公私丰饶，议者以比汉之文景。炀帝嗣位，肆行骄奢，竭耗生灵，不知止息，海内怨叛，以至于亡。此三君者，其所凭借，岂不丰厚哉！此皆以纵欲残人，竟致蹙丧，是所谓不节则虽盈必竭之效也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">75　</span><span class="note-term">崤函：</span>崤山与函谷关，代指秦地险固。</p>
+      <p class="note"><span class="note-index">76　</span><span class="note-term">闾左：</span>泛指地位低、原少服役的民户。</p>
+      <p class="note"><span class="note-index">77　</span><span class="note-term">富民侯：</span>汉武帝晚年封田千秋为富民侯，表示重在休养。</p>
+      <p class="note"><span class="note-index">78　</span><span class="note-term">开皇：</span>隋文帝年号（581—600）。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦始皇据崤山函谷的险固，凭雄厚富庶的基业，集中力量耕作和战争，广收才豪，才能灭掉强敌，统治天下。功成志满，自以为安如泰山，贪欲愈盛，以为天下没有谁能违抗他。于是发遣闾左民户戍守，征取超过一半的赋税。有人进谏，便斥他传播诽谤；有人体恤百姓，便斥他沽取恩情。征发尚未结束，王朝已经灭亡。汉武帝遇天下安定之时，有文帝、景帝俭约积累的财富，在内大兴工程，在外广用兵力，奢侈无尽，终于耗竭。普遍搜取财货，征算到船车，远近骚动，几至覆亡。幸赖他有英才大度，委任能人，采纳劝谏而不疑，改过而不吝，下哀痛诏，下令停止征伐的劳苦，封丞相作富民侯，表示使百姓休息，国家根本摇动却能复定，帝业遇危又转安。隋承北周平齐所积之财，府库充实，开皇年间执政治理崇尚清廉，公家、民间都丰饶，有人拿来比汉文景之治。炀帝继位，任意骄奢，耗竭百姓，不知停止，天下怨恨反叛，终至灭亡。这三位君主凭借的家底岂不丰厚？却都因纵欲害民，终至危亡。这就是不节用虽盈必竭的效验。</p></div>
+  </section>
+  <section class="section" id="section-022">
+    <h2 class="section-heading">其二 · 节用的区别关乎存亡</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>秦隋不悟而遂灭，汉武中悔而获存，乃知惩与不惩、觉与不觉，其于得失相远，复有存灭之殊，安可不思，安可不惧。今人穷日甚，国用岁加，不时节量，其势必蹙，而议者但忧财利之不足，罔虑安危之不持。若然者，则太宗汉文之德曷见称？秦皇隋炀之败靡足戒，唯欲是逞，复何规哉。幸属休明，将期致理，急聚敛而忽于勤恤，固非圣代之所宜言也。”</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">79　</span><span class="note-term">中悔：</span>行至中途知悔。</p>
+      <p class="note"><span class="note-index">80　</span><span class="note-term">时节量：</span>及时按情势节约裁量。</p>
+      <p class="note"><span class="note-index">81　</span><span class="note-term">休明：</span>政治清明。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>秦、隋不醒悟而灭亡，汉武帝中途悔过，国家得以保存。可知能否引以为戒、能否有所觉悟，得失悬远，甚至有存亡之别，怎能不想，怎能不怕？如今人日渐穷，国家的用度逐年增加，如果不及时裁节，情势必日益困迫。议论的人却只忧财利不够，不虑国家安危将保不住。果真如此，唐太宗、汉文帝的德凭什么值得称赞？秦始皇、隋炀帝的覆亡又有什么可以警戒？只顾肆意行欲，还用什么规矩？幸逢清明，正希望达到大治，急着聚敛、轻忽勤恤，实在不是圣明时代宜说的话。”</p></div>
+  </section>
+  <section class="section" id="section-023">
+    <h2 class="section-heading">其三 · 州县竞招逃户，安居者反受累</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其三论长吏以增户加税辟田为课绩</p><p>夫欲施教化，立度程，必先域人，使之地著。古之王者，设井田之法，以安其业；立五宗之制，以缀其恩。犹惧其未也，又教之族坟墓，敬桑梓，将以固人之志，定人之居，俾皆重迁，然可为理。厥后又督之以出乡游惰之禁，纠之以版图比阅之方，虽训导渐微，而检制犹密，历代因袭，以为彝章，其理也必谨于堤防，其乱也必慢于经界。斯道崇替，与时兴衰。人主失之，则不可御寰区；守长失之，则不可厘郡邑。理人之要，莫急于兹。顷因兵兴，典制弛废，户版之纪纲罔缉，土断之条约不明，恣人浮流，莫克禁止。纵之则凑集，整之则惊离，恒怀幸心，靡固本业。是以赋税不一，教令不行，长人者又罕能推忠，恕易地之情，体至公徇国之意。迭行小惠，竞诱奸甿，以倾夺邻境为智能，以招萃逋逃为理化。舍彼适此者，既为新收而获宥；倏忽往来者，又以复业而见优。唯怀土安居，首末不迁者，则使之日重，敛之日加，是令地著之人，恒代惰游服役，则何异驱之转徙，教之浇讹。此由牧宰不克宏通，各私所部之过也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">82　</span><span class="note-term">域人、地著：</span>使人定居于一定区域；长期在原地居住。</p>
+      <p class="note"><span class="note-index">83　</span><span class="note-term">五宗：</span>大宗与四小宗的宗法组织。</p>
+      <p class="note"><span class="note-index">84　</span><span class="note-term">族坟墓：</span>合族墓地集中安葬。</p>
+      <p class="note"><span class="note-index">85　</span><span class="note-term">土断：</span>按实际居地登记户籍。</p>
+      <p class="note"><span class="note-index">86　</span><span class="note-term">逋逃、复业：</span>逃亡民户；回原籍重新经营生业。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>想实行教化、建立法制，须先让百姓定居，安于其地。古代君王设井田，使人安于生业；立五宗，使宗族恩谊相连。还怕不够，又教人聚葬在家族的坟地，敬重乡里，为的是安定人心和住所，使人人不肯轻迁，然后可以治理。后来又订离乡游惰之禁，以核验户籍的办法检查。教导虽逐渐式微，管束仍严密，历代相承，以作常法。政治清平时必谨守防范，国家乱时必放松疆界户籍。这一道理或受崇行或被废弛，随时势而兴衰。君主忽视便不能管理天下，郡守忽视便不能治理州县。治理民众的办法，最紧要的是这个。不久以来由于兵兴，典制弛坏，户籍纲纪无人整顿，按居地登记的条约不明，任人流荡，不能禁止。放任会突然聚拢，管束便受惊离散，人们常存侥幸，不愿稳固本业。于是赋税不一，号令也行不通。长官又少能推己及人、为邻境设想，秉公为国。竞相施小利，招引不守法的百姓，把抢夺邻境户口当作才能，把招揽逃民当作治理成绩。离开那边到这边来的，以新收户得宽免；忽往忽回的，又以回归复业受到优待。唯有眷恋乡土、始终不迁的人，差役日重，征敛日增。这是让定居者长期代游惰者服役，岂不等于驱他们迁徙、教他们浇薄欺伪？这是州县长官顾不得通盘、各自袒护所部的过失。</p></div>
+  </section>
+  <section class="section" id="section-024">
+    <h2 class="section-heading">其三 · 户口增加未必是惠民的实绩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>及夫廉使奏课，会府考功，但守常规，不稽时变。其所以为长吏之能者，大约在于四科：一曰户口增加，二曰田野垦辟，三曰税钱长数，四曰征办先期。此四者，诚吏职之所崇，然立法齐人，久无不弊。法之所沮，则人饰巧而苟避其网；法之所劝，则人兴伪以曲附其文。理之者若不知维御损益之宜，则巧伪萌生，恒因沮劝而滋矣。夫课吏之法，所贵户口增加者，岂不以抚字得所，人益阜蕃乎？今或诡情以诱其奸浮，苛法以析其亲族，苟益户数，务登赏条。所诱者将议薄征，已遽惊散；所析者不胜重税，又渐流亡。州县破伤，多起于此。长吏相效以为绩，安忍莫惩；齐人相扇以成风，规避转甚。不究实而务增户口，有如是之病焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">87　</span><span class="note-term">廉使、会府：</span>观察使等监察地方的官员；这里指汇集并审核考绩的中央机关。</p>
+      <p class="note"><span class="note-index">88　</span><span class="note-term">沮劝：</span>惩抑与劝励。</p>
+      <p class="note"><span class="note-index">89　</span><span class="note-term">抚字：</span>抚养、安抚百姓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>等观察使奏报成绩、中央考核功绩时，只守旧规，不考察变化。认定地方长官有才能，大约凭四条：户口增加、田野开垦、税钱增长、提前征完。四条确实都是地方官职责中所重视的。但立法把人纳入一律，长久施行没有不生弊的。法要禁止的，人便弄巧躲避法网；法鼓励什么，人便作假来迎合法条。主持治理的人若不懂得适时掌控、增减，奸巧虚伪便会在惩劝中滋长。考核贵在户口增加，本是因为抚养得宜使百姓繁多富足。现在却有人用诈术诱引游民，以苛法分拆亲族，只求户数多，以列入奖赏。被诱来的刚打算享薄征，就因其他变化忽然惊散；被强拆的不能承担重税，又渐逃亡。州县受损，多从这里起。长官互仿，当作政绩，硬是不加惩处；百姓互相煽动，蔚成风气，更加规避法令。不考求实情，只要增加户口，有如此危害。</p></div>
+  </section>
+  <section class="section" id="section-025">
+    <h2 class="section-heading">其三 · 垦田、增税、早征各有反效</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>所贵田野垦辟者，岂不以训导有术，人皆乐业乎？今或牵率黎烝，播植荒废，约以年限，免其地租。苟农夫不增，而垦田欲广，新亩虽辟，旧畬反芜。人利免租颇亦从令，年限才满，复为污莱，有益烦劳，无增稼穑。不度力而务辟田野，有如是之病焉。所贵税钱长数者，岂不以既庶而富，人可加赋乎？今或重困疲羸，力求附益，捶骨沥髓，隳家取财，苟媚敛之司，以为仕进之路，不恤人而务长税数，有如是之病焉。所贵征办先期者，岂不以物力优赡，人皆乐输乎？今或肆毒作威，残人逞欲，事有常限，因而促之，不量时宜，唯尚强济，丝不容织，粟不暇舂，矧伊贫虚，能不奔迸，不恕物而务先征办，有如是之病焉。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">90　</span><span class="note-term">旧畬、污莱：</span>已经耕作的旧田；荒芜的田地。</p>
+      <p class="note"><span class="note-index">91　</span><span class="note-term">税钱长数：</span>使赋税钱数增长。</p>
+      <p class="note"><span class="note-index">92　</span><span class="note-term">征办先期：</span>在规定到期日之前征收完毕。</p>
+      <p class="note"><span class="note-index">93　</span><span class="note-term">恕物：</span>体谅供纳税物者的处境。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>看重开垦田野，本是因为劝导有方，百姓乐于从事农业。现在却有人牵迫百姓去播种本来荒废的地，约定几年之内免租。农夫并未增加，却想扩大耕地，新田虽开，原有熟地反荒。百姓贪图免租，多跟着做；期限刚满，新田又恢复荒芜，只增加烦劳，没有增加谷物。不衡量人力只求辟田，有这样的害处。看重税钱增长，本是因为人口稠密、生活富足，增赋不伤人。现在却有人重困本已疲惫的百姓，竭力多征，敲骨吸髓，毁家取财，只求取悦聚敛部门，作为升迁门路。不体恤民生只求增税，有这样的害处。看重提前征办，本是因为民众物力充足，大家乐意交纳。现在却有人狠毒逞威，残害百姓来满足私欲，把本已有定期的征收赶到更早，不管时令，只求强逼完成。丝来不及织，粮来不及舂，何况贫苦空乏的人，怎能不奔逃？不体谅供纳者，只求提前收齐，有这样的害处。</p></div>
+  </section>
+  <section class="section" id="section-026">
+    <h2 class="section-heading">其三 · 增户加税的考法伤到邻境</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则引人逋逃，蹙人艰窘，唯兹四病，亦有助焉。此由考核不切事情，而泛循旧辙之过也。且夫户口增加，田野垦辟，税钱长数，征办先期，若不以实事验之，则真伪莫得而辨，将验之以实，则租赋须加。所加既出于人，固有受其损者，此州若增客户，彼郡必减居人，增处邀赏，而税数有加，减处攫罪，而税数不降。倘国家所设考课之法，必欲崇于聚敛，则如斯可矣，将有意乎富俗而务理，岂不刺谬欤？当今之要，在于厚人而薄财，损上以益下。下苟利矣，上必安焉，则少损者，所以招大益也。人既厚矣，财必赡焉，则暂薄者，所以成永厚也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">94　</span><span class="note-term">加客户、减居人：</span>一州增加迁入人户，往往意味着别州原有户口减少。</p>
+      <p class="note"><span class="note-index">95　</span><span class="note-term">厚人而薄财：</span>充裕百姓生活，放宽朝廷取财。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>所以使百姓逃亡、逼百姓陷于困厄，这四种弊端都起了作用。这是考核不切实际、笼统沿用旧规的过失。再者，户口增加、田野开垦、税钱增长、征完提前，不用实际事务来查，真假无从分辨；要用实事来查，租赋势必提高。加取的来自百姓，自然有受损害的人。这州多了迁入户，那郡必少了本地人。增加的地方借以邀赏，税数还要加；减少的地方被科罪，税数却不降。要是国家考绩只想崇尚聚敛，自可这样做；真希望百姓风俗丰厚，国家有治，岂不是很错？眼下要紧的是厚养百姓，宽减财赋，从上减损以补益下面。下面有了好处，上面就一定安稳，所以小损是为招来大利。百姓生活充裕了，财物也会丰足，所以眼前少取，是为了长久充足。</p></div>
+  </section>
+  <section class="section" id="section-027">
+    <h2 class="section-heading">其三 · 按税负减轻程度考绩</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>臣愚谓宜申命有司，详定考绩，往贵于加者，今务于减焉。假如一州之中，所税旧有定额，凡管几许百姓，复作几等差科，每等有若干户人，每户出若干税物，各令条举，都数年别一申使司，使司详覆有凭，然后录报户部。若当管之内，人益阜殷，所定税额有馀，任其据户均减，率计减数多少，以为考课等差。其当管税物通比较，每户十分减三分者为上课，十分减二分者次焉，十分减一分者又次焉。如或人多流亡，加税见户，比校殿罚，法亦如之。其百姓所出田租则各以去年应输之数，便为定额，每岁据征，更不勘责检巡。增辟者勿益其租，废耕者不降其数，足以诱导垦植，且免妨夺农功，事简体宏，人必悦劝。每至定户之际，但据杂产较量，田既自有恒租，不宜更入两税。如此则吏无苟且，俗变浇浮，不督课而人自乐耕，不防闲而众皆安土。斯亦当今富人固本之要术，在陛下举而行之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">96　</span><span class="note-term">使司、户部：</span>管一道的机构；中央掌户籍赋税的官署。</p>
+      <p class="note"><span class="note-index">97　</span><span class="note-term">减三分、减二分、减一分：</span>按每户原税额分别减十分之三、二、一。</p>
+      <p class="note"><span class="note-index">98　</span><span class="note-term">殿罚：</span>考核落末所受的处罚。</p>
+      <p class="note"><span class="note-index">99　</span><span class="note-term">杂产：</span>田地以外的财产。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣以为应再令主管机关详订考绩，把过去贵在增长的办法，改为现在务求减少。譬如一州之内，旧有征税定额，辖多少百姓，定了几等，每等多少户，每户出多少税物，要逐项开出总数，每年一次报给本道使司。使司详审有据，再呈报户部。所辖民户日益充足，原定总额有余，就按户均减，以减额多少定考核等第。合计本辖区税额，户税减十分之三算上等，减十分之二次之，减十分之一再次。若人多逃亡，把欠额加摊给仍在的民户，也照同样办法逐级考核处罚。百姓出田租，以去年应交数为定额，此后每年按额征收，不再巡查。多垦不增租，废耕不减额，足以鼓励垦植，也不耽误农业劳动。办法简而作用广，百姓自会乐于勤作。定户等时，只按其他产业估量，田既有定租，不应再计入两税。如此官吏无从苟且，浇浮的风俗得以改变，不催促人也乐于耕作，不加管束人也能安乡安土。这也是眼下富民固本的办法，等陛下推行。</p></div>
+  </section>
+  <section class="section" id="section-028">
+    <h2 class="section-heading">其四 · 依各地蚕农时节定税期</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其四论税期限迫促</p><p>建官立国，所以养人也；赋人取财，所以资国也。明君不厚其所资，而害其所养，故必先人事而借其暇力，先家给而敛其馀财。遂人所营，恤人所乏，借必以度，敛必以时。有度则忘劳，得时则易给。是以官事无阙，人力不殚，公私相全，上下交爱。古之得众者，其率用此欤。法制或亏，本末倒置，但务取人以资国，不思立国以养人，非独徭赋繁多，敻无蠲贷，至于征收迫促，亦不矜量。蚕事方兴，已输缣税；农功未艾，遽敛谷租。上司之绳责既严，下吏之威暴愈促，有者急卖而耗其半直，无者求假而费其倍酬。所系迟速之间，不过月旬之异，一宽税限，岁岁相承，迟无所妨，速不为益，何急敦逼，重伤疲人。顷缘定税之初，期约未甚详悉，旋属征役多故，复令先限量征，近虽优延，尚未均济。望委转运使与诸道观察使商议，更详定征税期限闻奏。各随当土风俗所便，时候所宜，务于纾人，俾得办集。所谓惠而不费者，则此类也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">100　</span><span class="note-term">缣税：</span>以缣等丝织品缴交的税。</p>
+      <p class="note"><span class="note-index">101　</span><span class="note-term">艾：</span>尽，农功未艾指农事尚未终了。</p>
+      <p class="note"><span class="note-index">102　</span><span class="note-term">求假：</span>向人借取。</p>
+      <p class="note"><span class="note-index">103　</span><span class="note-term">转运使、观察使：</span>掌转运财赋的使臣；主管地方监察行政的官员。</p>
+      <p class="note"><span class="note-index">104　</span><span class="note-term">惠而不费：</span>使百姓受惠，而朝廷无须额外耗费，见《论语·尧曰》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>设官立国，是为了养百姓；对百姓征赋取财，是为了资助国家。明君不为厚其财政而害所养的人，所以一定以百姓生计为先，再借他们空暇的劳力；先让人家自足，再收余财。成全他们所经营的，体恤他们所欠缺的，借力要有分寸，收税要按时节。有分寸，人不觉太劳；应时节，容易供纳。所以官事没有耽误，人力也未用尽，公私都能保全，上下相爱。古时能得人心者，大概遵循这一办法。制度有失，本末便倒置，只求取民财以资助国家，不想立国为养人。不但赋役繁重、全无减免，收得再怎么急也不体量。养蚕方开始，丝织品税已经要交；农事未做完，遽然收谷租。上级责罚严，下吏催逼就愈凶。有东西的急着卖，耗掉一半价值；没有东西的求人借，要花加倍代价。差别只是快慢几旬几月，放宽税限之后逐年相承，迟一点不妨碍，快一点没什么益处，何必急促催逼，重伤疲惫的百姓？前些时候初定两税，期限未能订明。随后征役多故，又要提前酌量征收。近日虽优待延展，仍未各处都得其益。请让转运使和各道观察使商议，详细定好征收税期，奏报朝廷。各照本地习俗便利、农业时节适宜，务求使百姓宽缓，能按期备齐。所谓惠而不费，即是这种事。</p></div>
+  </section>
+  <section class="section" id="section-029">
+    <h2 class="section-heading">其五 · 应在灾前积粮</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其五请以税茶钱置义仓以备水旱</p><p>臣闻仁君在上，则海内无馁殍之人，岂必耕而饷之，爨而食之哉。盖以虑得其宜，制得其道，致人于歉乏之外，设备于灾沴之前，是以年虽大杀，众不恇惧。夫水旱为败，尧汤被之矣，阴阳相寇，圣何御哉！所贵尧汤之盛者，在于遭患能济耳。凡厥哲后，皆谨循之。故《王制》记虞夏殷周四代之法，乃云：“国无九年之蓄曰不足，无六年之蓄曰急，无三年之蓄曰国非其国也。”《周官》司徒之属亦云：“掌乡里之委积，以恤艰厄；县鄙之委积，以待凶荒。”王制既衰，杂以权术。魏用平籴之法，汉置常平之仓，利兼公私，颇亦为便。隋氏立制，始创社仓，终于开皇，人不饥馑。贞观初，戴胄建积谷备灾之议，太宗悦焉，因命有司，详立条制，所在贮粟，号为义仓。丰则敛藏，俭则散给，历高宗之代，五六十载，人赖其资。国步中艰，斯制亦弛。开元之际，渐复修崇。是知储积备灾，圣王之急务也。《语》曰：“百姓足，君孰与不足；百姓不足，君孰与足。”此言君养人以成国，人戴君以成生，上下相成，事如一体。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">105　</span><span class="note-term">馁殍、灾沴：</span>因饥饿死去的人；自然灾害。</p>
+      <p class="note"><span class="note-index">106　</span><span class="note-term">大杀：</span>收成严重歉薄。</p>
+      <p class="note"><span class="note-index">107　</span><span class="note-term">平籴、常平仓：</span>官府在丰年收购、歉年出售或赈给，以平衡粮价和供给。</p>
+      <p class="note"><span class="note-index">108　</span><span class="note-term">戴胄：</span>唐太宗时任民部尚书，曾议建义仓。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>臣听说有仁君在上，天下便没有饿死的人。难道一定要替人种田送粮、煮饭喂给他们吗？只因为预想得宜，制度得法，使百姓远离匮乏，在灾害以前备好措施，所以即使歉收严重，众人也不恐慌。水旱灾害，尧和汤也遭受过。阴阳失常互相侵害，圣人又怎么能阻挡？尧、汤之所以可贵，在既遭患还能救济。历代明君都谨慎循此。所以《王制》记载虞、夏、殷、周四代的办法，说国家没有九年蓄粮叫不足，没有六年叫急，没有三年的就算不得国家。《周官》说司徒属官掌管乡里储粮以救急难，管理县邑储粮以备荒年。先王制度衰微以后，参用一些权宜办法。魏国实行平价收购，汉朝设常平仓，对官民都有益，相当方便。隋制定制度，初建社仓，直到开皇末年，百姓没有没饭吃。贞观初，戴胄建议积谷备灾，太宗高兴，命主管机关详细立条，各处储谷，叫作义仓。丰年收储，荒年分发，经过高宗一代五六十年，百姓赖以为资。国运中间艰难，制度也废弛。开元年间，又渐渐修复扩大。可见积粮备灾，是圣王的急务。《论语》说，百姓足，君主能和谁一道不足？百姓不足，君主能和谁一道充足？这是说君主养百姓以成其国，百姓拥戴君主使生计安定，上下相互成全，事情如同一体。</p></div>
+  </section>
+  <section class="section" id="section-030">
+    <h2 class="section-heading">其五 · 仓廪富足须惠及百姓</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则古称九年六年之蓄者，盖率土臣庶，通为之计耳，固非独丰公庾，不及编甿。《记》所谓“虽有凶旱水溢，人无菜色”，良以此也。后代失典籍备虑之旨，忘先王子爱之心，所蓄粮储，唯计廪庾。犬彘厌人之食，而不知检；沟壑委人之骨，而不能恤。乱兴于下，祸延于上，虽有公粟，岂得而食诸！故立国而不先养人，国固不立矣；养人而不先足食，人固不养矣；足食而不先备灾，食固不足矣。为官而备者，人必不赡；为人而备者，官必不穷。是故论德昏明，在乎所务本末。务本则其末自遂，务末则其本兼亡，国本于人，安得不务。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">109　</span><span class="note-term">公庾：</span>公家仓储。</p>
+      <p class="note"><span class="note-index">110　</span><span class="note-term">菜色：</span>饥饿导致的蜡黄或憔悴面色。</p>
+      <p class="note"><span class="note-index">111　</span><span class="note-term">犬彘、沟壑：</span>以牲畜尽食、饿殍弃于沟壑并举，语意取《孟子·梁惠王上》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古人说九年、六年的积储，是把海内臣民通盘计算，并非只令公仓充盈、一点不顾百姓。《记》说，即使有大旱洪水，百姓也不见饥色，正因为此。后来的人失却典籍事先考虑的本意，忘却先王像爱子那样关爱人民之心，所积的粮只数官府仓庾。猪狗吃尽人的粮食也不加约束，人的尸骨丢在沟里也不体恤。下面发生动乱，祸及在上的人，即使公仓里有粮，谁还能安心享用？所以立国不先养百姓，国家不能立；养百姓不先使其有足食，人民养不成；想吃足而不先预备灾害，粮食必不足。专为官府准备，百姓一定不丰足；为百姓准备，官府也不会穷困。所以论君德的明暗，要看所务的是根本还是枝末。抓住根本，枝末自然顺遂；只追枝末，根本也一并丧失。国家以民为本，怎可不重视？</p></div>
+  </section>
+  <section class="section" id="section-031">
+    <h2 class="section-heading">其五 · 饥荒、借债和失去生业</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>顷以寇戎为梗，师旅亟兴，惠恤之方，多所未暇，每遇阴阳愆候，年不顺成，官司所储祗给军食。支计苟有所阙，犹须更取于人，人之凶荒，岂遑赈救。人小乏则求取息利，人大乏则卖鬻田庐。幸逢有年，才偿逋债，敛获始毕，糇粮已空，执契担囊，行复贷假，重重计息，食每不充。倘遇荐饥，遂至颠沛，室家相弃，骨肉分离，乞为奴仆，犹莫之售，或行丐鄽，或缢死道途。天灾流行，四方代有，率计被其害者，每岁常不下一二十州。以陛下为人父母之心，若垂省忧，固足伤恻，幸有可救之道，焉可舍而不念哉？今赋役已繁，人力已竭，穷岁汲汲，永无赢馀，课之聚粮终不能致，将树储蓄根本，必藉官司助成。陛下诚能为人备灾，过听愚计，不害经费，可垂永图。近者有司奏请税茶，岁约得五十万贯，元敕令贮户部，用救百姓凶饥，今以蓄粮适副前旨。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">112　</span><span class="note-term">愆候：</span>气候失常。</p>
+      <p class="note"><span class="note-index">113　</span><span class="note-term">息利、糇粮：</span>有息贷款；家中干粮或口粮。</p>
+      <p class="note"><span class="note-index">114　</span><span class="note-term">荐饥：</span>接连遇荒年。</p>
+      <p class="note"><span class="note-index">115　</span><span class="note-term">丐鄽：</span>在城镇街市乞讨。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>近来因边患为梗，军队频动，体恤赈济多顾不上。每遇气候失常、年成不好，官府所储只用来供军粮。支计一有缺口，还须向百姓加取，民间荒灾哪有闲暇去救？百姓稍稍缺钱便求借有息之钱，缺得多便卖田卖屋。侥幸收年不错，所得刚够还清旧债。收获一完，口粮又空，拿契据背袋子，再去借贷，逐层计息，常吃不饱。若连年饥荒，便至流离困顿，夫妻家人相弃，骨肉分散，愿给人做奴仆还没人买，有的到街市乞讨，有的在路上上吊。灾害流行，四方轮流发生，大体算来，每年受灾经常不少于十来二十州。以陛下父母百姓之心，稍加思量，必然悲伤。既有救法，怎么能放下不管？今赋役已经繁重，百姓力量已尽，到年底仍奔波无余，要求他们自己集粮终不能成。积储必须树立根本，须借官府助成。陛下如果真能为百姓备荒，肯俯听臣的办法，既不妨国用，也可成为长远安排。近来主管官司奏请征茶税，年约五十万贯。原敕将钱储在户部，用于救民饥荒，如今用以蓄粮，正合从前的旨意。</p></div>
+  </section>
+  <section class="section" id="section-032">
+    <h2 class="section-heading">其五 · 税茶钱经地方和籴入义仓</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>望令转运使总计诸道户口多少，每年所得税茶钱，使均融分配各令当道巡院主掌。每至谷麦熟时，即与观察使计会，散就管内州县和籴，便于当处置仓收纳，每州令录事参军专知。仍定观察判官一人与和籴巡院官同勾当，亦以义仓为名，除赈给百姓已外，一切不得贷便支用。如时当大稔，事至伤农，则优与价钱，广其籴数，谷若稍贵，籴亦便停，所籴少多，与年上下，准平谷价，恒使得中。每遇灾荒，即以赈给，小歉则随事借贷，大饥则录奏分颁，许从便宜，务使周济，循环敛散，遂以为常。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">116　</span><span class="note-term">巡院、录事参军：</span>转运体系的分区办事机构；州属掌监督事务的官吏。</p>
+      <p class="note"><span class="note-index">117　</span><span class="note-term">和籴：</span>官府以付价方式收购粮食，本条主张按当地价格择时买入。</p>
+      <p class="note"><span class="note-index">118　</span><span class="note-term">同勾当：</span>共同经办。</p>
+      <p class="note"><span class="note-index">119　</span><span class="note-term">便宜：</span>因应情势灵活办理。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>请令转运使总计各道户口多寡，把每年茶税收入均衡分配，各由本地巡院主管。谷麦成熟时，便和观察使接洽，分到辖境州县，付价收粮，就地建仓收储，每州指定录事参军专管。再定一名观察判官，和负责买粮的巡院官共同经办，也就叫义仓。除赈济百姓外，一概不得借支或挪用。若遇极大丰收，谷价低到伤农，便给较优的价、扩大购买；谷价稍高就立即停买。采购多寡随年成上下，用来准平谷价，使之经常适中。遇荒灾当即赈给，小歉酌情借贷，大饥登记奏报、分地发给，准就情况便利办理，务使救济周全。如此循环收储发放，作为常法。</p></div>
+  </section>
+  <section class="section" id="section-033">
+    <h2 class="section-heading">其五 · 使富不至侈、贫不至饥</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>如此，则蓄财息债者，不能耗吾人；聚谷幸灾者，无以牟大利。富不至侈，贫不至饥，农不至伤，籴不至贵，一举事而众美具，可不务乎。俟人小休，渐劝私积，平籴之法斯在，社仓之制兼行，不出十年之中，必盈三岁之蓄，宏长不已，升平可期。使一代黎人，永无馁乏，此尧汤所以见称于千古也。愿陛下遵之慕之，继之齐之。苟能存诚，蔑有不至。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">120　</span><span class="note-term">幸灾、牟利：</span>指等待灾荒粮贵，以囤积求利。</p>
+      <p class="note"><span class="note-index">121　</span><span class="note-term">私积、社仓：</span>民户自行存粮；由地方结合乡社运作的储粮办法。</p>
+      <p class="note"><span class="note-index">122　</span><span class="note-term">蔑有不至：</span>没有不会达到的。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这样，有财放债取息的人就不能耗害百姓，囤粮盼灾的人不能牟取暴利。富不至太奢，贫不至饥饿，种田的人不受压价之伤，买粮的也不遇过贵，一举而几种好处都具备，怎能不尽力？等人民稍稍复苏，再慢慢劝他们家中自储粮食。平价收购办法在，社仓同时施行，不到十年，必有三年之蓄。持续扩大不止，太平可望。使一代黎民都不缺食，这就是尧汤得千古之名的缘故。希望陛下遵行、向慕，接续他们并做到与他们一样。只要真存诚意，没有做不到的。</p></div>
+  </section>
+  <section class="section" id="section-034">
+    <h2 class="section-heading">其六 · 食禄者与民争利的后果</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>其六论兼并之家私敛重于公税</p><p>国之纪纲，在于制度，商农工贾，各有所专，凡在食禄之家，不得与人争利。此王者所以节财力，砺廉隅，是古今之所同，不可得而变革者也。代理则其道存而不犯，代乱则其制委而不行。其道存，则贵贱有章，丰杀有度，车服田宅，莫敢僭逾，虽积货财，无所施设。是以咸安其分，罕徇贪求。藏不偏多，故物不偏罄，用不偏厚，故人不偏穷。圣王能使礼让兴行，而财用均足，则此道也。其制委，则法度不守，教化不从，唯货是崇，唯力是骋，货力苟备，无欲不成。租贩兼并，下锢齐人之业；奉养丰丽，上侔王者之尊。户蓄群黎，隶役同辈，既济嗜欲，不虞宪章，肆其贪婪，曷有纪极。天下之物有限，富室之积无涯。养一人而费百人之资，则百人之食不得不乏；富一家而倾千家之产，则千家之业不得不空。举类推之，则海内空乏之流，亦已多矣。故前代致有风俗讹靡，氓庶困穷，由此弊也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">123　</span><span class="note-term">廉隅：</span>品行方正自守。</p>
+      <p class="note"><span class="note-index">124　</span><span class="note-term">丰杀：</span>待遇和用度在等级上有所厚薄。</p>
+      <p class="note"><span class="note-index">125　</span><span class="note-term">租贩兼并：</span>以土地出租、经营转卖等方式扩并财产。</p>
+      <p class="note"><span class="note-index">126　</span><span class="note-term">隶役同辈：</span>把本来平等的人当作役属驱使。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家纲纪系于制度。商业、农业、工匠、贸易，各有专门的职业。凡从国家领俸禄的人家，不得同百姓争利。君王借此调节财力、砥砺清廉方正，古今同一，不能改掉。世道治理，这一道便能保存、无人触犯；时世乱了，便废弃而不能施行。制度存，则尊卑有章，待遇增减有分寸，车马衣服、田宅不能越等，财货积得多，也没地方用。这样各安本分，很少随贪欲多求。蓄积不过度偏在一家，货物便不在别处格外短缺；一家用得不过分多，别家也不至特别穷。圣王能使谦让兴盛、财用均足，靠的就是这条道。制度废弃，法度不守，教化不从，人人只崇尚财货、施展势力。财和势具足，什么欲望都可能做到。凭出租贩卖兼并，向下封住平民的生业；生活供养奢盛华丽，向上媲美国君的尊贵。一户占有许多百姓，驱役原本同类的人，既满足嗜欲，又不怕法令，纵其贪婪，哪里有边？天下物资有定量，富室所积却没限。养一人耗掉百人的财用，那百人必吃不够；富一家倾尽千家的家产，那千家必然无业。以此类推，天下穷空的人也已经很多了。过去风俗变坏、民众困穷，就出于这弊端。</p></div>
+  </section>
+  <section class="section" id="section-035">
+    <h2 class="section-heading">其六 · 京畿私租高达官税十至二十倍</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今兹之弊，则又甚焉。夫物之不可掩藏，而易以阅视者，莫著乎田宅。臣请又措其宅而勿议，且举占田一事以言之。古先哲王，疆理天下，百亩之地，号曰一夫，盖以一夫授田，不得过于百亩也。欲使人无废业，田无旷耕，人力田畴，二者适足，是以贫弱不至竭涸，富厚不至奢淫，法立事均，斯谓制度。今制度弛紊，疆理隳坏，恣人相吞，无复畔限。富者兼地数万亩，贫者无容足之居，依托强豪，以为私属，贷其种食，赁其田庐，终年服劳，无日休息，罄输所假，常患不充。有田之家，坐食租税，贫富悬绝，乃至于斯，厚敛促征，皆甚公赋。今京畿之内，每田一亩，官税五升，而私家收租殆有亩至一石者，是二十倍于官税也。降及中等，租犹半之，是十倍于官税也。夫以土地王者之所有，耕稼农夫之所为，而兼并之徒，居然受利。官取其一，私取其十，穑人安得足食，囷廪安得广储，风俗安得不贪，财货安得不壅。昔之为理者，所以明制度而谨经界，岂虚设哉！斯道浸亡，为日已久，顿欲修整，行之实难，革弊化人，事当有渐。望令百官集议，参酌古今之宜，凡所占田，约为条限，裁减租价，务利贫人。法贵必行，不在深刻。裕其制以便俗，严其令以惩违，微损有馀，稍优不足，损不失富，优可赈穷，此乃古者安富恤穷之善经，不可舍也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">127　</span><span class="note-term">疆理、畔限：</span>划定田地疆界并加以治理；田界及占有的限度。</p>
+      <p class="note"><span class="note-index">128　</span><span class="note-term">五升、一石：</span>容量单位，十升为斗，十斗为石。下文用以比较公税和私租。</p>
+      <p class="note"><span class="note-index">129　</span><span class="note-term">穑人、囷廪：</span>农夫；储谷的仓窖。</p>
+      <p class="note"><span class="note-index">130　</span><span class="note-term">安富恤穷：</span>保持富户的合理生计，同时救助贫穷。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如今这个弊病更严重。难以隐藏而容易查验的财产，以田宅最显眼。臣姑且撇下住宅，只举占田来说。古代明王丈量管治天下，百亩叫作一夫，说的是给一夫授田，不得逾百亩。其用意是让人不失业、田不荒废，人力和田地恰相当，穷弱不至耗尽，富厚不至奢淫，法度立而事情均平，这叫制度。现在制度废弛紊乱，疆界田制毁坏，任人相吞，没有界限。富人并田数万亩，穷人没有容脚的地方，投靠强豪做他们的私属，借种子口粮，租田租屋，终年勤苦，无日休息，交尽所有来归还所借，仍怕不足。有田之家坐收租税，贫富相差悬殊。重租和逼征，都超过公赋。如今京畿一亩田的官税是五升，私家收租有的一亩到一石，是官税的二十倍；降到中等，租仍有一半，是官税的十倍。土地是君王所有，耕种是农夫的劳动，兼并者却坐受其利。官取一分，私人取它十倍，农夫安能吃饱，粮仓安能广储，风俗安能不贪，财货安能不滞塞？过去为政者明制度、谨田界，哪是虚设？这办法渐坏，已经很久，突然想全修复，实难实行。革除弊端、改变俗习，事当有步骤。希望命百官集议，参酌古今情宜，一切占田都定个限额，减轻作为地租的负担，使贫户得益。法贵能实行，不贵严苛入微。制度定得宽些，便于百姓遵行；号令立得严些，使违者受罚。稍削有余，略补不足，削一点不至使富者失其富，补一些足以救穷人。这正是古代安富恤穷的好成法，不可舍弃。</p></div>
+  </section>
+  <section class="section" id="section-036">
+    <h2 class="section-heading">结奏 · 知百姓之艰，还须实行</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>右臣前月十一日延英奏对，因叙赋税烦重，百姓困穷，伏奉恩旨，令具条疏闻奏。今且举其甚者，谨件如前。臣闻于《书》曰：“无轻人事惟难，无安厥位惟危。”此理之所以兴也。又曰：“厥后嗣王生则逸，不知稼穑之艰难。”此乱之所由始也。以陛下天纵圣哲，事更忧危，夙夜孜孜，志求致理。往年论及百姓，必为凄然动容，每言朕于苍生，支体亦无所惜。臣久叨近侍，亟奉德音，窃谓一代黔黎，必跻富寿之域。昨奏人间疾苦，十分才及二三，圣情已甚惊疑，皆谓臣言过当。然则愁怨之事，何由上闻，煦育之恩，何由下布？典籍所戒，信而有征，一亏圣猷，实可深惜。臣又闻于《书》曰：“非知之艰，行之唯艰。”窃惟陛下所以惊疑于微臣之言者，但闻之未熟耳。此乃股肱耳目之任，仰负于陛下，诚所谓知之非艰，尚未足深累圣德也。今则既知之矣，愿陛下勿复艰于所行，居安思危，亿兆幸甚。谨奏。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">131　</span><span class="note-term">延英：</span>唐代延英殿，皇帝与大臣奏对处。</p>
+      <p class="note"><span class="note-index">132　</span><span class="note-term">非知之艰，行之唯艰：</span>《尚书·说命中》语，指难处在实行。</p>
+      <p class="note"><span class="note-index">133　</span><span class="note-term">股肱耳目：</span>以扶助身体的四肢、提供信息的耳目比喻近臣。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>以上是臣前月十一日在延英殿奏对时，说赋税繁多沉重、百姓困窘，蒙恩旨令条分呈奏。现在先举其中最严重的，谨列成前面的各项。臣听《书》说，不可轻视百姓的事务，应知它难；不可自以为君位安稳，应想到它的危险。这是国家治理兴起的原因。又说，后来继位的君王生于安逸，不知道耕种的艰难。这是动乱开始的缘由。陛下天生圣哲，亲历忧危，早晚勤勉，立志求治。过去谈到百姓，常因此凄然动容，还说为了天下百姓，连肢体也舍得。臣长期蒙任近侍，屡听德音，私想这时代的黎民必都能富足长寿。上次奏报外间疾苦，十分才说二三分，陛下已经很惊疑，以为臣说过了。这样，人民的愁怨如何上达，朝廷温养百姓的恩惠又如何下布？典籍的警戒确有验证，一旦有亏陛下的善谋，实在可惜。臣又听《书》说，知道并不难，实行才难。臣想陛下之所以惊疑臣所说的，只是听得还不熟悉。这正是负有股肱耳目职责的臣下辜负了陛下。确实是知道并非难事，还不足以大损圣德。现在既然已经知道，希望陛下不要再觉得难于实行，在安定时想到危难，天下百姓便大为有幸。谨奏。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>全文依据《全唐文》卷四六五所收六条和末奏，以四部丛刊本《唐陆宣公翰苑集》卷二十二及《通鉴纪事本末》逐条校读。分节标题以“其一”至“其六”保留原条次；各条原题见对应首节。底本“赋役这法”“租税二石”“基悔乃亡”“竭耗编”“累加见在疲”“才傥逋债”“王者之酋”等，据四部丛刊分别校作“赋役之法”“租粟二石”“其悔乃亡”“竭耗编甿”“累加见在疲甿”“才偿逋债”“王者之尊”。底本字形占位“&lt;区支&gt;之避役”，四部丛刊维基录作“欧之避役”，据《通鉴纪事本末》作“驱之避役”。第二条“三千二百百文”参四部丛刊和第一条作“三千二三百文”。部分通假或形近字随语义归整，依语意新分易读段落；引经和历史判断按陆贽本文保留。</p><p>小标题为编者所加。词句注释与现代汉语译文为本次新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hans/%E5%9D%87%E7%AF%80%E8%B3%A6%E7%A8%85%E6%81%A4%E7%99%BE%E5%A7%93%E5%85%AD%E6%A2%9D">《全唐文》卷四六五《均节赋税恤百姓六条》</a>：维基文库全文，为排印底本。</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%94%90%E9%99%B8%E5%AE%A3%E5%85%AC%E7%BF%B0%E8%8B%91%E9%9B%86_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%8D%B7%E7%AC%AC%E4%BA%8C%E5%8D%81%E4%BA%8C">四部丛刊本《唐陆宣公翰苑集》卷二十二</a>：中书奏议卷第六，全文异本，用于校改缺漏和讹字。</li><li><a href="https://www.shidianguji.com/zh/book/SBCK145/chapter/SBCK145_168">识典古籍《唐陆宣公翰苑集》四部丛刊本</a>：附四部丛刊影印页和全文录文。</li><li><a href="https://zh.wikisource.org/zh-hans/%E9%80%9A%E9%91%91%E7%B4%80%E4%BA%8B%E6%9C%AC%E6%9C%AB_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%85%A8%E8%A6%BD3">四库本《通鉴纪事本末》贞元十年条</a>：核上奏年月、六条内容摘要和“驱之避役”等字句。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="陆九渊"/>
+<title>白鹿洞书院讲义 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">白鹿洞书院讲义</h1>
+  <p class="book-meta">南宋　陆九渊</p>
+  <p class="book-intro">朱熹邀陆九渊在白鹿洞书院讲《论语》。陆九渊从一章义利之辨入手，追问读书人如何在求学、科举和任官三种处境中守住同一志向。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>登临讲席与《论语》引文</span></a></li><li><a href="#section-002"><span>从立志到习义</span></a></li><li><a href="#section-003"><span>科举、仕途和国事民隐</span></a></li><li><a href="#section-004"><span>专志于义与书院的期望</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">登临讲席与《论语》引文</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>某虽少服父兄师友之训，不敢自弃，而顽钝疏拙，学不加进，每怀愧惕，恐卒负其初心。方将求针砭镌磨于四方师友，冀获开发，以免罪戾。此来得从郡侯秘书至白鹿书堂，群贤毕集，瞻睹盛观，窃自庆幸。秘书先生、教授先生不察其愚，令登讲席，以吐所闻。顾惟庸虚，何敢当此？辞避再三，不得所请，取《论语》中一章，陈平生之所感，以应嘉命，亦幸有以教之。</p><p>子曰：「君子喻于义，小人喻于利。」</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">服：</span>承受并遵行教诲。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">针砭镌磨：</span>用针砭医治，用刻磨整治器物，此处比喻朋友师长指正并砥砺。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">郡侯秘书：</span>时任南康军知军的朱熹，曾任秘书省官职。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">喻：</span>知晓、通晓。引语见《论语·里仁》。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我虽从小接受父兄师友的教诲，不敢自己荒废，却生性迟钝，见识疏浅，学业未有长进，常怀惭愧和警惕，惟恐最终有负最初的志向。正想请四方的老师朋友来指正和磨炼我，希望有所启发，免于犯过。这次来到这里，幸而能随郡守朱秘书到白鹿书堂，见诸位贤士齐聚一堂，亲眼见到盛况，我私下很觉庆幸。秘书先生、教授先生不计我的愚昧，让我登上讲席，把所学所闻说出来。反顾自身，我平庸而空疏，怎敢担当？辞让再三也没能得到应允，于是选取《论语》中的一章，把平生的体会陈述出来，以回应诸位的厚意，也希望诸位能有所指教。</p><p>孔子说：「君子明白的是义，小人明白的是利。」</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">从立志到习义</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>此章以义利判君子小人，辞旨晓白，然读之者苟不切己观省，亦恐未能有益也。某平日读此，不无所感。窃谓学者于此，当辨其志。人之所喻，由其所习，所习由其所志。志乎义，则所习者必在于义，所习在义，斯喻于义矣。志乎利，则所习者必在于利，所习在利，斯喻于利矣。故学者之志，不可不辨也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">判：</span>分判、区分。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">切己观省：</span>联系自己实际的志向和行为仔细反省。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">习：</span>反复练习而成习惯。作者据此把「喻」与人的日常活动和志向相连。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>这一章用义与利来区分君子和小人，文辞意思很明白。可是读的人如果不联系自己的行事去观察反省，恐怕也得不到益处。我平日读到这里，是有些感受的。我以为，求学的人在这里应该辨清自己的志向。一个人通晓什么，取决于他经常做什么；他经常做什么，又由他的志向决定。立志求义，他用功习练的便必在义；时时用功于义，就通晓义了。立志求利，他用功习练的便必在利；时时用功于利，就通晓利了。因此，求学的人不可不辨清自己的志向。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">科举、仕途和国事民隐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>科举取士久矣，名儒巨公皆由此出，今为士者，固不能免此。然场屋之得失，顾其技与有司好恶如何耳，非所以为君子小人之辨也。而今世以此相尚，使汨没于此而不能自拔，则终日从事者，虽曰圣贤之书，而要其志之所乡，则有与圣贤背而驰者矣。推而上之，则又惟官资崇卑、禄廪厚薄是计，岂能悉心力于国事民隐，以无负于任使之者哉？从事其间，更历之多，讲习之熟，安得不有所喻？顾恐不在于义耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">08　</span><span class="note-term">场屋、有司：</span>场屋指科举考场，有司指负责考试的官员。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">相尚：</span>彼此推崇，竞相以此为高。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">乡：</span>读 xiàng，同「向」。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">官资、禄廪：</span>官职资序、俸禄给养。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">民隐：</span>民间疾苦，尤其是上位者不易察知的处境。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>国家通过科举选拔士人已经很久，著名的儒者和位高望重的大臣都是由这一途径出来的，当今读书人本来也离不开它。然而考场上能否得中，要看应考技艺和考官喜恶，不能由此辨别谁是君子、谁是小人。如今世人都把科场成就当作值得夸耀的事，使人沉溺其中，不能自拔。这样即使整天专攻的书都叫作圣贤之书，总看他志向所往，却可能与圣贤背道而驰。进了一步做官，又只计算官位的高低、俸禄的厚薄，哪里能把心力全用在国家事务和百姓疾苦上，而无负于任用自己的人呢？投身在这些事务里，经历多了、研习熟了，哪会没有特别明白的事情？恐怕明白的只不在义上罢了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">专志于义与书院的期望</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>诚能深思是身，不可使之为小人之归，其于利欲之习，怛焉为之痛心疾首，专志乎义而日勉焉，博学、审问、谨思、明辨而笃行之。由是而进于场屋，其文必皆道其平日之学、胸中之蕴，而不诡于圣人。由是而仕，必皆共其职，勤其事，心乎国，心乎民，而不为身计，其得不谓之君子乎？秘书先生起废以新斯堂，其意笃矣。凡至斯堂者，必不殊志，愿与诸君勉之，以毋负其志。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">怛：</span>读 dá，忧伤、痛惜。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">博学、审问、谨思、明辨而笃行：</span>语本《中庸》「博学之，审问之，慎思之，明辨之，笃行之」。本文「谨思」依底本保留。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">诡：</span>背离、违背。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">共其职：</span>共（gōng）通「恭」，恭谨履行职务。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">起废：</span>振兴废弛的书院。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>如果真能深切思量自身，不让自己落入小人之列，为沉溺利欲的习气深感忧痛，专心志在于义，每天自勉，广泛学习、仔细求问、谨慎思考、清楚分辨并切实践行，那么凭着这样的功夫进入考场，文章说出的必是平日所学、胸中所蕴，又不会悖离圣人之道。凭着这样的功夫去任官，一定会恭敬地履行职务，勤劳任事，心系国家，心系百姓，不为一己谋划，这样的人岂能不称为君子？秘书先生振兴废弛的事业，使这所书堂焕然一新，用心深厚。凡到堂里的人，志向必定与他相通。我愿和诸位一道努力，不辜负他的志向。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本为识典古籍《象山集》卷二十三《白鹿洞书院讲义》。录陆九渊讲辞全篇，止于「以毋负其志」。底本其后另载朱熹淳熙辛丑作识，写到邀讲及请陆氏笔录的经过，属于另一作者的附识，见所列原典。分节标题和分段为编者所加。</p><p>对校维基文库《陆九渊集》卷二十三录文。该页在「有益也」之后有删节，且开场白缺录，故采用《象山集》完整录文。「辞旨晓白」对校本作「辞旨明白」，「无负于任使之者」对校本作「无负于任使之责」，语义相近，沿底本。底本「切已」依对校本及反省自身之义录为「切己」。</p><p>本文以志向辨义利。作者承认科举是当时士人现实可用的仕进渠道，继而把考试得失与道德判断分开，再要求用同一志向检验任官后的行为。</p><p>注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/book/SK2547/chapter/1l9oejfr8g4rq">《象山集》卷二十三《白鹿洞书院讲义》</a>：正文底本，篇末另附朱熹识语</li><li><a href="https://zh.wikisource.org/zh-hant/%E9%99%B8%E4%B9%9D%E6%B7%B5%E9%9B%86#%E7%99%BD%E9%B9%BF%E6%B4%9E%E6%9B%B8%E9%99%A2%E3%80%8A%E8%AB%96%E8%AA%9E%E3%80%8B%E8%AC%9B%E7%BE%A9">《陆九渊集》卷二十三《白鹿洞书院〈论语〉讲义》</a>：对照删节及字句差异</li><li><a href="https://zh.wikisource.org/zh-hant/%E8%AB%96%E8%AA%9E/%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B">《论语·里仁》</a>：核对篇首引语</li><li><a href="https://zh.wikisource.org/zh-hant/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8">《礼记·中庸》</a>：核对「博学之」以下引法</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

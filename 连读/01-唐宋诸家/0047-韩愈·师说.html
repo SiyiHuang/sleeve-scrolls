@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="韩愈"/>
+<title>师说 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">师说</h1>
+  <p class="book-meta">唐　韩愈</p>
+  <p class="book-intro">韩愈从学习必须有师说起，把择师的标准放在谁先明白所学之道。读到童子之师、百工和孔子时，可比较三例分别批评了什么。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>从师的理由与标准</span></a></li><li><a href="#section-002"><span>三种从师态度</span></a></li><li><a href="#section-003"><span>圣人也没有固定的老师</span></a></li><li><a href="#section-004"><span>为李蟠写《师说》</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">从师的理由与标准</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>古之学者必有师。师者，所以传道受业解惑也。人非生而知之者，孰能无惑？惑而不从师，其为惑也终不解矣。</p><p>生乎吾前，其闻道也固先乎吾，吾从而师之；生乎吾后，其闻道也亦先乎吾，吾从而师之。吾师道也，夫庸知其年之先后生于吾乎？是故无贵、无贱、无长、无少，道之所存，师之所存也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">学者：</span>求学的人。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">受业：</span>「受」通「授」，这里指老师传授学业。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">师之：</span>以那人为师。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">庸知：</span>岂必知道、何须计较。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>古代求学的人一定有老师。老师，是用来传授道理、教授学业、解答疑惑的。人并非生来就明白事理，谁能没有疑惑呢？有疑惑却不跟老师学习，那些疑惑终究解不开。</p><p>出生在我前面的人，如果他确实比我先懂得道理，我就跟着他，以他为老师。出生在我后面的人，如果也比我先懂得道理，我也跟着他，以他为老师。我所学习的是道理，哪里需要计较他出生比我早还是晚呢？因此，无论地位高低、年龄长幼，道理存在的地方，就是老师所在的地方。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">三种从师态度</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>嗟乎！师道之不传也久矣！欲人之无惑也难矣！古之圣人，其出人也远矣，犹且从师而问焉；今之众人，其下圣人也亦远矣，而耻学于师。是故圣益圣，愚益愚，圣人之所以为圣，愚人之所以为愚，其皆出于此乎！</p><p>爱其子，择师而教之，于其身也则耻师焉，惑矣！彼童子之师，授之书而习其句读者，非吾所谓传其道、解其惑者也。句读之不知，惑之不解，或师焉，或不焉，小学而大遗，吾未见其明也。</p><p>巫、医、乐师、百工之人，不耻相师；士大夫之族，曰师、曰弟子云者，则群聚而笑之。问之，则曰：「彼与彼年相若也，道相似也。位卑则足羞，官盛则近谀。」呜呼！师道之不复可知矣。巫、医、乐师、百工之人，君子不齿，今其智乃反不能及，其可怪也欤！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">师道：</span>从师求学的风尚。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">句读：</span>古书文句的停顿和断句。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">或不焉：</span>「不」读 fǒu，相当于「否」，指有的方面没有从师。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">小学而大遗：</span>学习了断句这类较小的事，却忽略了传道解惑这类更重要的事。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">不齿：</span>不愿与之并列，此处指士大夫轻视百工之人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>唉，从师求学的风尚失传已经很久了！想要人没有疑惑，真难啊！古代的圣人高出一般人很多，尚且跟随老师、向老师请教。现在一般人比圣人差得也很远，却把向老师学习当作羞耻。因此，圣人越发明达，愚人越发愚昧。圣人成为圣人、愚人成为愚人的原因，大概都在这里吧！</p><p>人们爱自己的孩子，会给孩子选老师来教他。轮到自己，却把从师当作羞耻，真是糊涂！儿童的老师教他读书，让他学习断句，和我说的传授道理、解答疑惑的老师不同。不会断句，便从师学习。疑惑解不开，却不肯从师。小事学了，大事丢了，我没看出这有什么明智。</p><p>巫师、医师、乐师和各种工匠，不以彼此学习为耻。士大夫这一类人，一听说谁是谁的老师、谁是谁的弟子，就聚在一起嘲笑。问他们为什么，就说，那两人年龄差不多，懂的道理也差不多。以地位低的人为师，觉得丢脸。以官位高的人为师，又近于谄媚。唉，从师的风尚无法恢复，从这里可以看出来了。巫师、医师、乐师和工匠，一向为那些自称君子的人所轻视。现在这些人的见识反而比不上他们，岂不奇怪！</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">圣人也没有固定的老师</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>圣人无常师：孔子师郯子、苌弘、师襄、老聃。郯子之徒，其贤不及孔子。孔子曰：「三人行，则必有我师。」是故弟子不必不如师，师不必贤于弟子，闻道有先后，术业有专攻，如是而已。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">郯子：</span>春秋郯国君主，孔子曾向他请教古代的职官制度。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">苌弘：</span>周大夫，相传孔子向他问乐。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">师襄：</span>乐师，相传孔子向他学琴。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">老聃：</span>老子，古籍有孔子向他问礼的叙述。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">专攻：</span>在某一方面专门学习、有所长。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>圣人没有固定的老师。孔子以郯子、苌弘、师襄、老聃为师。郯子这些人的贤能比不上孔子。孔子说，几个人一起走，其中一定有人可以做我的老师。因此，弟子未必比不上老师，老师也未必比弟子贤能。懂得道理有先有后，学问技艺各有专长，不过如此罢了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">为李蟠写《师说》</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>李氏子蟠，年十七，好古文，六艺经传，皆通习之，不拘于时，学于余。余嘉其能行古道，作《师说》以贻之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">15　</span><span class="note-term">李氏子蟠：</span>李家的儿子李蟠。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">古文：</span>此指取法先秦两汉的散文。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">六艺经传：</span>六经的经文与解释经文的传。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">时：</span>当时以从师为耻的风气。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">贻：</span>赠送。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>李家的李蟠，十七岁，喜欢古文，六经的经文和传文都广泛学习过。他不受时俗约束，向我学习。我赞许他能够践行古人从师的道理，便写下这篇《师说》送给他。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>底本采用维基文库《全唐文》卷558所收独立篇页，参校朱熹校《昌黎先生集》卷十二。朱校本识典录文在「孔子」后不见「曰」字。《全唐文》独立篇及《古文观止》有「曰」，引语语势清楚，照录。底本「受业」保留原字，依通「授」解释。韩文引「三人行，则必有我师」比《论语》原句略有出入，今按韩文，不据《论语》改字。</p><p>正文采用简体字与现代标点，分节及节题为编者所加。注释与今译为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/zh-hant/%E5%B8%AB%E8%AA%AA">《全唐文》卷558《师说》</a>：维基文库独立篇页</li><li><a href="https://www.shidianguji.com/zh/book/SBCK147/chapter/SBCK147_343">朱熹校《昌黎先生集》卷十二</a>：识典古籍四部丛刊本录文</li><li><a href="https://zh.wikisource.org/zh-hans/%E5%8F%A4%E6%96%87%E8%A7%80%E6%AD%A2/%E5%8D%B78">《古文观止》卷八</a>：收录《师说》，可对读本文与夹评</li><li><a href="https://zh.wikisource.org/zh-hans/%E8%AB%96%E8%AA%9E/%E8%BF%B0%E8%80%8C%E7%AC%AC%E4%B8%83">《论语·述而》</a>：「三人行，必有我师焉」出处</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

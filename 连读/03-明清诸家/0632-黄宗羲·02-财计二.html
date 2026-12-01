@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="黄宗羲"/>
+<title>财计二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">财计二</h1>
+  <p class="book-meta">明末清初　黄宗羲<span class="book-subtitle">《财计》组篇之 2／3</span></p>
+  <p class="book-intro">本篇属于指南所列《财计》。从「铸钱之利在长久流通」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>财计二 · 铸钱之利在长久流通</span></a></li><li><a href="#section-002"><span>财计二 · 纸钞为何需要本钱和兑现</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">财计二 · 铸钱之利在长久流通</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>钱币所以为利也，唯无一时之利，而后有久远之利。以三四钱之费得十钱之息，以尺寸之楮当金银之用，此一时之利也。使封域之内，常有千万财用流转无穷，此久远之利也。后之治天下者，常顾此而失彼，所以阻坏其始议也。</p><p>有明欲行钱法而不能行者：一曰惜铜爱工，钱既恶薄，私铸繁兴。二曰折二折三，当五当十，制度不常。三曰铜禁不严，分造器皿。四曰年号异文。此四害者，昔之所同。五曰行用金银，货不归一。六曰赏赉、赋税，上行于下，下不行于上。昔之害钱者四，今之害钱者六。</p><p>故今日之钱，不过资小小贸易，公私之利源皆无赖焉，是行钱与不行等也。诚废金银，使货物之衡尽归于钱。京省各设专官鼓铸，有铜之山，官为开采，民间之器皿，寺观之像设，悉行烧毁入局。千钱以重六斤四两为率，每钱重一钱，制作精工，样式画一，亦不必冠以年号。除田土赋粟帛外，凡盐酒征榷，一切以钱为税。如此而患不行，吾不信也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">鼓铸：</span>熔炼金属、铸造铜钱。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">折二、折三、当五、当十：</span>规定一枚钱折合二、三、五、十枚标准钱。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">每钱重一钱：</span>前一个「钱」是钱币，后一个是重量单位。文中采用十钱为一两、十六两为一斤的换算。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">征榷：</span>国家对盐、酒等由专卖及征收而取利。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>钱币用来便利交换，惟有不图一时收益，然后能得长远益处。花三四钱成本造得十钱价值，用方寸纸张当金银使用，这是一时之利。让国境之内常有千千万万财用源源流转，这才是长远之利。后世治国之人时常看重眼前所得，丢掉长远之利，因此开始时的好提议也受阻、败坏。</p><p>明朝想推行钱法而推不开，有这些原因。第一，舍不得用铜、舍不得下工，钱既劣质又轻薄，民间私铸的就多起来。第二，时而一钱折二、折三，时而当五、当十，发行制度不恒定。第三，铜禁不严，一部分铜料拿去做器皿。第四，不同年号的钱有不同文字。这四种害处与旧时相同。第五，金银也在流通，通货不统一。第六，赏赐、赋税这两类收支，朝廷可以发给下面，下面不能用这种钱缴给朝廷。以前害钱法的事有四种，如今有六种。</p><p>所以今天的铜钱不过用于少量的小额交易，公家的、私人的收入来源都没能得到它的资助，通行钱与不通行的钱差不多。果能废金银，让货物都用铜钱衡价，京城各省都派专门官员铸钱。有铜矿的山由官方开采，民间器物和寺观铜像全都熔毁送入铸钱厂。一千钱以重六斤四两为标准，每钱重一钱，铸工精细，式样划一，也不必冠以年号。田地以粮食布帛缴纳赋税以外，盐酒等专卖征收的一切款项，都用钱缴纳。做到了这样，还说铜钱不能流通，我不信。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">财计二 · 纸钞为何需要本钱和兑现</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>有明欲行钞法而不能行者，崇祯间，桐城诸生蒋臣，言钞法可行，岁造[钞]三千万贯，一贯直一金，岁可得金三千万两。户部侍郎王鳌永主其说，且言初年造三千万贯，可得五千万两，所入既多，将金与土同价。上特设内宝钞局，昼夜督造，募商发卖，无肯应者。大学士蒋德璟言，以一金易一纸，愚者不为。上以高皇帝之行钞难之。德璟曰：「高皇帝似亦神道设教，然赏赐折俸而已，固不曾用之兵饷也。」</p><p>按钞起于唐之飞钱，犹今民间之会票也，至宋而始官制行之。然宋之所以得行者，每造一界，备本钱三十六万缗，而又佐之以盐酒等项。盖民间欲得钞，则以钱入库；欲得钱，则以钞入库；欲得盐酒，则以钞入诸务。故钞之在手，与见钱无异。其必限之以界者，一则官之本钱，当使与所造之钞相准，非界则增造无艺；一则每界造钞若干，下界收钞若干，诈伪易辨，非界则收造无数。宋之称提钞法如此。即元之所以得行者，随路设立官库，贸易金银，平准钞法。</p><p>有明宝钞库，不过倒收旧钞，凡称提之法俱置不讲，何怪乎其终不行也！毅宗言利之臣，不详其行坏之始末，徒见尺楮张纸居然可当金银，但讲造之之法，不讲行之之法。官无本钱，民何以信！故其时言可行者，犹见弹而求炙也。然诚使停积钱缗，五年为界，敛旧钞而焚之，官民使用，在关即以之抵商税，在场即以之易盐引，亦何患其不行！且诚废金银，则谷帛钱缗，不便行远，而囊括尺寸之钞，随地可以变易，在仕宦商贾又不得不行。德璟不言钞与钱货不可相离，而言神道设教，非兵饷之用；彼行之于宋、元者，何不深考乎？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">05　</span><span class="note-term">飞钱、会票：</span>异地兑取款项的票据或凭证，黄宗羲以此溯源纸钞。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">界：</span>一批纸币的发行流通期。</p>
+      <p class="note"><span class="note-index">07　</span><span class="note-term">称提：</span>维护钞价、通行信用和兑换条件的措施。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">倒收：</span>收兑、更换旧钞。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">见弹而求炙：</span>见到弹丸便想吃烤鸟，比喻省略达成目标的中间条件。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">盐引：</span>盐商凭以支盐贩运的凭证。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>明朝想推行钞法却没有推成。崇祯年间，桐城的生员蒋臣说钞法可以实行，一年造钞三千万贯，每贯值一两金，一年可得到三千万两金。户部侍郎王鳌永支持他的说法，又说第一年造三千万贯，就能获得五千万两，收入既如此多，黄金价格就会跟土一样。皇帝专门设置宫内宝钞局，昼夜监督造钞，招募商人发售，无人愿应募。大学士蒋德璟说，让人拿一两金去换一张纸，愚人也不肯做。皇帝拿明太祖实行钞法的事反问他。蒋德璟答：「明太祖看来也是借给人敬畏的名目而作权宜施行，不过用来发放赏赐、折算俸禄罢了，确实未曾用它来发军饷。」</p><p>按说钞票发端于唐代的飞钱，等同于今日民间的会票，到了宋代才由官府制定并发行。宋代之所以能施行，是每次造一界钞，备本钱三十六万缗，再辅以盐、酒等物。百姓要得到钞，就把钱缴入库；要得到钱，就把钞缴入库；要得到盐、酒，便用钞到各主管机构缴纳。因此钞拿在手上，同现钱没有分别。一定要限制每一界，是因为：一方面，官方本钱应与造钞数额相准；没有发行期界限，就可漫无边际地增造。另一方面，每界造若干钞，下界收若干钞，造假容易识别；没有界限，收缴和制造就没有定数。宋代维持纸币流通的办法如此。元代之所以也能通行纸钞，是分路设官库，买卖金银，调节钞价。</p><p>明朝的宝钞库不过是收兑旧钞，维持流通的办法全都搁置不做，哪值得奇怪它最终不能通行！崇祯时期那些大谈财利的大臣，不细查钞法兴废的前后经过，只见一尺纸竟可当金银用，只谈造钞办法，不谈流通办法。官府没有本钱，百姓凭什么相信！当时说它可以通行的人，就像看到弹丸便以为已能吃烤鸟一样心急。果真储下成串现钱，以五年为一造钞期，收旧钞烧掉，让官民通用，在税关能用它抵商税，到盐场能用它换盐引，又何愁它不通行！并且如果真废了金银，谷、帛与铜钱都不便携往远方，包上方寸纸钞，随处可以换购，做官的、经商的都不得不用。蒋德璟不讲纸钞离不开钱和财货，却只说它以权宜的名目施行、不用于军饷；既然宋、元可以使其通行，他为何不深入考察呢？</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《财计二》。</p><p>组篇导读　第一篇主张不以金银为主要通货，第二篇讨论铜钱和纸钞如何流通，第三篇进一步说明作者想减少哪类消费、保留哪类生业。</p><p>组篇校读　底本采用维基文库《明夷待访录》录文，转为简体并调整引号与分段；保留有训诂意义的旧字。收录《财计一》《财计二》《财计三》三篇。注释与今译为组篇新编。</p><p>对照海山仙馆丛书本及 SimpleLits 录文，「利源者无赖」两对校本均作「利源皆无赖」，取后者；「称提之法具置不讲」从两对校本「俱置」。底本「斋蘸」按礼仪词订「斋醮」。第二篇「岁造[钞]」保留底本括注，[钞] 为录文的语义补字。</p><p>第一篇「宋元丰十二年」在维基文库、海山仙馆丛书本等录文均见，保留原状。元丰止于八年，《宋史·食货志》所叙政策见于徽宗时政和夹锡钱诸事，阅读时须分开。关于金银流失及废银可使贫富收敛、限制风俗消费可使民富，均为作者的论断与政策设想。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%A4%B7%E5%BE%85%E8%A8%AA%E9%8C%84#%E8%B2%A1%E8%A8%88">维基文库《明夷待访录·财计》</a>：录文底本</li><li><a href="https://simplelits.com/books/classical/classical-03881-%E6%98%8E%E5%A4%B7%E5%BE%85%E8%AE%BF%E5%BD%95/12">SimpleLits《明夷待访录·财计》</a>：公版原文简体录文，核对篇章及字句</li><li><a href="https://www.shidianguji.com/book/CADAL01020691/chapter/1kzwzeugyox6x">《海山仙馆丛书》本《明夷待访录》</a>：道光丁未镌本，识典古籍影像及录文</li><li><a href="https://zh.wikisource.org/wiki/宋史/卷180">《宋史》卷一百八十《食货志·钱币》</a>：蔡京、夹锡钱及政和年间史事</li><li><a href="https://ctext.org/book-of-poetry/xiao-wan/zhs">《诗经·小雅·小宛》</a>：「握粟出卜」</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>强兵策第二 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">强兵策第二</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">边地屯田与国家负担</span></p>
+  <p class="book-intro">本篇把疆域比作人的身体，用守边的粮运、民力和国用比较三种政策。李觏随后回答两项难题，土地从哪里来，人从哪里来。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>先治腹心</span></a></li><li><a href="#section-002"><span>上中下三策</span></a></li><li><a href="#section-003"><span>何以有田有人</span></a></li><li><a href="#section-004"><span>耕作和编练</span></a></li><li><a href="#section-005"><span>迁民与边郡虚实</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">先治腹心</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：天下之事，宜何虑哉？曰：以天下为一身，则诸夏腹心也，边徼手足也。腹心安宁，气和而神旺，则手足之疾，非吾祸也。若腹心不宁，役其气而疲其神，以专治手足，手足未愈，而腹心殆矣。故用兵之法，必修诸内而后行诸外。彼长于技击，风气劲直，强则犯上，弱则离散，执而诛之，用力非少；舍而弗问，时复侵轶，顾权制之何如耳。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">诸夏：</span>古代对中原诸邦的称呼。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">边徼：</span>边境。徼读 jiào。四部丛刊本此处作「夷狄」。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">侵轶：</span>越境侵扰。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：天下的事应当怎样筹虑？答：把天下比作一个人，中原是腹心，边境是手足。腹心安宁，气和神足，手足有点小病便不至成为大祸。如果腹心不宁，还耗气劳神专治手足，手足没有治好，腹心已危。所以用兵必须先修明内部，再向外施行。对方习于搏战，风气刚劲，强时侵犯，弱时离散。若捕而杀之，要花费不少力量；放着不管，又不时侵扰，只能看我们怎样权衡、约束。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">上中下三策</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>故当今之虑，若兴屯田之利，以积谷于边，外足兵食，内免馈运，民以息肩，国以省费，既安既饱，以时训练，来则奋击，去则勿追，以逸待劳，以老其师，此策之上也。若宿兵于外，仰给于内，前不敢进，后不敢退，虽曰无功，幸免于败。千里馈粮，二十致一，材木敝于车辇，牛马死于牵傍，男女困饿，室家空虚，行之数年，敌承其敝，此策之中也。若帅师深入，赢粮而随，少人则攻战不足，多人则馈饷不继，道险而有伏，势孤而无援，与无知之俗，争一旦之命，万一蹉跌，祸在不测，此策之下也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">老其师：</span>使对方军队驻留日久、疲惫衰敝。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">二十致一：</span>运二十份粮而仅送到一份。这里是古人衡量长途运输损耗的说法。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">赢粮：</span>携带粮食。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>为当今筹划，若兴办屯田，在边境积粮，对外军粮充足，对内省去了远途运送，百姓得以歇肩，国家节省费用。安顿下来、粮食充足，再按时训练。敌来就奋力还击，退去也不追赶，用休整好的部队对付疲劳的敌人，使其师久而疲敝，这是上策。若驻兵在外，全靠内部供给，向前不敢进，向后不敢退，虽谈不上有功，总算侥幸免败。千里运粮，发二十份才送达一份，木材耗在车辇上，牛马死在拖运路上，男女困乏饥饿，家里空空。连行数年，敌人可趁我们的困敝，这是中策。若率军深入，带着军粮走，人少便不足作战，人多则给养不继，地势险可能遭伏，孤军又缺乏支援，与对方赌一时性命，万一失败，祸患不可预料，这是下策。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">何以有田有人</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>今将出上策则何如？曰：屯田之利，建议者多矣，而执事未之从者，其以地少可耕之田乎？军无可耕之人乎？今之郡国，民既庶矣，诚少旷土可以耕也；今之禁卫，卒素骄矣，诚无勤者可以耕也。然而可耕之田，安取之哉？曰：边郡之民，有困者矣，有不安其居者矣。苟募其徙内地，授以生业，使之安堵，乃以其故田宅隶于屯官，则不患无田矣。然而可耕之人安取之哉？曰：边郡之兵，自禁旅之外，别置屯军，凡天下厢之冗役者、法之流移者，民之愿从者，合而籍之，以隶于屯官，则不患无人矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">安堵：</span>安居。堵本指墙，因而指居所。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">厢之冗役者：</span>厢军中任闲杂差役、有余力转调的人。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">流移：</span>依法被流放、迁移的人。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>若实行上策，应怎样做？答：建议办屯田的人很多，经办大臣没有接受，是因为没有多少可耕的土地，还是军中没有能耕作的人呢？如今各州郡人口多，确实很少有旷地可耕。禁军士卒素来骄纵，也难找到肯勤力耕作的人。那么耕地从哪里来？边郡有生活艰难、住不安稳的百姓，如果招募他们迁往内地，给他们生计，使他们安家，把他们原有的田宅划归屯田官，就不用担心没田。耕田劳力从哪来？边郡在禁军以外另置屯军，把各地厢军中的闲冗差役、依法流徙的人、自愿参加的百姓一并登记，划归屯官，就不用担心没人了。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">耕作和编练</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>田既入，人既聚，然后辨其夫亩，列之庐舍，授之耒耜，教之稼穑，明立劝课，时加督察，勤则有赏，惰则有刑，然而农功集矣。既又为之什伍，立其长帅，赋以兵器，与其甲胄，乘其闲暇，习之战斗，是谓因内政以寄军令也。然而武事兴矣。食既足，兵既练，禁旅未动，而屯军固已锐矣。以红腐之积，济虎貔之师，利则进战，否则坚守，国不知耗，民不知劳，而边将高枕矣。彼其不忠不孝，愚弄其民于矢石间，而我以余力驭之，亡有日矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">耒耜：</span>古代翻土的农具，读 lěi sì。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">劝课：</span>劝勉并督查耕作。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">红腐：</span>积粮太久，以至陈红腐坏，用以形容储粮充裕。虎貔指勇猛的军队，貔读 pí。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有田有人之后，分定劳力和亩份，安排住处，发给农具，教给耕种收获之法，明定劝课，随时检查督促，勤劳者有奖，懒惰者受罚，农事便可以办成。再将人编为什伍，设立长官，发给兵器和甲胄，乘农闲练习作战。这就叫把军令寄在平日的治理之中，武事也就兴办起来了。粮食既足，兵已练好，不用调动禁军，屯军已经精锐。用一时吃不完、久储至变质的谷物供应勇猛之师，有利便进战，否则坚守。国库不觉耗损，百姓不觉劳苦，边将可以高枕无忧。对方不忠不孝，把百姓驱到箭矢飞石之间，我们用余力去驾驭局面，他们的败亡就没有几日了。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">迁民与边郡虚实</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：屯田固便矣，徙民内地，不亦扰乎？抑其授以生业，于国用何如哉？曰：民得去兵寇，轻赋役而就善地，若水之于下，鱼之于渊也。今募其徙，是顺民之政也。汉武帝徙关东贫人于陇西、北地、西河、上郡，凡七十余万口，后加徙猾吏于关内，当是之时，弗闻其扰也。且以辇运之费，为徙民之生业，不亦多乎？辇运则连年不息，民业则一与之而已矣。暂劳永逸，其此之谓乎？然则民乐内徙，而边郡虚，如之何？曰：向者民多而兵少，故斗者寡而惊者众。如使民少而兵多，则斗者众而民有赖矣。以兵易民，何虚之有哉？在汉赵充国，在唐娄师德，皆以屯田利尽西土，威震羌胡，兹荐绅先生之所常言也，惟熟图之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">辇运：</span>以车辇运送军粮。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">娄师德：</span>唐代官员，曾督理西部屯田。赵充国为西汉边将，主张在西部屯田。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">荐绅：</span>同「搢绅」，指士大夫。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：屯田确实便利，让人迁到内地岂不扰民？给他们安置生业，又会给国家用度带来什么影响？答：让百姓远离战乱贼寇，赋税徭役减轻，迁往好地方，他们愿意去，如水流向低处、鱼游入深潭。招募他们求迁本是顺民心的政策。汉武帝曾迁关东贫民七十多万到陇西、北地、西河、上郡，后来又把狡猾的官吏迁入关内，当时不曾听说因此骚扰。把原来运粮的费用用来安置迁民的生业，数目还会少吗？运粮要连年不停，安置生业一次给足即可。这就是一时劳苦而长久省事。再问：百姓都愿迁入内地，边郡空虚怎么办？答：从前民多兵少，所以能作战的少、惊慌的人多。若民少兵多，能作战的多，百姓反有依靠。兵来替换迁走的民，何来空虚？汉有赵充国，唐有娄师德，都靠屯田把西部土地的利益充分发挥出来，使边外诸部畏服。士大夫常谈及这事，希望仔细谋划。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文取《旴江集》四库本卷十七，参校四部丛刊明刊录文和识典所列标点。按文意分节，字形以简体通行字为主。开头保留四库本「边徼」「长于技击，风气劲直」。四部丛刊本分别作「夷狄」「戎狄豺狼，罔知礼义」。今译和随文注为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/旴江集_%28四庫全書本%29/卷17">《旴江集》四库全书本卷十七</a>：底本，四库本录文</li><li><a href="https://wk.100ke.info/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十七">四部丛刊景明刊《直讲李先生文集》卷十七</a>：参校旧本录文</li><li><a href="https://www.shidianguji.com/book/NA13087/chapter/1m8pdxfuon6di">明刊《直讲李先生文集》卷十七</a>：识典古籍所收原版及标点录文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

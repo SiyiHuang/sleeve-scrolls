@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="李觏"/>
+<title>强兵策第三 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">强兵策第三</h1>
+  <p class="book-meta">北宋　李觏<span class="book-subtitle">屯军供食与乡军自卫</span></p>
+  <p class="book-intro">本篇先计算屯田能供养多少禁军，再讨论如何利用各地公田，以及乡军如何选官、训练和承担地方守备。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>屯田能否供应禁旅</span></a></li><li><a href="#section-002"><span>由边郡推到天下</span></a></li><li><a href="#section-003"><span>乡军的古制与民情</span></a></li><li><a href="#section-004"><span>地方守备如何落空</span></a></li><li><a href="#section-005"><span>择令与分任</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">屯田能否供应禁旅</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：屯军之耕，自养可矣，禁旅坐食，胡能给之？曰：古者制农田百亩，百亩之分，上农夫食九人，其次食八人，其次食七人，其次食六人，下农夫食五人。其人之食，上年则人四鬴，中年则人三鬴，下年则人二鬴。计一夫之耕，其登谷不寡矣。今屯军之耕，姑以下农夫为率，一夫耕而食五人，则十万夫耕，所食禁旅四十万人矣。以二十万夫耕，则余四十万人之食，三年耕则有二年之蓄矣，虽有凶旱水溢，岩廊之上，可无西顾之忧也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">鬴：</span>读 fǔ，古代容量单位，同「釜」。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">登谷：</span>谷物收成。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">岩廊：</span>高大的殿廊，代指朝廷。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：屯军种地可以养活自己，禁军不种地，怎么供他们吃饭？答：古代给农夫定田一百亩。按百亩算，上等农夫产粮可供九人，其次供八人、七人、六人，最下等也能供五人。按人的口粮，丰年每人四鬴，中年三鬴，歉年二鬴。从一人的耕作看，收获的谷物不算少。如今估算屯军耕作，姑且按下等农夫的产量。一人耕作能养五人，十万人耕地，除自给外，可以供养四十万禁军。若二十万人耕地，供军之后还多出四十万人的口粮，耕三年便有供军队使用两年的积储。这样即使大旱洪涝，朝廷也不必担忧西边的用粮。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">由边郡推到天下</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>然则屯田之利可施于天下乎？曰：今天下公田往往而是，籍没之产，未尝绝书，或为豪党占佃，或以裁价斥卖，公家之利，亦云薄矣。其势莫若置屯官而领之，举力田之士以为之吏，招浮寄之人以为之卒，立其家室，艺以桑麻，三时治田，一时讲事，男耕而后食，女蚕而后衣，撮粒不取于仓，寸帛不取于府，而带甲之壮，执兵之锐，出盈野，入盈城矣。其所输粟，又多于民，而无养士之费，积之仓而已矣。此足食足兵之良算也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">04　</span><span class="note-term">籍没：</span>登记并没收财产归公。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">浮寄：</span>四处流寓，居无定所。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">讲事：</span>讲习军务。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>那么屯田的好处能推行到全国吗？答：如今公田到处有，没收的产业在官簿上也没有间断。有的被豪强集团占有承租，有的低价出售，国家所得也很少。照局势看，不如设屯田官来主管，举荐勤于农事的人做属吏，招居无定所的人做屯兵，安置他们的家室，种桑麻。三个季节耕地，一个季节讲习军事。男子耕地而后得食，女子养蚕而后得衣。一撮粮食也不从官仓取，一寸帛也不从官府拿，可是身披铠甲的壮士、手执兵器的精兵，出门能布满原野，入城能布满城中。他们上缴的谷物又比普通百姓多，不必另外支付养兵的费用，积入仓中就行。这是足食足兵的好办法。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">乡军的古制与民情</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>或曰：议者多称乡军，何如？曰：《周礼》小司徒会万民之卒伍而用之，家出一人，比为伍，闾为两，族为卒，党为旅，州为师，乡为军，此先王之法也。管子作寓令之政，卒伍定乎里，而军政成乎郊，连其什伍，居处同乐，死生同忧，祸福共之，故夜战则其声相闻，昼战则其目相见，缓急足以相死，故能外攘戎狄，内尊天子，以安诸夏也。夫设乡军以自卫，前哲之意深矣。人之爱亲戚，重财物，盖天性也。寇贼之来，将杀我丁强，虏我老弱，蹂躏我田宅，掠取我金帛，则凡噍类皆有斗心矣。君人者因民心而利导之，既训练之，又将领之，则其守战至死，非赏罚使之然也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">卒伍：</span>古制的基层军队编组，这里也泛指编组的士卒。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">寓令：</span>将军事编制和命令寓于地方的行政编户。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">噍类：</span>能吃食的活人。噍读 jiào。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>有人问：议事的人常提乡军，怎么样？答：《周礼》的小司徒编定人民的卒伍以供调遣，每家出一人，比为伍，闾为两，族为卒，党为旅，州为师，乡为军。这是先王制度。管仲制定寄军令于内政的制度，平时在乡里定卒伍，到了郊野便可以成军。使各什伍彼此相连，同享居处之乐，共同忧虑生死，祸福与共。夜战凭声相闻，昼战凭目相见，遇到危急足以为彼此效死。因此在外能抵御边外诸族，在内尊奉天子，使中原各国安定。设乡军用来自卫，前贤的用意很深。爱护亲属、看重财物，是人的天性。贼寇来犯，要杀我们的壮丁，掳我们的老弱，毁坏田宅，抢掠金钱布帛，凡活着的人都会想抵抗。统治者顺民心而善加引导，既训练又统领他们，他们就会防守作战直到战死，不靠奖罚便能如此。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">地方守备如何落空</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>窃观近世，乡无军目，人不知武事，家不藏兵器，寇贼之来，则以袒裼之躯，投饵于虎口，贼去信宿，则吏卒至，吏卒至而无所获，益为劳敝矣。虽然，岂唯野而已哉，不曰郡乎，曰县乎？自非方镇，多无备豫，客军百十，仅如逆旅，幸而治平矣。万一有狂夫大呼，则奚以待之？故乡军之名，不可不察也。近者亦籍户而为之矣，万家五百，亦已多矣。然恐将吏未得人，训习未得理。何者？统帅则县令也，县令岂皆贤？偏裨则户民也，户民岂皆善？抚御或失，变故无常，此谓将吏未得人也。令之所教，姑令习射，曾不知坐作进退之节，心背左右之宜，耳不辨金鼓，目不别旌旗，一旦用之，驱市人耳。此谓训习未得理也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">10　</span><span class="note-term">信宿：</span>连住两夜，这里表示过了两夜。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">方镇：</span>地方军事重镇。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">偏裨：</span>副将或下级军官，裨读 pí。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我看近世乡里没有军籍，人们不谙武事，家里没有兵器。贼寇一来，百姓如同把袒露无备的身体送进虎口做饵。贼已经走了两夜，官吏和兵才赶到，赶到后一无所获，更添劳累困乏。然而哪里只限于乡野？州郡不也是吗？县不也是吗？不是军事重镇的地方大多没有预备，驻扎的外来部队不过几十上百，像临时客舍里住的人。幸而还算太平，万一有人突然起事，拿什么应付？所以有乡军这一个名目，还须察看实情。近来确实按户登记组织乡军，万户出五百，人数也算多了。然而我担忧将吏用人不当，训练不合方法。统帅由县令担任，县令难道个个贤能？副将由当地民户充任，难道个个擅长统辖？抚御稍有不妥，变乱难以预料，这就是将吏还没有选对。县令只让人练箭，士卒依然不懂起坐进退的节度，分不清向背左右的方位，耳朵不能辨别金鼓信号，眼睛不能分辨旗帜。一旦用起来，只是驱赶市井之人上阵。这就是训练没有得法。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">择令与分任</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>如欲将吏得人，莫若精择县令，勿拘官序，一以材能。县令得人，则偏裨之选亦得人矣。然后明战阵之法以授之，则训习得理矣。如此，则乡军日强也。屯军以征戎，乡军以守备，郡国之势，皆王之藩屏也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">官序：</span>官职品秩与资历序次。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">藩屏：</span>篱笆和屏障，借指保卫王朝的地方力量。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>要使将吏选得合适，不如精心挑选县令，不拘泥资历官阶，完全以才能为准。县令得人，副将也就能选中合适的人。再把清楚的战阵规程传授给他们，训练便有方法。这样乡军就会日益强健。屯军负责出征，乡军负责守备，各州郡布置成势，都是朝廷的外围屏障。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>正文取《旴江集》四库本卷十七，参校四部丛刊明刊录文和识典所列标点。按文意分节，字形以简体通行字为主。「心背左右」保留底本，按识典同句及语意解为向背、左右的训练方位。篇首粮数保留原来的计算和口径。今译和随文注为本册新编。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://zh.wikisource.org/wiki/旴江集_%28四庫全書本%29/卷17">《旴江集》四库全书本卷十七</a>：底本，四库本录文</li><li><a href="https://wk.100ke.info/zh-hant/直講李先生文集_%28四部叢刊本%29/卷第十七">四部丛刊景明刊《直讲李先生文集》卷十七</a>：参校旧本录文</li><li><a href="https://www.shidianguji.com/book/NA13087/chapter/1m8pdxfuon6di">明刊《直讲李先生文集》卷十七</a>：识典古籍所收原版及标点录文</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

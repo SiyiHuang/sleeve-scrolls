@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="契嵩"/>
+<title>非韩·第十篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">非韩·第十篇</h1>
+  <p class="book-meta">北宋　契嵩<span class="book-subtitle">《非韩》组篇之 10／30</span></p>
+  <p class="book-intro">本篇属于指南所列《非韩》。从「贬潮州上表议封禅」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>中卷 · 第十 · 贬潮州上表议封禅</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">中卷 · 第十 · 贬潮州上表议封禅</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩子既谪潮州，乃奏书谢天子，因讽其天子封禅，谓己文章可以振锡，功德编乎诗书，而不让古人。吾窃笑韩子所发轻率，而事不稽古。封禅乃国家大典，帝王之盛事，臣子平时犹不可使人主遽为，况乎在其斥逐龃龉而辄言之，韩子岂善自宜之耶？如陆贽以宰相黜忠州十年，杜门绝人事，不复为私书。贽不唯能慎，盖亦知其自不当预朝廷之事也。陆公可谓识大体矣。若夫封禅者，非二帝三王之事也。其始于秦之始皇，而甚乎汉之孝武。其事势雄侈，赀费盖百巨万，礼度与古所谓类上帝、望山川岂等耶？当时儒者虽引舜典至于岱宗，柴，望秩于山川之义，以传会其说，似是而非，殊不得实。复援管夷吾对齐桓公封禅之言，是亦非出二帝三王之书也。汉书称倪宽议封禅曰：然其荐享之义，不著于经。诚然也。昔太史公虽以之为书，盖避其当时依违，不敢灼然是非。弟曰：余从巡祭天地诸神名山而封禅焉。退而论次自古以来用事于鬼神者，具见其表里，后有君子，得以览焉。至于班固议论郊祀，至封禅或可或否，亦不灼然是之非之，但推谷永之奏为正。后世宜有卓识贤者，毅然推二帝三王之制度，折中夫秦汉旧事，以俟乎后世之为封禅者可也。吾尝慨先儒如杨子云之徒，徒善著书，是非今古万世，而卒不及此。文中子虽稍辩之，欲警隋之封禅者，而其说甚略。於穆！后世如有功德不充，符瑞未至，辄以其法而苟为之者，其何以质之耶？</p><p>韩子平生自负，谓能专二帝三王之道，而善斥百家古今之谬妄，安得一朝稍黜，乃自衰谬，反以秦皇汉武之雄侈夸诞者以事其君乎？韩子其所守如何哉？就令其君稍有功德可封禅也，犹宜斟酌比较太宗之时，而然后举之。唐之文皇帝平数百年之积乱，独振王道，其功德崇盛，宜比乎禹汤文武，虽汉之文景，尚恐其不足预其所有如此，太宗犹不敢议封禅，故曰：如朕本心，但使天下太平，虽缺封禅，亦可比德尧舜。如百姓不足，虽修封禅，亦何异桀纣？昔秦始皇登封岱宗，奢侈自矜。汉文竟不登封，躬行俭约。今皆谓始皇为暴虐之主，而汉文为有德之君。由此而言，无假封禅。唐太宗可谓圣贤有道之君者也，而章武之时，其治道功德符瑞，其胜于太宗乎？不直不胜，亦恐不及正观之风远矣。而韩子乃欲其封禅，何其不思之甚也！然则秦汉文封禅者，岂专告其成功于天地耶？乃慕神仙，求长生永寿而为之者也。是故其书曰：封禅即不死，黄帝是也。又曰：上封则能僊登天矣。元和之末，天子方惑神仙长生之说，引方士柳泌，服饵其金丹，而为患殊甚，况又推秦皇、汉武，欲其重之。韩子举事，其见几乎？岂其遭斥逐穷窘，欲媚人主以自苟解免欤？中庸曰：君子素其位而行，不愿乎其外。素富贵，行乎富贵，素贫贱，行乎贫贱。素夷狄，行乎夷狄。素患难，行乎患难，君子无入而不自得焉。斯谓所向苟不失其理，皆可安之，而无以宠辱祸福乱其志也。明夫君子能以中庸而异于小人也。昔孙叔敖相楚，三进三黜而无喜愠之色。白居易斥浔阳，不以迁谪介其意。二子如此，盖亦以中庸而自处也。韩子既勇于言事，方降为郡吏，乃举动躁妄，矜夸嗟咨，不能少安，不及孙子、白乐天也远矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">封禅：</span>帝王向天地报功的仪式，泰山筑坛为封，在山下小山祭地为禅。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">岱宗：</span>泰山。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">章武：</span>此指唐宪宗李纯，谥号含“章武”。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈贬去潮州以后，上奏表示谢恩，趁机劝天子举行封禅，称自己的文章能发扬天子的功德，写进如《诗》《书》一样的经典也不逊于古人。我私下笑他开口轻率，事情也没有考证。封禅是国家大典、帝王盛事，为臣的平时尚且不该轻率地促请君主去做，何况韩愈正受贬斥，与朝廷不合，立刻便谈起此事。他岂是懂得得体地自处？陆贽以宰相被贬在忠州十年，闭门谢客，不再写私人信件。他不仅谨慎，也知道自己已经不该参与朝廷的事，可说识大体。封禅并非尧舜与夏商周王者的事，始于秦始皇，盛于汉武帝，规模宏大奢华，耗费极多，其礼仪规格怎么能同古代的祭上帝、遥祭山川相提并论？汉儒虽以《舜典》所说到泰山祭祀、按次序望祭山川来附会，似是而非，不合事实。又举了管仲回答齐桓公有关封禅的话，这也不是尧舜、三王的典籍。《汉书》说倪宽议封禅时说，封禅献祭的意义没有记在经典上，的确如此。司马迁曾为此事写专篇，顾及当时的局势而含糊其辞，不敢公开评价，只说我随驾巡行，祭天地诸神和名山，并参加封禅，回来便编次古来祭祀鬼神的事，写出其中的表里情况，留待后来的君子察看。班固论郊祀乃至封禅，时而认可，时而质疑，也不明说是非，只以谷永的奏章为正。后代应有卓见之人，坚决以尧舜、三王的制度为准来得当评议秦汉旧事，供后代要封禅的人参考。先儒扬雄等人虽会著书评说古今，我遗憾他们一直没有论及此事。文中子略有辨析，想警告隋代打算封禅的人，但讲得太简略。若后人功德不足、祥瑞未至却擅自去做，根据什么衡量他们呢？</p><p>韩愈一向自负，以为自己能专守尧舜、三王的道，善于排斥百家和古今的谬妄，怎么一受贬斥就失了操守，反拿秦始皇、汉武帝奢侈夸耀的做法进奉君主？他到底坚守了什么？就算他的君主略有功德，可以封禅，也须同太宗时期比较斟酌。唐太宗平定几百年累积的纷乱，独振王道，其功德之盛堪比禹、汤、文、武，恐怕连汉文帝、景帝也比不上。虽有这些成就，太宗还不敢议论封禅。他说，照我想来，只要天下太平，即使不封禅，也可在德行上与尧舜相比。若百姓贫困，即使封禅，又与桀纣何异？秦始皇登泰山封禅，奢侈自夸，汉文帝终于没有去封禅，亲行俭约。如今都认为始皇暴虐，文帝为有德之君。据此就可知，做贤君无需封禅。唐太宗是有道的贤君，唐宪宗时代的治绩、功德和祥瑞，胜过太宗吗？不但不能胜，离贞观之风还很远。韩愈却要他举行封禅，太欠思虑了。秦汉君主讲究封禅，难道只是为了向天地陈告成功？他们是仰慕神仙、追求不死而去做。有关记载说封禅就能不死，黄帝便是例子，又说完成封禅便可成仙登天。元和末天子正迷惑于神仙长生之说，召方士柳泌，服他炼的金丹，祸患已经很重。此时又推举秦始皇和汉武帝的做法，希望天子重视封禅，韩愈能算见微知著吗？难道是受了贬斥、陷入困境，想讨好君主，求侥幸免罪？《中庸》说君子按自己所处的地位行事，不追求处境以外的东西。富贵时按富贵的处境行事，贫贱时按贫贱的处境行事，在异域时按异域的处境行事，身处患难时按患难的处境行事。君子无论到哪里都能自适。只要所做合乎道理，无论什么处境都能安然面对，宠辱祸福不能扰乱他的志向。君子能以中庸与小人区别开来。孙叔敖做楚国宰相，三次上任三次被黜，从不露喜怒之色。白居易贬到浔阳，也没因贬官使心里有所结滞。他们以中庸处世。韩愈既曾勇于进言，刚被降为州郡官员，就举止急躁妄为，自夸而又嗟叹，一点也安不下来，比孙叔敖和白居易差远了。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《非韩·第十篇》。</p><p>组篇导读　北宋僧人契嵩以经史为据，逐篇评议韩愈《原道》《原性》《原人》等论说，也评到书信、表奏、碑志及仕宦行事。第一篇专辩《原道》，涉及道德与仁义的次序、道的传授及儒释道对人伦和治理的作用。全书为上、中、下三卷，本册收自序和三十篇全篇。</p><p>组篇校读　以 CBETA《大正藏》T52 no. 2115《镡津文集》卷十四至十六为文字底本，与《钦定四库全书》本《镡津集》卷十七至十九逐篇核定范围、对齐正文和参照标点。上卷包含自序及第一篇，中卷第二至第十三篇，下卷第十四至第三十篇。</p><p>古籍原以数字编号。组篇按议题为各篇补题，第一篇另分小节。原文繁转简，个别底本夹注加〔〕，移除电子版脚注回指标记。保留底本用字及分歧。如第一篇《说卦》前有“昧或作衰”夹注，第六篇“杀或救字”，第十四篇“马遂”，第十五篇“汉孝景”，第二十五篇“晋泰熙之五载”，相关疑义见各篇注释。引文按契嵩书录。今译按组篇原文编写，书中宗教论述和史例均依作者论证语境理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2115/14">CBETA《大正藏》T52 no. 2115 卷十四</a>：《非韩上》，含自序及第一篇。</li><li><a href="https://deerpark.app/cbeta/T2115/15">CBETA《大正藏》T52 no. 2115 卷十五</a>：《非韩中》，第二至第十三篇。</li><li><a href="https://deerpark.app/cbeta/T2115/16">CBETA《大正藏》T52 no. 2115 卷十六</a>：《非韩下》，第十四至第三十篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1k05yw3cdzeau">《钦定四库全书》本《镡津集》卷十七</a>：异本对照，自序及第一篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m1ff2j685j5a">《钦定四库全书》本《镡津集》卷十八</a>：异本对照，第二至第十三篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m12r1dei30oe">《钦定四库全书》本《镡津集》卷十九</a>：异本对照，第十四至第三十篇。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

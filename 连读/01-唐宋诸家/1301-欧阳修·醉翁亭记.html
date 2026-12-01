@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="欧阳修"/>
+<title>醉翁亭记 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">醉翁亭记</h1>
+  <p class="book-meta">北宋　欧阳修</p>
+  <p class="book-intro">欧阳修任滁州知州时，以醉翁亭为中心写山水、游人和一场宴饮。文中先说山水之乐，随后写滁人出游、宾客欢聚，最后让读者辨认太守的乐从何而来。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>沿山路来到醉翁亭</span></a></li><li><a href="#section-002"><span>山间的朝暮与四季</span></a></li><li><a href="#section-003"><span>滁人出游，太守设宴</span></a></li><li><a href="#section-004"><span>太守以众人的快乐为乐</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">沿山路来到醉翁亭</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>环滁皆山也。其西南诸峰，林壑尤美。望之蔚然而深秀者，琅琊也。山行六七里，渐闻水声潺潺，而泻出于两峰之间者，让泉也。峰回路转，有亭翼然临于泉上者，醉翁亭也。作亭者谁？山之僧曰智仙也。名之者谁？太守自谓也。太守与客来饮于此，饮少辄醉，而年又最高，故自号曰醉翁也。醉翁之意不在酒，在乎山水之间也。山水之乐，得之心而寓之酒也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">滁：</span>滁州，州治在今安徽滁州。作者当时任滁州知州，文中自称太守。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">蔚然而深秀：</span>林木茂盛，景致纵深而清秀。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">让泉：</span>泉从两座山峰之间流出。《四库全书》本作“酿泉”，本版从《四部丛刊》影元刊本作“让泉”。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">翼然：</span>亭檐舒展，像鸟张开翅膀。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">自谓：</span>以自称的号给亭子命名。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">寓：</span>寄托。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>滁州四面都是山。西南几座山峰的树林和山谷尤其好看。远望树木茂盛、幽深秀丽的地方，就是琅琊山。沿山路走了六七里，渐渐听到潺潺水声。从两峰之间倾泻而出的，是让泉。山势回转，路也跟着拐弯，泉边有座如鸟展翅的亭子凌空而立，那就是醉翁亭。谁建的亭子？山里的僧人智仙。谁给亭子起的名字？太守用自己的号来命名。太守来这里陪客人饮酒，喝一点儿就醉，年纪又最大，便自称醉翁。醉翁借酒赏山水，心意全在山水间。山水的乐趣在心里领会，由饮酒寄托出来。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">山间的朝暮与四季</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>若夫日出而林霏开，云归而岩穴暝，晦明变化者，山间之朝暮也。野芳发而幽香，佳木秀而繁阴，风霜高洁，水清而石出者，山间之四时也。朝而往，暮而归，四时之景不同，而乐亦无穷也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">林霏：</span>密林里浮动的雾气。霏读 fēi。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">云归：</span>云气聚拢。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">暝：</span>昏暗。读 míng。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">野芳：</span>有香气的野花。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">秀而繁阴：</span>树木繁茂，投下浓密的阴影。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>太阳出来，林中的雾气散开；云雾聚起来，山岩洞穴随之昏暗。山里的早晚，就在明暗之间变换。野花开放，清香幽微；好树长得枝叶繁茂，投下浓阴；秋高霜白，风里透着清冷；溪水清浅，露出石头。这是山间的四季。清早来，傍晚回去，一年四季的景致各不相同，游赏的乐趣也没有尽头。</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">滁人出游，太守设宴</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>至于负者歌于途，行者休于树，前者呼，后者应，伛偻提携，往来而不绝者，滁人游也。临溪而渔，溪深而鱼肥；酿泉为酒，泉香而酒洌；山肴野蔌，杂然而前陈者，太守宴也。宴酣之乐，非丝非竹，射者中，弈者胜，觥筹交错，起坐而喧哗者，众宾欢也。苍颜白发，颓然乎其间者，太守醉也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">12　</span><span class="note-term">伛偻提携：</span>弯腰驼背的老人，和由大人牵着的孩子。伛偻读 yǔ lǚ。</p>
+      <p class="note"><span class="note-index">13　</span><span class="note-term">洌：</span>水或酒清澈。读 liè。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">山肴野蔌：</span>山中的肉食和野菜。蔌读 sù。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">丝竹：</span>以弦乐、管乐代称音乐。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">射、弈：</span>射多解为宴席上的投壶，以箭投壶为戏；弈是下棋。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">觥筹：</span>觥是酒杯，筹是记饮酒、游戏等数目的筹码。觥读 gōng。</p>
+      <p class="note"><span class="note-index">18　</span><span class="note-term">颓然：</span>人因醉酒而身子松弛、歪倒的样子。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>再看背东西的人在路上唱歌，走累了的就在树下休息。前面有人招呼，后面便有人答应。弯腰的老人和大人牵着的孩子，来来往往，络绎不绝，那是滁州人来游玩。在溪边捕鱼，溪水深，鱼也肥；取泉水酿酒，泉水甘芳，酒味清冽；山里来的肉食和野菜各样摆在面前，那是太守设宴。酒喝得畅快，自有乐趣，席上没有弦管伴奏。投壶的投中，下棋的获胜，酒杯与酒筹交错，客人时起时坐，高声笑语。面容苍老、满头白发，醉得东倒西歪地坐在他们中间的，是太守。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">太守以众人的快乐为乐</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>已而夕阳在山，人影散乱，太守归而宾客从也。树林阴翳，鸣声上下，游人去而禽鸟乐也。然而禽鸟知山林之乐，而不知人之乐；人知从太守游而乐，不知太守之乐其乐也。醉能同其乐，醒能述以文者，太守也。太守谓谁？庐陵欧阳修也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">19　</span><span class="note-term">阴翳：</span>树枝和叶子交叠遮蔽，形成浓密的树阴。翳读 yì。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">乐其乐：</span>前一个“乐”是动词，以……为乐。后一个“乐”指游人的快乐。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">庐陵：</span>欧阳修籍贯，宋属吉州，在今江西吉安一带。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>不多时，夕阳已经搭在山头，人影错落散开。太守回去，宾客跟着他走。树阴掩映，高低各处都有鸟叫。游人走了，禽鸟自在地享受山林。禽鸟懂得山林的乐趣，却不知道人们为何快乐。游人知道随太守出游有趣，却不知道太守也把他们的快乐当成自己的快乐。喝醉还能和众人一同尽兴，醒来又能把这件事写成文章的，就是太守。太守是谁？是庐陵人欧阳修。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>以《四部丛刊》影元刊本《欧阳文忠公文集》居士集卷三十九为底本，对校《四库全书》本同卷和单篇录文。原文前后完整，最后一句为“太守谓谁？庐陵欧阳修也”。按通用简体处理“谿”“智僊”“欧阳脩”等字，地名作常用的“琅琊”。底本“让泉”“水清而石出”及“人知从太守游而乐，不知太守之乐其乐”均保留。《四库全书》本首处泉名作“酿泉”，“水清”又列“水落”等读法，底本并记碑文在“不知太守”前多一个“而”。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK201/chapter/SBCK201_770">《四部丛刊》影元刊本《欧阳文忠公文集》居士集卷三十九</a>：底本，见《丰乐亭记》之后。</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/4/4c/NLC511-023031404035742-35983_%E6%AD%90%E9%99%BD%E6%96%87%E5%BF%A0%E5%85%AC%E6%96%87%E9%9B%86_%E4%BA%8C.pdf">中国国家图书馆藏《欧阳文忠公文集》第二册影像</a>：见卷三十九卷末，供对照整篇原字和上下篇界。</li><li><a href="https://zh.wikisource.org/w/index.php?title=%E6%96%87%E5%BF%A0%E9%9B%86_%28%E6%AD%90%E9%99%BD%E4%BF%AE%2C_%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B7039&amp;oldid=698938">《四库全书》本《文忠集》卷三十九</a>：参校泉名、山水句与末段“而”字的异文。</li><li><a href="https://zh.wikisource.org/w/index.php?title=%E9%86%89%E7%BF%81%E4%BA%AD%E8%A8%98&amp;oldid=2667322">维基文库《醉翁亭记》</a>：对照单篇录文与通行分段。</li><li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans">维基文库录文的署名与许可</a>：上列维基文库页面及其历史记录列出贡献者。适用时，沿用录文涉及的编辑内容及其改编依 CC BY-SA 4.0 提供。古文原作处于公有领域。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>

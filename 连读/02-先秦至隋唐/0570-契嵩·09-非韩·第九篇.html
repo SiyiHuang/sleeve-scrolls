@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="契嵩"/>
+<title>非韩·第九篇 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">非韩·第九篇</h1>
+  <p class="book-meta">北宋　契嵩<span class="book-subtitle">《非韩》组篇之 9／30</span></p>
+  <p class="book-intro">本篇属于指南所列《非韩》。从「禹荐益与启继位」读起，可循本册各节查阅原文、词注与今译。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>中卷 · 第九 · 禹荐益与启继位</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">中卷 · 第九 · 禹荐益与启继位</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>韩子为对禹问，谓禹虽以天下传之子，而其贤非不及乎尧舜传贤之贤也。予少时著评让，初亦取韩子所谓禹传子之说。其后审思之，即考虞夏之书，竟不复见禹传贤传子之说。唯孟子曰：禹荐益于天，七年，禹崩。三年之丧毕，益避禹之子于箕山之阴。朝觐狱讼者不之益而之启，曰：吾君之子也。讴歌者不讴歌益而讴歌启，曰：吾君之子也。及证之史，夏本纪太史公亦谓禹以天下授益，益让启，天下遂奉启以为君。此始明禹未尝自以其天下与之子也。荀卿杨雄虽皆言传授之事，亦未始称禹自与其子之天下也。因怪韩子疎谬，不讨详经史，辄为此言。假谓韩子苟取百家杂说，谓禹与子天下，其贤不减于尧、舜也，又与礼运之言不类。礼运谓大道之行，天下为公者，以其时为大同。谓大道既隐，天下为家者，以其时为小康。而郑氏解曰：天下为公者，禅让之谓也。天下为家者，谓传位于子也。夫禅让既为大同，而家传之时乃为小康，而禹苟果以天下与之子，其为贤也，安得不劣于尧、舜耶？韩子虽欲贤禹，而反更致禹之不贤。</p><p>然韩子揣尧、舜、禹所以传授，而乃为其言曰：尧、舜之传贤也，欲天下之得所也。禹之传子也，忧天下争之之乱也。又曰：尧以传舜，为忧后世。禹以传子，为虑后世。何其文字散漫不晓分而如此也？然得所即不争，争即不得所也。忧犹虑也，虑犹忧也，其为义训亦何以异乎？大凡争鬪其必起于私与不平也。既谓禹欲使后世不争，乃当不与其子，于事理为得也。既与之子，安得制其不争之乱耶？禹之后及其子孙方二世，而羿遂夺其天下而有之，与寒浞辈紊绝夏政几二百年。少康立，乃稍复夏政，继禹之道也。所谓不争安在耶？夫禹，圣人也，岂圣人而不识其起争之由耶？韩子虽苟为此说，而不累及夫禹乎？</p><p>语曰：巍巍舜禹之有天下也，而不与焉。孔氏之注。迃疎固不足发明乎圣人之意。此乃谓舜禹虽有天下，不我私而有之，皆谓常有所让也。不幸禹之禅让，其事不果，遂乃与其子相承而有天下。孔子以其世数，姑列禹于三代之端。故礼运曰：禹、汤、文、武、成王、周公，由此其选也。然而尧、舜、禹，其则未始异也。夫天下者，天下之天下也。与贤与子，而圣人岂苟专之而为计乎？苟当其时，天下之人欲以天下与之贤，而尧、舜虽欲传子，不可得也。当其时，天下之人欲以天下与之子，禹虽欲传贤，亦不可得也。故时当与贤，则圣人必与之贤。时当与子，则圣人不能不与之子。圣人之传天下也，正谓顺乎时数人事而已矣，岂谓忧之虑之，为后世强计，而与其天下异也？尧谓舜曰：天之历数在尔躬。舜亦以此命禹。礼曰：尧授舜，舜授禹，汤放桀，武王伐纣，时也。是故易曰：天下随时之义大矣哉！韩子之说无稽，何尝稍得舜、禹传授之意欤。呜呼谬哉！</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">益、启：</span>益是禹推荐的继承人，启是禹的儿子。契嵩引用《孟子·万章上》《史记·夏本纪》重释禹之后的传位。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">箕山之阴：</span>箕山的北面。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">羿、寒浞、少康：</span>古书所载夏代政权易手、复国的人物。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>韩愈写《对禹问》，认为禹虽然把天下传给儿子，其贤德并不比传位给贤者的尧舜低。我年轻时写《评让》，起初也取韩愈所说禹传子。后来仔细想，又查虞、夏典籍，终究找不到说禹传贤或传子的文字。只见《孟子》说，禹向上天荐益，七年后禹死，三年丧期满，益避开禹的儿子，去了箕山北面。来朝觐、请求断案的人都不去找益，而去找启，说启是我们的国君之子。唱歌的人也不唱赞颂益的歌，而唱赞颂启的歌，也说他是我们的国君之子。拿史书佐证，《史记·夏本纪》也说禹把天下交给益，益让给启，天下便拥戴启作君主。这才知道禹不曾自己把天下给儿子。荀子、扬雄虽然也论过传位事，都没说禹亲自把天下给了自己的儿子。由此可见韩愈疏忽，没有细查经史就这样说。即便韩愈从百家杂说中听来禹传天下给儿子，又评禹不比尧舜差，也与《礼运》的说法不合。《礼运》把大道通行、天下为公的时代称作大同，把大道隐退、天下为家叫作小康。郑玄说，天下为公指禅让，天下为家指传位给儿子。既然禅让是大同，家传是小康，假如禹果然把天下给儿子，贤德怎么能不次于尧舜？韩愈想说禹贤，却反而使禹显得不贤。</p><p>韩愈推测尧、舜、禹传位的缘由，便说尧舜传贤，是为使天下得到妥善安置，禹传位给儿子，是担心天下争夺作乱。又说尧传位给舜，是因忧心后世，禹传位给儿子，是为后世考虑。他的文字怎么这样散漫，分不清楚？安排妥当便无争，争斗便不妥当，“忧”就是“虑”，“虑”也就是“忧”。解释出来有什么分别呢？大凡争斗必起于徇私和不平。既说禹希望后世不争，照情理，就应该不给儿子。给了儿子，怎么能压住争乱？禹的子孙才传了两代，羿便夺取天下，与寒浞一类的人使夏政中断将近两百年，少康继位才渐渐恢复夏政，承继禹的道。所谓避免争乱的效果在哪里？禹是圣人，难道圣人竟不知争乱的起因？韩愈虽是一时这样说，就不会连累禹的名声吗？</p><p>《论语》说，舜、禹得到天下，却始终不把它当作自己的事，多么崇高！孔氏作注迂疏，并不能阐明圣人之意。这段话是说舜禹即使拥有天下，也不当作私产，总抱有让位之意。禹不幸没能完成禅让，结果由他的儿子承继天下。孔子按王朝世代来排列，姑且把禹放在夏、商、周三代的开头，所以《礼运》说禹、汤、文王、武王、成王和周公，是小康时代的俊杰。但尧、舜、禹的准则从未不同。天下是天下人的天下，给贤者还是给儿子，圣人哪会擅自安排？当时天下人要把天下给贤者，尧舜即使想传子也办不到。当时天下人要把天下给君主之子，禹即使想传贤也办不到。时势应传贤就传贤，当给儿子便不能不给。圣人传位的意思，只是顺应时数和人事罢了，怎会忧虑筹划，勉强为后世设想，因而让传位办法有所分别？尧告诉舜天定的年数与继承次序落在你身上，舜也以这番话叮嘱禹。《礼记》说尧授舜、舜授禹，汤放逐桀，武王征伐纣，都顺应了时势。所以《易》赞叹因时而动的道理极其重大。韩愈的说法没有根据，哪里懂得舜禹传位的意思？唉，错了！</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>本册取原组篇中的《非韩·第九篇》。</p><p>组篇导读　北宋僧人契嵩以经史为据，逐篇评议韩愈《原道》《原性》《原人》等论说，也评到书信、表奏、碑志及仕宦行事。第一篇专辩《原道》，涉及道德与仁义的次序、道的传授及儒释道对人伦和治理的作用。全书为上、中、下三卷，本册收自序和三十篇全篇。</p><p>组篇校读　以 CBETA《大正藏》T52 no. 2115《镡津文集》卷十四至十六为文字底本，与《钦定四库全书》本《镡津集》卷十七至十九逐篇核定范围、对齐正文和参照标点。上卷包含自序及第一篇，中卷第二至第十三篇，下卷第十四至第三十篇。</p><p>古籍原以数字编号。组篇按议题为各篇补题，第一篇另分小节。原文繁转简，个别底本夹注加〔〕，移除电子版脚注回指标记。保留底本用字及分歧。如第一篇《说卦》前有“昧或作衰”夹注，第六篇“杀或救字”，第十四篇“马遂”，第十五篇“汉孝景”，第二十五篇“晋泰熙之五载”，相关疑义见各篇注释。引文按契嵩书录。今译按组篇原文编写，书中宗教论述和史例均依作者论证语境理解。</p><p>分节题为编者所加，原有分篇名随正文保留。词句注释与今译为本项目新编。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://deerpark.app/cbeta/T2115/14">CBETA《大正藏》T52 no. 2115 卷十四</a>：《非韩上》，含自序及第一篇。</li><li><a href="https://deerpark.app/cbeta/T2115/15">CBETA《大正藏》T52 no. 2115 卷十五</a>：《非韩中》，第二至第十三篇。</li><li><a href="https://deerpark.app/cbeta/T2115/16">CBETA《大正藏》T52 no. 2115 卷十六</a>：《非韩下》，第十四至第三十篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1k05yw3cdzeau">《钦定四库全书》本《镡津集》卷十七</a>：异本对照，自序及第一篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m1ff2j685j5a">《钦定四库全书》本《镡津集》卷十八</a>：异本对照，第二至第十三篇。</li><li><a href="https://www.shidianguji.com/zh/book/SK2335/chapter/1m12r1dei30oe">《钦定四库全书》本《镡津集》卷十九</a>：异本对照，第十四至第三十篇。</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-11-30。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>
