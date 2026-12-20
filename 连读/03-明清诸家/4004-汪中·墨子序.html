@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="author" content="汪中"/>
+<title>墨子序 · 原文·注释·今译 · iPhone阅读版</title>
+<style>:root {
+  color-scheme: light;
+  --ink: #212a24;
+  --muted: #4e6358;
+  --accent: #214e41;
+  --line: #b9cbc0;
+  --paper: #fff;
+  --soft: #f0f5f0;
+  --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Reading Han", sans-serif;
+  --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, "Reading Han", serif;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font: 1.0625rem/1.7 var(--sans);
+  margin: 0 auto;
+  max-width: 39rem;
+  padding: clamp(1rem, 5vw, 2.25rem);
+}
+p, h1, h2, h3 { margin: 0; overflow-wrap: anywhere; }
+a { color: var(--accent); text-underline-offset: .17em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.book-front { border-top: .22rem solid var(--accent); padding-top: .8rem; }
+.book-title { color: var(--accent); font-size: clamp(1.85rem, 7vw, 2.65rem); line-height: 1.25; }
+.book-meta { color: var(--muted); font-size: .9rem; margin: .55rem 0 .85rem; }
+.book-subtitle { display: block; }
+.book-intro { background: var(--soft); padding: .7rem .85rem; }
+
+.reading-nav {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: .35rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+.reading-nav a, .reading-nav summary {
+  align-content: center;
+  min-height: 2.75rem;
+  color: var(--accent);
+  font-size: .9375rem;
+}
+.reading-nav summary { cursor: pointer; font-weight: 700; }
+.toc-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  inset: 100% 0 auto;
+  max-height: 60vh;
+  max-height: min(60dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  position: absolute;
+}
+.toc-panel ul { list-style: none; margin: 0; padding: .25rem .8rem; }
+.toc-panel li + li { border-top: 1px solid var(--line); }
+.toc-panel a { display: block; padding: .55rem 0; overflow-wrap: anywhere; }
+
+.section, .editorial { margin-top: 1.65rem; scroll-margin-top: 4.45rem; }
+.section + .section, .editorial { border-top: 1px solid var(--line); padding-top: 1.15rem; }
+.section-heading { color: var(--accent); font-size: 1.28rem; line-height: 1.45; }
+.section:target .section-heading, .editorial:target .section-heading { text-decoration: underline; text-underline-offset: .19em; }
+.reading-label { color: var(--muted); font-size: .87rem; font-weight: 700; margin: .95rem 0 .28rem; }
+.original { font-family: var(--serif); font-size: 1.19rem; line-height: 1.85; }
+.original p + p, .translation p + p { margin-top: .6em; }
+.notes-box { background: var(--soft); border-left: 2px solid var(--line); padding: .65rem .8rem; font-size: .95rem; }
+.note + .note { margin-top: .35rem; }
+.note-index, .note-term { color: var(--accent); font-weight: 700; }
+.editorial h3 { color: var(--accent); font-size: 1rem; margin: .8rem 0 .25rem; }
+.editorial p, .source-list { font-size: .95rem; }
+.editorial p + p, .source-list li + li { margin-top: .42rem; }
+.source-list { padding-inline-start: 1.3rem; overflow-wrap: anywhere; }
+.edition-line { color: var(--muted); margin-top: 1rem; }
+
+
+</style>
+</head>
+<body>
+<header class="book-front">
+  <h1 class="book-title">墨子序</h1>
+  <p class="book-meta">清　汪中<span class="book-subtitle">《述学·内篇三》</span></p>
+  <p class="book-intro">汪中从校读《墨子》谈起，追考墨家学术渊源、墨翟的时代和今本各篇的成书先后。末段转论儒墨，既指出他所不同意的墨家主张，也解释节葬、非乐和兼爱的现实用意。</p>
+</header>
+<nav class="reading-nav" aria-label="阅读导航">
+  <details class="toc" id="reading-contents">
+    <summary>篇内目录</summary>
+    <div class="toc-panel">  <ul>
+<li><a href="#section-001"><span>校书与墨学渊源</span></a></li><li><a href="#section-002"><span>从史事考墨子的时代</span></a></li><li><a href="#section-003"><span>辨篇章先后与校本体例</span></a></li><li><a href="#section-004"><span>因事施教与儒墨之辨</span></a></li><li><a href="#section-005"><span>墨家的评价与兴衰</span></a></li>  <li><a href="#sources"><span>校读说明与文献</span></a></li>
+  </ul>
+</div>
+  </details>
+<a href="../../index.html">返回总目</a></nav>
+<main>
+  <section class="section" id="section-001">
+    <h2 class="section-heading">校书与墨学渊源</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>墨子七十一篇，亡十八篇，今见五十三篇。明陆稳所叙刻，视它本为完。其书多误字，文义昧晦不可读。今以意粗为是正，阙所不知。又采古书之涉于墨子者，别为表微一卷，而为之叙曰：周太史尹佚，实为文王所访，克商营洛，祝策迁鼎，有劳于王室。成王听朝，与周、召、太公同为四辅，数有论谏，身没而言立。东迁以后，鲁季文子、惠伯，晋荀偃、叔向，秦子桑、后子及左邱明，并见引重。遗书十二篇，刘向校书，列诸墨六家之首。说苑政理篇亦载其文。庄周述墨者之学，而原其始曰：「不侈于后世，不靡于万物，不晖于数度，以绳墨自矫，而备世之急，古之道术有在于是者。」可谓知言矣。古之史官，实秉礼经，以成国典，其学皆有所受。鲁惠公请郊庙之礼于天子，桓王使史角往，惠公止之。其后在于鲁，墨子学焉。其渊原所渐，固可考而知也。刘向以为出于清庙之守。夫有事于庙者，非巫则史，史佚、史角皆其人也。史佚之书，至汉具存，而夏之礼在周，已不足征，则庄周、禽滑厘傅之禹者，非也。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">01　</span><span class="note-term">七十一篇：</span>《汉书·艺文志》著录《墨子》七十一篇。汪中所见五十三篇是当时的传本规模。</p>
+      <p class="note"><span class="note-index">02　</span><span class="note-term">陆稳：</span>明人。这里说陆稳所叙刻的《墨子》相对完备。</p>
+      <p class="note"><span class="note-index">03　</span><span class="note-term">表微：</span>从群书采集与《墨子》有关的记载，揭示原本不易见到的线索。</p>
+      <p class="note"><span class="note-index">04　</span><span class="note-term">尹佚、史角：</span>汪中以周初太史尹佚与相传留在鲁国的周史史角，阐明墨学可能与史官之学有关。</p>
+      <p class="note"><span class="note-index">05　</span><span class="note-term">清庙之守：</span>掌守清庙的职官。此处汪中转述刘向对墨家学术渊源的解释。</p>
+      <p class="note"><span class="note-index">06　</span><span class="note-term">傅之禹：</span>傅，附会。把墨学渊源追溯到夏禹。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《墨子》原有七十一篇，失传十八篇，今天还能见到五十三篇。明代陆稳作序刊刻的本子比其他版本完备。书中讹字很多，文义隐晦难读。我姑且据文意订正，存疑之处留待以后。又从古书中收集涉及墨子的材料，编为一卷《表微》，并为它写了一段叙文。</p><p>周代太史尹佚确曾受周文王访询。他参与克商、营建洛邑、撰写祝策与迁鼎等王室事务。周成王临朝时，他与周公、召公、太公同为四辅，常有议论和劝谏。他去世以后，言论仍流传下来。周室东迁以后，鲁国的季文子、惠伯，晋国的荀偃、叔向，秦国的子桑、后子和左丘明都曾推重尹佚，引述他的话。刘向校理图书时，他的遗著还有十二篇，列在墨家六家之首。《说苑·政理》也载有他的言论。庄周叙述墨家之学，追溯其起源，说他们不以浮华留传后世，不在万物上挥霍，不炫耀法度，用准绳矫正自身，准备应付世间的急难，古代道术有些成分还留存在这些做法里。这确是有见识的说法。</p><p>古代史官掌握礼制，用来制定国家典章，他们的学问都有传承。鲁惠公向周天子请教郊祭和宗庙的礼法，周桓王派史角前往，惠公把他留下。他的后人留在鲁国，墨子从他们那里学习。追查墨学受何种学术熏陶，原有线索可循。刘向认为墨学出于掌守清庙的职官。凡在宗庙任事的人，大抵是巫或史，史佚和史角正属此列。史佚的书到汉代还在，夏代礼制到周代早已缺乏足够凭据。因此庄周、禽滑厘将墨学附会到夏禹，并不妥当。</p></div>
+  </section>
+  <section class="section" id="section-002">
+    <h2 class="section-heading">从史事考墨子的时代</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>司马迁云：「墨翟，宋大夫。或曰并孔子时，或曰在其后。」今按耕柱、鲁问二篇，墨子于鲁阳文子多所陈说。楚语「惠王以梁与鲁阳文子」，韦昭注：「文子，平王之孙，司马子期之子。」其言实出世本。故贵义篇「墨子南游于楚，见献惠王，献惠王以老辞」。献惠王之为惠王，犹顷襄王之为襄王。由是言之，墨子实与楚惠王同时，其仕宋当景公、昭公之世，其年于孔子差后，或犹及见孔子矣。艺文志以为在孔子后者是也。非攻中篇言知伯以好战亡，事在春秋后二十七年。又言蔡亡，则为楚惠王四十二年。墨子并当时及见其事。非攻下篇言「今天下好战之国，齐、晋、楚、越」，又言「唐叔、吕尚邦齐、晋，今与楚、越四分天下」。节葬下篇言「诸侯力征，南有楚、越之王，北有齐、晋之君」，明在句践称伯之后，秦献公未得志之前。全晋之时，三家未分，齐未为陈氏也。檀弓下：「季康子之母死，公输般请以机封」，此事不得其年。季康子之卒，在哀公二十七年，楚惠王以哀公七年即位，般固逮事惠王。公输篇「楚人与越人舟战于江，公输子自鲁南游楚，作钩强以备越」，亦吴亡后楚与越为邻国事。惠王在位五十七年，本书既载其以老辞墨子，则墨子亦寿考人与？</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">07　</span><span class="note-term">鲁阳文子：</span>楚国贵族。汪中以《墨子》所载墨翟与他的交往比勘《国语·楚语》。</p>
+      <p class="note"><span class="note-index">08　</span><span class="note-term">世本：</span>古代记载世系、人物等事的典籍。汪中以此说明韦昭注的资料来源。</p>
+      <p class="note"><span class="note-index">09　</span><span class="note-term">句践称伯：</span>句践即勾践。伯读 bà，此处指越王勾践称霸。</p>
+      <p class="note"><span class="note-index">10　</span><span class="note-term">全晋、陈氏：</span>全晋指晋国尚未为韩、赵、魏三家所分。陈氏即后来代齐的田氏。</p>
+      <p class="note"><span class="note-index">11　</span><span class="note-term">机封、钩强：</span>机封是用机械下棺。钩强是舟战中钩住或撑开敌舟的器具。</p>
+      <p class="note"><span class="note-index">12　</span><span class="note-term">寿考：</span>高寿。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>司马迁说，墨翟是宋国大夫，有人说他与孔子同时，也有人说他在孔子之后。考察《耕柱》《鲁问》两篇，墨子向鲁阳文子陈述过许多主张。《国语·楚语》说楚惠王把梁地给了鲁阳文子。韦昭注说，文子是楚平王的孙子、司马子期的儿子，这说法原出《世本》。《贵义》说墨子往南游历楚国，求见献惠王，献惠王以年老推辞。献惠王就是惠王，如同顷襄王就是襄王。由此看来，墨子确实与楚惠王同时，仕于宋国应当在景公、昭公年间。他比孔子稍晚，或许还来得及见到孔子。《汉书·艺文志》把他放在孔子之后，是有道理的。</p><p>《非攻中》提到知伯因好战而灭亡，那是《春秋》断限之后二十七年的事。该篇又提到蔡国灭亡，那在楚惠王四十二年。墨子都在这些事情发生的年代，赶得上见闻。《非攻下》说当今天下好战的是齐、晋、楚、越，唐叔、吕尚所封的齐、晋如今与楚、越四分天下。《节葬下》说诸侯以武力相征，南面有楚、越二王，北面有齐、晋二君。这明显在勾践称霸之后、秦献公得志之前。其时晋国仍完整，三家未分，齐国也还没有归陈氏。</p><p>《礼记·檀弓下》记季康子的母亲死后，公输般请求用机械下棺，具体在哪一年还不能确定。季康子死于鲁哀公二十七年，楚惠王在哀公七年即位，公输般来得及侍奉这一位楚王。《公输》篇说楚国人在江上与越国人打水仗，公输般从鲁国向南到楚国，制造钩强来防备越国，也是吴国灭亡之后楚、越相邻时的事。惠王在位五十七年，既然书中记载他以年老为由谢绝见墨子，墨子大概也很长寿吧？</p></div>
+  </section>
+  <section class="section" id="section-003">
+    <h2 class="section-heading">辨篇章先后与校本体例</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>亲士、修身二篇，其言淳实，与曾子立事相表里，似七十子后学者所述。经上至小取六篇，当时谓之「墨经」。庄周称「相里勤之弟子五侯之徒，南方之墨者苦获、己齿、邓陵子之属，以坚白异同之辨相訾，以觭偶不仵之辞相应」者也。公孙龙为平原君客，当赵惠文、孝成二王之世；惠施相魏，当惠襄二王之世，二子实始为是学。是时墨子之没久矣，其徒诵之，并非墨子本书。所染篇亦见吕氏春秋，其言「宋康染于唐鞅、田不礼」，宋康之灭，在楚惠王卒后一百五十七年，墨子盖尝见染丝者而叹之，为墨之学者增成其说耳。故本篇称「禽子」，吕氏春秋并称墨子。亲士篇错入道家言二条，与前后不类，今出而附之篇末。又言吴起之裂，起之裂以楚悼王二十一年，亦非墨子之所知也。今定其书为内外二篇，而以其徒之所附著为杂篇，仿刘向校晏子春秋例，辄于篇末述所以进退之意，览者详之。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">13　</span><span class="note-term">曾子立事：</span>《大戴礼记》中的《曾子立事》篇。汪中用它比照《亲士》《修身》的内容与文风。</p>
+      <p class="note"><span class="note-index">14　</span><span class="note-term">经上至小取六篇：</span>从《经上》《经下》《经说上》《经说下》到《大取》《小取》，即通常所说的《墨经》六篇。</p>
+      <p class="note"><span class="note-index">15　</span><span class="note-term">坚白异同、觭偶不仵：</span>《庄子·天下》描写墨家后学的辩论。觭、偶与单、双相对有关，仵有相逆、相抵的意思。</p>
+      <p class="note"><span class="note-index">16　</span><span class="note-term">所染：</span>今本《墨子》篇名。以丝的颜色随染料改变为喻，讨论一国之君受身边人影响的情形。</p>
+      <p class="note"><span class="note-index">17　</span><span class="note-term">进退：</span>对文字篇章的取舍和移置。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>《亲士》《修身》两篇讲得淳厚实在，与《曾子立事》相互呼应，像是孔门弟子后学的记述。从《经上》到《小取》的六篇，当时称为《墨经》。庄周说到相里勤弟子中五侯这一派，以及南方的苦获、己齿、邓陵子等墨者，他们用坚白、异同的辩题相互指摘，以奇、偶和参差不合的说辞彼此应对，说的就是这一类学问。公孙龙做平原君的门客，在赵惠文王、孝成王时。惠施在魏惠王、襄王时任相。汪中认为，这两人才开始研究这一类学问。当时墨子已去世很久，是后来的墨者传习这些内容，不是墨子本人的原书。</p><p>《所染》篇也见于《吕氏春秋》。篇中说宋康王受唐鞅和田不礼影响，宋康王亡国却在楚惠王去世之后一百五十七年。墨子大概曾看见染丝而感叹，是后学增补并发展了这种说法。因而本篇又称禽子，《吕氏春秋》则都称墨子。《亲士》混入两条道家之言，与前后文不类，如今抽出附在篇末。篇中还说到吴起被车裂，那是楚悼王二十一年的事，也不是墨子本人能知道的。现在把这部书定为内、外两类，门徒附加的著作列为杂篇，仿照刘向校勘《晏子春秋》的体例，在每篇末尾写明取舍移置的理由，供读者细察。</p></div>
+  </section>
+  <section class="section" id="section-004">
+    <h2 class="section-heading">因事施教与儒墨之辨</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>墨子之学，其自言者曰：「国家昏乱，则语之尚贤、尚同；国家贫，则语之节用、节葬；国家喜音沈湎，则语之非乐、非命；国家淫僻无礼，则语之尊天、事鬼；国家务夺侵陵，则语之兼爱、非攻。」此其救世亦多术矣。备城门以下，临敌应变，纤悉周密，斯其所以为才士与！传曰：「世之学老子者则绌儒学，儒学亦绌老子，惟儒、墨则亦然。」儒之绌墨子者，孟氏、荀氏。荀之礼论、乐论，为王者治定功成盛德之事，而墨之节葬、非乐，所以救衰世之敝，其意相反而相成也。若夫兼爱，特墨之一端，然其所谓兼者，欲国家慎其封守，而无虐其邻之人民畜产也。虽昔先王制为聘问吊恤之礼，以睦诸侯之邦交者，岂有异哉？彼且以兼爱教天下之为人子者，使以孝其亲，而谓之无父，斯已过矣。后之君子，日习孟子之说，而未睹墨子之本书，众口交攻，抑又甚焉。世莫不以其诬孔子为墨子罪。虽然，自儒者言之，孔子之尊，固生民以来所未有矣。自墨者言之，则孔子鲁之大夫也，而墨子宋之大夫也。其位相埒，其年又相近，其操术不同，而立言务以求胜，此在诸子百家，莫不如是。是故墨子之诬孔子，犹老子之绌儒学也，归于不相为谋而已矣。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">18　</span><span class="note-term">尚贤、尚同：</span>前者主张任用贤人，后者着眼于统一判断和政令。</p>
+      <p class="note"><span class="note-index">19　</span><span class="note-term">备城门：</span>今本《墨子》论守城诸篇之一。汪中援引相关篇章说明墨家擅长御敌实务。</p>
+      <p class="note"><span class="note-index">20　</span><span class="note-term">绌：</span>贬抑、排拒。此处援用《史记·老子韩非列传》所载儒、老之争，比照儒墨关系。</p>
+      <p class="note"><span class="note-index">21　</span><span class="note-term">礼论、乐论：</span>《荀子》篇名。汪中把荀子的制礼作乐与墨子的节葬非乐放回不同治理情境中解释。</p>
+      <p class="note"><span class="note-index">22　</span><span class="note-term">聘问吊恤：</span>诸侯间的通问和吊唁抚恤。</p>
+      <p class="note"><span class="note-index">23　</span><span class="note-term">相埒：</span>大致相等。埒读 liè。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>墨子自己说，国家昏乱，就讲尚贤、尚同；国家贫穷，就讲节用、节葬；国家沉溺音乐，就讲非乐、非命；国家邪僻无礼，就讲尊天、事鬼；国家专事劫夺侵凌，就讲兼爱、非攻。这些都是针对时弊的办法。《备城门》以下诸篇所讲临敌应变，连细微之处也考虑周密。墨子称得上有才干，理由就在这里。</p><p>旧传说，学习老子的人贬抑儒学，儒家也排斥老子。儒、墨的关系也是这样。儒家中贬斥墨子的是孟子和荀子。荀子在《礼论》《乐论》中讲的是圣王治定功成之后彰显盛德之事，墨家的薄葬和非乐则是为了救治衰世的弊病。两种主张方向相反，各有用处，因而可以彼此补充。</p><p>兼爱只是墨家学说的一端。所谓兼爱，要各国谨慎守护自己的疆界，不去伤害邻国的人民和牲畜。这与古代圣王制定通问和吊唁抚恤的礼节、使诸侯之间睦邻，有什么不同呢？墨子还以兼爱来教做子女的人孝敬父母。说他不承认父亲，已经过分。后世的君子每天习诵《孟子》，并未读过《墨子》原书，便众口齐攻，就更加过分了。</p><p>世人都说污蔑孔子是墨子的罪过。话虽如此，由儒家来说，孔子的尊崇确实是自有人类以来没有过的。但由墨家来说，孔子是鲁国的大夫，墨子是宋国的大夫。地位相近，年代也相距不远，所持主张不同，都想让自己的说法胜过对方，诸子百家也是如此。因此墨子毁议孔子，如同老子排斥儒学，终归是志趣不同，不能共谋而已。</p></div>
+  </section>
+  <section class="section" id="section-005">
+    <h2 class="section-heading">墨家的评价与兴衰</h2>
+    <p class="reading-label">原文</p>
+    <div class="original"><p>吾读其书，惟以二年之丧为败男女之交，有悖于道。至其述尧舜，陈仁义，禁攻暴，止淫用，感王者之不作，而哀生人之长勤，百世之下，如见其心焉。诗所谓「凡民有丧，匍匐救之」之仁人也。其在九流之中，惟儒足与之相抗，自余诸子，皆非其比。历观周汉之书，凡百余条，并孔墨、儒墨对举。杨朱之书，惟贵放逸，当时亦莫之宗，跻之于墨，诚非其伦。自墨子没，其学离而为三，徒属充满天下。吕不韦再称钜子，韩非谓之显学，至楚汉之际而微。孝武之世犹有传者，见于司马谈所述，于后遂无闻焉。惜夫！以彼勤生薄死，而务急国家之事，后之从政者，固宜假正议以恶之哉！乾隆上章困敦涂月，选拔贡生江都汪中述。</p></div>
+    <p class="reading-label">词句注释</p>
+    <div class="notes-box">
+      <p class="note"><span class="note-index">24　</span><span class="note-term">二年之丧：</span>《墨子·节葬下》批评久丧妨害夫妻同居和生育。汪中在这里写作「二年之丧」，据底本保留。</p>
+      <p class="note"><span class="note-index">25　</span><span class="note-term">凡民有丧，匍匐救之：</span>语本《诗经·邶风·谷风》，形容见人有急难，即尽力扶助。</p>
+      <p class="note"><span class="note-index">26　</span><span class="note-term">钜子：</span>墨家团体对首领的称呼，亦作巨子。</p>
+      <p class="note"><span class="note-index">27　</span><span class="note-term">司马谈所述：</span>司马谈《论六家要旨》，由司马迁载入《史记·太史公自序》。</p>
+      <p class="note"><span class="note-index">28　</span><span class="note-term">上章困敦、涂月：</span>上章困敦为庚子年的古称，此指乾隆四十五年，即 1780 年。涂月指农历十二月。</p>
+    </div>
+    <p class="reading-label">现代汉语翻译</p>
+    <div class="translation"><p>我读墨子的书，认为只有把守丧两年视为妨害男女婚配这一点有悖于道。至于他称述尧舜，陈说仁义，禁止侵攻暴行，制止滥用财物，为圣王不复出现而感叹，为百姓长久劳苦而悲哀，隔了百世，仍如同见得到他的内心。他正是《诗经》说的那种仁人，凡别人有急难便尽力前去救助。在诸子九流之中，只有儒家足以与他比肩，其余各家都比不上。历看周至汉的典籍，有一百多处将孔子、墨子或儒家、墨家并举。杨朱的书只推重自在放逸，当时也没人以它为宗，把杨朱抬到与墨子并列，实在不相称。</p><p>墨子死后，墨家分为三派，门徒遍及天下。吕不韦屡次提到墨家钜子，韩非称墨学为显学，到了楚汉之际才衰微。汉武帝时还有传人，可见于司马谈的记述，再往后便没有消息了。可惜啊！他们重视生民劳作、俭办丧葬，又急于处理国家的要务，后来的从政者怎么该假借所谓正论去厌弃他们呢？乾隆庚子年十二月，江都选拔贡生汪中撰述。</p></div>
+  </section>
+<section class="editorial" id="sources">
+  <h2 class="section-heading">校读说明与文献</h2>
+  <h3>文字校读说明</h3>
+<p>原文据《述学》内篇三四部丛刊本录文，参校维基文库同本及浙江图书馆藏本书影第 73—77 页。小字夹注移录在下，正文分节及简体标点由本版整理。汪中对墨翟生平、《墨子》各篇成立先后及墨家渊源的判断属于清代考证意见。文中引语保留汪中所用文字，不用今本《墨子》《庄子》反改。</p><p>**底本小字夹注**　「为文王所访」下注《晋语》。「有劳于王室」下注《周书·克殷》《尚书·洛诰》。「同为四辅」下注贾谊《新书·保傅》。「数有论谏」下注《淮南子·主术训》及《史记》相关世家，录文世家题有一缺字。季文子、惠伯、荀偃、子桑、后子、左邱明名下注《春秋》传文年次，依次为成四年、文十五年、襄十四年、僖十五年、昭元年、宣十二年，叔向下注《周语》。庄周所述墨者之学下注《天下》篇。墨子学于史角后人下注《吕氏春秋·当染》。「傅之禹」下注《庄子·天下》《列子·杨朱》。越王句践称霸下注《鲁问》越王割旧吴地方五百里封墨子的记载，作为另一条断代证据。「孟氏、荀氏」下注《艺文志》中的董无心一卷已佚，其人并非墨子，《孔丛子·诘墨》为伪书，不计。「吕不韦再称钜子」下注《去私》《尚德》。「至楚汉之际而微」下注《淮南子·氾论训》。</p>  <h3>参考原典与查阅链接</h3>
+  <ol class="source-list">
+<li><a href="https://www.shidianguji.com/zh/book/SBCK291/chapter/1j6lntyq891kv_27">《述学》内篇三·墨子序</a>：四部丛刊本录文</li><li><a href="https://upload.wikimedia.org/wikipedia/commons/5/5f/ZJLib-64ae61b933df1257b09c811c-1_%E8%BF%B0%E5%AD%B8%E5%85%A7%E7%AF%87%E4%B8%89%E5%8D%B7%E5%A4%96%E7%AF%87%E4%B8%80%E5%8D%B7%E8%A3%9C%E9%81%BA%E4%B8%80%E5%8D%B7%E5%88%A5%E9%8C%B2%E4%B8%80%E5%8D%B7_%E7%AC%AC1%E5%86%8A.pdf#page=73">浙江图书馆藏《述学》第1册</a>：旧本书影，本篇起页</li><li><a href="https://zh.wikisource.org/wiki/漢書/卷030">《汉书》卷三十·艺文志</a>：核对《墨子》篇数与墨家著录</li><li><a href="https://zh.wikisource.org/wiki/%E8%BF%B0%E5%AD%B8_%28%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC%29/%E5%85%A7%E7%AF%87%E5%8D%B7%E7%AC%AC%E4%B8%89">四部丛刊本《述学》内篇卷第三</a>：同版复核全文和小字夹注</li>  </ol>
+  <p class="edition-line">分节标题为编者所加。编订于 2026-12-19。</p>
+</section>
+</main>
+<script>
+const contents = document.querySelector("#reading-contents");
+contents.addEventListener("click", (event) => {
+  if (event.target.closest("a")) contents.open = false;
+});
+contents.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !contents.open) return;
+  contents.open = false;
+  contents.querySelector("summary").focus();
+});
+</script>
+</body>
+</html>
