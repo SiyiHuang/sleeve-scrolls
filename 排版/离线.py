@@ -9,7 +9,7 @@ from html import escape
 from io import BytesIO
 from pathlib import Path
 import re
-from urllib.parse import unquote
+from urllib.parse import quote, unquote
 from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile
 
 from fontTools import subset
@@ -210,6 +210,8 @@ def main() -> None:
     parser.add_argument('--out', required=True, type=Path)
     parser.add_argument('--fonts', required=True, type=Path)
     parser.add_argument('--font-license', required=True, type=Path)
+    parser.add_argument('--volume', action='append', help='仅生成指定编号的册，可多次指定')
+    parser.add_argument('--edition', help='新版的包标识和书名附注，如「墨学增订」')
     args = parser.parse_args()
     volumes = defaultdict(list)
     seen = set()
@@ -223,14 +225,23 @@ def main() -> None:
     sources = {path.relative_to(args.index.parent) for path in (args.index.parent / '源稿').rglob('*.md')}
     if seen != sources or not sources:
         parser.error('总目和源稿目录的篇目需要逐一对应')
+    selected = set(args.volume or ())
+    if selected.difference(group.partition('-')[0] for group in volumes):
+        parser.error('分册编号不在总目中')
     args.out.mkdir(parents=True, exist_ok=True)
     license_text = args.font_license.read_text(encoding='utf-8')
     modified = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     for group, records in sorted(volumes.items()):
         number, name = group.split('-', 1)
+        if selected and number not in selected:
+            continue
         target = args.out / f'sleeve-scrolls-{number}.epub'
         identifier = f'https://siyihuang.github.io/sleeve-scrolls/books/{number}'
-        build(f'古论入袖 · {name}', identifier, records, target, args.fonts, license_text, modified)
+        title = f'古论入袖 · {name}'
+        if args.edition:
+            identifier += '/editions/' + quote(args.edition, safe='')
+            title += f'（{args.edition}）'
+        build(title, identifier, records, target, args.fonts, license_text, modified)
         print(f'{target.name}  {name}  {len(records)} 篇  {target.stat().st_size:,} bytes')
 
 

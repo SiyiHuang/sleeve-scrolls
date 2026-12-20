@@ -1,12 +1,14 @@
 # 古论入袖
 
-中国思想性古文手机读本。全套 787 册，每册有分页 PDF 和连续阅读 HTML。两版均按「原文 → 词句注释 → 现代汉语翻译」编排，附校读说明和原典链接。
+中国思想性古文手机读本。全套 792 册，每册有分页 PDF 和连续阅读 HTML。两版均按「原文 → 词句注释 → 现代汉语翻译」编排，附校读说明和原典链接。
+
+墨学补编汇列韩愈、柳宗元、王安石、李贽、汪中和鲁胜的七篇文章。 [按墨学专题选篇](目录/24.md)
 
 | 读法 | 入口 |
 | --- | --- |
-| **分页读** | 92 × 200 mm 竖版 PDF，有可点目录、逐节书签和页码。[按主题选篇](目录/README.md) · [下载全部 PDF](https://github.com/SiyiHuang/sleeve-scrolls/releases/download/2026-11-30-dual/sleeve-scrolls-paged-pdf.zip) |
-| **iPhone 离线连读** | 787 篇编为 5 册 EPUB，导入「图书」App 后可纵向滚动，也可用目录跳转。[下载 EPUB](https://siyihuang.github.io/sleeve-scrolls/offline.html) |
-| **连续下滑** | 浏览器内连续阅读，每册有可跳转目录。[打开在线连读总目](https://siyihuang.github.io/sleeve-scrolls/) · [下载全部 HTML](https://github.com/SiyiHuang/sleeve-scrolls/releases/download/2026-11-30-dual/sleeve-scrolls-continuous-html.zip) |
+| **分页读** | 92 × 200 mm 竖版 PDF，有可点目录、逐节书签和页码。[按主题选篇](目录/README.md) · [下载全部 PDF](https://github.com/SiyiHuang/sleeve-scrolls/releases/download/2026-12-19-mozi/sleeve-scrolls-paged-pdf.zip) |
+| **iPhone 离线连读** | 792 篇编为 5 册 EPUB，导入「图书」App 后可纵向滚动，也可用目录跳转。[下载 EPUB](https://siyihuang.github.io/sleeve-scrolls/offline.html) |
+| **连续下滑** | 浏览器内连续阅读，每册有可跳转目录。[打开在线连读总目](https://siyihuang.github.io/sleeve-scrolls/) · [下载全部 HTML](https://github.com/SiyiHuang/sleeve-scrolls/releases/download/2026-12-19-mozi/sleeve-scrolls-continuous-html.zip) |
 
 在 iPhone 上，用 Safari 打开在线总目即可开始阅读。要离线阅读，先用 Safari 下载 EPUB，再到「文件」App 的「下载项」打开文件，导入「图书」。打开书后，轻点正文，在阅读菜单的「主题与设置」里选择「滚动」。阅读菜单里的「目录」可跳到篇目和对应的段落。原典链接需要联网。[Apple 的 EPUB 导入说明](https://support.apple.com/en-is/guide/pages-iphone/tance1161f26/ios) · [Apple 的阅读设置说明](https://support.apple.com/guide/iphone/read-books-iphc1af7c57/ios)
 
@@ -55,6 +57,8 @@ python 排版/编目.py --index 总目.md --pdf-root 卷册 \
 python 排版/离线.py --index 总目.md --out 书架 --fonts ../work/fonts \
   --font-license 字体许可.txt
 ```
+
+发布墨学增订 EPUB 时，在命令末尾加上 `--edition 墨学增订 --volume 01 --volume 02 --volume 03`。增订册用独立书名和书籍标识，可与先前导入的册并存。
 
 ## 文献与再使用
 

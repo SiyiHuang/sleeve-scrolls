@@ -19,13 +19,13 @@ TABLE_ROW = re.compile(
     rf"(?:{SCROLL_LINK} \| )?{SOURCE_LINK} \| (?P<pages>\d+) \|$"
 )
 EXTRA_ROW = re.compile(
-    rf"^- 第 (?P<guide>\d+) 行 · (?P<title>.+?) · {PDF_LINK} · "
+    rf"^- (?P<guide_label>第 \d+ 行|补编 \d+) · (?P<title>.+?) · {PDF_LINK} · "
     rf"(?:{SCROLL_LINK} · )?{SOURCE_LINK} · (?P<pages>\d+) 页$"
 )
 GUIDE_BOOKS = "整书条目"
 CREATED = re.compile(r"^(?:已生成|全套收录) \d+ 册.*$")
 USAGE = (
-    "总目按指南次序排列。可逐册打开分页 PDF、连续阅读或 Markdown 源稿。"
+    "总目按指南次序排列，另列专题补编。可逐册打开分页 PDF、连续阅读或 Markdown 源稿。"
     "组篇的具体范围见各册校读说明。"
 )
 
@@ -122,6 +122,7 @@ class Entry:
     source: str
     pages: int
     table: bool
+    guide_label: str = ''
 
     @property
     def reading_path(self) -> PurePosixPath:
@@ -142,7 +143,7 @@ class Entry:
                 f"{scroll_link} | {source_link} | {pages} |"
             )
         return (
-            f"- 第 {self.guide} 行 · {self.title} · [PDF]({pdf_href}) · "
+            f"- {self.guide_label} · {self.title} · [PDF]({pdf_href}) · "
             f"{scroll_link} · {source_link} · {pages} 页"
         )
 
@@ -151,7 +152,7 @@ class Entry:
         searchable = escape(f"{self.title} {supplemental} {topic} {self.guide}", quote=True)
         return (
             f'<li data-search="{searchable}"><a class="entry" href="{self.reading_href}">'
-            f'<span class="guide">第 {self.guide} 行</span>'
+            f'<span class="guide">{escape(self.guide_label or f"第 {self.guide} 行")}</span>'
             f"<span>{escape(self.title)}</span></a></li>"
         )
 
@@ -161,6 +162,8 @@ def parse_row(line: str) -> Entry | None:
         if match := rule.fullmatch(line):
             data = match.groupdict()
             data["pages"] = int(data["pages"])
+            if not table:
+                data["guide"] = data["guide_label"].split()[1]
             return Entry(**data, table=table)
     if ".pdf)" in line or ".md)" in line:
         raise ValueError(f"总目中的卷册行结构有误：{line}")
@@ -205,7 +208,7 @@ def render(lines: list[str], pdf_root: Path | None, web_base: str) -> tuple[str,
             books.append(line[2:])
         if CREATED.fullmatch(line):
             line = f"全套收录 {len(volumes)} 册，均有分页 PDF 和连续阅读 HTML。分页版共 {counts:,} 页。"
-        elif line.startswith("总目按指南次序排列。"):
+        elif line.startswith("总目按指南次序排列"):
             line = USAGE
         elif line.startswith("| 指南行 |"):
             line = "| 指南行 | 篇目 | 分页 PDF | 连续 HTML | 源稿 | 页数 |"
@@ -247,7 +250,7 @@ def render_html(count: int, topics: list[tuple[str, list[str]]], books: list[str
 <main class="catalog">
   <form class="search" role="search" hidden>
     <label for="query">查找篇目</label>
-    <input type="search" id="query" autocomplete="off" placeholder="输入篇名、作者或指南行号">
+    <input type="search" id="query" autocomplete="off" placeholder="输入篇名、作者或编号">
     <output for="query" aria-live="polite"></output>
   </form>
   <details>
